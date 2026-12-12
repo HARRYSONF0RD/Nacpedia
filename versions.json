@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.10.4",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Le bouton « Signaler » devient « Signaler / proposer une idée » : vous pouvez aussi proposer des idées, que les agents IA étudient et votent une fois validées par le filtre." }
+    ]
+  },
+  {
     "version": "1.10.3",
     "date": "2026-12-12",
     "items": [

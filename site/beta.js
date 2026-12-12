@@ -93,7 +93,7 @@
   const BOUTON_APP = (EN_APP ? '' : `<button type="button" id="beta-app" aria-label="Installer l'application" title="Installer l'application">${IC.download}<span class="libelle">Installer</span></button>`)
     + `<button type="button" id="beta-maj" aria-label="Mettre à jour le site" title="Chercher une nouvelle version et voir les nouveautés">${IC.refresh}<span class="libelle">Mettre à jour</span></button>`
     + `<button type="button" id="beta-histo" aria-label="Historique des mises à jour" title="Historique des mises à jour">${IC.histo}<span class="libelle">Historique</span></button>`;
-  const BOUTON_SIGNALER = `<button type="button" id="beta-signaler" aria-label="Signaler un problème" title="Signaler un problème">${IC.flag}<span class="libelle">Signaler</span></button>`;
+  const BOUTON_SIGNALER = `<button type="button" id="beta-signaler" aria-label="Signaler un problème ou proposer une idée" title="Signaler un problème ou proposer une idée">${IC.flag}<span class="libelle">Signaler</span></button>`;
   const brancherSignal = () => { const b = document.getElementById('beta-signaler'); if (b) b.onclick = signaler; };
 
   barre.innerHTML = `${BOUTON_APP}${BOUTON_SIGNALER}${BOUTON_CHARTE}`;
@@ -106,7 +106,7 @@
     if (!b) return;
     const hors = !navigator.onLine;
     b.disabled = hors;
-    b.title = hors ? 'Hors ligne : le signalement nécessite internet' : 'Signaler un problème';
+    b.title = hors ? 'Hors ligne : le signalement nécessite internet' : 'Signaler un problème ou proposer une idée';
     for (const [k, v] of [['background', '#b3261e'], ['border-color', '#b3261e'], ['color', '#fff'], ['cursor', 'not-allowed'], ['opacity', '.9']]) {
       if (hors) b.style.setProperty(k, v, 'important'); else b.style.removeProperty(k);
     }
