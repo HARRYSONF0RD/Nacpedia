@@ -35,7 +35,7 @@ PROTEGES = [
     "data/liste-blanche.json", "data/liste-noire.json",
     "outils/validateur.py", "outils/testeur.mjs", "outils/igph.py", "outils/filtre_signalements.py",
     "outils/publieur.py", "outils/garde.py", "outils/retour_arriere.py", "outils/stats.py", "outils/etat_travail.sh", "outils/sources.py", "outils/moteur.py",
-    "tests/*", "prompts/*", "outils/web.py", "outils/requirements.txt", "scripts/construire.py", "outils/agent.py", "outils/agents.py", "outils/controleurs.py",
+    "tests/*", "prompts/*", "outils/web.py", "outils/requirements.txt", "scripts/construire.py", "outils/agent.py", "outils/agents.py", "outils/controleurs.py", "outils/photos.py",
 ]
 # Identités sous lesquelles les agents IA font leurs commits (GitHub Actions, sessions de nuit).
 AGENTS = ("github-actions[bot]", "nacpedia-bot", "41898282+github-actions[bot]@users.noreply.github.com")

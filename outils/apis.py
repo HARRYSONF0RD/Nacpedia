@@ -133,6 +133,9 @@ def inaturalist_photos(id_taxon, nb=20):
                 photos.append({
                     "url": p["url"].replace("/square.", "/original."),
                     "licence": p["license_code"], "credit": p.get("attribution"),
+                    "utilisateur": ((o.get("user") or {}).get("name") or (o.get("user") or {}).get("login")),
+                    "largeur": (p.get("original_dimensions") or {}).get("width"),
+                    "hauteur": (p.get("original_dimensions") or {}).get("height"),
                     "observation": f"https://www.inaturalist.org/observations/{o['id']}",
                 })
     return photos[:nb]
