@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12T21:42:07+00:00",
- "jour": "mercredi",
+ "date": "2026-12-12T21:54:55+00:00",
+ "jour": "jeudi",
  "mode": "reel",
  "taches": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Badis badis : abandon (controleurs)"
+   "resultat": "rien à faire : 2 fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 9,
- "jetons": 43820,
+ "requetes": 0,
+ "jetons": 0,
  "budget": 40,
- "minutes": 2.2
+ "minutes": 0.0
 }
