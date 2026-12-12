@@ -128,14 +128,21 @@ class Agent:
         donnees = re.sub(r"<<<\s*DONNEES|DONNEES\s*>>>", "[balise retirée]", donnees, flags=re.I)
         return [{"role": "system", "content": systeme}, {"role": "user", "content": f"<<<DONNEES\n{donnees}\nDONNEES>>>"}]
 
-    def lancer(self, entree, exclure_familles=(), demander=None, racine=RACINE):
-        """Renvoie {"sortie", "moteur", "modele", "famille", "essais", "jetons"} ; ErreurAgent après 3 échecs."""
+    def lancer(self, entree, exclure_familles=(), demander=None, racine=RACINE, images=None):
+        """Renvoie {"sortie", "moteur", "modele", "famille", "essais", "jetons"} ; ErreurAgent après 3 échecs.
+        images = [(identifiant, adresse data:image/… ou https://…)] : envoyées à un moteur qui voit les images."""
         demander = demander or moteur.demander
         msgs, impose, jetons, erreurs = self.messages(entree), None, 0, []
+        if images:
+            parts = [{"type": "text", "text": msgs[1]["content"]}]
+            for ident, url in images:
+                parts += [{"type": "text", "text": f"Image {ident} :"}, {"type": "image_url", "image_url": {"url": url}}]
+            msgs[1] = {"role": "user", "content": parts}
         for essai in range(1, ESSAIS + 1):
             try:
                 r = demander(msgs, sujet=self.sujet, critique=self.critique, max_jetons=self.max_jetons,
-                             temperature=self.temperature, moteur_impose=impose, exclure_familles=tuple(exclure_familles))
+                             temperature=self.temperature, moteur_impose=impose, exclure_familles=tuple(exclure_familles),
+                             **({"vision": True} if images else {}))
             except moteur.AucunMoteur as e:
                 self._noter(racine, None, essai, jetons, False, str(e))
                 raise ErreurAgent(f"{self.nom} : {e}") from None

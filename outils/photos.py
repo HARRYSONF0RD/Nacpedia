@@ -35,14 +35,14 @@ def commons(nom, nb=20):
     """Fichiers de la catégorie Commons du nom scientifique, avec auteur, licence et dimensions."""
     r = apis._json(COMMONS, {"action": "query", "generator": "categorymembers", "gcmtitle": f"Category:{nom}",
                              "gcmtype": "file", "gcmlimit": min(nb, 50), "prop": "imageinfo",
-                             "iiprop": "url|size|extmetadata|mime", "format": "json"})
+                             "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 640, "format": "json"})
     photos = []
     for page in (r.get("query") or {}).get("pages", {}).values():
         ii = (page.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata") or {}
         if not ii.get("mime", "").startswith("image/") or ii.get("mime") == "image/svg+xml":
             continue
-        photos.append({"banque": "Commons", "url": ii.get("url"), "lien": ii.get("descriptionurl"),
+        photos.append({"banque": "Commons", "url": ii.get("url"), "lien": ii.get("descriptionurl"), "apercu": ii.get("thumburl"),
                        "licence": _sans_balises((meta.get("LicenseShortName") or {}).get("value")),
                        "auteur": _sans_balises((meta.get("Artist") or {}).get("value")),
                        "largeur": ii.get("width"), "hauteur": ii.get("height")})
@@ -58,6 +58,7 @@ def inaturalist(nom, nb=20):
         if not auteur or "rights reserved" in auteur.lower():  # CC0 : « no rights reserved » sans nom
             auteur = p.get("utilisateur") or ""
         photos.append({"banque": "iNaturalist", "url": p["url"], "lien": p["observation"],
+                       "apercu": p["url"].replace("/original.", "/medium."),
                        "licence": "CC0" if p["licence"].lower() == "cc0" else p["licence"].upper().replace("CC-", "CC "),
                        "auteur": auteur, "largeur": p.get("largeur"), "hauteur": p.get("hauteur")})
     return photos

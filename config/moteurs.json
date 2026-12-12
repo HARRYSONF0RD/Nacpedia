@@ -34,7 +34,7 @@
       "conditions": "Vérifiées le 2026-12-12 : 10 000 neurones/jour gratuits, s'arrête sans facturer, pas d'entraînement."
     },
     {
-      "nom": "gemini", "famille": "google",
+      "nom": "gemini", "famille": "google", "vision": true,
       "actif": true,
       "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
       "cle_env": "GEMINI_API_KEY",

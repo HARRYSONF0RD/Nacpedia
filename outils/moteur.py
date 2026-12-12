@@ -102,10 +102,12 @@ def plafonds(moteur, marges, s):
     return pm, pj, delai
 
 
-def disponible(moteur, marges, s, sujet, critique, exclure_familles=()):
+def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=False):
     """Renvoie None si utilisable, sinon la raison (en français)."""
     if not moteur.get("actif", True):
         return "désactivé"
+    if vision and not moteur.get("vision"):
+        return "ne voit pas les images"
     if moteur.get("famille") in exclure_familles:
         return f"même famille de modèle ({moteur.get('famille')}) que l'agent contrôlé (règle 3.8)"
     if sujet and sujet in moteur.get("sujets_interdits", []):
@@ -190,7 +192,7 @@ def lister_modeles(moteur):
 
 
 def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=0.3,
-             moteur_impose=None, journal=print, exclure_familles=()):
+             moteur_impose=None, journal=print, exclure_familles=(), vision=False):
     """Pose la question au premier moteur disponible.
 
     messages : liste {"role", "content"} (contenu PUBLIC uniquement).
@@ -198,6 +200,7 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     critique : rôle critique (Vérificateur, Gardien…) → modèle ≥ 9B.
     moteur_impose : garder le même moteur pendant toute une tâche (PLAN : pas de
                     changement au milieu d'une fiche) ; s'il échoue, AucunMoteur.
+    vision : la question contient des images (seuls les moteurs marqués "vision" dans la configuration).
     exclure_familles : contrôle croisé (règle 3.8) : familles de modèle interdites pour cette question.
     Renvoie {"texte", "moteur", "modele", "famille", "jetons"}.
     """
@@ -213,7 +216,7 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     for moteur in en_ligne + recours:
         nom = moteur["nom"]
         s = etat(q, nom)
-        raison = disponible(moteur, marges, s, sujet, critique, exclure_familles)
+        raison = disponible(moteur, marges, s, sujet, critique, exclure_familles, vision)
         if raison:
             raisons[nom] = raison
             continue

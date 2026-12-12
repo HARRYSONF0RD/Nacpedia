@@ -45,5 +45,49 @@ class TestPhotos(unittest.TestCase):
         self.assertEqual(g2, [])
 
 
+
+class TestPhotographe(unittest.TestCase):
+    def test_choix(self):
+        try:
+            import PIL  # noqa: F401
+        except ImportError:
+            self.skipTest("Pillow absent")
+        import json
+        import tempfile
+        import agent
+        import photographe as ph
+        imgs = {f"https://x.test/{i}.jpg": image(decalage=i * 61, taille=(64 + i * 9, 48)) for i in range(4)}
+        cands = [{"banque": "Commons", "url": u, "lien": u, "auteur": "A", "licence": "CC BY 4.0"} for u in imgs]
+        lecteur = lambda u: (imgs[u], "image/jpeg")
+        bon = {"notes": [{"id": f"p{i}", "note": 4, "vue": "entier"} for i in range(1, 5)],
+               "choix": {"principale": "p1", "gauche": "p2", "droite": "p3"},
+               "legendes": {"p1": "Mâle", "p2": "Paracheirodon innesi", "p3": "Groupe"}}
+        appels = []
+
+        def dem(messages, **k):
+            appels.append(k)
+            return {"texte": json.dumps(reponse), "moteur": "gemini", "famille": "google", "jetons": 1}
+        with tempfile.TemporaryDirectory() as d:
+            reponse = bon
+            pretes, _ = ph.preparer(cands, lecteur=lecteur)
+            if len(pretes) < 4:
+                self.skipTest("images de test trop proches pour le dHash")
+            r = ph.choisir("Paracheirodon innesi", cands, lecteur=lecteur, demander=dem, racine=d)
+            self.assertEqual([p["role"] for p in r["photos"]], ["principale", "gauche", "droite"])
+            self.assertTrue(appels[0]["vision"])
+            reponse = {**bon, "legendes": {**bon["legendes"], "p2": "Gros plan de la tête"}}
+            with self.assertRaises(agent.ErreurAgent):
+                ph.choisir("Paracheirodon innesi", cands, lecteur=lecteur, demander=dem, racine=d)
+            reponse = {**bon, "choix": {"principale": "p1", "gauche": "p1", "droite": "p3"}}
+            with self.assertRaises(agent.ErreurAgent):
+                ph.choisir("Paracheirodon innesi", cands, lecteur=lecteur, demander=dem, racine=d)
+
+    def test_aiguilleur_vision(self):
+        import moteur
+        s = {"pause_jusqu_a": 0, "requetes": 0, "semaine": {}}
+        self.assertEqual(moteur.disponible({"nom": "g"}, moteur.charger_config()["marges"], s, None, False, (), True), "ne voit pas les images")
+        self.assertIsNone(moteur.disponible({"nom": "g", "vision": True}, moteur.charger_config()["marges"], s, None, False, (), True))
+
+
 if __name__ == "__main__":
     unittest.main()
