@@ -1,0 +1,30 @@
+# Rapport de la semaine (script sans IA) : chaque dimanche soir, rangé sur la branche travail (etat/rapports/)
+# et affiché dans le résumé de ce flux GitHub.
+name: Rapport de la semaine
+
+on:
+  schedule:
+    - cron: "23 19 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etat-travail
+  cancel-in-progress: false
+
+jobs:
+  rapport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: bash outils/etat_travail.sh charger
+      - name: Écrire le rapport
+        run: python outils/rapport.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: bash outils/etat_travail.sh enregistrer "Rapport de la semaine"
