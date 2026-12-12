@@ -1,0 +1,85 @@
+{
+ "espece": "Pseudomugil gertrudae",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "groq",
+   "changements": [
+    {
+     "champ": "nom_scientifique",
+     "avant": null,
+     "apres": "Pseudomugil gertrudae",
+     "source": "https://www.gbif.org/species/2411747",
+     "certitude": "sure"
+    },
+    {
+     "champ": "famille",
+     "avant": null,
+     "apres": "Pseudomugilidae",
+     "source": "https://www.gbif.org/species/2411747",
+     "certitude": "sure"
+    },
+    {
+     "champ": "statut_uicn",
+     "avant": null,
+     "apres": "LC",
+     "source": "https://www.iucnredlist.org/search?query=Pseudomugil%20gertrudae",
+     "certitude": "sure"
+    },
+    {
+     "champ": "repartition",
+     "avant": null,
+     "apres": "AU, ID, PG",
+     "source": "https://www.gbif.org/species/2411747",
+     "certitude": "sure"
+    }
+   ]
+  },
+  "THÉMIS": {
+   "moteur": "workers-ai",
+   "evaluations": [
+    {
+     "id": "s4",
+     "rang": "A",
+     "copie_de": null,
+     "raison": "Site officiel de l'Atlas of Living Australia, une base de données référence sur la biodiversité australienne"
+    },
+    {
+     "id": "s7",
+     "rang": "B",
+     "copie_de": null,
+     "raison": "Page Wikipedia sur Pseudomugil gertrudae, une encyclopédie en ligne fiable et spécialisée avec sources"
+    }
+   ]
+  },
+  "pages": {
+   "lues": [
+    "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "https://www.wikidata.org/wiki/Q1509683",
+    "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "https://animaldiversity.org/accounts/Pseudomugil_gertrudae/",
+    "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2411747",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2411747"
+    },
+    {
+     "url": "https://www.iucnredlist.org/species/122906064/0",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/species/122906064/0"
+    },
+    {
+     "url": "https://www.ala.org.au/atlas-of-living-australia/",
+     "erreur": "HTTP 404 : https://www.ala.org.au/atlas-of-living-australia/"
+    }
+   ]
+  }
+ },
+ "etat": "abandon",
+ "etape": "agent",
+ "raisons": [
+  "ARIANE : aucun moteur disponible : groq = HTTP 413 : {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m9n4mst8e6kvykt8xs1pmew9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requ"
+ ]
+}

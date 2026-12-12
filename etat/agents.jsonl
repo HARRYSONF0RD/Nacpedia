@@ -6,3 +6,6 @@
 {"date": "2026-12-12T21:44:10+00:00", "agent": "ALÉTHEIA", "fonction": "verificateur", "moteur": "workers-ai", "famille": "meta", "essais": 2, "jetons": 10170, "reussi": true}
 {"date": "2026-12-12T21:44:11+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 1772, "reussi": true}
 {"date": "2026-12-12T21:44:21+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 2180, "reussi": true}
+{"date": "2026-12-12T21:56:02+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2585, "reussi": true}
+{"date": "2026-12-12T21:56:05+00:00", "agent": "THÉMIS", "fonction": "evaluateur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 917, "reussi": true}
+{"date": "2026-12-12T21:56:53+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": null, "famille": null, "essais": 2, "jetons": 10489, "reussi": false, "erreur": "aucun moteur disponible : groq = HTTP 413 : {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m9n4mst8e6kvykt8xs1pmew9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requ"}

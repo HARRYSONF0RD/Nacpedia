@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T21:54:55+00:00",
+ "date": "2026-12-12T21:55:54+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "rien à faire : 2 fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
+   "resultat": "Pseudomugil gertrudae : abandon (agent)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 0,
- "jetons": 0,
+ "requetes": 4,
+ "jetons": 13991,
  "budget": 40,
- "minutes": 0.0
+ "minutes": 1.0
 }
