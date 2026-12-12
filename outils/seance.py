@@ -5,6 +5,8 @@
   3. MOMOS (Avocat du diable) écrit une objection par idée
   4. CLIO, MÉTIS, MOMOS, ASCLÉPIOS, HERMÈS votent (barème du plan), objections sous les yeux
   5. Calcul par script ; ZEUS (Président) ne fait que départager les ex aequo et écrire le compte rendu
+Les idées déposées dans la boîte de PHÉMÉ (agents et visiteurs, outils/pheme.py) rejoignent celles des Idéateurs au
+pré-vote ; un auteur ne note ni ne vote jamais sa propre idée (outils/conseil.py).
 Le planning (CHRONOS) et le plan technique (DÉDALE) viennent après, sur les seules idées retenues.
 """
 import sys
@@ -55,6 +57,15 @@ def _agent(fonction, nom, schema, **k):
     return Agent(fonction, nom, schema, **k)
 
 
+def _consigne_role(fonction, tache, racine=RACINE):
+    """Consigne du rôle (prompts/<fonction>.md) + consigne de la tâche : un votant juge depuis son rôle."""
+    f = Path(racine) / "prompts" / f"{fonction}.md"
+    if not f.exists():
+        f = RACINE / "prompts" / f"{fonction}.md"
+    role = f.read_text(encoding="utf-8").strip() if f.exists() else ""
+    return f"{role}\n\n--- Tâche de cette séance ---\n{tache}" if role else tache
+
+
 def seance(contexte, k=None, racine=RACINE):
     """contexte = {"stats", "pages", "idees_passees"} (préparé par script). Renvoie le procès-verbal de la séance."""
     k = {"racine": racine, **(k or {})}
@@ -74,12 +85,16 @@ def seance(contexte, k=None, racine=RACINE):
             if idee["inedite"] and len(idee.get("sites_visites") or []) < 3:
                 idee["inedite"] = False
             pv["idees"].append({**idee, "id": f"{fonction}-{i + 1}", "auteur": role})
+    # 1 bis. Boîte à idées de PHÉMÉ (dossier préparé par script : outils/pheme.dossier)
+    for idee in contexte.get("idees_pheme") or []:
+        pv["idees"].append({**idee, "id": f"{idee['id']}-{len(pv['idees']) + 1}"})
     if len(pv["idees"]) < 3:
         return {**pv, "etat": "annulée", "raison": "trop peu d'idées"}
     # 2. Pré-vote croisé
     prevotes = []
     for role, (fonction, nom) in IDEATEURS.items():
-        autres = [{"id": i["id"], "titre": i["titre"], "type": i["type"], "but": i["but"]} for i in pv["idees"] if i["auteur"] != role]
+        autres = [{"id": i["id"], "titre": i["titre"], "type": i["type"], "but": i["but"]} for i in pv["idees"]
+                  if role not in conseil.auteurs_de(i)]
         try:
             r = _agent(fonction, nom, SCHEMA_PREVOTE, consigne=CONSIGNE_PREVOTE).lancer({"idees": autres}, **k)
             prevotes += [{"votant": role, "idee": n["idee"], "note": n["note"]} for n in r["sortie"]["notes"]]
@@ -89,7 +104,7 @@ def seance(contexte, k=None, racine=RACINE):
     au_vote = [i for i in pv["idees"] if i["id"] in retenues]
     # 3. Objections
     try:
-        r = _agent("avocat", "MOMOS", SCHEMA_OBJECTIONS, consigne=CONSIGNE_OBJECTIONS).lancer({"idees": au_vote}, **k)
+        r = _agent("avocat", "MOMOS", SCHEMA_OBJECTIONS, consigne=_consigne_role("avocat", CONSIGNE_OBJECTIONS)).lancer({"idees": au_vote}, **k)
         pv["objections"] = {o["idee"]: o["objection"] for o in r["sortie"]["objections"]}
     except ErreurAgent as e:
         pv.setdefault("absents", []).append(f"MOMOS (objections) : {e}")
@@ -97,9 +112,13 @@ def seance(contexte, k=None, racine=RACINE):
     votes = {i["id"]: [] for i in au_vote}
     dossier = [{**i, "objection": pv["objections"].get(i["id"])} for i in au_vote]
     for role, (fonction, nom) in VOTANTS.items():
+        # Un auteur ne reçoit même pas ses propres idées à noter (et son vote serait ignoré par le calcul).
+        a_noter = [i for i in dossier if role not in conseil.auteurs_de(i)]
+        if not a_noter:
+            continue
         try:
-            r = _agent(fonction, nom, SCHEMA_VOTES, consigne=CONSIGNE_VOTE.format(role=role)).lancer(
-                {"stats": contexte.get("stats"), "idees": dossier}, **k)
+            r = _agent(fonction, nom, SCHEMA_VOTES, consigne=_consigne_role(fonction, CONSIGNE_VOTE.format(role=role))).lancer(
+                {"stats": contexte.get("stats"), "idees": a_noter}, **k)
         except ErreurAgent as e:
             pv.setdefault("absents", []).append(f"{nom} (vote) : {e}")
             continue

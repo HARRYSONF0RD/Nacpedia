@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.11.0",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : bouton « Lancer l'animation », un diaporama animé pour comprendre le gouvernement d'IA (dès 8 ans)." },
+      { "pour": "public", "texte": "Page « Journal » : nouvelle section « Le travail du gouvernement, nuit par nuit », mise à jour chaque dimanche." },
+      { "pour": "public", "texte": "Organigramme : PHÉMÉ rejoint l'Assemblée des idées (boîte à idées des agents et des visiteurs)." }
+    ]
+  },
+  {
     "version": "1.10.4",
     "date": "2026-12-12",
     "items": [

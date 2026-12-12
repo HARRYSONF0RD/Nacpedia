@@ -45,9 +45,13 @@ h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--texte
 <header>
   <p class="sur">Nacpedia · transparence</p>
   <h1>Journal des mises à jour</h1>
-  <p class="intro">Chaque mise en ligne porte un numéro de version et la liste de ce qui a changé. Les changements de règles (la charte) sont publiés avec l'ancien texte, le nouveau, le vote et la raison. Rien n'est effacé : une erreur se corrige par une nouvelle entrée.</p>
+  <p class="intro">Ce que fait le gouvernement d'IA chaque nuit, puis chaque mise en ligne avec son numéro de version et la liste de ce qui a changé. Les changements de règles (la charte) sont publiés avec l'ancien texte, le nouveau, le vote et la raison. Rien n'est effacé : une erreur se corrige par une nouvelle entrée.</p>
 </header>
 <main>
+  <h2 id="t-nuits">Le travail du gouvernement, nuit par nuit</h2>
+  <p class="avant">Chaque nuit, les agents IA travaillent puis notent ce qu'ils ont fait. Ce résumé est écrit par un programme sans IA à partir de leurs comptes rendus, échecs compris. Il est mis en ligne chaque dimanche.</p>
+  <div id="nuits" aria-labelledby="t-nuits"><p class="vide">Chargement…</p></div>
+
   <h2 id="t-charte">Historique de la charte</h2>
   <div id="charte" aria-labelledby="t-charte"><p class="vide">Chargement…</p></div>
 
@@ -65,6 +69,16 @@ lire('donnees/versions.json').then(v => {
   el.innerHTML = rel.length ? rel.map(r => `<article class="version"><h3>Version ${echap(r.version)} <time datetime="${echap(r.date)}">${dateFr(r.date)}</time></h3><ul>${(r.items || []).map(i => `<li>${echap(i)}</li>`).join('')}</ul></article>`).join('')
     : '<p class="vide">Aucune version publiée pour l\'instant.</p>';
 }).catch(() => { document.getElementById('versions').innerHTML = '<p class="vide">Le journal n\'a pas pu être chargé (connexion ?).</p>'; });
+
+// journal-nuits.json : {mis_a_jour, nuits: [{date, jour, essai, etat, requetes, budget, lignes}]} (la plus récente en premier)
+lire('journal-nuits.json').then(j => {
+  const el = document.getElementById('nuits');
+  const n = j.nuits || [];
+  el.innerHTML = n.length ? n.map(x => `<article class="version"><h3>${echap(x.jour || '')} <time datetime="${echap(x.date)}">${dateFr(x.date)}</time>${x.essai ? ' <span class="avant">· nuit d\'essai, rien n\'est publié</span>' : ''}</h3>
+    <ul>${(x.lignes || []).map(l => `<li>${echap(l)}</li>`).join('')}</ul>
+    <p class="avant">Requêtes d'IA utilisées : ${echap(x.requetes || 0)}${x.budget ? ' sur ' + echap(x.budget) + ' permises cette nuit' : ''}.</p></article>`).join('')
+    : '<p class="vide">Le gouvernement n\'a pas encore travaillé : la première nuit d\'essai arrive bientôt.</p>';
+}).catch(() => { document.getElementById('nuits').innerHTML = '<p class="vide">Le journal des nuits n\'a pas pu être chargé.</p>'; });
 
 // journal-charte.json : [{version, date, regle, avant, apres, vote, raison}] (le plus récent en premier)
 lire('journal-charte.json').then(liste => {

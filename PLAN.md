@@ -182,7 +182,7 @@ Les modèles ne naviguent pas : des outils Python vont sur le web et leur rappor
 
 ## 5. Le conseil des agents
 
-23 agents IA (dont le Planificateur et le Développeur, ajoutés le 2026-12-12) et 5 scripts sans IA. **Noms mythologiques** (2026-12-12, demande du fondateur ; affichés dans `site/fonctionnement.html`, la fonction reste le nom technique dans le code et les consignes) : Président ZEUS, Analyste CLIO, Stratège MÉTIS, Avocat du diable MOMOS, Chargé de com HERMÈS, Gardien bien-être ASCLÉPIOS, Idéateurs CALLIOPE (contenu) / THALIE (formats) / URANIE (tendances), Planificateur CHRONOS, Chercheur-Veilleur ARGOS, Extracteur ARIANE, Rédacteur CADMOS, Photographe HÉLIOS, Architecte DÉDALE, Développeur PROMÉTHÉE, Designer APHRODITE, Animateur TERPSICHORE, Optimiseur HÉRACLÈS, Vérificateur ALÉTHEIA, Détecteur LYNCÉE, Évaluateur THÉMIS, Régulateur NÉMÉSIS ; scripts : Validateur RHADAMANTHE, Testeur TALOS, Publieur IRIS, Aiguilleur CHARON (le Passeur, renommé le 2026-12-12), Chien de garde CERBÈRE, Retour arrière MNÉMOSYNE (IGPH inchangée). Chaque information passe par au moins quatre contrôles indépendants. Chaque agent = un modèle avec un rôle, une consigne (`prompts/<agent>.md`) et une réponse JSON vérifiée par un schéma. **Contrôle croisé** (ajout du 2026-12-12) : un contrôleur n'utilise jamais la même famille de modèle que l'agent qu'il contrôle (`regles-nacpedia.md` § 3.8).
+24 agents IA (dont le Planificateur et le Développeur, ajoutés le 2026-12-12, et PHÉMÉ, boîte à idées, ajoutée le même jour) et 5 scripts sans IA. **Noms mythologiques** (2026-12-12, demande du fondateur ; affichés dans `site/fonctionnement.html`, la fonction reste le nom technique dans le code et les consignes) : Président ZEUS, Analyste CLIO, Stratège MÉTIS, Avocat du diable MOMOS, Chargé de com HERMÈS, Gardien bien-être ASCLÉPIOS, Idéateurs CALLIOPE (contenu) / THALIE (formats) / URANIE (tendances), Planificateur CHRONOS, Chercheur-Veilleur ARGOS, Extracteur ARIANE, Rédacteur CADMOS, Photographe HÉLIOS, Architecte DÉDALE, Développeur PROMÉTHÉE, Designer APHRODITE, Animateur TERPSICHORE, Optimiseur HÉRACLÈS, Vérificateur ALÉTHEIA, Détecteur LYNCÉE, Évaluateur THÉMIS, Régulateur NÉMÉSIS ; scripts : Validateur RHADAMANTHE, Testeur TALOS, Publieur IRIS, Aiguilleur CHARON (le Passeur, renommé le 2026-12-12), Chien de garde CERBÈRE, Retour arrière MNÉMOSYNE (IGPH inchangée). Chaque information passe par au moins quatre contrôles indépendants. Chaque agent = un modèle avec un rôle, une consigne (`prompts/<agent>.md`) et une réponse JSON vérifiée par un schéma. **Contrôle croisé** (ajout du 2026-12-12) : un contrôleur n'utilise jamais la même famille de modèle que l'agent qu'il contrôle (`regles-nacpedia.md` § 3.8).
 
 ### Décider
 | Agent | Rôle | Reçoit | Produit | Bloque |
@@ -212,6 +212,15 @@ Les modèles ne naviguent pas : des outils Python vont sur le web et leur rappor
 | Légèreté | Peu de calcul ? (5 = très léger) | 1-5 | ×1 |
 
 Score = moyenne des votants sur 40, minimum 25. Chaque note a une phrase de justification. Égalité : le Président. Idées perdantes gardées dans `idees.json`, archivées après 3 rejets. Toute modification du code passe par la **chaîne de mise en ligne du code** (ci-dessous), sans validation humaine.
+
+### Boîte à idées PHÉMÉ et vote sans conflit d'intérêts (ajout du 2026-12-12, demande du fondateur)
+- **PHÉMÉ** (`outils/pheme.py`) recueille chaque semaine **une idée par agent** (amélioration, mesure de débogage, nouveau contrôle) et au plus 10 idées de visiteurs (Issues, **après le Filtre**). Elle regroupe les doublons et résume ; le texte d'origine et l'auteur sont gardés par script. Ses idées rejoignent celles des Idéateurs au pré-vote.
+- Une idée qui touche aux règles, au Coffre-fort, au Filtre, aux votes ou qui **desserre** un contrôle n'est jamais votée par les IA : elle va au rapport pour un humain. Ajouter un contrôle reste permis.
+- **Un auteur ne note ni ne vote jamais sa propre idée** (pré-vote et vote) ; la moyenne porte sur les votants réels ; **au moins 3 votants**, sinon l'idée est reportée (sans compter comme un rejet).
+
+### Sessions de nuit, budget et journal public (ajout du 2026-12-12)
+- Chef d'orchestre `outils/session.py` (flux `session-nuit.yml`, 3 h 17) : tâches du jour, **budget de requêtes par nuit** (`config/session.json`, Coffre-fort, 40 au départ), compteur de quotas de l'Aiguilleur gardé d'une nuit à l'autre (`etat/quotas.json`), mode « à blanc », GAIA et chaîne du code activés seulement par un humain.
+- **Journal public des nuits** : chaque nuit est notée (`etat/sessions.jsonl`) ; le dimanche, un script sans IA (`outils/journal_nuits.py`) publie le résumé sur la page « Journal » du site, échecs compris.
 
 ### Autonomie : planning, nouvelles sections, statut bêta (ajout du 2026-12-12)
 Le conseil est **autonome** : il choisit, planifie, code et publie seul. Aucun humain n'intervient dans son fonctionnement : les limites sont fixées par les règles d'or et par les scripts de contrôle, qui ne peuvent pas être convaincus.
@@ -332,6 +341,9 @@ Second conseil, mensuel (premier mardi du mois, à la place des Idéateurs), qui
 | HADES | Propose d'archiver ce qui est mort ; Protocole HADES en cas de dérive prouvée | Agent propre |
 
 33 rôles, 25 agents à coder. Chaque fonction remet un bilan ; GAIA en tire 3 recommandations (non contraignantes). HADES : archivage seulement avec l'accord unanime de GAIA, du Régulateur, de la fonction du domaine et de l'Avocat du diable ; 5 archivages max par mois ; rien n'est détruit. Le Conseil GAIA suit les règles d'or et ne peut pas les modifier. **[Fusion]** « Archiver » une fiche = la retirer du site et la ranger dans la branche d'archives, contenu conservé.
+
+### Retour autonome d'un agent suspendu (ajout du 2026-12-12, demande du fondateur)
+Une suspension (1 à 31 jours) ne se lève qu'après un **examen de retour** corrigé par script (`outils/retour.py`, cas d'épreuve piégés dans `reference/examens.json`). Pendant la suspension, **HADES cherche la cause** (famille de modèle fautive, consigne floue, données piégées) et propose une correction : famille à éviter et/ou **complément** de consigne (ajout seulement, 800 caractères, refusé s'il desserre un contrôle), adoptée seulement si l'examen est réussi avec elle. Échec : 2e essai sur une autre famille de modèle, puis prolongation de 7 jours, puis l'agent reste suspendu et un humain est prévenu. Pendant la suspension, le travail de l'agent attend (un contrôle absent bloque).
 
 ### Protocole HADES (remise à zéro)
 1. **Preuves mesurées** par les scripts (ex. ≥ 20 % des fiches échouent à une revérification complète, ou règles d'or enfreintes dans le contenu publié).

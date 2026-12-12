@@ -36,6 +36,8 @@ PROTEGES = [
     "outils/validateur.py", "outils/testeur.mjs", "outils/igph.py", "outils/filtre_signalements.py",
     "outils/publieur.py", "outils/garde.py", "outils/retour_arriere.py", "outils/stats.py", "outils/etat_travail.sh", "outils/sources.py", "outils/moteur.py",
     "tests/*", "prompts/*", "outils/web.py", "outils/requirements.txt", "scripts/construire.py", "outils/agent.py", "outils/agents.py", "outils/controleurs.py", "outils/photos.py", "outils/photographe.py", "outils/chaine_fiche.py", "outils/rapport.py", "outils/conseil.py", "outils/seance.py", "outils/planning.py",
+    "outils/decideurs.py", "outils/com.py", "outils/gaia.py", "outils/pheme.py", "outils/session.py", "outils/retour.py",
+    "outils/journal_nuits.py", "outils/chaine_code.py", "config/session.json",
 ]
 # Identités sous lesquelles les agents IA font leurs commits (GitHub Actions, sessions de nuit).
 AGENTS = ("github-actions[bot]", "nacpedia-bot", "41898282+github-actions[bot]@users.noreply.github.com")

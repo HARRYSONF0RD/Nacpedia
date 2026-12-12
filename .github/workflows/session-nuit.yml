@@ -1,0 +1,68 @@
+# Session de nuit du gouvernement d'IA (outils/session.py), vers 3 h 17 heure de Paris (2 h 17 UTC en hiver).
+# Réglages (budget de requêtes, mode à blanc, GAIA, chaîne du code) : config/session.json, fichier du Coffre-fort.
+# L'état (quotas, brouillons, comptes rendus) est rangé sur la branche « travail », jamais sur main.
+# Le dimanche, le journal public des nuits (site/journal-nuits.json) est mis à jour sur main et le site republié.
+name: Session de nuit
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+    inputs:
+      jour:
+        description: "Jour à simuler (lundi … dimanche), vide = aujourd'hui"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: etat-travail
+  cancel-in-progress: false
+
+jobs:
+  nuit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r outils/requirements.txt
+      - name: Coffre-fort (aucune session si un fichier protégé a été modifié sans scellement)
+        run: python outils/igph.py coffre controler
+      - name: Charger l'état
+        run: bash outils/etat_travail.sh charger
+      - name: La nuit du gouvernement
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SPECIESPLUS_TOKEN: ${{ secrets.SPECIESPLUS_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          JOUR: ${{ inputs.jour }}
+        run: |
+          if [ -n "$JOUR" ]; then python outils/session.py nuit --jour "$JOUR"; else python outils/session.py nuit; fi
+      - name: Enregistrer l'état
+        if: always()
+        run: bash outils/etat_travail.sh enregistrer "Session de nuit du $(date -u +%Y-%m-%d)"
+      - name: Journal public des nuits (le dimanche)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%u)" != "7" ] && [ "${{ inputs.jour }}" != "dimanche" ]; then echo "Pas dimanche : journal publié dimanche"; exit 0; fi
+          python outils/journal_nuits.py
+          git add site/journal-nuits.json
+          if git diff --cached --quiet; then echo "Journal inchangé"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Journal public des nuits ($(date -u +%Y-%m-%d))"
+          git push -q origin HEAD:main
+          # Un envoi fait avec le jeton du flux ne relance pas les autres flux : on relance la publication à la main.
+          gh workflow run pages.yml --ref main

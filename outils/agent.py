@@ -118,7 +118,12 @@ class Agent:
         f = PROMPTS / f"{self.fonction}.md"
         if not f.exists():
             raise ErreurAgent(f"consigne absente : prompts/{self.fonction}.md")
-        return f.read_text(encoding="utf-8")
+        texte = f.read_text(encoding="utf-8")
+        # Complément adopté après un examen de retour réussi (outils/retour.py) : il s'ajoute, ne remplace jamais.
+        c = RACINE / "etat" / "consignes-complements" / f"{self.fonction}.md"
+        if c.exists():
+            texte += "\n\n## Complément (HADES, après examen)\n" + c.read_text(encoding="utf-8")[:800]
+        return texte
 
     def messages(self, entree):
         systeme = (f"{COMMUN}\n\nTon rôle : {self.nom} ({self.fonction}).\n\n{self.consigne()}\n\n"
@@ -131,6 +136,20 @@ class Agent:
     def lancer(self, entree, exclure_familles=(), demander=None, racine=RACINE, images=None):
         """Renvoie {"sortie", "moteur", "modele", "famille", "essais", "jetons"} ; ErreurAgent après 3 échecs.
         images = [(identifiant, adresse data:image/… ou https://…)] : envoyées à un moteur qui voit les images."""
+        # Un agent suspendu par GAIA (etat/suspensions.json) ne travaille pas (PLAN.md section 6).
+        try:
+            import gaia
+            if not getattr(self, "examen", False) and (gaia.est_suspendu(self.nom, racine=racine)
+                                                       or gaia.est_suspendu(self.fonction, racine=racine)):
+                raise ErreurAgent(f"{self.nom} : suspendu par GAIA")
+        except ImportError:
+            pass
+        # Familles de modèle interdites à cet agent après un examen de retour (outils/retour.py).
+        try:
+            evitees = json.loads((Path(racine) / "etat" / "familles-evitees.json").read_text(encoding="utf-8"))
+            exclure_familles = tuple(exclure_familles) + tuple(evitees.get(self.fonction, []))
+        except (OSError, ValueError):
+            pass
         demander = demander or moteur.demander
         msgs, impose, jetons, erreurs = self.messages(entree), None, 0, []
         if images:

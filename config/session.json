@@ -1,0 +1,14 @@
+{
+ "_lisez_moi": "Réglages des sessions de nuit (outils/session.py). Fichier du Coffre-fort : modifié seulement par un humain. budget_requetes = nombre maximal de requêtes d'IA par nuit (en plus des marges de l'Aiguilleur). mode reel = publication en bêta (décision du fondateur du 2026-12-12 : pas de semaine à blanc, tout ce que le gouvernement publie porte le badge Bêta) ; a_blanc = rien n'est publié.",
+ "mode": "reel",
+ "budget_requetes": 40,
+ "minutes_max": 90,
+ "fiches_par_semaine": 2,
+ "gaia": true,
+ "chaine_code": true,
+ "fiches_a_ecrire": [
+  {"nom": "Dario dario", "fichier": "poisson"},
+  {"nom": "Badis badis", "fichier": "poisson"},
+  {"nom": "Pseudomugil gertrudae", "fichier": "poisson"}
+ ]
+}

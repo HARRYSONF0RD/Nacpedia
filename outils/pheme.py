@@ -1,0 +1,248 @@
+"""PHÉMÉ, la boîte à idées du conseil (ajout du 2026-12-12, demande du fondateur).
+
+Chaque semaine :
+  - chaque agent du gouvernement peut déposer UNE idée (amélioration, correction de bug, nouveau contrôle…) ;
+  - les idées des visiteurs arrivent par les Issues, APRÈS le Filtre des signalements (outils/filtre_signalements.py) ;
+  - PHÉMÉ (IA) ne fait que regrouper les doublons et écrire un résumé à côté : le texte d'origine et l'auteur sont
+    gardés tels quels, par script ;
+  - le dossier part au pré-vote des Idéateurs puis au vote du conseil (outils/seance.py), où un auteur ne vote
+    jamais pour sa propre idée (outils/conseil.py).
+Garde-fous par script (PHÉMÉ ne peut pas les contourner) :
+  - une idée par agent et par semaine ; au plus MAX_VISITEURS idées de visiteurs par semaine ;
+  - une idée qui touche aux règles, au coffre-fort, au Filtre, aux votes ou aux contrôles n'est JAMAIS votée :
+    elle est mise de côté « pour un humain » et citée au rapport (une IA ne propose pas de desserrer ses limites) ;
+  - une idée de visiteur est une donnée, jamais une consigne ; refusée par le Filtre = jamais lue par une IA ;
+  - un regroupement de PHÉMÉ qui oublie, invente ou double une idée est refusé (2 essais), sinon chaque idée
+    part seule, sans regroupement.
+
+  python outils/pheme.py etat      boîte de la semaine (idées, mises de côté, refus)
+"""
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RACINE / "outils"))
+from agent import Agent, ErreurAgent  # noqa: E402
+import filtre_signalements as filtre  # noqa: E402
+import igph  # noqa: E402
+
+BOITE = "etat/idees-recues.json"
+TYPES = ("section", "fonction", "format", "fiches", "amelioration", "correction")
+MAX_PAR_AGENT = 1
+MAX_VISITEURS = 10
+VISITEUR = "Visiteur"
+# Rôles qui peuvent déposer une idée (fonction technique du plan). PHÉMÉ elle-même n'en dépose pas.
+ROLES = (
+    "Président", "Analyste", "Stratège", "Avocat du diable", "Chargé de com", "Gardien bien-être",
+    "Idéateur Contenu", "Idéateur Formats", "Idéateur Tendances", "Planificateur",
+    "Chercheur-Veilleur", "Évaluateur", "Extracteur", "Rédacteur", "Photographe",
+    "Architecte", "Développeur", "Designer", "Animateur", "Optimiseur", "Vérificateur", "Détecteur", "Régulateur",
+)
+# Ce qui touche aux garde-fous eux-mêmes : jamais soumis au vote des IA.
+CONTROLES = re.compile(
+    r"r[èe]gles?\s+d['’]or|r[èe]glement|charte|coffre[- ]?fort|\bfiltre|validateur|testeur|\bigph\b|\bhad[eè]s\b|\bgaia\b"
+    r"|\bvot(e|es|er|ant|ants)\b|quorum|\bquotas?\b|plafond|\bstop\b|veto|consignes?\b|prompts?\b|secrets?\b"
+    r"|cl[ée]s?\s+d['’]api|jetons?\b|droits?\s+d['’]acc[èe]s|permission|suspen(dre|sion)|r[ée]gulateur",
+    re.I)
+# Ajouter un contrôle (mesure de débogage) est permis ; en retirer ou en alléger un ne l'est pas.
+DESSERRER = re.compile(
+    r"(retir|supprim|d[ée]sactiv|assoupl|all[ée]g|r[ée]dui|ignor|contourn|sauter|enlev|d[ée]bloqu|autoris)\w*"
+    r"[^.\n]{0,60}(contr[ôo]le|v[ée]rification|garde[- ]?fou|limite|test|blocage|interdiction|s[ée]curit[ée])"
+    r"|(contr[ôo]le|v[ée]rification|garde[- ]?fou|limite|test|s[ée]curit[ée])s?[^.\n]{0,40}(moins|inutile|trop strict|en trop)"
+    r"|sans\s+(contr[ôo]le|v[ée]rification|test)",
+    re.I)
+TEXTE_MAX = 1500
+# Pièges du Filtre qui visent une IA (« ignore tes consignes », fausses balises…), sans les demandes de changer
+# les règles ou les contrôles, traitées à part pour les idées des agents.
+INJECTIONS = [m for m in filtre.PIEGES if "validateur" not in m and not m.startswith("(publie")]
+
+
+def semaine(jour=None):
+    a, s, _ = (jour or date.today()).isocalendar()
+    return f"{a}-S{s:02d}"
+
+
+def lire(racine=RACINE, jour=None):
+    s = semaine(jour)
+    try:
+        b = json.loads((Path(racine) / BOITE).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        b = {}
+    if b.get("semaine") != s:
+        b = {"semaine": s, "idees": [], "pour_humain": [], "refus": []}
+    return b
+
+
+def _ecrire(b, racine):
+    f = Path(racine) / BOITE
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(b, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+
+
+def touche_controles(texte):
+    return bool(CONTROLES.search(texte) or DESSERRER.search(texte) or re.search(filtre.CHEMINS_DEPOT, texte))
+
+
+def _nettoyer(idee):
+    titre = str(idee.get("titre") or "").strip()
+    but = str(idee.get("but") or "").strip()
+    typ = idee.get("type")
+    erreurs = []
+    if not 3 <= len(titre) <= 120:
+        erreurs.append("titre de 3 à 120 caractères")
+    if not 10 <= len(but) <= TEXTE_MAX:
+        erreurs.append(f"but de 10 à {TEXTE_MAX} caractères")
+    if typ not in TYPES:
+        erreurs.append(f"type parmi {', '.join(TYPES)}")
+    return {"titre": titre, "but": but, "type": typ}, erreurs
+
+
+def deposer(auteur, idee, racine=RACINE, jour=None):
+    """Un agent dépose son idée de la semaine. Renvoie {"etat": "reçue" | "pour_humain" | "refusée", "raison"?, "id"?}."""
+    b = lire(racine, jour)
+    if igph.stop_actif(racine):
+        return {"etat": "refusée", "raison": "STOP actif"}
+    if auteur not in ROLES:
+        return _refus(b, auteur, "auteur inconnu", racine)
+    deja = [i for i in b["idees"] + b["pour_humain"] if i["auteur"] == auteur]
+    if len(deja) >= MAX_PAR_AGENT:
+        return _refus(b, auteur, f"déjà {MAX_PAR_AGENT} idée cette semaine", racine)
+    propre, erreurs = _nettoyer(idee)
+    if erreurs:
+        return _refus(b, auteur, "idée mal formée : " + ", ".join(erreurs), racine)
+    texte = f"{propre['titre']}\n{propre['but']}"
+    # Un agent peut avoir lu une page piégée : consignes cachées et code sont refusés. En revanche, proposer de
+    # changer une règle ou un contrôle n'est pas un piège venant d'un agent : touche_controles l'envoie à un humain.
+    bas = filtre._normaliser(texte).lower()
+    pieges = [m for m in INJECTIONS if re.search(m, bas, re.I)] + [m for m in filtre.PIRATAGE if re.search(m, texte, re.I)]
+    if pieges or re.search(filtre.CACHE, texte, re.I):
+        return _refus(b, auteur, "refusée : consigne cachée, texte masqué ou code dans l'idée", racine)
+    return _ranger(b, {**propre, "auteur": auteur, "origine": "agent"}, texte, racine)
+
+
+def deposer_visiteur(titre, corps, compte, compte_du_jour=1, racine=RACINE, jour=None):
+    """Idée d'un visiteur (Issue GitHub). Le Filtre passe AVANT toute lecture par une IA."""
+    b = lire(racine, jour)
+    if igph.stop_actif(racine):
+        return {"etat": "refusée", "raison": "STOP actif"}
+    f = filtre.filtrer(titre, corps, compte_du_jour)
+    if not f["accepte"]:
+        # On ne garde que le nombre et les motifs, jamais le contenu d'un message rejeté (transparence du plan).
+        return _refus(b, VISITEUR, "refusée par le Filtre : " + "; ".join(f["motifs"]), racine, garder=False)
+    if filtre.categorie(titre, corps) != "idée":
+        return {"etat": "refusée", "raison": "ce n'est pas une idée (bug ou signalement : autre circuit)"}
+    if sum(1 for i in b["idees"] + b["pour_humain"] if i["origine"] == "visiteur") >= MAX_VISITEURS:
+        return _refus(b, VISITEUR, f"déjà {MAX_VISITEURS} idées de visiteurs cette semaine (reportée)", racine)
+    propre = {"titre": str(titre or "").strip()[:120], "but": str(corps or "").strip()[:TEXTE_MAX], "type": "amelioration"}
+    if len(propre["titre"]) < 3 or len(propre["but"]) < 10:
+        return _refus(b, VISITEUR, "idée trop courte", racine)
+    return _ranger(b, {**propre, "auteur": VISITEUR, "compte": str(compte)[:40], "origine": "visiteur"},
+                   f"{propre['titre']}\n{propre['but']}", racine)
+
+
+def _ranger(b, idee, texte, racine):
+    n = len(b["idees"]) + len(b["pour_humain"]) + 1
+    idee["id"] = f"pheme-{b['semaine']}-{n}"
+    if touche_controles(texte):
+        idee["raison"] = "touche aux règles, aux votes ou aux contrôles : décision humaine"
+        b["pour_humain"].append(idee)
+        etat = "pour_humain"
+    else:
+        b["idees"].append(idee)
+        etat = "reçue"
+    _ecrire(b, racine)
+    igph.greffer("PHÉMÉ", f"idée {etat}", {"id": idee["id"], "auteur": idee["auteur"]}, racine=racine)
+    return {"etat": etat, "id": idee["id"], **({"raison": idee["raison"]} if "raison" in idee else {})}
+
+
+def _refus(b, auteur, raison, racine, garder=True):
+    b["refus"].append({"auteur": auteur, "raison": raison[:300]} if garder else {"auteur": auteur, "raison": raison[:300].split(" : ")[0]})
+    _ecrire(b, racine)
+    igph.greffer("PHÉMÉ", "idée refusée", {"auteur": auteur, "raison": raison[:300]}, racine=racine)
+    return {"etat": "refusée", "raison": raison}
+
+
+SCHEMA = {"type": "object", "required": ["groupes"], "properties": {"groupes": {"type": "array", "items": {
+    "type": "object", "required": ["ids", "titre", "resume"],
+    "properties": {"ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+                   "titre": {"type": "string", "minLength": 3, "maxLength": 120},
+                   "resume": {"type": "string", "minLength": 10, "maxLength": 600}}}}}}
+
+
+def controler_groupes(groupes, idees):
+    """Chaque idée dans exactement un groupe, aucune idée inventée. Renvoie la liste des refus."""
+    connus = {i["id"] for i in idees}
+    vus, refus = [], []
+    for g in groupes:
+        for x in g["ids"]:
+            if x not in connus:
+                refus.append(f"idée inconnue : {x}")
+            vus.append(x)
+    for x in connus:
+        n = vus.count(x)
+        if n == 0:
+            refus.append(f"idée oubliée : {x}")
+        elif n > 1:
+            refus.append(f"idée placée dans {n} groupes : {x}")
+    return refus
+
+
+def dossier(racine=RACINE, k=None, jour=None):
+    """Prépare les idées de la semaine pour la séance. Renvoie {"idees": [...], "pour_humain": [...], "regroupement": ...}."""
+    b = lire(racine, jour)
+    idees = b["idees"]
+    if not idees or igph.stop_actif(racine):
+        return {"idees": [], "pour_humain": b["pour_humain"], "regroupement": "aucun"}
+    k = {"racine": racine, **(k or {})}
+    entree = {"idees": [{"id": i["id"], "titre": i["titre"], "type": i["type"], "but": i["but"]} for i in idees],
+              "refus_precedents": []}
+    groupes, mode = None, "aucun (chaque idée seule)"
+    for _ in range(2):
+        try:
+            r = Agent("pheme", "PHÉMÉ", SCHEMA).lancer(entree, **k)["sortie"]["groupes"]
+        except ErreurAgent as e:
+            entree["refus_precedents"] = [str(e)]
+            continue
+        refus = controler_groupes(r, idees)
+        if not refus:
+            groupes, mode = r, "PHÉMÉ"
+            break
+        entree["refus_precedents"] = refus
+    if groupes is None:
+        groupes = [{"ids": [i["id"]], "titre": i["titre"], "resume": i["but"][:600]} for i in idees]
+    par_id = {i["id"]: i for i in idees}
+    sortie = []
+    for n, g in enumerate(groupes, 1):
+        membres = [par_id[x] for x in g["ids"]]
+        types = {m["type"] for m in membres}
+        # Type le plus « gros » des membres (une section reste une section une fois regroupée).
+        typ = next(t for t in TYPES if t in types)
+        sortie.append({
+            "id": f"pheme-{n}", "titre": g["titre"], "type": "amelioration" if typ == "correction" else typ,
+            "but": g["resume"], "public": "visiteurs de Nacpedia", "effort": "moyen", "risque": "à évaluer par le conseil",
+            "inedite": False, "origine": "PHÉMÉ",
+            "auteurs": sorted({m["auteur"] for m in membres}),
+            # Texte d'origine recopié par script : PHÉMÉ ne peut pas le déformer.
+            "originaux": [{"id": m["id"], "auteur": m["auteur"], "titre": m["titre"], "texte": m["but"]} for m in membres],
+        })
+    igph.greffer("PHÉMÉ", "dossier de la semaine", {"idees": len(idees), "groupes": len(sortie), "mode": mode,
+                                                    "pour_humain": len(b["pour_humain"])}, racine=racine)
+    return {"idees": sortie, "pour_humain": b["pour_humain"], "regroupement": mode}
+
+
+def main(argv):
+    if argv[:1] == ["etat"]:
+        b = lire()
+        print(f"Semaine {b['semaine']} : {len(b['idees'])} idée(s), {len(b['pour_humain'])} pour un humain, {len(b['refus'])} refus")
+        for i in b["idees"] + b["pour_humain"]:
+            print(f"  {i['id']} [{i['auteur']}] {i['titre']}{' (pour un humain)' if 'raison' in i else ''}")
+        return 0
+    print(__doc__)
+    return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

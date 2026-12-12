@@ -19,6 +19,7 @@ VOTANTS = ("Analyste", "Stratège", "Avocat du diable", "Gardien bien-être", "C
 IDEATEURS = ("Idéateur Contenu", "Idéateur Formats", "Idéateur Tendances")
 POIDS = {"audience": 3, "originalite": 2, "faisabilite": 2, "legerete": 1}
 SCORE_MIN = 25
+QUORUM = 3  # votants valides minimum, auteurs exclus ; sinon l'idée est reportée (ni retenue ni rejetée)
 PRECONSEIL_MIN, PRECONSEIL_MAX, SECTIONS_MIN = 8, 10, 2
 REJETS_ARCHIVE = 3
 SEMAINES_PUBLIC, SEMAINES_PUBLIC_SENSIBLE = 4, 8
@@ -47,8 +48,18 @@ def score(vote):
     return sum(vote["notes"][c]["note"] * p for c, p in POIDS.items())
 
 
-def resultat(votes, votants=VOTANTS):
-    """Résultat d'UNE idée. Renvoie {"retenue", "score", "elimine_par", "manquants"}. Seuls les votants prévus comptent."""
+def auteurs_de(idee):
+    """Auteurs d'une idée (une idée regroupée par PHÉMÉ peut en avoir plusieurs)."""
+    a = idee.get("auteurs") or [idee.get("auteur")]
+    return {x for x in a if x}
+
+
+def resultat(votes, votants=VOTANTS, auteurs=()):
+    """Résultat d'UNE idée. Renvoie {"retenue", "score", "elimine_par", "manquants", "exclus", "reportee"}.
+    Seuls les votants prévus comptent ; un auteur ne vote jamais pour sa propre idée (son vote est ignoré) ;
+    la moyenne porte sur les votants réels, et moins de QUORUM votants = idée reportée."""
+    exclus = [x for x in votants if x in set(auteurs)]
+    votants = [x for x in votants if x not in set(auteurs)]
     valides = {}
     for v in votes:
         if v.get("votant") in votants and v["votant"] not in valides:
@@ -57,14 +68,17 @@ def resultat(votes, votants=VOTANTS):
     manquants = [x for x in votants if x not in valides]
     non = [x for x, v in valides.items() if v["regles_or"] is False]
     moyenne = round(sum(score(v) for v in valides.values()) / len(valides), 2) if valides else 0
-    retenue = bool(valides) and not non and moyenne >= SCORE_MIN
-    return {"retenue": retenue, "score": moyenne, "elimine_par": non, "manquants": manquants}
+    reportee = len(valides) < QUORUM and not non
+    retenue = not reportee and bool(valides) and not non and moyenne >= SCORE_MIN
+    return {"retenue": retenue, "score": moyenne, "elimine_par": non, "manquants": manquants, "exclus": exclus,
+            "reportee": reportee}
 
 
 def classement(idees, votes_par_idee, departage=None, places=None):
     """idees = [{"id", "titre", "type": "section" | "fonction" | "fiches" | …}]. departage(ids_ex_aequo) -> ordre choisi
     par le Président. Renvoie la liste triée des résultats (retenues d'abord, par score)."""
-    res = [{"id": i["id"], "titre": i.get("titre"), **resultat(votes_par_idee.get(i["id"], []))} for i in idees]
+    res = [{"id": i["id"], "titre": i.get("titre"), **resultat(votes_par_idee.get(i["id"], []), auteurs=auteurs_de(i))}
+           for i in idees]
     res.sort(key=lambda r: (not r["retenue"], -r["score"]))
     if departage:
         # Ex aequo parmi les retenues : l'ordre du Président fait foi (il ne peut que réordonner, pas repêcher).
@@ -89,10 +103,10 @@ def classement(idees, votes_par_idee, departage=None, places=None):
 def preconseil(idees, prevotes):
     """prevotes = [{"votant": Idéateur, "idee": id, "note": 1-10}] ; un Idéateur ne note jamais ses idées.
     Renvoie les ids qui passent au conseil (8 à 10, dont au moins 2 sections ou fonctions si elles existent)."""
-    auteur = {i["id"]: i.get("auteur") for i in idees}
+    auteur = {i["id"]: auteurs_de(i) for i in idees}
     total = {i["id"]: [] for i in idees}
     for p in prevotes:
-        if p["idee"] in total and p["votant"] in IDEATEURS and p["votant"] != auteur.get(p["idee"]) and 1 <= p["note"] <= 10:
+        if p["idee"] in total and p["votant"] in IDEATEURS and p["votant"] not in auteur.get(p["idee"], set()) and 1 <= p["note"] <= 10:
             total[p["idee"]].append(p["note"])
     moy = {k: (sum(v) / len(v) if v else 0) for k, v in total.items()}
     ordre = sorted(moy, key=lambda k: -moy[k])
@@ -121,7 +135,9 @@ def mettre_a_jour_idees(resultats, racine=RACINE):
             donnees["idees"].append(par_id[r["id"]])
         i = par_id[r["id"]]
         i["dernier_score"] = r["score"]
-        if r["retenue"]:
+        if r.get("reportee"):
+            i["statut"] = "reportée"  # pas assez de votants : ni retenue ni rejet compté
+        elif r["retenue"]:
             i["statut"] = "retenue"
         else:
             i["rejets"] = i.get("rejets", 0) + 1

@@ -7,9 +7,10 @@
 <meta name="theme-color" content="#3f5f4a">
 <script src="transition.js"></script>
 <title>Comment fonctionne Nacpedia</title>
-<meta name="description" content="Nacpedia est rédigé et vérifié par 25 agents IA et des scripts sans IA, encadrés par 12 règles d'or : sources, contrôles, erreurs mesurées et publiées, signalements.">
+<meta name="description" content="Nacpedia est rédigé et vérifié par 26 agents IA et des scripts sans IA, encadrés par 12 règles d'or : sources, contrôles, erreurs mesurées et publiées, signalements.">
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="diaporama.css">
 <style>
 @font-face{font-family:Newsreader;src:url(polices/newsreader-latin.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:Inter;src:url(polices/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
@@ -214,7 +215,9 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
 <header>
   <p class="sur">Nacpedia · comment fonctionne ce site</p>
   <h1>Comment fonctionne Nacpedia</h1>
-  <p class="intro">Des informations écrites par des humains, recoupées et mises en forme par 25 agents IA, contrôlées par des programmes sans IA. Aucune IA ne détient les trois pouvoirs. Cliquez sur un siège de l'organigramme pour voir son rôle, qui peut l'interrompre et qui il contrôle, ou sur le centre d'une table pour voir le rôle de sa chambre.</p>
+  <p class="intro">Des informations écrites par des humains, recoupées et mises en forme par 26 agents IA, contrôlées par des programmes sans IA. Aucune IA ne détient les trois pouvoirs. Cliquez sur un siège de l'organigramme pour voir son rôle, qui peut l'interrompre et qui il contrôle, ou sur le centre d'une table pour voir le rôle de sa chambre.</p>
+  <p class="lancer-diapo"><button class="btn-diapo" id="btn-diaporama" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10.2-6.5a1 1 0 0 0 0-1.7L9.5 4.6A1 1 0 0 0 8 5.5z"/></svg>Lancer l'animation</button>
+  <small>12 petites diapos pour tout comprendre, pour petits et grands</small></p>
 </header>
 
 <main>
@@ -439,11 +442,12 @@ const SALLES = [
    {id:'regulateur', nom:'NÉMÉSIS', fn:'Régulateur', mythe:'Némésis punit la démesure : « stop, tu vas trop loin ».', ic:'jauge', p:'J', role:'« Stop, tu vas trop loin » : refuse tout nettoyage ou code qui casse, retire une fonction ou rapporte trop peu.', ctrl:['optimiseur','developpeur']},
   ]},
  {id:'idees', nom:'L\'Assemblée des idées', sous:'Législatif · originalité · une semaine sur deux', c:'var(--idees)', plateau:'Assemblée des idées', puissance:'Législatif',
-  role:'Chacun apporte au moins une idée inédite, prouvée absente des 10 grands sites NAC ; pré-vote croisé, 8 à 10 idées au Sénat dont au moins 2 nouvelles sections ou fonctions.',
+  role:'Chacun apporte au moins une idée inédite, prouvée absente des 10 grands sites NAC ; PHÉMÉ y ajoute les idées des autres agents et des visiteurs ; pré-vote croisé (personne ne note sa propre idée), 8 à 10 idées au Sénat dont au moins 2 nouvelles sections ou fonctions.',
   sieges:[
    {id:'ideateur-contenu', nom:'CALLIOPE', fn:'Idéateur Contenu', mythe:'Calliope, première des Muses, inspire les grandes œuvres : ici, les nouvelles sections.', ic:'ampoule', p:'L', role:'Repère ce qui manque à Nacpedia : sections, articles, groupes d\'animaux.'},
    {id:'ideateur-formats', nom:'THALIE', fn:'Idéateur Formats', mythe:'Thalie, muse de la fantaisie : elle invente des façons nouvelles et vivantes de présenter.', ic:'formes', p:'L', role:'Invente de nouvelles façons de présenter : quiz, comparateurs, calculateurs, guides débutants.'},
    {id:'ideateur-tendances', nom:'URANIE', fn:'Idéateur Tendances', mythe:'Uranie, muse qui observe le ciel : elle regarde loin pour voir ce qui monte.', ic:'tendance', p:'L', role:'Suit ce qui intéresse les gens maintenant : espèces à la mode, saisons, questions fréquentes.'},
+   {id:'pheme', nom:'PHÉMÉ', fn:'Boîte à idées', mythe:'Phémé, la Renommée, recueille ce qui se dit et le fait entendre.', ic:'ampoule', p:'L', role:'Recueille chaque semaine une idée par agent (mesures de débogage, améliorations) et les idées des visiteurs passées par le Filtre ; regroupe les doublons sans toucher au texte d\'origine. Une idée qui desserre un contrôle va à un humain. Un auteur ne vote jamais pour sa propre idée.'},
   ]},
 ];
 const MACHINES = [
@@ -722,5 +726,6 @@ const OR = '#e2b64a', ROUGE = '#e04848';
   const corps = `Page : ${location.href}\n\nDécrivez le problème :\n`;
   a.href += '?title=' + encodeURIComponent('Bug : ' + document.title) + '&body=' + encodeURIComponent(corps); }
 </script>
+<script src="diaporama.js"></script>
 </body>
 </html>
