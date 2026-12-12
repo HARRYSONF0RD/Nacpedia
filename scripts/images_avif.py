@@ -4,6 +4,7 @@ AVIF : environ 33 % plus léger que le JPEG pour une fidélité équivalente (SS
 navigateurs qui ne décodent pas l'AVIF (le site choisit côté navigateur). Un cache (.cache-images/) évite de tout réencoder :
 seules les photos nouvelles ou modifiées sont retraitées.
 """
+import hashlib
 import os
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageOps
@@ -14,14 +15,36 @@ MAX_PHOTO = 1600            # côté long maximal d'une photo AVIF (affichée �
 VIGNETTE = (600, 900)       # cadre des vignettes des cartes (largeur, hauteur maximales)
 
 
-def _a_jour(cible, source):
-    return os.path.exists(cible) and os.path.getmtime(cible) >= os.path.getmtime(source)
+def _empreinte(source, reglages):
+    """Empreinte du contenu de la photo + réglages : ne dépend pas des dates de fichier
+    (sur GitHub Actions, le checkout rend toutes les sources « plus récentes » que le cache)."""
+    h = hashlib.sha1(repr(reglages).encode())
+    with open(source, 'rb') as f:
+        h.update(f.read())
+    return h.hexdigest()
+
+
+def _a_jour(cible, source, empreinte):
+    if not os.path.exists(cible):
+        return False
+    fichier = cible + '.empreinte'
+    try:
+        with open(fichier, encoding='ascii') as f:
+            return f.read().strip() == empreinte
+    except OSError:
+        # Ancien cache sans empreinte : on se fie à la date une dernière fois, puis on note l'empreinte.
+        if os.path.getmtime(cible) >= os.path.getmtime(source):
+            with open(fichier, 'w', encoding='ascii') as f:
+                f.write(empreinte)
+            return True
+        return False
 
 
 def _encoder(tache):
     """(source, cible, boite, format, qualité) : réduit sans jamais agrandir et enregistre dans le cache."""
     source, cible, boite, fmt, qualite = tache
-    if _a_jour(cible, source):
+    empreinte = _empreinte(source, (boite, fmt, qualite))
+    if _a_jour(cible, source, empreinte):
         return cible
     with Image.open(source) as im:
         im = ImageOps.exif_transpose(im).convert('RGB')
@@ -32,6 +55,8 @@ def _encoder(tache):
         else:
             im.save(temp, 'JPEG', quality=qualite, optimize=True)
         os.replace(temp, cible)
+    with open(cible + '.empreinte', 'w', encoding='ascii') as f:
+        f.write(empreinte)
     return cible
 
 
