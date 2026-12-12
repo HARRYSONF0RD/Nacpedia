@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.10.1",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Dans « Vous avez des doutes ? », la flèche pivote et la réponse glisse sous la question, avec une lueur sur la carte ouverte." }
+    ]
+  },
+  {
     "version": "1.10.0",
     "date": "2026-12-12",
     "items": [

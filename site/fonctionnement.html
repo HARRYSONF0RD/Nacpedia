@@ -44,7 +44,13 @@ a{color:var(--vert)}
 .doutes{margin:18px auto 0}
 .doutes h2{font:600 1.2rem Newsreader,Georgia,serif;margin:0 0 8px;text-align:center}
 .doutes details{background:var(--carte);border:1px solid var(--filet);border-radius:12px;margin:8px 0;padding:0 16px}
-.doutes summary{cursor:pointer;padding:12px 0;font-weight:600;list-style-position:inside}
+.doutes summary{cursor:pointer;padding:12px 0 12px 22px;font-weight:600;list-style:none;position:relative}
+.doutes summary::-webkit-details-marker{display:none}
+.doutes summary::before{content:"";position:absolute;left:2px;top:50%;width:7px;height:7px;margin-top:-5px;border:solid var(--vert);border-width:0 2px 2px 0;
+  transform:rotate(-45deg);transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.doutes details[open]:not(.fermeture) summary::before{transform:rotate(45deg)}
+.doutes details{overflow:hidden;transition:border-color .4s ease,box-shadow .4s ease}
+.doutes details.lueur{border-color:var(--vert);box-shadow:0 0 0 3px color-mix(in srgb,var(--vert) 22%,transparent)}
 .doutes summary:focus-visible{outline:2px solid var(--vert);outline-offset:2px;border-radius:6px}
 .doutes details p{margin:0 0 12px;color:var(--doux);font-size:.92rem}
 @media (min-width:1000px){.doutes .grille-doutes{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:start}}
@@ -591,6 +597,24 @@ accueil.role = document.getElementById('f-role').textContent;
 // pendant qu'il se dévoile, avec des éclats (étoiles dorées ou braises rouges). Rien si « réduire les animations ».
 const animationsReduites = () => matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body.animate;
 let revealEnCours = false;
+// « Vous avez des doutes ? » : flèche qui pivote, réponse qui glisse sous la question, lueur verte sur la carte
+document.querySelectorAll('.doutes details').forEach(d => {
+  const sm = d.querySelector('summary'), p = d.querySelector('p');
+  let occupe = false;
+  sm.addEventListener('click', e => {
+    e.preventDefault();
+    if (occupe) return;
+    const ouvrir = !d.open;
+    if (ouvrir) d.open = true;
+    if (animationsReduites()) { d.open = ouvrir; return; }
+    occupe = true;
+    d.classList.toggle('fermeture', !ouvrir);
+    d.classList.add('lueur'); setTimeout(() => d.classList.remove('lueur'), 700);
+    const k = glissement(p, getComputedStyle(p), p.getBoundingClientRect().height);
+    p.animate(ouvrir ? k : k.reverse(), { duration: ouvrir ? 420 : 300, easing: ouvrir ? 'cubic-bezier(.2,.8,.2,1)' : 'cubic-bezier(.5,0,.75,0)', fill: 'forwards' })
+      .finished.then(() => { if (!ouvrir) d.open = false; d.classList.remove('fermeture'); p.getAnimations().forEach(a => a.cancel()); }).finally(() => { occupe = false; });
+  });
+});
 function reveler(el, style, teinte) {
   if (animationsReduites()) return;
   const r = el.getBoundingClientRect();
