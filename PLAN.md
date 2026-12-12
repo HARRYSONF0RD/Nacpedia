@@ -104,6 +104,7 @@ Règles de l'Aiguilleur :
 |---|---|---|
 | Requêtes **par minute** | **50 %** de la limite officielle (ex. 30/min → 15/min), avec un délai minimum entre deux requêtes | Les pics déclenchent les blocages plus vite que les totaux |
 | Requêtes ou jetons **par jour** | **70 %** du quota officiel ; à 70 %, on passe au service suivant | Marge pour les réessais et pour les jours où le service réduit son quota |
+| Requêtes **sur 7 jours** (ajout du 2026-12-12) | **50 %** du quota cumulé de la semaine (7 × quota du jour) ; au-delà, on passe au service suivant | Ne jamais « tout cramer » : le gouvernement reste dans le gratuit avec de la réserve |
 | Service au **quota inconnu** (ou non vérifié) | **1 requête toutes les 5 s, 300 requêtes par jour maximum**, jusqu'à ce que la limite réelle soit connue | Prudence par défaut |
 | **Après une erreur « trop de requêtes » (429)** | Attente de 30 s, puis 2 min, puis 10 min ; au 3e échec, service en pause **24 h** ; le plafond du service est abaissé à **70 % de la limite constatée** | Le système apprend les vraies limites au lieu de les deviner |
 | **Total de la session** | Avant de démarrer, l'Aiguilleur estime la consommation du plan de la session ; s'il manque de la marge, le plan est réduit (moins de fiches) plutôt que de risquer un arrêt au milieu | Ne jamais laisser une fiche à moitié faite |

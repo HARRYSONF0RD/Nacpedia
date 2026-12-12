@@ -3,6 +3,7 @@
   "marges": {
     "par_minute": 0.5,
     "par_jour": 0.7,
+    "par_semaine": 0.5,
     "inconnu_delai_s": 5,
     "inconnu_max_jour": 300,
     "attentes_429_s": [30, 120, 600],

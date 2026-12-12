@@ -5,7 +5,8 @@ L'Aiguilleur essaie les moteurs dans l'ordre de config/moteurs.json et passe au
 suivant si l'un est en panne, saturé, en pause ou interdit pour le sujet.
 
 Règles appliquées :
-- marges : 50 % du quota par minute, 70 % du quota par jour ;
+- marges : 50 % du quota par minute, 70 % du quota par jour,
+  50 % du quota cumulé sur 7 jours (pour ne jamais tout consommer) ;
 - quota inconnu : 1 requête toutes les 5 s, 300 par jour au plus ;
 - erreur 429 : attentes 30 s / 2 min / 10 min, puis pause 24 h et plafond
   abaissé à 70 % de la limite constatée ;
@@ -58,10 +59,16 @@ def charger_quotas():
         q = json.loads(QUOTAS.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         q = {}
-    if q.get("jour") != aujourd_hui():  # nouveau jour : compteurs remis à zéro, pauses gardées
-        q = {"jour": aujourd_hui(), "services": {n: {"pause_jusqu_a": s.get("pause_jusqu_a", 0),
-                                                       "plafond_appris": s.get("plafond_appris")}
-                                                   for n, s in q.get("services", {}).items()}}
+    if q.get("jour") != aujourd_hui():  # nouveau jour : compteurs du jour à zéro ; pauses et semaine gardées
+        services = {}
+        for n, s in q.get("services", {}).items():
+            semaine = dict(s.get("semaine", {}))
+            if q.get("jour"):
+                semaine[q["jour"]] = s.get("requetes", 0)
+            semaine = {j: v for j, v in sorted(semaine.items())[-6:]}  # 6 jours passés + aujourd'hui = 7
+            services[n] = {"pause_jusqu_a": s.get("pause_jusqu_a", 0),
+                           "plafond_appris": s.get("plafond_appris"), "semaine": semaine}
+        q = {"jour": aujourd_hui(), "services": services}
     q.setdefault("services", {})
     return q
 
@@ -74,7 +81,7 @@ def sauver_quotas(q):
 def etat(q, nom):
     s = q["services"].setdefault(nom, {})
     for k, v in (("requetes", 0), ("jetons", 0), ("minute", []), ("pause_jusqu_a", 0),
-                 ("plafond_appris", None), ("echecs_429", 0)):
+                 ("plafond_appris", None), ("echecs_429", 0), ("semaine", {})):
         s.setdefault(k, v)
     return s
 
@@ -111,6 +118,11 @@ def disponible(moteur, marges, s, sujet, critique):
     _, pj, _ = plafonds(moteur, marges, s)
     if pj is not None and s["requetes"] >= pj:
         return "quota du jour atteint (marge)"
+    pj_officiel = moteur.get("quota", {}).get("par_jour") or (None if moteur.get("dernier_recours") else marges["inconnu_max_jour"])
+    if pj_officiel and "par_semaine" in marges:
+        sur_7_jours = sum(s["semaine"].values()) + s["requetes"]
+        if sur_7_jours >= int(pj_officiel * 7 * marges["par_semaine"]):
+            return "plafond de la semaine atteint (50 % du quota sur 7 jours)"
     return None
 
 
