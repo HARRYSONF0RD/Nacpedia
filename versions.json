@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.11.1",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Nouveau bouton rond en bas à gauche de chaque page : thème comme l'appareil, clair ou sombre (choix mémorisé)." }
+    ]
+  },
+  {
     "version": "1.11.0",
     "date": "2026-12-12",
     "items": [

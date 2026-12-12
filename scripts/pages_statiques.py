@@ -205,6 +205,7 @@ def tete(titre_page, desc, adresse, image_abs=None, type_og="website", profondeu
 <link rel="preload" href="{profondeur}polices/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{profondeur}polices/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="{profondeur}transition.js"></script>
+<script src="{profondeur}theme.js"></script>
 <link rel="stylesheet" href="{profondeur}style.css?v=verif4">
 <link rel="stylesheet" href="{profondeur}habillage-wiki.css">
 <link rel="icon" type="image/png" sizes="32x32" href="{profondeur}pwa/favicon-32.png">
