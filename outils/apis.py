@@ -9,7 +9,7 @@ Plus fiables qu'une recherche web : on les interroge d'abord. Chaque réponse po
 - `wikipedia(titre)` : résumé d'un article (Wikipédia, rang B, à recouper) ;
 - `wikidata(nom)`    : identifiants (GBIF, iNaturalist, NCBI…) et statut UICN (Wikidata, rang B) ;
 - `speciesplus(nom)` : annexes CITES et UE (Species+, rang A) — jeton SPECIESPLUS_TOKEN ;
-- `uicn(nom)`        : catégorie de la Liste rouge (UICN, rang A) — jeton IUCN_TOKEN.
+- `uicn(nom)`        : catégorie de la Liste rouge UICN, lue dans Wikidata (pas de clé UICN).
 
 Réponses gardées 7 jours dans cache/pages/ ; 1 requête par seconde au plus par site.
 
@@ -164,6 +164,21 @@ def _valeurs(entite, propriete):
     return [v for v in out if v]
 
 
+_LIBELLES_UICN = (("extinct in the wild", "EW"), ("critically endangered", "CR"), ("least concern", "LC"),
+                  ("near threatened", "NT"), ("data deficient", "DD"), ("not evaluated", "NE"),
+                  ("vulnerable", "VU"), ("endangered", "EN"), ("extinct", "EX"))
+
+
+def _categorie_uicn(qid):
+    """Code UICN (LC, NT, VU, EN, CR, EW, EX, DD, NE) d'un élément Wikidata ; plusieurs éléments
+    existent pour une même catégorie, on lit donc son nom anglais si l'élément n'est pas connu."""
+    if qid in UICN_CATEGORIES:
+        return UICN_CATEGORIES[qid]
+    e = _json("https://www.wikidata.org/w/api.php", {
+        "action": "wbgetentities", "ids": qid, "props": "labels", "languages": "en", "format": "json"})
+    libelle = e["entities"][qid].get("labels", {}).get("en", {}).get("value", "").lower()
+    return next((code for mot, code in _LIBELLES_UICN if mot in libelle), None)
+
 def wikidata(nom):
     r = _json("https://www.wikidata.org/w/api.php", {
         "action": "query", "list": "search", "srsearch": f'haswbstatement:"P225={nom}"', "srlimit": 1, "format": "json"})
@@ -174,7 +189,7 @@ def wikidata(nom):
     e = _json("https://www.wikidata.org/w/api.php", {
         "action": "wbgetentities", "ids": qid, "props": "claims|labels", "languages": "fr|en", "format": "json"}
     )["entities"][qid]
-    statut = [UICN_CATEGORIES.get(q, q) for q in _valeurs(e, "P141")]
+    statut = [_categorie_uicn(q) for q in _valeurs(e, "P141")]
     return {
         "id_wikidata": qid,
         "nom_fr": e.get("labels", {}).get("fr", {}).get("value"),
@@ -206,20 +221,20 @@ def speciesplus(nom):
     }
 
 
-# --- UICN (Liste rouge) ---------------------------------------------------------------------------
+# --- UICN (Liste rouge), via Wikidata -------------------------------------------------------------
+# Décision du 2026-12-12 : pas de clé de l'API UICN (conditions : mission conservation, cache à faire
+# autoriser). Le statut vient de Wikidata (CC0) ; la fiche cite la Liste rouge et renvoie vers son site.
 
 def uicn(nom):
-    jeton = _cle("IUCN_TOKEN")
-    genre, _, espece = nom.partition(" ")
-    r = _json("https://api.iucnredlist.org/api/v4/taxa/scientific_name",
-              {"genus_name": genre, "species_name": espece}, {"Authorization": f"Bearer {jeton}"})
-    evals = [a for a in r.get("assessments", []) if a.get("latest")]
-    if not evals:
-        raise Introuvable(f"UICN : pas d'évaluation pour « {nom} »")
-    a = evals[0]
-    return {"categorie": a.get("red_list_category_code"), "annee": a.get("year_published"),
-            "source": {"nom": "Liste rouge UICN", "lien": a.get("url") or "https://www.iucnredlist.org"}}
-
+    w = wikidata(nom)
+    if not w["statut_uicn"]:
+        raise Introuvable(f"pas de statut UICN dans Wikidata pour « {nom} »")
+    return {
+        "categorie": w["statut_uicn"],
+        "via": w["source"],
+        "source": {"nom": "UICN. Liste rouge UICN des espèces menacées",
+                   "lien": "https://www.iucnredlist.org/search?query=" + urllib.parse.quote(nom)},
+    }
 
 # --- Ligne de commande ----------------------------------------------------------------------------
 

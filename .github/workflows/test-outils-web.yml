@@ -23,4 +23,3 @@ jobs:
         continue-on-error: true
         env:
           SPECIESPLUS_TOKEN: ${{ secrets.SPECIESPLUS_TOKEN }}
-          IUCN_TOKEN: ${{ secrets.IUCN_TOKEN }}

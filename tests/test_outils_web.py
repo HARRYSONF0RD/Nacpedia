@@ -176,6 +176,11 @@ class SurInternet(unittest.TestCase):
         self.assertIn(str(apis.gbif("Eublepharis macularius")["cle_gbif"]),
                       apis.wikidata("Eublepharis macularius")["ids"]["gbif"])
 
+    def test_uicn_via_wikidata(self):
+        self.assertEqual(apis.uicn("Eublepharis macularius")["categorie"], "LC")
+        self.assertEqual(apis.uicn("Psittacus erithacus")["categorie"], "EN")
+        self.assertIn("iucnredlist.org", apis.uicn("Ambystoma mexicanum")["source"]["lien"])
+
     def test_inaturalist(self):
         self.assertEqual(apis.inaturalist("Eublepharis macularius")["id_inaturalist"], 34675)
 
