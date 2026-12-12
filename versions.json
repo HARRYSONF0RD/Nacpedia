@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.9.2",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : nouvel encadré « Ni infaillible, ni moins fiable qu'un humain » : des erreurs restent possibles, comme dans toute équipe de rédaction ; elles sont mesurées, publiées et corrigées. Rappel : recouper les informations importantes (vétérinaire, textes officiels)." },
+      { "pour": "public", "texte": "Organigramme : un siège s'ouvre au clic (le simple survol ne change plus rien) ; la légende des trois pouvoirs est placée juste au-dessus ; le bouton « Voir les 12 règles » affiche la Constitution." }
+    ]
+  },
+  {
     "version": "1.9.1",
     "date": "2026-12-12",
     "items": [
