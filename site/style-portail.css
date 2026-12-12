@@ -386,6 +386,8 @@ h1 {
 @media (max-width: 640px) {
   #beta-barre { top: 8px; right: 8px; flex-wrap: wrap; justify-content: flex-end; max-width: calc(100vw - 16px); }
   #beta-barre .libelle, #beta-barre .pseudo { display: none; }
+  #beta-barre #beta-app .libelle { display: inline; } /* « Installer » reste écrit sur mobile */
+  #beta-barre #beta-app { background: var(--color-text); border-color: var(--color-text); color: var(--color-bg); }
   #beta-barre button, #beta-barre a { min-width: 40px; padding: 0 10px; }
   #beta-barre #beta-signaler, #beta-barre a.principal { font-size: 0; gap: 0; }
 }
