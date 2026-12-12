@@ -1,0 +1,142 @@
+"""Étape 8 : une séance du conseil (le samedi), avec les agents IA et le calcul des votes par script (outils/conseil.py).
+
+  1. CALLIOPE, THALIE, URANIE (Idéateurs) proposent chacun 3 à 4 idées, dont au moins une inédite (sites visités en preuve)
+  2. Pré-vote croisé des Idéateurs (jamais leurs propres idées) → 8 à 10 idées
+  3. MOMOS (Avocat du diable) écrit une objection par idée
+  4. CLIO, MÉTIS, MOMOS, ASCLÉPIOS, HERMÈS votent (barème du plan), objections sous les yeux
+  5. Calcul par script ; ZEUS (Président) ne fait que départager les ex aequo et écrire le compte rendu
+Le planning (CHRONOS) et le plan technique (DÉDALE) viennent après, sur les seules idées retenues.
+"""
+import sys
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RACINE / "outils"))
+from agent import Agent, ErreurAgent  # noqa: E402
+import conseil  # noqa: E402
+import igph  # noqa: E402
+
+TEXTE = {"type": "string", "minLength": 10}
+NOTE = {"type": "object", "required": ["note", "raison"], "properties": {"note": {"type": "integer", "minimum": 1, "maximum": 5},
+                                                                      "raison": TEXTE}}
+TYPES_IDEE = ["section", "fonction", "format", "fiches", "amelioration"]
+
+IDEATEURS = {
+    "Idéateur Contenu": ("ideateur-contenu", "CALLIOPE"),
+    "Idéateur Formats": ("ideateur-formats", "THALIE"),
+    "Idéateur Tendances": ("ideateur-tendances", "URANIE"),
+}
+VOTANTS = {
+    "Analyste": ("analyste", "CLIO"),
+    "Stratège": ("stratege", "MÉTIS"),
+    "Avocat du diable": ("avocat", "MOMOS"),
+    "Gardien bien-être": ("gardien", "ASCLÉPIOS"),
+    "Chargé de com": ("com", "HERMÈS"),
+}
+SCHEMA_IDEES = {"type": "object", "required": ["idees"], "properties": {"idees": {"type": "array", "minItems": 1, "maxItems": 4, "items": {
+    "type": "object", "required": ["titre", "type", "but", "public", "effort", "risque", "inedite"],
+    "properties": {"titre": {"type": "string", "minLength": 3, "maxLength": 120}, "type": {"enum": TYPES_IDEE}, "but": TEXTE, "public": TEXTE, "effort": {"enum": ["petit", "moyen", "gros"]},
+                   "risque": TEXTE, "inedite": {"type": "boolean"}, "sites_visites": {"type": "array", "items": {"type": "string"}},
+                   "inspiration": {"type": "string"}}}}}}
+SCHEMA_PREVOTE = {"type": "object", "required": ["notes"], "properties": {"notes": {"type": "array", "items": {
+    "type": "object", "required": ["idee", "note"], "properties": {"idee": {"type": "string"}, "note": {"type": "integer", "minimum": 1, "maximum": 10}}}}}}
+SCHEMA_OBJECTIONS = {"type": "object", "required": ["objections"], "properties": {"objections": {"type": "array", "items": {
+    "type": "object", "required": ["idee", "objection"], "properties": {"idee": {"type": "string"}, "objection": TEXTE}}}}}
+SCHEMA_VOTES = {"type": "object", "required": ["votes"], "properties": {"votes": {"type": "array", "items": {
+    "type": "object", "required": ["idee", "regles_or", "notes"],
+    "properties": {"idee": {"type": "string"}, "regles_or": {"type": "boolean"}, "regles_or_raison": {"type": "string"},
+                   "notes": {"type": "object", "required": list(conseil.POIDS), "properties": {c: NOTE for c in conseil.POIDS}}}}}}}
+SCHEMA_PRESIDENT = {"type": "object", "required": ["compte_rendu"], "properties": {
+    "ordre_ex_aequo": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}},
+    "compte_rendu": {"type": "string", "minLength": 50, "maxLength": 4000}}}
+
+
+def _agent(fonction, nom, schema, **k):
+    return Agent(fonction, nom, schema, **k)
+
+
+def seance(contexte, k=None, racine=RACINE):
+    """contexte = {"stats", "pages", "idees_passees"} (préparé par script). Renvoie le procès-verbal de la séance."""
+    k = {"racine": racine, **(k or {})}
+    if igph.stop_actif(racine):
+        return {"etat": "annulée", "raison": "STOP actif"}
+    igph.greffer("conseil", "ouverture de séance", {}, racine=racine)
+    pv = {"idees": [], "objections": {}, "resultats": []}
+    # 1. Idées
+    for role, (fonction, nom) in IDEATEURS.items():
+        try:
+            r = _agent(fonction, nom, SCHEMA_IDEES, temperature=0.8).lancer(contexte, **k)
+        except ErreurAgent as e:
+            pv.setdefault("absents", []).append(f"{nom} : {e}")
+            continue
+        for i, idee in enumerate(r["sortie"]["idees"]):
+            # Une idée « inédite » sans liste de sites visités n'est pas crue (preuve exigée par le plan).
+            if idee["inedite"] and len(idee.get("sites_visites") or []) < 3:
+                idee["inedite"] = False
+            pv["idees"].append({**idee, "id": f"{fonction}-{i + 1}", "auteur": role})
+    if len(pv["idees"]) < 3:
+        return {**pv, "etat": "annulée", "raison": "trop peu d'idées"}
+    # 2. Pré-vote croisé
+    prevotes = []
+    for role, (fonction, nom) in IDEATEURS.items():
+        autres = [{"id": i["id"], "titre": i["titre"], "type": i["type"], "but": i["but"]} for i in pv["idees"] if i["auteur"] != role]
+        try:
+            r = _agent(fonction, nom, SCHEMA_PREVOTE, consigne=CONSIGNE_PREVOTE).lancer({"idees": autres}, **k)
+            prevotes += [{"votant": role, "idee": n["idee"], "note": n["note"]} for n in r["sortie"]["notes"]]
+        except ErreurAgent as e:
+            pv.setdefault("absents", []).append(f"{nom} (pré-vote) : {e}")
+    retenues = set(conseil.preconseil(pv["idees"], prevotes))
+    au_vote = [i for i in pv["idees"] if i["id"] in retenues]
+    # 3. Objections
+    try:
+        r = _agent("avocat", "MOMOS", SCHEMA_OBJECTIONS, consigne=CONSIGNE_OBJECTIONS).lancer({"idees": au_vote}, **k)
+        pv["objections"] = {o["idee"]: o["objection"] for o in r["sortie"]["objections"]}
+    except ErreurAgent as e:
+        pv.setdefault("absents", []).append(f"MOMOS (objections) : {e}")
+    # 4. Votes
+    votes = {i["id"]: [] for i in au_vote}
+    dossier = [{**i, "objection": pv["objections"].get(i["id"])} for i in au_vote]
+    for role, (fonction, nom) in VOTANTS.items():
+        try:
+            r = _agent(fonction, nom, SCHEMA_VOTES, consigne=CONSIGNE_VOTE.format(role=role)).lancer(
+                {"stats": contexte.get("stats"), "idees": dossier}, **k)
+        except ErreurAgent as e:
+            pv.setdefault("absents", []).append(f"{nom} (vote) : {e}")
+            continue
+        for v in r["sortie"]["votes"]:
+            if v["idee"] in votes:
+                vote = {**v, "votant": role}
+                try:
+                    conseil.controler_vote(vote)
+                    votes[v["idee"]].append(vote)
+                except conseil.VoteInvalide as e:
+                    pv.setdefault("votes_refuses", []).append(str(e))
+    # 5. Calcul par script, départage et compte rendu par ZEUS
+    president = _agent("president", "ZEUS", SCHEMA_PRESIDENT)
+    provisoire = conseil.classement(au_vote, votes)
+    try:
+        z = president.lancer({"resultats": provisoire, "objections": pv["objections"], "absents": pv.get("absents", [])}, **k)["sortie"]
+    except ErreurAgent as e:
+        z = {"compte_rendu": f"Compte rendu indisponible ({e}) ; résultats calculés par script.", "ordre_ex_aequo": []}
+    ordres = z.get("ordre_ex_aequo") or []
+    departage = lambda ids: next((o for o in ordres if set(ids) <= set(o)), ids)
+    pv["resultats"] = conseil.classement(au_vote, votes, departage=departage)
+    pv["compte_rendu"] = z["compte_rendu"]
+    conseil.mettre_a_jour_idees(pv["resultats"], racine)
+    igph.greffer("conseil", "fin de séance", {"retenues": [r["id"] for r in pv["resultats"] if r["retenue"]]}, racine=racine)
+    pv["etat"] = "tenue"
+    return pv
+
+
+CONSIGNE_PREVOTE = """Pré-vote : note chaque idée de 1 à 10 (10 = à présenter absolument au conseil).
+Critères : utile aux visiteurs, originale, réalisable avec des services gratuits, conforme aux règles d'or (fiable, sourçable,
+sans piège à clics). Tu ne reçois que les idées des autres Idéateurs : note-les toutes, honnêtement."""
+CONSIGNE_OBJECTIONS = """Tu es l'Avocat du diable. Pour chaque idée, écris l'objection la plus forte que tu trouves : risque pour
+la fiabilité, pour les animaux, coût caché en calcul ou en quotas, faible intérêt réel, doublon avec l'existant.
+Une phrase précise et vérifiable par idée ; pas d'objection de principe."""
+CONSIGNE_VOTE = """Tu votes au conseil de Nacpedia en tant que {role}. Pour chaque idée :
+- regles_or : false seulement si l'idée viole une règle d'or (information non sourçable, piège à clics, danger pour les
+  animaux, publicité, collecte de données personnelles) ; dans ce cas regles_or_raison explique laquelle et pourquoi ;
+- notes de 1 à 5 avec une phrase de justification chacune : audience (attire des visiteurs nouveaux ?), originalite
+  (rare sur les autres sites NAC ?), faisabilite (réalisable avec nos outils gratuits ?), legerete (5 = très peu de calcul).
+Lis l'objection de l'Avocat du diable avant de noter. Juge depuis ton rôle, sans complaisance."""
