@@ -1,0 +1,34 @@
+{
+ "espece": "Dario dario",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "groq",
+   "changements": []
+  },
+  "pages": {
+   "lues": [
+    "https://www.wikidata.org/wiki/Q6422644"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2389480",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2389480"
+    },
+    {
+     "url": "https://www.inaturalist.org/taxa/99089",
+     "erreur": "HTTP 403 : https://www.inaturalist.org/taxa/99089"
+    },
+    {
+     "url": "https://www.iucnredlist.org/search?query=Dario%20dario",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/search?query=Dario%20dario"
+    }
+   ]
+  }
+ },
+ "etat": "abandon",
+ "etape": "sources",
+ "raisons": [
+  "1 page(s) lisible(s), il en faut 3"
+ ]
+}

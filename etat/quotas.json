@@ -1,0 +1,16 @@
+{
+ "jour": "2026-12-12",
+ "services": {
+  "groq": {
+   "requetes": 1,
+   "jetons": 2286,
+   "minute": [
+    1797111605.3781047
+   ],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {}
+  }
+ }
+}
