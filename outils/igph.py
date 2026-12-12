@@ -31,10 +31,10 @@ RACINE = Path(__file__).resolve().parent.parent
 
 PROTEGES = [
     "regles/*", "reference/*", "PLAN.md", "LICENSE", "STOP",
-    ".github/*", "config/moteurs.json", "config/web.json",
+    ".github/*", "config/moteurs.json", "config/web.json", "config/miroirs.json",
     "data/liste-blanche.json", "data/liste-noire.json",
     "outils/validateur.py", "outils/testeur.mjs", "outils/igph.py", "outils/filtre_signalements.py",
-    "outils/publieur.py", "outils/garde.py", "outils/sources.py", "outils/moteur.py",
+    "outils/publieur.py", "outils/garde.py", "outils/retour_arriere.py", "outils/stats.py", "outils/sources.py", "outils/moteur.py",
     "tests/*", "prompts/hades.md", "prompts/regles-vote.md",
 ]
 # Identités sous lesquelles les agents IA font leurs commits (GitHub Actions, sessions de nuit).
@@ -75,6 +75,22 @@ def _vote_admis(message, racine):
     return False
 
 
+def _contenu(ref, fichier, racine):
+    r = subprocess.run(["git", "show", f"{ref}:{fichier}"], cwd=racine, capture_output=True)
+    return r.stdout if r.returncode == 0 else None
+
+
+def _retour_valide(commit, fichier, message, racine):
+    """Seconde exception : un retour arrière de MNÉMOSYNE (ligne « Retour-arriere: <sha> ») peut toucher un fichier
+    protégé s'il le remet EXACTEMENT dans l'état d'un commit plus ancien de l'historique (il ne peut rien inventer)."""
+    for ligne in message.splitlines():
+        if ligne.startswith("Retour-arriere: "):
+            sain = ligne.split(" ", 1)[1].strip()
+            ancetre = subprocess.run(["git", "merge-base", "--is-ancestor", sain, commit], cwd=racine, capture_output=True)
+            return ancetre.returncode == 0 and sain != commit and _contenu(commit, fichier, racine) == _contenu(sain, fichier, racine)
+    return False
+
+
 def verifier_commits(depuis, jusqua="HEAD", racine=RACINE):
     """Commits d'agents (entre depuis exclu et jusqua) qui touchent un fichier protégé. Renvoie [(commit, fichier)]."""
     sortie = _git(["log", "--format=%x00%H%x1f%an%x1f%ae%x1f%B%x1e", "--name-only", f"{depuis}..{jusqua}"], racine)
@@ -85,7 +101,8 @@ def verifier_commits(depuis, jusqua="HEAD", racine=RACINE):
         if not est_agent(nom, courriel):
             continue
         for f in (l.strip() for l in fichiers.splitlines()):
-            if f and protege(f) and not (f == "data/liste-blanche.json" and _vote_admis(message, racine)):
+            if f and protege(f) and not (f == "data/liste-blanche.json" and _vote_admis(message, racine)) \
+                    and not _retour_valide(h, f, message, racine):
                 violations.append((h, f))
     return violations
 

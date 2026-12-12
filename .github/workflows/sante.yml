@@ -1,0 +1,54 @@
+# CERBÈRE (santé du site, toutes les 6 h) puis MNÉMOSYNE (retour arrière si le site est cassé après un changement).
+# L'état (etat/sante.json, greffier) est rangé sur la branche « travail ». Un échec de ce flux = courriel au propriétaire.
+name: Santé du site
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: etat-travail
+  cancel-in-progress: false
+
+jobs:
+  sante:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Charger l'état
+        run: bash outils/etat_travail.sh charger
+      - name: CERBÈRE — vérifier chaque copie du site
+        id: cerbere
+        continue-on-error: true
+        run: python outils/garde.py verifier
+      - name: MNÉMOSYNE — retour arrière si besoin
+        id: mnemosyne
+        continue-on-error: true
+        run: python outils/retour_arriere.py appliquer --envoyer
+      - name: Republier après un retour arrière
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(git rev-parse HEAD)" != "$GITHUB_SHA" ]; then
+            gh workflow run pages.yml --ref main
+            echo "Retour arrière envoyé : publication relancée"
+          fi
+      - name: Enregistrer l'état
+        if: always()
+        run: bash outils/etat_travail.sh enregistrer "CERBÈRE : santé du $(date -u +%Y-%m-%dT%H:%MZ)"
+      - name: Prévenir le propriétaire si besoin
+        if: steps.cerbere.outcome == 'failure' || steps.mnemosyne.outcome == 'failure'
+        run: |
+          echo "::error::Site en panne ou retour arrière effectué : voir les étapes CERBÈRE et MNÉMOSYNE"
+          exit 1

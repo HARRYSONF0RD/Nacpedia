@@ -24,3 +24,6 @@ archives/cloudflare/
 
 # Rapports des contrôles (Validateur, Testeur), refaits à chaque exécution
 rapports/
+
+# État du système (santé, greffier, verrou) : rangé sur la branche « travail », jamais sur main
+etat/
