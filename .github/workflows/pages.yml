@@ -1,0 +1,46 @@
+# Construit le site (scripts/construire.py -> public/) et le publie sur GitHub Pages
+# à chaque envoi sur main. Aucune clé, aucun secret nécessaire.
+name: Publier le site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "pillow>=12"
+      - uses: actions/cache@v4
+        with:
+          path: .cache-images
+          key: images-${{ hashFiles('site/images/**', 'scripts/images_avif.py') }}
+          restore-keys: images-
+      - run: python scripts/construire.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  publier:
+    needs: construire
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v4
