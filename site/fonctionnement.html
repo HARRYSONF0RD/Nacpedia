@@ -515,11 +515,20 @@ function reveler(el, style, teinte) {
   const r = el.getBoundingClientRect();
   const c = document.createElement('div');
   c.className = 'reveal-couche reveal-' + style; c.setAttribute('aria-hidden', 'true');
-  Object.assign(c.style, { left: r.left + scrollX + 'px', top: r.top + scrollY + 'px', width: r.width + 'px', height: r.height + 'px' });
+  // La couche d'effets est DANS le panneau : elle grandit et se découpe avec lui.
+  Object.assign(c.style, { left: '0', top: '0', width: '100%', height: r.height + 'px' });
   c.style.setProperty('--t', teinte);
   const bande = document.createElement('i'); bande.className = 'reveal-bande'; c.append(bande);
   const duree = 750;
-  el.animate([{ clipPath: 'inset(0 0 100% 0 round 14px)', opacity: .3 }, { clipPath: 'inset(0 0 0 0 round 14px)', opacity: 1 }], { duration: duree, easing: 'cubic-bezier(.2,.7,.2,1)' });
+  // La hauteur du panneau grandit de 0 à sa taille réelle : le contenu en dessous descend en même temps.
+  const cs = getComputedStyle(el);
+  if (cs.position === 'static') el.style.position = 'relative';
+  el.style.overflow = 'hidden';
+  revealEnCours = true;
+  el.animate([
+    { height: '0px', paddingTop: '0px', paddingBottom: '0px', marginTop: '0px', opacity: .3 },
+    { height: r.height + 'px', paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, marginTop: cs.marginTop, opacity: 1 }
+  ], { duration: duree, easing: 'cubic-bezier(.2,.7,.2,1)' }).finished.finally(() => { el.style.overflow = ''; revealEnCours = false; });
   el.animate([{ boxShadow: `0 0 0 2px ${teinte}, 0 0 34px ${teinte}` }, { boxShadow: `0 0 0 1px ${teinte}, 0 0 18px ${teinte}`, offset: .6 }, { boxShadow: '0 0 0 0 transparent' }], { duration: 1100, delay: duree - 60, easing: 'ease-out' });
   bande.animate([{ transform: 'translateY(-70px)', opacity: 0 }, { opacity: 1, offset: .15 }, { transform: `translateY(${r.height}px)`, opacity: 0 }], { duration: duree + 150, easing: 'ease-out', fill: 'forwards' });
   const n = Math.min(40, Math.max(18, Math.round(r.height / 12)));
@@ -535,15 +544,20 @@ function reveler(el, style, teinte) {
       { transform: `translateY(${monte}px) scale(0) rotate(90deg)`, opacity: 0 }
     ], { duration: 700 + Math.random() * 400, delay: (y / r.height) * duree * .8, easing: 'ease-out', fill: 'both' });
   }
-  document.body.append(c);
+  el.append(c);
   setTimeout(() => c.remove(), duree + 1300);
 }
 // Fermeture : le panneau se replie vers le haut, puis est caché.
 function replier(el, fin) {
   if (animationsReduites()) { fin(); return; }
   revealEnCours = true;
-  el.animate([{ clipPath: 'inset(0 0 0 0 round 14px)', opacity: 1 }, { clipPath: 'inset(0 0 100% 0 round 14px)', opacity: .2 }], { duration: 320, easing: 'ease-in' })
-    .finished.finally(() => { fin(); revealEnCours = false; });
+  const cs = getComputedStyle(el), h = el.getBoundingClientRect().height;
+  el.style.overflow = 'hidden';
+  el.animate([
+    { height: h + 'px', paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, marginTop: cs.marginTop, opacity: 1 },
+    { height: '0px', paddingTop: '0px', paddingBottom: '0px', marginTop: '0px', opacity: .2 }
+  ], { duration: 380, easing: 'cubic-bezier(.5,0,.75,0)' })
+    .finished.finally(() => { fin(); el.style.overflow = ''; revealEnCours = false; });
 }
 const OR = '#e2b64a', ROUGE = '#e04848';
 // Constitution : bouton qui montre ou cache les 12 règles d'or (transition dorée)

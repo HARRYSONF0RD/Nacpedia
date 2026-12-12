@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.7",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : à l'ouverture des 12 règles ou du Protocole HADES, le reste de la page descend en douceur avec la transition (et remonte à la fermeture) au lieu de sauter." }
+    ]
+  },
+  {
     "version": "1.9.6",
     "date": "2026-12-12",
     "items": [
