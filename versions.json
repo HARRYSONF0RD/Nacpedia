@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.10.2",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Organigramme : chaque table et son cercle central sont plus ou moins grands selon l'importance de la chambre (Conseil de GAIA, puis Sénat, Gouvernement, Cour, Assemblée des idées)." },
+      { "pour": "public", "texte": "Les noms ne sont plus chevauchés par leur icône, RHADAMANTHE tient dans sa carte et le Gouvernement est plus lisible sur téléphone." }
+    ]
+  },
+  {
     "version": "1.10.1",
     "date": "2026-12-12",
     "items": [

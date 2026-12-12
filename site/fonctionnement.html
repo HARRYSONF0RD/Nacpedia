@@ -96,16 +96,13 @@ main{max-width:1440px;margin:0 auto;padding:18px 16px 140px}
 
 .table-ronde{--taille:430px;--siege:70px;position:relative;width:min(100%,var(--taille));aspect-ratio:1;margin:14px auto 0}
 .table-ronde{margin-bottom:36px}
-.table-ronde.grande{--taille:560px}
-.plateau{position:absolute;inset:31%;border-radius:50%;display:grid;place-items:center;text-align:center;padding:10px;
+.plateau{position:absolute;inset:var(--pi,31%);border-radius:50%;display:grid;place-items:center;text-align:center;padding:10px;
   background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--c) 26%,var(--carte)),var(--carte) 70%);
   border:2px solid color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 0 0 8px rgba(0,0,0,.04),0 14px 34px var(--ombre)}
 button.plateau{font:inherit;color:inherit;cursor:pointer;z-index:1}
 button.plateau:focus-visible{outline:3px solid var(--c);outline-offset:4px}
 .plateau.actif{box-shadow:0 0 0 3px var(--fond),0 0 0 6px var(--texte),0 14px 34px var(--ombre)}
 .plateau b{display:block;font:600 .98rem/1.12 Newsreader,Georgia,serif}
-.table-ronde.grande .plateau{inset:33%}
-.table-ronde.petite .plateau{inset:35%}
 .plateau span{display:block;font-size:.72rem;color:var(--doux);margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
 
 .siege{position:absolute;left:50%;top:50%;width:var(--siege);margin:calc(var(--siege) / -2) 0 0 calc(var(--siege) / -2);
@@ -119,7 +116,7 @@ button.plateau:focus-visible{outline:3px solid var(--c);outline-offset:4px}
 .siege .nom small{display:block;font-weight:500;font-size:.62rem;color:var(--doux);margin-top:1px}
 .machine .fn{display:block;font-size:.72rem;color:var(--doux);font-weight:500}
 .mythe{display:block;color:var(--doux);margin-bottom:6px}
-.siege .nom{display:block;font-size:.74rem;font-weight:600;line-height:1.15;margin-top:6px;width:110px;margin-left:calc((var(--siege) - 110px) / 2);text-shadow:none}
+.siege .nom{display:block;position:relative;font-size:.74rem;font-weight:600;line-height:1.15;margin-top:11px;width:110px;margin-left:calc((var(--siege) - 110px) / 2);text-shadow:none}
 .siege.preside .emb{box-shadow:0 0 0 3px var(--fond),0 0 0 5px var(--or),0 8px 18px rgba(0,0,0,.5)}
 .siege.preside .emb::after{content:"";position:absolute;top:-9px;left:50%;width:18px;height:10px;margin-left:-9px;background:var(--or);
   clip-path:polygon(0 100%,0 30%,25% 65%,50% 0,75% 65%,100% 30%,100% 100%)}
@@ -132,10 +129,11 @@ button.plateau:focus-visible{outline:3px solid var(--c);outline-offset:4px}
 .atenue .siege:not(.actif):not(.controleur):not(.controle){opacity:.35}
 
 .admin{margin-top:22px}
-.machines{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+.machines{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px;margin-top:14px}
 .machine{display:flex;gap:10px;align-items:center;background:var(--carte);border:1px dashed var(--filet);border-radius:12px;padding:10px;cursor:pointer;color:inherit;font:inherit;text-align:left}
 .machine .emb{--siege:44px;width:44px;height:44px;border-radius:12px;flex:0 0 44px}
-.machine b{font-size:.85rem;display:block}.machine small{color:var(--doux);font-size:.75rem}
+.machine>span:last-child{min-width:0}
+.machine b{font-size:.85rem;display:block;overflow-wrap:anywhere;letter-spacing:-.01em}.machine small{color:var(--doux);font-size:.75rem}
 .machine:focus-visible{outline:2px solid var(--texte);outline-offset:2px}
 
 .fiche.cachee{opacity:0;transform:translate(-50%,20px);pointer-events:none;visibility:hidden}
@@ -185,6 +183,16 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
   .siege .pws{width:84px;margin-left:calc((var(--siege) - 84px) / 2);gap:2px}
   .siege .pw{width:14px;height:14px}
   .plateau b{font-size:.9rem}
+  .plateau{inset:min(calc(var(--pi,31%) + 4%), 36%);padding:4px}
+  .plateau span{font-size:.6rem}
+  .table-ronde.nombreux{--siege:42px}
+  .table-ronde.nombreux .siege .nom{font-size:.6rem;width:70px;margin-left:calc((var(--siege) - 70px) / 2)}
+  .table-ronde.nombreux .siege .nom{margin-top:8px}
+  .table-ronde.nombreux .siege .nom small{display:none}
+  .table-ronde.nombreux .plateau b{font-size:.78rem}
+  .table-ronde.nombreux .siege .pws{margin-top:2px}
+  .table-ronde.nombreux .siege .pws{width:70px;margin-left:calc((var(--siege) - 70px) / 2)}
+  .table-ronde.nombreux .siege .pw{width:12px;height:12px}
   .fiche{bottom:8px}
 }
 @media (max-width:420px){
@@ -467,12 +475,16 @@ function lier(b, id, siege) {
 }
 const emb = (ic) => `<svg viewBox="0 0 24 24" aria-hidden="true">${I[ic]}</svg>`;
 const salles = document.getElementById('salles');
+const IMPORTANCE = { gaia:[560, 27], senat:[520, 29], gouv:[560, 33], cour:[430, 35], idees:[430, 38] };
 let rang = 0;
 for (const s of SALLES) {
   const sec = document.createElement('section');
   sec.className = 'salle'; sec.style.setProperty('--c', s.c);
   sec.innerHTML = `<h2>${s.nom} <small>${s.sous}</small></h2><p class="role">${s.role}</p>`;
-  const t = document.createElement('div'); t.className = 'table-ronde' + (s.sieges.length >= 9 ? ' grande' : s.sieges.length <= 5 ? ' petite' : '');
+  const t = document.createElement('div'); t.className = 'table-ronde' + (s.sieges.length >= 9 ? ' nombreux' : '');
+  // Importance de la chambre : taille de la table et du cercle central (GAIA > Sénat > Gouvernement > Cour > Assemblée des idées)
+  const [taille, pi] = IMPORTANCE[s.id] || [430, 33];
+  t.style.setProperty('--taille', taille + 'px'); t.style.setProperty('--pi', pi + '%');
   t.innerHTML = `<button type="button" class="plateau" data-salle="${s.id}" aria-label="${s.nom} : rôle de la chambre"><div><b>${s.plateau}</b><span>${s.puissance}</span></div></button>`;
   const pl = t.querySelector('.plateau');
   pl.addEventListener('click', e => { e.stopPropagation();
