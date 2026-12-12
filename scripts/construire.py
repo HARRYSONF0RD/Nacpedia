@@ -4,7 +4,8 @@
 
 Remplace l'ancien build.ps1 (Cloudflare). Fonctionne sous Windows et Linux (Python 3 + Pillow avec AVIF).
 Étapes : réassemblage des fiches (scripts/fiches.py) -> copie du site -> données versionnées (donnees/*.json) ->
-photos et vignettes (JPEG + AVIF) -> résumé du portail, notes de version publiques -> sw.js.
+photos et vignettes (JPEG + AVIF) -> résumé du portail, notes de version publiques -> pages statiques
+(fiches/*.html, journal, sitemap.xml : scripts/pages_statiques.py) -> sw.js.
 Tout est en adresses relatives : le site fonctionne sous un sous-chemin (https://<compte>.github.io/Nacpedia/).
 """
 import hashlib
@@ -19,6 +20,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import images_avif  # noqa: E402
+import pages_statiques  # noqa: E402
 
 SITE = RACINE / "site"
 GENERE = RACINE / ".genere"
@@ -120,7 +122,9 @@ def main():
     numero = tout[0]["version"]
     ecrire_json(PUBLIC / "donnees" / "versions.json", {"actuelle": numero, "releases": releases})
 
-    # 7. (Contenu hors ligne retiré le 2026-12-12 : plus de liste hors-ligne.json.)
+    # 7. Pages lisibles sans JavaScript (moteurs de recherche, aperçus de liens) : une page par fiche, index, journal, sitemap.xml
+    n_fiches, n_urls = pages_statiques.construire(PUBLIC, fiches, releases)
+    print(f"pages statiques : {n_fiches} fiches, sitemap.xml de {n_urls} adresses")
 
     # 8. Service worker : la version (horodatage) change à chaque construction, ce qui permet de détecter un nouveau déploiement
     sw = (SITE / "sw.js").read_text(encoding="utf-8")

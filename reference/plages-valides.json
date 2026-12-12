@@ -1,0 +1,110 @@
+{
+  "_lisez_moi": "Généré par « python outils/validateur.py plages » à partir des fiches existantes (valeurs observées ± marge, dans les bornes de reference/schema-fiches.json). Fichier protégé : régénéré seulement par un humain.",
+  "genere": "2026-12-12",
+  "plages": {
+    "amphibiens": {
+      "parametresEau.temperature": {
+        "min": 12.0,
+        "max": 27.0,
+        "observes": 9
+      },
+      "parametresTerrarium.temperature": {
+        "min": 13.0,
+        "max": 30.0,
+        "observes": 18
+      }
+    },
+    "invertebres": {
+      "parametresTerrarium.hygrometrie": {
+        "min": 55.0,
+        "max": 85.0,
+        "observes": 2
+      },
+      "parametresTerrarium.temperature": {
+        "min": 18.0,
+        "max": 32.0,
+        "observes": 20
+      }
+    },
+    "mammiferes": {
+      "parametresHabitat.temperature": {
+        "min": 16.0,
+        "max": 26.0,
+        "observes": 2
+      }
+    },
+    "oiseaux": {
+      "parametresHabitat.temperature": {
+        "min": -2.0,
+        "max": 32.0,
+        "observes": 45
+      }
+    },
+    "plantes": {
+      "parametresEau.gh": {
+        "min": 0,
+        "max": 33.0,
+        "observes": 226
+      },
+      "parametresEau.kh": {
+        "min": 0,
+        "max": 21.0,
+        "observes": 226
+      },
+      "parametresEau.pH": {
+        "min": 4.5,
+        "max": 9.0,
+        "observes": 226
+      },
+      "parametresEau.temperature": {
+        "min": 2.0,
+        "max": 34.0,
+        "observes": 226
+      }
+    },
+    "poisson": {
+      "parametresEau.gh": {
+        "min": 0,
+        "max": 38.0,
+        "observes": 370
+      },
+      "parametresEau.kh": {
+        "min": 0,
+        "max": 23.0,
+        "observes": 276
+      },
+      "parametresEau.pH": {
+        "min": 3.5,
+        "max": 9.5,
+        "observes": 379
+      },
+      "parametresEau.temperature": {
+        "min": -2.0,
+        "max": 33.0,
+        "observes": 390
+      }
+    },
+    "terrarium": {
+      "parametresTerrarium.hygrometrie": {
+        "min": 25.0,
+        "max": 85.0,
+        "observes": 6
+      },
+      "parametresTerrarium.temperatureJourChaud": {
+        "min": 22.0,
+        "max": 42.0,
+        "observes": 23
+      },
+      "parametresTerrarium.temperatureJourFroid": {
+        "min": 18.0,
+        "max": 30.0,
+        "observes": 20
+      },
+      "parametresTerrarium.temperatureNuit": {
+        "min": 13.0,
+        "max": 27.0,
+        "observes": 18
+      }
+    }
+  }
+}

@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#3f5f4a">
 <script src="transition.js"></script>
 <title>Comment fonctionne Nacpedia</title>
+<meta name="description" content="Nacpedia est rédigé et vérifié par 25 agents IA et des scripts sans IA, encadrés par 12 règles d'or : sources, contrôles, erreurs mesurées et publiées, signalements.">
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
@@ -31,6 +32,22 @@ a{color:var(--vert)}
 .explications article{background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:14px 16px}
 .explications h2{font:600 1.08rem Newsreader,Georgia,serif;margin:0 0 6px;color:var(--or)}
 .explications p{margin:0;color:var(--doux);font-size:.9rem}
+.humains{margin:26px auto 0;padding:22px 26px;border:1px solid var(--vert);border-radius:16px;background:linear-gradient(180deg,rgba(63,95,74,.10),rgba(63,95,74,.02))}
+.humains h2{font:600 clamp(1.35rem,2.6vw,1.8rem)/1.2 Newsreader,Georgia,serif;margin:0 0 8px;color:var(--vert)}
+.humains>p{margin:0 0 6px;color:var(--doux);max-width:95ch}
+.humains strong{color:var(--texte)}
+.etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:16px 0 10px;padding:0;list-style:none;counter-reset:etape}
+.etapes li{background:var(--carte);border:1px solid var(--filet);border-radius:12px;padding:12px 14px;font-size:.9rem;color:var(--doux);counter-increment:etape}
+.etapes li b{display:block;font:600 1.05rem Newsreader,Georgia,serif;color:var(--texte);margin-bottom:4px}
+.etapes li b::before{content:counter(etape) ". ";color:var(--vert)}
+.humains .verifier{font-size:.92rem;margin-top:8px}
+.doutes{margin:18px auto 0}
+.doutes h2{font:600 1.2rem Newsreader,Georgia,serif;margin:0 0 8px;text-align:center}
+.doutes details{background:var(--carte);border:1px solid var(--filet);border-radius:12px;margin:8px 0;padding:0 16px}
+.doutes summary{cursor:pointer;padding:12px 0;font-weight:600;list-style-position:inside}
+.doutes summary:focus-visible{outline:2px solid var(--vert);outline-offset:2px;border-radius:6px}
+.doutes details p{margin:0 0 12px;color:var(--doux);font-size:.92rem}
+@media (min-width:1000px){.doutes .grille-doutes{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:start}}
 .titre-org{text-align:center;font:600 1.5rem Newsreader,Georgia,serif;margin:34px 0 0}
 header{text-align:center;padding:40px 18px 8px}
 .sur{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--or);margin:0 0 8px}
@@ -74,10 +91,15 @@ main{max-width:1440px;margin:0 auto;padding:18px 16px 140px}
 .table-ronde{--taille:430px;--siege:70px;position:relative;width:min(100%,var(--taille));aspect-ratio:1;margin:14px auto 0}
 .table-ronde{margin-bottom:36px}
 .table-ronde.grande{--taille:560px}
-.plateau{position:absolute;inset:23%;border-radius:50%;display:grid;place-items:center;text-align:center;padding:10px;
+.plateau{position:absolute;inset:31%;border-radius:50%;display:grid;place-items:center;text-align:center;padding:10px;
   background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--c) 26%,var(--carte)),var(--carte) 70%);
   border:2px solid color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 0 0 8px rgba(0,0,0,.04),0 14px 34px var(--ombre)}
-.plateau b{display:block;font:600 1.05rem/1.15 Newsreader,Georgia,serif}
+button.plateau{font:inherit;color:inherit;cursor:pointer;z-index:1}
+button.plateau:focus-visible{outline:3px solid var(--c);outline-offset:4px}
+.plateau.actif{box-shadow:0 0 0 3px var(--fond),0 0 0 6px var(--texte),0 14px 34px var(--ombre)}
+.plateau b{display:block;font:600 .98rem/1.12 Newsreader,Georgia,serif}
+.table-ronde.grande .plateau{inset:33%}
+.table-ronde.petite .plateau{inset:35%}
 .plateau span{display:block;font-size:.72rem;color:var(--doux);margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
 
 .siege{position:absolute;left:50%;top:50%;width:var(--siege);margin:calc(var(--siege) / -2) 0 0 calc(var(--siege) / -2);
@@ -88,6 +110,9 @@ main{max-width:1440px;margin:0 auto;padding:18px 16px 140px}
   box-shadow:0 0 0 3px var(--fond),0 0 0 4px color-mix(in srgb,var(--c) 70%,transparent),0 8px 18px rgba(0,0,0,.5);
   transition:transform .2s ease,box-shadow .2s ease}
 .emb svg{width:46%;height:46%;color:#0f1418;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.siege .nom small{display:block;font-weight:500;font-size:.62rem;color:var(--doux);margin-top:1px}
+.machine .fn{display:block;font-size:.72rem;color:var(--doux);font-weight:500}
+.mythe{display:block;color:var(--doux);margin-bottom:6px}
 .siege .nom{display:block;font-size:.74rem;font-weight:600;line-height:1.15;margin-top:6px;width:110px;margin-left:calc((var(--siege) - 110px) / 2);text-shadow:none}
 .siege.preside .emb{box-shadow:0 0 0 3px var(--fond),0 0 0 5px var(--or),0 8px 18px rgba(0,0,0,.5)}
 .siege.preside .emb::after{content:"";position:absolute;top:-9px;left:50%;width:18px;height:10px;margin-left:-9px;background:var(--or);
@@ -174,10 +199,39 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
 <header>
   <p class="sur">Nacpedia · comment fonctionne ce site</p>
   <h1>Comment fonctionne Nacpedia</h1>
-  <p class="intro">25 agents IA répartis en cinq institutions, plus une administration de scripts sans IA. Aucune IA ne détient les trois pouvoirs. Cliquez sur un siège pour voir son rôle, qui peut l'interrompre et qui il contrôle.</p>
+  <p class="intro">Des informations écrites par des humains, recoupées et mises en forme par 25 agents IA, contrôlées par des programmes sans IA. Aucune IA ne détient les trois pouvoirs. Cliquez sur un siège de l'organigramme pour voir son rôle, qui peut l'interrompre et qui il contrôle, ou sur le centre d'une table pour voir le rôle de sa chambre.</p>
 </header>
 
 <main>
+  <section class="humains" aria-labelledby="t-humains">
+    <h2 id="t-humains">Les informations viennent d'humains. Les IA les recoupent.</h2>
+    <p>Aucune information de Nacpedia ne sort de « l'imagination » d'une IA. Chaque fait vient de pages <strong>écrites par des humains</strong> : chercheurs et muséums (FishBase, GBIF, Catalogue of Life, Muséum national d'histoire naturelle…), vétérinaires et écoles vétérinaires, textes officiels (Légifrance, règlements européens, CITES), associations et spécialistes reconnus de chaque animal.</p>
+    <p>Le rôle des IA ressemble à celui d'un documentaliste : <strong>trouver ces pages, comparer ce qu'elles disent, ne garder que ce qui concorde</strong>, puis le présenter dans une fiche claire. La forme vient des IA ; le savoir vient des humains.</p>
+    <ol class="etapes">
+      <li><b>Chercher au bon endroit</b>Seuls comptent les sites d'une liste de sites reconnus établie au lancement du projet (81 au départ). Fermes de contenu, forums anonymes et sites de vente sont exclus.</li>
+      <li><b>Recouper</b>Un fait n'est retenu que si <strong>au moins 3 sources indépendantes</strong> le confirment. Pour la santé, l'alimentation et la réglementation, il faut en plus une source scientifique ou officielle.</li>
+      <li><b>Prouver</b>Chaque fait garde un court extrait <strong>copié mot pour mot</strong> de sa source. Un programme sans IA vérifie que cet extrait figure réellement sur la page : extrait introuvable, fait rejeté.</li>
+      <li><b>Faire relire</b>La fiche est relue par une <strong>autre IA, d'une autre famille</strong> que celle qui l'a écrite, qui compare chaque phrase à l'extrait d'origine. Puis des scripts sans IA vérifient le format, les chiffres et les photos.</li>
+    </ol>
+    <p class="verifier"><strong>Vérifiez par vous-même :</strong> toutes les sources sont en lien en bas de chaque fiche. Si une phrase ne correspond pas à ses sources, c'est une erreur, et vous pouvez la signaler.</p>
+  </section>
+
+  <section class="doutes" aria-labelledby="t-doutes">
+    <h2 id="t-doutes">Vous avez des doutes ? Vous avez raison d'en avoir.</h2>
+    <div class="grille-doutes">
+      <div>
+        <details><summary>« Une IA, ça invente des choses. »</summary><p>C'est vrai, et c'est exactement pour ça qu'ici une IA n'a pas le droit d'être la source. Un fait sans 3 sources est rejeté, un extrait qui ne figure pas mot pour mot sur la page d'origine est rejeté, et la relecture est faite par un autre modèle d'IA, pour qu'une même erreur ne passe pas deux fois.</p></details>
+        <details><summary>« Qui contrôle les IA ? »</summary><p>Des programmes sans IA, qui ne peuvent ni être convaincus ni être modifiés par les IA : ils bloquent toute publication au moindre défaut. Au-dessus, 12 règles d'or qu'aucune IA ne peut changer. Tout est public : chaque version, chaque changement de règle, le taux d'erreur mesuré. Et vous, avec le bouton « Signaler ».</p></details>
+        <details><summary>« Pourquoi ne pas faire écrire des humains ? »</summary><p>Nacpedia est gratuit, sans publicité et sans budget. Tenir à jour des centaines de fiches demanderait une équipe à plein temps. Les IA font le travail long et répétitif (lire, comparer, mettre en forme, revérifier chaque semaine) ; le savoir, lui, reste celui des scientifiques, vétérinaires et spécialistes qui ont écrit les sources.</p></details>
+      </div>
+      <div>
+        <details><summary>« Et si les sources elles-mêmes se trompent ? »</summary><p>Cela arrive : les connaissances évoluent, surtout pour la classification et l'élevage. C'est pour cela qu'on recoupe plusieurs sources indépendantes, qu'une information plus récente et mieux sourcée remplace l'ancienne avec la date affichée, et qu'un signalement d'éleveur expérimenté est vérifié puis appliqué s'il est confirmé.</p></details>
+        <details><summary>« Les fiches déjà en ligne ont-elles suivi ces règles ? »</summary><p>Les fiches publiées avant la mise en place du conseil d'IA ont été rédigées avec la même base (sources citées en bas de fiche, photos à licence vérifiée), mais pas encore avec toutes les règles ci-dessus. Elles sont réauditées une par une ; une fiche refaite affiche sa date de mise à jour.</p></details>
+        <details><summary>« Je peux vraiment me fier à une fiche ? »</summary><p>Comme à une bonne encyclopédie : c'est un point de départ fiable et sourcé, pas un avis médical ni un texte de loi. Pour la santé d'un animal, voyez un vétérinaire NAC ; pour la réglementation, seuls les textes officiels de votre pays font foi.</p></details>
+      </div>
+    </div>
+  </section>
+
   <div class="explications">
     <article><h2>Un site entretenu par des IA</h2><p>Nacpedia est rédigé, vérifié et mis à jour par une équipe d'agents IA qui travaillent seuls, la nuit, avec des services gratuits. Aucun humain ne valide ni ne décide : le site est autonome, encadré par des règles qu'aucune IA ne peut changer. Autonome ne veut pas dire sans erreur : ce système peut se tromper, comme une équipe de rédacteurs humains.</p></article>
 <article><h2>Ni infaillible, ni moins fiable qu'un humain</h2><p>Une source peut être fausse ou dépassée, une IA peut mal comprendre un texte : des erreurs restent possibles, comme dans toute équipe de rédaction. Un humain seul qui tiendrait ce rythme en ferait lui aussi, et sans doute davantage avec la fatigue. Ici, chaque étape est contrôlée, le taux d'erreur est mesuré chaque semaine et publié, et une erreur signalée est corrigée vite. Recoupez tout de même les informations importantes : pour la santé d'un animal, une fiche ne remplace jamais un vétérinaire ; pour la réglementation, seuls les textes officiels de votre pays font foi.</p></article>
@@ -266,7 +320,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
   <div class="emb" id="f-emb" style="--c:var(--or)"></div>
   <div>
     <h3 id="f-nom">Choisissez un siège</h3>
-    <p class="meta" id="f-meta">Chaque emblème représente une IA ou un script.</p>
+    <p class="meta" id="f-meta">Chaque emblème représente une IA ou un script ; le centre d'une table, sa chambre.</p>
     <p id="f-role" class="vide">Le siège sélectionné s'illumine en blanc ; en rouge, ceux qui peuvent l'interrompre ; en vert, ceux qu'il contrôle.</p>
     <div class="pw-fiche" id="f-pow"></div>
     <div class="liens" id="f-liens"></div>
@@ -321,68 +375,68 @@ const I = {
 
 // Les tables. preside = siège d'honneur (en haut). p = pouvoirs, ctrl = qui il peut interrompre/contrôler.
 const SALLES = [
- {id:'gaia', nom:'Le Conseil de GAIA', sous:'État · relit tout le site · 1er mardi du mois', c:'var(--gaia)', plateau:'Conseil de GAIA', puissance:'Judiciaire',
+ {id:'gaia', nom:'Le Conseil de GAIA', mythe:'Gaïa, la Terre mère, d\'où tout est né : elle veille sur l\'ensemble.', sous:'État · relit tout le site · 1er mardi du mois', c:'var(--gaia)', plateau:'Conseil de GAIA', puissance:'Judiciaire',
   role:'GAIA juge et peut suspendre n\'importe quel agent ; ses 8 fonctions auditent chacune un domaine. HADES archive ce qui est mort, sous contrôle.',
   sieges:[
    {id:'gaia', nom:'GAIA', ic:'globe', p:'J', preside:1, role:'IA centrale : supervise tout le système, arbitre entre les fonctions, peut suspendre un agent qui dérive, peut renvoyer une fiche ou une section en bêta. Ne vote pas, ne rédige pas.', ctrl:'*'},
-   {id:'apollo', nom:'APOLLO', ic:'livre', p:'J', role:'Savoir : base de faits, registre des sources, historique et sauvegardes (porté par l\'Extracteur, en audit).'},
-   {id:'artemis', nom:'ARTEMIS', ic:'patte', p:'J', role:'Faune : cohérence des fiches animales, noms, classification, doublons (Détecteur, consigne faune).'},
-   {id:'demeter', nom:'DEMETER', ic:'feuille', p:'J', role:'Flore : plantes d\'aquarium et de terrarium, substrats, aménagement (Détecteur, consigne flore).'},
-   {id:'poseidon', nom:'POSEIDON', ic:'trident', p:'J', role:'Eau : espèces aquatiques, paramètres de l\'eau ; eau douce et eau salée jamais mélangées (Détecteur, consigne eau).'},
-   {id:'aether', nom:'AETHER', ic:'soleil', p:'J', role:'Climat : température, hygrométrie, éclairage, brumation (Détecteur, consigne climat).'},
-   {id:'hephaestus', nom:'HEPHAESTUS', ic:'marteau', p:'J', role:'Code et services : santé du code, supervise Architecte, Développeur, Designer, Animateur, Optimiseur ; vérifie chaque mois que les services gratuits existent encore.'},
-   {id:'minerva', nom:'MINERVA', ic:'bouclier', p:'J', role:'Sécurité : pages piégées, liens malveillants, injections dans les Issues, jetons et accès (Évaluateur, en audit).'},
-   {id:'eleuthia', nom:'ELEUTHIA', ic:'etoile', p:'J', role:'Nouveaux projets : nouvelles sections et grands chantiers (Idéateur Contenu, en audit).'},
-   {id:'hades', nom:'HADES', ic:'sablier', p:'E', pNote:'Exécutif (Législatif + Exécutif + Judiciaire pendant le Protocole HADES, sous le contrôle de l\'IGPH)', role:'Archive ce qui est mort (accord unanime de GAIA, du Régulateur, de la fonction du domaine et de l\'Avocat du diable ; 5 par mois au plus). En cas de dérive prouvée : Protocole HADES, 2 sessions de pleins pouvoirs sous le contrôle de l\'IGPH.'},
+   {id:'apollo', nom:'APOLLO', mythe:'Apollon, dieu de la connaissance et de la vérité : il garde la mémoire des faits.', ic:'livre', p:'J', role:'Savoir : base de faits, registre des sources, historique et sauvegardes (porté par l\'Extracteur, en audit).'},
+   {id:'artemis', nom:'ARTEMIS', mythe:'Artémis, protectrice des animaux sauvages : elle veille sur les fiches de faune.', ic:'patte', p:'J', role:'Faune : cohérence des fiches animales, noms, classification, doublons (Détecteur, consigne faune).'},
+   {id:'demeter', nom:'DEMETER', mythe:'Déméter, déesse des plantes et des cultures : elle veille sur la flore.', ic:'feuille', p:'J', role:'Flore : plantes d\'aquarium et de terrarium, substrats, aménagement (Détecteur, consigne flore).'},
+   {id:'poseidon', nom:'POSEIDON', mythe:'Poséidon, dieu des eaux : il veille sur les espèces aquatiques.', ic:'trident', p:'J', role:'Eau : espèces aquatiques, paramètres de l\'eau ; eau douce et eau salée jamais mélangées (Détecteur, consigne eau).'},
+   {id:'aether', nom:'AETHER', mythe:'Éther, l\'air lumineux des hauteurs : il veille sur le climat des installations.', ic:'soleil', p:'J', role:'Climat : température, hygrométrie, éclairage, brumation (Détecteur, consigne climat).'},
+   {id:'hephaestus', nom:'HEPHAESTUS', mythe:'Héphaïstos, le forgeron des dieux : il veille sur l\'atelier du code.', ic:'marteau', p:'J', role:'Code et services : santé du code, supervise Architecte, Développeur, Designer, Animateur, Optimiseur ; vérifie chaque mois que les services gratuits existent encore.'},
+   {id:'minerva', nom:'MINERVA', mythe:'Minerve, déesse de la sagesse et de la défense : elle protège le site.', ic:'bouclier', p:'J', role:'Sécurité : pages piégées, liens malveillants, injections dans les Issues, jetons et accès (Évaluateur, en audit).'},
+   {id:'eleuthia', nom:'ELEUTHIA', mythe:'Ilithye (Eleuthia), déesse des naissances : elle veille sur les nouveaux projets.', ic:'etoile', p:'J', role:'Nouveaux projets : nouvelles sections et grands chantiers (Idéateur Contenu, en audit).'},
+   {id:'hades', nom:'HADES', mythe:'Hadès, gardien du royaume des morts : il archive ce qui n\'a plus de vie, sans rien détruire.', ic:'sablier', p:'E', pNote:'Exécutif (Législatif + Exécutif + Judiciaire pendant le Protocole HADES, sous le contrôle de l\'IGPH)', role:'Archive ce qui est mort (accord unanime de GAIA, du Régulateur, de la fonction du domaine et de l\'Avocat du diable ; 5 par mois au plus). En cas de dérive prouvée : Protocole HADES, 2 sessions de pleins pouvoirs sous le contrôle de l\'IGPH.'},
   ]},
  {id:'senat', nom:'Le Sénat', sous:'Législatif · vote des idées et des passages en public', c:'var(--senat)', plateau:'Sénat', puissance:'Législatif',
   role:'Note les idées (score sur 40, minimum 25) et vote les passages de bêta à public. Ceux qui codent n\'y siègent pas.',
   sieges:[
-   {id:'president', nom:'Président', ic:'maillet', p:'LE', preside:1, role:'Chef du gouvernement : met fin au débat (3 tours max), départage les votes, valide le planning, lance le plan, peut renvoyer une fiche ou une section en bêta, écrit le compte rendu.', ctrl:['analyste','stratege','avocat','com','ideateur-contenu','ideateur-formats','ideateur-tendances','planificateur']},
-   {id:'analyste', nom:'Analyste', ic:'barres', p:'L', role:'Résume les statistiques de la semaine (visites, recherches, pages faibles) ; vote.'},
-   {id:'stratege', nom:'Stratège', ic:'cible', p:'L', role:'Propose 3 à 5 actions par semaine, dont les idées gagnantes ; vote.'},
-   {id:'avocat', nom:'Avocat du diable', ic:'cornes', p:'LJ', role:'Cherche obligatoirement la faille de chaque proposition, conteste les plannings irréalistes, juge les archivages de HADES ; vote.', ctrl:['planificateur','hades']},
-   {id:'com', nom:'Chargé de com', ic:'porte_voix', p:'LE', role:'Ton de Nacpedia ; publie seul sur le dépôt GitHub (README, Releases, Discussions, réponses aux Issues) ; pas de réseaux sociaux ; vote.'},
-   {id:'gardien-s', ref:'gardien', nom:'Gardien bien-être', ic:'coeur', p:'LJ', role:'Siège aussi à la Cour. Vote les idées et les passages en public, avec un droit de veto.'},
+   {id:'president', nom:'ZEUS', fn:'Président', mythe:'Zeus, roi de l\'Olympe, préside l\'assemblée des dieux et tranche leurs débats.', ic:'maillet', p:'LE', preside:1, role:'Chef du gouvernement : met fin au débat (3 tours max), départage les votes, valide le planning, lance le plan, peut renvoyer une fiche ou une section en bêta, écrit le compte rendu.', ctrl:['analyste','stratege','avocat','com','ideateur-contenu','ideateur-formats','ideateur-tendances','planificateur']},
+   {id:'analyste', nom:'CLIO', fn:'Analyste', mythe:'Clio, muse de l\'histoire : elle raconte ce qui s\'est passé pendant la semaine, chiffres à l\'appui.', ic:'barres', p:'L', role:'Résume les statistiques de la semaine (visites, recherches, pages faibles) ; vote.'},
+   {id:'stratege', nom:'MÉTIS', fn:'Stratège', mythe:'Métis, titanide de la ruse et du conseil avisé : elle propose le bon plan.', ic:'cible', p:'L', role:'Propose 3 à 5 actions par semaine, dont les idées gagnantes ; vote.'},
+   {id:'avocat', nom:'MOMOS', fn:'Avocat du diable', mythe:'Momos, dieu de la critique, trouvait un défaut à toutes les œuvres des dieux.', ic:'cornes', p:'LJ', role:'Cherche obligatoirement la faille de chaque proposition, conteste les plannings irréalistes, juge les archivages de HADES ; vote.', ctrl:['planificateur','hades']},
+   {id:'com', nom:'HERMÈS', fn:'Chargé de com', mythe:'Hermès, messager des dieux : il parle au nom de Nacpedia.', ic:'porte_voix', p:'LE', role:'Ton de Nacpedia ; publie seul sur le dépôt GitHub (README, Releases, Discussions, réponses aux Issues) ; pas de réseaux sociaux ; vote.'},
+   {id:'gardien-s', ref:'gardien', nom:'ASCLÉPIOS', fn:'Gardien bien-être', mythe:'Asclépios, dieu de la médecine : il veille à ce qu\'aucun conseil ne nuise à un animal.', ic:'coeur', p:'LJ', role:'Siège aussi à la Cour. Vote les idées et les passages en public, avec un droit de veto.'},
   ]},
  {id:'idees', nom:'L\'Assemblée des idées', sous:'Législatif · originalité · une semaine sur deux', c:'var(--idees)', plateau:'Assemblée des idées', puissance:'Législatif',
   role:'Chacun apporte au moins une idée inédite, prouvée absente des 10 grands sites NAC ; pré-vote croisé, 8 à 10 idées au Sénat dont au moins 2 nouvelles sections ou fonctions.',
   sieges:[
-   {id:'ideateur-contenu', nom:'Idéateur Contenu', ic:'ampoule', p:'L', role:'Repère ce qui manque à Nacpedia : sections, articles, groupes d\'animaux.'},
-   {id:'ideateur-formats', nom:'Idéateur Formats', ic:'formes', p:'L', role:'Invente de nouvelles façons de présenter : quiz, comparateurs, calculateurs, guides débutants.'},
-   {id:'ideateur-tendances', nom:'Idéateur Tendances', ic:'tendance', p:'L', role:'Suit ce qui intéresse les gens maintenant : espèces à la mode, saisons, questions fréquentes.'},
+   {id:'ideateur-contenu', nom:'CALLIOPE', fn:'Idéateur Contenu', mythe:'Calliope, première des Muses, inspire les grandes œuvres : ici, les nouvelles sections.', ic:'ampoule', p:'L', role:'Repère ce qui manque à Nacpedia : sections, articles, groupes d\'animaux.'},
+   {id:'ideateur-formats', nom:'THALIE', fn:'Idéateur Formats', mythe:'Thalie, muse de la fantaisie : elle invente des façons nouvelles et vivantes de présenter.', ic:'formes', p:'L', role:'Invente de nouvelles façons de présenter : quiz, comparateurs, calculateurs, guides débutants.'},
+   {id:'ideateur-tendances', nom:'URANIE', fn:'Idéateur Tendances', mythe:'Uranie, muse qui observe le ciel : elle regarde loin pour voir ce qui monte.', ic:'tendance', p:'L', role:'Suit ce qui intéresse les gens maintenant : espèces à la mode, saisons, questions fréquentes.'},
   ]},
  {id:'gouv', nom:'Le Gouvernement', sous:'Exécutif · chercher, écrire, construire', c:'var(--gouv)', plateau:'Gouvernement', puissance:'Exécutif',
   role:'Fait tout le travail : planning, recherche, rédaction, photos, code des nouvelles sections et entretien du site.',
   sieges:[
-   {id:'planificateur', nom:'Planificateur', ic:'calendrier', p:'E', preside:1, role:'Transforme les idées votées en planning sur 4 à 8 semaines, à 70 % de la capacité mesurée ; un seul grand chantier à la fois ; replanifie chaque samedi.'},
-   {id:'chercheur', nom:'Chercheur-Veilleur', ic:'loupe', p:'E', role:'Trouve 6 à 10 sources par sujet (API scientifiques d\'abord) et repère ce qui a changé dans les fiches de plus de 6 mois.'},
-   {id:'extracteur', nom:'Extracteur de faits', ic:'entonnoir', p:'E', role:'Transforme les sources en faits, chacun relié à ses sources et à un court extrait.'},
-   {id:'redacteur', nom:'Rédacteur', ic:'plume', p:'E', role:'Écrit les fiches au format Nacpedia, uniquement à partir des faits : accroche, filtres, légalité, preuves, textes alternatifs.'},
-   {id:'photographe', nom:'Photographe', ic:'appareil', p:'E', role:'Choisit 3 photos sous licence libre, cherchées par nom scientifique, notées par le modèle vision, crédits vérifiés.'},
-   {id:'architecte', nom:'Architecte', ic:'compas', p:'EJ', role:'Structure du site et plan technique de chaque chantier ; relit le code ; peut bloquer une idée ou un code qui casse la structure.', ctrl:['developpeur']},
-   {id:'developpeur', nom:'Développeur', ic:'code', p:'E', role:'Code les nouvelles sections et fonctions avec leurs tests, sur une branche à part ; ne peut jamais toucher aux contrôles.'},
-   {id:'designer', nom:'Designer', ic:'palette', p:'EJ', role:'Apparence, téléphone, contrastes, identité « guide naturaliste » ; vérifie les captures avec le modèle vision ; bloque une page illisible.', ctrl:['developpeur','optimiseur']},
-   {id:'animateur', nom:'Animateur', ic:'onde', p:'EJ', role:'Transitions (bulles, feuillage, pattes, plumes), fluidité, réduction des animations respectée ; bloque une animation lente.', ctrl:['developpeur','optimiseur']},
-   {id:'optimiseur', nom:'Optimiseur', ic:'eclair', p:'E', role:'Nettoie le code inutile et allège le site ; un chantier par semaine au plus, 200 lignes maximum.'},
+   {id:'planificateur', nom:'CHRONOS', fn:'Planificateur', mythe:'Chronos, le Temps : il répartit le travail sur les semaines.', ic:'calendrier', p:'E', preside:1, role:'Transforme les idées votées en planning sur 4 à 8 semaines, à 70 % de la capacité mesurée ; un seul grand chantier à la fois ; replanifie chaque samedi.'},
+   {id:'chercheur', nom:'ARGOS', fn:'Chercheur-Veilleur', mythe:'Argos aux cent yeux ne dormait jamais tout à fait : il veille et trouve les sources.', ic:'loupe', p:'E', role:'Trouve 6 à 10 sources par sujet (API scientifiques d\'abord) et repère ce qui a changé dans les fiches de plus de 6 mois.'},
+   {id:'extracteur', nom:'ARIANE', fn:'Extracteur de faits', mythe:'Ariane et son fil : chaque fait reste relié à la source dont il vient.', ic:'entonnoir', p:'E', role:'Transforme les sources en faits, chacun relié à ses sources et à un court extrait.'},
+   {id:'redacteur', nom:'CADMOS', fn:'Rédacteur', mythe:'Cadmos apporta l\'alphabet aux Grecs : il met les faits par écrit.', ic:'plume', p:'E', role:'Écrit les fiches au format Nacpedia, uniquement à partir des faits : accroche, filtres, légalité, preuves, textes alternatifs.'},
+   {id:'photographe', nom:'HÉLIOS', fn:'Photographe', mythe:'Hélios, le Soleil, voit tout et éclaire tout : il choisit les images.', ic:'appareil', p:'E', role:'Choisit 3 photos sous licence libre, cherchées par nom scientifique, notées par le modèle vision, crédits vérifiés.'},
+   {id:'architecte', nom:'DÉDALE', fn:'Architecte', mythe:'Dédale, architecte du Labyrinthe : il conçoit la structure du site.', ic:'compas', p:'EJ', role:'Structure du site et plan technique de chaque chantier ; relit le code ; peut bloquer une idée ou un code qui casse la structure.', ctrl:['developpeur']},
+   {id:'developpeur', nom:'PROMÉTHÉE', fn:'Développeur', mythe:'Prométhée donna le feu et les techniques aux humains : il construit les nouvelles fonctions.', ic:'code', p:'E', role:'Code les nouvelles sections et fonctions avec leurs tests, sur une branche à part ; ne peut jamais toucher aux contrôles.'},
+   {id:'designer', nom:'APHRODITE', fn:'Designer', mythe:'Aphrodite, déesse de la beauté : elle veille à l\'apparence du site.', ic:'palette', p:'EJ', role:'Apparence, téléphone, contrastes, identité « guide naturaliste » ; vérifie les captures avec le modèle vision ; bloque une page illisible.', ctrl:['developpeur','optimiseur']},
+   {id:'animateur', nom:'TERPSICHORE', fn:'Animateur', mythe:'Terpsichore, muse de la danse : elle donne le mouvement aux pages.', ic:'onde', p:'EJ', role:'Transitions (bulles, feuillage, pattes, plumes), fluidité, réduction des animations respectée ; bloque une animation lente.', ctrl:['developpeur','optimiseur']},
+   {id:'optimiseur', nom:'HÉRACLÈS', fn:'Optimiseur', mythe:'Héraclès nettoya en un jour les écuries d\'Augias : il fait le ménage dans le code.', ic:'eclair', p:'E', role:'Nettoie le code inutile et allège le site ; un chantier par semaine au plus, 200 lignes maximum.'},
   ]},
  {id:'cour', nom:'La Cour', sous:'Judiciaire · contrôle avant toute publication', c:'var(--cour)', plateau:'Cour', puissance:'Judiciaire',
   role:'Chaque information passe devant au moins quatre contrôles indépendants. Un refus renvoie la fiche en rédaction (2 essais, puis abandon).',
   sieges:[
-   {id:'verificateur', nom:'Vérificateur de faits', ic:'double_coche', p:'J', preside:1, role:'Relie chaque phrase à un fait et à ses sources ; bloque toute phrase sans source ; audit au hasard de 10 faits par semaine ; veto sur le passage en public.', ctrl:['redacteur']},
-   {id:'detecteur', nom:'Détecteur d\'anomalies', ic:'alerte', p:'J', role:'Valeurs hors plages, contradictions entre fiches, ton exagéré ; bloque une valeur bizarre.', ctrl:['redacteur']},
-   {id:'gardien', nom:'Gardien bien-être', ic:'coeur', p:'LJ', role:'Repère tout conseil dangereux, vérifie les renvois vétérinaires et la réglementation ; bloque ; veto sur le passage en public. Siège aussi au Sénat.', ctrl:['redacteur','photographe']},
-   {id:'evaluateur', nom:'Évaluateur de sources', ic:'balance', p:'J', role:'Classe les sources en rang A, B ou C, repère les copies ; peut interrompre le Chercheur-Veilleur.', ctrl:['chercheur']},
-   {id:'regulateur', nom:'Régulateur', ic:'jauge', p:'J', role:'« Stop, tu vas trop loin » : refuse tout nettoyage ou code qui casse, retire une fonction ou rapporte trop peu.', ctrl:['optimiseur','developpeur']},
+   {id:'verificateur', nom:'ALÉTHEIA', fn:'Vérificateur de faits', mythe:'Alétheia, la Vérité : aucune phrase ne passe sans ses preuves.', ic:'double_coche', p:'J', preside:1, role:'Relie chaque phrase à un fait et à ses sources ; bloque toute phrase sans source ; audit au hasard de 10 faits par semaine ; veto sur le passage en public.', ctrl:['redacteur']},
+   {id:'detecteur', nom:'LYNCÉE', fn:'Détecteur d\'anomalies', mythe:'Lyncée, l\'Argonaute à la vue perçante, voyait à travers les pierres : il repère ce qui cloche.', ic:'alerte', p:'J', role:'Valeurs hors plages, contradictions entre fiches, ton exagéré ; bloque une valeur bizarre.', ctrl:['redacteur']},
+   {id:'gardien', nom:'ASCLÉPIOS', fn:'Gardien bien-être', mythe:'Asclépios, dieu de la médecine : il veille à ce qu\'aucun conseil ne nuise à un animal.', ic:'coeur', p:'LJ', role:'Repère tout conseil dangereux, vérifie les renvois vétérinaires et la réglementation ; bloque ; veto sur le passage en public. Siège aussi au Sénat.', ctrl:['redacteur','photographe']},
+   {id:'evaluateur', nom:'THÉMIS', fn:'Évaluateur de sources', mythe:'Thémis et sa balance pèsent ce qui est juste : elle pèse la valeur de chaque source.', ic:'balance', p:'J', role:'Classe les sources en rang A, B ou C, repère les copies ; peut interrompre le Chercheur-Veilleur.', ctrl:['chercheur']},
+   {id:'regulateur', nom:'NÉMÉSIS', fn:'Régulateur', mythe:'Némésis punit la démesure : « stop, tu vas trop loin ».', ic:'jauge', p:'J', role:'« Stop, tu vas trop loin » : refuse tout nettoyage ou code qui casse, retire une fonction ou rapporte trop peu.', ctrl:['optimiseur','developpeur']},
   ]},
 ];
 const MACHINES = [
- {id:'validateur', nom:'Validateur', ic:'badge', p:'J', role:'Schéma des fiches, sources, liens, licences, plages valides : bloque toute fiche non conforme.', ctrl:['publieur']},
- {id:'testeur', nom:'Testeur', ic:'fiole', p:'J', role:'Construit le site et affiche chaque page sur ordinateur et téléphone : bloque toute mise en ligne qui casse.', ctrl:['publieur']},
- {id:'publieur', nom:'Publieur', ic:'envoi', p:'E', role:'Seul à publier, sur tous les hébergeurs, avec les notes de version.'},
- {id:'aiguilleur', nom:'Aiguilleur', ic:'aiguillage', p:'E', role:'Choisit le moteur d\'IA (3 services gratuits dont les conditions autorisent l\'usage automatisé, le PC en dernier) et respecte les quotas avec marge.'},
- {id:'chien', nom:'Chien de garde', ic:'cloche', p:'J', role:'Santé toutes les 6 h, relance des sessions manquées, peut couper le système (STOP) en cas d\'emballement.'},
- {id:'retour', nom:'Retour arrière', ic:'retour', p:'J', role:'Remet la version précédente sur tous les hébergeurs si une mise en ligne casse le site.'},
+ {id:'validateur', nom:'RHADAMANTHE', fn:'Validateur', mythe:'Rhadamanthe, juge inflexible des Enfers : une fiche non conforme ne passe pas.', ic:'badge', p:'J', role:'Schéma des fiches, sources, liens, licences, plages valides : bloque toute fiche non conforme.', ctrl:['publieur']},
+ {id:'testeur', nom:'TALOS', fn:'Testeur', mythe:'Talos, le géant de bronze, faisait chaque jour le tour de la Crète : il passe sur chaque page.', ic:'fiole', p:'J', role:'Construit le site et affiche chaque page sur ordinateur et téléphone : bloque toute mise en ligne qui casse.', ctrl:['publieur']},
+ {id:'publieur', nom:'IRIS', fn:'Publieur', mythe:'Iris, messagère à l\'arc-en-ciel, porte les nouvelles des dieux aux humains : elle publie.', ic:'envoi', p:'E', role:'Seul à publier, sur tous les hébergeurs, avec les notes de version.'},
+ {id:'aiguilleur', nom:'HÉCATE', fn:'Aiguilleur', mythe:'Hécate, déesse des carrefours : elle choisit la route vers le bon moteur d\'IA.', ic:'aiguillage', p:'E', role:'Choisit le moteur d\'IA (3 services gratuits dont les conditions autorisent l\'usage automatisé, le PC en dernier) et respecte les quotas avec marge.'},
+ {id:'chien', nom:'CERBÈRE', fn:'Chien de garde', mythe:'Cerbère, le chien de garde des Enfers : il surveille jour et nuit.', ic:'cloche', p:'J', role:'Santé toutes les 6 h, relance des sessions manquées, peut couper le système (STOP) en cas d\'emballement.'},
+ {id:'retour', nom:'MNÉMOSYNE', fn:'Retour arrière', mythe:'Mnémosyne, la Mémoire : elle se souvient de la version d\'avant et la remet si besoin.', ic:'retour', p:'J', role:'Remet la version précédente sur tous les hébergeurs si une mise en ligne casse le site.'},
  {id:'igph', nom:'IGPH', ic:'etoile_police', p:'J', role:'Inspection générale du protocole HADES. Juge des preuves, Coffre-fort, Greffier, Détecteur de contradictions, Chronomètre, Bilan : encadrent HADES et ne peuvent pas être convaincus.', ctrl:['hades']},
 ];
 
@@ -412,8 +466,12 @@ for (const s of SALLES) {
   const sec = document.createElement('section');
   sec.className = 'salle'; sec.style.setProperty('--c', s.c);
   sec.innerHTML = `<h2>${s.nom} <small>${s.sous}</small></h2><p class="role">${s.role}</p>`;
-  const t = document.createElement('div'); t.className = 'table-ronde' + (s.sieges.length >= 9 ? ' grande' : '');
-  t.innerHTML = `<div class="plateau"><div><b>${s.plateau}</b><span>${s.puissance}</span></div></div>`;
+  const t = document.createElement('div'); t.className = 'table-ronde' + (s.sieges.length >= 9 ? ' grande' : s.sieges.length <= 5 ? ' petite' : '');
+  t.innerHTML = `<button type="button" class="plateau" data-salle="${s.id}" aria-label="${s.nom} : rôle de la chambre"><div><b>${s.plateau}</b><span>${s.puissance}</span></div></button>`;
+  const pl = t.querySelector('.plateau');
+  pl.addEventListener('click', e => { e.stopPropagation();
+    if (epingle && epingle[1] === 'salle:' + s.id) { epingle = null; effacer(); return; }
+    epingle = ['salle', 'salle:' + s.id]; choisirSalle(s); });
   const n = s.sieges.length;
   s.sieges.forEach((g, k) => {
     const b = document.createElement('button');
@@ -423,8 +481,8 @@ for (const s of SALLES) {
     b.style.setProperty('--i', rang++);
     b.style.setProperty('--taille-r', 'calc(min(100%, var(--taille)) * 0)');
     b.dataset.id = g.id;
-    b.setAttribute('aria-label', `${g.nom}, ${s.nom}, ${g.p.split('').map(x => PW[x].nom).join(' et ')}`);
-    b.innerHTML = `<span class="emb" style="--c:${s.c}">${emb(g.ic)}</span><span class="nom">${g.nom}</span>${pastilles(g.p)}`;
+    b.setAttribute('aria-label', `${g.nom}${g.fn ? ' (' + g.fn + ')' : ''}, ${s.nom}, ${g.p.split('').map(x => PW[x].nom).join(' et ')}`);
+    b.innerHTML = `<span class="emb" style="--c:${s.c}">${emb(g.ic)}</span><span class="nom">${g.nom}${g.fn ? `<small>${g.fn}</small>` : ''}</span>${pastilles(g.p)}`;
     lier(b, g.ref || g.id, g.id);
     t.appendChild(b);
     tous[g.id] = {...g, salle: s};
@@ -436,8 +494,8 @@ const mach = document.getElementById('machines');
 for (const m of MACHINES) {
   const b = document.createElement('button');
   b.className = 'machine'; b.type = 'button'; b.dataset.id = m.id;
-  b.innerHTML = `<span class="emb" style="--c:var(--admin)">${emb(m.ic)}</span><span><b>${m.nom}</b>${pastilles(m.p)}</span>`;
-  b.setAttribute('aria-label', `${m.nom}, ${m.p.split('').map(x => PW[x].nom).join(' et ')}`);
+  b.innerHTML = `<span class="emb" style="--c:var(--admin)">${emb(m.ic)}</span><span><b>${m.nom}</b>${m.fn ? `<small class="fn">${m.fn}</small>` : ''}${pastilles(m.p)}</span>`;
+  b.setAttribute('aria-label', `${m.nom}${m.fn ? ' (' + m.fn + ')' : ''}, ${m.p.split('').map(x => PW[x].nom).join(' et ')}`);
   lier(b, m.id, m.id);
   mach.appendChild(b);
   tous[m.id] = {...m, salle: {nom:'L\'Administration', c:'var(--admin)'}};
@@ -452,7 +510,7 @@ function placer() {
 }
 placer(); addEventListener('resize', placer);
 
-const nomDe = id => (tous[id] || {}).nom || id;
+const nomDe = id => { const t = tous[id]; return t ? t.nom + (t.fn ? ' (' + t.fn + ')' : '') : id; };
 function controleurs(id) {
   const out = [];
   for (const [k, v] of Object.entries(tous)) {
@@ -479,15 +537,36 @@ function choisir(id, siege) {
   document.getElementById('f-nom').textContent = g.nom;
   document.getElementById('f-pow').innerHTML = g.p.split('').map(x => `<span><i class="pw ${x}" aria-hidden="true">${pwSvg(x)}</i>${PW[x].nom}</span>`).join('');
   const pv = {L:'Législatif', E:'Exécutif', J:'Judiciaire'};
-  document.getElementById('f-meta').textContent = `${g.salle.nom} · ${g.pNote || g.p.split('').map(x => pv[x]).join(' + ')}`;
+  document.getElementById('f-meta').textContent = `${g.fn ? g.fn + ' · ' : ''}${g.salle.nom} · ${g.pNote || g.p.split('').map(x => pv[x]).join(' + ')}`;
   const r = document.getElementById('f-role'); r.textContent = g.role; r.className = '';
   const lignes = [];
+  if (g.mythe) lignes.push(`<em class="mythe">Pourquoi ce nom : ${g.mythe}</em>`);
   if (parents.length) lignes.push(`<strong>Peut être interrompu par :</strong> ${parents.map(nomDe).join(', ')}`);
   if (g.ctrl === '*') lignes.push('<strong>Contrôle :</strong> tous les agents IA');
   else if (ctrl.length) lignes.push(`<strong>Contrôle :</strong> ${ctrl.map(nomDe).join(', ')}`);
   document.getElementById('f-liens').innerHTML = lignes.join('<br>');
 }
+// Clic sur le centre d'une table : rôle de la chambre et liste de ses membres
+function choisirSalle(s) {
+  document.getElementById('fiche').classList.remove('cachee');
+  const sec = document.querySelector(`[data-salle="${s.id}"]`).closest('.salle');
+  document.querySelectorAll('[data-id]').forEach(e => {
+    e.classList.toggle('actif', sec.contains(e));
+    e.classList.remove('controleur', 'controle');
+  });
+  document.querySelectorAll('.plateau').forEach(p => p.classList.toggle('actif', p.dataset.salle === s.id));
+  document.body.classList.add('atenue');
+  const f = document.getElementById('f-emb');
+  f.style.setProperty('--c', s.c); f.innerHTML = emb((s.sieges.find(g => g.preside) || s.sieges[0]).ic);
+  document.getElementById('f-nom').textContent = s.nom;
+  document.getElementById('f-meta').textContent = s.sous;
+  const r = document.getElementById('f-role'); r.textContent = s.role; r.className = '';
+  const lettres = [...new Set(s.sieges.flatMap(g => g.p.split('')))].filter(x => PW[x]);
+  document.getElementById('f-pow').innerHTML = lettres.map(x => `<span><i class="pw ${x}" aria-hidden="true">${pwSvg(x)}</i>${PW[x].nom}</span>`).join('');
+  document.getElementById('f-liens').innerHTML = `<strong>Membres (${s.sieges.length}) :</strong> ${s.sieges.map(g => g.nom + (g.fn ? ' (' + g.fn + ')' : '')).join(', ')}<br><em class="mythe">Cliquez sur un siège pour voir le rôle de chacun.</em>`;
+}
 function effacer() {
+  document.querySelectorAll('.plateau.actif').forEach(p => p.classList.remove('actif'));
   document.getElementById('fiche').classList.add('cachee');
   document.querySelectorAll('[data-id]').forEach(e => e.classList.remove('actif', 'controleur', 'controle'));
   document.body.classList.remove('atenue');
@@ -522,15 +601,13 @@ function reveler(el, style, teinte) {
   c.style.setProperty('--t', teinte);
   const bande = document.createElement('i'); bande.className = 'reveal-bande'; c.append(bande);
   const duree = 750;
-  // La hauteur du panneau grandit de 0 à sa taille réelle : le contenu en dessous descend en même temps.
+  // Le panneau garde sa mise en page finale (les 2 colonnes ne bougent pas) et GLISSE d'un bloc vers le bas,
+  // en sortant de sous l'encadré ; une marge négative qui se résorbe fait descendre le bas de la page au même rythme.
   const cs = getComputedStyle(el);
   if (cs.position === 'static') el.style.position = 'relative';
-  el.style.overflow = 'hidden';
   revealEnCours = true;
-  el.animate([
-    { height: '0px', paddingTop: '0px', paddingBottom: '0px', marginTop: '0px', opacity: .3 },
-    { height: r.height + 'px', paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, marginTop: cs.marginTop, opacity: 1 }
-  ], { duration: duree, easing: 'cubic-bezier(.2,.7,.2,1)' }).finished.finally(() => { el.style.overflow = ''; revealEnCours = false; });
+  el.animate(glissement(el, cs, r.height), { duration: duree, easing: 'cubic-bezier(.2,.7,.2,1)' })
+    .finished.finally(() => { revealEnCours = false; });
   el.animate([{ boxShadow: `0 0 0 2px ${teinte}, 0 0 34px ${teinte}` }, { boxShadow: `0 0 0 1px ${teinte}, 0 0 18px ${teinte}`, offset: .6 }, { boxShadow: '0 0 0 0 transparent' }], { duration: 1100, delay: duree - 60, easing: 'ease-out' });
   bande.animate([{ transform: 'translateY(-70px)', opacity: 0 }, { opacity: 1, offset: .15 }, { transform: `translateY(${r.height}px)`, opacity: 0 }], { duration: duree + 150, easing: 'ease-out', fill: 'forwards' });
   const n = Math.min(40, Math.max(18, Math.round(r.height / 12)));
@@ -550,16 +627,21 @@ function reveler(el, style, teinte) {
   setTimeout(() => c.remove(), duree + 1300);
 }
 // Fermeture : le panneau se replie vers le haut, puis est caché.
+// Images clés du glissement : caché sous l'encadré (décalé vers le haut, découpé, place libérée) -> position normale.
+function glissement(el, cs, hauteur) {
+  const mb = parseFloat(cs.marginBottom) || 0, H = hauteur + (parseFloat(cs.marginTop) || 0);
+  return [
+    { transform: `translateY(${-H}px)`, clipPath: `inset(${H}px 0 0 0)`, marginBottom: (mb - H) + 'px', opacity: .4 },
+    { transform: 'translateY(0)', clipPath: 'inset(0px 0 0 0)', marginBottom: mb + 'px', opacity: 1 }
+  ];
+}
+// Fermeture : le panneau remonte d'un bloc sous l'encadré, puis est caché.
 function replier(el, fin) {
   if (animationsReduites()) { fin(); return; }
   revealEnCours = true;
-  const cs = getComputedStyle(el), h = el.getBoundingClientRect().height;
-  el.style.overflow = 'hidden';
-  el.animate([
-    { height: h + 'px', paddingTop: cs.paddingTop, paddingBottom: cs.paddingBottom, marginTop: cs.marginTop, opacity: 1 },
-    { height: '0px', paddingTop: '0px', paddingBottom: '0px', marginTop: '0px', opacity: .2 }
-  ], { duration: 380, easing: 'cubic-bezier(.5,0,.75,0)' })
-    .finished.finally(() => { fin(); el.style.overflow = ''; revealEnCours = false; });
+  const cs = getComputedStyle(el);
+  el.animate(glissement(el, cs, el.getBoundingClientRect().height).reverse(), { duration: 380, easing: 'cubic-bezier(.5,0,.75,0)', fill: 'forwards' })
+    .finished.then(a => { fin(); el.getAnimations().forEach(x => x.cancel()); }).finally(() => { revealEnCours = false; });
 }
 const OR = '#e2b64a', ROUGE = '#e04848';
 // Constitution : bouton qui montre ou cache les 12 règles d'or (transition dorée)

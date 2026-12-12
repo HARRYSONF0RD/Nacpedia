@@ -1,0 +1,134 @@
+{
+  "_lisez_moi": "Schéma des fiches lu par le Validateur (outils/validateur.py). Tiré des fiches existantes et de notes/schema-*.md. Fichier protégé (Coffre-fort) : aucun agent ne le modifie. Un nouveau fichier de données ou un nouveau tag de filtre s'ajoute ici ET dans site/app.js (GROUPES_FILTRE).",
+  "communs": ["nom", "nomScientifique", "famille", "genre", "milieu", "regne", "type", "image", "niveauDifficulte", "accroche", "filtres", "origine", "caracteristiques", "comportement", "sources", "photosSecondaires", "legalite"],
+  "niveauDifficulte": ["Débutant", "Intermédiaire", "Expert"],
+  "fichiers": {
+    "poisson": {
+      "regne": ["Animaux"],
+      "milieu": ["Eau douce"],
+      "sections": {
+        "origine": ["region", "biotope"],
+        "caracteristiques": ["tailleAdulte", "esperanceDeVie", "zoneDeNage", "dimorphismeSexuel"],
+        "parametresEau": ["volumeMinimum", "dimensionsBacMin", "temperature", "pH", "gh", "kh"],
+        "comportement": ["sociabilite", "tailleGroupe", "cohabitation"]
+      },
+      "textes": ["amenagement", "alimentation", "reproduction"]
+    },
+    "plantes": {
+      "regne": ["Plantes"],
+      "milieu": ["Eau douce"],
+      "sans": ["comportement"],
+      "sections": {
+        "origine": ["region", "biotope"],
+        "caracteristiques": ["tailleAdulte", "vitesseCroissance", "positionBac", "modeDeCroissance"],
+        "parametresEau": ["temperature", "pH", "gh", "kh", "lumiere", "co2"],
+        "entretienEtPlantation": ["substrat", "fixation", "taille"]
+      },
+      "textes": ["compatibilite", "fertilisation", "multiplication"]
+    },
+    "terrarium": {
+      "regne": ["Reptiles"],
+      "sections": {
+        "origine": ["region", "biotope"],
+        "caracteristiques": ["tailleAdulte", "esperanceDeVie", "activite", "dimorphismeSexuel"],
+        "parametresTerrarium": ["dimensionsTerrariumMin", "temperatureJourChaud", "temperatureJourFroid", "temperatureNuit", "hygrometrie", "uvb", "substrat"],
+        "comportement": ["sociabilite", "tailleGroupe", "cohabitation"]
+      },
+      "textes": ["amenagement", "alimentation", "reproduction"],
+      "champsEnPlus": ["climat"]
+    },
+    "amphibiens": {
+      "regne": ["Amphibiens"],
+      "sections": {
+        "origine": ["region", "biotope"],
+        "caracteristiques": ["tailleAdulte", "esperanceDeVie", "activite", "dimorphismeSexuel"],
+        "parametresTerrarium": ["dimensionsTerrariumMin", "temperature", "hygrometrie", "uvb", "substrat"],
+        "parametresEau": ["partAquatique", "temperature", "pH", "qualite"],
+        "comportement": ["sociabilite", "tailleGroupe", "cohabitation"]
+      },
+      "textes": ["amenagement", "alimentation", "reproduction"],
+      "champsEnPlus": ["climat"]
+    },
+    "invertebres": {
+      "regne": ["Invertébrés"],
+      "sections": {
+        "origine": ["region", "biotope"],
+        "caracteristiques": ["tailleAdulte", "esperanceDeVie", "activite", "dimorphismeSexuel"],
+        "parametresTerrarium": ["dimensionsTerrariumMin", "temperature", "hygrometrie", "lumiere", "substrat"],
+        "comportement": ["sociabilite", "tailleGroupe", "cohabitation"]
+      },
+      "textes": ["amenagement", "alimentation", "reproduction"],
+      "champsEnPlus": ["climat"]
+    },
+    "mammiferes": {
+      "regne": ["Mammifères"],
+      "sections": {
+        "origine": ["region", "biotope"],
+        "caracteristiques": ["tailleAdulte", "poids", "esperanceDeVie", "activite", "dimorphismeSexuel"],
+        "parametresHabitat": ["logement", "temperature", "eclairage", "substrat", "equipement"],
+        "comportement": ["sociabilite", "tailleGroupe", "cohabitation"]
+      },
+      "textes": ["amenagement", "alimentation", "reproduction"]
+    },
+    "oiseaux": {
+      "regne": ["Oiseaux"],
+      "sections": {
+        "origine": ["region", "biotope"],
+        "caracteristiques": ["tailleAdulte", "poids", "esperanceDeVie", "activite", "dimorphismeSexuel"],
+        "parametresHabitat": ["logement", "temperature", "eclairage", "substrat", "equipement"],
+        "comportement": ["sociabilite", "tailleGroupe", "cohabitation"]
+      },
+      "textes": ["amenagement", "alimentation", "reproduction"]
+    }
+  },
+  "filtres": {
+    "_source": "copie de GROUPES_FILTRE (site/app.js) : groupe -> règnes concernés + tags autorisés",
+    "comportement": { "regnes": ["Animaux", "Mammifères", "Oiseaux", "Reptiles", "Invertébrés", "Amphibiens"], "tags": ["Banc", "Grégaire", "Solitaire", "Couple", "Territorial"] },
+    "zone": { "regnes": ["Animaux"], "tags": ["Surface", "Pleine eau", "Fond", "Terrestre"] },
+    "activite": { "regnes": ["Mammifères", "Oiseaux", "Reptiles", "Invertébrés", "Amphibiens"], "tags": ["Nocturne", "Diurne", "Crépusculaire"] },
+    "regime": { "regnes": ["Animaux", "Mammifères", "Oiseaux", "Reptiles", "Invertébrés", "Amphibiens"], "tags": ["Carnivore", "Insectivore", "Omnivore", "Herbivore / Algivore", "Folivore", "Granivore", "Détritivore", "Filtreur"] },
+    "positionBac": { "regnes": ["Plantes"], "tags": ["Premier plan", "Plan intermédiaire", "Arrière-plan", "Flottante", "Sur support"] },
+    "eclairage": { "regnes": ["Plantes"], "tags": ["Lumière faible", "Lumière modérée", "Lumière forte"] },
+    "co2": { "regnes": ["Plantes"], "tags": ["Sans CO2", "CO2 recommandé", "CO2 indispensable"], "unSeul": true },
+    "reglementation": { "regnes": ["*"], "tags": ["Interdit en UE"] }
+  },
+  "filtresObligatoires": {
+    "_lisez_moi": "Groupes où une fiche écrite par l'IA doit porter au moins un tag.",
+    "Animaux": ["zone", "regime"],
+    "Plantes": ["positionBac", "eclairage", "co2"],
+    "Reptiles": ["activite", "regime"],
+    "Amphibiens": ["activite", "regime"],
+    "Invertébrés": ["activite", "regime"],
+    "Mammifères": ["activite", "regime"],
+    "Oiseaux": ["activite", "regime"]
+  },
+  "nombresVerifies": {
+    "_lisez_moi": "Champs dont les nombres sont comparés à reference/plages-valides.json (python outils/validateur.py plages).",
+    "poisson": ["parametresEau.temperature", "parametresEau.pH", "parametresEau.gh", "parametresEau.kh"],
+    "plantes": ["parametresEau.temperature", "parametresEau.pH", "parametresEau.gh", "parametresEau.kh"],
+    "amphibiens": ["parametresEau.temperature", "parametresEau.pH", "parametresTerrarium.temperature", "parametresTerrarium.hygrometrie"],
+    "invertebres": ["parametresTerrarium.temperature", "parametresTerrarium.hygrometrie"],
+    "terrarium": ["parametresTerrarium.temperatureJourChaud", "parametresTerrarium.temperatureJourFroid", "parametresTerrarium.temperatureNuit", "parametresTerrarium.hygrometrie"],
+    "mammiferes": ["parametresHabitat.temperature"],
+    "oiseaux": ["parametresHabitat.temperature"]
+  },
+  "bornesAbsolues": {
+    "_lisez_moi": "Limites physiques : une plage valide ne les dépasse jamais. Marge = élargissement des valeurs observées.",
+    "temperature": { "min": -5, "max": 45, "marge": 2 },
+    "pH": { "min": 3, "max": 10, "marge": 0.5 },
+    "gh": { "min": 0, "max": 40, "marge": 3 },
+    "kh": { "min": 0, "max": 30, "marge": 3 },
+    "hygrometrie": { "min": 0, "max": 100, "marge": 5 }
+  },
+  "legendesInterdites": ["gros plan", "en banc", "individu isolé", "en groupe", "portrait", "de face", "de profil", "vue de", "vue du", "sur une branche", "sur un morceau", "sur une fleur", "bouche ouverte", "plan large", "photo"],
+  "legalite": {
+    "france": ["Libre", "Déclaration", "Autorisation"],
+    "citesAnnexe": ["Non listée", "I", "II", "III"],
+    "citesAnnexeUE": ["A", "B", "C", "D", "—"]
+  },
+  "redigePar": ["conseil-ia", "humain"],
+  "sujetsRangA": {
+    "_lisez_moi": "Entrées de preuves (préfixe du chemin) qui exigent au moins une source de rang A (règle d'or 1) : santé, alimentation, réglementation.",
+    "prefixes": ["alimentation", "legalite", "sante", "statutLegal", "alerteUE"]
+  }
+}

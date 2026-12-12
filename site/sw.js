@@ -73,6 +73,7 @@ self.addEventListener('fetch', (e) => {
   const chemin = rel(url.pathname);
   if (chemin === null || chemin === 'sw.js') return;
   if (FICHE.test(chemin) || PHOTO.test(chemin)) return; // fiches et photos : réseau + cache normal du navigateur
+  if (chemin.startsWith('fiches/') || chemin === 'sitemap.xml') return; // pages statiques des fiches (moteurs de recherche, liens partagés) : réseau
   if (req.mode !== 'navigate' && !COQUE.test(chemin)) return;
   e.respondWith(coque(req, url, chemin));
 });

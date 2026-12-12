@@ -30,7 +30,24 @@ jobs:
           path: .cache-images
           key: images-${{ hashFiles('site/images/**', 'scripts/images_avif.py') }}
           restore-keys: images-
+      # Contrôles (règle d'or 9 : rien n'est publié si un contrôle échoue)
+      - name: Validateur des fiches
+        run: python outils/validateur.py tout --rapport rapports/audit-validateur.md
+      - name: Tests du Validateur
+        run: python -m unittest tests.test_validateur
       - run: python scripts/construire.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Testeur du site (chaque page et chaque fiche dans Chrome)
+        run: node outils/testeur.mjs public --rapport rapports/testeur.json
+      - name: Rapports des contrôles
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapports-controles
+          path: rapports/
+          if-no-files-found: ignore
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

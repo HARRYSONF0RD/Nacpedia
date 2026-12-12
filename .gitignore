@@ -21,3 +21,6 @@ CLAUDE.md
 MAJ-PLAN-pour-le-redacteur.md
 rapport-verification.md
 archives/cloudflare/
+
+# Rapports des contrôles (Validateur, Testeur), refaits à chaque exécution
+rapports/

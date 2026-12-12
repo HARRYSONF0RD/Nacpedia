@@ -316,6 +316,10 @@
     let theme = null;
     if (fichier !== depuis && THEME_PAGE[fichier]) theme = THEME_PAGE[fichier]; // vers une page à thème (wiki, pages du site)
     else if (fichier.startsWith('index') && THEME_PAGE[depuis]) theme = THEME_PAGE[depuis]; // retour au portail
+    // Pages de fiches (fiches/*.html) : thème de la page en cours (celui du wiki), sinon le thème général.
+    if (!theme && u.pathname !== location.pathname && (u.pathname.includes('/fiches/') || location.pathname.includes('/fiches/'))) {
+      theme = THEMES[document.body.dataset.theme] ? document.body.dataset.theme : 'nacpedia';
+    }
     if (!theme || !THEMES[theme]) return;
     e.preventDefault();
     naviguer(theme, u.href);

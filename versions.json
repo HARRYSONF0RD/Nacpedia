@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.10.0",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Chaque fiche a maintenant sa propre page, trouvable sur Google, avec une page « Toutes les fiches » et un plan du site." },
+      { "pour": "public", "texte": "La page « Comment fonctionne ce site » explique d'où viennent les informations : de sites écrits par des humains, que les IA recoupent seulement, avec des réponses aux doutes les plus courants." },
+      { "pour": "public", "texte": "Chaque IA et chaque script porte un nom tiré de la mythologie, en lien avec son rôle." },
+      { "pour": "public", "texte": "Cliquer sur le centre d'une table (Sénat, Cour…) affiche le rôle de la chambre et ses membres." },
+      { "pour": "public", "texte": "La liste des 12 règles de la Constitution glisse d'un bloc ; les noms des sièges ne chevauchent plus le centre des tables." }
+    ]
+  },
+  {
     "version": "1.9.8",
     "date": "2026-12-12",
     "items": [
