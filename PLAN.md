@@ -24,7 +24,7 @@ Objectif : le système tourne **sans aucun PC allumé**, répartit le travail su
 | Rôle | Principal | Secours 1 | Secours 2 | Dernier recours |
 |---|---|---|---|---|
 | **Déclencheur** (lance les sessions à l'heure) | GitHub Actions (tâche planifiée `cron`) | Chien de garde Cloudflare (Cron Trigger d'un Worker gratuit) : s'il ne voit aucune session depuis 26 h, il relance le flux GitHub (`workflow_dispatch`) | Lancement manuel depuis le téléphone (bouton « Run workflow » de GitHub) | Planificateur de tâches du PC |
-| **Exécution** (là où tournent les agents) | **Mode B** : GitHub Actions (processeur seul, illimité pour un dépôt public, 6 h max par tâche) qui appelle les API gratuites (Groq, Workers AI, Gemini, Mistral) | — | — | **Mode C** : PC (Ollama) |
+| **Exécution** (là où tournent les agents) | **Mode B** : GitHub Actions (processeur seul, illimité pour un dépôt public, 6 h max par tâche) qui appelle les API gratuites (Groq, Workers AI, Gemini ; Mistral désactivé) | — | — | **Mode C** : PC (Ollama) |
 | **Moteur d'IA** | voir « Moteurs d'IA » (section 2) : 4 services en ligne | | | PC |
 | **Scripts sans IA** (Validateur, Testeur, Publieur, stats, chien de garde) | GitHub Actions | — | — | PC |
 | **Hébergement du site** | GitHub Pages | Cloudflare Pages (compte existant) | GitLab Pages | — |
@@ -69,7 +69,7 @@ Le fichier `STOP` à la racine du dépôt coupe toutes les sessions. Ce n'est pa
 | Élément | Choix | Remarque |
 |---|---|---|
 | PC (dernier recours) | i7-4790 + RTX 3050 | Pas besoin d'être allumé ; sert seulement si tous les services en ligne sont indisponibles |
-| Moteur d'IA | API gratuites (Groq, Workers AI, Gemini, Mistral) + Ollama sur le PC en dernier recours | Voir « Moteurs d'IA » ci-dessous |
+| Moteur d'IA | API gratuites (Groq, Workers AI, Gemini ; Mistral désactivé) + Ollama sur le PC en dernier recours | Voir « Moteurs d'IA » ci-dessous |
 | Modèle texte (8 Go) | Qwen3.5 9B, Q4_K_M | Tâches critiques |
 | Petit modèle texte | Qwen3.5 4B | Seul modèle texte si 6 Go ; sinon tâches simples |
 | Modèle vision | Qwen3-VL 7B, Q4_K_M | Juge seulement la qualité d'une photo |
@@ -86,7 +86,7 @@ Les agents n'appellent jamais un service précis : ils passent par un seul outil
 | 1 | **Groq** (API) | Très rapide ; modèles ouverts (Llama, Qwen…) ; **pas d'entraînement sur nos données** | Limites par minute et par jour selon le modèle (≈ 1 000 à ≈ 14 400 requêtes/jour) : chiffres exacts dans la console |
 | 2 | **Cloudflare Workers AI** | Compte déjà existant ; pas d'entraînement ; s'arrête sans facturer | 10 000 « neurones »/jour (quelques dizaines de réponses) ; certains modèles devenus payants en juillet 2026 |
 | 3 | **Google AI Studio / Gemini** (API) | Bon niveau de rédaction en français ; vision (photos) | Précautions : l'offre gratuite sert à l'entraînement et peut être relue par des humains → **uniquement du contenu public** ; jamais d'ancrage Google Search/Maps ; jamais d'appel depuis le navigateur des visiteurs |
-| 4 | **Mistral** (La Plateforme, offre « Experiment ») | Entreprise française, bon français | Débit limité ; les requêtes peuvent servir à l'entraînement → contenu public seulement ; politique d'usage relue le 2026-12-12 (version du 11/06/2026) : aucun interdit sur l'usage automatisé, mais elle interdit les « conseils professionnels » (santé, interprétation du droit) → **jamais utilisé pour les parties santé, maladies et légalité des fiches** ; ces parties passent par les autres moteurs |
+| 4 | ~~**Mistral**~~ (**désactivé le 2026-12-12** : l'API demande un abonnement, HTTP 402) (La Plateforme, offre « Experiment ») | Entreprise française, bon français | Débit limité ; les requêtes peuvent servir à l'entraînement → contenu public seulement ; politique d'usage relue le 2026-12-12 (version du 11/06/2026) : aucun interdit sur l'usage automatisé, mais elle interdit les « conseils professionnels » (santé, interprétation du droit) → **jamais utilisé pour les parties santé, maladies et légalité des fiches** ; ces parties passent par les autres moteurs |
 | 5 | **PC local — dernier recours** (Ollama, Qwen3.5 9B/4B, Qwen3-VL 7B) | Toujours disponible, aucun quota, rien ne sort du PC ; utilisé **seulement si tous les services en ligne sont saturés ou en panne** | RTX 3050 : modèles plus petits ; garde-fous de température (ci-dessous) |
 
 **Retirés le 2026-12-12 après lecture des conditions officielles** (détail et citations : `notes/verification-cgu.md`) : Kaggle (usage limité à l'apprentissage automatique / science des données, « personnel, non commercial »), Google Colab (gratuit prévu pour l'interactif, pas de lancement automatique), Cerebras (simple essai de 30 jours avec moyen de paiement), Hugging Face Inference (plus de crédit gratuit), GitHub Models (fermé le 2026-07-30), OpenRouter (conditions : achat de crédits requis), Netlify (conditions floues), Codeberg (interdit les projets en grande partie générés par IA). Conséquence : plus de GPU en ligne ; tout passe par les API, le travail par session est calibré sur leurs quotas.

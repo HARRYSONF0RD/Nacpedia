@@ -45,7 +45,8 @@
     },
     {
       "nom": "mistral",
-      "actif": true,
+      "actif": false,
+      "desactive": "2026-12-12 : l'API renvoie HTTP 402 « You need a subscription » (billing_no_api_budget_configured) : plus d'accès gratuit sans abonnement → désactivé (règle d'or 8). À réactiver seulement si une offre gratuite sans carte revient.",
       "url": "https://api.mistral.ai/v1/chat/completions",
       "cle_env": "MISTRAL_API_KEY",
       "modele": "mistral-small-latest",
