@@ -97,6 +97,7 @@ Règles de l'Aiguilleur :
 - **Ce qui sort du PC** : uniquement du contenu public (pages web lues, fiches, consignes des agents). Jamais de jeton, de mot de passe, de donnée de compte ni de signalement nominatif.
 - **Rôles critiques** (Vérificateur, Détecteur, Gardien, Président, GAIA, HADES) : jamais confiés à un modèle plus petit que le 9B ; à défaut, la tâche attend la session suivante.
 - **Un même agent garde le même moteur pendant toute une tâche** (pas de changement au milieu d'une fiche) ; le rapport note quel moteur a servi pour chaque agent.
+- **Contrôle croisé** (ajout du 2026-12-12, revue d'architecture) : l'Aiguilleur ne donne jamais à un contrôleur (Évaluateur, Vérificateur, Détecteur, Gardien) la même famille de modèle que celle qui a produit le travail contrôlé (gpt-oss chez Groq, Llama chez Workers AI, Gemini). Aucune autre famille disponible = le contrôle attend la session suivante.
 - **Compteur de quotas** (`cache/quotas.json`) : l'Aiguilleur compte chaque requête, chaque jeton et chaque heure de calcul, par service, et applique les **limites de marge** ci-dessous (réglables dans `config/moteurs.json`).
 
 #### Limites de marge (on n'utilise jamais tout le quota gratuit)
@@ -181,7 +182,7 @@ Les modèles ne naviguent pas : des outils Python vont sur le web et leur rappor
 
 ## 5. Le conseil des agents
 
-23 agents IA (dont le Planificateur et le Développeur, ajoutés le 2026-12-12) et 5 scripts sans IA. Chaque information passe par au moins quatre contrôles indépendants. Chaque agent = le même modèle avec un rôle, une consigne (`prompts/<agent>.md`) et une réponse JSON vérifiée par un schéma.
+23 agents IA (dont le Planificateur et le Développeur, ajoutés le 2026-12-12) et 5 scripts sans IA. Chaque information passe par au moins quatre contrôles indépendants. Chaque agent = un modèle avec un rôle, une consigne (`prompts/<agent>.md`) et une réponse JSON vérifiée par un schéma. **Contrôle croisé** (ajout du 2026-12-12) : un contrôleur n'utilise jamais la même famille de modèle que l'agent qu'il contrôle (`regles-nacpedia.md` § 3.8).
 
 ### Décider
 | Agent | Rôle | Reçoit | Produit | Bloque |
@@ -242,13 +243,13 @@ Le conseil est **autonome** : il choisit, planifie, code et publie seul. Aucun h
 |---|---|---|---|
 | Chercheur-Veilleur | Repère ce qui a changé dans les fiches de plus de 6 mois (taxonomie, UICN, réglementation) ; trouve 6 à 10 sources par sujet, API d'abord | Sources candidates, liste des mises à jour | Non |
 | Évaluateur de sources | Juge les sources que le script de pré-notation (liste de domaines) n'a pas su classer ; repère les copies | Sources retenues, rang A/B/C | Oui |
-| Extracteur de faits | Transforme les sources en faits, chacun relié à ses sources et à un court extrait | Liste de faits sourcés | Non |
+| Extracteur de faits | Transforme les sources en faits, chacun relié à ses sources et à un court extrait **copié mot pour mot** ; un script sans IA vérifie que l'extrait figure dans la page source téléchargée (textes normalisés : espaces, apostrophes, guillemets, tirets, entités HTML, casse), sinon le fait est rejeté (`regles-nacpedia.md` § 3.7) | Liste de faits sourcés | Non |
 
 ### Écrire et contrôler
 | Agent | Rôle | Produit | Bloque |
 |---|---|---|---|
 | Rédacteur | Écrit la fiche **uniquement à partir des faits**, au format actuel (schéma du règne), avec `accroche`, `filtres`, `legalite`, `preuves`, `alt` | Brouillon JSON | Non |
-| Vérificateur de faits | Relie chaque phrase à un fait et à ses sources | Phrases orphelines | Oui |
+| Vérificateur de faits | Relie chaque phrase à un fait et à ses sources, en comparant la phrase à **l'extrait original** de la source | Phrases orphelines | Oui |
 | Détecteur d'anomalies | Valeurs hors plages, contradictions entre fiches, ton exagéré, filtres incohérents avec le texte | Anomalies | Oui |
 | Gardien bien-être | Conseils dangereux, renvois vétérinaires, réglementation, règle « rester général » en terrariophilie | Alertes | Oui |
 | Photographe | Choisit les photos (section 8) | Photos + crédits | Non |

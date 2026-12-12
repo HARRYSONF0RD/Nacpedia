@@ -16,7 +16,7 @@ Nacpedia rassemble des fiches d'espèces claires et sourcées pour les passionn�
 - **Des fiches vérifiables** : chaque fiche cite au moins 3 sources et montre 3 photos sous licence libre (Wikimedia Commons), avec leurs auteurs.
 - **La légalité indiquée** : chaque fiche précise si l'espèce peut être détenue (règlement européen sur les espèces invasives, protections nationales citées avec leur source).
 - **Recherche tolérante aux fautes** et **filtres à cocher** (taille, difficulté, comportement…).
-- **Utilisable hors ligne** : le site s'installe comme une application sur téléphone ou PC.
+- **Installable** comme une application sur téléphone ou PC (une connexion internet reste nécessaire).
 
 Le site ne parle que d'espèces détenues en aquarium, terrarium ou cage. Il ne présente pas d'espèces sauvages seules et ne fait pas la promotion d'espèces interdites dans l'Union européenne.
 
@@ -47,6 +47,8 @@ python -m http.server 8000 --directory public
 
 Puis ouvrir http://localhost:8000.
 
-## Photos et sources
+## Licence, photos et sources
 
-Les photos viennent de **Wikimedia Commons** et restent la propriété de leurs auteurs, sous la licence indiquée sur chaque fiche. Les textes des fiches résument les sources citées en bas de chaque fiche.
+- **Code** : sous [licence MIT](LICENSE).
+- **Photos** : elles viennent de **Wikimedia Commons** et restent la propriété de leurs auteurs, sous la licence indiquée sur chaque fiche. La licence MIT ne s'applique pas à elles.
+- **Textes des fiches** : ils résument les sources citées en bas de chaque fiche.

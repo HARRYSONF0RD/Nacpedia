@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.0",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "L'application ne télécharge plus les fiches et les photos pour le hors ligne : elle les lit sur internet, comme le site. L'espace qu'elles occupaient sur l'appareil est libéré à cette mise à jour." }
+    ]
+  },
+  {
     "version": "1.8.1",
     "date": "2026-10-16",
     "items": [
