@@ -176,10 +176,13 @@ class SurInternet(unittest.TestCase):
         self.assertIn(str(apis.gbif("Eublepharis macularius")["cle_gbif"]),
                       apis.wikidata("Eublepharis macularius")["ids"]["gbif"])
 
-    def test_uicn_via_wikidata(self):
+    def test_uicn_gbif_et_wikidata(self):
         self.assertEqual(apis.uicn("Eublepharis macularius")["categorie"], "LC")
         self.assertEqual(apis.uicn("Psittacus erithacus")["categorie"], "EN")
-        self.assertIn("iucnredlist.org", apis.uicn("Ambystoma mexicanum")["source"]["lien"])
+        axolotl = apis.uicn("Ambystoma mexicanum")
+        self.assertEqual((axolotl["categorie_gbif"], axolotl["concordance"]), ("CR", True), "GBIF et Wikidata d'accord")
+        self.assertIn("iucnredlist.org", axolotl["source"]["lien"])
+        self.assertEqual(apis.uicn("Paracheirodon innesi")["categorie"], "LC", "absent de Wikidata, trouvé par GBIF")
 
     def test_inaturalist(self):
         self.assertEqual(apis.inaturalist("Eublepharis macularius")["id_inaturalist"], 34675)

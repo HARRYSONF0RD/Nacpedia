@@ -9,7 +9,8 @@ Plus fiables qu'une recherche web : on les interroge d'abord. Chaque réponse po
 - `wikipedia(titre)` : résumé d'un article (Wikipédia, rang B, à recouper) ;
 - `wikidata(nom)`    : identifiants (GBIF, iNaturalist, NCBI…) et statut UICN (Wikidata, rang B) ;
 - `speciesplus(nom)` : annexes CITES et UE (Species+, rang A) — jeton SPECIESPLUS_TOKEN ;
-- `uicn(nom)`        : catégorie de la Liste rouge UICN, lue dans Wikidata (pas de clé UICN).
+- `uicn(nom)`        : catégorie de la Liste rouge UICN : jeu de données officiel sur GBIF (CC BY 4.0),
+                       recoupé avec Wikidata (pas de clé de l'API UICN).
 
 Réponses gardées 7 jours dans cache/pages/ ; 1 requête par seconde au plus par site.
 
@@ -221,19 +222,37 @@ def speciesplus(nom):
     }
 
 
-# --- UICN (Liste rouge), via Wikidata -------------------------------------------------------------
+# --- UICN (Liste rouge), via GBIF et Wikidata -----------------------------------------------------
 # Décision du 2026-12-12 : pas de clé de l'API UICN (conditions : mission conservation, cache à faire
-# autoriser). Le statut vient de Wikidata (CC0) ; la fiche cite la Liste rouge et renvoie vers son site.
+# autoriser). Source principale : le jeu de données officiel de la Liste rouge republié par GBIF
+# (CC BY 4.0, DOI 10.15468/0qnb58). Recoupement : Wikidata (CC0). Un désaccord est signalé, jamais tranché ici.
+
+CODES_UICN = ("LC", "NT", "VU", "EN", "CR", "EW", "EX", "DD", "NE")
+
 
 def uicn(nom):
-    w = wikidata(nom)
-    if not w["statut_uicn"]:
-        raise Introuvable(f"pas de statut UICN dans Wikidata pour « {nom} »")
+    cle = gbif(nom)["cle_gbif"]
+    try:
+        g = _json(f"https://api.gbif.org/v1/species/{cle}/iucnRedListCategory")
+    except Introuvable:
+        g = {}
+    categorie = g.get("code") if g.get("code") in CODES_UICN else None
+    try:
+        recoupe = wikidata(nom)["statut_uicn"]
+    except Introuvable:
+        recoupe = None
+    if not categorie and not recoupe:
+        raise Introuvable(f"aucun statut UICN pour « {nom} » (GBIF, Wikidata)")
+    id_uicn = g.get("iucnTaxonID")
     return {
-        "categorie": w["statut_uicn"],
-        "via": w["source"],
-        "source": {"nom": "UICN. Liste rouge UICN des espèces menacées",
-                   "lien": "https://www.iucnredlist.org/search?query=" + urllib.parse.quote(nom)},
+        "categorie": categorie or recoupe,
+        "categorie_gbif": categorie,
+        "categorie_wikidata": recoupe,
+        "concordance": None if not (categorie and recoupe) else categorie == recoupe,
+        "id_uicn": id_uicn,
+        "source": {"nom": "UICN. Liste rouge UICN des espèces menacées (jeu de données publié sur GBIF, CC BY 4.0)",
+                   "lien": "https://www.iucnredlist.org/search?query=" + urllib.parse.quote(nom),
+                   "doi": "https://doi.org/10.15468/0qnb58"},
     }
 
 # --- Ligne de commande ----------------------------------------------------------------------------
