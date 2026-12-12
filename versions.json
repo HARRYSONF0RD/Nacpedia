@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.1",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : passer la souris d'un siège à l'autre de l'organigramme ne fait plus clignoter l'affichage." }
+    ]
+  },
+  {
     "version": "1.9.0",
     "date": "2026-12-12",
     "items": [

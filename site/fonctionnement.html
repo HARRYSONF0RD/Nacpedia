@@ -369,15 +369,18 @@ const tous = {};
 // Survol / focus = affichage temporaire ; clic = sélection épinglée
 let epingle = null;
 const accueil = {};
+// Quitter un siège n'efface rien : la fiche du dernier siège survolé reste affichée tant que la souris est dans l'organigramme
+// (tables + administration). Elle ne s'efface qu'en sortant de l'organigramme : passer d'un siège à l'autre ne clignote plus.
+let delaiQuitter = null;
+const quitterOrganigramme = () => { if (epingle) choisir(...epingle); else effacer(); };
 function lier(b, id, siege) {
-  const voir = () => choisir(id, siege);
+  const voir = () => { clearTimeout(delaiQuitter); choisir(id, siege); };
   b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') voir(); });
   b.addEventListener('focus', voir);
   b.addEventListener('click', e => { e.stopPropagation();
     if (epingle && epingle[1] === siege) { epingle = null; effacer(); return; }
     epingle = [id, siege]; voir(); });
   const quitter = () => { if (epingle) choisir(...epingle); else effacer(); };
-  b.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') quitter(); });
   b.addEventListener('blur', quitter);
 }
 const emb = (ic) => `<svg viewBox="0 0 24 24" aria-hidden="true">${I[ic]}</svg>`;
@@ -416,6 +419,10 @@ for (const m of MACHINES) {
   lier(b, m.id, m.id);
   mach.appendChild(b);
   tous[m.id] = {...m, salle: {nom:'L\'Administration', c:'var(--admin)'}};
+}
+for (const zone of [salles, mach]) {
+  zone.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') clearTimeout(delaiQuitter); });
+  zone.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') { clearTimeout(delaiQuitter); delaiQuitter = setTimeout(quitterOrganigramme, 250); } });
 }
 
 // Rayon des sièges : calculé d'après la taille réelle de chaque table
