@@ -18,7 +18,7 @@
       "modele": "openai/gpt-oss-120b",
       "taille_b": 120,
       "sujets_interdits": [],
-      "quota": {"par_minute": null, "par_jour": null, "verifie_le": null, "source": "https://console.groq.com/settings/limits"},
+      "quota": {"par_minute": null, "par_jour": 1000, "jetons_par_minute": 8000, "verifie_le": "2026-12-12", "source": "entêtes x-ratelimit renvoyés par l'API (test du 2026-12-12)"},
       "conditions": "Vérifiées le 2026-12-12 : usage automatisé autorisé, pas d'entraînement sur nos données."
     },
     {
