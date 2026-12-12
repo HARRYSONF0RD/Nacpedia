@@ -1,0 +1,252 @@
+"""Aiguilleur des moteurs d'IA de Nacpedia (script sans IA, PLAN.md section 2).
+
+Les agents n'appellent jamais un service précis : ils appellent `demander()`.
+L'Aiguilleur essaie les moteurs dans l'ordre de config/moteurs.json et passe au
+suivant si l'un est en panne, saturé, en pause ou interdit pour le sujet.
+
+Règles appliquées :
+- marges : 50 % du quota par minute, 70 % du quota par jour ;
+- quota inconnu : 1 requête toutes les 5 s, 300 par jour au plus ;
+- erreur 429 : attentes 30 s / 2 min / 10 min, puis pause 24 h et plafond
+  abaissé à 70 % de la limite constatée ;
+- sujets interdits par moteur (Mistral : santé, maladies, légalité) ;
+- rôles critiques : jamais un modèle de moins de 9 milliards de paramètres ;
+- le PC (Ollama) seulement en dernier recours ;
+- les clés viennent des variables d'environnement (Secrets GitHub ou .env),
+  ne sont jamais écrites ni affichées.
+
+Utilisation :
+    python outils/moteur.py --test        essaie chaque moteur (petite question)
+    python outils/moteur.py "question"    pose une question via l'Aiguilleur
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+CONFIG = RACINE / "config" / "moteurs.json"
+QUOTAS = RACINE / "cache" / "quotas.json"
+TAILLE_MIN_CRITIQUE = 9
+
+
+class AucunMoteur(Exception):
+    """Aucun moteur disponible : la tâche attend la session suivante."""
+
+
+class ErreurMoteur(Exception):
+    def __init__(self, message, code=None, limite=None):
+        super().__init__(message)
+        self.code = code
+        self.limite = limite
+
+
+def charger_config():
+    return json.loads(CONFIG.read_text(encoding="utf-8"))
+
+
+def aujourd_hui():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def charger_quotas():
+    try:
+        q = json.loads(QUOTAS.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        q = {}
+    if q.get("jour") != aujourd_hui():  # nouveau jour : compteurs remis à zéro, pauses gardées
+        q = {"jour": aujourd_hui(), "services": {n: {"pause_jusqu_a": s.get("pause_jusqu_a", 0),
+                                                       "plafond_appris": s.get("plafond_appris")}
+                                                   for n, s in q.get("services", {}).items()}}
+    q.setdefault("services", {})
+    return q
+
+
+def sauver_quotas(q):
+    QUOTAS.parent.mkdir(parents=True, exist_ok=True)
+    QUOTAS.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def etat(q, nom):
+    s = q["services"].setdefault(nom, {})
+    for k, v in (("requetes", 0), ("jetons", 0), ("minute", []), ("pause_jusqu_a", 0),
+                 ("plafond_appris", None), ("echecs_429", 0)):
+        s.setdefault(k, v)
+    return s
+
+
+def plafonds(moteur, marges, s):
+    """(par minute, par jour, délai minimum en s) après marges."""
+    if moteur.get("dernier_recours"):
+        return None, None, 0
+    off = moteur.get("quota", {})
+    pm, pj = off.get("par_minute"), off.get("par_jour")
+    if s.get("plafond_appris"):
+        pj = min(pj or s["plafond_appris"], s["plafond_appris"])
+    if pm is None and pj is None:
+        return None, marges["inconnu_max_jour"], marges["inconnu_delai_s"]
+    pm = max(1, int(pm * marges["par_minute"])) if pm else None
+    pj = max(1, int(pj * marges["par_jour"])) if pj else None
+    delai = 60 / pm if pm else marges["inconnu_delai_s"]
+    return pm, pj, delai
+
+
+def disponible(moteur, marges, s, sujet, critique):
+    """Renvoie None si utilisable, sinon la raison (en français)."""
+    if not moteur.get("actif", True):
+        return "désactivé"
+    if sujet and sujet in moteur.get("sujets_interdits", []):
+        return f"interdit pour le sujet « {sujet} »"
+    if critique and moteur.get("taille_b", 0) < TAILLE_MIN_CRITIQUE:
+        return "modèle trop petit pour un rôle critique"
+    cle = moteur.get("cle_env")
+    if cle and not os.environ.get(cle):
+        return f"clé {cle} absente"
+    if s["pause_jusqu_a"] > time.time():
+        return "en pause après des erreurs 429"
+    _, pj, _ = plafonds(moteur, marges, s)
+    if pj is not None and s["requetes"] >= pj:
+        return "quota du jour atteint (marge)"
+    return None
+
+
+def attendre_debit(moteur, marges, s):
+    pm, _, delai = plafonds(moteur, marges, s)
+    maintenant = time.time()
+    s["minute"] = [t for t in s["minute"] if t > maintenant - 60]
+    if s["minute"] and maintenant - s["minute"][-1] < delai:
+        time.sleep(delai - (maintenant - s["minute"][-1]))
+    if pm is not None and len(s["minute"]) >= pm:
+        time.sleep(max(0, 60 - (time.time() - s["minute"][0])))
+
+
+def url_de(moteur):
+    url = moteur["url"]
+    if "{CLOUDFLARE_ACCOUNT_ID}" in url:
+        compte = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "")
+        if not compte:
+            raise ErreurMoteur("CLOUDFLARE_ACCOUNT_ID absent")
+        url = url.replace("{CLOUDFLARE_ACCOUNT_ID}", compte)
+    return url
+
+
+def appeler(moteur, messages, max_jetons, temperature, delai_max=120):
+    """Un appel au format OpenAI. Renvoie (texte, jetons utilisés, entêtes de limites)."""
+    corps = {"model": moteur["modele"], "messages": messages,
+             "max_tokens": max_jetons, "temperature": temperature}
+    entetes = {"Content-Type": "application/json", "User-Agent": "nacpedia-aiguilleur"}
+    if moteur.get("cle_env"):
+        entetes["Authorization"] = "Bearer " + os.environ[moteur["cle_env"]]
+    req = urllib.request.Request(url_de(moteur), data=json.dumps(corps).encode(), headers=entetes)
+    try:
+        with urllib.request.urlopen(req, timeout=delai_max) as r:
+            rep = json.loads(r.read().decode("utf-8"))
+            limites = {k: v for k, v in r.headers.items() if "ratelimit" in k.lower()}
+    except urllib.error.HTTPError as e:
+        limite = e.headers.get("x-ratelimit-limit-requests") if e.headers else None
+        detail = e.read()[:300].decode("utf-8", "replace")
+        raise ErreurMoteur(f"HTTP {e.code} : {detail}", code=e.code,
+                           limite=int(limite) if limite and limite.isdigit() else None)
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        raise ErreurMoteur(f"injoignable : {e}")
+    try:
+        texte = rep["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        raise ErreurMoteur("réponse illisible : " + json.dumps(rep)[:300])
+    jetons = (rep.get("usage") or {}).get("total_tokens", 0)
+    return texte, jetons, limites
+
+
+def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=0.3,
+             moteur_impose=None, journal=print):
+    """Pose la question au premier moteur disponible.
+
+    messages : liste {"role", "content"} (contenu PUBLIC uniquement).
+    sujet : ex. "sante", "maladies", "legalite" (exclut les moteurs qui l'interdisent).
+    critique : rôle critique (Vérificateur, Gardien…) → modèle ≥ 9B.
+    moteur_impose : garder le même moteur pendant toute une tâche (PLAN : pas de
+                    changement au milieu d'une fiche) ; s'il échoue, AucunMoteur.
+    Renvoie {"texte", "moteur", "modele", "jetons"}.
+    """
+    cfg = charger_config()
+    marges = cfg["marges"]
+    q = charger_quotas()
+    moteurs = cfg["moteurs"]
+    if moteur_impose:
+        moteurs = [m for m in moteurs if m["nom"] == moteur_impose]
+    en_ligne = [m for m in moteurs if not m.get("dernier_recours")]
+    recours = [m for m in moteurs if m.get("dernier_recours")]
+    raisons = {}
+    for moteur in en_ligne + recours:
+        nom = moteur["nom"]
+        s = etat(q, nom)
+        raison = disponible(moteur, marges, s, sujet, critique)
+        if raison:
+            raisons[nom] = raison
+            continue
+        for essai, attente in enumerate(marges["attentes_429_s"] + [None]):
+            attendre_debit(moteur, marges, s)
+            s["minute"].append(time.time())
+            s["requetes"] += 1
+            sauver_quotas(q)
+            try:
+                texte, jetons, _ = appeler(moteur, messages, max_jetons, temperature)
+            except ErreurMoteur as e:
+                if e.code == 429 and attente is not None:
+                    journal(f"[aiguilleur] {nom} : trop de requêtes, nouvel essai dans {attente} s")
+                    time.sleep(attente)
+                    continue
+                if e.code == 429:
+                    s["pause_jusqu_a"] = time.time() + marges["pause_apres_429_h"] * 3600
+                    constatee = e.limite or s["requetes"]
+                    s["plafond_appris"] = max(1, int(constatee * marges["baisse_apres_429"]))
+                    raisons[nom] = "429 répétés : pause 24 h"
+                else:
+                    raisons[nom] = str(e)[:200]
+                sauver_quotas(q)
+                break
+            s["jetons"] += jetons
+            s["echecs_429"] = 0
+            sauver_quotas(q)
+            return {"texte": texte, "moteur": nom, "modele": moteur["modele"], "jetons": jetons}
+    raise AucunMoteur("aucun moteur disponible : " + "; ".join(f"{k} = {v}" for k, v in raisons.items()))
+
+
+def tester():
+    """Essaie chaque moteur un par un avec une petite question. Code de sortie 1 si aucun ne répond."""
+    cfg = charger_config()
+    question = [{"role": "user", "content": "Réponds uniquement par le mot : OK"}]
+    ok = 0
+    for m in cfg["moteurs"]:
+        if not m.get("actif", True):
+            print(f"- {m['nom']} : désactivé")
+            continue
+        cle = m.get("cle_env")
+        if cle and not os.environ.get(cle):
+            print(f"- {m['nom']} : clé {cle} absente")
+            continue
+        try:
+            debut = time.time()
+            texte, jetons, limites = appeler(m, question, 10, 0, delai_max=60)
+            print(f"- {m['nom']} ({m['modele']}) : OK en {time.time() - debut:.1f} s, réponse « {texte.strip()[:40]} », {jetons} jetons")
+            if limites:
+                print("    limites annoncées : " + ", ".join(f"{k}={v}" for k, v in sorted(limites.items())))
+            ok += 1
+        except ErreurMoteur as e:
+            print(f"- {m['nom']} ({m['modele']}) : ÉCHEC — {str(e)[:300]}")
+    print(f"\n{ok} moteur(s) répondent sur {len(cfg['moteurs'])}.")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--test":
+        sys.exit(tester())
+    if len(sys.argv) > 1:
+        r = demander([{"role": "user", "content": " ".join(sys.argv[1:])}])
+        print(f"[{r['moteur']} / {r['modele']}]\n{r['texte']}")
+        sys.exit(0)
+    print(__doc__)
