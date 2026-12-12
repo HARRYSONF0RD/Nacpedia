@@ -245,7 +245,7 @@ def tester():
             continue
         try:
             debut = time.time()
-            texte, jetons, limites = appeler(m, question, 10, 0, delai_max=60)
+            texte, jetons, limites = appeler(m, question, 300, 0, delai_max=60)
             print(f"- {m['nom']} ({m['modele']}) : OK en {time.time() - debut:.1f} s, réponse « {texte.strip()[:40]} », {jetons} jetons")
             if limites:
                 print("    limites annoncées : " + ", ".join(f"{k}={v}" for k, v in sorted(limites.items())))

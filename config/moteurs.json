@@ -15,8 +15,8 @@
       "actif": true,
       "url": "https://api.groq.com/openai/v1/chat/completions",
       "cle_env": "GROQ_API_KEY",
-      "modele": "llama-3.3-70b-versatile",
-      "taille_b": 70,
+      "modele": "openai/gpt-oss-120b",
+      "taille_b": 120,
       "sujets_interdits": [],
       "quota": {"par_minute": null, "par_jour": null, "verifie_le": null, "source": "https://console.groq.com/settings/limits"},
       "conditions": "Vérifiées le 2026-12-12 : usage automatisé autorisé, pas d'entraînement sur nos données."
