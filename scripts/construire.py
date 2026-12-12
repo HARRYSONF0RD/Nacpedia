@@ -120,7 +120,9 @@ def main():
         if items:
             releases.append({"version": r["version"], "date": r.get("date", ""), "items": items})
     numero = tout[0]["version"]
-    ecrire_json(PUBLIC / "donnees" / "versions.json", {"actuelle": numero, "releases": releases})
+    # Commit construit : CERBÈRE (outils/garde.py) sait ainsi quel commit est réellement en ligne.
+    commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=RACINE, capture_output=True, text=True).stdout.strip()
+    ecrire_json(PUBLIC / "donnees" / "versions.json", {"actuelle": numero, "commit": commit, "releases": releases})
 
     # 7. Pages lisibles sans JavaScript (moteurs de recherche, aperçus de liens) : une page par fiche, index, journal, sitemap.xml
     n_fiches, n_urls = pages_statiques.construire(PUBLIC, fiches, releases)

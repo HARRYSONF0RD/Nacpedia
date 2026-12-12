@@ -41,7 +41,7 @@ def lire(url, delai=DELAI):
 def verifier_copie(base, lecteur=lire):
     """Renvoie {"ok", "erreurs", "version", "fiches", "duree"}."""
     base = base.rstrip("/") + "/"
-    debut, erreurs, version, fiches = time.monotonic(), [], None, 0
+    debut, erreurs, version, fiches, commit = time.monotonic(), [], None, 0, None
     code, corps = lecteur(base)
     if code != 200 or "Nacpedia" not in corps:
         erreurs.append(f"accueil : HTTP {code}" + ("" if code != 200 else ", contenu inattendu"))
@@ -51,6 +51,7 @@ def verifier_copie(base, lecteur=lire):
     code, corps = lecteur(base + "donnees/versions.json")
     try:
         version = json.loads(corps)["actuelle"]
+        commit = json.loads(corps).get("commit")
     except (ValueError, KeyError, TypeError):
         erreurs.append(f"versions.json illisible (HTTP {code})")
     code, corps = lecteur(base + "donnees/resume.json")
@@ -71,7 +72,7 @@ def verifier_copie(base, lecteur=lire):
         erreurs.append(f"sw.js : HTTP {code}")
     elif version and f"'{version}'" not in corps:
         erreurs.append(f"sw.js ne correspond pas à la version {version} (déploiement à moitié fait)")
-    return {"ok": not erreurs, "erreurs": erreurs, "version": version, "fiches": fiches,
+    return {"ok": not erreurs, "erreurs": erreurs, "version": version, "commit": commit, "fiches": fiches,
             "duree": round(time.monotonic() - debut, 1)}
 
 
@@ -122,8 +123,11 @@ def mettre_a_jour(etat, resultats, apis, commit, version_depot, alerte=None, mai
         echecs[nom] = 0 if r["ok"] else echecs.get(nom, 0) + 1
     principale = etat.get("principale")
     p = resultats.get(principale)
-    # Dernier état sain = la version du dépôt est réellement en ligne et la copie principale fonctionne.
-    if p and p["ok"] and commit and version_depot and p["version"] == version_depot:
+    # Dernier état sain = le commit du dépôt est réellement en ligne (son numéro est écrit dans versions.json par
+    # scripts/construire.py ; à défaut, la version) et la copie principale fonctionne.
+    en_ligne = (p or {}).get("commit")
+    deploye = (en_ligne == commit) if en_ligne else (p and version_depot and p.get("version") == version_depot)
+    if p and p["ok"] and commit and deploye:
         sain = {"commit": commit, "version": version_depot, "fiches": p["fiches"], "date": quand}
     histo = (etat.get("historique") or [])[-(HISTORIQUE - 1):]
     histo.append({"date": quand, "ok": {n: r["ok"] for n, r in resultats.items()}})

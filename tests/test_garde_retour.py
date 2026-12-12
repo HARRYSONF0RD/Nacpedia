@@ -51,6 +51,10 @@ class TestGarde(unittest.TestCase):
         # Version du dépôt pas encore en ligne : l'état sain ne bouge pas.
         etat = garde.mettre_a_jour(etat, {"P": garde.verifier_copie(BASE, faux_site())}, {}, "def", "1.2.4")
         self.assertEqual(etat["dernier_sain"]["commit"], "abc")
+        # Commit en ligne connu : seul ce commit devient sain, même à numéro de version égal.
+        r = garde.verifier_copie(BASE, faux_site())
+        r["commit"] = "abc"
+        self.assertEqual(garde.mettre_a_jour(dict(etat), {"P": r}, {}, "xyz", "1.2.3")["dernier_sain"]["commit"], "abc")
         for n in (1, 2):
             etat = garde.mettre_a_jour(etat, {"P": garde.verifier_copie(BASE, faux_site(casse=""))}, {}, "def", "1.2.4")
             self.assertEqual(etat["echecs_consecutifs"]["P"], n)
