@@ -1,0 +1,33 @@
+{
+ "principale": "GitHub Pages",
+ "date": "2026-12-12T20:01:44+00:00",
+ "copies": {
+  "GitHub Pages": {
+   "ok": true,
+   "erreurs": [],
+   "version": "1.10.4",
+   "commit": "9edc3ad0ec95a16259b0bb69298bf006b6c8fa1b",
+   "fiches": 352,
+   "duree": 1.0
+  }
+ },
+ "apis": {
+  "GBIF": true,
+  "iNaturalist": true,
+  "Wikipédia": true,
+  "Wikidata": true
+ },
+ "echecs_consecutifs": {
+  "GitHub Pages": 0
+ },
+ "dernier_sain": null,
+ "alerte_session": null,
+ "historique": [
+  {
+   "date": "2026-12-12T20:01:44+00:00",
+   "ok": {
+    "GitHub Pages": true
+   }
+  }
+ ]
+}
