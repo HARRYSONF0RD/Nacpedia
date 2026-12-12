@@ -117,14 +117,8 @@ window.nacAvif = new Promise((res) => {
   // --- Installation (navigateur) ---
   // Chrome / Edge / Android : l'installation se lance d'un clic. Sinon : explications + lien vers un navigateur qui le permet.
   window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); invite = e; });
-  // Installer l'appli = accepter le stockage hors ligne : le contenu public est téléchargé tout de suite (même stockage que l'appli sur Chrome/Edge/Android).
-  window.addEventListener('appinstalled', async () => {
-    invite = null; message('Application installée !', 4000);
-    if (!window.caches || lireHash()) return;
-    const barre = chargement();
-    try { await synchroniser(await json('donnees/hors-ligne.json'), barre.set); } catch (e) { /* l'appli proposera le téléchargement à son ouverture */ }
-    barre.fin();
-  });
+  // Mode hors ligne retiré (2026-12-12) : l'appli installée lit les fiches et les photos sur internet, comme le site.
+  window.addEventListener('appinstalled', () => { invite = null; message('Application installée !', 4000); });
 
   async function installer() {
     if (!invite && performance.now() < 5000) await new Promise((r) => setTimeout(r, 1500)); // page tout juste chargée : le navigateur n'a pas encore proposé l'installation
@@ -166,8 +160,8 @@ window.nacAvif = new Promise((res) => {
 
   const annoncer = () => {
     const code = reg && reg.waiting && navigator.serviceWorker.controller;
-    if (!code && !contenuDispo) return;
-    bandeau.querySelector('span').textContent = code ? 'Une nouvelle version du site est disponible.' : 'Du nouveau contenu est disponible.';
+    if (!code) return;
+    bandeau.querySelector('span').textContent = 'Une nouvelle version du site est disponible.';
     bandeau.classList.add('visible');
   };
 
@@ -182,92 +176,19 @@ window.nacAvif = new Promise((res) => {
     } else location.reload();
   }
 
-  // --- Contenu stocké sur l'appareil (application installée uniquement) ---
-  // donnees/hors-ligne.json liste les fiches et les photos du site (tout est public). Un « hash » global change dès que l'un de ces
-  // fichiers change : l'application le compare à celui qu'elle a mémorisé et propose alors une mise à jour (confirmée par l'utilisateur).
-  // Le service worker lit ce stockage d'abord : fiches et photos sans requête réseau, et hors connexion.
-  const STORE = 'nac-public', CLE_HASH = 'nac-contenu-hash3';
   // Numéro de version installé sur l'appareil.
   const CLE_VERSION = 'nac-version';
   const nombres = (v) => String(v).split('.').map((n) => parseInt(n, 10) || 0);
   const plusGrande = (a, b) => { const x = nombres(a), y = nombres(b); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
   const lireVersion = () => { try { return localStorage.getItem(CLE_VERSION); } catch (e) { return null; } };
   const ecrireVersion = (v) => { try { if (v) localStorage.setItem(CLE_VERSION, v); } catch (e) { /* stockage indisponible */ } };
-  const lireHash = () => { try { return localStorage.getItem(CLE_HASH); } catch (e) { return null; } };
-  const ecrireHash = (h) => { try { localStorage.setItem(CLE_HASH, h); } catch (e) { /* stockage indisponible */ } };
   const json = (url) => fetch(url, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-  const urlStock = (chemin) => new URL(chemin, location.href).href;
-  // Photo sans sa version (x.v<empreinte>.jpg -> x.jpg) : une photo modifiée change d'adresse, l'ancienne copie est alors remplacée.
-  const sansVersion = (u) => u.split('?')[0].replace(/\.v[0-9a-f]{8}(\.(jpg|avif))$/i, '$1');
-  // Photos stockées en AVIF (≈ 33 % plus légères) si l'appareil sait les afficher, en JPEG sinon.
-  const adresseImage = (p, avif) => (avif ? p.replace(/\.jpg$/, '.avif') : p);
-  let contenuDispo = null; // { idx, premiere } : le contenu du site diffère de celui de l'appareil
 
   // Notes de version publiques (donnees/versions.json) : { actuelle, releases: [{ version, date, items }] }, plus récentes d'abord.
   async function lireVersions(depuis, tout) {
     const d = await json('donnees/versions.json');
     const releases = d.releases.filter((r) => plusGrande(r.version, depuis)).slice(0, tout ? 100 : 10);
     return { actuelle: d.actuelle, niveau: 0, releases };
-  }
-
-  // Retire de l'appareil les photos qui ne sont plus au catalogue (avec complet = true, aussi les anciennes versions des photos remplacées ;
-  // sinon elles restent utilisables hors connexion jusqu'à la fin du téléchargement).
-  async function purger(idx, avif, complet) {
-    const store = await caches.open(STORE);
-    const exactes = new Set(idx.images.map((p) => urlStock(adresseImage(p, avif))));
-    const garder = new Set([...exactes].map(sansVersion));
-    for (const req of await store.keys()) {
-      if (!/\/(photos|vignettes)\//.test(req.url)) continue;
-      if (!garder.has(sansVersion(req.url)) || (complet && !exactes.has(req.url))) await store.delete(req);
-    }
-  }
-
-  // Télécharge les fiches et les photos manquantes, puis retire ce qui n'est plus au catalogue.
-  async function synchroniser(idx, progres) {
-    const store = await caches.open(STORE);
-    const avif = (await window.nacAvif) === true;
-    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-    for (const d of idx.donnees) { const r = await fetch(urlStock(d), { cache: 'no-store' }); if (!r.ok) throw new Error(r.status); await store.put(urlStock(d), r); }
-    let versionRecue = null;
-    lireVersions('0', true).then((d) => { garderHisto(d); versionRecue = d && d.actuelle; }).catch(() => {}); // historique lisible hors ligne
-    const aFaire = [];
-    for (const p of idx.images) { const u = urlStock(adresseImage(p, avif)); if (!(await store.match(u, { ignoreVary: true }))) aFaire.push(u); }
-    const total = aFaire.length;
-    let fait = 0, echecs = 0;
-    const travailleur = async () => {
-      while (aFaire.length) {
-        const u = aFaire.shift();
-        // 30 s maximum par photo : un téléchargement qui cale compte comme manquant (nouvel essai plus tard) au lieu de tout bloquer.
-        const arret = new AbortController(), delai = setTimeout(() => arret.abort(), 30000);
-        try { const r = await fetch(u, { signal: arret.signal }); if (r.ok) await store.put(u, r); else echecs++; } catch (e) { echecs++; }
-        clearTimeout(delai);
-        message('Téléchargement du contenu : ' + (++fait) + ' / ' + total);
-        if (progres) progres(0.05 + 0.9 * fait / total);
-      }
-    };
-    if (total) await Promise.all([travailleur(), travailleur(), travailleur(), travailleur(), travailleur(), travailleur()]);
-    await purger(idx, avif, echecs === 0);
-    if (echecs === 0) { ecrireHash(idx.hash); ecrireVersion(versionRecue); contenuDispo = null; message('Contenu stocké sur l\'appareil.', 4000); }
-    else message('Téléchargement incomplet (' + echecs + ' fichier(s) manquant(s)) : nouvel essai plus tard.', 5000);
-  }
-
-  async function verifierContenu() {
-    if (!enApp || !window.caches) return;
-    try {
-      const { hash } = await json('donnees/hors-ligne-hash.json');
-      const local = lireHash();
-      if (local === hash) { contenuDispo = null; return; }
-      if (contenuDispo && contenuDispo.idx.hash === hash) return; // déjà détecté
-      const idx = await json('donnees/hors-ligne.json');
-      // Jamais de téléchargement silencieux : l'utilisateur confirme (première fois, ou fiches / photos modifiées).
-      contenuDispo = { idx, premiere: !local };
-      annoncer();
-    } catch (e) { /* hors ligne : on réessaiera à la prochaine vérification */ }
-  }
-
-  function rendreContenu() {
-    if (contenuDispo.premiere) return `<h3 style="margin:14px 0 0;font-size:1rem">Contenu hors ligne</h3><p>Toutes les fiches et leurs photos (quelques dizaines de Mo) seront stockées sur l'appareil pour fonctionner sans internet. Une connexion Wi-Fi est conseillée.</p>`;
-    return `<h3 style="margin:14px 0 0;font-size:1rem">Contenu stocké sur l'appareil</h3><ul><li>Les fiches et photos modifiées ou ajoutées sont mises à jour.</li></ul>`;
   }
 
   // Numéro de version d'un service worker ({ v: horodatage, num }) ; ancien service worker sans numéro : « 0 ».
@@ -305,36 +226,30 @@ window.nacAvif = new Promise((res) => {
     try {
       await reg.update();
       const code = await nouvelleVersionPrete();
-      await verifierContenu();
       const actif = await infoSw(reg.active);
       const local = lireVersion() && plusGrande(lireVersion(), actif.num) ? lireVersion() : actif.num;
       const donnees = await lireVersions(local, false).catch(() => null);
       const actuelle = donnees && donnees.actuelle;
-      if (!code && !contenuDispo) {
+      if (!code) {
         if (actuelle) ecrireVersion(actuelle);
         const num = actuelle || (actif.num !== '0' ? actif.num : '');
         ouvrir('Mise à jour', `<p>Tu as déjà la dernière version${num ? ' (' + echapper(num) + ')' : ''}.</p><div class="app-actions"><button type="button" class="app-btn" id="app-ok">Fermer</button></div>`);
         $('app-ok').onclick = fermer;
         return;
       }
-      const premiere = contenuDispo && contenuDispo.premiere;
-      let titre = 'Télécharger le contenu hors ligne ?', notes = '';
-      if (!premiere) {
-        const nouveau = code ? await infoSw(reg.waiting) : { num: '0' };
-        const numero = actuelle && (nouveau.num === '0' || !plusGrande(nouveau.num, actuelle)) ? actuelle : (nouveau.num !== '0' ? nouveau.num : actuelle || '');
-        titre = numero ? `Mettre à jour vers la version ${numero} ?` : 'Mettre à jour ?';
-        notes = `<h3 style="margin:14px 0 0;font-size:1rem">Nouveautés</h3>${rendreNotes(donnees)}`;
-      }
+      const nouveau = await infoSw(reg.waiting);
+      const numero = actuelle && (nouveau.num === '0' || !plusGrande(nouveau.num, actuelle)) ? actuelle : (nouveau.num !== '0' ? nouveau.num : actuelle || '');
+      const titre = numero ? `Mettre à jour vers la version ${numero} ?` : 'Mettre à jour ?';
+      const notes = `<h3 style="margin:14px 0 0;font-size:1rem">Nouveautés</h3>${rendreNotes(donnees)}`;
       ouvrir(titre,
-        `<p><strong>Voulez-vous vraiment mettre à jour ?</strong>${code ? ' La page se rechargera.' : ''}</p>${notes}${contenuDispo ? rendreContenu() : ''}
+        `<p><strong>Voulez-vous vraiment mettre à jour ?</strong> La page se rechargera.</p>${notes}
          <div class="app-actions"><button type="button" class="app-btn" id="app-confirmer">Mettre à jour</button><button type="button" class="app-btn secondaire" id="app-annuler">Plus tard</button></div>`);
       $('app-confirmer').onclick = async () => {
         const bouton = $('app-confirmer'); bouton.disabled = true; bouton.textContent = 'Mise à jour…';
         const barre = chargement();
-        if (contenuDispo) await synchroniser(contenuDispo.idx, barre.set);
         if (actuelle) ecrireVersion(actuelle);
         await barre.fin();
-        if (code) appliquer(); else { fermer(); location.reload(); }
+        appliquer();
       };
       $('app-annuler').onclick = fermer;
     } catch (e) {
@@ -355,31 +270,6 @@ window.nacAvif = new Promise((res) => {
     $('app-ok').onclick = fermer;
   }
 
-  // --- Hors ligne : information (une fois par période hors ligne) ---
-  const CLE_MSG = 'nac-msg-hors-ligne';
-  const msgVu = () => { try { return sessionStorage.getItem(CLE_MSG) === '1'; } catch (e) { return false; } };
-  const noterMsg = (v) => { try { v ? sessionStorage.setItem(CLE_MSG, '1') : sessionStorage.removeItem(CLE_MSG); } catch (e) { /* stockage indisponible */ } };
-  function passageHorsLigne() {
-    if (msgVu()) return;
-    noterMsg(true);
-    const contenu = !!lireHash();
-    const li = (t) => `<li>${t}</li>`;
-    ouvrir('Vous êtes hors ligne',
-      `<p><strong>Vous êtes désormais hors ligne.</strong></p>`
-      + `<h3 style="margin:14px 0 0;font-size:1rem">Disponible hors ligne</h3><ul>`
-      + li('Le portail et les wikis (Aquariophilie, Terrariophilie, Petits mammifères, Oiseaux)')
-      + li(contenu ? 'Toutes les fiches, avec leurs photos, la recherche et les filtres' : 'Les pages du site (les fiches ne sont pas encore téléchargées : faites « Mettre à jour » une fois en ligne)')
-      + li('Les pastilles « Vu / Non vu », la charte et l’historique des mises à jour') + `</ul>`
-      + `<h3 style="margin:14px 0 0;font-size:1rem">Indisponible hors ligne</h3><ul>`
-      + li('Le signalement d’un problème')
-      + li('La mise à jour du site et du contenu') + `</ul>`
-      + `<div class="app-actions"><button type="button" class="app-btn" id="app-ok">OK</button></div>`);
-    $('app-ok').onclick = fermer;
-  }
-  window.addEventListener('offline', passageHorsLigne);
-  window.addEventListener('online', () => noterMsg(false));
-  if (!navigator.onLine) navigator.serviceWorker.ready.then(() => setTimeout(passageHorsLigne, 1500));
-
   document.addEventListener('click', (e) => {
     if (e.target.closest('#beta-histo')) historique();
     else if (e.target.closest('#beta-maj')) mettreAJour();
@@ -396,7 +286,7 @@ window.nacAvif = new Promise((res) => {
       const w = r.installing;
       if (w) w.addEventListener('statechange', () => { if (w.state === 'installed') annoncer(); });
     });
-    const verifier = () => { r.update().catch(() => {}); verifierContenu(); };
+    const verifier = () => { r.update().catch(() => {}); };
     setInterval(() => { if (!document.hidden) verifier(); }, PERIODE_VERIF);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) verifier(); });
     verifier();

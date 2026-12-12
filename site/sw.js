@@ -4,8 +4,8 @@
 const VERSION = '__VERSION__'; // horodatage du déploiement : change à chaque construction (détection de mise à jour)
 const NUM = '__NUM__'; // numéro de version affiché (première entrée de versions.json)
 const CACHE = 'nac-coque-' + VERSION;
-// Stockage hors ligne du contenu (fiches + photos), rempli par pwa.js dans l'application installée uniquement. Jamais vidé par ce fichier.
-const STORE = 'nac-public';
+// Ancien stockage hors ligne (fiches + photos), retiré le 2026-12-12 : supprimé de l'appareil à l'activation.
+const ANCIEN_STORE = 'nac-public';
 
 // Racine du site (ex. https://compte.github.io/Nacpedia/) : déduite de l'adresse de ce fichier.
 const RACINE = new URL('./', self.location).pathname;
@@ -33,7 +33,7 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== CACHE && k !== STORE && k.startsWith('nac-coque-')) await caches.delete(k);
+    for (const k of await caches.keys()) if ((k !== CACHE && k.startsWith('nac-coque-')) || k === ANCIEN_STORE) await caches.delete(k);
     await self.clients.claim();
   })());
 });
@@ -42,23 +42,6 @@ self.addEventListener('message', (e) => {
   if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
   if (e.data && e.data.type === 'INFO' && e.ports[0]) e.ports[0].postMessage({ v: VERSION, num: NUM });
 });
-
-// Photo sans sa version (x.v<empreinte>.jpg -> x.jpg) : une photo modifiée change d'adresse.
-const sansVersion = (u) => u.split('?')[0].replace(/\.v[0-9a-f]{8}(\.(jpg|avif))$/i, '$1');
-
-// Fiches et photos : le stockage hors ligne (application installée) d'abord, sinon le réseau ; hors connexion, la copie stockée
-// (pour une photo dont seule la version a changé, l'ancienne version stockée).
-async function contenu(req) {
-  const store = await caches.open(STORE);
-  const copie = await store.match(req, { ignoreSearch: true, ignoreVary: true });
-  if (copie) return copie;
-  try { return await fetch(req); }
-  catch (err) {
-    const base = sansVersion(req.url);
-    for (const k of await store.keys()) if (sansVersion(k.url) === base) return store.match(k, { ignoreVary: true });
-    return Response.error();
-  }
-}
 
 // Coque du site (pages, scripts, styles, polices) : la version installée avec ce service worker est servie directement depuis
 // l'appareil. Une nouvelle version du site = un nouveau service worker, appliqué au clic sur « Mettre à jour » (pwa.js).
@@ -89,7 +72,7 @@ self.addEventListener('fetch', (e) => {
   if (url.origin !== location.origin || req.method !== 'GET') return;
   const chemin = rel(url.pathname);
   if (chemin === null || chemin === 'sw.js') return;
-  if (FICHE.test(chemin) || PHOTO.test(chemin)) { e.respondWith(contenu(req)); return; }
+  if (FICHE.test(chemin) || PHOTO.test(chemin)) return; // fiches et photos : réseau + cache normal du navigateur
   if (req.mode !== 'navigate' && !COQUE.test(chemin)) return;
   e.respondWith(coque(req, url, chemin));
 });

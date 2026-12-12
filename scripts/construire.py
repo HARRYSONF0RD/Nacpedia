@@ -4,7 +4,7 @@
 
 Remplace l'ancien build.ps1 (Cloudflare). Fonctionne sous Windows et Linux (Python 3 + Pillow avec AVIF).
 Étapes : réassemblage des fiches (scripts/fiches.py) -> copie du site -> données versionnées (donnees/*.json) ->
-photos et vignettes (JPEG + AVIF) -> résumé du portail, notes de version publiques, liste hors ligne -> sw.js.
+photos et vignettes (JPEG + AVIF) -> résumé du portail, notes de version publiques -> sw.js.
 Tout est en adresses relatives : le site fonctionne sous un sous-chemin (https://<compte>.github.io/Nacpedia/).
 """
 import hashlib
@@ -120,17 +120,7 @@ def main():
     numero = tout[0]["version"]
     ecrire_json(PUBLIC / "donnees" / "versions.json", {"actuelle": numero, "releases": releases})
 
-    # 7. Contenu hors ligne : fiches + photos + vignettes ; le hash change dès qu'un de ces fichiers change
-    photos = [f"photos/{n[:-4]}.v{v}.jpg" for n, v in sorted(versions.items())]
-    vignettes = [f"vignettes/{n[:-4]}.v{versions[n]}.jpg" for n in sorted(principales)]
-    donnees = [f"donnees/{n}.json" for n in FICHIERS]
-    h = hashlib.sha256()
-    for d in donnees:
-        h.update((PUBLIC / d).read_bytes())
-    h.update(json.dumps([photos, vignettes]).encode())
-    empreinte = h.hexdigest()[:32]
-    ecrire_json(PUBLIC / "donnees" / "hors-ligne.json", {"hash": empreinte, "donnees": donnees, "images": photos + vignettes})
-    ecrire_json(PUBLIC / "donnees" / "hors-ligne-hash.json", {"hash": empreinte})
+    # 7. (Contenu hors ligne retiré le 2026-12-12 : plus de liste hors-ligne.json.)
 
     # 8. Service worker : la version (horodatage) change à chaque construction, ce qui permet de détecter un nouveau déploiement
     sw = (SITE / "sw.js").read_text(encoding="utf-8")
