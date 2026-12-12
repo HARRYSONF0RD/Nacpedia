@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.4",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Charte d'utilisation : les statuts de conservation (UICN, CITES, espèces protégées) sont affichés pour informer, sensibiliser et aider à rester dans le cadre légal ; le site est éducatif, gratuit et sans publicité." }
+    ]
+  },
+  {
     "version": "1.9.3",
     "date": "2026-12-12",
     "items": [
