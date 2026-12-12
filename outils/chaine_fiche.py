@@ -133,6 +133,17 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         # 5. CADMOS
         red = agents.rediger(nom, ex["acceptes"], modele, **k)
         fiche = red["sortie"]["fiche"]
+        # Champs de structure remplis par script (jamais devinés par l'IA) : règne, type, milieu du fichier ; famille et
+        # genre selon GBIF.
+        for c in ("regne", "type", "milieu"):
+            if modele.get(c) and not fiche.get(c):
+                fiche[c] = modele[c]
+        g = ((api or {}).get("gbif") or {}).get("classification") or {}
+        fiche.setdefault("nomScientifique", nom)
+        if g.get("family") and not fiche.get("famille"):
+            fiche["famille"] = g["family"]
+        if not fiche.get("genre"):
+            fiche["genre"] = g.get("genus") or nom.split()[0]
         rapport["fiche"] = fiche
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
         # 6. Contrôleurs (veto)

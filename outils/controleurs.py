@@ -105,7 +105,9 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     orphelins = champs_orphelins(fiche, appuis)
     raisons += [f"ALÉTHEIA (script) : champ sans fait à l'appui : {c}" for c in orphelins]
     ecarts = validateur.valider(fiche, fichier, strict=True)
-    raisons += [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in ecarts if e.gravite in ("critique", "erreur")]
+    # Les photos (B13-B15) sont choisies APRÈS les contrôleurs par HÉLIOS et revalidées par IRIS avant publication.
+    raisons += [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in ecarts
+                if e.gravite in ("critique", "erreur") and e.code not in ("B13", "B14", "B15")]
     alertes = regles_gardien(fiche, fichier)
     raisons += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in alertes]
     # --- Agents ensuite (un contrôleur qui ne peut pas répondre bloque : pas de réponse = pas d'accord) ---
