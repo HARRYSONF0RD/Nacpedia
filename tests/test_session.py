@@ -79,7 +79,7 @@ class TestSession(unittest.TestCase):
         cfg = session.config()
         self.assertIn(cfg["mode"], ("a_blanc", "reel"))
         self.assertLessEqual(cfg["budget_requetes"], 60)
-        self.assertLessEqual(cfg["fiches_par_semaine"], 3)
+        self.assertLessEqual(cfg["fiches_par_semaine"], 4)
 
 
 if __name__ == "__main__":

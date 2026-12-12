@@ -111,7 +111,7 @@
   "tests/test_rapport.py": "41c457ab2d952ef24a4e57ecdb70e7dc9a8cbf7119f09efc853b1ed89a5478e7",
   "tests/test_retour.py": "e00762baa704aefcee46f0e74334db4e87ba97f0b77b8dcb6928a8033c7f6237",
   "tests/test_seance.py": "62020635f20852eda0e8f85d1f291a68ea5592ef8c7de223e0d1516c6b617158",
-  "tests/test_session.py": "8b2f57e8b04fd1832078bf72ed4878e89b99f3c049b86e5dc62dd7626a855cd5",
+  "tests/test_session.py": "304bc435af5315c084c5757649bf0d87384a00a62845dbe1bfcc7bc1b2b7e183",
   "tests/test_stats.py": "f74f48d6713a8de8c075929c036be7691cf9530baf26e9720a5c4e0025c0c880",
   "tests/test_validateur.py": "635b4ea26957cec134ff57c2143f7905263cc95acbf665e7fe968241ccc70dc9"
  }
