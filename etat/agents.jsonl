@@ -9,3 +9,10 @@
 {"date": "2026-12-12T21:56:02+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2585, "reussi": true}
 {"date": "2026-12-12T21:56:05+00:00", "agent": "THÉMIS", "fonction": "evaluateur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 917, "reussi": true}
 {"date": "2026-12-12T21:56:53+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": null, "famille": null, "essais": 2, "jetons": 10489, "reussi": false, "erreur": "aucun moteur disponible : groq = HTTP 413 : {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `org_01m9n4mst8e6kvykt8xs1pmew9` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requ"}
+{"date": "2026-12-12T21:58:26+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 3196, "reussi": true}
+{"date": "2026-12-12T21:58:28+00:00", "agent": "THÉMIS", "fonction": "evaluateur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 818, "reussi": true}
+{"date": "2026-12-12T22:01:23+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "groq", "famille": "openai", "essais": 2, "jetons": 12390, "reussi": true}
+{"date": "2026-12-12T22:01:37+00:00", "agent": "CADMOS", "fonction": "redacteur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 5013, "reussi": true}
+{"date": "2026-12-12T22:01:41+00:00", "agent": "ALÉTHEIA", "fonction": "verificateur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 3281, "reussi": true}
+{"date": "2026-12-12T22:01:44+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2566, "reussi": true}
+{"date": "2026-12-12T22:02:19+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2359, "reussi": true}

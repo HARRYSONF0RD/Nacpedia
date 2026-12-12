@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T21:55:54+00:00",
+ "date": "2026-12-12T21:58:17+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Pseudomugil gertrudae : abandon (agent)"
+   "resultat": "Nannostomus eques : abandon (controleurs)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 4,
- "jetons": 13991,
+ "requetes": 8,
+ "jetons": 29623,
  "budget": 40,
- "minutes": 1.0
+ "minutes": 4.0
 }

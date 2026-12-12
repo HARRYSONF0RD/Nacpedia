@@ -1,0 +1,397 @@
+{
+ "espece": "Nannostomus eques",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "groq",
+   "changements": [
+    {
+     "champ": "nom_scientifique",
+     "avant": null,
+     "apres": "Nannostomus eques",
+     "source": "https://www.gbif.org/species/2355643",
+     "certitude": "sure"
+    },
+    {
+     "champ": "famille",
+     "avant": null,
+     "apres": "Lebiasinidae",
+     "source": "https://www.gbif.org/species/2355643",
+     "certitude": "sure"
+    },
+    {
+     "champ": "statut_uicn",
+     "avant": null,
+     "apres": "LC",
+     "source": "https://www.iucnredlist.org/search?query=Nannostomus%20eques",
+     "certitude": "sure"
+    },
+    {
+     "champ": "repartition",
+     "avant": null,
+     "apres": "BR, CO, VE, PE, GY, ZA, US, AR, EC, JP, SR",
+     "source": "https://www.gbif.org/species/2355643",
+     "certitude": "sure"
+    }
+   ]
+  },
+  "THÉMIS": {
+   "moteur": "workers-ai",
+   "evaluations": [
+    {
+     "id": "s10",
+     "rang": "A",
+     "copie_de": null,
+     "raison": "Page Wikipedia sur Nannostomus eques, une encyclopédie en ligne fiable et régulièrement mise à jour"
+    }
+   ]
+  },
+  "pages": {
+   "lues": [
+    "https://www.fishbase.se/summary/Nannostomus-eques.html",
+    "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=163111",
+    "https://www.wikidata.org/wiki/Q1375753",
+    "https://www.seriouslyfish.com/species/nannostomus-eques/"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.iucnredlist.org/species/49829857",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/species/49829857"
+    },
+    {
+     "url": "https://cites.org/eng/app/appendices.php",
+     "erreur": "HTTP 403 : https://cites.org/eng/app/appendices.php"
+    },
+    {
+     "url": "https://www.catalogueoflife.org/data/taxon/5VJ",
+     "erreur": "HTTP 403 : https://www.catalogueoflife.org/data/taxon/5VJ"
+    },
+    {
+     "url": "https://www.gbif.org/species/2355643",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2355643"
+    },
+    {
+     "url": "https://www.inaturalist.org/taxa/615675",
+     "erreur": "HTTP 403 : https://www.inaturalist.org/taxa/615675"
+    },
+    {
+     "url": "https://fr.wikipedia.org/wiki/Nannostomus_eques",
+     "erreur": "HTTP 404 : https://fr.wikipedia.org/wiki/Nannostomus_eques"
+    }
+   ]
+  },
+  "ARIANE": {
+   "moteur": "groq",
+   "acceptes": 11,
+   "rejetes": [
+    {
+     "champ": "amenagement",
+     "valeur": "medium tank",
+     "extrait": "- Space\n  medium tank",
+     "source": "p9",
+     "motif": "extrait absent de la page (règle 3.7)"
+    }
+   ]
+  },
+  "CADMOS": {
+   "moteur": "workers-ai",
+   "manques": [
+    "esperanceDeVie",
+    "zoneDeNage",
+    "dimorphismeSexuel",
+    "volumeMinimum",
+    "temperature",
+    "pH",
+    "gh",
+    "kh",
+    "cohabitation",
+    "reproduction",
+    "legalite"
+   ]
+  },
+  "controleurs": {
+   "raisons": [
+    "ALÉTHEIA (script) : champ sans fait à l'appui : amenagement",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.dimorphismeSexuel",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.esperanceDeVie",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.zoneDeNage",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.tailleGroupe",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : legalite.ailleurs",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : legalite.avertissement",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : legalite.capture",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : milieu",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : nom",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.gh",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.pH",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.temperature",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.volumeMinimum",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : reproduction",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : type",
+    "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : image",
+    "LYNCÉE (Validateur) : B02 champ obligatoire absent : photosSecondaires",
+    "LYNCÉE (Validateur) : B05 niveauDifficulte invalide : '6 sur 8'",
+    "LYNCÉE (Validateur) : B09 tag de filtre hors vocabulaire pour Animaux : 'Poisson de groupe'",
+    "LYNCÉE (Validateur) : B09 tag de filtre hors vocabulaire pour Animaux : 'Poisson pacifique'",
+    "LYNCÉE (Validateur) : B11 2 source(s) d'information, minimum 3",
+    "LYNCÉE (Validateur) : I01 2 sources, minimum 6 pour une nouvelle fiche",
+    "LYNCÉE (Validateur) : I01 2 domaine(s) de la liste blanche (rang A/B), minimum 3 indépendants",
+    "LYNCÉE (Validateur) : I03 preuves.accroche : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.origine : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.caracteristiques.tailleAdulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.parametresEau.dimensionsBacMin : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.comportement.sociabilite : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.alimentation : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « legalite »",
+    "LYNCÉE (Validateur) : I05 legalite.france.statut invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.cites.annexe invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.cites.annexeUE invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.france.source incomplète (nom + lien https)",
+    "LYNCÉE (Validateur) : I05 legalite.cites.source incomplète (nom + lien https)",
+    "LYNCÉE (Validateur) : I08 filtres : aucun tag du groupe « zone »",
+    "LYNCÉE (Validateur) : I08 filtres : aucun tag du groupe « regime »",
+    "ALÉTHEIA : accroche invérifiable — L'accroche ajoute des informations (corps élégant, besoins spécifiques) qui ne figurent pas dans les extraits ; les faits ne couvrent que la répartition sud‑américaine, le comportement en groupe et la taille minimale du bac.",
+    "ALÉTHEIA : origine invérifiable — La région décrite correspond aux zones indiquées dans l'extrait, mais le biotope «Eaux douces, benthopelagiques» n’est mentionné dans aucun extrait.",
+    "ALÉTHEIA : alimentation démentie — Un extrait indique un régime de vers, crustacés et insectes, tandis qu’un autre indique que le régime est «unknown», contredisant la valeur qui affirme un régime omnivore précis."
+   ],
+   "verdicts": [
+    {
+     "champ": "accroche",
+     "verdict": "invérifiable",
+     "raison": "L'accroche ajoute des informations (corps élégant, besoins spécifiques) qui ne figurent pas dans les extraits ; les faits ne couvrent que la répartition sud‑américaine, le comportement en groupe et la taille minimale du bac."
+    },
+    {
+     "champ": "niveauDifficulte",
+     "verdict": "confirmée",
+     "raison": "L'extrait indique «Difficulty6 of 8», ce qui correspond exactement à la valeur «6 sur 8»."
+    },
+    {
+     "champ": "origine",
+     "verdict": "invérifiable",
+     "raison": "La région décrite correspond aux zones indiquées dans l'extrait, mais le biotope «Eaux douces, benthopelagiques» n’est mentionné dans aucun extrait."
+    },
+    {
+     "champ": "caracteristiques.tailleAdulte",
+     "verdict": "confirmée",
+     "raison": "L'extrait indique une longueur maximale de 5.0 cm TL, ce qui correspond à la valeur «Jusqu'à 5 cm»."
+    },
+    {
+     "champ": "parametresEau.dimensionsBacMin",
+     "verdict": "confirmée",
+     "raison": "L'extrait précise «minimum aquarium size 60 cm», identique à la valeur «Au moins 60 cm de longueur»."
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "verdict": "confirmée",
+     "raison": "Les extraits indiquent «peaceful» et «needs to be in a group», ce qui correspond à la valeur «Poisson de groupe, pacifique»."
+    },
+    {
+     "champ": "alimentation",
+     "verdict": "démentie",
+     "raison": "Un extrait indique un régime de vers, crustacés et insectes, tandis qu’un autre indique que le régime est «unknown», contredisant la valeur qui affirme un régime omnivore précis."
+    }
+   ],
+   "anomalies": [
+    {
+     "champ": "filtres",
+     "type": "filtre",
+     "gravite": "mineure",
+     "detail": "Le biotope indiqué (benthopélagique) suggère un mode de vie de fond, mais aucun filtre tel que \"Poisson de fond\" n'est présent dans la liste des filtres."
+    },
+    {
+     "champ": "niveauDifficulte",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "Le niveau de difficulté est indiqué élevé (6 sur 8) alors que de nombreux paramètres essentiels (température, pH, GH, KH, volume minimum) sont inconnus, ce qui peut induire le lecteur en erreur."
+    }
+   ],
+   "alertes": [
+    {
+     "champ": "parametresEau.temperature",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "La température de l'eau n'est pas indiquée, ce qui peut conduire à un environnement inadapté pour le Nannostomus eques."
+    },
+    {
+     "champ": "parametresEau.pH",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "Le pH de l'eau n'est pas précisé, risque de créer des conditions stressantes pour le poisson."
+    },
+    {
+     "champ": "parametresEau.volumeMinimum",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "Le volume minimum d'eau recommandé est inconnu, ce qui peut entraîner un aquarium trop petit pour le bien‑être du Nannostomus eques."
+    },
+    {
+     "champ": "comportement.cohabitation",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "L'absence d'information sur la cohabitation avec d'autres espèces peut amener à associer ce poisson à des compagnons incompatibles."
+    }
+   ],
+   "orphelins": [
+    "amenagement",
+    "caracteristiques.dimorphismeSexuel",
+    "caracteristiques.esperanceDeVie",
+    "caracteristiques.zoneDeNage",
+    "comportement.cohabitation",
+    "comportement.tailleGroupe",
+    "legalite.ailleurs",
+    "legalite.avertissement",
+    "legalite.capture",
+    "milieu",
+    "nom",
+    "parametresEau.gh",
+    "parametresEau.kh",
+    "parametresEau.pH",
+    "parametresEau.temperature",
+    "parametresEau.volumeMinimum",
+    "reproduction",
+    "type"
+   ]
+  }
+ },
+ "fiche": {
+  "nom": "Nannostomus eques",
+  "nomScientifique": "Nannostomus eques",
+  "accroche": "Le Nannostomus eques est un poisson d'eau douce originaire de l'Amérique du Sud, connu pour son corps élégant et ses habitudes de nage en groupe. Il est intéressant pour les aquariophiles en raison de son comportement social et de ses besoins spécifiques en matière d'entretien. Cependant, il est important de noter que ce poisson nécessite un aquarium spacieux et un entretien soigneux pour prospérer.",
+  "filtres": [
+   "Poisson de groupe",
+   "Poisson pacifique"
+  ],
+  "niveauDifficulte": "6 sur 8",
+  "origine": {
+   "region": "Amérique du Sud - bassin de l'Amazone et de l'Orénoque, ainsi que les rivières de la Guyana",
+   "biotope": "Eaux douces, benthopelagiques"
+  },
+  "caracteristiques": {
+   "tailleAdulte": "Jusqu'à 5 cm",
+   "esperanceDeVie": "Inconnue",
+   "zoneDeNage": "Inconnue",
+   "dimorphismeSexuel": "Inconnu"
+  },
+  "parametresEau": {
+   "volumeMinimum": "Inconnu",
+   "dimensionsBacMin": "Au moins 60 cm de longueur",
+   "temperature": "Inconnue",
+   "pH": "Inconnu",
+   "gh": "Inconnu",
+   "kh": "Inconnu"
+  },
+  "comportement": {
+   "sociabilite": "Poisson de groupe, pacifique",
+   "tailleGroupe": "Au moins 5 individus",
+   "cohabitation": "Inconnue"
+  },
+  "amenagement": "Aquarium avec un minimum de 60 cm de longueur, idéal pour les groupes",
+  "alimentation": "Omnivore, se nourrit de vers, de crustacés et d'insectes",
+  "reproduction": "Inconnue",
+  "legalite": {
+   "restrictions": [],
+   "capture": "Inconnue",
+   "ailleurs": "Inconnue",
+   "sourcesGenerales": [],
+   "avertissement": "Inconnu"
+  },
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Nannostomus-eques.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-2",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/nannostomus-eques/",
+     "rang": "B"
+    }
+   ]
+  },
+  "preuves": {
+   "accroche": [
+    "src-1",
+    "src-2"
+   ],
+   "niveauDifficulte": [
+    "src-2"
+   ],
+   "origine": [
+    "src-2"
+   ],
+   "caracteristiques.tailleAdulte": [
+    "src-1"
+   ],
+   "parametresEau.dimensionsBacMin": [
+    "src-1"
+   ],
+   "comportement.sociabilite": [
+    "src-2"
+   ],
+   "alimentation": [
+    "src-1",
+    "src-2"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-12",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "milieu": "Eau douce",
+  "famille": "Lebiasinidae",
+  "genre": "Nannostomus"
+ },
+ "etat": "abandon",
+ "etape": "controleurs",
+ "raisons": [
+  "ALÉTHEIA (script) : champ sans fait à l'appui : amenagement",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.dimorphismeSexuel",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.esperanceDeVie",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.zoneDeNage",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.tailleGroupe",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : legalite.ailleurs",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : legalite.avertissement",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : legalite.capture",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : milieu",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : nom",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.gh",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.pH",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.temperature",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.volumeMinimum",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : reproduction",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : type",
+  "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : image",
+  "LYNCÉE (Validateur) : B02 champ obligatoire absent : photosSecondaires",
+  "LYNCÉE (Validateur) : B05 niveauDifficulte invalide : '6 sur 8'",
+  "LYNCÉE (Validateur) : B09 tag de filtre hors vocabulaire pour Animaux : 'Poisson de groupe'",
+  "LYNCÉE (Validateur) : B09 tag de filtre hors vocabulaire pour Animaux : 'Poisson pacifique'",
+  "LYNCÉE (Validateur) : B11 2 source(s) d'information, minimum 3",
+  "LYNCÉE (Validateur) : I01 2 sources, minimum 6 pour une nouvelle fiche",
+  "LYNCÉE (Validateur) : I01 2 domaine(s) de la liste blanche (rang A/B), minimum 3 indépendants",
+  "LYNCÉE (Validateur) : I03 preuves.accroche : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.origine : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.caracteristiques.tailleAdulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.parametresEau.dimensionsBacMin : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.comportement.sociabilite : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.alimentation : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « legalite »",
+  "LYNCÉE (Validateur) : I05 legalite.france.statut invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.cites.annexe invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.cites.annexeUE invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.france.source incomplète (nom + lien https)",
+  "LYNCÉE (Validateur) : I05 legalite.cites.source incomplète (nom + lien https)",
+  "LYNCÉE (Validateur) : I08 filtres : aucun tag du groupe « zone »",
+  "LYNCÉE (Validateur) : I08 filtres : aucun tag du groupe « regime »",
+  "ALÉTHEIA : accroche invérifiable — L'accroche ajoute des informations (corps élégant, besoins spécifiques) qui ne figurent pas dans les extraits ; les faits ne couvrent que la répartition sud‑américaine, le comportement en groupe et la taille minimale du bac.",
+  "ALÉTHEIA : origine invérifiable — La région décrite correspond aux zones indiquées dans l'extrait, mais le biotope «Eaux douces, benthopelagiques» n’est mentionné dans aucun extrait.",
+  "ALÉTHEIA : alimentation démentie — Un extrait indique un régime de vers, crustacés et insectes, tandis qu’un autre indique que le régime est «unknown», contredisant la valeur qui affirme un régime omnivore précis."
+ ]
+}
