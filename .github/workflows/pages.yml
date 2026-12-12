@@ -63,3 +63,30 @@ jobs:
     steps:
       - id: deploiement
         uses: actions/deploy-pages@v4
+
+  # Copie de secours sur Cloudflare Pages (https://nacpedia.pages.dev/), avec le même site déjà construit et contrôlé.
+  # Un échec ici ne bloque pas GitHub Pages ; CERBÈRE surveille la copie (config/miroirs.json).
+  # Secret : CLOUDFLARE_PAGES_TOKEN (droit « Cloudflare Pages : Modifier » seul), sinon CLOUDFLARE_API_TOKEN.
+  copie-cloudflare:
+    needs: construire
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+      - run: mkdir public && tar -xf artifact.tar -C public
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Envoyer sur Cloudflare Pages
+        env:
+          CLE_PAGES: ${{ secrets.CLOUDFLARE_PAGES_TOKEN }}
+          CLE_IA: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          export CLOUDFLARE_API_TOKEN="${CLE_PAGES:-$CLE_IA}"
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::warning::Aucune clé Cloudflare : copie non faite"; exit 0
+          fi
+          npx --yes wrangler@4 pages deploy public --project-name nacpedia --branch main --commit-dirty=true

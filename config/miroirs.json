@@ -1,7 +1,8 @@
 {
  "_lisez_moi": "Copies du site surveillées par CERBÈRE (outils/garde.py). La première marquée principale est celle que MNÉMOSYNE (outils/retour_arriere.py) répare. Fichier du Coffre-fort : modifié seulement par un humain.",
  "copies": [
-  {"nom": "GitHub Pages", "url": "https://harrysonf0rd.github.io/Nacpedia/", "principale": true}
+  {"nom": "GitHub Pages", "url": "https://harrysonf0rd.github.io/Nacpedia/", "principale": true},
+  {"nom": "Cloudflare Pages", "url": "https://nacpedia.pages.dev/", "principale": false}
  ],
  "apis": [
   {"nom": "GBIF", "url": "https://api.gbif.org/v1/species/match?name=Eublepharis%20macularius"},
