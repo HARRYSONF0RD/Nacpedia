@@ -53,6 +53,12 @@
 5. Toute nouvelle page/JS/CSS doit être ajoutée à `COQUE_COMPLETE` (`sw.js`), adresses sans `.html`.
 6. Rien de personnel ni de protégé (bêta/Suprême) en cache partagé ou hors ligne ; le hors-ligne ne contient que le contenu public.
 
+## 6 bis. Charte graphique et transitions (ajout du 2026-12-12, demande du fondateur)
+- **Toute page du site** (nouvelle ou ancienne) suit la même charte : identité « guide naturaliste » de `site/style-portail.css` (papier chaud `#f4efe6`, encre `#1d1a15`, accent vert `#3f5f4a`, polices Newsreader + Inter, mêmes boutons, cartes et filets), avec le même mode sombre (`prefers-color-scheme`). Jamais une page entièrement noire à côté de pages claires, ni l'inverse.
+- **Seule exception : un univers** (aquariophilie, terrariophilie, petits mammifères, oiseaux…) peut avoir sa propre couleur d'accent et son propre motif. La forme (mise en page, typographie, composants) reste la même partout, et la palette reste voisine.
+- **Toujours une transition** entre deux pages du site : `site/transition.js` (bulles, feuillage, pattes, plumes ; thème « nacpedia » = mélange des 4 pour les pages générales). Une nouvelle page charge `transition.js` dans son `<head>` et est ajoutée à `THEME_PAGE`. Animations désactivées si « réduire les animations ».
+- Le Designer et l'Animateur font respecter cette règle ; le Testeur la contrôle sur les captures (ordinateur et téléphone, clair et sombre). Une page qui ne la respecte pas n'est pas mise en ligne.
+
 ## 7. Sécurité
 1. Ne jamais saisir un domaine tiers dans Cloudflare.
 2. Aucun jeton, mot de passe ou clé dans le dépôt ni dans les rapports (`.env`, jamais publié).

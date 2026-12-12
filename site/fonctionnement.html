@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#3f5f4a">
+<script src="transition.js"></script>
 <title>Comment fonctionne Nacpedia</title>
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -10,18 +13,19 @@
 @font-face{font-family:Newsreader;src:url(polices/newsreader-latin.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:Inter;src:url(polices/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{
-  --fond:#0f1418;--fond2:#151c22;--carte:#1b242b;--filet:#2c3843;--texte:#eef1ee;--doux:#a9b4ad;
-  --or:#d9b26a;--L:#6fa8dc;--E:#7cc08f;--J:#e3876b;
+  --fond:#f4efe6;--fond2:#fbf8f2;--carte:#fbf8f2;--filet:#d6cdbb;--texte:#1d1a15;--doux:#5e564a;--or:#8a5a12;--vert:#3f5f4a;--ombre:rgba(60,45,20,.16);
+ --L:#6fa8dc;--E:#7cc08f;--J:#e3876b;
   --gaia:#b48ce0;--senat:#6fa8dc;--idees:#e7b75a;--gouv:#7cc08f;--cour:#e3876b;--admin:#9aa8b4;
 }
+@media (prefers-color-scheme:dark){:root{--fond:#151310;--fond2:#1d1a16;--carte:#1d1a16;--filet:#3a352c;--texte:#efe9dd;--doux:#b5ab9a;--or:#d9b26a;--vert:#7fae92;--ombre:rgba(0,0,0,.45);}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1e2a33 0%,var(--fond) 60%);color:var(--texte);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
-a{color:var(--or)}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+a{color:var(--vert)}
 .nav-haut{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1240px;margin:0 auto;padding:14px 16px 0;font-size:.9rem}
 .nav-haut a{color:var(--doux);text-decoration:none;border:1px solid var(--filet);border-radius:999px;padding:6px 14px}
 .nav-droite{display:flex;gap:8px;flex-wrap:wrap}
-.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--or)}
+.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--vert);background:var(--fond2)}
 .explications{max-width:860px;margin:26px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
 .explications article{background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:14px 16px}
 .explications h2{font:600 1.08rem Newsreader,Georgia,serif;margin:0 0 6px;color:var(--or)}
@@ -41,7 +45,7 @@ h1{font:600 clamp(1.9rem,4vw,2.9rem)/1.1 Newsreader,Georgia,serif;margin:0}
 .siege .pws{width:110px;margin-left:calc((var(--siege) - 110px) / 2)}
 .machine .pws{justify-content:flex-start;margin-top:5px}
 .pw-fiche{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.pw-fiche span{display:inline-flex;align-items:center;gap:6px;padding:2px 10px 2px 3px;border-radius:999px;border:1px solid var(--filet);background:rgba(255,255,255,.04);font-size:.78rem;font-weight:600;color:var(--texte)}
+.pw-fiche span{display:inline-flex;align-items:center;gap:6px;padding:2px 10px 2px 3px;border-radius:999px;border:1px solid var(--filet);background:var(--fond2);font-size:.78rem;font-weight:600;color:var(--texte)}
 .pw-fiche .pw{width:22px;height:22px}
 
 .constitution{max-width:860px;margin:28px auto 0;padding:16px 20px;border:1px solid var(--or);border-radius:14px;
@@ -52,18 +56,18 @@ h1{font:600 clamp(1.9rem,4vw,2.9rem)/1.1 Newsreader,Georgia,serif;margin:0}
 
 main{max-width:1240px;margin:0 auto;padding:18px 16px 140px}
 .salles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:22px;margin-top:22px}
-.salle{background:linear-gradient(180deg,var(--fond2),#12181d);border:1px solid var(--filet);border-radius:18px;padding:18px 14px 22px;position:relative;overflow:hidden}
+.salle{background:var(--fond2);border:1px solid var(--filet);border-radius:18px;padding:18px 14px 22px;position:relative;overflow:hidden}
 .salle::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--c)}
 .salle h2{font:600 1.45rem/1.15 Newsreader,Georgia,serif;margin:0 4px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.salle h2 small{font:500 .8rem Inter,sans-serif;color:var(--c)}
+.salle h2 small{font:500 .8rem Inter,sans-serif;color:color-mix(in srgb,var(--c) 55%,var(--texte))}
 .salle .role{margin:4px 4px 0;color:var(--doux);font-size:.9rem}
 
 .table-ronde{--taille:430px;--siege:70px;position:relative;width:min(100%,var(--taille));aspect-ratio:1;margin:14px auto 0}
 .table-ronde{margin-bottom:36px}
 .table-ronde.grande{--taille:560px}
 .plateau{position:absolute;inset:23%;border-radius:50%;display:grid;place-items:center;text-align:center;padding:10px;
-  background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--c) 26%,#1d262d),#141b20 70%);
-  border:2px solid color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 0 0 8px rgba(0,0,0,.18),0 20px 50px rgba(0,0,0,.45),inset 0 0 40px rgba(0,0,0,.4)}
+  background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--c) 26%,var(--carte)),var(--carte) 70%);
+  border:2px solid color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 0 0 8px rgba(0,0,0,.04),0 14px 34px var(--ombre)}
 .plateau b{display:block;font:600 1.05rem/1.15 Newsreader,Georgia,serif}
 .plateau span{display:block;font-size:.72rem;color:var(--doux);margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
 
@@ -72,19 +76,19 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 140px}
   background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:center}
 .emb{width:var(--siege);height:var(--siege);border-radius:50%;display:grid;place-items:center;position:relative;
   background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--c) 85%,#fff 15%),color-mix(in srgb,var(--c) 55%,#000 45%));
-  box-shadow:0 0 0 3px #10161a,0 0 0 4px color-mix(in srgb,var(--c) 70%,transparent),0 8px 18px rgba(0,0,0,.5);
+  box-shadow:0 0 0 3px var(--fond),0 0 0 4px color-mix(in srgb,var(--c) 70%,transparent),0 8px 18px rgba(0,0,0,.5);
   transition:transform .2s ease,box-shadow .2s ease}
 .emb svg{width:46%;height:46%;color:#0f1418;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.siege .nom{display:block;font-size:.74rem;font-weight:600;line-height:1.15;margin-top:6px;width:110px;margin-left:calc((var(--siege) - 110px) / 2);text-shadow:0 1px 2px #000}
-.siege.preside .emb{box-shadow:0 0 0 3px #10161a,0 0 0 5px var(--or),0 8px 18px rgba(0,0,0,.5)}
+.siege .nom{display:block;font-size:.74rem;font-weight:600;line-height:1.15;margin-top:6px;width:110px;margin-left:calc((var(--siege) - 110px) / 2);text-shadow:none}
+.siege.preside .emb{box-shadow:0 0 0 3px var(--fond),0 0 0 5px var(--or),0 8px 18px rgba(0,0,0,.5)}
 .siege.preside .emb::after{content:"";position:absolute;top:-9px;left:50%;width:18px;height:10px;margin-left:-9px;background:var(--or);
   clip-path:polygon(0 100%,0 30%,25% 65%,50% 0,75% 65%,100% 30%,100% 100%)}
 .siege:hover .emb,.siege:focus-visible .emb{transform:scale(1.08)}
 .siege:focus-visible{outline:none}
-.siege:focus-visible .emb{box-shadow:0 0 0 3px #10161a,0 0 0 6px #fff}
-.siege.actif .emb{box-shadow:0 0 0 3px #10161a,0 0 0 6px #fff,0 0 30px color-mix(in srgb,var(--c) 70%,transparent)}
-.siege.controleur .emb{box-shadow:0 0 0 3px #10161a,0 0 0 6px var(--J),0 0 22px rgba(227,135,107,.7)}
-.siege.controle .emb{box-shadow:0 0 0 3px #10161a,0 0 0 6px var(--E),0 0 22px rgba(124,192,143,.6)}
+.siege:focus-visible .emb{box-shadow:0 0 0 3px var(--fond),0 0 0 6px var(--texte)}
+.siege.actif .emb{box-shadow:0 0 0 3px var(--fond),0 0 0 6px var(--texte),0 0 30px color-mix(in srgb,var(--c) 70%,transparent)}
+.siege.controleur .emb{box-shadow:0 0 0 3px var(--fond),0 0 0 6px var(--J),0 0 22px rgba(227,135,107,.7)}
+.siege.controle .emb{box-shadow:0 0 0 3px var(--fond),0 0 0 6px var(--E),0 0 22px rgba(124,192,143,.6)}
 .atenue .siege:not(.actif):not(.controleur):not(.controle){opacity:.35}
 
 .admin{margin-top:22px}
@@ -92,24 +96,24 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 140px}
 .machine{display:flex;gap:10px;align-items:center;background:var(--carte);border:1px dashed var(--filet);border-radius:12px;padding:10px;cursor:pointer;color:inherit;font:inherit;text-align:left}
 .machine .emb{--siege:44px;width:44px;height:44px;border-radius:12px;flex:0 0 44px}
 .machine b{font-size:.85rem;display:block}.machine small{color:var(--doux);font-size:.75rem}
-.machine:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.machine:focus-visible{outline:2px solid var(--texte);outline-offset:2px}
 
 .fiche.cachee{opacity:0;transform:translate(-50%,20px);pointer-events:none;visibility:hidden}
 .fiche{transition:opacity .2s ease,transform .2s ease,visibility .2s;}
 .fermer{position:absolute;top:8px;right:10px;width:32px;height:32px;border-radius:8px;border:1px solid var(--filet);background:transparent;color:var(--doux);font:600 1.1rem Inter,sans-serif;cursor:pointer}
-.fermer:hover,.fermer:focus-visible{color:#fff;border-color:#fff;outline:none}
+.fermer:hover,.fermer:focus-visible{color:var(--texte);border-color:var(--texte);outline:none}
 .hades-bloc{max-width:860px;margin:14px auto 0;text-align:center}
 .btn-hades{font:600 .95rem inherit;font-family:inherit;color:#fff;background:#3a1418;border:1px solid var(--J);border-radius:999px;padding:9px 18px;cursor:pointer}
 .btn-hades:hover,.btn-hades:focus-visible{background:#5a1c22;outline:2px solid var(--J);outline-offset:2px}
 .btn-hades[aria-pressed=true]{background:var(--J);color:#1a0b0d}
 .hades-panneau{text-align:left;margin-top:12px;padding:16px 20px;border:1px solid var(--J);border-radius:14px;background:rgba(227,80,80,.07)}
 .hades-panneau[hidden]{display:none}
-.hades-panneau h2{font:600 1.15rem Newsreader,Georgia,serif;margin:0 0 8px;color:var(--J)}
+.hades-panneau h2{font:600 1.15rem Newsreader,Georgia,serif;margin:0 0 8px;color:color-mix(in srgb,var(--J) 65%,var(--texte))}
 .hades-panneau h3{font-size:.95rem;margin:12px 0 4px}
 .hades-panneau p,.hades-panneau li{color:var(--doux);font-size:.9rem;margin:2px 0}
 .hades-panneau ul{margin:0;padding-left:20px}
 .hades-pw{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin-top:6px}
-.hades-pw div{border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 10px}
+.hades-pw div{border:1px solid var(--filet);border-radius:10px;padding:8px 10px}
 .hades-pw b{display:flex;align-items:center;gap:6px}
 body.hades .siege,body.hades .machine{opacity:.3}
 body.hades [data-id=hades],body.hades [data-id=police]{opacity:1}
@@ -117,7 +121,7 @@ body.hades [data-id=hades] .emb{box-shadow:0 0 0 3px var(--J),0 0 22px var(--J)}
 body.hades [data-id=police] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)}
 @media (prefers-reduced-motion:reduce){.fiche{transition:none}}
 .fiche{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(760px,calc(100% - 24px));
-  background:rgba(22,30,36,.96);backdrop-filter:blur(8px);border:1px solid var(--filet);border-radius:16px;padding:14px 16px;
+  background:color-mix(in srgb,var(--carte) 96%,transparent);backdrop-filter:blur(8px);border:1px solid var(--filet);border-radius:16px;padding:14px 16px;
   display:flex;gap:14px;align-items:flex-start;box-shadow:0 20px 60px rgba(0,0,0,.55);z-index:5}
 .fiche .emb{--siege:58px;flex:0 0 58px}
 .fiche h3{margin:0;font:600 1.2rem Newsreader,Georgia,serif}
@@ -146,7 +150,7 @@ body.hades [data-id=police] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--o
 }
 </style>
 </head>
-<body>
+<body data-page-prete>
 <nav class="nav-haut" aria-label="Navigation">
   <a href="./">← Retour à Nacpedia</a>
   <span class="nav-droite"><a href="journal.html">Journal des mises à jour</a>
@@ -235,7 +239,7 @@ body.hades [data-id=police] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--o
     <p id="f-role" class="vide">Le siège sélectionné s'illumine en blanc ; en rouge, ceux qui peuvent l'interrompre ; en vert, ceux qu'il contrôle.</p>
     <div class="pw-fiche" id="f-pow"></div>
     <div class="liens" id="f-liens"></div>
-    <div class="clef"><span><i style="background:#fff"></i>sélectionné</span><span><i style="background:var(--J)"></i>peut l'interrompre</span><span><i style="background:var(--E)"></i>sous son contrôle</span></div>
+    <div class="clef"><span><i style="background:var(--texte)"></i>sélectionné</span><span><i style="background:var(--J)"></i>peut l'interrompre</span><span><i style="background:var(--E)"></i>sous son contrôle</span></div>
   </div>
 </aside>
 
@@ -345,7 +349,7 @@ const MACHINES = [
  {id:'validateur', nom:'Validateur', ic:'badge', p:'J', role:'Schéma des fiches, sources, liens, licences, plages valides : bloque toute fiche non conforme.', ctrl:['publieur']},
  {id:'testeur', nom:'Testeur', ic:'fiole', p:'J', role:'Construit le site et affiche chaque page sur ordinateur et téléphone : bloque toute mise en ligne qui casse.', ctrl:['publieur']},
  {id:'publieur', nom:'Publieur', ic:'envoi', p:'E', role:'Seul à publier, sur tous les hébergeurs, avec les notes de version.'},
- {id:'aiguilleur', nom:'Aiguilleur', ic:'aiguillage', p:'E', role:'Choisit le moteur d\'IA (4 services gratuits dont les conditions autorisent l'usage automatisé, le PC en dernier) et respecte les quotas avec marge.'},
+ {id:'aiguilleur', nom:'Aiguilleur', ic:'aiguillage', p:'E', role:'Choisit le moteur d\'IA (3 services gratuits dont les conditions autorisent l\'usage automatisé, le PC en dernier) et respecte les quotas avec marge.'},
  {id:'chien', nom:'Chien de garde', ic:'cloche', p:'J', role:'Santé toutes les 6 h, relance des sessions manquées, peut couper le système (STOP) en cas d\'emballement.'},
  {id:'retour', nom:'Retour arrière', ic:'retour', p:'J', role:'Remet la version précédente sur tous les hébergeurs si une mise en ligne casse le site.'},
  {id:'police', nom:'Police des polices', ic:'etoile_police', p:'J', role:'Juge des preuves, Coffre-fort, Greffier, Détecteur de contradictions, Chronomètre, Bilan : encadrent HADES et ne peuvent pas être convaincus.', ctrl:['hades']},

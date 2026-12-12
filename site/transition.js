@@ -117,12 +117,20 @@
     return els;
   }
 
+  /* --- Pages générales du site (fonctionnement, journal…) : un peu des 4 univers à la fois --- */
+  function fabriquerMelange(couche, rnd) {
+    const garder = (els, k) => els.filter((m, i) => (i % 4 === k) || (m.b.remove(), false));
+    return [...garder(fabriquerBulles(couche, rnd), 0), ...garder(fabriquerFeuilles(couche, rnd), 1),
+            ...garder(fabriquerPlumes(couche, rnd), 2), ...garder(fabriquerPattes(couche, rnd), 3)];
+  }
+
   // axe : 'v' = le fond monte du bas ; 'hg' = arrive par la gauche ; 'hd' = arrive par la droite.
   const THEMES = {
     aquariophilie:  { fond: 'rgb(14, 90, 105)', axe: 'v', fabrique: fabriquerBulles },
     terrariophilie: { fond: 'rgb(42, 74, 38)',  axe: 'v', fabrique: fabriquerFeuilles, retardFond: 150 },
     mammiferes:     { fond: 'rgb(108, 64, 36)', axe: 'hg', fabrique: fabriquerPattes, dureeMotif: 240 },
-    oiseaux:        { fond: 'rgb(36, 84, 140)', axe: 'hd', fabrique: fabriquerPlumes, retardFond: 150 }
+    oiseaux:        { fond: 'rgb(36, 84, 140)', axe: 'hd', fabrique: fabriquerPlumes, retardFond: 150 },
+    nacpedia:       { fond: 'rgb(63, 95, 74)', axe: 'v', fabrique: fabriquerMelange, retardFond: 100 }
   };
 
   let enCours = false;
@@ -274,7 +282,7 @@
       if (document.readyState === 'loading') await new Promise(r => document.addEventListener('DOMContentLoaded', r, { once: true }));
       // Attend que le contenu (cartes du wiki / hobbies du portail) soit affiché, 1,5 s au plus.
       const debut = performance.now();
-      while (!document.querySelector('#poissons-container > *, #grille-hobbies > *') && performance.now() - debut < 1500) await apresPeinture();
+      while (!document.querySelector('#poissons-container > *, #grille-hobbies > *, [data-page-prete]') && performance.now() - debut < 1500) await apresPeinture();
       await apresPeinture();
       await retirer(ctx);
     } catch (e) {
@@ -292,7 +300,8 @@
   // Liens portail <-> wiki : thème de la page de destination (portail -> wiki) ou de départ (wiki -> portail).
   const THEME_PAGE = {
     'wiki-eau-douce': 'aquariophilie', 'wiki-eau-salee': 'aquariophilie',
-    'wiki-reptiles': 'terrariophilie', 'wiki-invertebres': 'terrariophilie', 'wiki-amphibiens': 'terrariophilie', 'wiki-mammiferes': 'mammiferes', 'wiki-oiseaux': 'oiseaux'
+    'wiki-reptiles': 'terrariophilie', 'wiki-invertebres': 'terrariophilie', 'wiki-amphibiens': 'terrariophilie', 'wiki-mammiferes': 'mammiferes', 'wiki-oiseaux': 'oiseaux',
+    'fonctionnement': 'nacpedia', 'journal': 'nacpedia'
   };
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -305,8 +314,8 @@
     const fichier = nom(u.pathname);
     const depuis = nom(location.pathname);
     let theme = null;
-    if (depuis.startsWith('index') && THEME_PAGE[fichier]) theme = THEME_PAGE[fichier]; // portail -> wiki
-    else if (fichier.startsWith('index') && THEME_PAGE[depuis]) theme = THEME_PAGE[depuis]; // wiki -> portail
+    if (fichier !== depuis && THEME_PAGE[fichier]) theme = THEME_PAGE[fichier]; // vers une page à thème (wiki, pages du site)
+    else if (fichier.startsWith('index') && THEME_PAGE[depuis]) theme = THEME_PAGE[depuis]; // retour au portail
     if (!theme || !THEMES[theme]) return;
     e.preventDefault();
     naviguer(theme, u.href);

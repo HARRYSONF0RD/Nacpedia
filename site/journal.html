@@ -3,27 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#3f5f4a">
+<script src="transition.js"></script>
 <title>Journal des mises à jour — Nacpedia</title>
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
 @font-face{font-family:Newsreader;src:url(polices/newsreader-latin.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:Inter;src:url(polices/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--fond:#0f1418;--carte:#1b242b;--filet:#2c3843;--texte:#eef1ee;--doux:#a9b4ad;--or:#d9b26a}
+:root{--fond:#f4efe6;--fond2:#fbf8f2;--carte:#fbf8f2;--filet:#d6cdbb;--texte:#1d1a15;--doux:#5e564a;--or:#8a5a12;--vert:#3f5f4a;--ombre:rgba(60,45,20,.16);}
+@media (prefers-color-scheme:dark){:root{--fond:#151310;--fond2:#1d1a16;--carte:#1d1a16;--filet:#3a352c;--texte:#efe9dd;--doux:#b5ab9a;--or:#d9b26a;--vert:#7fae92;--ombre:rgba(0,0,0,.45);}}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1e2a33 0%,var(--fond) 60%);color:var(--texte);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh}
-a{color:var(--or)}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh}
+a{color:var(--vert)}
 .nav-haut{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:860px;margin:0 auto;padding:14px 16px 0;font-size:.9rem}
 .nav-haut a{color:var(--doux);text-decoration:none;border:1px solid var(--filet);border-radius:999px;padding:6px 14px}
 .nav-droite{display:flex;gap:8px;flex-wrap:wrap}
-.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--or)}
+.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--vert);background:var(--fond2)}
 header{text-align:center;padding:34px 18px 4px}
 .sur{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--or);margin:0 0 8px}
 h1{font:600 clamp(1.9rem,4vw,2.6rem)/1.1 Newsreader,Georgia,serif;margin:0}
 .intro{max-width:680px;margin:12px auto 0;color:var(--doux)}
 main{max-width:860px;margin:0 auto;padding:10px 16px 60px}
-h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--or)}
-.version{background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:14px 18px;margin:0 0 12px}
+h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--texte);border-bottom:1px solid var(--texte);padding-bottom:6px}
+.version{background:var(--carte);box-shadow:0 2px 10px var(--ombre);border:1px solid var(--filet);border-radius:14px;padding:14px 18px;margin:0 0 12px}
 .version h3{margin:0;font-size:1.05rem;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .version time{color:var(--doux);font-weight:400;font-size:.88rem}
 .version ul{margin:8px 0 0;padding-left:20px;color:var(--doux);font-size:.93rem}
@@ -31,7 +35,7 @@ h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--or)}
 .vide{color:var(--doux);font-style:italic}
 </style>
 </head>
-<body>
+<body data-page-prete>
 <nav class="nav-haut" aria-label="Navigation">
   <a href="./">← Retour à Nacpedia</a>
   <span class="nav-droite"><a href="fonctionnement.html">Comment fonctionne ce site</a>
