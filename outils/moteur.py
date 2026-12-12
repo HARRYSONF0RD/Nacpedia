@@ -161,6 +161,20 @@ def appeler(moteur, messages, max_jetons, temperature, delai_max=120):
     return texte, jetons, limites
 
 
+def lister_modeles(moteur):
+    """Liste les modèles proposés par un moteur (pour corriger config/moteurs.json)."""
+    try:
+        url = url_de(moteur).replace("/chat/completions", "/models")
+        entetes = {"User-Agent": "nacpedia-aiguilleur"}
+        if moteur.get("cle_env"):
+            entetes["Authorization"] = "Bearer " + os.environ[moteur["cle_env"]]
+        with urllib.request.urlopen(urllib.request.Request(url, headers=entetes), timeout=30) as r:
+            rep = json.loads(r.read().decode("utf-8"))
+        return sorted(str(x.get("id")) for x in rep.get("data", rep.get("result", [])))
+    except Exception as e:  # liste indicative seulement
+        return [f"(liste impossible : {str(e)[:100]})"]
+
+
 def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=0.3,
              moteur_impose=None, journal=print):
     """Pose la question au premier moteur disponible.
@@ -238,6 +252,8 @@ def tester():
             ok += 1
         except ErreurMoteur as e:
             print(f"- {m['nom']} ({m['modele']}) : ÉCHEC — {str(e)[:300]}")
+            if e.code == 404:
+                print("    modèles disponibles : " + ", ".join(lister_modeles(m))[:1500])
     print(f"\n{ok} moteur(s) répondent sur {len(cfg['moteurs'])}.")
     return 0 if ok else 1
 

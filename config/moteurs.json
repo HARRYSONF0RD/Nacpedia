@@ -37,7 +37,7 @@
       "actif": true,
       "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
       "cle_env": "GEMINI_API_KEY",
-      "modele": "gemini-2.5-flash",
+      "modele": "gemini-3.5-flash-lite",
       "taille_b": 100,
       "sujets_interdits": [],
       "quota": {"par_minute": null, "par_jour": null, "verifie_le": null, "source": "https://ai.google.dev/gemini-api/docs/rate-limits"},
