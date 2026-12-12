@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.6",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : les 12 règles de la Constitution apparaissent avec une transition dorée (voile de lumière et étoiles), le Protocole HADES avec une transition rouge (braises) ; rien ne bouge si « réduire les animations » est activé." }
+    ]
+  },
+  {
     "version": "1.9.5",
     "date": "2026-12-12",
     "items": [

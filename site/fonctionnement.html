@@ -122,6 +122,12 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 140px}
 .hades-pw{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin-top:6px}
 .hades-pw div{border:1px solid var(--filet);border-radius:10px;padding:8px 10px}
 .hades-pw b{display:flex;align-items:center;gap:6px}
+/* Transition localisée à l'ouverture d'un panneau : dorée (Constitution), rouge (Protocole HADES) */
+.reveal-couche{position:absolute;pointer-events:none;z-index:30;overflow:hidden;border-radius:14px}
+.reveal-bande{position:absolute;left:-10%;right:-10%;top:0;height:90px;background:linear-gradient(to bottom,transparent,color-mix(in srgb,var(--t) 70%,transparent) 50%,transparent);filter:blur(3px)}
+.reveal-eclat{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;background:var(--t);filter:drop-shadow(0 0 4px var(--t))}
+.reveal-or .reveal-eclat{clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.reveal-rouge .reveal-eclat{width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%}
 body.hades .siege,body.hades .machine{opacity:.3}
 body.hades [data-id=hades],body.hades [data-id=igph]{opacity:1}
 body.hades [data-id=hades] .emb{box-shadow:0 0 0 3px var(--J),0 0 22px var(--J)}
@@ -500,10 +506,55 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') lacher(); })
 accueil.nom = document.getElementById('f-nom').textContent;
 accueil.meta = document.getElementById('f-meta').textContent;
 accueil.role = document.getElementById('f-role').textContent;
-// Constitution : bouton qui montre ou cache les 12 règles d'or
+// Transition localisée sur la zone qui apparaît : un voile de lumière balaie le panneau de haut en bas
+// pendant qu'il se dévoile, avec des éclats (étoiles dorées ou braises rouges). Rien si « réduire les animations ».
+const animationsReduites = () => matchMedia('(prefers-reduced-motion: reduce)').matches || !document.body.animate;
+let revealEnCours = false;
+function reveler(el, style, teinte) {
+  if (animationsReduites()) return;
+  const r = el.getBoundingClientRect();
+  const c = document.createElement('div');
+  c.className = 'reveal-couche reveal-' + style; c.setAttribute('aria-hidden', 'true');
+  Object.assign(c.style, { left: r.left + scrollX + 'px', top: r.top + scrollY + 'px', width: r.width + 'px', height: r.height + 'px' });
+  c.style.setProperty('--t', teinte);
+  const bande = document.createElement('i'); bande.className = 'reveal-bande'; c.append(bande);
+  const duree = 750;
+  el.animate([{ clipPath: 'inset(0 0 100% 0 round 14px)', opacity: .3 }, { clipPath: 'inset(0 0 0 0 round 14px)', opacity: 1 }], { duration: duree, easing: 'cubic-bezier(.2,.7,.2,1)' });
+  el.animate([{ boxShadow: `0 0 0 2px ${teinte}, 0 0 34px ${teinte}` }, { boxShadow: `0 0 0 1px ${teinte}, 0 0 18px ${teinte}`, offset: .6 }, { boxShadow: '0 0 0 0 transparent' }], { duration: 1100, delay: duree - 60, easing: 'ease-out' });
+  bande.animate([{ transform: 'translateY(-70px)', opacity: 0 }, { opacity: 1, offset: .15 }, { transform: `translateY(${r.height}px)`, opacity: 0 }], { duration: duree + 150, easing: 'ease-out', fill: 'forwards' });
+  const n = Math.min(40, Math.max(18, Math.round(r.height / 12)));
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement('span'); s.className = 'reveal-eclat';
+    const x = Math.random() * r.width, y = Math.random() * r.height, t = .6 + Math.random() * .9;
+    Object.assign(s.style, { left: x + 'px', top: y + 'px' });
+    c.append(s);
+    const monte = style === 'rouge' ? -(20 + Math.random() * 30) : -(6 + Math.random() * 10);
+    s.animate([
+      { transform: 'scale(0) rotate(0deg)', opacity: 0 },
+      { transform: `translateY(${monte / 3}px) scale(${t}) rotate(45deg)`, opacity: 1, offset: .35 },
+      { transform: `translateY(${monte}px) scale(0) rotate(90deg)`, opacity: 0 }
+    ], { duration: 700 + Math.random() * 400, delay: (y / r.height) * duree * .8, easing: 'ease-out', fill: 'both' });
+  }
+  document.body.append(c);
+  setTimeout(() => c.remove(), duree + 1300);
+}
+// Fermeture : le panneau se replie vers le haut, puis est caché.
+function replier(el, fin) {
+  if (animationsReduites()) { fin(); return; }
+  revealEnCours = true;
+  el.animate([{ clipPath: 'inset(0 0 0 0 round 14px)', opacity: 1 }, { clipPath: 'inset(0 0 100% 0 round 14px)', opacity: .2 }], { duration: 320, easing: 'ease-in' })
+    .finished.finally(() => { fin(); revealEnCours = false; });
+}
+const OR = '#e2b64a', ROUGE = '#e04848';
+// Constitution : bouton qui montre ou cache les 12 règles d'or (transition dorée)
 {
   const b = document.getElementById('btn-const'), l = document.getElementById('const-regles');
-  b.addEventListener('click', e => { e.stopPropagation(); const ouvert = l.hidden; l.hidden = !ouvert; b.setAttribute('aria-expanded', String(ouvert)); b.textContent = ouvert ? 'Masquer les 12 règles' : 'Voir les 12 règles'; });
+  const regler = (ouvert) => { l.hidden = !ouvert; b.setAttribute('aria-expanded', String(ouvert)); b.textContent = ouvert ? 'Masquer les 12 règles' : 'Voir les 12 règles'; };
+  b.addEventListener('click', e => {
+    e.stopPropagation();
+    if (revealEnCours) return;
+    if (l.hidden) { regler(true); reveler(l, 'or', OR); } else replier(l, () => regler(false));
+  });
 }
 // Protocole HADES : bouton qui montre la redistribution des pouvoirs
 {
@@ -511,13 +562,18 @@ accueil.role = document.getElementById('f-role').textContent;
   const pwsH = document.querySelector('.siege[data-id=hades] .pws');
   const normal = pwsH ? pwsH.outerHTML : '';
   pan.querySelectorAll('i.pw').forEach(i => i.innerHTML = pwSvg(i.classList[1]));
-  btn.addEventListener('click', e => {
-    e.stopPropagation();
-    const on = btn.getAttribute('aria-pressed') !== 'true';
+  const regler = (on) => {
     btn.setAttribute('aria-pressed', on); pan.hidden = !on;
     document.body.classList.toggle('hades', on);
     const cur = document.querySelector('.siege[data-id=hades] .pws');
     if (cur) cur.outerHTML = on ? pastilles('LEJ') : normal;
+  };
+  // Transition rouge (braises) à l'ouverture du panneau HADES
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    if (revealEnCours) return;
+    const on = btn.getAttribute('aria-pressed') !== 'true';
+    if (on) { regler(true); if (e.isTrusted) reveler(pan, 'rouge', ROUGE); } else replier(pan, () => regler(false));
   });
   pan.addEventListener('click', e => e.stopPropagation());
   if (new URLSearchParams(location.search).has('hades')) btn.click();
