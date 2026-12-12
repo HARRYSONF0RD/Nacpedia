@@ -125,7 +125,8 @@ def fichiers_proteges(racine=RACINE):
 
 
 def _sha(p):
-    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+    # Fins de ligne unifiées : le même fichier a la même empreinte sous Windows (CRLF) et sous GitHub Actions (LF).
+    return hashlib.sha256(Path(p).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def sceller(racine=RACINE):

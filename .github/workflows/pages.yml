@@ -31,6 +31,8 @@ jobs:
           key: images-${{ hashFiles('site/images/**', 'scripts/images_avif.py') }}
           restore-keys: images-
       # Contrôles (règle d'or 9 : rien n'est publié si un contrôle échoue)
+      - name: Coffre-fort (fichiers protégés conformes au scellement humain)
+        run: python outils/igph.py coffre controler
       - name: Validateur des fiches
         run: python outils/validateur.py tout --rapport rapports/audit-validateur.md
       - name: Tests du Validateur
