@@ -229,7 +229,7 @@ Le conseil est **autonome** : il choisit, planifie, code et publie seul. Aucun h
 3. Contrôles automatiques : tous les tests existants + les nouveaux passent ; captures de toutes les pages (ordinateur et téléphone) sans erreur de console ; poids et vitesse des pages pas plus de 10 % moins bons ; contrastes lisibles ; le Designer vérifie les captures avec le modèle vision.
 4. Relecture : l'Architecte (structure), le Régulateur (rien d'existant n'est cassé ni retiré) ; un refus renvoie au Développeur (2 essais, puis le chantier revient au planning).
 5. **Mise en ligne d'essai** sur une copie de secours (ex. Cloudflare Pages) pendant 48 h, surveillée par le chien de garde ; puis mise en ligne réelle, avec **retour arrière automatique** si une erreur apparaît.
-6. Fichiers **interdits aux agents codeurs** (Coffre-fort) : règles, Validateur, Testeur, scripts de la police des polices, flux GitHub Actions, configuration des moteurs et des secrets. Une IA ne peut jamais modifier ses propres contrôles.
+6. Fichiers **interdits aux agents codeurs** (Coffre-fort) : règles, Validateur, Testeur, scripts de l'IGPH, flux GitHub Actions, configuration des moteurs et des secrets. Une IA ne peut jamais modifier ses propres contrôles.
 7. Une refonte complète de l'apparence (version MAJEUR) est d'abord proposée **en parallèle de l'ancienne** pendant 2 semaines, avec un lien « essayer la nouvelle version », avant de remplacer l'ancienne.
 
 **Statut bêta (décidé par le conseil)**
@@ -342,13 +342,13 @@ Second conseil, mensuel (premier mardi du mois, à la place des Idéateurs), qui
 
 Pendant le protocole : rien n'est détruit (branche GitHub d'archives), règles d'or intouchables, site toujours en ligne, tout est expliqué dans le rapport, interrupteur `STOP` actif.
 
-**Police des polices** (scripts sans IA) : Juge des preuves (pas de preuve, pas de suppression), Coffre-fort (fichiers protégés : règles d'or, consigne de HADES, règles du vote, texte du protocole, scripts de police), Greffier (journal écrit avant chaque action), Détecteur de contradictions (arrêt si > 10 % d'affirmations démenties), Chronomètre (fin des droits après 2 sessions), Bilan (restauration si le site est en plus mauvais état). Une consigne réécrite est testée sur un exemple avant adoption. **[Fusion]** `regles/regles-nacpedia.md` est ajouté aux fichiers protégés du Coffre-fort.
+**IGPH — Inspection générale du protocole HADES** (scripts sans IA ; ancien nom « police des polices », renommée le 2026-12-12) : Juge des preuves (pas de preuve, pas de suppression), Coffre-fort (fichiers protégés : règles d'or, consigne de HADES, règles du vote, texte du protocole, scripts de l'IGPH), Greffier (journal écrit avant chaque action), Détecteur de contradictions (arrêt si > 10 % d'affirmations démenties), Chronomètre (fin des droits après 2 sessions), Bilan (restauration si le site est en plus mauvais état). Une consigne réécrite est testée sur un exemple avant adoption. **[Fusion]** `regles/regles-nacpedia.md` est ajouté aux fichiers protégés du Coffre-fort.
 
 ## 7. Organigramme et droits (séparation des pouvoirs)
 
 Version visuelle : [`site/fonctionnement.html`](site/fonctionnement.html) (page publique « Comment fonctionne ce site », avec l'organigramme).
 
-L = législatif (propose et vote), E = exécutif (fait le travail), J = judiciaire (contrôle, peut interrompre). **Aucune IA ne détient les trois**, sauf HADES pendant son protocole, sous la police des polices.
+L = législatif (propose et vote), E = exécutif (fait le travail), J = judiciaire (contrôle, peut interrompre). **Aucune IA ne détient les trois**, sauf HADES pendant son protocole, sous le contrôle de l'IGPH.
 
 - **Règles d'or** : s'imposent à toutes les IA.
 - **GAIA** (J) : peut suspendre n'importe quel agent ; ne vote pas, ne rédige pas. Conseil GAIA (J) : signale à GAIA. HADES (E).
@@ -414,7 +414,7 @@ Une étape à la fois, avec ses tests.
 8. **Conseil de décision et construction** : Analyste, 3 Idéateurs, Stratège, Planificateur, Architecte, Développeur, Designer, Animateur, Avocat du diable, Président ; chaîne de mise en ligne du code, statut bêta ; vote, 3 tours max, JSON court, compte rendu en français.
 9. **Publication** : Publieur (pull request fusionnée automatiquement après 48 h le premier mois, puis commit direct) vers tous les hébergeurs, retour arrière, rapport hebdomadaire, fichier `STOP`, bascule du site vers les copies (`miroirs.json`). **Test** : l'adresse principale coupée, le site lit les fiches sur une copie.
    **Bascule des applications installées (PWA)** : une page web ne peut pas désinstaller une application elle-même. Sur l'ancien site Cloudflare, dernière mise à jour : un bandeau « Nacpedia a déménagé » avec un bouton **« Passer à la nouvelle version »** qui ouvre la nouvelle adresse (où le bouton « Installer » propose l'installation), plus une explication courte pour supprimer l'ancienne icône (appui long → Désinstaller). L'ancien service worker vide ses caches et se désinscrit, et toute page de l'ancien site renvoie vers la nouvelle adresse : l'ancienne application ne sert plus que de lien vers la nouvelle. Déploiement de cette dernière version Cloudflare : avec l'accord de l'utilisateur.
-10. **Automatiser** : flux GitHub Actions (une session par nuit, santé toutes les 6 h), mode B sur GitHub Actions, chien de garde Cloudflare, miroir GitLab, branche `travail` et verrou, répartition de la semaine, rotation des agents, Chargé de com. **Test** : une semaine complète à blanc, sans publication, avec des pannes simulées (un service d'IA coupé, API saturées, GitHub Actions absent) : le travail continue par les secours et reprend sans perte. Ensuite seulement : Optimiseur + Régulateur, puis le Conseil GAIA une fonction à la fois (GAIA et APOLLO d'abord), et en dernier le Protocole HADES et sa police des polices, testés à blanc sur une copie du site.
+10. **Automatiser** : flux GitHub Actions (une session par nuit, santé toutes les 6 h), mode B sur GitHub Actions, chien de garde Cloudflare, miroir GitLab, branche `travail` et verrou, répartition de la semaine, rotation des agents, Chargé de com. **Test** : une semaine complète à blanc, sans publication, avec des pannes simulées (un service d'IA coupé, API saturées, GitHub Actions absent) : le travail continue par les secours et reprend sans perte. Ensuite seulement : Optimiseur + Régulateur, puis le Conseil GAIA une fonction à la fois (GAIA et APOLLO d'abord), et en dernier le Protocole HADES et l'IGPH, testés à blanc sur une copie du site.
 
 ## 12. Limites et contrôle automatique
 

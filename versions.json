@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.5",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Organigramme : la « police des polices » devient l'Inspection générale du protocole HADES (IGPH). Les scripts de l'Administration n'apparaissent plus comme contrôlés par GAIA, qui ne contrôle que les agents IA." }
+    ]
+  },
+  {
     "version": "1.9.4",
     "date": "2026-12-12",
     "items": [

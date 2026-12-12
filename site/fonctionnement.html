@@ -123,9 +123,9 @@ main{max-width:1240px;margin:0 auto;padding:18px 16px 140px}
 .hades-pw div{border:1px solid var(--filet);border-radius:10px;padding:8px 10px}
 .hades-pw b{display:flex;align-items:center;gap:6px}
 body.hades .siege,body.hades .machine{opacity:.3}
-body.hades [data-id=hades],body.hades [data-id=police]{opacity:1}
+body.hades [data-id=hades],body.hades [data-id=igph]{opacity:1}
 body.hades [data-id=hades] .emb{box-shadow:0 0 0 3px var(--J),0 0 22px var(--J)}
-body.hades [data-id=police] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)}
+body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)}
 @media (prefers-reduced-motion:reduce){.fiche{transition:none}}
 .fiche{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(760px,calc(100% - 24px));
   background:color-mix(in srgb,var(--carte) 96%,transparent);backdrop-filter:blur(8px);border:1px solid var(--filet);border-radius:16px;padding:14px 16px;
@@ -230,7 +230,7 @@ body.hades [data-id=police] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--o
         <li>Les fiches refaites repassent par la Cour, le Validateur et le Testeur ; le site reste en ligne.</li>
         <li>L'interrupteur de maintenance (hors du gouvernement) reste actif.</li>
       </ul>
-      <h3>4. La police des polices peut l'arrêter à tout moment</h3>
+      <h3>4. L'Inspection générale du protocole HADES (IGPH) peut l'arrêter à tout moment</h3>
       <ul>
         <li><strong>Juge des preuves</strong> : vérifie que la dérive est réelle.</li>
         <li><strong>Coffre-fort</strong> : annule toute modification des règles d'or ou des contrôles.</li>
@@ -325,7 +325,7 @@ const SALLES = [
    {id:'hephaestus', nom:'HEPHAESTUS', ic:'marteau', p:'J', role:'Code et services : santé du code, supervise Architecte, Développeur, Designer, Animateur, Optimiseur ; vérifie chaque mois que les services gratuits existent encore.'},
    {id:'minerva', nom:'MINERVA', ic:'bouclier', p:'J', role:'Sécurité : pages piégées, liens malveillants, injections dans les Issues, jetons et accès (Évaluateur, en audit).'},
    {id:'eleuthia', nom:'ELEUTHIA', ic:'etoile', p:'J', role:'Nouveaux projets : nouvelles sections et grands chantiers (Idéateur Contenu, en audit).'},
-   {id:'hades', nom:'HADES', ic:'sablier', p:'E', pNote:'Exécutif (Législatif + Exécutif + Judiciaire pendant le Protocole HADES, sous la police des polices)', role:'Archive ce qui est mort (accord unanime de GAIA, du Régulateur, de la fonction du domaine et de l\'Avocat du diable ; 5 par mois au plus). En cas de dérive prouvée : Protocole HADES, 2 sessions de pleins pouvoirs sous la police des polices.'},
+   {id:'hades', nom:'HADES', ic:'sablier', p:'E', pNote:'Exécutif (Législatif + Exécutif + Judiciaire pendant le Protocole HADES, sous le contrôle de l\'IGPH)', role:'Archive ce qui est mort (accord unanime de GAIA, du Régulateur, de la fonction du domaine et de l\'Avocat du diable ; 5 par mois au plus). En cas de dérive prouvée : Protocole HADES, 2 sessions de pleins pouvoirs sous le contrôle de l\'IGPH.'},
   ]},
  {id:'senat', nom:'Le Sénat', sous:'Législatif · vote des idées et des passages en public', c:'var(--senat)', plateau:'Sénat', puissance:'Législatif',
   role:'Note les idées (score sur 40, minimum 25) et vote les passages de bêta à public. Ceux qui codent n\'y siègent pas.',
@@ -375,7 +375,7 @@ const MACHINES = [
  {id:'aiguilleur', nom:'Aiguilleur', ic:'aiguillage', p:'E', role:'Choisit le moteur d\'IA (3 services gratuits dont les conditions autorisent l\'usage automatisé, le PC en dernier) et respecte les quotas avec marge.'},
  {id:'chien', nom:'Chien de garde', ic:'cloche', p:'J', role:'Santé toutes les 6 h, relance des sessions manquées, peut couper le système (STOP) en cas d\'emballement.'},
  {id:'retour', nom:'Retour arrière', ic:'retour', p:'J', role:'Remet la version précédente sur tous les hébergeurs si une mise en ligne casse le site.'},
- {id:'police', nom:'Police des polices', ic:'etoile_police', p:'J', role:'Juge des preuves, Coffre-fort, Greffier, Détecteur de contradictions, Chronomètre, Bilan : encadrent HADES et ne peuvent pas être convaincus.', ctrl:['hades']},
+ {id:'igph', nom:'IGPH', ic:'etoile_police', p:'J', role:'Inspection générale du protocole HADES. Juge des preuves, Coffre-fort, Greffier, Détecteur de contradictions, Chronomètre, Bilan : encadrent HADES et ne peuvent pas être convaincus.', ctrl:['hades']},
 ];
 
 // Emblèmes des trois pouvoirs
@@ -449,7 +449,8 @@ function controleurs(id) {
   const out = [];
   for (const [k, v] of Object.entries(tous)) {
     if (k === id || v.ref) continue;
-    if (v.ctrl === '*' || (Array.isArray(v.ctrl) && v.ctrl.includes(id))) out.push(k);
+    // « * » (GAIA) = tous les agents IA, jamais les scripts de l'Administration
+    if ((v.ctrl === '*' && !MACHINES.some(m => m.id === id)) || (Array.isArray(v.ctrl) && v.ctrl.includes(id))) out.push(k);
   }
   return out;
 }
