@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.3",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Charte d'utilisation mise à jour : l'appareil ne garde plus de copie des fiches et des photos, seulement les fichiers de l'interface ; une connexion internet est nécessaire." }
+    ]
+  },
+  {
     "version": "1.9.2",
     "date": "2026-12-12",
     "items": [
