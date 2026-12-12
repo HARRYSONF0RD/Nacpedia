@@ -29,6 +29,7 @@ from agent import ErreurAgent  # noqa: E402
 BROUILLONS = "etat/brouillons"
 FAITS_MIN = 6           # moins de faits prouvés = pas de rédaction
 SOURCES_MAX = 10
+TEXTE_PAGE_MAX = 1800   # caractères par page envoyés à ARIANE (limite de 8 000 jetons par minute chez Groq)
 
 
 def _api(nom):
@@ -119,7 +120,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         pages, illisibles = [], []
         for i, u in enumerate(retenues[:SOURCES_MAX]):
             try:
-                pages.append({"id": f"p{i + 1}", "url": u, "texte": o["lire"](u)})
+                pages.append({"id": f"p{i + 1}", "url": u, "texte": o["lire"](u)[:TEXTE_PAGE_MAX]})
             except Exception as e:  # noqa: BLE001
                 illisibles.append({"url": u, "erreur": str(e)[:120]})
         rapport["etapes"]["pages"] = {"lues": [p["url"] for p in pages], "illisibles": illisibles}
