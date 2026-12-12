@@ -2,10 +2,26 @@
  "jour": "2026-12-12",
  "services": {
   "groq": {
-   "requetes": 1,
-   "jetons": 2286,
+   "requetes": 5,
+   "jetons": 11949,
    "minute": [
-    1797111605.3781047
+    1797111777.881237,
+    1797111812.0113516
+   ],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {}
+  },
+  "workers-ai": {
+   "requetes": 7,
+   "jetons": 34157,
+   "minute": [
+    1797111797.9592361,
+    1797111819.1946275,
+    1797111837.4661195,
+    1797111850.0827699,
+    1797111855.0829024
    ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T21:39:59+00:00",
+ "date": "2026-12-12T21:42:07+00:00",
  "jour": "mercredi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Dario dario : abandon (sources)"
+   "resultat": "Badis badis : abandon (controleurs)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 1,
- "jetons": 2286,
+ "requetes": 9,
+ "jetons": 43820,
  "budget": 40,
- "minutes": 0.2
+ "minutes": 2.2
 }

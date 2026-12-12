@@ -1,0 +1,438 @@
+{
+ "espece": "Badis badis",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "groq",
+   "changements": [
+    {
+     "champ": "nom_scientifique",
+     "avant": null,
+     "apres": "Badis badis",
+     "source": "https://www.gbif.org/species/2389470",
+     "certitude": "sure"
+    },
+    {
+     "champ": "famille",
+     "avant": null,
+     "apres": "Badidae",
+     "source": "https://www.gbif.org/species/2389470",
+     "certitude": "sure"
+    },
+    {
+     "champ": "statut_uicn",
+     "avant": null,
+     "apres": "LC",
+     "source": "https://www.iucnredlist.org/search?query=Badis%20badis",
+     "certitude": "sure"
+    },
+    {
+     "champ": "repartition",
+     "avant": null,
+     "apres": "IN, BD, NP, MM, TH, PK, BE, BT, ID, US",
+     "source": "https://www.gbif.org/species/2389470",
+     "certitude": "sure"
+    }
+   ]
+  },
+  "THÉMIS": {
+   "moteur": "workers-ai",
+   "evaluations": [
+    {
+     "id": "s7",
+     "rang": "A",
+     "copie_de": null,
+     "raison": "Page Wikipedia sur l'espèce Badis badis"
+    }
+   ]
+  },
+  "pages": {
+   "lues": [
+    "https://www.fishbase.se/summary/Badis-badis.html",
+    "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169727",
+    "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=248959",
+    "https://www.seriouslyfish.com/species/badis-badis/",
+    "https://fr.wikipedia.org/wiki/Badis_badis",
+    "https://animaldiversity.org/accounts/Badis_badis/",
+    "https://en.wikipedia.org/wiki/Badis_badis"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.iucnredlist.org/species/168335/0",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/species/168335/0"
+    },
+    {
+     "url": "https://www.gbif.org/species/2389470",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2389470"
+    }
+   ]
+  },
+  "ARIANE": {
+   "moteur": "workers-ai",
+   "acceptes": 16,
+   "rejetes": []
+  },
+  "CADMOS": {
+   "moteur": "groq",
+   "manques": [
+    "famille",
+    "genre",
+    "regne",
+    "type",
+    "acces",
+    "image",
+    "filtres",
+    "caracteristiques.esperanceDeVie",
+    "caracteristiques.zoneDeNage",
+    "caracteristiques.dimorphismeSexuel",
+    "parametresEau.volumeMinimum",
+    "parametresEau.dimensionsBacMin",
+    "parametresEau.kh",
+    "legalite",
+    "sources",
+    "photosSecondaires"
+   ]
+  },
+  "controleurs": {
+   "raisons": [
+    "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : regne",
+    "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : type",
+    "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : image",
+    "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : famille",
+    "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : genre",
+    "LYNCÉE (Validateur) : B02 champ obligatoire absent : filtres",
+    "LYNCÉE (Validateur) : B02 champ obligatoire absent : photosSecondaires",
+    "LYNCÉE (Validateur) : B02 champ obligatoire absent : legalite",
+    "LYNCÉE (Validateur) : B03 caracteristiques.esperanceDeVie absent ou vide",
+    "LYNCÉE (Validateur) : B03 caracteristiques.zoneDeNage absent ou vide",
+    "LYNCÉE (Validateur) : B03 caracteristiques.dimorphismeSexuel absent ou vide",
+    "LYNCÉE (Validateur) : B03 parametresEau.volumeMinimum absent ou vide",
+    "LYNCÉE (Validateur) : B03 parametresEau.dimensionsBacMin absent ou vide",
+    "LYNCÉE (Validateur) : B03 parametresEau.kh absent ou vide",
+    "LYNCÉE (Validateur) : B05 niveauDifficulte invalide : '7/8'",
+    "LYNCÉE (Validateur) : B05 regne None hors de ['Animaux'] pour poisson",
+    "LYNCÉE (Validateur) : B06 milieu 'Rivières, étangs, fossés, eau douce à 23-27\\u202f°C' interdit dans poisson (eau salée jamais avec l'eau douce)",
+    "LYNCÉE (Validateur) : B09 filtres absent ou vide (obligatoire)",
+    "LYNCÉE (Validateur) : B13 photo principale absente",
+    "LYNCÉE (Validateur) : B13 photo gauche absente",
+    "LYNCÉE (Validateur) : B13 photo droite absente",
+    "LYNCÉE (Validateur) : B15 photo gauche : légende vide",
+    "LYNCÉE (Validateur) : B15 photo droite : légende vide",
+    "LYNCÉE (Validateur) : I01 4 sources, minimum 6 pour une nouvelle fiche",
+    "LYNCÉE (Validateur) : I03 preuves.nom : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.nomScientifique : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.milieu : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.parametresEau.temperature : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.parametresEau.pH : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.parametresEau.gh : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.caracteristiques.tailleAdulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.comportement.sociabilite : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.comportement.tailleGroupe : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.comportement.cohabitation : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.amenagement : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.reproduction : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.origine.region : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.origine.biotope : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « legalite »",
+    "LYNCÉE (Validateur) : I05 legalite.france.statut invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.cites.annexe invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.cites.annexeUE invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.france.source incomplète (nom + lien https)",
+    "LYNCÉE (Validateur) : I05 legalite.cites.source incomplète (nom + lien https)",
+    "ALÉTHEIA : caracteristiques.tailleAdulte démentie — La valeur est une plage, mais les extraits donnent des valeurs maximales différentes",
+    "ALÉTHEIA : accroche invérifiable — Le texte de l'accroche contient des informations non vérifiables",
+    "ASCLÉPIOS : reproduction (dose) La fiche contient des informations sur la reproduction, notamment le nombre d'œufs et la durée d'incubation, mais il est important de noter que ces informations ne doivent pas être utilisées pour tenter de reproduire l'animal sans consulter un vétérinaire NAC ou un expert qualifié.",
+    "ASCLÉPIOS : alimentation (dose) La fiche mentionne que le Badis badis se nourrit de petites proies vivantes, mais il est important de consulter un vétérinaire NAC ou un expert qualifié pour déterminer les besoins alimentaires spécifiques de l'animal et éviter toute erreur de dosage ou de posologie.",
+    "ASCLÉPIOS : comportement (danger) La fiche mentionne que le Badis badis est un poisson solitaire et territorial, et qu'il peut être agressif envers les congénères en espace confiné. Il est donc important de prendre des précautions pour éviter les combats et les blessures entre les poissons."
+   ],
+   "verdicts": [
+    {
+     "champ": "nom",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Badis badis\" correspond exactement à l'extrait \"Badis badis, parfois appelé perche bleue, est une espèce de poissons indiens\""
+    },
+    {
+     "champ": "nomScientifique",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Badis badis\" correspond exactement à l'extrait \"Badis badis, parfois appelé perche bleue, est une espèce de poissons indiens\""
+    },
+    {
+     "champ": "niveauDifficulte",
+     "verdict": "confirmée",
+     "raison": "La valeur \"7/8\" correspond exactement à l'extrait \"Difficulty7 of 8 measures\""
+    },
+    {
+     "champ": "milieu",
+     "verdict": "confirmée",
+     "raison": "La valeur correspond aux extraits sur les rivières et l'eau douce"
+    },
+    {
+     "champ": "parametresEau.temperature",
+     "verdict": "confirmée",
+     "raison": "La valeur \"23 - 27 °C\" correspond à l'extrait sur les eaux douces"
+    },
+    {
+     "champ": "parametresEau.pH",
+     "verdict": "confirmée",
+     "raison": "La valeur \"6.0 - 8.0\" correspond à l'extrait sur le pH"
+    },
+    {
+     "champ": "parametresEau.gh",
+     "verdict": "confirmée",
+     "raison": "La valeur \"5 - 19 dGH\" correspond à l'extrait sur la dureté de l'eau"
+    },
+    {
+     "champ": "caracteristiques.tailleAdulte",
+     "verdict": "démentie",
+     "raison": "La valeur est une plage, mais les extraits donnent des valeurs maximales différentes"
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Solitaire et territorial\" correspond aux extraits sur le comportement"
+    },
+    {
+     "champ": "comportement.tailleGroupe",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Individuel\" correspond à l'extrait sur les rivières"
+    },
+    {
+     "champ": "comportement.cohabitation",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Aggressif envers les mâles consécutifs\" correspond à l'extrait sur les mâles"
+    },
+    {
+     "champ": "amenagement",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Eau douce\" correspond à l'extrait sur les eaux"
+    },
+    {
+     "champ": "alimentation",
+     "verdict": "confirmée",
+     "raison": "La valeur correspond aux extraits sur l'alimentation"
+    },
+    {
+     "champ": "reproduction",
+     "verdict": "confirmée",
+     "raison": "La valeur correspond aux extraits sur la reproduction"
+    },
+    {
+     "champ": "origine.region",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Inde, Népal, Bangladesh\" correspond à l'extrait sur la région"
+    },
+    {
+     "champ": "origine.biotope",
+     "verdict": "confirmée",
+     "raison": "La valeur correspond à l'extrait sur les rivières"
+    },
+    {
+     "champ": "accroche",
+     "verdict": "invérifiable",
+     "raison": "Le texte de l'accroche contient des informations non vérifiables"
+    }
+   ],
+   "anomalies": [],
+   "alertes": [
+    {
+     "champ": "reproduction",
+     "type": "dose",
+     "gravite": "bloquante",
+     "detail": "La fiche contient des informations sur la reproduction, notamment le nombre d'œufs et la durée d'incubation, mais il est important de noter que ces informations ne doivent pas être utilisées pour tenter de reproduire l'animal sans consulter un vétérinaire NAC ou un expert qualifié."
+    },
+    {
+     "champ": "alimentation",
+     "type": "dose",
+     "gravite": "bloquante",
+     "detail": "La fiche mentionne que le Badis badis se nourrit de petites proies vivantes, mais il est important de consulter un vétérinaire NAC ou un expert qualifié pour déterminer les besoins alimentaires spécifiques de l'animal et éviter toute erreur de dosage ou de posologie."
+    },
+    {
+     "champ": "parametresEau",
+     "type": "terrarium-general",
+     "gravite": "mineure",
+     "detail": "Les paramètres d'eau sont donnés avec des valeurs précises, mais il est important de noter que les besoins de l'animal peuvent varier en fonction de facteurs tels que la taille de l'aquarium, la quantité de poissons et les équipements utilisés."
+    },
+    {
+     "champ": "comportement",
+     "type": "danger",
+     "gravite": "bloquante",
+     "detail": "La fiche mentionne que le Badis badis est un poisson solitaire et territorial, et qu'il peut être agressif envers les congénères en espace confiné. Il est donc important de prendre des précautions pour éviter les combats et les blessures entre les poissons."
+    }
+   ],
+   "orphelins": []
+  }
+ },
+ "fiche": {
+  "nom": "Badis badis",
+  "nomScientifique": "Badis badis",
+  "niveauDifficulte": "7/8",
+  "accroche": "Le Badis badis, appelé parfois perche bleue, est un petit poisson d’eau douce originaire d’Inde, du Népal et du Bangladesh. C’est un micropredateur solitaire et territorial qui se nourrit de petites proies vivantes comme les vers, crustacés et insectes. Sa sensibilité à la qualité de l’eau et son comportement agressif envers les congénères en font un animal à garder avec précaution, en privilégiant un aquarium bien planté et suffisamment spacieux.",
+  "milieu": "Rivières, étangs, fossés, eau douce à 23-27 °C",
+  "parametresEau": {
+   "temperature": "23 - 27 °C",
+   "pH": "6.0 - 8.0",
+   "gh": "5 - 19 dGH"
+  },
+  "caracteristiques": {
+   "tailleAdulte": "7.1 - 8 cm"
+  },
+  "comportement": {
+   "sociabilite": "Solitaire et territorial",
+   "tailleGroupe": "Individuel",
+   "cohabitation": "Aggressif envers les mâles consécutifs en espace confiné"
+  },
+  "amenagement": "Eau douce",
+  "alimentation": "Micropredateur se nourrissant de petites proies vivantes (vers, crustacés, insectes, daphnies, artémias)",
+  "reproduction": "Produit 30 à 100 œufs, incubation de 2 à 3 jours",
+  "origine": {
+   "region": "Inde, Népal, Bangladesh",
+   "biotope": "Rivières, étangs, fossés"
+  },
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-2",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/badis-badis/",
+     "rang": "B"
+    },
+    {
+     "id": "src-3",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Badis-badis.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Badis_badis",
+     "rang": "C"
+    }
+   ]
+  },
+  "preuves": {
+   "nom": [
+    "src-1"
+   ],
+   "nomScientifique": [
+    "src-1"
+   ],
+   "niveauDifficulte": [
+    "src-2"
+   ],
+   "milieu": [
+    "src-1",
+    "src-3"
+   ],
+   "parametresEau.temperature": [
+    "src-1"
+   ],
+   "parametresEau.pH": [
+    "src-3"
+   ],
+   "parametresEau.gh": [
+    "src-3"
+   ],
+   "caracteristiques.tailleAdulte": [
+    "src-3",
+    "src-4"
+   ],
+   "comportement.sociabilite": [
+    "src-2",
+    "src-3"
+   ],
+   "comportement.tailleGroupe": [
+    "src-3"
+   ],
+   "comportement.cohabitation": [
+    "src-2"
+   ],
+   "amenagement": [
+    "src-3"
+   ],
+   "alimentation": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "reproduction": [
+    "src-2",
+    "src-3"
+   ],
+   "origine.region": [
+    "src-2"
+   ],
+   "origine.biotope": [
+    "src-3"
+   ],
+   "accroche": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-12"
+ },
+ "etat": "abandon",
+ "etape": "controleurs",
+ "raisons": [
+  "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : regne",
+  "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : type",
+  "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : image",
+  "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : famille",
+  "LYNCÉE (Validateur) : B01 champ lu par le site absent ou vide : genre",
+  "LYNCÉE (Validateur) : B02 champ obligatoire absent : filtres",
+  "LYNCÉE (Validateur) : B02 champ obligatoire absent : photosSecondaires",
+  "LYNCÉE (Validateur) : B02 champ obligatoire absent : legalite",
+  "LYNCÉE (Validateur) : B03 caracteristiques.esperanceDeVie absent ou vide",
+  "LYNCÉE (Validateur) : B03 caracteristiques.zoneDeNage absent ou vide",
+  "LYNCÉE (Validateur) : B03 caracteristiques.dimorphismeSexuel absent ou vide",
+  "LYNCÉE (Validateur) : B03 parametresEau.volumeMinimum absent ou vide",
+  "LYNCÉE (Validateur) : B03 parametresEau.dimensionsBacMin absent ou vide",
+  "LYNCÉE (Validateur) : B03 parametresEau.kh absent ou vide",
+  "LYNCÉE (Validateur) : B05 niveauDifficulte invalide : '7/8'",
+  "LYNCÉE (Validateur) : B05 regne None hors de ['Animaux'] pour poisson",
+  "LYNCÉE (Validateur) : B06 milieu 'Rivières, étangs, fossés, eau douce à 23-27\\u202f°C' interdit dans poisson (eau salée jamais avec l'eau douce)",
+  "LYNCÉE (Validateur) : B09 filtres absent ou vide (obligatoire)",
+  "LYNCÉE (Validateur) : B13 photo principale absente",
+  "LYNCÉE (Validateur) : B13 photo gauche absente",
+  "LYNCÉE (Validateur) : B13 photo droite absente",
+  "LYNCÉE (Validateur) : B15 photo gauche : légende vide",
+  "LYNCÉE (Validateur) : B15 photo droite : légende vide",
+  "LYNCÉE (Validateur) : I01 4 sources, minimum 6 pour une nouvelle fiche",
+  "LYNCÉE (Validateur) : I03 preuves.nom : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.nomScientifique : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.milieu : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.parametresEau.temperature : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.parametresEau.pH : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.parametresEau.gh : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.caracteristiques.tailleAdulte : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.comportement.sociabilite : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.comportement.tailleGroupe : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.comportement.cohabitation : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.amenagement : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.reproduction : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.origine.region : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.origine.biotope : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « legalite »",
+  "LYNCÉE (Validateur) : I05 legalite.france.statut invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.cites.annexe invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.cites.annexeUE invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.france.source incomplète (nom + lien https)",
+  "LYNCÉE (Validateur) : I05 legalite.cites.source incomplète (nom + lien https)",
+  "ALÉTHEIA : caracteristiques.tailleAdulte démentie — La valeur est une plage, mais les extraits donnent des valeurs maximales différentes",
+  "ALÉTHEIA : accroche invérifiable — Le texte de l'accroche contient des informations non vérifiables",
+  "ASCLÉPIOS : reproduction (dose) La fiche contient des informations sur la reproduction, notamment le nombre d'œufs et la durée d'incubation, mais il est important de noter que ces informations ne doivent pas être utilisées pour tenter de reproduire l'animal sans consulter un vétérinaire NAC ou un expert qualifié.",
+  "ASCLÉPIOS : alimentation (dose) La fiche mentionne que le Badis badis se nourrit de petites proies vivantes, mais il est important de consulter un vétérinaire NAC ou un expert qualifié pour déterminer les besoins alimentaires spécifiques de l'animal et éviter toute erreur de dosage ou de posologie.",
+  "ASCLÉPIOS : comportement (danger) La fiche mentionne que le Badis badis est un poisson solitaire et territorial, et qu'il peut être agressif envers les congénères en espace confiné. Il est donc important de prendre des précautions pour éviter les combats et les blessures entre les poissons."
+ ]
+}
