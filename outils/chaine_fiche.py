@@ -41,6 +41,34 @@ def _api(nom):
     return donnees
 
 
+# Adresses directes vers des sites sérieux (liste blanche surtout), construites par script à partir du nom
+# scientifique : sans moteur de recherche web (config/web.json « aucun »), c'est ce qui donne à ARGOS des pages
+# lisibles (les pages de GBIF, iNaturalist et UICN refusent les robots). Une page absente est simplement écartée.
+ADRESSES = {
+    "*": ["https://fr.wikipedia.org/wiki/{Genre_espece}", "https://en.wikipedia.org/wiki/{Genre_espece}",
+          "https://animaldiversity.org/accounts/{Genre_espece}/"],
+    "poisson": ["https://www.fishbase.se/summary/{Genre-espece}.html", "https://www.seriouslyfish.com/species/{genre-espece}/"],
+    "terrarium": ["https://reptile-database.reptarium.cz/species?genus={Genre}&species={espece}", "https://reptifiles.com/{genre-espece}-care/"],
+    "amphibiens": ["https://amphibiaweb.org/cgi/amphib_query?where-genus={Genre}&where-species={espece}"],
+    "plantes": ["https://powo.science.kew.org/results?q={Genre}%20{espece}"],
+}
+
+
+def adresses_directes(nom, fichier):
+    mots = (nom or "").split()
+    if len(mots) < 2:
+        return []
+    g, e = mots[0].capitalize(), mots[1].lower()
+    valeurs = {"{Genre_espece}": f"{g}_{e}", "{Genre-espece}": f"{g}-{e}", "{genre-espece}": f"{g.lower()}-{e}",
+               "{Genre}": g, "{espece}": e}
+    sortie = []
+    for modele in ADRESSES.get(fichier, []) + ADRESSES["*"]:
+        for cle, v in valeurs.items():
+            modele = modele.replace(cle, v)
+        sortie.append(modele)
+    return sortie
+
+
 def _lire(url):
     p = web.lire_page(url)
     return p["texte"]
@@ -76,7 +104,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         famille_argos = r["famille"]
         urls = list(dict.fromkeys([s["url"] for s in r["sortie"]["sources_candidates"]]
                                   + [s.get("lien") for s in ((fiche_actuelle or {}).get("sources") or {}).get("informations", [])
-                                     if s.get("lien")]))
+                                     if s.get("lien")] + adresses_directes(nom, fichier)))
         # 2. Sources : liste noire écartée, liste blanche classée par script, le reste par THÉMIS
         urls = [u for u in urls if not web.en_liste_noire(u)][:SOURCES_MAX * 2]
         inconnues = [{"id": f"s{i}", "url": u, "titre": "", "debut": ""} for i, u in enumerate(urls) if web.rang_source(u) is None]
