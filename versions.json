@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.10.3",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Organigramme : chambres rangées de la plus importante à la moins importante ; l'Aiguilleur devient CHARON, le Passeur, qui fait le lien entre le site et les modèles d'IA." },
+      { "pour": "public", "texte": "Une phrase sous le Protocole HADES explique qu'il s'agit d'un frein d'urgence contre les dérives majeures ; les logos de ZEUS ne touchent plus la table sur téléphone." }
+    ]
+  },
+  {
     "version": "1.10.2",
     "date": "2026-12-12",
     "items": [

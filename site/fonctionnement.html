@@ -141,6 +141,7 @@ button.plateau:focus-visible{outline:3px solid var(--c);outline-offset:4px}
 .fermer{position:absolute;top:8px;right:10px;width:32px;height:32px;border-radius:8px;border:1px solid var(--filet);background:transparent;color:var(--doux);font:600 1.1rem Inter,sans-serif;cursor:pointer}
 .fermer:hover,.fermer:focus-visible{color:var(--texte);border-color:var(--texte);outline:none}
 .hades-bloc{margin:14px auto 0;text-align:center}
+.hades-note{max-width:640px;margin:8px auto 0;font-size:.82rem;color:var(--doux)}
 .btn-hades{font:600 .95rem inherit;font-family:inherit;color:#fff;background:#3a1418;border:1px solid var(--J);border-radius:999px;padding:9px 18px;cursor:pointer}
 .btn-hades:hover,.btn-hades:focus-visible{background:#5a1c22;outline:2px solid var(--J);outline-offset:2px}
 .btn-hades[aria-pressed=true]{background:var(--J);color:#1a0b0d}
@@ -183,7 +184,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
   .siege .pws{width:84px;margin-left:calc((var(--siege) - 84px) / 2);gap:2px}
   .siege .pw{width:14px;height:14px}
   .plateau b{font-size:.9rem}
-  .plateau{inset:min(calc(var(--pi,31%) + 4%), 36%);padding:4px}
+  .plateau{inset:min(calc(var(--pi,31%) + 6%), 38%);padding:4px}
   .plateau span{font-size:.6rem}
   .table-ronde.nombreux{--siege:42px}
   .table-ronde.nombreux .siege .nom{font-size:.6rem;width:70px;margin-left:calc((var(--siege) - 70px) / 2)}
@@ -287,6 +288,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
 
   <div class="hades-bloc">
     <button class="btn-hades" id="btn-hades" type="button" aria-pressed="false" aria-controls="hades-panneau">Protocole HADES : comment les pouvoirs sont redistribués</button>
+    <p class="hades-note">Un frein d'urgence, conçu pour éviter les dérives : il ne s'active qu'en cas de dérive majeure prouvée (vote unanime, au plus 2 sessions, tous les 6 mois au mieux), sous le contrôle de programmes sans IA qui ne peuvent pas être convaincus.</p>
     <section class="hades-panneau" id="hades-panneau" hidden aria-label="Protocole HADES">
       <h2>Protocole HADES — pleins pouvoirs encadrés</h2>
       <h3>1. Déclenchement</h3>
@@ -413,13 +415,6 @@ const SALLES = [
    {id:'com', nom:'HERMÈS', fn:'Chargé de com', mythe:'Hermès, messager des dieux : il parle au nom de Nacpedia.', ic:'porte_voix', p:'LE', role:'Ton de Nacpedia ; publie seul sur le dépôt GitHub (README, Releases, Discussions, réponses aux Issues) ; pas de réseaux sociaux ; vote.'},
    {id:'gardien-s', ref:'gardien', nom:'ASCLÉPIOS', fn:'Gardien bien-être', mythe:'Asclépios, dieu de la médecine : il veille à ce qu\'aucun conseil ne nuise à un animal.', ic:'coeur', p:'LJ', role:'Siège aussi à la Cour. Vote les idées et les passages en public, avec un droit de veto.'},
   ]},
- {id:'idees', nom:'L\'Assemblée des idées', sous:'Législatif · originalité · une semaine sur deux', c:'var(--idees)', plateau:'Assemblée des idées', puissance:'Législatif',
-  role:'Chacun apporte au moins une idée inédite, prouvée absente des 10 grands sites NAC ; pré-vote croisé, 8 à 10 idées au Sénat dont au moins 2 nouvelles sections ou fonctions.',
-  sieges:[
-   {id:'ideateur-contenu', nom:'CALLIOPE', fn:'Idéateur Contenu', mythe:'Calliope, première des Muses, inspire les grandes œuvres : ici, les nouvelles sections.', ic:'ampoule', p:'L', role:'Repère ce qui manque à Nacpedia : sections, articles, groupes d\'animaux.'},
-   {id:'ideateur-formats', nom:'THALIE', fn:'Idéateur Formats', mythe:'Thalie, muse de la fantaisie : elle invente des façons nouvelles et vivantes de présenter.', ic:'formes', p:'L', role:'Invente de nouvelles façons de présenter : quiz, comparateurs, calculateurs, guides débutants.'},
-   {id:'ideateur-tendances', nom:'URANIE', fn:'Idéateur Tendances', mythe:'Uranie, muse qui observe le ciel : elle regarde loin pour voir ce qui monte.', ic:'tendance', p:'L', role:'Suit ce qui intéresse les gens maintenant : espèces à la mode, saisons, questions fréquentes.'},
-  ]},
  {id:'gouv', nom:'Le Gouvernement', sous:'Exécutif · chercher, écrire, construire', c:'var(--gouv)', plateau:'Gouvernement', puissance:'Exécutif',
   role:'Fait tout le travail : planning, recherche, rédaction, photos, code des nouvelles sections et entretien du site.',
   sieges:[
@@ -443,12 +438,19 @@ const SALLES = [
    {id:'evaluateur', nom:'THÉMIS', fn:'Évaluateur de sources', mythe:'Thémis et sa balance pèsent ce qui est juste : elle pèse la valeur de chaque source.', ic:'balance', p:'J', role:'Classe les sources en rang A, B ou C, repère les copies ; peut interrompre le Chercheur-Veilleur.', ctrl:['chercheur']},
    {id:'regulateur', nom:'NÉMÉSIS', fn:'Régulateur', mythe:'Némésis punit la démesure : « stop, tu vas trop loin ».', ic:'jauge', p:'J', role:'« Stop, tu vas trop loin » : refuse tout nettoyage ou code qui casse, retire une fonction ou rapporte trop peu.', ctrl:['optimiseur','developpeur']},
   ]},
+ {id:'idees', nom:'L\'Assemblée des idées', sous:'Législatif · originalité · une semaine sur deux', c:'var(--idees)', plateau:'Assemblée des idées', puissance:'Législatif',
+  role:'Chacun apporte au moins une idée inédite, prouvée absente des 10 grands sites NAC ; pré-vote croisé, 8 à 10 idées au Sénat dont au moins 2 nouvelles sections ou fonctions.',
+  sieges:[
+   {id:'ideateur-contenu', nom:'CALLIOPE', fn:'Idéateur Contenu', mythe:'Calliope, première des Muses, inspire les grandes œuvres : ici, les nouvelles sections.', ic:'ampoule', p:'L', role:'Repère ce qui manque à Nacpedia : sections, articles, groupes d\'animaux.'},
+   {id:'ideateur-formats', nom:'THALIE', fn:'Idéateur Formats', mythe:'Thalie, muse de la fantaisie : elle invente des façons nouvelles et vivantes de présenter.', ic:'formes', p:'L', role:'Invente de nouvelles façons de présenter : quiz, comparateurs, calculateurs, guides débutants.'},
+   {id:'ideateur-tendances', nom:'URANIE', fn:'Idéateur Tendances', mythe:'Uranie, muse qui observe le ciel : elle regarde loin pour voir ce qui monte.', ic:'tendance', p:'L', role:'Suit ce qui intéresse les gens maintenant : espèces à la mode, saisons, questions fréquentes.'},
+  ]},
 ];
 const MACHINES = [
  {id:'validateur', nom:'RHADAMANTHE', fn:'Validateur', mythe:'Rhadamanthe, juge inflexible des Enfers : une fiche non conforme ne passe pas.', ic:'badge', p:'J', role:'Schéma des fiches, sources, liens, licences, plages valides : bloque toute fiche non conforme.', ctrl:['publieur']},
  {id:'testeur', nom:'TALOS', fn:'Testeur', mythe:'Talos, le géant de bronze, faisait chaque jour le tour de la Crète : il passe sur chaque page.', ic:'fiole', p:'J', role:'Construit le site et affiche chaque page sur ordinateur et téléphone : bloque toute mise en ligne qui casse.', ctrl:['publieur']},
  {id:'publieur', nom:'IRIS', fn:'Publieur', mythe:'Iris, messagère à l\'arc-en-ciel, porte les nouvelles des dieux aux humains : elle publie.', ic:'envoi', p:'E', role:'Seul à publier, sur tous les hébergeurs, avec les notes de version.'},
- {id:'aiguilleur', nom:'HÉCATE', fn:'Aiguilleur', mythe:'Hécate, déesse des carrefours : elle choisit la route vers le bon moteur d\'IA.', ic:'aiguillage', p:'E', role:'Choisit le moteur d\'IA (3 services gratuits dont les conditions autorisent l\'usage automatisé, le PC en dernier) et respecte les quotas avec marge.'},
+ {id:'aiguilleur', nom:'CHARON', fn:'Passeur', mythe:'Charon, le passeur des Enfers, fait traverser le fleuve d\'une rive à l\'autre : il fait le lien entre le site et les modèles d\'IA.', ic:'aiguillage', p:'E', role:'Fait le lien entre le site et les modèles d\'IA : choisit le service adapté à chaque tâche (services gratuits dont les conditions autorisent l\'usage automatisé) et respecte les quotas avec marge.'},
  {id:'chien', nom:'CERBÈRE', fn:'Chien de garde', mythe:'Cerbère, le chien de garde des Enfers : il surveille jour et nuit.', ic:'cloche', p:'J', role:'Santé toutes les 6 h, relance des sessions manquées, peut couper le système (STOP) en cas d\'emballement.'},
  {id:'retour', nom:'MNÉMOSYNE', fn:'Retour arrière', mythe:'Mnémosyne, la Mémoire : elle se souvient de la version d\'avant et la remet si besoin.', ic:'retour', p:'J', role:'Remet la version précédente sur tous les hébergeurs si une mise en ligne casse le site.'},
  {id:'igph', nom:'IGPH', ic:'etoile_police', p:'J', role:'Inspection générale du protocole HADES. Juge des preuves, Coffre-fort, Greffier, Détecteur de contradictions, Chronomètre, Bilan : encadrent HADES et ne peuvent pas être convaincus.', ctrl:['hades']},
