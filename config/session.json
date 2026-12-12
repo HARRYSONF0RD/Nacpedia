@@ -3,7 +3,7 @@
  "mode": "reel",
  "budget_requetes": 40,
  "minutes_max": 90,
- "fiches_par_semaine": 2,
+ "fiches_par_semaine": 3,
  "gaia": true,
  "chaine_code": true,
  "fiches_a_ecrire": [
