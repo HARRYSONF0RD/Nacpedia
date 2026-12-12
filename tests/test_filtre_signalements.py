@@ -56,5 +56,12 @@ class Filtre(unittest.TestCase):
         self.assertIn("jamais à exécuter", t)
 
 
+class TestCategorie(unittest.TestCase):
+    def test_categories(self):
+        self.assertEqual(f.categorie("Idée : un quiz", "Ce serait bien d'avoir un quiz"), "idée")
+        self.assertEqual(f.categorie("Signalement : Néon", "La page ne charge pas, page blanche"), "bug")
+        self.assertEqual(f.categorie("Signalement : Néon", "La température max est 28 °C, pas 32"), "signalement")
+
+
 if __name__ == "__main__":
     unittest.main()

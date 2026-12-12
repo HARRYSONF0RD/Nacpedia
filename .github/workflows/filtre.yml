@@ -1,0 +1,64 @@
+# Filtre des signalements (script sans IA) : chaque Issue est filtrée AVANT qu'une IA la lise.
+# Rejetée -> étiquette « rejeté », commentaire, fermeture. Acceptée -> « à traiter » + type (signalement, bug, idée).
+# Les idées acceptées iront à l'Assemblée des idées, puis au vote du Sénat (étape 8).
+name: Filtre des signalements
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: filtre-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  filtrer:
+    # Les tickets du propriétaire du dépôt ne sont pas filtrés (humain de confiance).
+    if: github.event.issue.author_association != 'OWNER'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Étiquettes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create "rejeté" --color B60205 --description "Écarté par le Filtre (jamais lu par une IA)" --force
+          gh label create "à traiter" --color 0E8A16 --description "Accepté par le Filtre, en attente des agents" --force
+          gh label create "signalement" --color FBCA04 --description "Erreur dans une fiche" --force
+          gh label create "bug" --color D73A4A --description "Le site ne fonctionne pas" --force
+          gh label create "idée" --color 5319E7 --description "Proposition : Assemblée des idées puis vote" --force
+      - name: Filtrer
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTEUR: ${{ github.event.issue.user.login }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          jq '.issue' "$GITHUB_EVENT_PATH" > issue.json
+          JOUR=$(date -u +%Y-%m-%d)
+          N=$(gh issue list --author "$AUTEUR" --state all --search "created:>=$JOUR" --json number --jq length || echo 1)
+          set +e
+          python outils/filtre_signalements.py issue.json --compte-du-jour "$N" > verdict.json
+          set -e
+          cat verdict.json
+          CAT=$(jq -r '.categorie' verdict.json)
+          if [ "$CAT" = "rejeté" ]; then
+            {
+              echo "Merci pour ce message. Il a été écarté automatiquement par le filtre des signalements :"
+              jq -r '.motifs[] | "- " + .' verdict.json
+              echo
+              echo "Si c'est une erreur, ouvre un nouveau ticket sans lien externe ni code, en décrivant simplement le problème."
+            } > reponse.md
+            gh issue edit "$NUMERO" --add-label "rejeté" --remove-label "à traiter" || true
+            gh issue comment "$NUMERO" --body-file reponse.md
+            gh issue close "$NUMERO" --reason "not planned"
+          else
+            gh issue edit "$NUMERO" --add-label "à traiter" --add-label "$CAT" --remove-label "rejeté" || \
+              gh issue edit "$NUMERO" --add-label "à traiter" --add-label "$CAT"
+          fi

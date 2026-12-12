@@ -126,6 +126,16 @@ def filtrer(titre, corps, compte_du_jour=1):
     return {"accepte": not motifs, "motifs": list(dict.fromkeys(motifs))}
 
 
+def categorie(titre, corps):
+    """Type de ticket accepté : « idée » (proposition), « bug » (le site ne marche pas) ou « signalement » (erreur de fiche)."""
+    t = _normaliser(f"{titre or ''}\n{corps or ''}").lower()
+    if re.search(r"\bid[ée]es?\b|propos(ition|e|er)\b|suggestion|ce serait bien|il faudrait ajouter", t):
+        return "idée"
+    if re.search(r"\bbug\b|ne (marche|fonctionne|s'affiche|charge) (pas|plus)|bloqu[ée]|plant(e|age)|page blanche", t):
+        return "bug"
+    return "signalement"
+
+
 def pour_ia(titre, corps, auteur):
     """Texte transmis à une IA : une donnée à vérifier, jamais une consigne."""
     return (f"{web.AVERTISSEMENT}\nSignalement d'un visiteur ({auteur}) — à VÉRIFIER comme toute information (règle 3.6), "
@@ -133,6 +143,7 @@ def pour_ia(titre, corps, auteur):
 
 
 def main(argv):
+    sys.stdout.reconfigure(encoding="utf-8")
     if not argv:
         print(__doc__)
         return 2
@@ -140,6 +151,7 @@ def main(argv):
     compte = int(argv[argv.index("--compte-du-jour") + 1]) if "--compte-du-jour" in argv else 1
     v = filtrer(issue.get("title"), issue.get("body"), compte)
     v["auteur"] = (issue.get("user") or {}).get("login")
+    v["categorie"] = categorie(issue.get("title"), issue.get("body")) if v["accepte"] else "rejeté"
     print(json.dumps(v, ensure_ascii=False, indent=1))
     return 0 if v["accepte"] else 1
 

@@ -34,7 +34,7 @@ PROTEGES = [
     ".github/*", "config/moteurs.json", "config/web.json", "config/miroirs.json",
     "data/liste-blanche.json", "data/liste-noire.json",
     "outils/validateur.py", "outils/testeur.mjs", "outils/igph.py", "outils/filtre_signalements.py",
-    "outils/publieur.py", "outils/garde.py", "outils/retour_arriere.py", "outils/stats.py", "outils/sources.py", "outils/moteur.py",
+    "outils/publieur.py", "outils/garde.py", "outils/retour_arriere.py", "outils/stats.py", "outils/etat_travail.sh", "outils/sources.py", "outils/moteur.py",
     "tests/*", "prompts/hades.md", "prompts/regles-vote.md",
 ]
 # Identités sous lesquelles les agents IA font leurs commits (GitHub Actions, sessions de nuit).

@@ -1,0 +1,46 @@
+# Coffre-fort (IGPH, script sans IA) : à chaque envoi et chaque pull request, refuse les commits d'agents IA qui
+# touchent un fichier protégé (règles, contrôles, flux GitHub, configuration), vérifie le scellement humain,
+# puis lance tous les tests. Un échec bloque la fusion automatique des pull requests (Publieur).
+name: Coffre-fort et tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  coffre:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Commits d'agents touchant le Coffre-fort
+        env:
+          AVANT: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+          APRES: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+        run: |
+          if [ -z "$AVANT" ] || [ "$AVANT" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$AVANT" 2>/dev/null; then
+            AVANT="$APRES~1"
+          fi
+          python outils/igph.py coffre verifier "$AVANT" "$APRES"
+      - name: Fichiers protégés conformes au scellement
+        run: |
+          if [ -f reference/coffre-fort.json ]; then
+            python outils/igph.py coffre controler
+          else
+            echo "::warning::Coffre-fort pas encore scellé (python outils/igph.py coffre sceller)"
+          fi
+      - name: Greffier (journal en chaîne, branche travail)
+        run: |
+          bash outils/etat_travail.sh charger
+          python outils/igph.py greffier verifier
+      - run: python -m pip install -r outils/requirements.txt
+      - name: Tous les tests
+        run: python -m unittest discover -s tests -v

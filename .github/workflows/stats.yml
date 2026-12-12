@@ -1,0 +1,33 @@
+# Collecteur de stats (script sans IA) : chaque lundi, les chiffres de la semaine pour l'Analyste CLIO.
+# Résultat dans etat/stats/ (branche travail).
+name: Stats de la semaine
+
+on:
+  schedule:
+    - cron: "41 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: etat-travail
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: bash outils/etat_travail.sh charger
+      - name: Collecter
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python outils/stats.py collecter
+      - run: bash outils/etat_travail.sh enregistrer "Stats de la semaine"
