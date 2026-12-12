@@ -1,7 +1,7 @@
 # Copie du dépôt sur GitLab (secours si GitHub supprime, bloque ou perd le dépôt).
 # Envoie main à chaque envoi, et main + travail (état du système) chaque nuit : les envois du robot sur la branche
 # travail ne relancent pas les flux GitHub, d'où la copie planifiée. Jamais de force : une divergence = alerte.
-# Secret nécessaire : GITLAB_TOKEN (jeton personnel GitLab, droit write_repository).
+# Secret : GITLAB_DEPLOY_KEY (clé de déploiement SSH du seul projet, sans expiration) ; GITLAB_TOKEN en secours.
 name: Copie sur GitLab
 
 on:
@@ -30,16 +30,24 @@ jobs:
           fetch-depth: 0
       - name: Envoyer sur GitLab
         env:
+          GITLAB_DEPLOY_KEY: ${{ secrets.GITLAB_DEPLOY_KEY }}
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: |
-          if [ -z "$GITLAB_TOKEN" ]; then
-            echo "::warning::Secret GITLAB_TOKEN absent : copie sur GitLab non faite"
+          if [ -n "$GITLAB_DEPLOY_KEY" ]; then
+            mkdir -p ~/.ssh && chmod 700 ~/.ssh
+            printf '%s\n' "$GITLAB_DEPLOY_KEY" > ~/.ssh/gitlab && chmod 600 ~/.ssh/gitlab
+            ssh-keyscan -t ed25519 gitlab.com >> ~/.ssh/known_hosts 2>/dev/null
+            export GIT_SSH_COMMAND="ssh -i ~/.ssh/gitlab -o IdentitiesOnly=yes"
+            git remote add gitlab "git@gitlab.com:${GITLAB_DEPOT}.git"
+          elif [ -n "$GITLAB_TOKEN" ]; then
+            git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/${GITLAB_DEPOT}.git"
+          else
+            echo "::warning::Aucune clé GitLab : copie non faite"
             exit 0
           fi
           git fetch -q origin travail:refs/remotes/origin/travail || true
-          git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/${GITLAB_DEPOT}.git"
           git push -q gitlab "HEAD:refs/heads/main"
           if git rev-parse -q --verify refs/remotes/origin/travail >/dev/null; then
             git push -q gitlab "refs/remotes/origin/travail:refs/heads/travail"
           fi
-          echo "Copie à jour : https://gitlab.com/${GITLAB_DEPOT}"
+          echo "Copie à jour : https://gitlab.com/${GITLAB_DEPOT} (par $(git remote get-url gitlab | cut -c1-14))"
