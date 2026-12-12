@@ -83,7 +83,7 @@ def dhash(octets, taille=8):
     """Empreinte dHash 64 bits d'une image (Pillow)."""
     from PIL import Image
     img = Image.open(io.BytesIO(octets)).convert("L").resize((taille + 1, taille), Image.LANCZOS)
-    px = list(img.getdata())
+    px = list(img.tobytes())
     bits = 0
     for y in range(taille):
         for x in range(taille):

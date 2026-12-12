@@ -1,0 +1,109 @@
+"""Test de bout en bout de la chaîne d'une fiche, avec de faux moteurs d'IA, de fausses API et de fausses pages."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "outils"))
+import chaine_fiche as ch  # noqa: E402
+import igph  # noqa: E402
+
+PAGES = {
+    "https://fr.wikipedia.org/wiki/Néon": "Le néon vit dans une eau de 20 à 26 °C. Il mesure jusqu'à 4 cm de longueur totale. Il vit en bancs de plusieurs dizaines.",
+    "https://www.fishbase.se/summary/Paracheirodon-innesi.html": "Temperature range 20 - 26 °C. Maximum length 4.0 cm TL. Lives in schools in blackwater streams.",
+    "https://www.seriouslyfish.com/species/paracheirodon-innesi/": "Keep at 20 to 26 °C in groups. Adults reach 4 cm. A shoaling species best kept in groups of ten or more.",
+}
+URLS = list(PAGES)
+FAITS = [{"champ": "temperature", "valeur": "20-26 °C", "extrait": "une eau de 20 à 26 °C", "source": "p1"},
+         {"champ": "temperature", "valeur": "20-26 °C", "extrait": "Temperature range 20 - 26 °C", "source": "p2"},
+         {"champ": "temperature", "valeur": "20-26 °C", "extrait": "Keep at 20 to 26 °C in groups", "source": "p3"},
+         {"champ": "taille", "valeur": "4 cm", "extrait": "Il mesure jusqu'à 4 cm de longueur totale", "source": "p1"},
+         {"champ": "taille", "valeur": "4 cm", "extrait": "Maximum length 4.0 cm TL", "source": "p2"},
+         {"champ": "taille", "valeur": "4 cm", "extrait": "Adults reach 4 cm. A shoaling", "source": "p3"}]
+REPONSES = {
+    "chercheur": {"changements": [], "sources_candidates": [{"url": u, "pourquoi": "référence"} for u in URLS]
+                  + [{"url": "https://blog-inconnu.example/neon", "pourquoi": "blog"}]},
+    "evaluateur": {"evaluations": [{"id": "s3", "rang": "rejet", "raison": "blog sans auteur identifié"}]},
+    "extracteur": {"faits": FAITS},
+    "redacteur": {"fiche": {"nomScientifique": "Paracheirodon innesi", "accroche": "Petit poisson de banc.",
+                            "parametresEau": {"temperature": "20-26 °C"}, "taille": "4 cm"},
+                  "appuis": [{"champ": "parametresEau.temperature", "faits": ["F1", "F2", "F3"]},
+                             {"champ": "taille", "faits": ["F4", "F5", "F6"]}]},
+    "verificateur": {"verdicts": [{"champ": "parametresEau.temperature", "verdict": "confirmée", "raison": "trois extraits"},
+                                  {"champ": "taille", "verdict": "confirmée", "raison": "trois extraits"}]},
+    "detecteur": {"anomalies": []}, "gardien": {"alertes": []},
+    "photographe": {"notes": [{"id": f"p{i}", "note": 4, "vue": "entier"} for i in range(1, 4)],
+                    "choix": {"principale": "p1", "gauche": "p2", "droite": "p3"},
+                    "legendes": {"p1": "Paracheirodon innesi", "p2": "Groupe", "p3": "Adulte"}},
+}
+FAMILLES = {"chercheur": "openai", "redacteur": "openai"}
+
+
+def faux_demander(appels):
+    def demander(messages, **k):
+        sys_msg = messages[0]["content"]
+        role = next(r for r in REPONSES if f"({r})" in sys_msg)
+        famille = FAMILLES.get(role, "google")
+        assert famille not in k.get("exclure_familles", ()), f"{role} : contrôle croisé violé"
+        appels.append(role)
+        return {"texte": json.dumps(REPONSES[role]), "moteur": "faux-" + famille, "famille": famille, "jetons": 1}
+    return demander
+
+
+def image(i):
+    import io
+    from PIL import Image
+    img = Image.new("RGB", (40 + 20 * i, 30))
+    img.putdata([((x * (i + 3) * 13) % 256, (y * 40 * (i + 1)) % 256, (x * y) % 256) for y in range(30) for x in range(40 + 20 * i)])
+    b = io.BytesIO()
+    img.save(b, "JPEG")
+    return b.getvalue()
+
+
+class TestChaine(unittest.TestCase):
+    def lancer(self, d, valider=None):
+        appels = []
+        cands = [{"banque": "Commons", "url": f"https://img.test/{i}.jpg", "lien": f"https://img.test/{i}", "auteur": "A",
+                  "licence": "CC BY 4.0"} for i in range(3)]
+        imgs = {c["url"]: image(i) for i, c in enumerate(cands)}
+        outils = {"api": lambda n: {"gbif": {"nom": n}}, "lire": lambda u: PAGES[u], "photos": lambda n: (cands, []),
+                  "lecteur_images": lambda u: (imgs[u], "image/jpeg"), "demander": faux_demander(appels)}
+        patch = mock.patch.object(ch.controleurs.validateur, "valider", return_value=[]) if valider == "ok" else mock.patch.object(ch, "FAITS_MIN", 6)
+        with patch:
+            r = ch.lancer("Paracheirodon innesi", "poisson", {"parametresEau": {"temperature": "x"}, "taille": "x"}, outils=outils, racine=d)
+        return r, appels
+
+    def test_chaine_complete(self):
+        try:
+            import PIL  # noqa: F401
+        except ImportError:
+            self.skipTest("Pillow absent")
+        with tempfile.TemporaryDirectory() as d:
+            r, appels = self.lancer(d, valider="ok")
+            self.assertEqual(r["etat"], "brouillon", r["raisons"])
+            self.assertEqual(appels, ["chercheur", "evaluateur", "extracteur", "redacteur", "verificateur", "detecteur", "gardien", "photographe"])
+            self.assertEqual(r["fiche"]["redigePar"], "conseil-ia")
+            self.assertEqual(len(r["fiche"]["sources"]["informations"]), 3)
+            self.assertEqual(len(r["photos"]), 3)
+            self.assertTrue((Path(d) / ch.BROUILLONS / "paracheirodon-innesi.json").exists())
+            self.assertFalse((Path(d) / "data").exists())  # jamais écrit dans les fiches publiées
+            self.assertEqual(igph.verifier_journal(d), [])
+
+    def test_validateur_reel_bloque(self):
+        # Avec le vrai Validateur, ce brouillon minimal (sans légalité, photos, filtres…) est refusé aux contrôleurs.
+        with tempfile.TemporaryDirectory() as d:
+            r, _ = self.lancer(d)
+            self.assertEqual((r["etat"], r["etape"]), ("abandon", "controleurs"))
+            self.assertTrue(any("Validateur" in x for x in r["raisons"]))
+
+    def test_stop(self):
+        with tempfile.TemporaryDirectory() as d:
+            igph.creer_stop("essai", "script de sécurité", d)
+            r, appels = self.lancer(d)
+            self.assertEqual((r["etat"], appels), ("abandon", []))
+
+
+if __name__ == "__main__":
+    unittest.main()
