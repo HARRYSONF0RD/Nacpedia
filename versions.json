@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.9.8",
+    "date": "2026-12-12",
+    "items": [
+      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : sur grand écran, la page utilise toute la largeur (encadrés en 3 colonnes, 12 règles sur 2 colonnes, organigramme plus large)." }
+    ]
+  },
+  {
     "version": "1.9.7",
     "date": "2026-12-12",
     "items": [
