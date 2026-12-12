@@ -124,6 +124,8 @@ class Agent:
         systeme = (f"{COMMUN}\n\nTon rôle : {self.nom} ({self.fonction}).\n\n{self.consigne()}\n\n"
                    f"Schéma JSON de ta réponse :\n{json.dumps(self.schema, ensure_ascii=False)}")
         donnees = json.dumps(entree, ensure_ascii=False, indent=1) if not isinstance(entree, str) else entree
+        # Une page piégée ne peut pas refermer le bloc de données pour glisser des consignes.
+        donnees = re.sub(r"<<<\s*DONNEES|DONNEES\s*>>>", "[balise retirée]", donnees, flags=re.I)
         return [{"role": "system", "content": systeme}, {"role": "user", "content": f"<<<DONNEES\n{donnees}\nDONNEES>>>"}]
 
     def lancer(self, entree, exclure_familles=(), demander=None, racine=RACINE):

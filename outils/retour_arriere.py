@@ -62,7 +62,8 @@ def decider(etat, commit_actuel, ancetre=lambda sha: True, maintenant=None):
 
 def revenir(sain, version, racine=RACINE):
     """Commit qui remet tous les fichiers suivis dans l'état du commit sain. Renvoie le nouveau sha."""
-    _git(["restore", f"--source={sain}", "--staged", "--worktree", "--", ":/"], racine)
+    # .github exclu : le jeton du robot n'a pas le droit de pousser des flux GitHub (l'humain est prévenu).
+    _git(["restore", f"--source={sain}", "--staged", "--worktree", "--", ":/", ":(exclude,top).github"], racine)
     if not _git(["status", "--porcelain", "--untracked-files=no"], racine).strip():
         raise RuntimeError("rien à restaurer : l'arbre est déjà celui du commit sain")
     message = (f"MNÉMOSYNE : retour à la version {version} (site en ligne en panne)\n\n"
@@ -80,11 +81,14 @@ def appliquer(racine=RACINE, envoyer=False, maintenant=None):
         igph.greffer("MNÉMOSYNE", "retour arrière", {"vers": sain["commit"], "version": sain.get("version"), "motif": motif},
                      ["etat/sante.json"], racine=racine)
         nouveau = revenir(sain["commit"], sain.get("version"), racine)
-        if envoyer:
-            _git(["push", "-q", "origin", "HEAD:main"], racine)
+        # Noté AVANT l'envoi : si l'envoi échoue, la vérification suivante passe à STOP au lieu de boucler.
         etat["dernier_retour"] = {"date": (maintenant or datetime.now(timezone.utc)).isoformat(timespec="seconds"),
                                   "vers": sain["commit"], "commit": nouveau}
         (racine / garde.SANTE).write_text(json.dumps(etat, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        if subprocess.run(["git", "diff", "--quiet", sain["commit"], "HEAD", "--", ".github"], cwd=racine).returncode:
+            motif += " ; ATTENTION : les flux .github n'ont pas été remis (à faire par un humain)"
+        if envoyer:
+            _git(["push", "-q", "origin", "HEAD:main"], racine)
     elif action == "stop" and not igph.stop_actif(racine):
         igph.creer_stop(motif, "MNÉMOSYNE (script de sécurité)", racine)
     return action, motif

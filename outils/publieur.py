@@ -93,6 +93,8 @@ def publier(nature, message, textes, pr=False, racine=RACINE, liste_controles=CO
     """Publie si tout est vert. Renvoie (publié, détail)."""
     if igph.stop_actif(racine):
         return False, "STOP actif : aucune publication"
+    if "retour-arriere:" in message.lower() or any("retour-arriere:" in t.lower() for t in textes):
+        return False, "message refusé : « Retour-arriere: » est réservé à MNÉMOSYNE"
     base = _git(["rev-parse", "HEAD"], racine).strip()
     igph.greffer("Publieur", "contrôles avant publication", {"nature": nature, "message": message}, racine=racine)
     for nom, ok, sortie in controles(racine, liste_controles):

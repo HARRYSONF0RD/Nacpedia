@@ -104,30 +104,35 @@ def alerte_session(racine=RACINE, maintenant=None):
     s = lire_json(Path(racine) / SESSION, None)
     if not s or not s.get("date"):
         return None
-    ecart = (maintenant or datetime.now(timezone.utc)) - datetime.fromisoformat(s["date"])
+    debut = datetime.fromisoformat(s["date"])
+    if debut.tzinfo is None:
+        debut = debut.replace(tzinfo=timezone.utc)
+    ecart = (maintenant or datetime.now(timezone.utc)) - debut
     heures = ecart.total_seconds() / 3600
     return f"aucune session depuis {heures:.0f} h" if heures > SESSION_MAX_H else None
 
 
-def mettre_a_jour(etat, resultats, apis, commit, version_depot, alerte=None, maintenant=None):
+def mettre_a_jour(etat, resultats, apis, commit, version_depot, alerte=None, maintenant=None, connu=None):
     """Calcule le nouvel état de santé (fonction pure, testée)."""
     quand = (maintenant or datetime.now(timezone.utc)).isoformat(timespec="seconds")
     etat = dict(etat or {})
     echecs = dict(etat.get("echecs_consecutifs", {}))
     sain = etat.get("dernier_sain")
     for nom, r in resultats.items():
-        # Une chute brutale du nombre de fiches en ligne compte comme une panne.
-        if r["ok"] and sain and sain.get("fiches") and r["fiches"] < sain["fiches"] * (1 - BAISSE_MAX) and nom == etat.get("principale"):
-            r["ok"] = False
-            r["erreurs"].append(f"fiches en ligne : {sain['fiches']} → {r['fiches']} (plus de 5 % disparues)")
+        # Une chute brutale du nombre de fiches est signalée (alerte) sans déclencher de retour arrière : elle peut
+        # être voulue (archivage décidé par le conseil). Le rapport et le Bilan de l'IGPH en jugent.
+        if r["ok"] and sain and sain.get("fiches") and r["fiches"] < sain["fiches"] * (1 - BAISSE_MAX):
+            r["alerte"] = f"fiches en ligne : {sain['fiches']} → {r['fiches']} (plus de 5 % disparues)"
         echecs[nom] = 0 if r["ok"] else echecs.get(nom, 0) + 1
     principale = etat.get("principale")
     p = resultats.get(principale)
     # Dernier état sain = le commit du dépôt est réellement en ligne (son numéro est écrit dans versions.json par
     # scripts/construire.py ; à défaut, la version) et la copie principale fonctionne.
+    # Si le site publie son commit, c'est CE commit qui est sain (même si d'autres ont été poussés depuis).
     en_ligne = (p or {}).get("commit")
-    deploye = (en_ligne == commit) if en_ligne else (p and version_depot and p.get("version") == version_depot)
-    if p and p["ok"] and commit and deploye:
+    if p and p["ok"] and en_ligne and (connu is None or connu(en_ligne)):
+        sain = {"commit": en_ligne, "version": p.get("version"), "fiches": p["fiches"], "date": quand}
+    elif p and p["ok"] and not en_ligne and commit and version_depot and p.get("version") == version_depot:
         sain = {"commit": commit, "version": version_depot, "fiches": p["fiches"], "date": quand}
     histo = (etat.get("historique") or [])[-(HISTORIQUE - 1):]
     histo.append({"date": quand, "ok": {n: r["ok"] for n, r in resultats.items()}})
@@ -145,7 +150,9 @@ def verifier(racine=RACINE, lecteur=lire, commit=None):
     etat["principale"] = principale
     resultats = {c["nom"]: verifier_copie(c["url"], lecteur) for c in copies}
     apis = verifier_apis(conf.get("apis", []), lecteur)
-    etat = mettre_a_jour(etat, resultats, apis, commit or commit_local(racine), version_locale(racine), alerte_session(racine))
+    connu = lambda sha: subprocess.run(["git", "cat-file", "-e", f"{sha}^{{commit}}"], cwd=racine, capture_output=True).returncode == 0
+    etat = mettre_a_jour(etat, resultats, apis, commit or commit_local(racine), version_locale(racine), alerte_session(racine),
+                         connu=connu)
     (racine / SANTE).parent.mkdir(parents=True, exist_ok=True)
     (racine / SANTE).write_text(json.dumps(etat, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     return etat

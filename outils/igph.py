@@ -35,7 +35,7 @@ PROTEGES = [
     "data/liste-blanche.json", "data/liste-noire.json",
     "outils/validateur.py", "outils/testeur.mjs", "outils/igph.py", "outils/filtre_signalements.py",
     "outils/publieur.py", "outils/garde.py", "outils/retour_arriere.py", "outils/stats.py", "outils/etat_travail.sh", "outils/sources.py", "outils/moteur.py",
-    "tests/*", "prompts/*", "outils/agent.py", "outils/agents.py", "outils/controleurs.py",
+    "tests/*", "prompts/*", "outils/web.py", "outils/requirements.txt", "scripts/construire.py", "outils/agent.py", "outils/agents.py", "outils/controleurs.py",
 ]
 # Identités sous lesquelles les agents IA font leurs commits (GitHub Actions, sessions de nuit).
 AGENTS = ("github-actions[bot]", "nacpedia-bot", "41898282+github-actions[bot]@users.noreply.github.com")
@@ -82,18 +82,27 @@ def _contenu(ref, fichier, racine):
 
 def _retour_valide(commit, fichier, message, racine):
     """Seconde exception : un retour arrière de MNÉMOSYNE (ligne « Retour-arriere: <sha> ») peut toucher un fichier
-    protégé s'il le remet EXACTEMENT dans l'état d'un commit plus ancien de l'historique (il ne peut rien inventer)."""
+    protégé seulement si (1) le commit remet TOUT le dépôt (hors .github, que le robot ne peut pas pousser) exactement
+    dans l'état de <sha>, (2) <sha> est un ancêtre récent (30 commits au plus) et (3) le fichier y est identique.
+    Un agent ne peut donc ni inventer un contenu, ni ressortir un vieux contrôle plus laxiste en gardant le reste."""
     for ligne in message.splitlines():
         if ligne.startswith("Retour-arriere: "):
             sain = ligne.split(" ", 1)[1].strip()
             ancetre = subprocess.run(["git", "merge-base", "--is-ancestor", sain, commit], cwd=racine, capture_output=True)
-            return ancetre.returncode == 0 and sain != commit and _contenu(commit, fichier, racine) == _contenu(sain, fichier, racine)
+            if ancetre.returncode or sain == commit:
+                return False
+            ecart = subprocess.run(["git", "rev-list", "--count", f"{sain}..{commit}"], cwd=racine, capture_output=True, text=True)
+            if not ecart.stdout.strip().isdigit() or int(ecart.stdout) > 31:
+                return False
+            meme_arbre = subprocess.run(["git", "diff", "--quiet", sain, commit, "--", ".", ":(exclude).github"], cwd=racine,
+                                        capture_output=True).returncode == 0
+            return meme_arbre and _contenu(commit, fichier, racine) == _contenu(sain, fichier, racine)
     return False
 
 
 def verifier_commits(depuis, jusqua="HEAD", racine=RACINE):
     """Commits d'agents (entre depuis exclu et jusqua) qui touchent un fichier protégé. Renvoie [(commit, fichier)]."""
-    sortie = _git(["log", "--format=%x00%H%x1f%an%x1f%ae%x1f%B%x1e", "--name-only", f"{depuis}..{jusqua}"], racine)
+    sortie = _git(["log", "--no-renames", "--format=%x00%H%x1f%an%x1f%ae%x1f%B%x1e", "--name-only", f"{depuis}..{jusqua}"], racine)
     violations = []
     for bloc in sortie.split("\x00")[1:]:
         tete, _, fichiers = bloc.partition("\x1e")
@@ -201,11 +210,19 @@ def creer_stop(raison, acteur="script de sécurité", racine=RACINE):
     if acteur.lower().startswith(("agent", "ia ")):
         raise PermissionError("Aucun agent IA ne peut créer STOP")
     greffer(acteur, "STOP", {"raison": raison}, racine=racine)
-    (Path(racine) / "STOP").write_text(f"{date.today().isoformat()} — {raison}\nEffacé uniquement par un humain.\n", encoding="utf-8")
+    texte = f"{date.today().isoformat()} — {raison}\nEffacé uniquement par un humain.\n"
+    (Path(racine) / "STOP").write_text(texte, encoding="utf-8")
+    # Copie dans etat/ : rangée sur la branche travail, donc lue par tous les flux suivants (le dossier d'un flux
+    # GitHub est jeté à la fin). L'humain efface les deux (STOP sur main, etat/STOP sur la branche travail).
+    (Path(racine) / ETAT_STOP).parent.mkdir(parents=True, exist_ok=True)
+    (Path(racine) / ETAT_STOP).write_text(texte, encoding="utf-8")
+
+
+ETAT_STOP = "etat/STOP"
 
 
 def stop_actif(racine=RACINE):
-    return (Path(racine) / "STOP").exists()
+    return (Path(racine) / "STOP").exists() or (Path(racine) / ETAT_STOP).exists()
 
 
 # --- Protocole HADES : Juge des preuves, Chronomètre, Détecteur de contradictions, Bilan ------------

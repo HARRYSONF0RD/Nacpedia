@@ -21,7 +21,7 @@ import validateur  # noqa: E402
 TEXTE = {"type": "string", "minLength": 1}
 GRAVITE = {"enum": ["bloquante", "mineure"]}
 CHAMPS_SANS_PREUVE = {"nomScientifique", "nomCommun", "accroche", "id", "sources", "preuves", "redigePar", "miseAJour",
-                      "photos", "photo", "alt", "filtres", "acces", "regne", "categorie", "famille", "genre", "legalite"}
+                      "photos", "photo", "alt", "filtres", "acces", "regne", "categorie", "famille", "genre"}
 
 VERIFICATEUR = Agent("verificateur", "ALÉTHEIA", {
     "type": "object", "required": ["verdicts"], "additionalProperties": False,
@@ -97,7 +97,9 @@ def _bloquantes(liste):
 
 
 def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
-    exclure = [famille_redacteur] if famille_redacteur else []
+    if not famille_redacteur:
+        raise ErreurAgent("famille de modèle du Rédacteur inconnue : contrôle croisé impossible (règle 3.8)")
+    exclure = [famille_redacteur]
     raisons = []
     # --- Scripts d'abord ---
     orphelins = champs_orphelins(fiche, appuis)

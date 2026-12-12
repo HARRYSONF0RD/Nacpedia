@@ -51,10 +51,12 @@ class TestGarde(unittest.TestCase):
         # Version du dépôt pas encore en ligne : l'état sain ne bouge pas.
         etat = garde.mettre_a_jour(etat, {"P": garde.verifier_copie(BASE, faux_site())}, {}, "def", "1.2.4")
         self.assertEqual(etat["dernier_sain"]["commit"], "abc")
-        # Commit en ligne connu : seul ce commit devient sain, même à numéro de version égal.
+        # Commit publié par le site : c'est lui qui est sain, même si d'autres commits ont été poussés depuis.
         r = garde.verifier_copie(BASE, faux_site())
-        r["commit"] = "abc"
-        self.assertEqual(garde.mettre_a_jour(dict(etat), {"P": r}, {}, "xyz", "1.2.3")["dernier_sain"]["commit"], "abc")
+        r["commit"] = "enligne"
+        self.assertEqual(garde.mettre_a_jour(dict(etat), {"P": r}, {}, "xyz", "9.9.9")["dernier_sain"]["commit"], "enligne")
+        r2 = dict(r, erreurs=[])
+        self.assertEqual(garde.mettre_a_jour(dict(etat), {"P": r2}, {}, "xyz", "9.9.9", connu=lambda s: False)["dernier_sain"]["commit"], "abc")
         for n in (1, 2):
             etat = garde.mettre_a_jour(etat, {"P": garde.verifier_copie(BASE, faux_site(casse=""))}, {}, "def", "1.2.4")
             self.assertEqual(etat["echecs_consecutifs"]["P"], n)
@@ -64,7 +66,9 @@ class TestGarde(unittest.TestCase):
     def test_chute_des_fiches(self):
         etat = garde.mettre_a_jour({"principale": "P"}, {"P": garde.verifier_copie(BASE, faux_site())}, {}, "abc", "1.2.3")
         etat = garde.mettre_a_jour(etat, {"P": garde.verifier_copie(BASE, faux_site(fiches=50))}, {}, "abc", "1.2.3")
-        self.assertEqual(etat["echecs_consecutifs"]["P"], 1)
+        # Signalée, mais pas une panne : un archivage voulu ne doit pas déclencher de retour arrière.
+        self.assertEqual(etat["echecs_consecutifs"]["P"], 0)
+        self.assertIn("5 %", etat["copies"]["P"]["alerte"])
 
     def test_alerte_session(self):
         with tempfile.TemporaryDirectory() as d:
@@ -131,6 +135,24 @@ class TestRetourReel(unittest.TestCase):
             subprocess.run(["git", "-c", f"user.name={ra.ROBOT[0]}", "-c", f"user.email={ra.ROBOT[1]}", "commit", "-q", "-m",
                             f"faux\n\n{ra.LIGNE}{sain}"], cwd=d, check=True)
             self.assertEqual(len(igph.verifier_commits(nouveau, "HEAD", d)), 1)
+            # Un « retour » partiel (seulement le contrôle, vers son ancienne version laxiste) est refusé.
+            (Path(d) / "tests" / "t.py").write_text("strict", encoding="utf-8")
+            (Path(d) / "site" / "index.html").write_text("autre chose", encoding="utf-8")
+            git(d, "add", "-A")
+            subprocess.run(["git", "-c", f"user.name={ra.ROBOT[0]}", "-c", f"user.email={ra.ROBOT[1]}", "commit", "-q", "-m",
+                            f"partiel\n\n{ra.LIGNE}{sain}"], cwd=d, check=True)
+            self.assertEqual(len(igph.verifier_commits("HEAD~1", "HEAD", d)), 1)
+            # Un renommage d'un fichier protégé est vu.
+            git(d, "mv", "tests/t.py", "ailleurs.py")
+            subprocess.run(["git", "-c", f"user.name={ra.ROBOT[0]}", "-c", f"user.email={ra.ROBOT[1]}", "commit", "-q", "-m", "mv"],
+                           cwd=d, check=True)
+            self.assertEqual(len(igph.verifier_commits("HEAD~1", "HEAD", d)), 1)
+
+    def test_stop_persiste_dans_etat(self):
+        with tempfile.TemporaryDirectory() as d:
+            igph.creer_stop("essai", "script de sécurité", d)
+            (Path(d) / "STOP").unlink()  # le dossier d'un flux GitHub est jeté : seule la copie dans etat/ reste
+            self.assertTrue(igph.stop_actif(d))
 
 
 if __name__ == "__main__":

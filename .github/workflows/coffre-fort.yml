@@ -29,7 +29,9 @@ jobs:
           if [ -z "$AVANT" ] || [ "$AVANT" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$AVANT" 2>/dev/null; then
             AVANT="$APRES~1"
           fi
-          python outils/igph.py coffre verifier "$AVANT" "$APRES"
+          # Le contrôle tourne avec l'IGPH de la version d'AVANT : une pull request ne peut pas modifier son propre contrôleur.
+          git worktree add -q --detach "$RUNNER_TEMP/base" "$AVANT"
+          python "$RUNNER_TEMP/base/outils/igph.py" coffre verifier "$AVANT" "$APRES"
       - name: Fichiers protégés conformes au scellement
         run: |
           if [ -f reference/coffre-fort.json ]; then

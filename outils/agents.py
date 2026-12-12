@@ -9,6 +9,7 @@ Les scripts de ce fichier (sans IA) encadrent chaque agent : numérotation des f
 (règle 3.7), contrôle croisé (3.8 : THÉMIS n'utilise pas la famille de modèle d'ARGOS), champs imposés par script
 (redigePar, miseAJour), appuis qui citent des faits inexistants = refus.
 """
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -57,6 +58,19 @@ REDACTEUR = Agent("redacteur", "CADMOS", {
         "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=6144)
 
 
+def _nombres(texte):
+    return {n.replace(",", ".").rstrip("0").rstrip(".") or "0" for n in re.findall(r"\d+(?:[.,]\d+)?", texte or "")}
+
+
+def nombres_presents(valeur, extrait):
+    """Chaque nombre de la valeur doit figurer dans l'extrait (« 24-26 °C » ne peut pas devenir « 10-12 °C »)."""
+    return _nombres(valeur) <= _nombres(extrait)
+
+
+# Champs que l'agent n'a jamais le droit d'écrire : décidés par script ou par le conseil.
+INTERDITS_AU_REDACTEUR = ("acces", "redigePar", "miseAJour", "sources", "preuves", "id")
+
+
 def chercher(entree, **k):
     """entree = {"espece", "fiche" (champs actuels), "api" (réponses GBIF/iNaturalist/Wikidata/UICN déjà lues par script)}."""
     return CHERCHEUR.lancer(entree, **k)
@@ -64,8 +78,10 @@ def chercher(entree, **k):
 
 def evaluer(sources, famille_chercheur=None, **k):
     """sources = [{"id", "url", "titre", "debut" (premiers caractères du texte)}] non classées par outils/sources.py.
-    Contrôle croisé : jamais la famille de modèle qui a trouvé les sources."""
-    r = EVALUATEUR.lancer({"sources": sources}, exclure_familles=[famille_chercheur] if famille_chercheur else [], **k)
+    Contrôle croisé : jamais la famille de modèle qui a trouvé les sources (obligatoire, règle 3.8)."""
+    if not famille_chercheur:
+        raise ErreurAgent("THÉMIS : famille de modèle du Chercheur inconnue, contrôle croisé impossible (règle 3.8)")
+    r = EVALUATEUR.lancer({"sources": sources}, exclure_familles=[famille_chercheur], **k)
     ids = {s["id"] for s in sources}
     r["sortie"]["evaluations"] = [e for e in r["sortie"]["evaluations"] if e["id"] in ids]  # rien d'inventé
     return r
@@ -83,6 +99,8 @@ def extraire(espece, champs, pages, **k):
             rejetes.append({**f, "motif": "source inconnue"})
         elif not web.extrait_present(f["extrait"], textes[f["source"]]):
             rejetes.append({**f, "motif": "extrait absent de la page (règle 3.7)"})
+        elif not nombres_presents(f["valeur"], f["extrait"]):
+            rejetes.append({**f, "motif": "un nombre de la valeur ne figure pas dans l'extrait"})
         else:
             acceptes.append({"id": f"F{len(acceptes) + 1}", **f, "url": next(p["url"] for p in pages if p["id"] == f["source"])})
     r.update({"acceptes": acceptes, "rejetes": rejetes})
@@ -98,6 +116,8 @@ def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
     if inconnus:
         raise ErreurAgent(f"CADMOS cite des faits inexistants : {', '.join(inconnus)}")
     fiche = r["sortie"]["fiche"]
+    for cle in INTERDITS_AU_REDACTEUR:
+        fiche.pop(cle, None)
     # Sources et preuves construites par script à partir des faits cités (l'agent ne peut pas en inventer).
     par_fait = {f["id"]: f for f in faits}
     sources, ids_par_url = [], {}

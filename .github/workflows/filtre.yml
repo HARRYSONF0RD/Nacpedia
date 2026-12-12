@@ -47,7 +47,12 @@ jobs:
           python outils/filtre_signalements.py issue.json --compte-du-jour "$N" > verdict.json
           set -e
           cat verdict.json
-          CAT=$(jq -r '.categorie' verdict.json)
+          CAT=$(jq -r '.categorie // empty' verdict.json 2>/dev/null || true)
+          case "$CAT" in signalement|bug|idée|rejeté) ;; *)
+            # Filtre en panne : rien n'est transmis aux agents ; le ticket attend un humain.
+            gh issue edit "$NUMERO" --add-label "rejeté" || true
+            echo "::error::Filtre en panne : verdict illisible"; exit 1 ;;
+          esac
           if [ "$CAT" = "rejeté" ]; then
             {
               echo "Merci pour ce message. Il a été écarté automatiquement par le filtre des signalements :"
@@ -61,4 +66,5 @@ jobs:
           else
             gh issue edit "$NUMERO" --add-label "à traiter" --add-label "$CAT" --remove-label "rejeté" || \
               gh issue edit "$NUMERO" --add-label "à traiter" --add-label "$CAT"
+            if [ "$(jq -r '.state' issue.json)" = "closed" ]; then gh issue reopen "$NUMERO"; fi
           fi
