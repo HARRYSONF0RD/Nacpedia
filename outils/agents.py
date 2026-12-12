@@ -1,0 +1,115 @@
+"""Les quatre premiers agents (étape 5) : chercher → évaluer → extraire → rédiger.
+
+  ARGOS   (chercheur)   compare la fiche aux données des API et liste ce qui a changé ; propose des sources
+  THÉMIS  (evaluateur)  classe les sources que le script de pré-notation n'a pas su classer (A / B / C / rejet)
+  ARIANE  (extracteur)  transforme les pages en faits, chacun avec un extrait copié mot pour mot (vérifié par script)
+  CADMOS  (redacteur)   écrit la fiche uniquement à partir des faits acceptés, en citant les faits de chaque champ
+
+Les scripts de ce fichier (sans IA) encadrent chaque agent : numérotation des faits, vérification des extraits
+(règle 3.7), contrôle croisé (3.8 : THÉMIS n'utilise pas la famille de modèle d'ARGOS), champs imposés par script
+(redigePar, miseAJour), appuis qui citent des faits inexistants = refus.
+"""
+import sys
+from datetime import date
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RACINE / "outils"))
+from agent import Agent, ErreurAgent  # noqa: E402,F401
+import web  # noqa: E402
+
+TEXTE = {"type": "string", "minLength": 1}
+URL = {"type": "string", "pattern": r"^https?://"}
+
+CHERCHEUR = Agent("chercheur", "ARGOS", {
+    "type": "object", "required": ["changements", "sources_candidates"], "additionalProperties": False,
+    "properties": {
+        "changements": {"type": "array", "maxItems": 30, "items": {
+            "type": "object", "required": ["champ", "avant", "apres", "source", "certitude"],
+            "properties": {"champ": TEXTE, "avant": {"type": ["string", "null"]}, "apres": TEXTE, "source": URL,
+                           "certitude": {"enum": ["sure", "probable", "a_verifier"]}}}},
+        "sources_candidates": {"type": "array", "maxItems": 15, "items": {
+            "type": "object", "required": ["url", "pourquoi"], "properties": {"url": URL, "pourquoi": TEXTE}}},
+        "remarques": {"type": "string"}}})
+
+EVALUATEUR = Agent("evaluateur", "THÉMIS", {
+    "type": "object", "required": ["evaluations"], "additionalProperties": False,
+    "properties": {"evaluations": {"type": "array", "items": {
+        "type": "object", "required": ["id", "rang", "raison"],
+        "properties": {"id": TEXTE, "rang": {"enum": ["A", "B", "C", "rejet"]}, "copie_de": {"type": ["string", "null"]},
+                       "raison": {"type": "string", "minLength": 10, "maxLength": 400}}}}}}, critique=True)
+
+EXTRACTEUR = Agent("extracteur", "ARIANE", {
+    "type": "object", "required": ["faits"], "additionalProperties": False,
+    "properties": {"faits": {"type": "array", "maxItems": 80, "items": {
+        "type": "object", "required": ["champ", "valeur", "extrait", "source"],
+        "properties": {"champ": TEXTE, "valeur": TEXTE, "extrait": {"type": "string", "minLength": 20, "maxLength": 300},
+                       "source": TEXTE}}},
+        "pieges": {"type": "array", "items": {"type": "string"}}}}, max_jetons=4096)
+
+REDACTEUR = Agent("redacteur", "CADMOS", {
+    "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
+    "properties": {
+        "fiche": {"type": "object", "required": ["nomScientifique", "accroche"]},
+        "appuis": {"type": "array", "minItems": 1, "items": {
+            "type": "object", "required": ["champ", "faits"],
+            "properties": {"champ": TEXTE, "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": r"^F\d+$"}}}}},
+        "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=6144)
+
+
+def chercher(entree, **k):
+    """entree = {"espece", "fiche" (champs actuels), "api" (réponses GBIF/iNaturalist/Wikidata/UICN déjà lues par script)}."""
+    return CHERCHEUR.lancer(entree, **k)
+
+
+def evaluer(sources, famille_chercheur=None, **k):
+    """sources = [{"id", "url", "titre", "debut" (premiers caractères du texte)}] non classées par outils/sources.py.
+    Contrôle croisé : jamais la famille de modèle qui a trouvé les sources."""
+    r = EVALUATEUR.lancer({"sources": sources}, exclure_familles=[famille_chercheur] if famille_chercheur else [], **k)
+    ids = {s["id"] for s in sources}
+    r["sortie"]["evaluations"] = [e for e in r["sortie"]["evaluations"] if e["id"] in ids]  # rien d'inventé
+    return r
+
+
+def extraire(espece, champs, pages, **k):
+    """pages = [{"id", "url", "texte"}] (texte téléchargé par outils/web.py). Renvoie le résultat de l'agent avec
+    "acceptes" (faits numérotés F1, F2… dont l'extrait figure mot pour mot dans la page) et "rejetes" (avec motif)."""
+    r = EXTRACTEUR.lancer({"espece": espece, "champs_voulus": champs,
+                           "pages": [{"id": p["id"], "url": p["url"], "texte": p["texte"][:12000]} for p in pages]}, **k)
+    textes = {p["id"]: p["texte"] for p in pages}
+    acceptes, rejetes = [], []
+    for f in r["sortie"]["faits"]:
+        if f["source"] not in textes:
+            rejetes.append({**f, "motif": "source inconnue"})
+        elif not web.extrait_present(f["extrait"], textes[f["source"]]):
+            rejetes.append({**f, "motif": "extrait absent de la page (règle 3.7)"})
+        else:
+            acceptes.append({"id": f"F{len(acceptes) + 1}", **f, "url": next(p["url"] for p in pages if p["id"] == f["source"])})
+    r.update({"acceptes": acceptes, "rejetes": rejetes})
+    return r
+
+
+def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
+    """faits = faits acceptés d'extraire(). modele_fiche = une fiche existante du même règne (format à suivre).
+    Les appuis qui citent un fait inexistant font échouer la rédaction (ErreurAgent)."""
+    r = REDACTEUR.lancer({"espece": espece, "faits": faits, "format_a_suivre": modele_fiche}, **k)
+    connus = {f["id"] for f in faits}
+    inconnus = sorted({i for a in r["sortie"]["appuis"] for i in a["faits"] if i not in connus})
+    if inconnus:
+        raise ErreurAgent(f"CADMOS cite des faits inexistants : {', '.join(inconnus)}")
+    fiche = r["sortie"]["fiche"]
+    # Sources et preuves construites par script à partir des faits cités (l'agent ne peut pas en inventer).
+    par_fait = {f["id"]: f for f in faits}
+    sources, ids_par_url = [], {}
+    for a in r["sortie"]["appuis"]:
+        for i in a["faits"]:
+            url = par_fait[i]["url"]
+            if url not in ids_par_url:
+                ids_par_url[url] = f"src-{len(ids_par_url) + 1}"
+                sources.append({"id": ids_par_url[url], "nomSite": web.hote_de(url), "lien": url, "rang": web.rang_source(url) or "C"})
+    fiche.setdefault("sources", {})
+    fiche["sources"] = {**fiche["sources"], "informations": sources} if isinstance(fiche["sources"], dict) else {"informations": sources}
+    fiche["preuves"] = {a["champ"]: sorted({ids_par_url[par_fait[i]["url"]] for i in a["faits"]}) for a in r["sortie"]["appuis"]}
+    fiche["redigePar"] = "conseil-ia"            # imposé par script, jamais par l'agent
+    fiche["miseAJour"] = (aujourd_hui or date.today()).isoformat()
+    return r
