@@ -1,0 +1,191 @@
+"""Tests des outils web (étape 3 du plan).
+
+    python -m unittest tests.test_outils_web            tests hors connexion
+    NACPEDIA_TESTS_RESEAU=1 python -m unittest tests.test_outils_web   + tests sur internet (GBIF…)
+"""
+import json
+import os
+import sys
+import tempfile
+import unittest
+from datetime import date, timedelta
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "outils"))
+import apis  # noqa: E402
+import sources  # noqa: E402
+import web  # noqa: E402
+
+RESEAU = os.environ.get("NACPEDIA_TESTS_RESEAU") == "1"
+
+
+class Listes(unittest.TestCase):
+    def test_liste_blanche_complete(self):
+        lb = json.loads(web.LISTE_BLANCHE.read_text(encoding="utf-8"))["domaines"]
+        self.assertEqual(len(lb), 81)
+        self.assertTrue(all(d["rang"] in ("A", "B") for d in lb))
+        self.assertEqual(len({d["domaine"] for d in lb}), 81, "domaine en double")
+
+    def test_rangs(self):
+        self.assertEqual(web.rang_source("https://www.gbif.org/species/5221283"), "A")
+        self.assertEqual(web.rang_source("https://api.gbif.org/v1/species/1"), "A")
+        self.assertEqual(web.rang_source("https://fr.wikipedia.org/wiki/Gecko"), "B")
+        self.assertIsNone(web.rang_source("https://en.wikipedia.org/wiki/Gecko"), "seul fr.wikipedia.org est admis")
+        self.assertIsNone(web.rang_source("https://gbif.org.exemple.com/"), "faux domaine qui imite gbif.org")
+        self.assertIsNone(web.rang_source("https://aquasabi.de/"))
+
+    def test_liste_noire(self):
+        self.assertEqual(web.en_liste_noire("https://old.reddit.com/r/x"), "forum ou réseau anonyme")
+        self.assertEqual(web.en_liste_noire("https://bit.ly/abc"), "raccourcisseur de liens")
+        self.assertIsNone(web.en_liste_noire("https://notreddit.com/"))
+
+    def test_adresses_refusees(self):
+        for u in ("ftp://exemple.org/f", "file:///C:/Windows/x", "javascript:alert(1)", "https://u:p@exemple.org/",
+                  "https://exemple.org/outil.exe", "https://exemple.org/a.PS1", "https://exemple.org/archive.zip",
+                  "https://www.leboncoin.fr/animaux/1"):
+            with self.assertRaises(web.RefusWeb, msg=u):
+                web.verifier_adresse(u)
+        self.assertEqual(web.verifier_adresse(" https://www.gbif.org/species/1#haut "), "https://www.gbif.org/species/1")
+
+    def test_redirection_vers_liste_noire(self):
+        faux = (200, "https://bit.ly/piege", mock.Mock(get_content_type=lambda: "text/html"), b"<p>x</p>")
+        with mock.patch.object(web, "requete", return_value=faux), \
+                mock.patch.object(web, "robots_autorise", return_value=True), \
+                mock.patch.object(web, "lire_cache", return_value=None):
+            with self.assertRaises(web.RefusWeb):
+                web.lire_page("https://exemple.org/page")
+
+    def test_contenu_non_textuel(self):
+        faux = (200, "https://exemple.org/f", mock.Mock(get_content_type=lambda: "application/octet-stream"), b"MZ")
+        with mock.patch.object(web, "requete", return_value=faux), \
+                mock.patch.object(web, "robots_autorise", return_value=True), \
+                mock.patch.object(web, "lire_cache", return_value=None):
+            with self.assertRaises(web.RefusWeb):
+                web.lire_page("https://exemple.org/f")
+
+    def test_recherche_non_configuree(self):
+        with mock.patch.object(web, "config_web", return_value={"recherche": {"moteur": "aucun"}}), \
+                mock.patch.object(web, "lire_cache", return_value=None):
+            with self.assertRaises(web.RefusWeb):
+                web.rechercher("gecko léopard")
+
+    def test_recherche_filtre_liste_noire(self):
+        bruts = [{"titre": "a", "url": "https://www.reddit.com/r/gecko", "extrait": ""},
+                 {"titre": "b", "url": "https://www.gbif.org/species/5221283", "extrait": ""},
+                 {"titre": "c", "url": "https://exemple.org/setup.exe", "extrait": ""}]
+        with mock.patch.object(web, "config_web", return_value={"recherche": {"moteur": "searxng"}}), \
+                mock.patch.object(web, "_searxng", return_value=bruts), \
+                mock.patch.object(web, "lire_cache", return_value=None), mock.patch.object(web, "ecrire_cache"):
+            r = web.rechercher("gecko")
+        self.assertEqual([x["titre"] for x in r], ["b"])
+        self.assertEqual(r[0]["rang"], "A")
+
+
+class ExtraitMotPourMot(unittest.TestCase):
+    PAGE = ("<p>Le gecko léopard (Eublepharis macularius) vit dans les zones arides du Pakistan,\n"
+            "de l’Inde   et de l’Afghanistan. Sa température préférée est de 28&nbsp;°C — environ.</p>")
+
+    def test_trouve_malgre_la_typographie(self):
+        self.assertTrue(web.extrait_present("vit dans les zones arides du Pakistan, de l'Inde et de l'Afghanistan", self.PAGE))
+        self.assertTrue(web.extrait_present("Sa température préférée est de 28 °C - environ", self.PAGE))
+        self.assertTrue(web.extrait_present("SA TEMPÉRATURE PRÉFÉRÉE EST DE 28 °C", self.PAGE))
+
+    def test_refuse_un_extrait_deforme(self):
+        self.assertFalse(web.extrait_present("vit dans les zones humides du Pakistan", self.PAGE))
+        self.assertFalse(web.extrait_present("Sa température préférée est de 32 °C", self.PAGE))
+
+    def test_refuse_un_extrait_trop_court(self):
+        self.assertFalse(web.extrait_present("Pakistan", self.PAGE))
+
+    def test_guillemets_francais(self):
+        self.assertTrue(web.extrait_present('appelé "gecko léopard" par les éleveurs',
+                                            "Il est appelé « gecko léopard » par les éleveurs."))
+
+
+class NouvellesSources(unittest.TestCase):
+    def setUp(self):
+        self.dossier = tempfile.TemporaryDirectory()
+        d = Path(self.dossier.name)
+        lb = d / "liste-blanche.json"
+        lb.write_text(json.dumps({"domaines": [{"domaine": "gbif.org", "rang": "A"}]}), encoding="utf-8")
+        self.p = [mock.patch.object(web, "LISTE_BLANCHE", lb),
+                  mock.patch.object(sources, "CANDIDATS", d / "candidats.json"),
+                  mock.patch.object(sources, "controler", return_value=(True, ["ok"]))]
+        for p in self.p:
+            p.start()
+
+    def tearDown(self):
+        for p in self.p:
+            p.stop()
+        self.dossier.cleanup()
+
+    def _proposer(self):
+        sources.proposer("exemple-zoo.org", "Zoo d'exemple", "fiches d'élevage", ["https://exemple-zoo.org/a"] * 3)
+
+    def test_quatre_oui_sur_cinq_admis_en_rang_c(self):
+        self._proposer()
+        for v in ("Évaluateur", "Vérificateur", "Gardien"):
+            self.assertEqual(sources.voter("exemple-zoo.org", v, True, "fiable"), "au vote")
+        self.assertEqual(sources.voter("exemple-zoo.org", "Avocat du diable", True, "rien à redire"), "admise")
+        self.assertEqual(web.rang_source("https://www.exemple-zoo.org/page"), "C")
+
+    def test_deux_non_rejete(self):
+        self._proposer()
+        sources.voter("exemple-zoo.org", "Évaluateur", False, "copie d'un autre site")
+        self.assertEqual(sources.voter("exemple-zoo.org", "Gardien", False, "conseils dangereux"), "rejetée")
+        self.assertIsNone(web.rang_source("https://exemple-zoo.org/"))
+
+    def test_veto_de_hades(self):
+        self._proposer()
+        sources.voter("exemple-zoo.org", "Évaluateur", True, "ok")
+        sources.voter("exemple-zoo.org", "Vérificateur", True, "ok")
+        sources.voter("exemple-zoo.org", "Gardien", True, "ok")
+        self.assertEqual(sources.voter("exemple-zoo.org", "HADES", False, "site mort", veto=True), "rejetée")
+
+    def test_votants_et_veto_reserves(self):
+        self._proposer()
+        with self.assertRaises(ValueError):
+            sources.voter("exemple-zoo.org", "Rédacteur", True, "je vote aussi")
+        with self.assertRaises(ValueError):
+            sources.voter("exemple-zoo.org", "Gardien", False, "veto", veto=True)
+
+    def test_essai_puis_rang_b_et_suspension(self):
+        self._proposer()
+        for v in ("Évaluateur", "Vérificateur", "Gardien", "Avocat du diable"):
+            sources.voter("exemple-zoo.org", v, True, "ok")
+        self.assertEqual(sources.fin_des_essais(date.today() + timedelta(days=30)), [])
+        self.assertEqual(sources.fin_des_essais(date.today() + timedelta(days=92)), ["exemple-zoo.org"])
+        self.assertEqual(web.rang_source("https://exemple-zoo.org/"), "B")
+        sources.suspendre("exemple-zoo.org", "valeur fausse prouvée")
+        self.assertIsNone(web.rang_source("https://exemple-zoo.org/"), "un domaine suspendu ne compte plus")
+
+
+@unittest.skipUnless(RESEAU, "tests sur internet : NACPEDIA_TESTS_RESEAU=1")
+class SurInternet(unittest.TestCase):
+    def test_gbif_gecko_leopard(self):
+        g = apis.gbif("Eublepharis macularius")
+        self.assertEqual(g["nom_valide"], "Eublepharis macularius")
+        self.assertEqual(g["classification"]["family"], "Eublepharidae")
+        self.assertEqual(g["statut_du_nom_demande"], "ACCEPTED")
+        self.assertGreater(g["observations"], 100)
+        self.assertIn("PK", [p["pays"] for p in g["pays_principaux"]])
+        self.assertTrue(g["source"]["lien"].startswith("https://www.gbif.org/species/"))
+
+    def test_wikidata_recoupe_gbif(self):
+        self.assertIn(str(apis.gbif("Eublepharis macularius")["cle_gbif"]),
+                      apis.wikidata("Eublepharis macularius")["ids"]["gbif"])
+
+    def test_inaturalist(self):
+        self.assertEqual(apis.inaturalist("Eublepharis macularius")["id_inaturalist"], 34675)
+
+    def test_lire_page_et_extrait(self):
+        p = web.lire_page("https://fr.wikipedia.org/wiki/Gecko_l%C3%A9opard")
+        self.assertEqual(p["rang"], "B")
+        self.assertIn("Eublepharidae", p["texte"])
+        self.assertLessEqual(len(p["texte"]), web.MAX_CARACTERES)
+        self.assertTrue(web.extrait_present("une espèce de geckos de la famille des Eublepharidae", p["texte"]))
+
+
+if __name__ == "__main__":
+    unittest.main()

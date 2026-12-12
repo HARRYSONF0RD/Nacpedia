@@ -1,0 +1,26 @@
+# Essaie les outils web : tests hors connexion + tests sur internet (GBIF, Wikidata, iNaturalist, Wikipédia).
+name: Tester les outils web
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tester:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -r outils/requirements.txt
+      - run: python -m unittest tests.test_outils_web -v
+        env:
+          NACPEDIA_TESTS_RESEAU: "1"
+      - run: python outils/apis.py tout "Eublepharis macularius"
+        continue-on-error: true
+        env:
+          SPECIESPLUS_TOKEN: ${{ secrets.SPECIESPLUS_TOKEN }}
+          IUCN_TOKEN: ${{ secrets.IUCN_TOKEN }}

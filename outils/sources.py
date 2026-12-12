@@ -1,0 +1,271 @@
+"""Admission des nouvelles sources (script sans IA, PLAN.md section 5 « Liste blanche et nouvelles sources »).
+
+1. Le Chercheur-Veilleur propose un domaine : organisme, raison, 3 pages d'exemple (`proposer`).
+2. Contrôle par script (`controler`) : HTTPS, hors liste noire, pas déjà admis, 3 exemples lisibles
+   sur ce domaine, organisme identifié (nommé sur l'accueil, ou page « à propos / mentions légales »),
+   site actif depuis 2 ans au moins (première archive de la Wayback Machine).
+3. Vote (`voter`) : HADES (veto), Évaluateur, Vérificateur, Gardien, Avocat du diable ;
+   admis avec 4 oui sur 5 et sans veto. Le même vote sert au retrait définitif d'un domaine.
+4. Admis = rang C pendant 3 mois d'essai, puis rang B (`fin_des_essais`). Le rang A (organismes
+   scientifiques et officiels) n'est jamais donné automatiquement.
+5. Domaine pris en défaut : suspendu aussitôt (`suspendre`), il ne compte plus ; retrait par vote.
+
+Utilisation :
+    python outils/sources.py proposer domaine "organisme" "raison" URL1 URL2 URL3
+    python outils/sources.py etat
+"""
+import json
+import re
+import sys
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import web  # noqa: E402
+
+RACINE = Path(__file__).resolve().parent.parent
+CANDIDATS = RACINE / "data" / "sources-candidates.json"
+VOTANTS = ("HADES", "Évaluateur", "Vérificateur", "Gardien", "Avocat du diable")
+OUI_REQUIS = 4
+ESSAI_JOURS = 91
+AGE_MIN_JOURS = 2 * 365
+TEXTE_MIN = 500
+PAGE_IDENTITE = re.compile(r"mentions[ -]l[ée]gales|[àa][ -]propos|about|qui[ -]sommes|impressum|contact", re.I)
+
+
+def _lire(chemin, defaut):
+    try:
+        return json.loads(chemin.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return defaut
+
+
+def _ecrire(chemin, valeur):
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    chemin.write_text(json.dumps(valeur, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def _aujourd_hui():
+    return datetime.now(timezone.utc).date()
+
+
+def _candidats():
+    return _lire(CANDIDATS, {"_lisez_moi": "Demandes d'admission ou de retrait de sources (outils/sources.py).", "demandes": []})
+
+
+def _trouver(donnees, domaine, objet):
+    for d in donnees["demandes"]:
+        if d["domaine"] == domaine and d["objet"] == objet and d["statut"] in ("au vote", "à contrôler"):
+            return d
+    return None
+
+
+# --- 1-2. Proposition et contrôle par script ------------------------------------------------------
+
+def _age_jours(domaine):
+    """Âge du site d'après sa première archive dans la Wayback Machine (None si inconnu)."""
+    from urllib.parse import urlencode
+    code, _, _, corps = web.requete("https://web.archive.org/cdx/search/cdx?" + urlencode(
+        {"url": domaine, "output": "json", "limit": 1, "fl": "timestamp"}))
+    if code >= 400:
+        return None
+    lignes = json.loads(corps or b"[]")
+    if len(lignes) < 2:
+        return None
+    premiere = datetime.strptime(lignes[1][0][:8], "%Y%m%d").date()
+    return (_aujourd_hui() - premiere).days
+
+
+def controler(domaine, organisme, exemples):
+    """Contrôle par script. Renvoie (admissible, liste des constats)."""
+    constats, ok = [], True
+
+    def echec(texte):
+        nonlocal ok
+        ok = False
+        constats.append("REFUS : " + texte)
+
+    accueil = f"https://{domaine}/"
+    if web.en_liste_noire(accueil):
+        echec(f"domaine en liste noire ({web.en_liste_noire(accueil)})")
+        return False, constats
+    entree = web.entree_liste_blanche(accueil)
+    if entree and entree["domaine"] == domaine:
+        echec("domaine déjà dans la liste blanche")
+    if len(organisme.strip()) < 3:
+        echec("organisme non nommé")
+    if len(exemples) != 3:
+        echec(f"3 pages d'exemple attendues, {len(exemples)} reçue(s)")
+    try:
+        code, finale, _, corps = web.requete(accueil)
+        if code >= 400 or not finale.startswith("https://"):
+            echec(f"accueil non joignable en HTTPS (code {code})")
+        else:
+            constats.append("accueil joignable en HTTPS")
+            page = corps.decode("utf-8", "replace")
+            if organisme.strip().lower() in page.lower():
+                constats.append("organisme nommé sur l'accueil")
+            elif PAGE_IDENTITE.search(page):
+                constats.append("page « à propos » ou « mentions légales » présente")
+            else:
+                echec("organisme non identifié (ni nommé sur l'accueil, ni page à propos / mentions légales)")
+    except (web.ErreurWeb, web.RefusWeb) as e:
+        echec(f"accueil illisible : {e}")
+    for u in exemples:
+        if not web._correspond(web.hote_de(u), domaine) or not u.startswith("https://"):
+            echec(f"exemple hors du domaine ou sans HTTPS : {u}")
+            continue
+        try:
+            p = web.lire_page(u)
+            if len(p["texte"]) < TEXTE_MIN:
+                echec(f"exemple trop pauvre ({len(p['texte'])} caractères) : {u}")
+            else:
+                constats.append(f"exemple lisible ({len(p['texte'])} caractères) : {u}")
+        except (web.ErreurWeb, web.RefusWeb) as e:
+            echec(f"exemple illisible : {u} ({e})")
+    try:
+        age = _age_jours(domaine)
+    except (web.ErreurWeb, web.RefusWeb, ValueError):
+        age = None
+    if age is None:
+        echec("âge du site invérifiable (Wayback Machine)")
+    elif age < AGE_MIN_JOURS:
+        echec(f"site trop récent ({age} jours d'archives, 730 exigés)")
+    else:
+        constats.append(f"site archivé depuis {age // 365} ans")
+    return ok, constats
+
+
+def proposer(domaine, organisme, raison, exemples, propose_par="Chercheur-Veilleur"):
+    domaine = domaine.lower().strip().removeprefix("www.")
+    donnees = _candidats()
+    if _trouver(donnees, domaine, "admission"):
+        raise ValueError(f"une demande est déjà en cours pour {domaine}")
+    admissible, constats = controler(domaine, organisme, exemples)
+    demande = {
+        "domaine": domaine, "objet": "admission", "organisme": organisme, "raison": raison,
+        "exemples": exemples, "propose_par": propose_par, "le": _aujourd_hui().isoformat(),
+        "controle": constats, "statut": "au vote" if admissible else "refusée au contrôle", "votes": {},
+    }
+    donnees["demandes"].append(demande)
+    _ecrire(CANDIDATS, donnees)
+    return demande
+
+
+def demander_retrait(domaine, raison, propose_par):
+    """Retrait définitif d'un domaine de la liste blanche : soumis au même vote."""
+    donnees = _candidats()
+    if not web.entree_liste_blanche(f"https://{domaine}/"):
+        raise ValueError(f"{domaine} n'est pas dans la liste blanche")
+    demande = {"domaine": domaine, "objet": "retrait", "raison": raison, "propose_par": propose_par,
+               "le": _aujourd_hui().isoformat(), "statut": "au vote", "votes": {}}
+    donnees["demandes"].append(demande)
+    _ecrire(CANDIDATS, donnees)
+    return demande
+
+
+# --- 3. Vote --------------------------------------------------------------------------------------
+
+def resultat(votes):
+    """« admise », « rejetée » ou « en cours » d'après les votes reçus."""
+    if any(v.get("veto") for v in votes.values()):
+        return "rejetée"
+    oui = sum(1 for v in votes.values() if v["oui"])
+    non = sum(1 for v in votes.values() if not v["oui"])
+    if oui >= OUI_REQUIS:
+        return "admise"
+    if non > len(VOTANTS) - OUI_REQUIS:
+        return "rejetée"
+    return "en cours"
+
+
+def voter(domaine, votant, oui, raison, veto=False, objet="admission"):
+    if votant not in VOTANTS:
+        raise ValueError(f"{votant} ne vote pas sur les sources ({', '.join(VOTANTS)})")
+    if veto and votant != "HADES":
+        raise ValueError("seul HADES a un droit de veto")
+    donnees = _candidats()
+    d = _trouver(donnees, domaine, objet)
+    if not d or d["statut"] != "au vote":
+        raise ValueError(f"aucune demande de {objet} au vote pour {domaine}")
+    d["votes"][votant] = {"oui": bool(oui and not veto), "veto": bool(veto), "raison": raison,
+                          "le": _aujourd_hui().isoformat()}
+    issue = resultat(d["votes"])
+    if issue == "admise":
+        d["statut"] = "admise" if objet == "admission" else "retirée"
+        (_admettre if objet == "admission" else _retirer)(d)
+    elif issue == "rejetée":
+        d["statut"] = "rejetée"
+    _ecrire(CANDIDATS, donnees)
+    return d["statut"]
+
+
+# --- 4-5. Liste blanche : admission, essais, suspension, retrait ----------------------------------
+
+def _liste():
+    return _lire(web.LISTE_BLANCHE, {"domaines": []})
+
+
+def _admettre(demande):
+    lb = _liste()
+    debut = _aujourd_hui()
+    lb["domaines"].append({
+        "domaine": demande["domaine"], "nom": demande["organisme"], "rang": "C", "theme": None,
+        "note": demande["raison"], "admis": debut.isoformat(), "origine": "vote",
+        "essai_jusqu_au": (debut + timedelta(days=ESSAI_JOURS)).isoformat(),
+    })
+    _ecrire(web.LISTE_BLANCHE, lb)
+
+
+def _retirer(demande):
+    lb = _liste()
+    lb["domaines"] = [d for d in lb["domaines"] if d["domaine"] != demande["domaine"]]
+    _ecrire(web.LISTE_BLANCHE, lb)
+
+
+def fin_des_essais(jour=None):
+    """Rang C dont l'essai de 3 mois est fini, sans suspension : passe en rang B. Renvoie les domaines promus."""
+    jour = jour or _aujourd_hui()
+    lb, promus = _liste(), []
+    for d in lb["domaines"]:
+        if d["rang"] == "C" and not d.get("suspendu") and d.get("essai_jusqu_au") \
+                and date.fromisoformat(d["essai_jusqu_au"]) <= jour:
+            d["rang"] = "B"
+            d.pop("essai_jusqu_au")
+            promus.append(d["domaine"])
+    if promus:
+        _ecrire(web.LISTE_BLANCHE, lb)
+    return promus
+
+
+def suspendre(domaine, raison):
+    """Domaine pris en défaut : il ne compte plus comme source, aussitôt, en attendant le vote de retrait."""
+    lb = _liste()
+    for d in lb["domaines"]:
+        if d["domaine"] == domaine:
+            d["suspendu"] = {"le": _aujourd_hui().isoformat(), "raison": raison}
+            _ecrire(web.LISTE_BLANCHE, lb)
+            return True
+    return False
+
+
+# --- Ligne de commande ----------------------------------------------------------------------------
+
+def main(argv):
+    if len(argv) >= 7 and argv[1] == "proposer":
+        print(json.dumps(proposer(argv[2], argv[3], argv[4], argv[5:8]), ensure_ascii=False, indent=1))
+        return 0
+    if len(argv) == 2 and argv[1] == "etat":
+        lb = _liste()["domaines"]
+        print(f"Liste blanche : {len(lb)} domaines "
+              f"(A {sum(d['rang'] == 'A' for d in lb)}, B {sum(d['rang'] == 'B' for d in lb)}, "
+              f"C {sum(d['rang'] == 'C' for d in lb)}, suspendus {sum(bool(d.get('suspendu')) for d in lb)})")
+        for d in _candidats()["demandes"]:
+            print(f"- {d['domaine']} ({d['objet']}) : {d['statut']}, {len(d.get('votes', {}))} vote(s)")
+        return 0
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

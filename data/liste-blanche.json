@@ -1,0 +1,734 @@
+{
+ "_lisez_moi": "Sources autorisées (PLAN.md annexe A). Seuls ces domaines comptent dans la règle des 3 sources. Rang A = scientifique ou officiel (obligatoire pour santé, alimentation, réglementation) ; B = fiable ; C = en essai 3 mois (nouvelle source admise par vote). Un sous-domaine compte comme son domaine (ex. fr.wikipedia.org n'autorise que fr.wikipedia.org). Modifié uniquement par outils/sources.py (vote).",
+ "domaines": [
+  {
+   "domaine": "gbif.org",
+   "nom": "GBIF",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": "classification/répartition/médias",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "catalogueoflife.org",
+   "nom": "Catalogue of Life",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": "noms valides",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "itis.gov",
+   "nom": "ITIS",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "ncbi.nlm.nih.gov",
+   "nom": "NCBI Taxonomy",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "inpn.mnhn.fr",
+   "nom": "INPN/MNHN",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": "espèces de France, TAXREF, statuts",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "mnhn.fr",
+   "nom": "MNHN",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "biodiversitylibrary.org",
+   "nom": "BHL",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "marinespecies.org",
+   "nom": "WoRMS",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": "aquarium marin",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "powo.science.kew.org",
+   "nom": "POWO Kew",
+   "rang": "A",
+   "theme": "Classification et biodiversité",
+   "note": "plantes",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "eol.org",
+   "nom": "Encyclopedia of Life",
+   "rang": "B",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "animaldiversity.org",
+   "nom": "ADW, université du Michigan",
+   "rang": "B",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "tela-botanica.org",
+   "nom": "Tela Botanica",
+   "rang": "B",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "inaturalist.org",
+   "nom": "iNaturalist",
+   "rang": "B",
+   "theme": "Classification et biodiversité",
+   "note": "Research Grade",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "commons.wikimedia.org",
+   "nom": "Wikimedia Commons",
+   "rang": "B",
+   "theme": "Classification et biodiversité",
+   "note": "photos",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "wikidata.org",
+   "nom": "Wikidata",
+   "rang": "B",
+   "theme": "Classification et biodiversité",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "fr.wikipedia.org",
+   "nom": "Wikipédia",
+   "rang": "B",
+   "theme": "Classification et biodiversité",
+   "note": "seulement les passages appuyés sur des références",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "reptile-database.reptarium.cz",
+   "nom": "Reptile Database",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "amphibiaweb.org",
+   "nom": "AmphibiaWeb",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "amphibiansoftheworld.amnh.org",
+   "nom": "ASW, AMNH",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "fishbase.se",
+   "nom": "FishBase",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "researcharchive.calacademy.org",
+   "nom": "Eschmeyer's Catalog of Fishes",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "avibase.bsc-eoc.org",
+   "nom": "Avibase",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "datazone.birdlife.org",
+   "nom": "BirdLife",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "birdsoftheworld.org",
+   "nom": "Cornell",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": "en partie payant",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "mammaldiversity.org",
+   "nom": "ASM",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "phasmida.speciesfile.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "orthoptera.speciesfile.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": "nourriture vivante",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "mantodea.speciesfile.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "wsc.nmbe.ch",
+   "nom": "World Spider Catalog",
+   "rang": "A",
+   "theme": "Bases par groupe d'animaux",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "legifrance.gouv.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": "arrêté du 8 octobre 2018",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "service-public.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "agriculture.gouv.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "ecologie.gouv.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "ofb.gouv.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "anses.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "i-cad.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": "identification des furets",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "eur-lex.europa.eu",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "easin.jrc.ec.europa.eu",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": "espèces envahissantes",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "iucnredlist.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "cites.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "speciesplus.net",
+   "nom": "Species+",
+   "rang": "A",
+   "theme": "Protection et réglementation",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "merckvetmanual.com",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "msdvetmanual.com",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "pubmed.ncbi.nlm.nih.gov",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "sciencedirect.com",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": "Journal of Exotic Pet Medicine",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "avmajournals.avma.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "arav.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": "reptiles/amphibiens",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "aav.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": "oiseaux",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "aemv.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": "lapins/rongeurs/furets",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "afvac.com",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": "GENAC",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "veterinaire.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "academie-veterinaire-defrance.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "envt.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "vet-alfort.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "vetagro-sup.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "oniris-nantes.fr",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "rvc.ac.uk",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "vetmed.ucdavis.edu",
+   "nom": null,
+   "rang": "A",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "dumas.ccsd.cnrs.fr",
+   "nom": null,
+   "rang": "B",
+   "theme": "Santé et médecine vétérinaire",
+   "note": "thèses",
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "hal.science",
+   "nom": null,
+   "rang": "B",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "vcahospitals.com",
+   "nom": null,
+   "rang": "B",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "lafeber.com",
+   "nom": null,
+   "rang": "B",
+   "theme": "Santé et médecine vétérinaire",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "eaza.net",
+   "nom": null,
+   "rang": "A",
+   "theme": "Zoos et institutions",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "aza.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Zoos et institutions",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "zsl.org",
+   "nom": null,
+   "rang": "A",
+   "theme": "Zoos et institutions",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "nationalzoo.si.edu",
+   "nom": null,
+   "rang": "A",
+   "theme": "Zoos et institutions",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "animals.sandiegozoo.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Zoos et institutions",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "amphibianark.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Zoos et institutions",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "rspca.org.uk",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "pdsa.org.uk",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "bluecross.org.uk",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "rabbitwelfare.co.uk",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "rabbit.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "parrots.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "thebhs.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "lashf.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "phasmid-study-group.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "amentsoc.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "fondation-droit-animal.org",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "reptifiles.com",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "seriouslyfish.com",
+   "nom": null,
+   "rang": "B",
+   "theme": "Bien-être et associations spécialisées",
+   "note": null,
+   "admis": "2026-12-12",
+   "origine": "annexe A du plan"
+  }
+ ]
+}

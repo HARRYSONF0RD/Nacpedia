@@ -1,0 +1,4 @@
+{
+ "_lisez_moi": "Réglages des outils web (outils/web.py). recherche.moteur : « aucun » (recherche désactivée, les agents passent par les API), « searxng » (instance SearXNG à searxng_url) ou « ddgs ».",
+ "recherche": {"moteur": "aucun", "searxng_url": "http://127.0.0.1:8888"}
+}

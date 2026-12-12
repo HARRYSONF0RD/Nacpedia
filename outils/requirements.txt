@@ -1,0 +1,2 @@
+# Dépendances des outils (python -m pip install -r outils/requirements.txt)
+trafilatura>=2.0,<3
