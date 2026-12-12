@@ -1,0 +1,109 @@
+{
+  "nom": "Cryptocoryne de Wendt",
+  "nomScientifique": "Cryptocoryne wendtii",
+  "famille": "Araceae",
+  "genre": "Cryptocoryne",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-crypto-wendtii.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles ondulées, du vert olive au brun rougeâtre selon les variétés, forment des touffes denses près du sol. Originaire des cours d'eau du Sri Lanka (la forme « Mi Oya » porte le nom d'une rivière), c'est l'une des cryptocorynes les plus robustes. Il lui arrive de « fondre » quelques semaines après un changement de conditions, puis de repartir de plus belle.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière faible",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud — Sri Lanka (introduite en Floride)",
+    "biotope": "Cours d'eau et ruisseaux de Sri Lanka, entre les roches, avec de nombreuses variantes locales."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 25 cm",
+    "vitesseCroissance": "Lente à modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Rosette de feuilles émise depuis un rhizome court, se propage par stolons"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou argile en dessous de la touffe ; ne pas déplacer une fois installée.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les feuilles fondues au ras du rhizome ; éviter les changements brusques de lumière ou de paramètres."
+  },
+  "compatibilite": "Compatible avec tous les poissons et crevettes ; apprécie les bacs calmes.",
+  "fertilisation": "Plante qui se nourrit surtout par les racines : pastilles d'engrais racinaire de temps en temps.",
+  "multiplication": "Stolons produisant de nouvelles plantes autour de la mère ; séparer les plantules enracinées.",
+  "sources": {
+    "photo": {
+      "auteur": "photo: S. Tanaka",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:-Cryptocoryne_wendtii-_from_Tropica_farm.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/cryptocoryne-wendtii"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Cryptocoryne_wendtii"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cryptocoryne_wendtii"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/ZWXC"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2869214"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=182569"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/161233"
+      },
+      {
+        "nomSite": "Wikipédia (en polonais)",
+        "lien": "https://pl.wikipedia.org/wiki/Zwartka_Wendta"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-crypto-wendtii-2.jpg",
+      "legende": "Cryptocoryne wendtii",
+      "auteur": "John Robert McPherson",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cryptocoryne_wendtii_74_Sunbury_St_Geebung_P1070960.jpg"
+    },
+    "droite": {
+      "image": "images/plante-crypto-wendtii-3.jpg",
+      "legende": "Cryptocoryne wendtii",
+      "auteur": "Yercaud-elango",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cryptocoryne_wendtii_Tropica-1-veda_aquarium-bengaluru-India.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

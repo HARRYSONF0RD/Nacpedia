@@ -1,0 +1,109 @@
+{
+  "nom": "Élodée du Canada",
+  "nomScientifique": "Elodea canadensis",
+  "famille": "Hydrocharitaceae",
+  "genre": "Elodea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-elodea.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Cette plante d'eau froide aux tiges garnies de petites feuilles vert vif est « l'élodée du Canada », originaire de presque toute l'Amérique du Nord. Elle pousse sur le fond des rivières et des lacs calcaires jusqu'à 2 000 m d'altitude, mais elle a été introduite dans le monde entier, où elle devient envahissante. Parfaite pour les bacs et bassins d'eau fraîche, elle ne doit jamais être relâchée dans la nature.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique du Nord (originaire) ; introduite dans de nombreuses régions du monde",
+    "biotope": "Rivières et lacs, surtout en eaux calcaires, du niveau de la mer à 2 000 m d'altitude."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 100 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tiges immergées verticillées, racines adventives"
+  },
+  "parametresEau": {
+    "temperature": "8 - 22 °C",
+    "pH": "6.5 - 8.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 14 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat sablonneux ; ne pas enterrer trop profondément.",
+    "fixation": "Libre dans le substrat ou flottante",
+    "taille": "Éclaircir fréquemment ; elle peut envahir un bassin."
+  },
+  "compatibilite": "Bonne pour les poissons d'eau froide ; supporte mal les eaux trop chaudes (au-delà de 24 °C).",
+  "fertilisation": "Prélève ses nutriments dans l'eau ; elle profite d'une eau dure.",
+  "multiplication": "Bouturage de tiges ; ne jamais la relâcher dans la nature car elle est envahissante.",
+  "sources": {
+    "photo": {
+      "auteur": "Ayotte, Gilles, 1948-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Elodea_canadensis_15-p.bot-elode.cana-03.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/%C3%89lod%C3%A9e_du_Canada"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Elodea_canadensis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Elodea_canadensis"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/39C7P"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7707728"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38937"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/76793"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Kanadische_Wasserpest"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-elodea-2.jpg",
+      "legende": "Elodea canadensis",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Elodea_canadensis_kz02.jpg"
+    },
+    "droite": {
+      "image": "images/plante-elodea-3.jpg",
+      "legende": "Elodea canadensis",
+      "auteur": "Kristian Peters -- Fabelfroh 10:50, 30 December 2005 (UTC)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Elodea_canadensis_dekussive_blaetter.jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

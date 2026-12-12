@@ -1,0 +1,99 @@
+{
+  "nom": "Corydoras marbré",
+  "nomScientifique": "Hoplisoma paleatum (anciennement Corydoras paleatus)",
+  "accroche": "Avec son petit corps cuirassé et ses moustaches toujours en mouvement au fond du bac, le Corydoras marbré est l'un des poissons de fond les plus attachants de l'aquariophilie. Originaire des eaux fraîches d'Argentine, d'Uruguay, du Paraguay et du sud du Brésil, il remonte régulièrement respirer une bulle d'air à la surface grâce à un intestin capable d'absorber l'oxygène — une adaptation propre à sa famille, les Callichthyidés. Paisible et increvable, c'est un compagnon de fond idéal pour tout aquarium communautaire.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Callichthyidae",
+  "genre": "Hoplisoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/corydoras-marbré.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Bassins du Paraná inférieur et du Rio de la Plata et fleuves côtiers — Argentine, Uruguay, Paraguay, sud du Brésil",
+    "biotope": "Eaux calmes et relativement fraîches, cours d'eau et étangs à fond sableux ou vaseux, végétation modérée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 8 cm",
+    "esperanceDeVie": "10 ans en moyenne, 12 ans ou plus en bonnes conditions",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Femelle plus large et plus ronde vue de dessus, surtout gravide ; mâle plus fin et svelte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac large privilégié, avec une grande surface au sol disponible",
+    "temperature": "18 - 24 °C (supporte des températures plus fraîches que la plupart des poissons tropicaux)",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et très paisible",
+    "tailleGroupe": "Groupe d'au moins 6 individus indispensable, espèce très sociale",
+    "cohabitation": "Excellent avec la quasi-totalité des poissons paisibles (characidés, poeciliidés, cichlidés nains). Poisson de fond idéal en bac communautaire."
+  },
+  "amenagement": "Substrat fin et non abrasif (sable) indispensable pour préserver ses barbillons, cachettes (racines, plantes) et bonne oxygénation de l'eau.",
+  "alimentation": "Omnivore (et non détritivore, contrairement à une idée reçue). Tablettes de fond, granulés coulants, vers de vase. Complète le nettoyage du fond sans se substituer à un véritable poisson nettoyeur.",
+  "reproduction": "Pondeur, ponte souvent stimulée par une baisse de température simulant la saison des pluies. Œufs collés sur les vitres ou les plantes. Parents non protecteurs.",
+  "sources": {
+    "photo": {
+      "auteur": "Fourni par l'utilisateur (crédit visible : Garnelio)",
+      "licence": "Non vérifiée",
+      "lien": null
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/corydoras-paleatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/corydoras-paleatus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Corydoras_paleatus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Corydoras-paleatus.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN, Callichthyidae)",
+        "lien": "https://en.wikipedia.org/wiki/Callichthyidae"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-122-corydoras-paleatus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/corydoras-paleatus-individu.jpg",
+      "legende": "Corydoras paleatus",
+      "auteur": "h080",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_paleatus_h080.jpg"
+    },
+    "droite": {
+      "image": "images/corydoras-paleatus-couple.jpg",
+      "legende": "Corydoras paleatus",
+      "auteur": "Alter welt",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kirysek_pstry_(Corydoras_paleatus).JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

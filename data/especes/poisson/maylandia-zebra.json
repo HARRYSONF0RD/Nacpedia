@@ -1,0 +1,100 @@
+{
+  "nom": "Cichlidé zébré du Malawi",
+  "nomScientifique": "Maylandia zebra",
+  "accroche": "Rayé de bandes noires sur fond bleu électrique (ou doré selon les lignées), le Cichlidé zébré du Malawi est l'archétype du poisson des lacs du Rift africain. Il vit exclusivement dans les zones rocheuses du lac Malawi, un lac si vaste et si ancien qu'il a vu évoluer des centaines d'espèces de cichlidés uniques au monde. Magnifique mais nécessitant une eau dure et alcaline très spécifique, il est réservé à un bac dédié aux cichlidés africains.",
+  "filtres": [
+    "Territorial",
+    "Pleine eau",
+    "Herbivore / Algivore",
+    "Omnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Maylandia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/malawi-zebra.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Afrique de l'Est — endémique du lac Malawi",
+    "biotope": "Zones rocheuses entre 6 et 28 m de profondeur (habitat « Mbuna »), eaux claires, alcalines et très dures."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 12 cm",
+    "esperanceDeVie": "6 à 8 ans",
+    "zoneDeNage": "Pleine eau et zones rocheuses",
+    "dimorphismeSexuel": "Nombreuses variantes de couleur selon la localité et le sexe (bleu rayé noir, doré, OB tacheté) ; mâles généralement plus vivement colorés avec des points anaux (« egg-spots ») marqués."
+  },
+  "parametresEau": {
+    "volumeMinimum": "300 Litres",
+    "dimensionsBacMin": "120 x 40 cm minimum, décor rocheux",
+    "temperature": "23 - 28 °C",
+    "pH": "7.2 - 8.8",
+    "gh": "10 - 20 °dGH",
+    "kh": "10 - 20 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial et polygame, hiérarchie de groupe marquée",
+    "tailleGroupe": "1 mâle pour 3 femelles minimum, à maintenir avec d'autres Mbunas de gabarit similaire",
+    "cohabitation": "Réservé à un bac communautaire de Cichlidés du lac Malawi. Incompatible avec les poissons d'Amérique du Sud (paramètres d'eau opposés) et avec les Mbunas plus placides."
+  },
+  "amenagement": "Empilements rocheux formant de nombreuses cachettes, substrat sableux, décor minéral uniquement.",
+  "alimentation": "Omnivore à tendance herbivore. Granulés spécifiques Malawi pauvres en protéines, légumes blanchis.",
+  "reproduction": "Incubateur buccal maternel : la femelle garde œufs et alevins en bouche pendant environ 3 semaines.",
+  "sources": {
+    "photo": {
+      "auteur": "Rama",
+      "licence": "CC BY-SA 2.0 fr",
+      "lien": "https://commons.wikimedia.org/wiki/File:Maylandia_zebra_mg_0183.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/maylandia-zebra"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/maylandia-zebra"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Maylandia_zebra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Maylandia-zebra.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Maylandia_zebra"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-939-maylandia-zebra.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/malawi-zebra-2.jpg",
+      "legende": "Maylandia zebra",
+      "auteur": "Bardrock",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Maylandia_zebra_-_ZOO_Edynburgh.JPG"
+    },
+    "droite": {
+      "image": "images/malawi-zebra-3.jpg",
+      "legende": "Variété dorée",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cichlidae_Maylandia_zebra_2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

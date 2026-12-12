@@ -1,0 +1,109 @@
+{
+  "nom": "Vivipare commune",
+  "nomScientifique": "Viviparus viviparus",
+  "famille": "Viviparidae",
+  "genre": "Viviparus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/viviparus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Dotée d'une grande coquille brun verdâtre ornée de trois bandes rouge-brun et d'un opercule qui la ferme comme une porte, la vivipare commune est un grand escargot d'eau douce d'Europe. Elle donne naissance à des petits déjà formés, d'où son nom. Elle vit dans les rivières lentes, les canaux et les étangs à eau propre et dure, et se nourrit en filtrant ou en broutant le biofilm.",
+  "filtres": [
+    "Fond",
+    "Détritivore",
+    "Filtreur"
+  ],
+  "origine": {
+    "region": "Europe — rivières lentes, canaux et étangs",
+    "biotope": "Rivières lentes, canaux et lacs d'eau propre et dure, riches en plantes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2,5 à 3,5 cm de haut",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond, plantes et parois",
+    "dimorphismeSexuel": "Sexes séparés ; le mâle est un peu plus petit (environ 2 mm) que la femelle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Aucune exigence particulière",
+    "temperature": "5 - 22 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "8 - 20 °dGH",
+    "kh": "5 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec des poissons d'eau fraîche paisibles ; sensible à l'eau polluée."
+  },
+  "amenagement": "Eau propre, dure et bien oxygénée, plantes, sable fin ou vase ; couvercle conseillé.",
+  "alimentation": "Détritivore filtreur : biofilm, algues, détritus, phytoplancton ; compléments de légumes blanchis.",
+  "reproduction": "Vivipare (ovovivipare) : la femelle donne naissance à des jeunes déjà formés, quelques-uns à la fois.",
+  "sources": {
+    "photo": {
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20180917Viviparus_viviparus1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Viviparus_viviparus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Viviparus_viviparus"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=154008"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Viviparus_viviparus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5725685"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7G588"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/151310"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Stumpfe_Sumpfdeckelschnecke"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/viviparus-2.jpg",
+      "legende": "Coquille vide",
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20180917Viviparus_viviparus3.jpg"
+    },
+    "droite": {
+      "image": "images/viviparus-3.jpg",
+      "legende": "Spécimens de collection",
+      "auteur": "Linnaeus, 1758",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.157182_-_Viviparus_viviparus_viviparus_(Linnaeus,_1758)_-_Viviparidae_-_Mollusc_shell.jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

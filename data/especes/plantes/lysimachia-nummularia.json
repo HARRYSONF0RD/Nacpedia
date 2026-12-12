@@ -1,0 +1,110 @@
+{
+  "nom": "Lysimaque nummulaire",
+  "nomScientifique": "Lysimachia nummularia",
+  "famille": "Primulaceae",
+  "genre": "Lysimachia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-lysimachia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Surnommée « herbe aux écus » ou creeping Jenny en anglais, la lysimaque nummulaire est un couvre-sol vigoureux aux petites feuilles rondes et opposées. Elle pousse sur sols humides, voire détrempés, en Europe, et peut s'étendre indéfiniment en s'enracinant le long de ses tiges. En aquarium, elle prospère surtout dans les bacs d'eau fraîche, où elle forme un tapis ou une cascade de feuilles.",
+  "filtres": [
+    "Premier plan",
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe (originaire), introduite en Amérique du Nord",
+    "biotope": "Sols humides ou détrempés, bords de ruisseaux et fossés ; pousse aussi immergée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 20 cm de hauteur, tiges très longues",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Premier plan à plan intermédiaire",
+    "modeDeCroissance": "Tiges rampantes enracinées aux nœuds, feuilles rondes opposées"
+  },
+  "parametresEau": {
+    "temperature": "10 - 24 °C",
+    "pH": "6.0 - 7.8",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou sable.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les tiges rampantes ; elle supporte mal une eau trop chaude en permanence."
+  },
+  "compatibilite": "Idéale en bac d'eau fraîche et en bassin ; les poissons herbivores peuvent la brouter.",
+  "fertilisation": "Engrais liquide léger ; elle croît vite avec la lumière.",
+  "multiplication": "Bouturage de tiges, qui s'enracinent facilement.",
+  "sources": {
+    "photo": {
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20180515Lysimachia_nummularia2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Lysimaque_nummulaire"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Lysimachia_nummularia"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Lysimachia_nummularia"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/73338"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3169379"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=23993"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/51809"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Pfennigkraut"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lysimachia-2.jpg",
+      "legende": "Lysimachia nummularia",
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20180228Lysimachia_nummularia1.jpg"
+    },
+    "droite": {
+      "image": "images/plante-lysimachia-3.jpg",
+      "legende": "Lysimachia nummularia",
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20170620Lysimachia_nummularia1.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

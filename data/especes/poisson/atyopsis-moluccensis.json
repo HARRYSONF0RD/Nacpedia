@@ -1,0 +1,91 @@
+{
+  "nom": "Crevette Bambou",
+  "nomScientifique": "Atyopsis moluccensis",
+  "accroche": "Avec ses pattes avant transformées en véritables éventails filtreurs qu'elle déploie face au courant, la Crevette Bambou se nourrit d'une manière totalement différente des autres crevettes d'aquarium : elle filtre les particules en suspension plutôt que de brouter le fond. Dans les cours d'eau à fort courant d'Asie du Sud-Est, elle reste accrochée des heures au même poste, immobile face au flux. Fascinante à observer mais exigeante en courant et en nourriture en suspension, elle a besoin d'une filtration généreuse.",
+  "filtres": [
+    "Grégaire",
+    "Filtreur"
+  ],
+  "famille": "Atyidae",
+  "genre": "Atyopsis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "image": "images/crevette-bambou.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Du Sri Lanka à la Nouvelle-Guinée (Thaïlande, Malaisie, Indonésie) ; présence aux Philippines incertaine",
+    "biotope": "Cours d'eau à fort courant, eaux bien oxygénées, sur fond rocheux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 9 cm",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Fixée sur le décor, dans le courant",
+    "dimorphismeSexuel": "Peu marqué, femelle plus large."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac avec fort courant et filtration surdimensionnée (10 à 20 fois le volume/heure)",
+    "temperature": "24 - 28 °C",
+    "pH": "6.5 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Calme, non territoriale, grégaire",
+    "tailleGroupe": "Peut être maintenue seule ou en groupe si l'espace le permet",
+    "cohabitation": "Excellente avec la plupart des poissons et crevettes paisibles. Espèce filtreuse totalement inoffensive."
+  },
+  "amenagement": "Décor varié (bois, roches) positionné dans le courant pour qu'elle puisse s'y fixer et déployer ses éventails filtreurs face au flux.",
+  "alimentation": "Filtreuse planctonophage : elle déploie ses pattes avant en éventail pour capturer les particules en suspension dans le courant. Un bon brassage de l'eau est indispensable ; des poudres fines spécifiques peuvent compléter l'alimentation naturelle en cas de bac trop pauvre en particules.",
+  "reproduction": "Femelle incubant les œufs sous l'abdomen ; espèce migratrice dont les larves doivent rejoindre une eau saumâtre pour se développer, rendant la reproduction en aquarium fermé quasiment impossible.",
+  "sources": {
+    "photo": {
+      "auteur": "Kacper Aleksander",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Atyopsis_moluccensis.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/crustacea/atyopsis-moluccensis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Atyopsis_moluccensis"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Atyopsis_moluccensis"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-450-atyopsis-moluccensis.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crevette-bambou-2.jpg",
+      "legende": "Atyopsis moluccensis",
+      "auteur": "Faucon",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bambooshrimpdriftwd.JPG"
+    },
+    "droite": {
+      "image": "images/crevette-bambou-3.jpg",
+      "legende": "Atyopsis moluccensis",
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Atyopsis_moluccensis_-_Molukken-F%C3%A4chergarnele.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

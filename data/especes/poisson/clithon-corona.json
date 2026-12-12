@@ -1,0 +1,104 @@
+{
+  "nom": "Néritine cornue",
+  "nomScientifique": "Clithon corona",
+  "accroche": "Sa coquille porte une couronne de petites pointes (d'où son nom de « néritine cornue ») et des motifs variés, du noir au beige. Elle vit en Asie du Sud-Est et dans l'ouest du Pacifique, dans les rivières d'eau douce et les estuaires d'eau saumâtre, sur les roches où elle broute les algues. Paisible, elle est surtout appréciée pour son appétit pour les algues, mais elle ne se reproduit pas en eau douce.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Neritidae",
+  "genre": "Clithon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/clithon-corona.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud-Est et Pacifique occidental — Philippines, Indonésie, Malaisie, Nouvelle-Guinée, Mélanésie, Taïwan, îles Ryukyu",
+    "biotope": "Rivières à courant rapide et estuaires d'eau saumâtre ; espèce amphidrome qui se tient sur les substrats durs et dans les zones intertidales."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1,5 à 2,5 cm",
+    "esperanceDeVie": "1 à 2 ans",
+    "zoneDeNage": "Fond, roches et parois",
+    "dimorphismeSexuel": "Sexes séparés, difficiles à distinguer."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac de 20 L minimum, couvercle ajusté",
+    "temperature": "22 - 28 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "8 - 15 °dGH",
+    "kh": "6 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Un ou plusieurs individus selon la taille du bac",
+    "cohabitation": "Convient aux poissons et crevettes paisibles ; à éviter avec les mangeurs d'escargots."
+  },
+  "amenagement": "Roches et bois lisses pour brouter ; eau minérale stable pour la coquille ; couvercle bien fermé.",
+  "alimentation": "Algivore : algues et biofilm ; compléments de légumes blanchis ou de galettes d'algues.",
+  "reproduction": "Amphidrome : la reproduction nécessite de l'eau saumâtre ; les œufs pondus en eau douce n'éclosent pas.",
+  "sources": {
+    "photo": {
+      "auteur": "Obsidian Soul",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Clithon_corona"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=737510"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Clithon_corona"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4954090"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/W85R"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/150298"
+      },
+      {
+        "nomSite": "Wikipédia (en chinois)",
+        "lien": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%9A%87%E5%86%A0%E8%9C%91%E8%9E%BA"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/clithon-corona-2.jpg",
+      "legende": "Clithon corona",
+      "auteur": "Obsidian Soul",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Clithon_corona,_Horned_nerite_snail_from_the_Philippines_03.jpg"
+    },
+    "droite": {
+      "image": "images/clithon-corona-3.jpg",
+      "legende": "Clithon corona",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Clithon_corona_(MNHN-IM-2000-32538).jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

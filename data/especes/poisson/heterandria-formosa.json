@@ -1,0 +1,124 @@
+{
+  "nom": "Poisson-moustique",
+  "nomScientifique": "Heterandria formosa",
+  "famille": "Poeciliidae",
+  "genre": "Heterandria",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/poisson-moustique.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Le plus petit vivipare d'Amérique du Nord : la femelle atteint à peine 3 cm et le mâle à peine 2 cm, avec un énorme gonopode en proportion. Dans les eaux peu profondes et très végétalisées du sud-est des États-Unis, il vit en petits groupes et se nourrit de petits invertébrés et d'algues. Robuste et très facile à reproduire, il convient aux débutants qui disposent d'un petit bac bien planté.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — sud-est des États-Unis (de la Caroline du Nord à la Géorgie et à la Floride, puis vers l'ouest jusqu'en Louisiane)",
+    "biotope": "Zones marginales peu profondes et très végétalisées d'eaux stagnantes ou lentes ; parfois en eau saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Mâle environ 2 cm, femelle environ 3 cm",
+    "esperanceDeVie": "Non précisée par les sources consultées ; environ 1 à 2 ans en aquarium (estimation d'éleveurs)",
+    "zoneDeNage": "Mi-hauteur et surface",
+    "dimorphismeSexuel": "Les mâles sont bien plus petits que les femelles et portent un énorme gonopode."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 12 litres pour un couple, 30 litres pour un petit groupe",
+    "dimensionsBacMin": "Bac d'au moins 30 × 20 × 20 cm",
+    "temperature": "20 - 26 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible ; trop petit pour la plupart des poissons communs, qui le prendraient pour une proie.",
+    "tailleGroupe": "Petit groupe avec plusieurs mâles et femelles.",
+    "cohabitation": "Avec d'autres petites espèces non prédatrices (poissons-crayons, Corydoras nains, Otocinclus) ; pas avec de plus grosses espèces."
+  },
+  "amenagement": "Bac doucement filtré, très planté ; courant minimal.",
+  "alimentation": "Omnivore peu difficile : petits aliments vivants ou surgelés (artémias, daphnies), algues et végétaux (spiruline).",
+  "reproduction": "Vivipare : impossible d'empêcher la reproduction si les deux sexes sont présents ; une petite portée toutes les quelques jours ; végétaux denses pour protéger les alevins.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Jasmin.Kalcher",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Zwergk%C3%A4rpfling,_Midget_livebearer_(Heterandria_formosa)_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Heterandria_formosa"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zwergk%C3%A4rpfling"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Heterandria_formosa"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Heterandria_formosa"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Heterandria_formosa"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2349968"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/102686"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=165915"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6LQXY"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/heterandria-formosa/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Heterandria-formosa.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281052"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-moustique-2.jpg",
+      "legende": "Heterandria formosa",
+      "auteur": "Brian Gratwicke",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dwarf_Livebearer_or_Least_Killifish_(Heterandria_formosa).jpg"
+    },
+    "droite": {
+      "image": "images/poisson-moustique-3.jpg",
+      "legende": "Heterandria formosa",
+      "auteur": "Jasmin.Kalcher",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Zwergk%C3%A4rpfling,_Midget_livebearer_(Heterandria_formosa)_2.jpg"
+    }
+  }
+}

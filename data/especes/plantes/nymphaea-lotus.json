@@ -1,0 +1,108 @@
+{
+  "nom": "Nénuphar lotus",
+  "nomScientifique": "Nymphaea lotus",
+  "famille": "Nymphaeaceae",
+  "genre": "Nymphaea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-nymphaea-lotus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Fleurs blanches, nocturnes et parfumées, portées au-dessus de l'eau par une longue tige, et larges feuilles flottantes à bords dentés : le nénuphar lotus est surnommé « lotus tigre » à cause des variétés tachetées. Originaire d'Afrique, il pousse dans les eaux douces calmes et chaudes. En aquarium, ses feuilles flottantes ombragent le bac, et on peut le garder submergé pour conserver ses jolies feuilles immergées.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Afrique, Asie du Sud — présent aussi en Égypte (« lotus blanc d'Égypte »)",
+    "biotope": "Eaux douces calmes, lacs et mares tropicaux, riches en nutriments."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles flottantes de 10 à 32 cm de long, fleurs de 10 à 25 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan ou milieu du bac",
+    "modeDeCroissance": "Rhizome ovoïde stolonifère, feuilles flottantes ou immergées"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat riche, bulbe à demi enterré ; engrais racinaire.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Supprimer les feuilles flottantes pour maintenir des feuilles immergées."
+  },
+  "compatibilite": "Compatible avec la plupart des poissons ; ses feuilles flottantes offrent de l'ombre.",
+  "fertilisation": "Engrais racinaire abondant.",
+  "multiplication": "Division du rhizome, graines, plantules.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nymphaea_lotus_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Nymphaea_lotus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Nymphaea_lotus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Nymphaea_lotus"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/486C9"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2882429"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=503977"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/165755"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Tigerlotus"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-nymphaea-lotus-2.jpg",
+      "legende": "Nymphaea lotus",
+      "auteur": "Rl",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2007_nymphaea_lotus.jpg"
+    },
+    "droite": {
+      "image": "images/plante-nymphaea-lotus-3.jpg",
+      "legende": "Nymphaea lotus",
+      "auteur": "Ben Yanis",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nymphaea_lotus_(1).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

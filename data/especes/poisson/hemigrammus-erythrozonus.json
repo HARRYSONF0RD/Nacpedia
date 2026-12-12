@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra à néon lumineux",
+  "nomScientifique": "Hemigrammus erythrozonus",
+  "accroche": "Un trait rouge-orangé lumineux court de son museau à sa queue, comme une braise sur son corps argenté, d'où son nom de « néon rose » ou de « glowlight ». Il vit dans les ruisseaux ombragés et acides de forêt du Guyana (bassin de l'Essequibo), où il chasse de petits invertébrés en banc. Robuste, vif et pacifique, c'est un excellent choix pour un premier aquarium communautaire planté.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Hemigrammus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-lumineux.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — bassin de l'Essequibo et de la Courantyne (Guyana, Suriname)",
+    "biotope": "Petits ruisseaux forestiers ombragés aux eaux teintées de tanins, souvent acides, à 24-28 °C."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3,5 à 4,5 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Femelle plus ronde et plus grande, mâle plus svelte avec la partie avant de l'anale un peu allongée."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 38 cm de base (60 cm de façade conseillés)",
+    "temperature": "23 - 28 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Pacifique, grégaire",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus (6 minimum)",
+    "cohabitation": "Idéal avec d'autres petits poissons paisibles et de taille voisine (tétras, corydoras, rasboras, gouramis nains). Éviter les espèces mordeuses de nageoires ou beaucoup plus grandes."
+  },
+  "amenagement": "Bac planté avec zones dégagées pour nager, substrat sombre, racines et feuilles mortes. Éclairage tamisé et plantes flottantes font ressortir les couleurs.",
+  "alimentation": "Omnivore : paillettes et micro-granulés de qualité, complétés de petites proies vivantes ou surgelées (artémias, daphnies, vers de vase) et de matières végétales de temps en temps.",
+  "reproduction": "Pondeur en eau douce et acide (dureté inférieure à 8 °dGH, 26-28 °C), de préférence en bac séparé de 40 L peu éclairé, avec fines plantes ou mop. La fécondation se fait en banc ; les parents mangent les œufs et doivent être retirés. Les œufs éclosent en environ 24 à 36 h.",
+  "sources": {
+    "photo": {
+      "auteur": "gonzalovalenzuela (travail dérivé : Kyknos)",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tetra_Glowlight_cropped.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/hemigrammus-erythrozonus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hemigrammus-erythrozonus/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/N%C3%A9on_rose"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Hemigrammus_erythrozonus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hemigrammus-erythrozonus.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hemigrammus_erythrozonus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1017917"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354398"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-lumineux-2.jpg",
+      "legende": "Hemigrammus erythrozonus",
+      "auteur": "h080",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hemigrammus_erythrozonus_h080.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-lumineux-3.jpg",
+      "legende": "Hemigrammus erythrozonus",
+      "auteur": "Strolgen",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Glowlight_pics.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

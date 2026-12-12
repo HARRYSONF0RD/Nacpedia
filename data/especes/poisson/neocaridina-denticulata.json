@@ -1,0 +1,89 @@
+{
+  "nom": "Crevette naine du Japon",
+  "nomScientifique": "Neocaridina denticulata",
+  "accroche": "Discrète et vêtue d'un brun-vert naturel bien moins voyant que sa célèbre cousine la Red Cherry, la Crevette naine du Japon est une espèce japonaise proche de la Red Cherry ; les variétés colorées vendues en animalerie descendent en réalité de Neocaridina davidi, espèce chinoise voisine (la séparation des deux espèces reste débattue). Elle vit dans les cours d'eau tempérés du Japon, où elle supporte des températures bien plus fraîches que la plupart des crevettes d'aquarium tropicales. Increvable et facile à reproduire, c'est un excellent choix pour un bac non chauffé.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Atyidae",
+  "genre": "Neocaridina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "image": "images/crevette-minami.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Japon (espèce indigène, type du genre Neocaridina) ; les crevettes vendues sous ce nom sont souvent des N. davidi de forme sauvage",
+    "biotope": "Cours d'eau calmes et mares végétalisées, climat tempéré à frais."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3 cm",
+    "esperanceDeVie": "1 à 2 ans",
+    "zoneDeNage": "Fond et végétation",
+    "dimorphismeSexuel": "Femelle plus grande et plus ronde, en particulier lorsqu'elle porte ses œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac densément planté",
+    "temperature": "15 - 25 °C (plus tolérante au froid que ses cousines tropicales)",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible, grégaire, vit en colonie",
+    "tailleGroupe": "Groupe d'au moins 10 individus",
+    "cohabitation": "Excellente avec les poissons calmes et non prédateurs. Coloration naturelle discrète (brun-vert) contrairement à ses cousines sélectionnées en rouge vif."
+  },
+  "amenagement": "Végétation dense, cachettes nombreuses, feuilles mortes pour le biofilm.",
+  "alimentation": "Omnivore détritivore. Biofilm et algues, complétés par des granulés spécifiques crevettes.",
+  "reproduction": "Développement direct sans phase larvaire marine, comme la Red Cherry : reproduction facile et rapide en eau douce.",
+  "sources": {
+    "photo": {
+      "auteur": "t.ohashi",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neocaridina_denticulata.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (genre Neocaridina)",
+        "lien": "https://fr.wikipedia.org/wiki/Neocaridina"
+      },
+      {
+        "nomSite": "Zoological Studies 2024 (Shih et al., Neocaridina du Japon)",
+        "lien": "https://zoolstud.sinica.edu.tw/Journals/63/63-18.html"
+      },
+      {
+        "nomSite": "Aquaportail (Neocaridina davidi)",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-3133-neocaridina-davidi.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crevette-minami-2.jpg",
+      "legende": "Neocaridina denticulata",
+      "auteur": "Sasapy",
+      "licence": "CC BY 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Minaminumaebi.jpg"
+    },
+    "droite": {
+      "image": "images/crevette-minami-3.jpg",
+      "legende": "Neocaridina denticulata",
+      "auteur": "t.ohashi",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neocaridina_denticulata_2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

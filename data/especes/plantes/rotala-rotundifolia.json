@@ -1,0 +1,93 @@
+{
+  "nom": "Rotala rotundifolia",
+  "nomScientifique": "Rotala rotundifolia",
+  "famille": "Lythraceae",
+  "genre": "Rotala",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-rotala-rotundifolia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Sous un bon éclairage, ses fines feuilles lancéolées virent du vert au rose puis au rouge vif, faisant de la Rotala rotundifolia l'une des tiges rouges les plus populaires et les plus accessibles de l'aquascaping. À l'état sauvage, c'est une mauvaise herbe commune des rizières et des zones humides d'Asie du Sud, de l'Inde au Vietnam en passant par la Chine et la Thaïlande, où elle colonise aussi bien les sols détrempés que les eaux peu profondes. Peu exigeante et poussant vite, elle forme rapidement des buissons denses qu'il faut tailler régulièrement, ce qui en fait une excellente introduction aux plantes à tige rouges pour les débutants.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est — Inde, Chine, Taïwan, Thaïlande, Laos, Vietnam",
+    "biotope": "Rizières, fossés et zones humides peu profondes ; également naturalisée en Amérique du Nord."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 60 cm selon la taille",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Tige ramifiée, formant des buissons compacts"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "0 - 10 °dKH",
+    "lumiere": "Modérée à forte (nécessaire à la coloration rouge)",
+    "co2": "Non indispensable, recommandé pour une pousse compacte"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou gravier standard enrichi",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille fréquente des pousses du haut pour maintenir une touffe dense et éviter l'étiolement des feuilles basses"
+  },
+  "compatibilite": "Bonne plante de communauté, compatible avec la majorité des poissons et crevettes d'eau douce.",
+  "fertilisation": "Apprécie un apport régulier en fer et micronutriments pour développer sa coloration rouge ; préfère des nitrates bas.",
+  "multiplication": "Bouturage de tête : couper les pousses les plus longues et replanter les boutures dans le substrat.",
+  "sources": {
+    "photo": {
+      "auteur": "Yercaud-elango",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rotala_rotundifolia_pink-1-veda_aquarium-bengaluru-India.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/18799/18799"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Rotala_rotundifolia"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/rotala-rotundifolia"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/rotala-rotundifolia"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-rotala-rotundifolia-2.jpg",
+      "legende": "Rotala rotundifolia, forme émergée en fleur",
+      "auteur": "Franz Xaver",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rotala_rotundifolia_1.jpg"
+    },
+    "droite": {
+      "image": "images/plante-rotala-rotundifolia-3.jpg",
+      "legende": "Rotala rotundifolia, forme émergée en fleur",
+      "auteur": "Cyclopelta",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Flower-a.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

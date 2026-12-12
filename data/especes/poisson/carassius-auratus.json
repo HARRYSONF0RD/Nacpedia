@@ -1,0 +1,96 @@
+{
+  "nom": "Poisson rouge",
+  "nomScientifique": "Carassius auratus",
+  "accroche": "Star incontestée de l'aquariophilie populaire, le Poisson rouge est en réalité la forme domestiquée du carassin doré, de la famille des carpes, sélectionné en Chine depuis plus de mille ans. Dans la nature, il vit dans des eaux fraîches et calmes où il peut grandir bien au-delà de ce qu'on imagine, et vivre plusieurs décennies. Contrairement à l'image du petit poisson de bocal, c'est en réalité une espèce qui a besoin d'énormément d'espace et d'une filtration puissante pour s'épanouir.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Carassius",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/poisson-rouge.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie de l'Est (Chine principalement), domestiqué en Chine depuis plus de 1000 ans",
+    "biotope": "Eaux calmes à froides ou tempérées (étangs, lacs, rivières lentes), bien végétalisées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 cm en moyenne, jusqu'à 35-40 cm pour les variétés communes en grand volume ou en bassin (record de 48 cm)",
+    "esperanceDeVie": "15 à 20 ans couramment, 30 ans et plus en bassin (records au-delà de 40 ans)",
+    "zoneDeNage": "Pleine eau et fond",
+    "dimorphismeSexuel": "Peu visible hors période de reproduction ; le mâle développe des tubercules nuptiaux sur les opercules."
+  },
+  "parametresEau": {
+    "volumeMinimum": "200 Litres : strict minimum absolu pour un seul individu, uniquement pour les variétés sélectionnées (voile, télescope...). Les formes communes (comète, etc.) ou le maintien en groupe exigent des volumes encore beaucoup plus grands, voire un bassin de jardin, en raison de leur taille adulte et de leur forte production de déchets",
+    "dimensionsBacMin": "Bac très long impératif et largement surdimensionné, ou bassin extérieur",
+    "temperature": "10 - 24 °C (poisson d'eau fraîche à tempérée, ne supporte pas la chaleur tropicale)",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et grégaire",
+    "tailleGroupe": "Groupe de 2 individus minimum ; chaque individu supplémentaire exige un ajout substantiel de volume (prévoir large), et une filtration surdimensionnée est indispensable (très gros pollueur)",
+    "cohabitation": "À maintenir entre poissons rouges ou avec d'autres cyprinidés d'eau fraîche de même gabarit. Incompatible avec les poissons tropicaux (températures opposées)."
+  },
+  "amenagement": "Bac nu ou plantes résistantes (il déterre et broute la végétation fine), décor robuste, forte filtration.",
+  "alimentation": "Omnivore vorace. Granulés spécifiques, légumes. Éviter le surdosage, fort pollueur.",
+  "reproduction": "Pondeur disperseur parmi la végétation, fraie déclenchée par la hausse de température printanière, aucun soin parental.",
+  "sources": {
+    "photo": {
+      "auteur": "Kateryna Martyniuk",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Carassiusauratus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/carassius-auratus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Carassius-auratus.html"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Carassin_dor%C3%A9"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Goldfish"
+      },
+      {
+        "nomSite": "Animal Diversity Web",
+        "lien": "https://animaldiversity.org/accounts/Carassius_auratus/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-rouge-shubunkin.jpg",
+      "legende": "Variété Shubunkin",
+      "auteur": "Peanutboy173",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:ShubunkinGoldfish.jpg"
+    },
+    "droite": {
+      "image": "images/poisson-rouge-bassin.jpg",
+      "legende": "Variétés communes en bassin",
+      "auteur": "Jiaqian AirplaneFan",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Domestic_goldfish_swimming_in_the_pond_-_panoramio.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

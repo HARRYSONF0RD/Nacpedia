@@ -1,0 +1,115 @@
+{
+  "nom": "Cabomba",
+  "nomScientifique": "Cabomba caroliniana",
+  "famille": "Cabombaceae",
+  "genre": "Cabomba",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-cabomba.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "alerteUE": "Interdite de commercialisation, de transport et de détention dans l'Union européenne depuis 2016 (règlement UE n°1143/2014, liste des espèces exotiques envahissantes préoccupantes pour l'Union) ; en France, également visée par l'arrêté du 14 février 2018.",
+  "accroche": "Avec son feuillage immergé finement découpé en éventail, la Cabomba forme des touffes vaporeuses qui ondulent au moindre courant, un classique historique des aquariums plantés. Elle pousse à l'état sauvage dans les eaux calmes à faible courant — étangs, fossés et petites rivières — du sud-est du Brésil jusqu'au sud-est des États-Unis. Son succès aquariophile s'est retourné contre elle : devenue envahissante en Australie et dans plusieurs pays, sa commercialisation est aujourd'hui interdite dans toute l'Union européenne, classée espèce exotique envahissante préoccupante depuis 2016.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amériques — sud-est du Brésil, Paraguay, Uruguay, nord-est de l'Argentine, et côtes est/ouest des États-Unis",
+    "biotope": "Eaux calmes à faible courant : étangs, fossés, petites rivières et lacs."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Tiges jusqu'à 1,5 m",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tige fine portant des feuilles immergées finement découpées en éventail"
+  },
+  "parametresEau": {
+    "temperature": "20 - 25 °C",
+    "pH": "5 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "0 - 8 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Recommandé pour limiter la chute des feuilles basses"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat meuble, nutritif de préférence",
+    "fixation": "Libre dans le substrat, éviter de déranger les racines une fois installée",
+    "taille": "Tailler les tiges trop longues et replanter les têtes ; sensible au déchaussement si manipulée trop souvent"
+  },
+  "compatibilite": "Plante fragile au transport et à la manipulation, perd facilement ses feuilles basses en eau dure ou mal éclairée. Vente et détention interdites dans l'Union européenne (espèce exotique envahissante réglementée).",
+  "fertilisation": "Apprécie une eau douce à légèrement acide et un apport en CO2 pour limiter la perte de feuillage.",
+  "multiplication": "Bouturage de tige, chaque segment avec quelques nœuds peut être replanté.",
+  "sources": {
+    "photo": {
+      "auteur": "Leslie J. Mehrhoff (University of Connecticut, Bugwood.org)",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cabomba_caroliniana_5447098.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cabomba_caroliniana"
+      },
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/cabomba-caroliniana"
+      },
+      {
+        "nomSite": "especes-exotiques-envahissantes.fr (portail officiel français)",
+        "lien": "https://especes-exotiques-envahissantes.fr/wp-content/uploads/2020/05/200505_liste_rue_eee.pdf"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Cabomba_caroliniana"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-cabomba-2.jpg",
+      "legende": "Cabomba caroliniana",
+      "auteur": "Leslie J. Mehrhoff (University of Connecticut, Bugwood.org)",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cabomba_caroliniana_5447100.jpg"
+    },
+    "droite": {
+      "image": "images/plante-cabomba-3.jpg",
+      "legende": "Cabomba caroliniana, détail du feuillage",
+      "auteur": "Show ryu",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cabomba_caroliniana_leaves.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

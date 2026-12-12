@@ -1,0 +1,120 @@
+{
+  "nom": "Écrevisse américaine",
+  "alerteUE": "Espèce interdite dans toute l'Union européenne depuis 2016 (exotique envahissante préoccupante) : détention, élevage, transport, commerce et relâcher prohibés.",
+  "nomScientifique": "Faxonius limosus",
+  "accroche": "Petite écrevisse brun-rougeâtre introduite en Europe dès 1890, bien avant la plupart des espèces invasives de cette liste, l'Écrevisse américaine est très tolérante aux eaux troubles et dégradées. Originaire de la côte est des États-Unis, elle possède une particularité rarissime chez les décapodes : elle peut se reproduire seule, sans mâle, par parthénogenèse facultative, en plus de la reproduction classique. Extrêmement résistante, elle est aujourd'hui interdite de détention dans toute l'Union européenne en raison de son impact sur les écrevisses locales, dont elle propage la peste (elle en est porteuse saine).",
+  "filtres": [
+    "Solitaire",
+    "Fond",
+    "Omnivore",
+    "Interdit en UE"
+  ],
+  "famille": "Cambaridae",
+  "genre": "Faxonius",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "image": "images/ecrevisse-americaine.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Côte est des États-Unis (du Québec à la Virginie), introduite en Europe dès 1890",
+    "biotope": "Fonds de lacs, étangs et marais, tolère les eaux troubles et dégradées que la plupart des écrevisses évitent."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 12 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond, construit des terriers entre les pierres",
+    "dimorphismeSexuel": "Peu marqué."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Substrat varié, couvercle impératif",
+    "temperature": "5 - 25 °C (très tolérante)",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Robuste et opportuniste, tolère très bien la pollution et les eaux de mauvaise qualité",
+    "tailleGroupe": "Maintien en solitaire recommandé",
+    "cohabitation": "ATTENTION — espèce classée parmi les espèces exotiques envahissantes préoccupantes pour l'Union européenne depuis 2016 : importation, élevage, transport, commerce et relâcher interdits dans toute l'UE. Elle est porteuse saine de la peste de l'écrevisse (Aphanomyces astaci), mortelle pour les écrevisses européennes. En France, elle est pêchable presque partout en toute saison, mais son transport entre points d'eau est illégal pour limiter sa propagation."
+  },
+  "amenagement": "Pierres et substrat varié pour le terrier.",
+  "alimentation": "Omnivore opportuniste. Débris organiques, végétation, vers et autres invertébrés, parfois petits poissons.",
+  "reproduction": "Pondeuse, jusqu'à 450 œufs par femelle, alevins autonomes dès 8 jours après éclosion. Capable, fait rare chez les décapodes, de parthénogenèse facultative en plus de la reproduction sexuée.",
+  "sources": {
+    "photo": {
+      "auteur": "Lorenz Seebauer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kamberkrebs.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Faxonius_limosus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Faxonius_limosus"
+      },
+      {
+        "nomSite": "CDR-EEE (Centre de ressources espèces exotiques envahissantes)",
+        "lien": "https://especes-exotiques-envahissantes.fr/base-documentaire/liste-despeces/"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Kamberkrebs"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-2153-orconectes-limosus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-americaine-2.jpg",
+      "legende": "Faxonius limosus",
+      "auteur": "Astacoides",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Orconectes_limosus_Kopula.JPG"
+    },
+    "droite": {
+      "image": "images/ecrevisse-americaine-3.jpg",
+      "legende": "Faxonius limosus",
+      "auteur": "Andreas R. Thomsen",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Orconectes_limosus_-_Kamberkrebs.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

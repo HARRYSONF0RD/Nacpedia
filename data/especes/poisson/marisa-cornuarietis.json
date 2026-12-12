@@ -1,0 +1,136 @@
+{
+  "nom": "Marisa cornuarietis",
+  "nomScientifique": "Marisa cornuarietis",
+  "accroche": "Sa coquille plate et enroulée comme une corne de bélier, striée de bandes brun-roux sur fond jaune, en fait un escargot facile à reconnaître. Originaire d'Amérique du Sud et d'Amérique centrale, elle a été employée comme agent de lutte biologique et s'est installée aux États-Unis après des lâchers d'aquarium. Elle est désormais interdite dans l'Union européenne : cette fiche sert à l'informer et à prévenir les confusions.",
+  "filtres": [
+    "Fond",
+    "Omnivore",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Ampullariidae",
+  "genre": "Marisa",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "alerteUE": "Espèce exotique envahissante préoccupante pour l'Union européenne (inscrite sur la liste de l'Union en 2025) : détention, élevage, transport, commerce et relâcher prohibés (des mesures transitoires peuvent s'appliquer aux particuliers : vérifier la réglementation en vigueur). Ne jamais la relâcher.",
+  "image": "images/marisa.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud et Amérique centrale — Bolivie, Brésil, Colombie, Costa Rica, Guyane, Panama, Surinam, Venezuela, Trinité-et-Tobago",
+    "biotope": "Eaux douces calmes, étangs, marais et canaux riches en végétation ; introduite et établie en Floride, au Texas et ailleurs après des lâchers d'aquarium."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 5 cm de diamètre",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Fond, plantes et parois",
+    "dimorphismeSexuel": "Sexes séparés, sans dimorphisme extérieur."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Bac d'au moins 50 × 30 cm, couvercle conseillé",
+    "temperature": "20 - 28 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "8 - 18 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Un ou plusieurs individus",
+    "cohabitation": "Compatible avec les poissons paisibles ; elle mange les plantes tendres et peut s'attaquer à des œufs de poissons."
+  },
+  "amenagement": "Plantes robustes (anubias, fougères, cryptocorynes), roches, eau minérale ; filtration douce.",
+  "alimentation": "Omnivore : algues, plantes, détritus, légumes blanchis, galettes d'algues.",
+  "reproduction": "Sexes séparés : la femelle pond des paquets d'œufs gélatineux sous l'eau, sur les plantes ou les parois ; éclosion en environ deux semaines. Elle peut se multiplier rapidement dans un bac tropical. Ne jamais la relâcher dans la nature.",
+  "sources": {
+    "photo": {
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marisa_cornuarietis_01.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Marisa_cornuarietis"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=737469"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Marisa_cornuarietis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2292586"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3Y6ZH"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=73195"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/150778"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Marisa_cornuarietis"
+      },
+      {
+        "nomSite": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/marisa-2.jpg",
+      "legende": "Marisa cornuarietis",
+      "auteur": "Iranshahi.Amir Ali",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marisa_cornuarietis_,.jpg"
+    },
+    "droite": {
+      "image": "images/marisa-3.jpg",
+      "legende": "Marisa cornuarietis",
+      "auteur": "Bjoertvedt",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marisa_cornuarietis_IMG_5457_Beijing_Museum_of_Natural_History_-_Natural_History_Museum_of_Guangxi.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2025). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

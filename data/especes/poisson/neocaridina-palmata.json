@@ -1,0 +1,102 @@
+{
+  "nom": "Crevette Green Jade",
+  "nomScientifique": "Neocaridina palmata",
+  "famille": "Atyidae",
+  "genre": "Neocaridina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "acces": "beta",
+  "image": "images/crevette-green-jade.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Gris-brun marbré, orange-rouge, bleue ou blanche perlée selon la variété : Neocaridina palmata est une petite crevette chinoise et vietnamienne qui ressemble beaucoup à la Neocaridina davidi, au point qu'il faut un microscope pour les distinguer. Dans les rivières, ruisseaux et étangs à courant lent bien plantés, elle broute le biofilm. Facile et robuste, elle convient aux débutants qui disposent d'un petit bac planté.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "origine": {
+    "region": "Asie de l'Est et du Sud-Est — Chine et Vietnam",
+    "biotope": "Rivières, ruisseaux et étangs, de préférence à courant lent et très plantés."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 2,5 à 2,8 cm",
+    "esperanceDeVie": "Jusqu'à 2,5 ans d'après Wikipédia (DE)",
+    "zoneDeNage": "Fond et végétation",
+    "dimorphismeSexuel": "La femelle est plus grande et plus ronde ; elle porte ses œufs sous l'abdomen ; le mâle est plus petit et plus fin."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 20 litres",
+    "dimensionsBacMin": "Petit bac planté et bien cyclé (repère d'usage)",
+    "temperature": "Environ 20 - 26 °C (repère d'usage)",
+    "pH": "Environ 6.5 - 8.0 (repère d'usage)",
+    "gh": "Environ 6 - 12 °dGH (repère d'usage)",
+    "kh": "Environ 2 - 6 °dKH (repère d'usage)"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et grégaire.",
+    "tailleGroupe": "Un groupe d'au moins 10 individus.",
+    "cohabitation": "Avec d'autres crevettes et des escargots ; pas avec des poissons capables de les manger. Ne pas mélanger avec d'autres Neocaridina de variétés différentes (croisements)."
+  },
+  "amenagement": "Bac planté avec mousses, racines et feuilles mortes pour le biofilm ; eau stable, changements d'eau lents ; peu de pesticides ou de cuivre.",
+  "alimentation": "Omnivore détritivore : biofilm, algues, feuilles mortes, plus quelques granulés ou aliments spécifiques pour crevettes.",
+  "reproduction": "Développement direct : la femelle porte les œufs sous l'abdomen, puis libère de petites crevettes déjà formées ; les œufs mûrissent sous les pléopodes après la fécondation.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "DirkBlankenhaus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neocaridina-palmata.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Neocaridina_palmata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Neocaridina_palmata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5862985"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/435192"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/8VKXP"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=586625"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crevette-green-jade-2.jpg",
+      "legende": "Neocaridina palmata",
+      "auteur": "Hermann Junghans",
+      "licence": "CC BY-SA 3.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neocaridina_palmata_Eireifung.JPG"
+    },
+    "droite": {
+      "image": "images/crevette-green-jade-3.jpg",
+      "legende": "Neocaridina palmata",
+      "auteur": "Tu et al. (2021)",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neocaridina_palmata_palmata_(10.3897-BDJ.9.e70289)_Figure_13.jpg"
+    }
+  }
+}

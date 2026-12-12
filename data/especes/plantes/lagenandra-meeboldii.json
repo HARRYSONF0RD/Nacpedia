@@ -1,0 +1,100 @@
+{
+  "nom": "Lagenandra meeboldii",
+  "nomScientifique": "Lagenandra meeboldii",
+  "famille": "Araceae",
+  "genre": "Lagenandra",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-lagenandra-meeboldii.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses feuilles lancéolées, aux teintes de vert à rouge brun, ressemblent à celles des cryptocorynes dont elle est proche. Elle est originaire de l'Inde, où elle pousse en bordure des cours d'eau et dans les marais. Robuste mais lente, elle convient aux aquariophiles patients.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud — Inde",
+    "biotope": "Bords de cours d'eau et marais ; plante amphibie à rhizome."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 40 cm",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Rosette de feuilles lancéolées issues d'un rhizome"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "2 - 8 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Planter le rhizome sans l'enterrer complètement ; éviter de la déplacer.",
+    "taille": "Retirer les feuilles âgées ; patience : elle s'adapte lentement."
+  },
+  "compatibilite": "Poissons et crevettes paisibles.",
+  "fertilisation": "Engrais radiculaire.",
+  "multiplication": "Stolons ou division du rhizome.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lagenandra_meeboldii_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2870421"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/818692"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6NSZB"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000222276"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/87401-1"
+      },
+      {
+        "nomSite": "Wikidata",
+        "lien": "https://www.wikidata.org/wiki/Q15346028"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lagenandra-meeboldii-2.jpg",
+      "legende": "Lagenandra meeboldii",
+      "auteur": "Dinesh Valke",
+      "licence": "CC BY-SA (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/517145696"
+    },
+    "droite": {
+      "image": "images/plante-lagenandra-meeboldii-3.jpg",
+      "legende": "Lagenandra meeboldii",
+      "auteur": "S.MORE",
+      "licence": "CC0 (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/104909854"
+    }
+  }
+}

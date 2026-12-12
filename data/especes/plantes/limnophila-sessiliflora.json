@@ -1,0 +1,91 @@
+{
+  "nom": "Ambulia",
+  "nomScientifique": "Limnophila sessiliflora",
+  "famille": "Plantaginaceae",
+  "genre": "Limnophila",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-limnophila.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Avec ses verticilles de feuilles fines et plumeuses qui évoquent de petits plumeaux vert vif, l'Ambulia forme des bouquets touffus qui captent immédiatement la lumière dans la colonne d'eau. À l'état sauvage, elle pousse dans les rizières, mares et marais d'Asie du Sud et du Sud-Est, de l'Inde au Japon, jusqu'à 1 900 m d'altitude, aussi bien immergée qu'au-dessus de l'eau. Très facile et à croissance rapide, elle a tendance à envahir rapidement un bac si elle n'est pas taillée, ce qui en fait aussi bien une plante idéale pour débuter qu'une espèce invasive préoccupante aux États-Unis (Floride depuis 1961, Géorgie, Texas).",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est — du Bangladesh et de l'Inde jusqu'au Japon et aux Philippines",
+    "biotope": "Rizières, mares et marais, en eau permanente ou saisonnière, jusqu'à 1 900 m d'altitude."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 40 cm",
+    "vitesseCroissance": "Rapide à très rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tige dressée portant des verticilles de feuilles finement divisées"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "5 - 8",
+    "gh": "2 - 20 °dGH",
+    "kh": "0 - 10 °dKH",
+    "lumiere": "Modérée (tolère une lumière faible)",
+    "co2": "Non nécessaire, recommandé pour une pousse compacte et colorée"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Gravier standard ou substrat nutritif",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille fréquente du sommet dès qu'elle atteint la surface, pour conserver une touffe dense"
+  },
+  "compatibilite": "Excellente plante refuge pour alevins et crevettes grâce à son feuillage dense ; peut devenir envahissante si elle n'est pas taillée.",
+  "fertilisation": "Profite d'un apport en fer et micronutriments ; peu exigeante par ailleurs.",
+  "multiplication": "Bouturage de tête, enracinement rapide des boutures.",
+  "sources": {
+    "photo": {
+      "auteur": "kajuko",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnophila_sessiliflora.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Limnophila_sessiliflora"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/limnophila-sessiliflora"
+      },
+      {
+        "nomSite": "GreenAqua",
+        "lien": "https://greenaqua.hu/en/limnophila-sessiliflora.html"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/limnophila-sessiliflora"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-limnophila-2.jpg",
+      "legende": "Limnophila sessiliflora (Asian Ambulia), forme sauvage à Hyderabad",
+      "auteur": "J.M.Garg",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnophila_sessiliflora_(Asian_Ambulia)_in_Hyderabad,_AP_W_IMG_1429.jpg"
+    },
+    "droite": {
+      "image": "images/plante-limnophila-3.jpg",
+      "legende": "Limnophila sessiliflora (avec Echinodorus bleheri), en aquarium",
+      "auteur": "Moritz Holzinger",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aquariumpflanzen.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

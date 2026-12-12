@@ -1,0 +1,108 @@
+{
+  "nom": "Danio perlé",
+  "nomScientifique": "Danio margaritatus",
+  "accroche": "Le corps bleu sombre parsemé de petits points perlés et les nageoires zébrées de rouge lui ont valu le surnom de « galaxie » : on dirait un ciel étoilé en miniature. Découvert seulement en 2006, il vit dans des mares peu profondes et herbeuses de la région d'Hopong (Myanmar), vers 1 000 m d'altitude, dans une eau claire et fraîche. Minuscule (2 cm) et un peu timide, il s'épanouit dans un petit bac très planté, en groupe, où les mâles se disputent sans jamais se blesser.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Danionidae",
+  "genre": "Danio",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/danio-perle.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie — bassin de la Salouen, État Shan (Myanmar) et nord de la Thaïlande",
+    "biotope": "Mares et zones inondées peu profondes (30 cm environ), au sein de prairies, à eau claire riche en plantes aquatiques (Hydrocharitaceae), vers 1 000 m d'altitude."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 2,5 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Pleine eau et milieu du bac, dans les plantes",
+    "dimorphismeSexuel": "Mâle bleu plus vif, aux nageoires bien rouges et bandes noires nettes ; femelle plus terne, plus jaunâtre et plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm de base, très planté",
+    "temperature": "20 - 26 °C",
+    "pH": "6.5 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Timide et paisible ; les mâles se disputent par parade sans se blesser",
+    "tailleGroupe": "Groupe d'au moins 8 à 10 (plus de femelles que de mâles)",
+    "cohabitation": "Idéal avec des espèces tout aussi petites et calmes (Boraras, crevettes, petits corydoras). Éviter les poissons rapides ou grands qui le stresseraient."
+  },
+  "amenagement": "Bac dense en plantes fines et en mousses, substrat sombre, nombreuses lignes de vue brisées. Filtration très douce, éclairage modéré.",
+  "alimentation": "Petites proies : micro-granulés, nauplii d'artémias, daphnies et cyclops surgelés ou vivants ; accepte aussi de petits flocons.",
+  "reproduction": "Fraie dans les plantes fines ou les mousses du bac ; œufs et alevins sont mangés par les adultes, d'où l'intérêt d'un bac densément planté ou d'un bac séparé. Les alevins, minuscules, demandent des infusoires puis des nauplii.",
+  "sources": {
+    "photo": {
+      "auteur": "Cisamarc",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Danio_Margaritatus_malle_(zoom).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/danio-margaritatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/danio-margaritatus/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Danio_margaritatus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Danio_margaritatus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Danio-margaritatus.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Danio_margaritatus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1008792"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2362708"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/danio-perle-2.jpg",
+      "legende": "Danio margaritatus",
+      "auteur": "Cisamarc",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Danio_margaritatus_(zoom).jpg"
+    },
+    "droite": {
+      "image": "images/danio-perle-3.jpg",
+      "legende": "Danio margaritatus",
+      "auteur": "Gedanken.welten",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Danio_m%C3%A4nnchen_3.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

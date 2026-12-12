@@ -1,0 +1,131 @@
+{
+  "nom": "Agame barbu",
+  "nomScientifique": "Pogona vitticeps",
+  "famille": "Agamidae",
+  "genre": "Pogona",
+  "milieu": "Reptiles",
+  "climat": "Terrarium désertique",
+  "regne": "Reptiles",
+  "type": "Lézard",
+  "image": "images/agame-barbu.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Un grand lézard au corps aplati et hérissé d'épines, capable de gonfler sa gorge en une « barbe » sombre pour impressionner ses rivaux : l'Agame barbu (ou pogona) ressemble à un petit dragon des déserts australiens. Dans les régions arides et semi-arides de l'intérieur de l'Australie, il passe ses journées à se chauffer au soleil sur les rochers, les souches et les clôtures, et agite parfois un bras pour saluer ses congénères. Robuste, curieux et facile à manipuler, il est l'un des lézards de compagnie les plus recommandés aux débutants, à condition de lui offrir un grand terrarium bien chauffé.",
+  "filtres": [
+    "Territorial",
+    "Omnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Australie (régions arides et semi-arides de l'intérieur, centre et est du continent)",
+    "biotope": "Déserts, brousse sèche, savanes arborées et zones rocheuses ; l'espèce vit au sol mais grimpe volontiers sur les souches, les rochers et les branches pour se chauffer."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à environ 50 à 60 cm queue comprise, la queue représentant plus de la moitié de la longueur",
+    "esperanceDeVie": "Environ 10 ans en captivité, parfois davantage avec de bons soins",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle est en général plus massif, avec une tête plus large, une barbe plus sombre et des pores fémoraux plus marqués ; la femelle est plus fine. Le sexage fiable demande un œil expérimenté chez les jeunes."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Grand terrarium, nettement plus long que haut ; plusieurs mètres cubes de volume utile pour un adulte, davantage pour un groupe",
+    "temperatureJourChaud": "Zone chaude bien marquée, de l'ordre de 35 à 40 °C sous le point de bronzage",
+    "temperatureJourFroid": "Zone fraîche d'environ 25 à 28 °C",
+    "temperatureNuit": "Baisse de quelques degrés la nuit (environ 20 à 24 °C)",
+    "hygrometrie": "Faible, de l'ordre de 30 à 40 % ; une zone plus humide peut faciliter les mues",
+    "uvb": "Élevé (éclairage UVB indispensable)",
+    "substrat": "Substrat sec qui reste stable (sable-argile compacté, dalles ou substrat adapté), jamais de sable fin en vrac pur : risque d'ingestion et d'impaction."
+  },
+  "comportement": {
+    "sociabilite": "Plutôt tolérant envers l'humain mais territorial entre mâles ; chaque individu apprécie son propre espace.",
+    "tailleGroupe": "Garder de préférence un animal par terrarium ; deux mâles ne doivent jamais cohabiter.",
+    "cohabitation": "La cohabitation, même entre femelles, reste déconseillée : dominances, stress et blessures sont possibles. Garder un terrarium de secours prêt."
+  },
+  "amenagement": "Décor désertique avec rochers stables, souches et branches sur lesquelles l'animal peut grimper et se chauffer, plusieurs cachettes et une pierre plate sous un spot de bronzage. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Omnivore : insectes de taille adaptée, légumes verts, herbes et quelques fruits ; la part de végétaux augmente avec l'âge. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. Toujours disposer d'eau fraîche.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. La femelle creuse une cavité dans un substrat adapté pour y déposer ses œufs ; l'incubation dépend de la température, qui peut aussi influencer le sexe des jeunes.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce australienne : l'Australie interdit l'exportation de faune sauvage indigène ; les sujets disponibles en Europe sont issus d'élevages.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Basotxerri",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Osnabr%C3%BCck_-_Zoo_-_Pogona_vitticeps_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Pogona_vitticeps"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Central_bearded_dragon"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Streifenk%C3%B6pfige_Bartagame"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Pogona_vitticeps"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Pogona_vitticeps"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Baardagame"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pogona_vitticeps"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2465641"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/31411"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1056855"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Pogona_vitticeps/"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Pogona&species=vitticeps"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/agame-barbu-2.jpg",
+      "legende": "Agame barbu, portrait",
+      "auteur": "Veszprémi Állatkert",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ag%C3%A1ma11.jpg"
+    },
+    "droite": {
+      "image": "images/agame-barbu-3.jpg",
+      "legende": "Agame barbu",
+      "auteur": "Jarek Tuszyński",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Washington_DC_Zoo_-_Inland_Bearder_Dragon_1.jpg"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "nom": "Loche yoyo",
+  "nomScientifique": "Botia almorhae",
+  "famille": "Cobitidae",
+  "genre": "Botia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/loche-yoyo.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Des dessins sombres sur fond clair qui forment parfois les lettres « yoyo », surtout chez les jeunes : la Loche yoyo est une loche active qui remonte les rivières pour se reproduire. Dans les cours d'eau du bassin du Gange, elle se tient dans les fosses calmes aux fonds rocheux. Active et sociable, elle convient aux aquariophiles qui disposent d'un grand bac bien structuré.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud — nord de l'Inde (bassin du Gange) et peut-être Népal",
+    "biotope": "Rivières, surtout dans les fosses et zones plus calmes aux fonds rocheux ; migrations vers l'amont avant la ponte."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "14 à 16 cm (environ 16 cm SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Les femelles matures sont plus rondes que les mâles."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 240 litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 45 cm",
+    "temperature": "19 - 27,5 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Pas particulièrement agressive mais plus petits poissons peuvent être intimidés par sa taille et son activité.",
+    "tailleGroupe": "Un groupe d'au moins 5 individus.",
+    "cohabitation": "Avec des cyprinidés pacifiques de pleine eau ; éviter les espèces lentes à longues nageoires et les très petits poissons."
+  },
+  "amenagement": "Fond de sable ou de gravier fin, galets et bois ; lumière modérée ; plantes résistantes ; nombreuses cachettes.",
+  "alimentation": "Principalement carnivore (mollusques, insectes, vers) ; aliments secs, surgelés et vivants, quelques végétaux.",
+  "reproduction": "Aucune reproduction rapportée en aquarium privé ; production commerciale avec hormones.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Lukáš Mižoch",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Botia_almorhae.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Botia_almorhae"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Yoyo_loach"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Netzschmerle"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Botia_almorhae"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Botia_almorhae"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Botia_almorhae"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2368023"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/95921"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640119"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/botia-almorhae/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Botia-almorhae.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021081"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/loche-yoyo-2.jpg",
+      "legende": "Botia almorhae",
+      "auteur": "Orishas92",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Yoyo_Loach.jpg"
+    },
+    "droite": {
+      "image": "images/loche-yoyo-3.jpg",
+      "legende": "Botia almorhae",
+      "auteur": "lienyuan lee",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Botia_almorhae_%E9%9B%B7%E9%9C%86%E9%BC%A0_-_panoramio.jpg"
+    }
+  }
+}

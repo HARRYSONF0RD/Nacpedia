@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra amande",
+  "nomScientifique": "Hyphessobrycon amandae",
+  "accroche": "Pas plus gros qu'une phalange, ce tétra orange-rouge translucide paraît allumé de l'intérieur, comme une braise (on l'appelle aussi « tétra étincelle »). Il vient du bassin de l'Araguaia, au Brésil, où il fréquente probablement de petits affluents calmes tapissés de feuilles mortes. Minuscule, paisible et gourmand de petits aliments, c'est un bon petit banc pour un aquarium planté, notamment avec des Apistogramma ou des crevettes.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Hyphessobrycon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-amande.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — bassin du Rio Araguaia (Brésil)",
+    "biotope": "Probables petits affluents, bras morts et zones calmes à eau douce faiblement acide, fond tapissé de feuilles et de branches mortes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 cm",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Femelle un peu plus grande et plus ronde ; mâle plus petit et plus coloré."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm de base, nano-bac accepté",
+    "temperature": "23 - 28 °C",
+    "pH": "5.0 - 7.2",
+    "gh": "1 - 12 °dGH",
+    "kh": "1 - 6 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible, grégaire",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus",
+    "cohabitation": "Excellent avec d'autres petites espèces calmes (tétras nains, petits corydoras, crevettes, Apistogramma). À éviter avec de gros poissons."
+  },
+  "amenagement": "Bac abondamment planté, substrat sombre, plantes flottantes, bois et feuilles mortes. Filtration douce.",
+  "alimentation": "Omnivore à tendance carnivore : micro-granulés, flocons fins, petites proies vivantes ou surgelées (artémias, daphnies, larves de moustique).",
+  "reproduction": "Se reproduit assez facilement dans un bac mature, sinon en bac séparé : les œufs sont pondus dans les plantes fines et les parents sont à retirer ensuite. Eau douce et acide, lumière tamisée.",
+  "sources": {
+    "photo": {
+      "auteur": "Klaus Rudloff",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_amandae_A.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-amandae"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hyphessobrycon-amandae/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Hyphessobrycon_amandae"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Ember_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-amandae.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hyphessobrycon_amandae"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1383837"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354525"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-amande-2.jpg",
+      "legende": "Hyphessobrycon amandae",
+      "auteur": "Usien",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Funkensalmler_Feuertetra_oder_Feuersalmler_Hyphessobrycon_amandae.JPG"
+    },
+    "droite": {
+      "image": "images/tetra-amande-3.jpg",
+      "legende": "Hyphessobrycon amandae",
+      "auteur": "Cedricguppy - Loury Cédric",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_amandae_-_AquaPorteDoree_03.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

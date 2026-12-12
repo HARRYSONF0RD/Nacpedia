@@ -1,0 +1,108 @@
+{
+  "nom": "Mangeur d'algues siamois",
+  "nomScientifique": "Crossocheilus oblongus",
+  "famille": "Cyprinidae",
+  "genre": "Crossocheilus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/crossocheilus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Une fine bande noire court de son museau à sa queue, et il passe ses journées à brouter les algues en filaments, y compris celles que d'autres refusent : le mangeur d'algues siamois est le véritable nettoyeur des bacs plantés, souvent confondu avec d'autres espèces. Il vit dans les ruisseaux, les rivières et les forêts inondées du Mékong, du Chao Phraya et de la péninsule malaise. Il se garde en petit groupe dans un bac propre et bien oxygéné.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Chao Phraya, Mékong, péninsule malaise",
+    "biotope": "Ruisseaux et rivières à courant, forêts inondées en saison des pluies."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "7 à 10 cm",
+    "esperanceDeVie": "10 ans environ",
+    "zoneDeNage": "Fond et parois",
+    "dimorphismeSexuel": "Peu marqué ; femelle un peu plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 35 cm de base",
+    "temperature": "20 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, mais les mâles se disputent entre eux",
+    "tailleGroupe": "Groupe d'au moins 4 à 5 individus",
+    "cohabitation": "Avec des poissons paisibles de taille voisine ; il peut gratter les flancs des poissons lents."
+  },
+  "amenagement": "Courant modéré, roches et racines couvertes de biofilm, eau très oxygénée et propre, plantes robustes.",
+  "alimentation": "Algivore : algues filamenteuses, biofilm, légumes blanchis, granulés végétaux ; il perd son appétit pour les algues avec l'âge si on le nourrit trop.",
+  "reproduction": "Reproduction commerciale uniquement ; non obtenue par l'amateur.",
+  "sources": {
+    "photo": {
+      "auteur": "aleander2137",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Crossocheilus_Oblongus_(1).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/crossocheilus-oblongus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Crossocheilus_oblongus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Siamese_algae-eater"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Crossocheilus-oblongus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014423"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2361970"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6BHKY"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=639592"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crossocheilus-2.jpg",
+      "legende": "Crossocheilus oblongus",
+      "auteur": "Chiroptera man",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Crossocheilus_Oblongus.JPG"
+    },
+    "droite": {
+      "image": "images/crossocheilus-3.jpg",
+      "legende": "Crossocheilus oblongus",
+      "auteur": "Ark pl wiki",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Crossocheilus_siamensis_(2)_by_Ark.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

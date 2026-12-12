@@ -1,0 +1,124 @@
+{
+  "nom": "Mousse aquatique des fontaines",
+  "nomScientifique": "Fontinalis antipyretica",
+  "famille": "Fontinalaceae",
+  "genre": "Fontinalis",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-fontinalis-antipyretica.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses longues tiges triangulaires garnies de feuilles rigides en trois rangs forment des touffes sombres qui flottent dans le courant. Cette mousse européenne, présente aussi en Asie, en Afrique et en Amérique du Nord, pousse dans les eaux claires et fraîches. Très facile et appréciée des eaux froides, elle convient aux débutants.",
+  "filtres": [
+    "Sur support",
+    "Lumière faible",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe, Asie, Afrique et Amérique du Nord — eaux douces claires et courantes",
+    "biotope": "Eaux stagnantes et courantes fraîches, accrochée aux pierres et au bois."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Tiges jusqu'à 60 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Sur support (bois, roche)",
+    "modeDeCroissance": "Tiges ramifiées traînantes à feuilles en trois rangées"
+  },
+  "parametresEau": {
+    "temperature": "10 - 24 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat : se fixe sur bois ou roche.",
+    "fixation": "À fixer sur bois ou roche (fil) ; ne pas l'enterrer.",
+    "taille": "Tailler les tiges trop longues ; rincer régulièrement."
+  },
+  "compatibilite": "Poissons d'eau fraîche et crevettes ; supporte mal les eaux trop chaudes.",
+  "fertilisation": "Peu exigeante.",
+  "multiplication": "Fragments de tige à refixer sur un support.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce présente à l'état sauvage en Europe : privilégier des plants de culture ; le prélèvement dans la nature peut être réglementé localement.",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "W.carter",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Common_water_moss_in_a_pool_at_Myrstigen_trail_3.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Fontinale_commune"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Fontinalis_antipyretica"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Quellmoos"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Fontinalis_antipyretica"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Gewoon_bronmos"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Fontinalis_antipyretica"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2673408"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/123790"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=16418"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6JDKW"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=292677"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0001182045"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-fontinalis-antipyretica-2.jpg",
+      "legende": "Fontinalis antipyretica",
+      "auteur": "W.carter",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Common_water_moss_in_a_pool_at_Myrstigen_trail_7.jpg"
+    },
+    "droite": {
+      "image": "images/plante-fontinalis-antipyretica-3.jpg",
+      "legende": "Fontinalis antipyretica",
+      "auteur": "HermannSchachner",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fontinalis_antipyretica_(c,_144720-474817)_0113.JPG"
+    }
+  }
+}

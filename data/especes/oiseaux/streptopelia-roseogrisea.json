@@ -1,0 +1,125 @@
+{
+  "nom": "Tourterelle rieuse",
+  "nomScientifique": "Streptopelia roseogrisea (forme domestique)",
+  "accroche": "Crème, blanche ou isabelle, avec un fin collier noir sur la nuque, la Tourterelle rieuse (ou tourterelle de Barbarie) est la forme domestique d'une petite colombe africaine, élevée en captivité depuis l'Antiquité. Son ancêtre sauvage, la Tourterelle rieuse africaine, vit dans le Sahel et dans le sud-ouest de la péninsule Arabique, où elle se nourrit de graines d'herbes. Douce, roucoulante et très facile à vivre, elle convient parfaitement aux débutants qui disposent d'une grande volière ou d'une cage spacieuse.",
+  "filtres": [
+    "Couple",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Columbidae",
+  "genre": "Streptopelia",
+  "milieu": "Autres oiseaux",
+  "regne": "Oiseaux",
+  "type": "Colombe",
+  "image": "images/tourterelle-rieuse.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Forme domestique élevée dans le monde entier ; ancêtre sauvage : Sahel africain (de la Mauritanie à la Somalie) et sud-ouest de la péninsule Arabique",
+    "biotope": "L'ancêtre sauvage fréquente les savanes sèches, les lisières et les zones cultivées proches de l'eau ; la forme domestique vit en volière ou en grande cage."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "26 à 30 cm",
+    "poids": "Environ 130 à 166 g",
+    "esperanceDeVie": "Environ 10 à 15 ans en captivité (estimation d'éleveurs ; peu de données publiées)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Aucune différence visible ; le mâle roucoule et fait la révérence, la femelle est un peu plus calme. Le sexage fiable repose sur le comportement ou sur un test ADN."
+  },
+  "parametresHabitat": {
+    "logement": "Grande cage d'au moins 80 × 50 × 50 cm pour un couple, de préférence une volière ; prévoir des perchoirs larges et un espace de vol horizontal.",
+    "temperature": "10 - 28 °C ; supporte le froid sec s'il est abrité du vent et de la pluie, mais craint l'humidité.",
+    "eclairage": "Lumière naturelle ; 10 à 12 heures de jour.",
+    "substrat": "Sable, litière pour oiseaux ou fond lavable, changé régulièrement (l'espèce produit beaucoup de fientes).",
+    "equipement": "Perchoirs larges, plateformes ou paniers de nidification, baignoire peu profonde, mangeoires et abreuvoirs facilement nettoyables."
+  },
+  "comportement": {
+    "sociabilite": "Paisible et sociable : vit en couple fidèle, roucoule beaucoup et supporte bien la compagnie humaine. Les mâles peuvent se montrer agressifs entre eux en période de reproduction.",
+    "tailleGroupe": "Un couple ; ne pas mélanger plusieurs mâles dans un espace réduit.",
+    "cohabitation": "Compatible avec d'autres oiseaux de volière calmes de grande taille ; éviter les espèces agressives ou nerveuses."
+  },
+  "amenagement": "Plateformes et paniers à différents niveaux, perchoirs larges, bain régulier, abri contre le vent et la pluie. Le sol propre et sec limite les maladies.",
+  "alimentation": "Granivore : mélange de graines pour colombes et tourterelles (millet, blé, alpiste, petits pois), complété par du grit, de l'os de seiche et de la verdure fraîche. Eau propre à volonté. Éviter l'avocat, le chocolat, la caféine, l'alcool et les aliments très gras ou salés.",
+  "reproduction": "La femelle pond 2 œufs blancs, couvés par les deux parents pendant environ 13 à 15 jours. Les jeunes quittent le nid vers 15 jours et deviennent très vite indépendants ; le couple peut enchaîner plusieurs pontes par an.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce domestique, absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Kcorena",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:African_Collared_Dove.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Tourterelle_rieuse"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/African_collared_dove"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Lachtaube"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Streptopelia_roseogrisea"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Streptopelia_roseogrisea"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2495688"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/2966"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177145"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/afcdov1"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/tourterelle.rieuse.html"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/dove-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tourterelle-rieuse-2.jpg",
+      "legende": "Portrait",
+      "auteur": "Гурьева Светлана",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Streptopelia-roseogrisea.jpg"
+    },
+    "droite": {
+      "image": "images/tourterelle-rieuse-3.jpg",
+      "legende": "Sur son nid, avec un poussin",
+      "auteur": "Linita Kappetijn",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Streptopelia_risoria,_broeiend,_a,_Paarl.jpg"
+    }
+  }
+}

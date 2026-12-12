@@ -1,0 +1,105 @@
+{
+  "nom": "Escargot de Sulawesi (lapin orange)",
+  "nomScientifique": "Tylomelania towutensis",
+  "accroche": "Grand escargot conique à la coquille orange, noire ou jaune selon la variété, avec deux antennes qui évoquent des oreilles de lapin, d'où son nom d'« escargot lapin ». Les Tylomelania sont endémiques de Sulawesi (Indonésie) ; T. towutensis n'existe que dans le lac Towuti, un lac chaud et minéralisé. Calme et lent, il est apprécié pour son allure et pour sa reproduction par naissance d'un seul petit à la fois.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore",
+    "Détritivore"
+  ],
+  "famille": "Pachychilidae",
+  "genre": "Tylomelania",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/tylomelania.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie / Océanie — lac Towuti, lacs de Malili (Sulawesi, Indonésie)",
+    "biotope": "Lacs de Sulawesi (système des lacs de Malili) : eaux chaudes et minéralisées, fonds de roches et de sable."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 6 cm (coquille de 6 cm de haut environ)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond, roches et décor",
+    "dimorphismeSexuel": "Sexes séparés, sans dimorphisme visible."
+  },
+  "parametresEau": {
+    "volumeMinimum": "50 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base",
+    "temperature": "26 - 30 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "6 - 15 °dGH",
+    "kh": "4 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec les poissons et les crevettes paisibles ; éviter les poissons agressifs ou les espèces d'eau froide."
+  },
+  "amenagement": "Roches, bois, sable et cachettes ; eau chaude, bien minérale et stable ; couvercle conseillé.",
+  "alimentation": "Biofilm, algues, détritus ; compléter avec des légumes blanchis, des granulés ou des feuilles mortes.",
+  "reproduction": "Ovovivipare : la femelle donne naissance à un seul jeune à la fois, déjà formé. Les naissances sont espacées ; la croissance est lente.",
+  "sources": {
+    "photo": {
+      "auteur": "Bschlund",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tylomelania_towutensis.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Tylomelania_towutensis"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=738573"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8267427"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7CZWC"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/739209"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand, genre Tylomelania)",
+        "lien": "https://de.wikipedia.org/wiki/Tylomelania"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Tylomelania)",
+        "lien": "https://en.wikipedia.org/wiki/Tylomelania"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tylomelania-2.jpg",
+      "legende": "Tylomelania towutensis",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tylomelania_towutensis_01.JPG"
+    },
+    "droite": {
+      "image": "images/tylomelania-3.jpg",
+      "legende": "Tylomelania sp.",
+      "auteur": "Jarne Colman",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tylomelania_sp.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "nom": "Crevette Amano",
+  "nomScientifique": "Caridina multidentata",
+  "accroche": "Grande et robuste pour une crevette d'aquarium, l'Amano doit sa popularité à Takashi Amano lui-même, le père fondateur de l'aquascaping, qui l'utilisait pour nettoyer ses bacs plantés des pires algues filamenteuses. Dans les rivières du Japon et de Taïwan, ses larves doivent impérativement rejoindre une eau saumâtre pour survivre, ce qui rend sa reproduction en aquarium d'eau douce quasiment impossible. Véritable aspirateur à algues, c'est l'alliée indispensable de tout bac planté qui déborde un peu trop.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Herbivore / Algivore",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Atyidae",
+  "genre": "Caridina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "image": "images/crevette-amano.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Sud-ouest du Japon (dont la rivière Yamato) et Taïwan",
+    "biotope": "Cours d'eau et rivières d'Asie tropicale à tempérée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 5 cm",
+    "esperanceDeVie": "3 ans et plus (jusqu'à 8 ans ou davantage selon certaines sources)",
+    "zoneDeNage": "Fond et végétation",
+    "dimorphismeSexuel": "Femelle plus grande et plus large, avec une ligne de points le long du dos souvent segmentée ; mâle plus fin avec une ligne continue."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac avec nombreuses cachettes (racines, plantes, litière de feuilles)",
+    "temperature": "16 - 28 °C",
+    "pH": "6.5 - 7.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, grégaire, discrète",
+    "tailleGroupe": "Groupe d'au moins 5 individus",
+    "cohabitation": "Excellente avec la plupart des poissons calmes. Très appréciée pour son rôle de nettoyeuse d'algues (algues filamenteuses, algues vertes et biofilm)."
+  },
+  "amenagement": "Cachettes nombreuses, végétation, feuilles mortes en décomposition qui complètent son régime alimentaire.",
+  "alimentation": "Omnivore détritivore et algivore. Algues et biofilm naturels, complétés par des granulés et légumes blanchis.",
+  "reproduction": "Espèce amphidrome : les larves écloses en eau douce doivent impérativement rejoindre une eau saumâtre ou salée pour se développer, sans quoi elles meurent en quelques jours. Reproduction donc pratiquement impossible en aquarium d'eau douce fermé — les individus vendus sont presque tous pêchés en milieu naturel ou élevés en écloserie spécialisée.",
+  "sources": {
+    "photo": {
+      "auteur": "Atulbhats",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Amano_Shrimp.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/crustacea/caridina-multidentata"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Caridina_multidentata"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Caridina_multidentata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Amanogarnele"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-255-caridina-multidentata.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crevette-amano-2.jpg",
+      "legende": "Caridina multidentata",
+      "auteur": "Richard Bartz",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Caridina_multidentata_close.jpg"
+    },
+    "droite": {
+      "image": "images/crevette-amano-3.jpg",
+      "legende": "Femelle",
+      "auteur": "Jolielover",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pregnant_Caridina_multidentata_in_captivity_January_2025.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

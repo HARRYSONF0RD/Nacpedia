@@ -1,0 +1,124 @@
+{
+  "nom": "Exodon (tétra mangeur d'écailles)",
+  "nomScientifique": "Exodon paradoxus",
+  "famille": "Characidae",
+  "genre": "Exodon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/exodon-tetra-mangeur-d-ecailles.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Une ligne noire et deux taches sombres sur un corps argenté aux nageoires jaune orangé : c'est l'Exodon, le seul membre de son genre, dont les dents saillantes lui servent à arracher les écailles d'autres poissons. Il vit en bancs dans les rivières à fond sableux qui traversent les savanes du bassin de l'Amazone, de l'Orénoque et des Guyanes. Fascinant mais pas un poisson de communauté : il se garde en grand groupe, seul dans un grand bac.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — Amazonie brésilienne (bassins de l'Araguaia et du Tocantins), Orénoque, Rio Branco et haut Essequibo (Brésil, Colombie, Guyana, Venezuela)",
+    "biotope": "Rivières peu profondes à fond sableux et courant, souvent dans des zones de rapides, qui traversent des savanes et des prairies."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 7,5 cm (SL d'après FishBase ; jusqu'à 15 cm signalés par SeriouslyFish)",
+    "esperanceDeVie": "Non précisée par les sources consultées",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Les mâles adultes sont plus minces que les femelles et ont des rayons de nageoires dorsale et anale un peu allongés."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 250 litres pour un groupe",
+    "dimensionsBacMin": "Bac d'au moins 120 × 45 cm",
+    "temperature": "23 - 28 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "0 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Mange les écailles et les nageoires des poissons argentés ou brillants, même plus gros que lui ; les poissons sans écailles ou peu réfléchissants sont généralement épargnés.",
+    "tailleGroupe": "Au moins 12 individus (25 à 50 dans un grand bac) ; en petit groupe, ils s'attaquent entre eux jusqu'à ce qu'il n'en reste qu'un.",
+    "cohabitation": "Pas un poisson de communauté : de préférence seul en bac d'espèce ; certains éleveurs l'ont réussi avec des loches, des loricariidés et de grands characidés comme les Anostomus, avec un résultat toujours imprévisible. L'ajouter en dernier."
+  },
+  "amenagement": "Sable fin, racines et branches ; bac très planté pour offrir des refuges aux individus harcelés ; filtration très efficace (grand groupe) ; couvercle bien ajusté.",
+  "alimentation": "Carnivore : vers de vase, crevettes hachées, moules, vers de terre, filets de poisson ; accepte aussi les aliments secs. Veiller à ce que les voisins mangent assez : ce sont des mangeurs voraces.",
+  "reproduction": "Pond en dispersant ses œufs sur le fond ; reproduction réussie mais rare et difficile à cause de l'agressivité ; bac de ponte d'environ 60 × 30 cm avec touffes de plantes fines ou maillage ; eau douce et légèrement acide (pH 6,0 à 6,5) ; retirer les adultes dès la ponte ; éclosion en 2 à 3 jours.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Clinton &amp; Charles Robertson",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Exodon_paradoxus2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Exodon_paradoxus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Bucktooth_tetra"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zweitupfen-Raubsalmler"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Exodon_paradoxus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Exodon_paradoxus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Exodon_paradoxus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Exodon_paradoxus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354407"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/520994"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=162857"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/exodon-paradoxus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Exodon-paradoxus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/exodon-tetra-mangeur-d-ecailles-2.jpg",
+      "legende": "Exodon paradoxus",
+      "auteur": "Jonathan (Jon) Armbruster",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:DSCN6064_(6260740474).jpg"
+    },
+    "droite": {
+      "image": "images/exodon-tetra-mangeur-d-ecailles-3.jpg",
+      "legende": "Exodon paradoxus",
+      "auteur": "Ltshears - Trisha M Shears",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bucktoothed_Tetra_Image_001.jpg"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "nom": "Lindernia à feuilles rondes",
+  "nomScientifique": "Lindernia rotundifolia",
+  "famille": "Linderniaceae",
+  "genre": "Lindernia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-lindernia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Avec ses petites feuilles rondes vert clair disposées bien serrées le long de la tige, la Lindernia à feuilles rondes forme une colonne dense du plus bel effet au second plan d'un aquascape. Elle pousse naturellement sur les berges sablonneuses des cours d'eau d'Inde, du Sri Lanka et des îles de l'océan Indien, où elle produit de délicates fleurs blanches tachetées de bleu lorsqu'elle émerge de l'eau. Simple et peu exigeante, c'est une excellente plante à tige pour qui débute, acceptant la plupart des conditions d'eau sans faire de caprices.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "CO2 recommandé",
+    "Lumière forte"
+  ],
+  "origine": {
+    "region": "Inde, Sri Lanka, Bangladesh et îles de l'océan Indien (Madagascar, Maurice, Réunion) — berges sablonneuses de cours d'eau",
+    "biotope": "Zones humides et berges exposées au soleil, pousse aussi bien émergée qu'immergée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 30 cm et plus",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tige dressée à feuilles rondes opposées, ramifiée"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte (feuillage plus dense sous forte lumière)",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou gravier standard",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille régulière recommandée pour conserver une touffe compacte et éviter qu'elle ne devienne trop haute"
+  },
+  "compatibilite": "Bonne plante de communauté, compatible avec la majorité des poissons et crevettes d'eau douce.",
+  "fertilisation": "Besoins modérés en nutriments de base ; le CO2 améliore nettement la croissance.",
+  "multiplication": "Bouturage de tête : couper une portion de tige avec plusieurs nœuds et la replanter.",
+  "sources": {
+    "photo": {
+      "auteur": "Vinayaraj",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lindernia_rotundifolia_01.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/4468/4468"
+      },
+      {
+        "nomSite": "Wikipédia (genre Lindernia, pas de fiche FR dédiée à l'espèce)",
+        "lien": "https://en.wikipedia.org/wiki/Lindernia"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/lindernia-rotundifolia"
+      },
+      {
+        "nomSite": "Plants of the World Online (Kew)",
+        "lien": "https://powo.science.kew.org/results?q=Lindernia%20rotundifolia"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lindernia-5.jpg",
+      "legende": "Lindernia rotundifolia (Kerala, Inde)",
+      "auteur": "Nativeplants garden",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lindernia_rotundifolia_4.jpg"
+    },
+    "droite": {
+      "image": "images/plante-lindernia-3.jpg",
+      "legende": "Lindernia rotundifolia",
+      "auteur": "Vinayaraj",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lindernia_rotundifolia_03.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

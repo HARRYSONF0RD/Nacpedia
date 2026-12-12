@@ -1,0 +1,108 @@
+{
+  "nom": "Triops",
+  "nomScientifique": "Triops cancriformis",
+  "famille": "Triopsidae",
+  "genre": "Triops",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Autres crustacés",
+  "acces": "beta",
+  "image": "images/triops.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Avec son bouclier en demi-sphère et ses deux « queues » filiformes, le triops évoque un petit crabe fossile : l'espèce européenne appartient à une lignée presque inchangée depuis plus de 100 millions d'années. Il vit dans les mares temporaires d'Europe, du Moyen-Orient et d'Inde, et ses œufs résistent à la sécheresse. Menacé et protégé dans plusieurs pays, il s'élève en kit avec des œufs issus d'élevage.",
+  "filtres": [
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Europe, Moyen-Orient et Inde (mares temporaires)",
+    "biotope": "Mares et flaques temporaires dépourvues de prédateurs ; les œufs résistent au dessèchement."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 6 cm (jusqu'à 11 cm dans la nature)",
+    "esperanceDeVie": "2 à 3 mois",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Femelles et mâles proches ; la femelle porte les œufs dans sa carapace."
+  },
+  "parametresEau": {
+    "volumeMinimum": "5 Litres",
+    "dimensionsBacMin": "Bac d'élevage de 20 × 15 cm minimum",
+    "temperature": "20 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "4 - 12 °dGH",
+    "kh": "2 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Peu sociable, cannibale",
+    "tailleGroupe": "Quelques individus de même taille",
+    "cohabitation": "À maintenir seul ou avec des animaux qu'il ne peut pas manger."
+  },
+  "amenagement": "Eau non chlorée, sable fin, éclairage chaud, peu de décor.",
+  "alimentation": "Omnivore : granulés, légumes, daphnies, petits morceaux de nourriture carnée.",
+  "reproduction": "La femelle dépose ses œufs dans le sable, qui éclosent après dessèchement puis réhydratation ; cycle très rapide.",
+  "sources": {
+    "photo": {
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Triops_cancriformis_spain_green_02.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Triops_cancriformis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Triops_cancriformis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Triops_cancriformis"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1561224"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2235058"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/58WLK"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=684680"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/60408"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/triops-2.jpg",
+      "legende": "Triops cancriformis",
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Triops_cancriformis_spain_green_05.jpg"
+    },
+    "droite": {
+      "image": "images/triops-3.jpg",
+      "legende": "Triops cancriformis",
+      "auteur": "John Alan Elson",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:5Beni-KabutoEbiAlbinofeeding.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

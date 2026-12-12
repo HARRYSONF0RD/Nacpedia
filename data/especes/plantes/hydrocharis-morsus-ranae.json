@@ -1,0 +1,109 @@
+{
+  "nom": "Morène",
+  "nomScientifique": "Hydrocharis morsus-ranae",
+  "famille": "Hydrocharitaceae",
+  "genre": "Hydrocharis",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-hydrocharis.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses petites feuilles rondes et luisantes flottent en rosettes sur l'eau, avec de minuscules fleurs blanches. La morène, dont le nom latin signifie « morsure de grenouille », est une plante flottante d'Europe qui hiverne sous forme de bourgeons au fond de l'eau. En Amérique du Nord, elle est envahissante ; en Europe, elle est utilisée en bassin.",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe et Asie occidentale (originaire) ; introduite en Amérique du Nord",
+    "biotope": "Mares, étangs et canaux d'eau douce calmes, plante flottante libre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Rosettes de 3 à 6 cm, racines de 10 à 30 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante en surface",
+    "modeDeCroissance": "Rosette flottante avec stolons et turions d'hiver"
+  },
+  "parametresEau": {
+    "temperature": "5 - 25 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Éclaircir régulièrement ; ne jamais la relâcher en Amérique du Nord."
+  },
+  "compatibilite": "Idéale pour les poissons d'eau froide et les alevins.",
+  "fertilisation": "Prélève ses nutriments dans l'eau.",
+  "multiplication": "Stolons et turions d'hiver ; elle est envahissante en dehors de son aire d'origine.",
+  "sources": {
+    "photo": {
+      "auteur": "Ayotte, Gilles, 1948-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocharis_morsus-ranae_15-p.bot-hydro.morsu-02.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Mor%C3%A8ne"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Hydrocharis_morsus-ranae"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hydrocharis_morsus-ranae"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3N63F"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5329266"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=503098"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/81600"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Froschbiss"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hydrocharis-2.jpg",
+      "legende": "Hydrocharis morsus-ranae",
+      "auteur": "Aleksey Baushev",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocharis_morsus-ranae_152246012.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hydrocharis-3.jpg",
+      "legende": "Hydrocharis morsus-ranae",
+      "auteur": "Ryan Hodnett",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:European_Frog-Bit_(Hydrocharis_morsus-ranae)_-_Norfolk_County,_Ontario_2019-06-09.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

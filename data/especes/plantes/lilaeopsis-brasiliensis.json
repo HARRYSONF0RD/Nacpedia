@@ -1,0 +1,91 @@
+{
+  "nom": "Micro sword",
+  "nomScientifique": "Lilaeopsis brasiliensis",
+  "famille": "Apiaceae",
+  "genre": "Lilaeopsis",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "image": "images/plante-lilaeopsis.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Avec ses fines lames dressées qui ressemblent à une mini-épée, le Micro sword forme un gazon dense du plus bel effet dans un aquascape soigné. Cette petite plante originaire d'Amérique du Sud appartient étonnamment à la même famille botanique que la carotte et le persil, malgré son allure de graminée. Belle mais exigeante en lumière intense et en CO2 pour former un vrai tapis compact plutôt que de pousser en hauteur, elle demande un peu plus d'expérience que les autres plantes de premier plan.",
+  "filtres": [
+    "Premier plan",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — Argentine (province de Buenos Aires), sud-est du Brésil, Paraguay",
+    "biotope": "Berges de cours d'eau et zones humides peu profondes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 7 cm en tapis sous forte lumière",
+    "vitesseCroissance": "Lente à moyenne",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Lames fines dressées en gazon, se propage par stolons"
+  },
+  "parametresEau": {
+    "temperature": "15 - 26 °C (tolère des eaux plus fraîches)",
+    "pH": "5.5 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "1 - 10 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif riche, petites touffes (environ 1/8 de godet) plantées à quelques centimètres d'écart, en plein découvert sans ombre d'autres plantes",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille occasionnelle pour maintenir une hauteur homogène du tapis"
+  },
+  "compatibilite": "Tolère de légères concentrations de sel, utilisable en bac légèrement saumâtre ou en bassin extérieur. Compatible avec la plupart des poissons et crevettes paisibles.",
+  "fertilisation": "Besoins élevés en nutriments et en fer, eau riche nécessaire pour un bon développement du tapis.",
+  "multiplication": "Division des touffes ; se propage lentement par stolons qui colonisent le substrat environnant.",
+  "sources": {
+    "photo": {
+      "auteur": "Daderot",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lilaeopsis_brasiliensis_-_Victoriahuset,_Bergianska_tr%C3%A4dg%C3%A5rden_-_Stockholm,_Sweden_-_DSC00261.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/lilaeopsis-brasiliensis-009/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Lilaeopsis_brasiliensis"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/Lilaeopsis-brasiliensis"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/lilaeopsis-brasiliensis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lilaeopsis-2.jpg",
+      "legende": "Lilaeopsis brasiliensis",
+      "auteur": "Averater",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lilaeopsis_brasiliensis_flower_(1).jpg"
+    },
+    "droite": {
+      "image": "images/plante-lilaeopsis-3.jpg",
+      "legende": "Lilaeopsis brasiliensis",
+      "auteur": "Averater",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lilaeopsis_brasiliensis_flower_(2).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

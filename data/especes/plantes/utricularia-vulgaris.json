@@ -1,0 +1,124 @@
+{
+  "nom": "Utriculaire commune",
+  "nomScientifique": "Utricularia vulgaris",
+  "famille": "Lentibulariaceae",
+  "genre": "Utricularia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-utricularia-vulgaris.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Cette grande utriculaire n'a pas de racines : libre dans l'eau, elle développe en un été des tiges de plus d'un mètre garnies de feuilles finement découpées et de petites vésicules piégeuses. L'utriculaire commune est présente en Europe et en Asie, et forme des bourgeons d'hiver (turions) qui coulent au fond. Elle est adaptée aux bassins et bacs d'eau fraîche acide, mais capture aussi les alevins.",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe et Asie",
+    "biotope": "Eaux douces stagnantes, mares, tourbières ; fleurs jaunes de avril à août."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 100 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante libre",
+    "modeDeCroissance": "Tiges immergées sans racines, feuilles découpées avec vésicules-pièges"
+  },
+  "parametresEau": {
+    "temperature": "5 - 24 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 10 °dGH",
+    "kh": "0 - 6 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante dans la colonne d'eau",
+    "taille": "Éclaircir les tiges ; elle forme des turions en hiver."
+  },
+  "compatibilite": "À éviter avec des alevins et de très petites crevettes qu'elle peut capturer.",
+  "fertilisation": "Très peu de nutriments ; éviter les engrais, elle se nourrit par ses pièges.",
+  "multiplication": "Turions d'hiver, fragmentation de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20180608Utricularia_vulgaris1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Utricularia_vulgaris"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Utricularia_vulgaris"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Utricularia_vulgaris"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7F59F"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3172427"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=34445"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/154150"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Gew%C3%B6hnlicher_Wasserschlauch"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-utricularia-vulgaris-2.jpg",
+      "legende": "Utricularia vulgaris",
+      "auteur": "Leonhard Lenz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Close_up_of_Utricularia_vulgaris_flowers_in_the_Teufelsbruch_swamp_01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-utricularia-vulgaris-3.jpg",
+      "legende": "Utricularia vulgaris",
+      "auteur": "Len Worthington",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Greater_Bladderwort_Utricularia_vulgaris_(6171429243).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "France (de nombreuses régions)",
+        "interdit": [
+          "cueillette",
+          "arrachage",
+          "transport",
+          "vente"
+        ],
+        "precision": "Espèce protégée au niveau régional dans de nombreuses régions : vérifier la liste de la région.",
+        "source": {
+          "nom": "Utricularia vulgaris (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Utricularia_vulgaris"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

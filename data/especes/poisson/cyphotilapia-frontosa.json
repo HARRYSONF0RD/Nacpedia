@@ -1,0 +1,133 @@
+{
+  "nom": "Frontosa",
+  "nomScientifique": "Cyphotilapia frontosa",
+  "famille": "Cichlidae",
+  "genre": "Cyphotilapia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/frontosa.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Une bosse frontale, des barres noires nettes sur un corps bleu pâle et une démarche posée : le Frontosa est un grand cichlidé majestueux du lac Tanganyika. Il vit en grandes agrégations qui peuvent compter plus de mille individus, souvent sur des fonds rocheux entre 6 et 120 mètres de profondeur. Magnifique mais très grand et à croissance lente, il demande un bac d'au moins deux mètres et un groupe d'au moins cinq individus.",
+  "filtres": [
+    "Grégaire",
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Est — nord du lac Tanganyika (RD Congo, Burundi, Tanzanie)",
+    "biotope": "Zones rocheuses sédimentées, de 6 à 120 mètres de profondeur, souvent entre des blocs avec des plages de substrat meuble ; l'espèce forme de grandes agrégations."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 25 cm (SL) selon SeriouslyFish ; jusqu'à 33 cm d'après Wikipédia",
+    "esperanceDeVie": "Plus de 25 ans en aquarium d'après Wikipédia",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus grand, avec une bosse frontale plus marquée et des nageoires plus longues ; la femelle est plus petite."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 860 litres (bac de 240 cm de long)",
+    "dimensionsBacMin": "Bac d'au moins 240 × 60 × 60 cm ; davantage de largeur et surtout de profondeur est recommandé",
+    "temperature": "23 - 27 °C",
+    "pH": "8.0 - 9.0",
+    "gh": "10 - 25 °dGH",
+    "kh": "Non précisé (eau dure et alcaline stable)"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, avec une hiérarchie de dominance au sein du groupe ; calme mais pas toujours pacifique envers les poissons plus petits.",
+    "tailleGroupe": "Un groupe d'au moins 5 individus dans un grand bac.",
+    "cohabitation": "Avec d'autres cichlidés du Tanganyika de taille comparable ou plus petits, mais pas trop timides ; jamais avec des espèces qui tiendraient dans sa bouche."
+  },
+  "amenagement": "Sable fin en fond, piles de roches en grottes et grands espaces dégagés ; eau alcaline et très stable, changements d'eau réguliers.",
+  "alimentation": "Carnivore : petits poissons et crustacés en nature ; en aquarium, granulés pour cichlidés carnivores, moules, crevettes et poissons en petits morceaux ; éviter de trop nourrir.",
+  "reproduction": "Incubateur buccal : la femelle garde les œufs puis les alevins dans sa bouche pendant plusieurs semaines. Reproduction possible mais lente ; maturité vers 3 à 4 ans.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cyphotilapia_frontosa_-_Karlsruhe_Zoo_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Cyphotilapia_frontosa"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cyphotilapia_frontosa"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Tanganjika-Beulenkopf"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Cyphotilapia_frontosa"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Cyphotilapia_frontosa"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cyphotilapia_frontosa"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2373233"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/98887"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169908"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/33GM5"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/cyphotilapia-frontosa/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Cyphotilapia-frontosa.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018473"
+      },
+      {
+        "nomSite": "Animal Diversity Web",
+        "lien": "https://animaldiversity.org/accounts/Cyphotilapia_frontosa/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/frontosa-2.jpg",
+      "legende": "Cyphotilapia frontosa",
+      "auteur": "Maha Dinesh",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Frontosa_Cichlid.JPG"
+    },
+    "droite": {
+      "image": "images/frontosa-3.jpg",
+      "legende": "Cyphotilapia frontosa",
+      "auteur": "Hectonichus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cichlidae_-_Cyphotilapia_frontosa.JPG"
+    }
+  }
+}

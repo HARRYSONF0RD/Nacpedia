@@ -1,0 +1,99 @@
+{
+  "nom": "Discus",
+  "nomScientifique": "Symphysodon aequifasciatus",
+  "accroche": "Rond, haut et plat comme une pièce de monnaie géante, le Discus est considéré par beaucoup comme le plus beau poisson d'aquarium d'eau douce. Dans les eaux calmes et chaudes de l'Amazonie, ses alevins se nourrissent directement du mucus sécrété par la peau de leurs deux parents — un comportement rare, partagé avec une trentaine d'espèces de cichlidés. Magnifique mais très exigeant sur la qualité et la chaleur de l'eau, c'est une espèce réservée aux aquariophiles expérimentés.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Symphysodon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/discus.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Bassin amazonien, surtout au Brésil (aire variable selon les auteurs, la classification du genre étant débattue)",
+    "biotope": "Eaux calmes et profondes des zones de remous le long des berges, très chaudes, acides et pauvres en minéraux, riches en racines immergées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "13 à 15 cm à l'état sauvage, jusqu'à 20 cm en élevage",
+    "esperanceDeVie": "10 à 12 ans (jusqu'à 15 ans en conditions idéales)",
+    "zoneDeNage": "Pleine eau, zones calmes avec structures verticales",
+    "dimorphismeSexuel": "Très difficile à différencier ; légère différence de la papille génitale visible seulement en période de reproduction."
+  },
+  "parametresEau": {
+    "volumeMinimum": "300 Litres (en groupe)",
+    "dimensionsBacMin": "Bac haut (60 cm minimum), nombreuses racines",
+    "temperature": "26 - 30 °C, 28-30 °C conseillés (parmi les plus élevées de l'aquariophilie d'eau douce)",
+    "pH": "5.5 - 6.8",
+    "gh": "1 - 8 °dGH",
+    "kh": "0 - 4 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, calme mais sensible, établit une hiérarchie de groupe",
+    "tailleGroupe": "Groupe de 6 individus minimum pour diluer la hiérarchie",
+    "cohabitation": "Cohabitation délicate : privilégier d'autres poissons amazoniens calmes tolérant une eau très chaude (Corydoras sterbai, certains characidés). À éviter avec toute espèce turbulente ou stressante."
+  },
+  "amenagement": "Eau irréprochable avec changements fréquents, racines, peu de décor au sol : maintenance exigeante réservée aux aquariophiles expérimentés.",
+  "alimentation": "Omnivore à tendance carnivore. Nourriture vivante ou congelée de qualité, paillettes spécifiques Discus.",
+  "reproduction": "Pondeur sur support vertical (racine, feuille). Particularité rare (partagée avec quelques cichlidés comme les Uaru) : les deux parents nourrissent les alevins avec leur mucus cutané (le « laitage »).",
+  "sources": {
+    "photo": {
+      "auteur": "Brian Gratwicke",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Blue_Discus_fish_Symphysodon_aequifasciatus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/symphysodon-aequifasciatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/symphysodon-aequifasciatus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Discus_(poisson)"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Symphysodon"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Symphysodon-aequifasciatus.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-487-symphysodon-aequifasciatus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/discus-orange.jpg",
+      "legende": "Variété orange",
+      "auteur": "Brian Gratwicke",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Orange_Discus_fish_Symphysodon_aequifasciatus.jpg"
+    },
+    "droite": {
+      "image": "images/discus-brun.jpg",
+      "legende": "Variété brune (sauvage)",
+      "auteur": "Brian Gratwicke",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Brown_Discus_Symphysodon_aequifasciatus.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

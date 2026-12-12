@@ -1,0 +1,100 @@
+{
+  "nom": "Porte-épée",
+  "nomScientifique": "Xiphophorus hellerii",
+  "accroche": "Reconnaissable entre tous grâce au prolongement en forme d'épée qui orne la nageoire caudale du mâle, le Porte-épée est un cousin proche du Platy. Dans les rivières d'Amérique centrale, cette épée n'a aucune fonction défensive : elle sert surtout à séduire les femelles et à s'imposer face aux autres mâles. Robuste et vivipare comme ses cousins Poeciliidés, c'est un poisson facile qui se reproduit sans effort en aquarium.",
+  "filtres": [
+    "Surface",
+    "Pleine eau",
+    "Omnivore",
+    "Grégaire"
+  ],
+  "famille": "Poeciliidae",
+  "genre": "Xiphophorus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/porte-epee.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique centrale, versant atlantique — sud-est du Mexique, centre du Guatemala, sud du Belize, nord-ouest du Honduras",
+    "biotope": "Rivières à courant modéré, eaux claires, bien végétalisées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 12 cm (mâle, épée comprise), 10 à 14 cm (femelle)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Très marqué : mâle avec un prolongement caudal en forme d'épée et un gonopode ; femelle sans épée, plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "120 Litres",
+    "dimensionsBacMin": "100 x 40 x 40 cm",
+    "temperature": "21 - 26 °C",
+    "pH": "7.0 - 8.3",
+    "gh": "12 - 30 °dGH",
+    "kh": "6 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Pacifique, mais les mâles peuvent se montrer rivaux entre eux",
+    "tailleGroupe": "Ratio d'1 mâle pour 2 à 3 femelles recommandé pour limiter les rivalités et le harcèlement des femelles",
+    "cohabitation": "Bon poisson de communauté, compatible avec Molly et Corydoras ; avec les Platys, risque d'hybridation. Éviter de maintenir plusieurs mâles dans un petit volume."
+  },
+  "amenagement": "Végétation dense, bon espace de nage, zones refuge pour les alevins.",
+  "alimentation": "Omnivore peu exigeant. Paillettes, granulés, compléments végétaux et congelés.",
+  "reproduction": "Vivipare et très prolifique. Gestation de 4 à 5 semaines, alevins immédiatement autonomes à la naissance.",
+  "sources": {
+    "photo": {
+      "auteur": "Wojciech J. Płuciennik",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Xiphophorus_hellerii_red_male_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/xiphophorus-hellerii"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/xiphophorus-hellerii"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Xiphophorus_hellerii"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Green_swordtail"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-276-xiphophorus-hellerii.html"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Xiphophorus-hellerii.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/porte-epee-femelle.jpg",
+      "legende": "Jeune femelle, variété lyretail",
+      "auteur": "Wojciech J. Płuciennik",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Xiphophorus_hellerii_lyretail_young_female_02.jpg"
+    },
+    "droite": {
+      "image": "images/porte-epee-comparaison.jpg",
+      "legende": "Variété rouge et noire",
+      "auteur": "Bartosz Kowalewicz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Xiphophorus_hellerii_-_male_and_female.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

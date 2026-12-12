@@ -1,0 +1,96 @@
+{
+  "nom": "Kribensis",
+  "nomScientifique": "Pelvicachromis pulcher",
+  "accroche": "Avec son ventre rose-violet éclatant, c'est en réalité la femelle Kribensis qui est la plus colorée du couple — un cas assez rare chez les cichlidés. Originaire des ruisseaux forestiers d'Afrique de l'Ouest, elle forme généralement avec son partenaire un couple où les deux parents élèvent ensemble leurs alevins, un comportement parental exemplaire. Facile et coloré, c'est un excellent premier cichlidé pour qui veut découvrir ce groupe de poissons.",
+  "filtres": [
+    "Territorial",
+    "Couple",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Pelvicachromis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/kribensis.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Afrique de l'Ouest — est du Bénin, sud du Nigeria (delta du Niger), ouest du Cameroun",
+    "biotope": "Petits cours d'eau forestiers à courant faible, eaux douces et acides, parfois légèrement saumâtres, nombreuses racines et feuilles mortes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 10 cm (mâle), 6 à 7 cm (femelle)",
+    "esperanceDeVie": "4 à 5 ans",
+    "zoneDeNage": "Fond et basses couches",
+    "dimorphismeSexuel": "Très marqué : femelle au ventre rose-violet vif et aux nageoires arrondies, plus petite et plus colorée que le mâle qui est plus grand aux nageoires pointues."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres (pour un couple)",
+    "dimensionsBacMin": "Bac bas et large, nombreuses cachettes",
+    "temperature": "24 - 27 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "2 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Semi-territorial, forme un couple monogame stable",
+    "tailleGroupe": "Maintien en couple recommandé",
+    "cohabitation": "Compatible avec les characidés paisibles de pleine eau et les Corydoras. Devient territorial en période de reproduction, défendant un périmètre autour du nid."
+  },
+  "amenagement": "Grottes, noix de coco, racines, substrat meuble permettant de creuser.",
+  "alimentation": "Omnivore. Granulés, vers de vase, artémias, compléments végétaux.",
+  "reproduction": "Pondeur en cavité. Les deux parents protègent et élèvent les alevins ensemble : un comportement parental remarquable chez les Cichlidés nains.",
+  "sources": {
+    "photo": {
+      "auteur": "Tino Strauss",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pelvicachromis_pulcher_(male).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/pelvicachromis-pulcher"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/pelvicachromis-pulcher"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pelvicachromis_pulcher"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Pelvicachromis-pulcher.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pelvicachromis_pulcher"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/kribensis-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Tino Strauss",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pelvicachromis_pulcher_(female).jpg"
+    },
+    "droite": {
+      "image": "images/kribensis-comparaison.jpg",
+      "legende": "Comparaison femelle (haut) et mâle (bas)",
+      "auteur": "Tino Strauss",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:P_pulcher_male_female.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

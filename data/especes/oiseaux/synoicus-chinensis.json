@@ -1,0 +1,121 @@
+{
+  "nom": "Caille de Chine",
+  "nomScientifique": "Synoicus chinensis",
+  "accroche": "Le plus petit des galliformes : le mâle de la Caille de Chine (ou caille peinte) arbore un plastron bleu ardoise, un ventre roux, une gorge ornée de noir et de blanc et des pattes orangées ; la femelle est discrète, brune et mouchetée. Elle vit dans les herbes hautes et les prairies humides d'Asie du Sud et du Sud-Est jusqu'en Australie, où elle se cache plus qu'elle ne vole. Facile à vivre et peu bruyante, elle convient aux débutants qui disposent d'une volière ou d'une grande cage bien garnie.",
+  "filtres": [
+    "Couple",
+    "Omnivore",
+    "Diurne"
+  ],
+  "famille": "Phasianidae",
+  "genre": "Synoicus",
+  "milieu": "Autres oiseaux",
+  "regne": "Oiseaux",
+  "type": "Caille de Chine",
+  "image": "images/caille-de-chine.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Sud de la Chine, Asie du Sud et du Sud-Est, Indonésie, Nouvelle-Guinée et Australie ; forme domestique élevée dans le monde entier",
+    "biotope": "Herbes hautes, prairies humides, cultures et lisières de forêts ; elle reste au sol, se cache dans la végétation et s'envole brusquement en cas de danger."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "11 à 15 cm",
+    "poids": "20 à 70 g (environ 40 g)",
+    "esperanceDeVie": "3 à 6 ans en général, jusqu'à 13 ans en captivité",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Très net : le mâle porte un plastron bleu ardoise, un ventre roux et une gorge noire et blanche ; la femelle est brune, mouchetée et sans plastron. Les mutations (argentée, blanche, brune, panachée) existent et ne gênent pas le sexage."
+  },
+  "parametresHabitat": {
+    "logement": "Volière ou cage d'au moins 100 × 40 cm pour un couple, avec un toit bas (l'espèce s'envole verticalement et peut se blesser) et une couche de litière épaisse.",
+    "temperature": "15 - 28 °C ; craint le froid humide et les courants d'air.",
+    "eclairage": "Lumière naturelle ; 12 à 14 heures de jour en élevage (selon la saison).",
+    "substrat": "Litière épaisse (foin, copeaux ou sable) pour gratter et se baigner dans la poussière ; changée régulièrement.",
+    "equipement": "Touffes d'herbe, abris bas, mangeoires et abreuvoirs au sol, bac à sable pour les bains de poussière."
+  },
+  "comportement": {
+    "sociabilite": "Discrète et paisible : vit en couple monogame en captivité ; le mâle appelle la femelle avec des cris répétés et lui offre de la nourriture. Les mâles peuvent se battre entre eux.",
+    "tailleGroupe": "Un couple (un mâle pour une à deux femelles) ; ne pas loger deux mâles ensemble.",
+    "cohabitation": "Cohabite avec de petits oiseaux de volière (diamants, bengalis) car elle vit au sol, à condition que la volière soit assez grande et que les autres oiseaux ne piétinent pas les œufs."
+  },
+  "amenagement": "Volière avec litière épaisse, touffes d'herbes et abris bas ; un bac à sable pour les bains de poussière. Prévoir un plafond bas ou filet souple afin d'éviter les blessures en cas de peur.",
+  "alimentation": "Omnivore : graines pour exotiques (millet, alpiste) et mélange pour cailles, complétés par des insectes, de la verdure, des petits vers et un peu de pâtée aux œufs. Eau propre et grit. Éviter l'avocat, le chocolat, la caféine, l'alcool et les aliments gras ou salés.",
+  "reproduction": "La femelle pond 4 à 7 œufs (parfois 9 ou davantage) au sol, couvés 16 à 18 jours (jusqu'à 23 jours selon les sources). Les poussins sont nidifuges, volent après environ un mois et atteignent la maturité sexuelle vers 3 mois.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "DickDaniels (http://theworldbirds.org/)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Asian_Blue_Quail_RWD.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Caille_peinte"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/King_quail"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zwergwachtel"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Synoicus_chinensis"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Synoicus_chinensis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8082581"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/505884"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1193704"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/blbqua1"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/caille.peinte.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/caille-de-chine-2.jpg",
+      "legende": "Mâle et femelle",
+      "auteur": "S. Rae from Scotland, UK",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Asian_Blue_or_Chinese_Painted_Quail_(Coturnix_chinensis)_captive_-_Flickr_-_S._Rae.jpg"
+    },
+    "droite": {
+      "image": "images/caille-de-chine-3.jpg",
+      "legende": "Mutation claire",
+      "auteur": "DickDaniels (http://carolinabirds.org/)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Chinese_Painted_Quail_RWD12a.jpg"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "nom": "Patelle d'eau douce",
+  "nomScientifique": "Septaria porcellana",
+  "famille": "Neritidae",
+  "genre": "Septaria",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/patelle-d-eau-douce.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un petit capuchon ovale brun-jaune orné de triangles noirs ou violet rosé : la patelle d'eau douce ressemble à une patelle de mer, mais c'est un escargot néritidé d'eau douce. On la trouve en eau douce courante ou stagnante, sur les pierres, en Inde, aux Philippines, en Indonésie, en Nouvelle-Guinée et en Nouvelle-Calédonie. Discrète et peu agressive, elle convient aux aquariophiles qui disposent d'un bac propre avec des roches et du courant.",
+  "filtres": [
+    "Solitaire",
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est, Pacifique — Inde, Philippines, Indonésie, Nouvelle-Guinée et Nouvelle-Calédonie",
+    "biotope": "Eaux courantes et stagnantes, sur les pierres, de quelques mètres de la mer jusqu'à 5-6 km à l'intérieur des terres."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Coquille jusqu'à environ 13 mm",
+    "esperanceDeVie": "Non précisée par les sources consultées ; environ 1 à 2 ans en aquarium (estimation d'éleveurs)",
+    "zoneDeNage": "Fond et parois",
+    "dimorphismeSexuel": "Les mâles sont généralement plus petits que les femelles."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 20 litres",
+    "dimensionsBacMin": "Bac d'au moins 30 cm de long, avec pierres et courant",
+    "temperature": "Environ 22 - 28 °C (repère d'usage)",
+    "pH": "Environ 7.0 - 8.0 (repère d'usage)",
+    "gh": "Environ 6 - 12 °dGH (repère d'usage)",
+    "kh": "Environ 3 - 8 °dKH (repère d'usage)"
+  },
+  "comportement": {
+    "sociabilite": "Paisible.",
+    "tailleGroupe": "Un ou plusieurs individus selon le volume.",
+    "cohabitation": "Avec poissons et crevettes paisibles ; éviter les espèces qui mangent les escargots."
+  },
+  "amenagement": "Pierres et bois bien exposés au courant ; eau bien oxygénée et propre.",
+  "alimentation": "Algivore : biofilm et algues sur les pierres.",
+  "reproduction": "Cycle de vie : œufs fixés sur des supports ; informations limitées sur la reproduction en aquarium d'après les sources consultées.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "PD files",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Septaria_porcellana_from_Bonin_Islands.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Septaria_porcellana"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Septaria_porcellana"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7346875"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/360971"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6YHV6"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=818888"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/patelle-d-eau-douce-2.jpg",
+      "legende": "Septaria porcellana",
+      "auteur": "PD files",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Septaria_porcellana_and_egg_capsules_from_Bonin_Islands.JPG"
+    },
+    "droite": {
+      "image": "images/patelle-d-eau-douce-3.jpg",
+      "legende": "Septaria porcellana",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Septaria_porcellana_(MNHN-IM-2000-32812).jpeg"
+    }
+  }
+}

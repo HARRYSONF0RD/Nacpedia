@@ -1,0 +1,133 @@
+{
+  "nom": "Nénuphar jaune",
+  "nomScientifique": "Nuphar lutea",
+  "famille": "Nymphaeaceae",
+  "genre": "Nuphar",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-nuphar.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses grandes feuilles ovales flottent sur l'eau et ses fleurs jaunes, en forme de coupes, dépassent à peine la surface. Le nénuphar jaune est une plante de l'Europe du Nord, de l'Afrique du Nord-Ouest et de l'Asie occidentale, connue et consommée depuis la préhistoire. C'est une plante de bassin ou de grand bac d'eau froide, à rhizome puissant.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe, Afrique du Nord-Ouest et Asie occidentale",
+    "biotope": "Lacs, étangs et rivières lentes, eau douce profonde de 0,5 à 3 m."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles de 10 à 40 cm, rhizome de 3 à 15 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan (bassin)",
+    "modeDeCroissance": "Rhizome épais, feuilles flottantes ovales"
+  },
+  "parametresEau": {
+    "temperature": "5 - 24 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 12 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat vaseux et riche.",
+    "fixation": "Libre dans le substrat (rhizome horizontal)",
+    "taille": "Retirer les feuilles sénescentes ; éviter l'envahissement."
+  },
+  "compatibilite": "Poissons d'eau froide et de bassin ; ombre utile pour les poissons.",
+  "fertilisation": "Engrais racinaire ; eau riche en nutriments.",
+  "multiplication": "Division du rhizome, graines.",
+  "sources": {
+    "photo": {
+      "auteur": "Meneerke bloem",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nuphar_lutea01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Nuphar_lutea"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Nuphar_lutea"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Nuphar_lutea"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4846S"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7551339"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=503968"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/57850"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Gelbe_Teichrose"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-nuphar-2.jpg",
+      "legende": "Nuphar lutea",
+      "auteur": "Manfred Schulenburg",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nuphar_lutea_1_ms.jpg"
+    },
+    "droite": {
+      "image": "images/plante-nuphar-3.jpg",
+      "legende": "Nuphar lutea",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nuphar_lutea_001.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Suisse",
+        "interdit": [
+          "cueillette",
+          "arrachage"
+        ],
+        "precision": "Espèce protégée par l'ordonnance fédérale sur la protection de la nature.",
+        "source": {
+          "nom": "Nuphar lutea (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Nuphar_lutea"
+        }
+      },
+      {
+        "pays": "Autriche (Vienne)",
+        "interdit": [
+          "cueillette",
+          "arrachage"
+        ],
+        "precision": "Strictement protégée à Vienne (ordonnance viennoise sur la protection de la nature).",
+        "source": {
+          "nom": "Nuphar lutea (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Nuphar_lutea"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

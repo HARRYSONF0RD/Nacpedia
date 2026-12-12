@@ -1,0 +1,108 @@
+{
+  "nom": "Crabe arlequin",
+  "nomScientifique": "Geosesarma hagen",
+  "accroche": "Brun foncé avec des pinces et l'arrière de la carapace orange vif et des yeux jaunes, ce petit crabe ressemble à un minuscule diable rouge (« Red Devil »). Il vit à Java, en Indonésie, dans des zones humides entre eau douce et terre, et passe sa vie au bord de l'eau : les jeunes se tiennent plus près de l'eau, les adultes explorent le décor humide. Il demande un paludarium (partie immergée + berge humide), pas un aquarium complet.",
+  "filtres": [
+    "Terrestre",
+    "Omnivore"
+  ],
+  "famille": "Sesarmidae",
+  "genre": "Geosesarma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crabes",
+  "acces": "beta",
+  "image": "images/geosesarma-hagen.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie — île de Java (Indonésie)",
+    "biotope": "Zones humides chaudes mêlant éléments terrestres et eau douce ; ce crabe évite les zones sèches et ne vit pas entièrement dans l'eau, les jeunes y restant plus longtemps pour échapper aux prédateurs."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 7 cm d'envergure de pattes",
+    "esperanceDeVie": "Environ 1,5 à 2 ans",
+    "zoneDeNage": "Berge humide et partie immergée peu profonde",
+    "dimorphismeSexuel": "Dimorphisme sexuel présent : le mâle porte de plus grosses pinces et un abdomen étroit ; la femelle a un abdomen plus large qui abrite les œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres (paludarium)",
+    "dimensionsBacMin": "Paludarium d'environ 40 × 30 cm de base, avec une partie d'eau de quelques centimètres",
+    "temperature": "24 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "4 - 12 °dGH",
+    "kh": "2 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial, parfois agressif entre mâles",
+    "tailleGroupe": "Un couple, ou un petit groupe avec nombreuses cachettes",
+    "cohabitation": "Ne pas associer à des poissons ou à des crevettes dans la partie immergée : il les chasse. À maintenir seul ou avec des cousins du genre."
+  },
+  "amenagement": "Paludarium : zone d'eau peu profonde (3-5 cm) et berge humide en pente douce (liège, bois, mousse, sol sableux) ; humidité élevée, plantes de berge, couvercle bien fermé.",
+  "alimentation": "Omnivore : feuilles mortes, légumes, granulés ou flocons, petits insectes ou crevettes séchées, aliments carnés occasionnels.",
+  "reproduction": "Les femelles portent les œufs sous l'abdomen puis libèrent des juvéniles déjà formés, sans phase larvaire marine. Les jeunes restent proches de l'eau et sont à protéger des adultes.",
+  "sources": {
+    "photo": {
+      "auteur": "Constantin93",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Geosesarma_Hagen.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Geosesarma_hagen"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Geosesarma_hagen"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=881928"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/9030563"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6KBGZ"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/639107"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Geosesarma_hagen"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Geosesarma_hagen"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/geosesarma-hagen-2.jpg",
+      "legende": "Geosesarma hagen",
+      "auteur": "Thue",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Geosesarma_hagen_1.JPG"
+    },
+    "droite": {
+      "image": "images/geosesarma-hagen-3.jpg",
+      "legende": "Geosesarma hagen",
+      "auteur": "Thue",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Geosesarma_hagen_2.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

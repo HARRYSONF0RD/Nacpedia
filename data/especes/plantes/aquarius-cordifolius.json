@@ -1,0 +1,109 @@
+{
+  "nom": "Echinodorus cordifolius",
+  "nomScientifique": "Aquarius cordifolius (anciennement Echinodorus cordifolius)",
+  "famille": "Alismataceae",
+  "genre": "Aquarius",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-echinodorus-cordifolius.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "De grandes feuilles en forme de cœur, parfois marquées de petites lignes translucides, étalées sur de longs pétioles : l'Echinodorus cordifolius est une plante de marais qui s'adapte bien à l'aquarium ou au bassin. On la trouve du sud-est des États-Unis au Paraguay, dans les fossés, mares et zones humides. Sous l'eau elle développe peu de feuilles immergées, ce qui la rend plus adaptée à un grand bac semi-immergé qu'à un petit aquarium.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amériques — du sud-est des États-Unis (du Texas à la Floride) au Paraguay, Antilles, Mexique, Amérique centrale",
+    "biotope": "Marais, marécages, fossés et mares ; pousse aussi bien immergée qu'émergée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 100 cm selon la culture émergée ou immergée",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Rosette de grandes feuilles cordiformes à long pétiole, hampe florale pouvant porter des plantules"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat riche et profond ; engrais racinaire.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les feuilles les plus anciennes ; les feuilles émergées sont plus grandes et plus rigides."
+  },
+  "compatibilite": "Compatible avec la plupart des poissons ; sa taille convient à un grand bac ou un bassin.",
+  "fertilisation": "Gourmande ; engrais racinaire régulier.",
+  "multiplication": "Marcottage des plantules portées par la hampe florale ; division du rhizome.",
+  "sources": {
+    "photo": {
+      "auteur": "Urban",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Echinodorus_cordifolius3.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/echinodorus-cordifolius"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Echinodorus_cordifolius"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Aquarius_cordifolius"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Aquarius_cordifolius"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6DVLC"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5328774"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38900"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/120212"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-echinodorus-cordifolius-2.jpg",
+      "legende": "Aquarius cordifolius",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Echinodorus_cordifolius_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-echinodorus-cordifolius-3.jpg",
+      "legende": "Aquarius cordifolius",
+      "auteur": "Alorin",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Echinodorus_ovalis.png"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

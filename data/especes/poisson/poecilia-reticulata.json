@@ -1,0 +1,100 @@
+{
+  "nom": "Guppy",
+  "nomScientifique": "Poecilia reticulata",
+  "accroche": "Petit poisson aux couleurs et formes de queue infiniment variées selon les lignées, le Guppy est souvent le tout premier poisson qu'un aquariophile débutant adopte. Dans les mares et fossés d'Amérique du Sud et des Caraïbes, il se reproduit si vite et s'adapte à tant de milieux qu'il a été introduit dans plus de 60 pays, souvent pour lutter contre les moustiques, avec un effet quasi nul sur eux et parfois au détriment des poissons locaux. Robuste, prolifique et peu exigeant, c'est l'espèce reine pour découvrir l'aquariophilie.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Poeciliidae",
+  "genre": "Poecilia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/guppy.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Nord-est de l'Amérique du Sud (Venezuela, Guyana, Guyanes, nord du Brésil) et Petites Antilles (Trinité-et-Tobago, Barbade), largement introduit ailleurs dans le monde",
+    "biotope": "Eaux douces à légèrement saumâtres, calmes et peu profondes (mares, fossés, rivières lentes), très végétalisées et bien exposées à la lumière."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm (mâle), 5 à 7 cm (femelle)",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Très marqué : mâle petit et très coloré avec un gonopode (nageoire anale modifiée) ; femelle plus grande, terne, au ventre arrondi."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "60 x 30 x 30 cm",
+    "temperature": "20 - 28 °C",
+    "pH": "6.8 - 8.0",
+    "gh": "10 - 25 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très pacifique, dynamique et grégaire",
+    "tailleGroupe": "Groupe avec un ratio strict d'1 mâle pour 2 à 3 femelles afin de limiter l'épuisement des femelles",
+    "cohabitation": "Compatible avec d'autres petits poissons calmes et invertébrés. À éviter avec les poissons mordeurs de nageoires (certains Barbus)."
+  },
+  "amenagement": "Végétation dense, notamment flottante, pour offrir des zones refuge aux alevins et une bonne luminosité.",
+  "alimentation": "Omnivore opportuniste. Granulés légers, paillettes, nourriture végétale (spiruline) et apports réguliers en proies fraîches ou congelées.",
+  "reproduction": "Vivipare et très prolifique. Gestation de 4 à 6 semaines selon la température (environ 4 semaines à 25 °C), alevins immédiatement autonomes à la naissance. Prévoir des plantes flottantes pour les protéger de la prédation des adultes.",
+  "sources": {
+    "photo": {
+      "auteur": "Carlos Eduardo Joos",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:The_guppy_(51713178218).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/poecilia-reticulata"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/poecilia-reticulata"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Guppy"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Poecilia-reticulata.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Guppy"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-168-poecilia-reticulata.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/guppy-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Guppy_femmina_snake.jpg"
+    },
+    "droite": {
+      "image": "images/guppy-male-moscou.jpg",
+      "legende": "Mâle",
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Guppy_male_moscow.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

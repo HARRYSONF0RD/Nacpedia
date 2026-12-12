@@ -1,0 +1,91 @@
+{
+  "nom": "Hygrophila corymbosa",
+  "nomScientifique": "Hygrophila corymbosa",
+  "famille": "Acanthaceae",
+  "genre": "Hygrophila",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-hygrophila-corymbosa.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Surnommée « plante du temple » pour sa silhouette imposante et ses larges feuilles lancéolées, Hygrophila corymbosa peut dépasser 40 cm de haut et devenir une pièce maîtresse d'arrière-plan. Originaire des zones marécageuses d'Asie du Sud-Est (Malaisie, Thaïlande, Indonésie, Inde), elle pousse naturellement hors de l'eau en bordure de cours d'eau avant d'être totalement submergée en saison des pluies. Peu exigeante et à croissance rapide, elle nécessite des tailles fréquentes mais pardonne facilement les erreurs de débutant, et sa croissance rapide consomme beaucoup de nutriments, ce qui limite la place laissée aux algues.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Malaisie, Thaïlande, Singapour, Indonésie, Inde",
+    "biotope": "Zones marécageuses et berges de cours d'eau, en forme émergée ou immergée selon la saison."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 40+ cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tige dressée, larges feuilles lancéolées opposées"
+  },
+  "parametresEau": {
+    "temperature": "18 - 30 °C",
+    "pH": "5 - 7",
+    "gh": "0 - 30 °dGH",
+    "kh": "2 - 18 °dKH",
+    "lumiere": "Modérée (tiges plus trapues sous forte lumière)",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif riche recommandé pour une croissance optimale",
+    "fixation": "Libre dans le substrat",
+    "taille": "Tailler régulièrement pour contrôler la hauteur ; replanter les boutures de tête"
+  },
+  "compatibilite": "Bonne plante de communauté, utile pour absorber les nitrates et limiter les algues grâce à sa croissance rapide.",
+  "fertilisation": "Profite d'un substrat nutritif riche ; coloration variable du vert au bronze selon la lumière et le fer disponible.",
+  "multiplication": "Bouturage de tête, les boutures s'enracinent rapidement une fois replantées.",
+  "sources": {
+    "photo": {
+      "auteur": "Solidpicture",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_corymbosa.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/4490/4490"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Hygrophila_corymbosa"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/hygrophila-corymbosa"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/hygrophila-corymbosa"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hygrophila-corymbosa-2.jpg",
+      "legende": "Hygrophila corymbosa",
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_corymbosa_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hygrophila-corymbosa-3.jpg",
+      "legende": "Hygrophila corymbosa var. siamensis",
+      "auteur": "Pinpin",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_corymbosa_siamensis.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

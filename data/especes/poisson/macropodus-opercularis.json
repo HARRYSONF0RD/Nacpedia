@@ -1,0 +1,100 @@
+{
+  "nom": "Poisson paradis",
+  "nomScientifique": "Macropodus opercularis",
+  "accroche": "Rayé de bleu et de rouge comme un petit étendard vivant, le Poisson paradis a été l'un des tout premiers poissons tropicaux importés en Europe, dès 1869, bien avant la démocratisation de l'aquariophilie. Dans les mares et rizières d'Asie de l'Est, il tolère des eaux étonnamment fraîches, grâce à son organe labyrinthique qui lui permet de respirer l'air en surface. Magnifique mais extrêmement territorial, un seul mâle peut être maintenu par bac.",
+  "filtres": [
+    "Territorial",
+    "Surface",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Osphronemidae",
+  "genre": "Macropodus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/poisson-paradis.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie de l'Est — Chine (du Yangtsé vers le sud, île de Hainan), Taïwan, nord et centre du Vietnam (introduit en Corée)",
+    "biotope": "Eaux calmes et peu profondes, mares, rizières, canaux ; tolère des températures fraîches. L'un des premiers poissons d'aquarium importés en Europe, dès 1869."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 8 cm (jusqu'à 10 cm nageoires comprises)",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Mâle aux nageoires longues et très colorées (rayures rouges et bleues) ; femelle plus terne et aux nageoires courtes."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "80 x 30 x 30 cm minimum",
+    "temperature": "16 - 26 °C (supporte des eaux plus fraîches, jusqu'à 10 °C selon SeriouslyFish)",
+    "pH": "6.0 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très territorial et agressif, surtout entre mâles",
+    "tailleGroupe": "Un seul mâle par bac sauf très grand volume ; jamais deux mâles ensemble",
+    "cohabitation": "À maintenir seul, en couple, ou avec des poissons robustes ne lui ressemblant pas. Incompatible avec la plupart des espèces calmes ou aux longues nageoires."
+  },
+  "amenagement": "Végétation dense pour délimiter des territoires, couvercle bien ajusté.",
+  "alimentation": "Carnivore. Petites proies vivantes ou congelées (daphnies, artémias, vers de vase).",
+  "reproduction": "Pondeur à nid de bulles, le mâle construit et garde farouchement le nid puis les alevins.",
+  "sources": {
+    "photo": {
+      "auteur": "Daniella Vereeken",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:DV_Paradise_fish_male_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/macropodus-opercularis"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/macropodus-opercularis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Macropodus_opercularis"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Macropodus-opercularis.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-879-macropodus-opercularis.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Paradise_fish"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-paradis-2.jpg",
+      "legende": "Macropodus opercularis",
+      "auteur": "Daniella Vereeken",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:DV_Paradise_fish_male_05.jpg"
+    },
+    "droite": {
+      "image": "images/poisson-paradis-3.jpg",
+      "legende": "Macropodus opercularis",
+      "auteur": "BS Thurner Hof",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Makropode_Makropodus_opercularis_060114_2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

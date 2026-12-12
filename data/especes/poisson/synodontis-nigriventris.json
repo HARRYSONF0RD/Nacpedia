@@ -1,0 +1,91 @@
+{
+  "nom": "Silure inversé",
+  "nomScientifique": "Synodontis nigriventris",
+  "accroche": "Comme son nom l'indique, le Silure inversé nage le ventre tourné vers le haut, une posture inhabituelle (jusqu'à 90 % de son temps) qui lui permet de brouter le dessous du bois immergé et d'attraper par en dessous les proies tombées à la surface. Il vit dans les rivières calmes du bassin du Congo, en Afrique centrale, où cette technique lui donne accès à une source de nourriture que peu d'autres poissons exploitent. Paisible et original, c'est l'un des poissons les plus amusants à observer d'un bac communautaire.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Mochokidae",
+  "genre": "Synodontis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/silure-inverse.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Afrique centrale — bassin du Congo (République Démocratique du Congo, République du Congo, Cameroun)",
+    "biotope": "Rivières à zones végétalisées et bois immergé, eaux calmes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 10 cm",
+    "esperanceDeVie": "5 à 10 ans",
+    "zoneDeNage": "Pleine eau et sous les surfaces immergées (nage à l'envers)",
+    "dimorphismeSexuel": "Peu marqué, femelle plus large."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "80 x 30 x 30 cm minimum",
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 12 °dGH",
+    "kh": "2 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, nocturne, grégaire",
+    "tailleGroupe": "Groupe de 3 à 4 individus minimum",
+    "cohabitation": "Particularité : nage le ventre vers le haut, surtout pour se nourrir sous les surfaces (bois, feuilles, sous-face de l'eau). Excellent poisson de communauté, compatible avec la plupart des espèces paisibles."
+  },
+  "amenagement": "Bois immergé et racines (pour se nourrir et se cacher dessous), éclairage tamisé.",
+  "alimentation": "Omnivore. Granulés coulants, vers de vase, compléments végétaux.",
+  "reproduction": "Pondeur (jusqu'à 450 œufs), reproduction rare en aquarium ; les jeunes n'adoptent la nage à l'envers que vers 7-8 semaines.",
+  "sources": {
+    "photo": {
+      "auteur": "John P. Friel",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Synodontis_nigriventris_53146421.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/synodontis-nigriventris"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Synodontis_nigriventris"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Synodontis-nigriventris.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-570-synodontis-nigriventris.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/silure-inverse-2.jpg",
+      "legende": "Synodontis nigriventris",
+      "auteur": "Neale Monks",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Synodontis.jpg"
+    },
+    "droite": {
+      "image": "images/silure-inverse-3.jpg",
+      "legende": "Synodontis nigriventris",
+      "auteur": "Araambigua",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nigriventris.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

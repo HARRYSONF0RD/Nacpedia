@@ -1,0 +1,117 @@
+{
+  "nom": "Mante orchidée",
+  "nomScientifique": "Hymenopus coronatus",
+  "famille": "Hymenopodidae",
+  "genre": "Hymenopus",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Mante",
+  "image": "images/mante-orchidee.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Rose pâle et blanche, aux pattes élargies en pétales : la Mante orchidée se confond avec les fleurs sur lesquelles elle guette ses proies. Dans les forêts tropicales de Malaisie et d'Indonésie, elle attend, immobile, que des insectes pollinisateurs s'approchent avant de les capturer d'un geste foudroyant. Spectaculaire mais exigeante en chaleur et en humidité, elle convient aux amateurs déjà expérimentés.",
+  "filtres": [
+    "Solitaire",
+    "Carnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est (Malaisie, Indonésie, Thaïlande)",
+    "biotope": "Forêts tropicales humides, sur les fleurs et les feuilles ; l'insecte chasse à l'affût."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Femelle d'environ 6 cm, mâle environ deux fois plus petit et plus mince",
+    "esperanceDeVie": "Quelques mois à environ un an selon le sexe",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Très marqué : la femelle est grande, trapue et blanche ou rosée ; le mâle est petit, mince, brun clair et ailé."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Petit terrarium haut et aéré, d'un volume proportionné à la taille de l'insecte",
+    "temperature": "Température chaude et stable, de l'ordre de 24 à 28 °C",
+    "hygrometrie": "Modérée à élevée avec pulvérisations légères",
+    "lumiere": "Lumière naturelle ou éclairage doux",
+    "substrat": "Substrat léger et propre au fond."
+  },
+  "comportement": {
+    "sociabilite": "Solitaire et prédatrice : chaque individu chasse seul à l'affût.",
+    "tailleGroupe": "Un seul animal par terrarium ; une cohabitation peut conduire au cannibalisme.",
+    "cohabitation": "La cohabitation est déconseillée. L'accouplement doit être surveillé car la femelle peut dévorer le mâle."
+  },
+  "amenagement": "Petit terrarium haut et très aéré, garni de branches, de fausses fleurs ou de plantes vivantes et d'un support de mue plus haut que l'insecte. La température et l'humidité doivent rester stables et maîtrisées.",
+  "alimentation": "Carnivore : petits insectes vivants adaptés à la taille de la mante (mouches, drosophiles puis criquets). De l'eau est fournie par pulvérisation fine sur le décor.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. La femelle fabrique une oothèque à partir d'une mousse qui durcit, qu'elle fixe à un support.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Pavel Kirillov from St.Petersburg, Russia",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Orchid_mantis_-_Flickr_-_Pasha_Kirillov.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Hymenopus_coronatus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Hymenopus_coronatus"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Orchideenmantis"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Hymenopus_coronatus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Hymenopus_coronatus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Orchidee-bidsprinkhaan"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hymenopus_coronatus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1406471"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/460388"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/mante-orchidee-2.jpg",
+      "legende": "Mante orchidée",
+      "auteur": "Ganjarmustika1904",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mantis_Orchid.jpg"
+    },
+    "droite": {
+      "image": "images/mante-orchidee-3.jpg",
+      "legende": "Mante orchidée sur une fleur",
+      "auteur": "Pavel Kirillov from St.Petersburg, Russia",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Orchid_mantis_after_lunch_(8051009717).jpg"
+    }
+  }
+}

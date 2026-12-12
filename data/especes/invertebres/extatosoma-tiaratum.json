@@ -1,0 +1,113 @@
+{
+  "nom": "Phasme feuille épineux",
+  "nomScientifique": "Extatosoma tiaratum",
+  "famille": "Phasmatidae",
+  "genre": "Extatosoma",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Phasme",
+  "image": "images/phasme-feuille-epineux.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Un corps couvert d'excroissances qui imitent les feuilles mortes, un abdomen recourbé comme celui d'un scorpion et des pattes hérissées d'épines : le Phasme feuille épineux (ou fantôme australien) est un insecte spectaculaire par son camouflage. Dans les forêts d'eucalyptus et de broussailles du nord-est de l'Australie, il se laisse balancer au gré du vent, à l'image d'une feuille. Robuste et facile à élever, il convient aux débutants qui disposent d'un terrarium haut et bien aéré.",
+  "filtres": [
+    "Solitaire",
+    "Folivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Est de l'Australie (Queensland, Nouvelle-Galles du Sud) et Nouvelle-Guinée",
+    "biotope": "Forêts tropicales et subtropicales, broussailles et eucalyptus ; l'insecte reste immobile dans le feuillage le jour et se déplace la nuit."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Femelle jusqu'à environ 20 cm, mâle plus petit et plus fin (environ 11 cm)",
+    "esperanceDeVie": "Environ un à deux ans selon le sexe : la femelle vit plus longtemps que le mâle",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Très marqué : la femelle est grande, trapue et aptère ; le mâle est plus petit, plus mince et pourvu d'ailes développées."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium bien plus haut que large et aéré, d'une hauteur au moins égale à plusieurs fois la longueur de l'insecte",
+    "temperature": "Température ambiante douce, de l'ordre de 22 à 27 °C",
+    "hygrometrie": "Modérée, avec des pulvérisations régulières mais sans humidité stagnante",
+    "lumiere": "Lumière naturelle ou éclairage doux ; pas de chauffage intense",
+    "substrat": "Fond sec ou légèrement humide (terreau, fibres de coco) pour recevoir les œufs et les déjections."
+  },
+  "comportement": {
+    "sociabilite": "Paisible et peu actif ; l'insecte reste immobile et se laisse manipuler avec douceur.",
+    "tailleGroupe": "Peut être gardé en petit groupe (quelques individus) dans un terrarium spacieux.",
+    "cohabitation": "Évitez de mélanger avec des espèces plus agressives ; les jeunes peuvent être mangés par les adultes d'espèces carnivores."
+  },
+  "amenagement": "Terrarium haut, très aéré (grillage fin), garni de branches de feuillus (ronce, chêne, eucalyptus, noisetier) pour grimper et muer. Les feuilles servent de nourriture et de support.",
+  "alimentation": "Folivore : feuilles de ronce, chêne, noisetier, framboisier ou eucalyptus selon la disponibilité ; renouveler régulièrement. De l'eau est fournie par pulvérisation.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. Les œufs, déposés au sol, mettent du temps à éclore ; sans fécondation, des œufs peuvent donner des femelles (parthénogenèse).",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Stephan M. Höhne",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Extatosoma_tiaratum_117.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Extatosoma_tiaratum"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Extatosoma_tiaratum"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Australische_Gespenstschrecke"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Extatosoma_tiaratum"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Extatosoma_tiaratum"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Extatosoma_tiaratum"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1413563"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/141860"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/phasme-feuille-epineux-2.jpg",
+      "legende": "Phasme feuille épineux",
+      "auteur": "Stephan M. Höhne",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Extatosoma_tiaratum_116.JPG"
+    },
+    "droite": {
+      "image": "images/phasme-feuille-epineux-3.jpg",
+      "legende": "Femelle",
+      "auteur": "Ebe.wiki",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Extatosoma_Tiaratum.jpg"
+    }
+  }
+}

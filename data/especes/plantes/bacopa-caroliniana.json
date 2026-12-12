@@ -1,0 +1,92 @@
+{
+  "nom": "Bacopa caroliniana",
+  "nomScientifique": "Bacopa caroliniana",
+  "famille": "Plantaginaceae",
+  "genre": "Bacopa",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-bacopa.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Reconnaissable à ses feuilles charnues et arrondies qui dégagent une odeur de citron lorsqu'on les froisse, le Bacopa caroliniana est un grand classique de l'aquariophilie. Elle pousse à l'état sauvage dans les marais du sud et de l'est des États-Unis et du Mexique, où elle vit aussi bien immergée que hors de l'eau selon le niveau des zones humides. Sa croissance plutôt lente et sa robustesse en font une excellente plante de fond pour les bacs qui ne demandent pas une taille fréquente, à condition de lui offrir un éclairage suffisamment puissant.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Sud et est des États-Unis, Mexique",
+    "biotope": "Marais et bordures de zones humides, immergée ou émergée selon le niveau d'eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 60 cm",
+    "vitesseCroissance": "Lente à modérée",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tige dressée, feuilles charnues opposées"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "5 - 7",
+    "gh": "2 - 15 °dGH",
+    "kh": "0 - 10 °dKH",
+    "lumiere": "Modérée à forte (au moins 0.5 W/litre)",
+    "co2": "Non indispensable"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Gravier standard ou substrat nutritif",
+    "fixation": "Libre dans le substrat",
+    "taille": "Peu fréquente grâce à sa croissance lente ; retirer les feuilles basses abîmées"
+  },
+  "compatibilite": "Bonne plante de fond pour layouts peu entretenus, contraste bien avec des plantes à texture fine.",
+  "fertilisation": "Sous forte lumière et carence en azote, les feuilles prennent une teinte bronze ; une carence en phosphate donne des teintes roses.",
+  "multiplication": "Bouturage de tête ou séparation des rejets qui se forment à la base des tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Stickpen",
+      "licence": "CC0 (domaine public)",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bacopa_caroliniana.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica (article)",
+        "lien": "https://tropica.com/en/articles/bacopa-caroliniana/"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Bacopa_caroliniana"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/bacopa-caroliniana"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/bacopa-caroliniana"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-bacopa-2.jpg",
+      "legende": "Bacopa caroliniana",
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bacopa_caroliniana_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-bacopa-3.jpg",
+      "legende": "Bacopa caroliniana, fleur",
+      "auteur": "Alex Abair",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bacopa_caroliniana_corolla.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "nom": "Ancistrus",
+  "nomScientifique": "Ancistrus sp.",
+  "accroche": "Avec son allure de petit poisson préhistorique hérissé de tentacules sur le museau (chez le mâle) et sa bouche en ventouse collée à la vitre, l'Ancistrus est le nettoyeur de fond le plus populaire de l'aquariophilie. Dans les rivières d'Amazonie, il racle en permanence les pierres et le bois immergé pour brouter le film d'algues et de micro-organismes qui les recouvre (il ne digère pas le bois lui-même). Discret le jour et actif la nuit, c'est un allié précieux contre les algues.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Herbivore / Algivore",
+    "Omnivore"
+  ],
+  "famille": "Loricariidae",
+  "genre": "Ancistrus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/ancistrus.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud (dont les bassins de l'Amazone et de l'Orénoque) et Panama",
+    "biotope": "Rivières à courant modéré à fort, eaux bien oxygénées, fond rocheux parsemé de bois immergé, support du film d'algues qu'il broute."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 à 15 cm",
+    "esperanceDeVie": "10 à 12 ans",
+    "zoneDeNage": "Fond, espèce principalement nocturne",
+    "dimorphismeSexuel": "Mâle porteur d'appendices tentaculaires (odontodes) sur le museau, absents ou très réduits chez la femelle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "120 Litres",
+    "dimensionsBacMin": "Grande surface au sol et nombreuses cachettes nécessaires",
+    "temperature": "23 - 27 °C",
+    "pH": "6.5 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible mais territorial envers ses congénères mâles (compétition pour les cachettes)",
+    "tailleGroupe": "Peut être maintenu seul, en couple ou en groupe à condition de prévoir une cachette par individu",
+    "cohabitation": "Excellent poisson de fond en communautaire, compatible avec la quasi-totalité des espèces paisibles. Prudence avec les autres Loricariidés territoriaux."
+  },
+  "amenagement": "Racines de bois recommandées (cachettes et support du biofilm qu'il broute), roches, grottes, substrat non abrasif.",
+  "alimentation": "Omnivore à tendance herbivore/algivore. Tablettes d'algues, légumes blanchis (courgette, concombre), compléments carnivores occasionnels.",
+  "reproduction": "Pondeur en cavité (grotte, tube, racine creuse). Le mâle garde et ventile seul les œufs jusqu'à l'éclosion, très protecteur durant cette période.",
+  "sources": {
+    "photo": {
+      "auteur": "Júlio Reis",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ancistrus_sp._in_aquarium.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Ancistrus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Ancistrus"
+      },
+      {
+        "nomSite": "ScotCat (Ancistrus cf. cirrhosus, l'Ancistrus commun du commerce)",
+        "lien": "https://www.scotcat.com/loricariidae/ancistrus_cf_cirrhosus.htm"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ancistrus-red.jpg",
+      "legende": "Variété Super Red (juvéniles)",
+      "auteur": "Nicklas Iversen",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ancistrus_sp._super_red_1.jpg"
+    },
+    "droite": {
+      "image": "images/ancistrus-l144.jpg",
+      "legende": "Variété L144",
+      "auteur": "Nicklas Iversen",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ancistrus_sp._%22L144%22.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

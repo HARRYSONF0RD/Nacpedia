@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra néon noir",
+  "nomScientifique": "Hyphessobrycon herbertaxelrodi",
+  "accroche": "Un trait blanc nacré au-dessus d'une bande noire, et un petit éclat rouge au-dessus de l'œil : le néon noir est discret mais très élégant, et la ligne luisante accroche la lumière quand le banc nage. Il vit dans les affluents, les bras morts et les plaines inondées du haut Rio Paraguay, au Brésil, en eaux assez sombres. Paisible, sociable et robuste, il convient très bien aux aquariums communautaires plantés.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Hyphessobrycon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-neon-noir.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — haut Rio Paraguay (Mato Grosso et Mato Grosso do Sul, Brésil) ; population introduite dans le bassin du Paraíba do Sul",
+    "biotope": "Petits affluents, rivières de tête de bassin, bras morts et plaines inondées saisonnières, souvent en eau teintée et riche en matière organique."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm",
+    "esperanceDeVie": "4 à 5 ans",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Femelle un peu plus grande et plus ronde ; mâle plus svelte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "50 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base",
+    "temperature": "22 - 28 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible, grégaire",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus",
+    "cohabitation": "Excellente avec d'autres petits poissons calmes (tétras, corydoras, rasboras, petits cichlidés nains). Éviter les poissons beaucoup plus grands."
+  },
+  "amenagement": "Bac bien planté avec substrat sombre, racines, plantes flottantes et éclairage tamisé ; eau douce et légèrement acide ; filtration douce.",
+  "alimentation": "Omnivore : micro-granulés, flocons, petites proies vivantes ou surgelées (artémias, daphnies, larves) et un peu de végétaux.",
+  "reproduction": "Pondeur en banc qui disperse ses œufs dans les plantes fines, en eau douce et acide ; les parents mangent les œufs et sont à retirer après la ponte. Variété « Diamond » sans bande blanche dans le commerce.",
+  "sources": {
+    "photo": {
+      "auteur": "Juan R. Lascorz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:11.Hyphessobrycon_herbertaxelrodi.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-herbertaxelrodi"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hyphessobrycon-herbertaxelrodi/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Hyphessobrycon_herbertaxelrodi"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Black_neon_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-herbertaxelrodi.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hyphessobrycon_herbertaxelrodi"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1012316"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354640"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-neon-noir-2.jpg",
+      "legende": "Hyphessobrycon herbertaxelrodi",
+      "auteur": "Juan R. Lascorz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:04.Hyphessobrycon_herbertaxelrodi.JPG"
+    },
+    "droite": {
+      "image": "images/tetra-neon-noir-3.jpg",
+      "legende": "Hyphessobrycon herbertaxelrodi",
+      "auteur": "Juan R. Lascorz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:14.Hyphessobrycon_herbertaxelrodi.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

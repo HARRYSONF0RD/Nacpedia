@@ -1,0 +1,109 @@
+{
+  "nom": "Fougère de Java",
+  "nomScientifique": "Leptochilus pteropus (anciennement Microsorum pteropus)",
+  "famille": "Polypodiaceae",
+  "genre": "Leptochilus",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-microsorum.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "La fougère de Java accroche ses rhizomes sur les racines et les pierres et ne supporte pas d'être enterrée. Originaire de Malaisie, de Thaïlande, du nord-est de l'Inde et du sud de la Chine, elle pousse sous l'eau comme à moitié émergée, pourvu que son rhizome reste humide. Quasi indestructible et peu appréciée des poissons herbivores, elle fait aussi des plantules sur ses feuilles.",
+  "filtres": [
+    "Sur support",
+    "Lumière faible",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Malaisie, Thaïlande, nord-est de l'Inde, sud de la Chine",
+    "biotope": "Rives des cours d'eau, accrochée aux racines et aux roches, immergée ou partiellement émergée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 35 cm",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Sur support (bois/roche), plan intermédiaire",
+    "modeDeCroissance": "Rhizome rampant avec frondes lancéolées, plantules sur le feuillage"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Pas de substrat nécessaire.",
+    "fixation": "À fixer sur bois/roche (jamais enterrer le rhizome)",
+    "taille": "Supprimer les frondes abîmées ; couper les rhizomes pour diviser."
+  },
+  "compatibilite": "Très bonne avec tous les poissons, y compris les cichlidés et les herbivores, qui la dédaignent.",
+  "fertilisation": "Très peu exigeante ; une lumière trop forte favorise les algues sur les frondes.",
+  "multiplication": "Plantules qui se développent sur les feuilles, division du rhizome.",
+  "sources": {
+    "photo": {
+      "auteur": "Yercaud-elango",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Leptochilus_pteropus-1-veda_aquarium-bengaluru-India.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/microsorum-pteropus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Microsorium_pteropus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Leptochilus_pteropus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Microsorum_pteropus"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/436KV"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7289955"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Javafarn"
+      },
+      {
+        "nomSite": "Wikipédia (en portugais)",
+        "lien": "https://pt.wikipedia.org/wiki/Leptochilus_pteropus"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-microsorum-2.jpg",
+      "legende": "Leptochilus pteropus",
+      "auteur": "Fhurzan",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Java_Fern_(Microsorum_pteropus)_growing_in_the_wild..jpg"
+    },
+    "droite": {
+      "image": "images/plante-microsorum-3.jpg",
+      "legende": "Leptochilus pteropus",
+      "auteur": "Fhurzan",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Java_fern_in_natural_habitat_3.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

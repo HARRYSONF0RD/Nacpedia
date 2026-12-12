@@ -1,0 +1,97 @@
+{
+  "nom": "Gourami grogneur",
+  "nomScientifique": "Trichopsis vittata",
+  "accroche": "Le Gourami grogneur doit son nom à de petits grognements audibles même hors de l'eau, produits par ses nageoires pectorales chez le mâle comme chez la femelle, notamment pendant la parade nuptiale. Il vit dans les mares et rizières ombragées d'Asie du Sud-Est, où ce langage sonore lui sert probablement à communiquer dans une végétation trop dense pour se voir. Discret et paisible, c'est une espèce fascinante à observer... et à écouter.",
+  "filtres": [
+    "Territorial",
+    "Couple",
+    "Surface",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Osphronemidae",
+  "genre": "Trichopsis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/gourami-croassant.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud-Est — Thaïlande, Malaisie péninsulaire, Singapour, Myanmar, Cambodge, Laos, Vietnam ; les populations de Bornéo, Sumatra et Java pourraient être une espèce distincte",
+    "biotope": "Mares, canaux et rizières calmes, souvent dans une végétation dense et une ombre importante."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 7 cm",
+    "esperanceDeVie": "6 à 8 ans",
+    "zoneDeNage": "Mi-hauteur et surface",
+    "dimorphismeSexuel": "Mâle aux nageoires plus longues et pointues, plus coloré ; femelle plus terne et ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres (pour un couple)",
+    "dimensionsBacMin": "60 x 30 x 30 cm, végétation dense et zones ombragées",
+    "temperature": "22 - 28 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et plutôt craintif, légèrement territorial",
+    "tailleGroupe": "Un mâle pour plusieurs femelles, ou maintien en couple",
+    "cohabitation": "Compatible avec d'autres espèces calmes de petite taille. Émet des sons audibles (petits « grognements »), surtout en période de reproduction, comme quelques autres poissons (le Botia clown, par exemple)."
+  },
+  "amenagement": "Végétation dense, zones ombragées, très peu de courant.",
+  "alimentation": "Carnivore. Petites proies vivantes ou congelées (daphnies, vers de vase).",
+  "reproduction": "Pondeur à nid de bulles, œufs éclosant en 48h, alevins gardés au nid 3 à 4 jours supplémentaires par le mâle.",
+  "sources": {
+    "photo": {
+      "auteur": "Ahsan al hidayat",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopsis_vittata_2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/trichopsis-vittata"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/trichopsis-vittata"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Trichopsis_vittata"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trichopsis-vittata.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN, Clown loach)",
+        "lien": "https://en.wikipedia.org/wiki/Clown_loach"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-croassant-2.jpg",
+      "legende": "Trichopsis vittata",
+      "auteur": "Howard Jelks / USGS",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopsis_vittata_(USGS).jpg"
+    },
+    "droite": {
+      "image": "images/gourami-croassant-3.jpg",
+      "legende": "Trichopsis vittata",
+      "auteur": "Grimfilth",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopsis_vittata_LCK_8707.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

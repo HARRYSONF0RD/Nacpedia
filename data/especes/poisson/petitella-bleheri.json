@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra à tête rouge",
+  "nomScientifique": "Petitella bleheri (anciennement Hemigrammus bleheri)",
+  "famille": "Characidae",
+  "genre": "Petitella",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-tete-rouge.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Sa tête et l'avant de son corps rougeoient comme une braise, prolongés par une queue barrée de blanc et de noir : le tétra à tête rouge est le véritable « nez rouge » de bien des aquariums, souvent vendu sous le nom de rummy-nose. Il vit dans les rivières d'eau noire du Rio Meta et du Rio Negro, en Colombie et au Brésil, où le rouge s'étend au-delà des ouïes, contrairement à ses sosies. Actif, très grégaire et facile, il met en valeur n'importe quel bac planté avec un banc d'au moins dix.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — Rio Meta et Rio Negro (Colombie, Brésil)",
+    "biotope": "Rivières et affluents d'eau noire, teintés de tanins par les matières végétales en décomposition et très acides."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4,5 à 5 cm",
+    "esperanceDeVie": "5 ans environ",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Femelle un peu plus ronde ; mâle plus mince."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base, long de préférence",
+    "temperature": "23 - 26 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible, nage en banc serré",
+    "tailleGroupe": "Banc d'au moins 10 individus",
+    "cohabitation": "Excellent avec les poissons calmes de taille voisine (autres tétras, corydoras, rasboras, gouramis nains). À éviter avec les espèces trop grosses ou agressives."
+  },
+  "amenagement": "Bac long et planté avec un grand espace de nage, substrat sombre, racines et feuilles mortes ; eau stable, filtration douce.",
+  "alimentation": "Omnivore : micro-granulés, flocons, petites proies vivantes ou surgelées (artémias, daphnies, vers de vase).",
+  "reproduction": "Pondeur en banc qui disperse ses œufs dans les plantes fines, en eau très douce et acide ; la reproduction demande un bac séparé et une eau très peu minéralisée.",
+  "sources": {
+    "photo": {
+      "auteur": "Soulkeeper",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Petitella_bleheri_(Hemigrammus_bleheri_-_2).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/petitella-bleheri/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Petitella_bleheri"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Petitella-bleheri.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Petitella_bleheri"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1605392"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/12073271"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/D5D2P"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/1313179"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-tete-rouge-2.jpg",
+      "legende": "Petitella bleheri",
+      "auteur": "Soulkeeper",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Petitella_bleheri_(Hemigrammus_bleheri_-_3).jpg"
+    },
+    "droite": {
+      "image": "images/tetra-tete-rouge-3.jpg",
+      "legende": "Petitella bleheri",
+      "auteur": "Soulkeeper",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Petitella_bleheri_(Hemigrammus_bleheri).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

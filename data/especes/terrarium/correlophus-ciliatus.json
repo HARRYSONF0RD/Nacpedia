@@ -1,0 +1,119 @@
+{
+  "nom": "Gecko à crête",
+  "nomScientifique": "Correlophus ciliatus",
+  "famille": "Diplodactylidae",
+  "genre": "Correlophus",
+  "milieu": "Reptiles",
+  "climat": "Terrarium tropical",
+  "regne": "Reptiles",
+  "type": "Gecko",
+  "image": "images/gecko-a-crete.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Des cils en forme de petites épines au-dessus des yeux, des doigts à lamelles adhésives et des couleurs allant du crème au rouge feu : le Gecko à crête, ou gecko cilié, est un petit lézard arboricole à l'air presque comique. Originaire de Nouvelle-Calédonie, on l'avait cru disparu jusqu'à sa redécouverte en 1994, avant qu'il ne devienne l'un des reptiles de compagnie les plus populaires du monde. Facile à nourrir et peu exigeant en chaleur, il convient aux débutants disposant d'un terrarium haut et bien garni de végétation.",
+  "filtres": [
+    "Solitaire",
+    "Omnivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Nouvelle-Calédonie (sud de la Grande Terre et île des Pins)",
+    "biotope": "Forêts humides et fourrés ; l'animal vit dans les arbres, se cache le jour dans le feuillage et sort la nuit pour se nourrir d'insectes, de fruits et de nectar."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 20 à 25 cm queue comprise (40 % pour la queue)",
+    "esperanceDeVie": "Au moins 15 à 20 ans en captivité (espèce encore trop récemment élevée pour une durée précise)",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Les mâles adultes présentent des renflements à la base de la queue et des pores préanaux visibles ; la femelle est plus discrète. Le sexage est plus facile à l'âge adulte."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut plutôt que large, avec de la hauteur et des supports pour grimper",
+    "temperatureJourChaud": "Température ambiante douce, de l'ordre de 24 à 27 °C ; pas de point chaud intense",
+    "temperatureJourFroid": "Température plus fraîche en périphérie, mais sans descendre trop bas",
+    "temperatureNuit": "Légère baisse nocturne (environ 20 à 22 °C)",
+    "hygrometrie": "Humidité modérée à élevée, avec une phase de pulvérisation le soir pour que l'air sèche en journée",
+    "uvb": "Faible à modéré (éclairage UVB facultatif mais bénéfique)",
+    "substrat": "Substrat retenant l'humidité (terreau, fibres de coco, mousses), maintenu propre."
+  },
+  "comportement": {
+    "sociabilite": "Plutôt calme et solitaire ; accepte la manipulation douce mais peut sauter.",
+    "tailleGroupe": "Un seul animal par terrarium ; deux mâles ne doivent jamais cohabiter. Un mâle avec plusieurs femelles est possible mais stressant pour elles.",
+    "cohabitation": "Toute cohabitation doit être surveillée de près : baisse d'appétit, morsures ou monopolisation de la nourriture sont des signaux d'alerte."
+  },
+  "amenagement": "Décor tropical avec lianes, branches, plantes artificielles ou vivantes et cachettes en hauteur. La température et l'humidité doivent rester stables et maîtrisées : l'espèce supporte mal la chaleur excessive.",
+  "alimentation": "Omnivore : pâtée commerciale à base de fruits en poudre à préparer, complétée de temps en temps par des insectes de taille adaptée. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. Toujours disposer d'eau fraîche.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. La femelle dépose ses œufs dans un substrat humide ; l'incubation dépend de la température.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Chris Game",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:MG_5409_(6251451336).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Correlophus_ciliatus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Crested_gecko"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Kronengecko"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Correlophus_ciliatus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Correlophus_ciliatus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Wimpergekko"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Rhacodactylus_ciliatus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2446592"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=819196"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gecko-a-crete-2.jpg",
+      "legende": "Gecko à crête, portrait",
+      "auteur": "Chris Game",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:MG_5452_(6251475960).jpg"
+    },
+    "droite": {
+      "image": "images/gecko-a-crete-3.jpg",
+      "legende": "Gecko à crête sur une branche",
+      "auteur": "Crocodoodle",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tailless_Crested_Gecko.jpg"
+    }
+  }
+}

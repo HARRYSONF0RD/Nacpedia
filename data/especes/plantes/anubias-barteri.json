@@ -1,0 +1,110 @@
+{
+  "nom": "Anubias de Barter",
+  "nomScientifique": "Anubias barteri",
+  "famille": "Araceae",
+  "genre": "Anubias",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-anubias-barteri.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Aux grandes feuilles coriaces en forme de fer de lance, qui peuvent atteindre 30 cm, l'Anubias barteri est la plante de référence des bacs d'eau douce difficiles. Originaire du sud-est du Nigeria, du Cameroun et de l'île de Bioko, elle pousse sur les bois et les pierres des cours d'eau tropicaux. Son rhizome doit rester hors du substrat pour ne pas pourrir, et ses feuilles résistent même aux poissons herbivores.",
+  "filtres": [
+    "Sur support",
+    "Plan intermédiaire",
+    "Lumière faible",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Afrique de l'Ouest — sud-est du Nigeria, Cameroun, île de Bioko",
+    "biotope": "Rives et bords de rivières, plante de marais partiellement ou totalement immergée, accrochée aux racines et aux pierres."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 40 cm",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Sur support (bois/roche), plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Rhizome rampant, grandes feuilles coriaces à long pétiole"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Pas de substrat nécessaire ; si elle est plantée, le rhizome doit rester hors du substrat.",
+    "fixation": "À fixer sur bois/roche (jamais enterrer le rhizome)",
+    "taille": "Supprimer les vieilles feuilles ; la lumière forte rend les feuilles plus compactes mais favorise les algues."
+  },
+  "compatibilite": "Très bonne avec les poissons qui fouillent ou broutent (cichlidés, silures) ; ses feuilles coriaces sont rarement attaquées.",
+  "fertilisation": "Peu exigeante ; un engrais liquide léger ou la fumure naturelle du bac suffisent.",
+  "multiplication": "Division du rhizome ou séparation des rejets latéraux.",
+  "sources": {
+    "photo": {
+      "auteur": "Ji-Elle",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anubias_barteri-Jardin_botanique_Jean-Marie_Pelt_(1).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/anubias-barteri"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Anubias_barteri"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Anubias_barteri"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Anubias_barteri"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/F4S7"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2871871"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/326760"
+      },
+      {
+        "nomSite": "Wikipédia (en italien)",
+        "lien": "https://it.wikipedia.org/wiki/Anubias_barteri"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-anubias-barteri-2.jpg",
+      "legende": "Variété glabra",
+      "auteur": "Ji-Elle",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anubias_barteri_var._glabra-Jardin_botanique_de_Berlin_(1).jpg"
+    },
+    "droite": {
+      "image": "images/plante-anubias-barteri-3.jpg",
+      "legende": "Variété caladiifolia",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anubias_barteri_var_caladiifolia_kz01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "nom": "Gecko diurne géant de Madagascar",
+  "nomScientifique": "Phelsuma grandis",
+  "famille": "Gekkonidae",
+  "genre": "Phelsuma",
+  "milieu": "Reptiles",
+  "climat": "Terrarium tropical",
+  "regne": "Reptiles",
+  "type": "Gecko",
+  "image": "images/gecko-diurne-geant-de-madagascar.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Vert vif parsemé de points rouges, les yeux cernés de rouge, le Gecko diurne géant de Madagascar est l'un des plus beaux geckos du monde. Dans les forêts tropicales et les plantations du nord de Madagascar, il vit dans les arbres et lèche volontiers la sève et le nectar. Spectaculaire mais nerveux et peu manipulable, il convient surtout aux amateurs qui disposent d'un grand terrarium tropical haut et bien éclairé.",
+  "filtres": [
+    "Territorial",
+    "Omnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Nord de Madagascar ; populations introduites à La Réunion et à Maurice",
+    "biotope": "Forêts tropicales, plantations et jardins ; l'animal vit dans les arbres, les palmiers et les bananiers et se déplace en pleine journée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 25 à 30 cm queue comprise (femelles un peu plus petites)",
+    "esperanceDeVie": "Environ 10 ans en captivité (valeur indicative)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle est plus grand, avec des pores fémoraux visibles et une tête plus massive ; la femelle est plus fine."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut, de préférence très spacieux, avec de nombreux supports verticaux",
+    "temperatureJourChaud": "Point chaud d'environ 30 à 33 °C",
+    "temperatureJourFroid": "Zone plus fraîche d'environ 25 à 28 °C",
+    "temperatureNuit": "Baisse nocturne douce (environ 20 à 24 °C)",
+    "hygrometrie": "Modérée à élevée, avec des pulvérisations régulières",
+    "uvb": "Modéré à élevé (éclairage UVB recommandé)",
+    "substrat": "Substrat humide et propre (terreau, fibres de coco) ; plantes vivantes appréciées."
+  },
+  "comportement": {
+    "sociabilite": "Vif, craintif et territorial ; il ne supporte pas la manipulation fréquente.",
+    "tailleGroupe": "Un animal par terrarium ; deux mâles ne doivent jamais cohabiter.",
+    "cohabitation": "La cohabitation est possible entre un mâle et une femelle seulement dans un très grand espace ; elle doit être surveillée."
+  },
+  "amenagement": "Terrarium tropical haut avec branches, bambous et plantes denses, cachettes en hauteur et zones d'ombre. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Omnivore : insectes, pâtée de fruits pour geckos diurnes et nectar. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. Eau fraîche par pulvérisation ou coupelle.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. Les œufs sont collés sur un support.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture n'est à prévoir dans la nature ; se procurer des sujets nés en élevage, avec leur justificatif d'origine.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des animaux nés en captivité et d'origine légale prouvée : Phelsuma (tous les geckos diurnes) est inscrit à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97) et ne figure pas sur la liste des espèces exotiques envahissantes préoccupantes pour l'Union. Se procurer un justificatif d'acquisition ; la vente et la détention peuvent exiger des documents.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (CE) n° 338/97 (contrôle du commerce des espèces sauvages)",
+        "lien": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+      },
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et CITES (statut à confirmer sur Species+ avant tout achat, transport ou vente). D'autres règles nationales, régionales ou locales peuvent exister (déclaration, certificat, capacité) : vérifier auprès des autorités."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Fiver, der Hellseher",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Madagaskar_Taggecko_(Zoo_Leipzig).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Phelsuma_grandis"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Phelsuma_grandis"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Madagaskar-Taggecko"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Phelsuma_grandis"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Phelsuma_grandis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Phelsuma_grandis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2447558"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/34041"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=819054"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Phelsuma&species=grandis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gecko-diurne-geant-de-madagascar-2.jpg",
+      "legende": "Dans un héliconia (Madagascar)",
+      "auteur": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Madagascar_giant_day_gecko_(Phelsuma_grandis)_head_Nosy_Komba.jpg"
+    },
+    "droite": {
+      "image": "images/gecko-diurne-geant-de-madagascar-3.jpg",
+      "legende": "Portrait",
+      "auteur": "Holger Krisp",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Phelsuma_grandis,_Stuttgart_Zoological_Garden.jpg"
+    }
+  }
+}

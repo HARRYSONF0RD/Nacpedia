@@ -1,0 +1,135 @@
+{
+  "nom": "Dendrobate à tapirer",
+  "nomScientifique": "Dendrobates tinctorius",
+  "famille": "Dendrobatidae",
+  "genre": "Dendrobates",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tropical",
+  "regne": "Amphibiens",
+  "type": "Grenouille",
+  "image": "images/dendrobate-a-tapirer.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Noir, jaune, bleu ou blanc selon la population, le Dendrobate à tapirer est l'un des plus grands et des plus spectaculaires « dendrobates ». Dans les forêts humides du plateau des Guyanes, il vit dans la litière et se nourrit de petits insectes ; ses couleurs vives préviennent les prédateurs de sa toxicité. Élevé en captivité, il perd sa toxicité et convient aux amateurs qui disposent d'un terrarium tropical humide bien planté.",
+  "filtres": [
+    "Territorial",
+    "Insectivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Amérique du Sud (Guyane, Suriname, Guyana, nord du Brésil)",
+    "biotope": "Forêts tropicales humides de basse altitude ; l'animal vit dans la litière et près des points d'eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 3 à 5 cm (femelle un peu plus grande)",
+    "esperanceDeVie": "Environ 10 ans en captivité (valeur indicative)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Les femelles sont plus grandes et plus rondes ; les mâles ont des extrémités de doigts plus larges et un chant."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut et humide, de taille adaptée à un petit groupe",
+    "temperature": "Température chaude et stable, de l'ordre de 22 à 27 °C",
+    "hygrometrie": "Élevée avec bonne aération",
+    "uvb": "Faible à modéré (éclairage UVB facultatif)",
+    "substrat": "Substrat drainant et humide (terreau, fibres de coco, argile expansée) couvert de litière de feuilles."
+  },
+  "parametresEau": {
+    "partAquatique": "Petit point d'eau propre, peu profond",
+    "temperature": "Température de l'eau proche de celle du terrarium",
+    "pH": "Eau douce peu minéralisée (valeur indicative)",
+    "qualite": "Eau propre, renouvelée régulièrement."
+  },
+  "comportement": {
+    "sociabilite": "Actif et diurne ; vit en petits groupes avec des hiérarchies. Les mâles chantent pour défendre leur territoire.",
+    "tailleGroupe": "Un petit groupe ou un couple dans un terrarium bien planté.",
+    "cohabitation": "Ne pas mélanger avec d'autres espèces de dendrobates (hybridation, stress) ni avec des espèces plus grosses."
+  },
+  "amenagement": "Terrarium tropical planté de bromélias, de fougères et de lianes avec cachettes, litière de feuilles et point d'eau. L'humidité et la température doivent rester stables et maîtrisées.",
+  "alimentation": "Insectivore : petits insectes vivants (drosophiles, collemboles) saupoudrés de compléments adaptés. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire.",
+  "reproduction": "Les œufs sont déposés dans un endroit humide et gardés par le père ; les têtards sont portés sur son dos jusqu'à un point d'eau. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture n'est à prévoir dans la nature ; se procurer des sujets nés en élevage, avec leur justificatif d'origine.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des animaux nés en captivité et d'origine légale prouvée : Les dendrobates (famille des Dendrobatidae) sont inscrits en bloc à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97) et ne figure pas sur la liste des espèces exotiques envahissantes préoccupantes pour l'Union. Se procurer un justificatif d'acquisition ; la vente et la détention peuvent exiger des documents.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (CE) n° 338/97 (contrôle du commerce des espèces sauvages)",
+        "lien": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+      },
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et CITES (statut à confirmer sur Species+ avant tout achat, transport ou vente). D'autres règles nationales, régionales ou locales peuvent exister (déclaration, certificat, capacité) : vérifier auprès des autorités."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dendrobates_tinctorius_-_Karlsruhe_Zoo_05.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Dendrobate_%C3%A0_tapirer"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Dyeing_poison_dart_frog"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/F%C3%A4rberfrosch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Dendrobates_tinctorius"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Dendrobates_tinctorius"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Dendrobates_tinctorius"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Dendrobates_tinctorius"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5218024"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/21141"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=774026"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Dendrobates_tinctorius/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/dendrobate-a-tapirer-2.jpg",
+      "legende": "Dendrobates tinctorius, variante noire et jaune",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dendrobates_tinctorius_-_Karlsruhe_Zoo_04.jpg"
+    },
+    "droite": {
+      "image": "images/dendrobate-a-tapirer-3.jpg",
+      "legende": "Variante bleue (« azureus »)",
+      "auteur": "Michael Gäbler",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dendrobates_azureus_(Dendrobates_tinctorius)_Edit.jpg"
+    }
+  }
+}

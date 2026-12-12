@@ -1,0 +1,109 @@
+{
+  "nom": "Mélanoïde (escargot trompette)",
+  "nomScientifique": "Melanoides tuberculata",
+  "accroche": "Sa coquille en cône allongé, brun clair marquée de points rouille, lui vaut le nom d'« escargot trompette ». Native d'Afrique du Nord et d'Asie du Sud, elle se cache dans le sable le jour et en ressort la nuit, en brassant le substrat. Elle se reproduit toute seule (parthénogenèse) et devient vite envahissante, mais elle garde le fond bien aéré.",
+  "filtres": [
+    "Fond",
+    "Détritivore",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Thiaridae",
+  "genre": "Melanoides",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/melanoides.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Afrique du Nord et Asie du Sud (originaire) ; introduite accidentellement dans de nombreuses régions tropicales et subtropicales",
+    "biotope": "Eaux douces et saumâtres variées, fonds de sable ou de vase ; l'espèce tolère des conditions très différentes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3,5 cm",
+    "esperanceDeVie": "Plusieurs années",
+    "zoneDeNage": "Fond (enfouie dans le sable)",
+    "dimorphismeSexuel": "Parthénogénétique : populations essentiellement composées de femelles qui se reproduisent seules."
+  },
+  "parametresEau": {
+    "volumeMinimum": "10 Litres",
+    "dimensionsBacMin": "Aucune contrainte particulière ; fond sableux",
+    "temperature": "18 - 30 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "6 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Population qui s'autorégule selon la nourriture",
+    "cohabitation": "Compatible avec presque tous les poissons paisibles ; régulée par les poissons mangeurs d'escargots."
+  },
+  "amenagement": "Sable ou gravier fin pour qu'elle s'enfouisse ; pas d'exigence particulière.",
+  "alimentation": "Détritus, algues, restes de nourriture ; un bac propre limite sa prolifération.",
+  "reproduction": "Vivipare et parthénogénétique : les femelles donnent naissance à de petits escargots vivants, ce qui peut conduire à des invasions. Attention : cette espèce est porteuse de parasites trématodes, dont certains infectent l'humain dans les zones d'origine.",
+  "sources": {
+    "photo": {
+      "auteur": "Buchling",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanoides_tuberculata.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Melanoides_tuberculata"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Red-rimmed_melania"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=225694"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Melanoides_tuberculata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4362965"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3Z8P3"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/209144"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Nadel-Kronenschnecke"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/melanoides-2.jpg",
+      "legende": "Melanoides tuberculata",
+      "auteur": "Dennis L.",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanoides_tuberculatus_2.png"
+    },
+    "droite": {
+      "image": "images/melanoides-3.jpg",
+      "legende": "Melanoides tuberculata",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanoides_tuberculata_001.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

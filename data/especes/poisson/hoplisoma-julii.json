@@ -1,0 +1,132 @@
+{
+  "nom": "Corydoras léopard",
+  "nomScientifique": "Hoplisoma julii (anciennement Corydoras julii)",
+  "famille": "Callichthyidae",
+  "genre": "Hoplisoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/corydoras-leopard.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un corps crème piqueté de petites taches sombres sur la tête, avec des lignes irrégulières le long des flancs : le Corydoras léopard est un petit silure cuirassé du nord-est du Brésil. Dans les cours d'eau côtiers au sud du delta de l'Amazone, il fouille le fond en groupe à la recherche de nourriture. Paisible et robuste, il convient aux débutants, en groupe de quatre à six individus au moins.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — nord-est du Brésil (systèmes côtiers au sud du delta de l'Amazone)",
+    "biotope": "Cours d'eau côtiers au sud du delta de l'Amazone ; l'espèce est souvent confondue avec H. trilineatum du haut Amazone."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 5,5 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; environ 5 à 10 ans en aquarium (estimation d'éleveurs)",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Les femelles sont plus grandes et plus larges et plus profondes à maturité que les mâles."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 80 litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 30 cm",
+    "temperature": "20 - 26 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et grégaire.",
+    "tailleGroupe": "Groupe d'au moins 4 à 6 individus.",
+    "cohabitation": "Avec de petits poissons paisibles d'eau douce (tétras, rasboras, vivipares) ; éviter les gros poissons agressifs."
+  },
+  "amenagement": "Fond de sable fin (ou de gravier arrondi très propre) pour protéger ses barbillons, quelques abris et plantes.",
+  "alimentation": "Omnivore fouilleur : granulés ou pastilles coulants, aliments vivants et surgelés (vers de vase, tubifex) ; ne pas compter sur les restes des autres poissons.",
+  "reproduction": "Pondeur comme d'autres Corydoras : au moins deux mâles par femelle ; changement d'eau fraîche (50 à 70 %) et plus d'oxygénation pour déclencher la ponte ; œufs collés sur les vitres ou les plantes.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "h080",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_julii_h080.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Corydoras_julii"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Hoplisoma_julii"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Juli-Panzerwels"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Corydoras_julii"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Corydoras_julii"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Luipaardpantsermeerval"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Corydoras_julii"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2342734"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/418117"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=164306"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/YPXF"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/corydoras-julii/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Corydoras-julii.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1010765"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/corydoras-leopard-2.jpg",
+      "legende": "Hoplisoma julii",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Callichthyidae_Corydoras_julii_1.jpg"
+    },
+    "droite": {
+      "image": "images/corydoras-leopard-3.jpg",
+      "legende": "Hoplisoma julii",
+      "auteur": "Kai Schreiber",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_julii.jpg"
+    }
+  }
+}

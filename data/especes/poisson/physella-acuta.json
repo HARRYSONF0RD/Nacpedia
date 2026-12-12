@@ -1,0 +1,109 @@
+{
+  "nom": "Physe voyageuse",
+  "nomScientifique": "Physella acuta",
+  "accroche": "Fine, translucide et enroulée vers la gauche, la physe voyageuse tord sa coquille d'un geste rapide quand on la dérange. Originaire d'Amérique du Nord, elle est devenue l'un des escargots d'eau douce les plus répandus au monde, présente sur tous les continents sauf l'Antarctique, car elle tolère la pollution et le manque d'oxygène. Souvent arrivée en passager clandestin sur des plantes, elle nettoie les restes mais prolifère très vite.",
+  "filtres": [
+    "Fond",
+    "Détritivore",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Physidae",
+  "genre": "Physella",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/physe.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Nord (originaire) ; espèce cosmopolite, introduite et invasive sur tous les continents sauf l'Antarctique",
+    "biotope": "Eaux douces variées (étangs, fossés, cours d'eau lents), y compris des milieux pollués ou pauvres en oxygène ; elle se disperse facilement avec les plantes aquatiques et les poissons."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "0,8 à 1,6 cm",
+    "esperanceDeVie": "Environ 1 an",
+    "zoneDeNage": "Fond, plantes et surface",
+    "dimorphismeSexuel": "Hermaphrodite ; pas de dimorphisme."
+  },
+  "parametresEau": {
+    "volumeMinimum": "10 Litres",
+    "dimensionsBacMin": "Aucune contrainte particulière",
+    "temperature": "15 - 28 °C",
+    "pH": "6.5 - 8.5",
+    "gh": "4 - 20 °dGH",
+    "kh": "2 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Un ou plusieurs individus ; population qui s'autorégule selon la nourriture",
+    "cohabitation": "Compatible avec presque tous les poissons ; certains poissons mangeurs d'escargots la régulent efficacement."
+  },
+  "amenagement": "Aucune exigence : tout aquarium d'eau douce lui convient.",
+  "alimentation": "Algues vertes, détritus, restes de nourriture ; un bac propre limite sa multiplication.",
+  "reproduction": "Hermaphrodite, peut se féconder seule ; chaque individu peut pondre 50 à 100 œufs par semaine dès sa maturité, en capsules gélatineuses collées au décor, d'où des explosions de population en bac suralimenté.",
+  "sources": {
+    "photo": {
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Blasenschnecke_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Physella_acuta"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Physella_acuta"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=234093"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5189806"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4HGZ8"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=76699"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/448024"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Spitze_Blasenschnecke"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/physe-2.jpg",
+      "legende": "Physella acuta",
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Blasenschnecke_02.jpg"
+    },
+    "droite": {
+      "image": "images/physe-3.jpg",
+      "legende": "Physella acuta",
+      "auteur": "harum.koh",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Acute_Bladder_Snail_(Physella_acuta)_in_Japan.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

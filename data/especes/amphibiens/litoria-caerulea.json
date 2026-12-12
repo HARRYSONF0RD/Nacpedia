@@ -1,0 +1,131 @@
+{
+  "nom": "Rainette de White",
+  "nomScientifique": "Litoria caerulea",
+  "famille": "Hylidae",
+  "genre": "Litoria",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tropical",
+  "regne": "Amphibiens",
+  "type": "Grenouille",
+  "image": "images/rainette-de-white.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Une grosse grenouille verte, lisse et dodue, aux yeux dorés et aux pattes un peu pendantes : la Rainette de White (ou rainette australienne) a l'air d'un gros bibelot de caoutchouc. Dans le nord de l'Australie et en Nouvelle-Guinée, on la trouve dans les arbres, les jardins et même les habitations, où elle capture les insectes. Calme, robuste et facile à vivre, elle convient aux débutants qui disposent d'un terrarium haut et humide.",
+  "filtres": [
+    "Solitaire",
+    "Insectivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Australie (nord et est), Nouvelle-Guinée (sud) ; populations introduites ailleurs",
+    "biotope": "Forêts, savanes arborées, jardins et zones humides ; l'animal vit dans les arbres et se réfugie dans les creux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 7 à 11,5 cm",
+    "esperanceDeVie": "Environ 16 ans en moyenne en captivité d'après les sources",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "La femelle est plus grande que le mâle ; le mâle a un sac vocal sombre sous la gorge."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut avec de nombreux supports pour grimper",
+    "temperature": "Température douce à chaude, de l'ordre de 22 à 28 °C",
+    "hygrometrie": "Modérée à élevée avec pulvérisations régulières",
+    "uvb": "Faible à modéré (éclairage UVB facultatif)",
+    "substrat": "Substrat humide et propre (terreau, fibres de coco) ; plantes résistantes."
+  },
+  "parametresEau": {
+    "partAquatique": "Bac d'eau propre accessible",
+    "temperature": "Température de l'eau proche de celle du terrarium",
+    "pH": "Eau douce neutre (valeur indicative)",
+    "qualite": "Eau déchlorée, renouvelée régulièrement."
+  },
+  "comportement": {
+    "sociabilite": "Placide et peu agressive ; supporte une manipulation rare mais sa peau est sensible.",
+    "tailleGroupe": "Peut vivre en petit groupe dans un grand terrarium.",
+    "cohabitation": "Ne pas mélanger avec des petites espèces qui peuvent être avalées."
+  },
+  "amenagement": "Terrarium haut avec branches, plantes solides, cachettes et un bac d'eau. L'animal pèse lourd et peut déformer les branches fragiles : choisir des supports robustes.",
+  "alimentation": "Insectivore : insectes de taille adaptée (grillons, criquets, vers) ; ne pas surnourrir. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire.",
+  "reproduction": "Reproduction généralement en saison des pluies simulée ; les œufs sont pondus dans l'eau et éclosent en têtards. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "LiquidGhoul",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Australia_green_tree_frog_(Litoria_caerulea)_crop.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Rainette_de_White"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Australian_green_tree_frog"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Korallenfinger-Laubfrosch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Pelodryas_caerulea"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Litoria_caerulea"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Koraalteenboomkikker"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pelodryas_caerulea"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2427694"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/23622"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=662872"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Litoria_caerulea/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/rainette-de-white-2.jpg",
+      "legende": "Rainette de White",
+      "auteur": "Stephen Michael Barnett",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Green_Tree_Frog_(Litoria_caerulea).jpg"
+    },
+    "droite": {
+      "image": "images/rainette-de-white-3.jpg",
+      "legende": "Face",
+      "auteur": "Shawna2478",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Litoria_caerulea_4_years_old.jpg"
+    }
+  }
+}

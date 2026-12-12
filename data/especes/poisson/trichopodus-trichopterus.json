@@ -1,0 +1,109 @@
+{
+  "nom": "Gourami bleu",
+  "nomScientifique": "Trichopodus trichopterus",
+  "accroche": "Deux taches sombres sur le flanc et une troisième, l'œil, lui valent son nom de gourami à trois taches ; ses filaments pelviens, longs et sensibles, lui servent à « goûter » le monde qui l'entoure. Dans la nature, il habite les marais, canaux et plaines inondées du bassin du Mékong et d'Asie du Sud-Est, et il migre en saison des pluies vers les forêts inondées. Robuste, c'est un grand classique de l'aquariophilie, mais les mâles adultes deviennent parfois querelleurs : à surveiller en bac communautaire.",
+  "filtres": [
+    "Territorial",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Osphronemidae",
+  "genre": "Trichopodus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/gourami-bleu.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud-Est — du Yunnan (Chine) à l'Indonésie (Java, Sumatra, Bornéo), surtout dans le bassin du Mékong",
+    "biotope": "Marais, canaux, étangs et plaines inondées aux eaux calmes et très végétalisées ; migre vers les forêts et prairies inondées pendant la saison des pluies."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 15 cm",
+    "esperanceDeVie": "4 à 6 ans",
+    "zoneDeNage": "Surface et mi-hauteur (poisson à labyrinthe)",
+    "dimorphismeSexuel": "Mâle plus mince, à dorsale plus longue et pointue ; femelle plus ronde, à dorsale plus courte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 30 cm de base",
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "5 - 19 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Peut être querelleur, mâles territoriaux entre eux, parfois agressif envers des espèces plus petites ou à longues nageoires",
+    "tailleGroupe": "Un mâle avec une ou deux femelles, ou un groupe dans un grand bac très aménagé",
+    "cohabitation": "Peut cohabiter avec des poissons de taille et de tempérament similaires (barbus, loches, grands tétras). À éviter avec des espèces timides, de petite taille ou à nageoires voilées."
+  },
+  "amenagement": "Bac planté avec zones dégagées en surface, plantes flottantes, racines et cachettes. Couvercle recommandé : il respire l'air en surface, qui doit rester accessible.",
+  "alimentation": "Omnivore peu exigeant : paillettes, granulés, aliments vivants ou surgelés (artémias, vers de vase, daphnies) et végétaux.",
+  "reproduction": "Nid de bulles construit en surface par le mâle, qui défend ensuite le nid et les alevins ; la femelle doit être retirée ou pouvoir se cacher. Ponte de plusieurs centaines d'œufs, éclosion en un à deux jours, alevins nécessitant des infusoires.",
+  "sources": {
+    "photo": {
+      "auteur": "DefenderRegina",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fadenfisch_blau_m%C3%A4nnlich_(2010)_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/trichopodus-trichopterus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/trichopodus-trichopterus/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Gourami_bleu"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Three_spot_gourami"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trichopodus-trichopterus.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Trichopodus_trichopterus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=955902"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5211169"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-bleu-2.jpg",
+      "legende": "Variété dorée",
+      "auteur": "Pharaoh Hound at English Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Golden_gourami.jpg"
+    },
+    "droite": {
+      "image": "images/gourami-bleu-3.jpg",
+      "legende": "Variété opaline",
+      "auteur": "Waglenic at en.wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Female_Opaline_Gourami.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

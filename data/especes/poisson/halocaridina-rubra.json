@@ -1,0 +1,110 @@
+{
+  "nom": "Crevette rouge d'Hawaï",
+  "nomScientifique": "Halocaridina rubra",
+  "famille": "Atyidae",
+  "genre": "Halocaridina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "acces": "beta",
+  "image": "images/halocaridina.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Cette minuscule crevette rouge, orange ou jaune, appelée ʻōpaʻeʻula à Hawaï (« crevette rouge »), est l'animal officiel de l'archipel. Elle vit dans les mares anchialines, des bassins d'eau saumâtre en bord de mer reliés à la mer par des fissures de la lave. Résistante et facile, elle se garde en bac fermé d'eau légèrement saumâtre, avec des cailloux de lave.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "origine": {
+    "region": "Océanie — Hawaï (mares anchialines)",
+    "biotope": "Mares d'eau saumâtre en bord de mer, reliées à l'océan par des fissures dans la roche volcanique."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1 à 1,5 cm",
+    "esperanceDeVie": "Plusieurs années",
+    "zoneDeNage": "Fond et roches",
+    "dimorphismeSexuel": "Femelle un peu plus grande ; elle porte les œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "10 Litres",
+    "dimensionsBacMin": "Bac fermé de 20 × 20 cm minimum",
+    "temperature": "20 - 28 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "Eau saumâtre (salinité faible)",
+    "kh": "Eau saumâtre (salinité faible)"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, grégaire",
+    "tailleGroupe": "Groupe d'au moins 10 individus",
+    "cohabitation": "À garder seule ; elle ne supporte pas l'eau douce pure."
+  },
+  "amenagement": "Cailloux de lave ou de roche poreuse, sable de corail, eau légèrement saumâtre, lumière douce.",
+  "alimentation": "Omnivore détritivore : algues, biofilm, poudres pour crevettes en très faibles quantités.",
+  "reproduction": "Développement direct : la femelle porte les œufs et libère de petites crevettes bien formées.",
+  "sources": {
+    "photo": {
+      "auteur": "Carnat Joel",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Halocaridina_rubra_-_10042070674.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Halocaridina_rubra"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Halocaridina_rubra"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=586540"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2223082"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/8V8MN"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=659858"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/220888"
+      },
+      {
+        "nomSite": "Wikipédia (en néerlandais)",
+        "lien": "https://nl.wikipedia.org/wiki/Halocaridina_rubra"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/halocaridina-2.jpg",
+      "legende": "Halocaridina rubra",
+      "auteur": "Carnat Joel",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Halocaridina_rubra.jpg"
+    },
+    "droite": {
+      "image": "images/halocaridina-3.jpg",
+      "legende": "Halocaridina rubra",
+      "auteur": "\"Halocaridina rubra\" by Joel Carnat is licensed under CC BY 2.0",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Halocaridina_rubra-Joel_Carnat.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

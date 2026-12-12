@@ -1,0 +1,127 @@
+{
+  "nom": "Triton japonais à ventre de feu",
+  "nomScientifique": "Cynops pyrrhogaster",
+  "famille": "Salamandridae",
+  "genre": "Cynops",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tempéré",
+  "regne": "Amphibiens",
+  "type": "Triton",
+  "image": "images/triton-japonais-a-ventre-de-feu.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Brun sombre sur le dos et rouge vif tacheté de noir sur le ventre : le Triton japonais à ventre de feu cache sa couleur de danger sous son corps discret. Dans les mares, les rizières et les ruisseaux lents du Japon, il passe une grande partie de l'année dans l'eau et sort sur la terre pour se reposer. Facile à vivre et sociable, il convient aux débutants qui disposent d'un aquaterrarium frais et propre.",
+  "filtres": [
+    "Grégaire",
+    "Carnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Japon (Honshu, Shikoku, Kyushu)",
+    "biotope": "Mares, rizières, ruisseaux et zones humides ; l'animal vit dans l'eau pendant la période de reproduction et se réfugie sous les pierres à terre le reste de l'année."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 8 à 15 cm",
+    "esperanceDeVie": "Environ 10 à 20 ans en captivité (valeur indicative)",
+    "activite": "Diurne et crépusculaire",
+    "dimorphismeSexuel": "En saison de reproduction, le mâle présente une queue plus aplatie et un cloaque renflé ; la femelle est plus ronde."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Aquaterrarium de taille moyenne avec grande partie aquatique",
+    "temperature": "Température fraîche, de l'ordre de 15 à 22 °C ; éviter la chaleur",
+    "hygrometrie": "Élevée",
+    "uvb": "Faible (éclairage UVB facultatif)",
+    "substrat": "Zone terrestre avec mousse, écorces et plantes ; zone aquatique propre."
+  },
+  "parametresEau": {
+    "partAquatique": "Grande partie aquatique avec plantes et zones d'accès",
+    "temperature": "Eau fraîche (environ 15 à 22 °C)",
+    "pH": "Eau douce neutre (valeur indicative)",
+    "qualite": "Eau déchlorée, filtrée et renouvelée régulièrement."
+  },
+  "comportement": {
+    "sociabilite": "Sociable et paisible ; vit en petits groupes.",
+    "tailleGroupe": "Petit groupe dans un aquaterrarium suffisamment grand.",
+    "cohabitation": "Ne pas mélanger avec des poissons ou des espèces plus grosses ; éviter l'excès de chaleur."
+  },
+  "amenagement": "Aquaterrarium frais avec zone terrestre (écorces, mousse), plantes aquatiques et eau propre. La température doit rester fraîche et stable.",
+  "alimentation": "Carnivore : petits invertébrés aquatiques et terrestres (vers, larves, petits crustacés). Des suppléments alimentaires sont à apporter lorsque cela est nécessaire.",
+  "reproduction": "Les œufs sont déposés un à un sur des plantes aquatiques ; les larves se développent dans l'eau. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Alpsdake",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cynops_pyrrhogaster_(under_s4).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Cynops_pyrrhogaster"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Japanese_fire-bellied_newt"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Japanischer_Feuerbauchmolch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Cynops_pyrrhogaster"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Cynops_pyrrhogaster"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Vuurbuiksalamander"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cynops_pyrrhogaster"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2431862"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/27792"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=668367"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/triton-japonais-a-ventre-de-feu-2.jpg",
+      "legende": "Vue de dessus (face dorsale et ventre rouge)",
+      "auteur": "Σ64",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cynops_pyrrhogaster_04.jpg"
+    },
+    "droite": {
+      "image": "images/triton-japonais-a-ventre-de-feu-3.jpg",
+      "legende": "Dans l'eau",
+      "auteur": "Alpsdake",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cynops_pyrrhogaster_(under_s3).jpg"
+    }
+  }
+}

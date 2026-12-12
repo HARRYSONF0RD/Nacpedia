@@ -1,0 +1,109 @@
+{
+  "nom": "Planorbe cornée",
+  "nomScientifique": "Planorbarius corneus",
+  "accroche": "Enroulée en disque plat comme une corne de bélier, la planorbe cornée est un grand escargot de nos étangs (jusqu'à 3,5 cm) souvent rouge brun, qui possède de l'hémoglobine dans son sang et peut survivre dans des eaux pauvres en oxygène. Elle est présente en Europe, surtout en Europe centrale et dans les Balkans, dans les eaux stagnantes et les bassins. Elle nettoie les restes et les algues en bac, mais se reproduit facilement.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore",
+    "Détritivore"
+  ],
+  "famille": "Planorbidae",
+  "genre": "Planorbarius",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/planorbe.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Europe (surtout Europe centrale et Balkans), jusqu'au Caucase, à la Sibérie et au Moyen-Orient",
+    "biotope": "Eaux stagnantes, étangs, fossés et bassins de jardin riches en plantes ; vit dans des eaux parfois pauvres en oxygène grâce à l'hémoglobine de son sang."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2,5 à 3,5 cm de diamètre",
+    "esperanceDeVie": "Jusqu'à 6 ans en captivité",
+    "zoneDeNage": "Fond, plantes et parois",
+    "dimorphismeSexuel": "Hermaphrodite ; pas de dimorphisme."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac de 20 L minimum, couvercle conseillé",
+    "temperature": "12 - 25 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "6 - 20 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Un ou plusieurs individus",
+    "cohabitation": "Compatible avec poissons et crevettes paisibles ; certains poissons (loches, botias) la mangent."
+  },
+  "amenagement": "Bac planté, eau minérale, filtration douce ; peu d'exigences.",
+  "alimentation": "Végétaux morts, algues, résidus de nourriture ; compléter avec des légumes blanchis ou des granulés.",
+  "reproduction": "Hermaphrodite, pond des œufs ovales et aplatis dans des capsules gélatineuses collées aux plantes ou aux parois ; éclosion en environ 2 semaines. Peut proliférer rapidement si l'on nourrit trop.",
+  "sources": {
+    "photo": {
+      "auteur": "B. Schoenmakers (Waarneming.nl)",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Planorbarius_corneus_(Planorbidae)_-_(living_animal),_Elst_(Gld),_the_Netherlands.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Planorbarius_corneus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Planorbarius_corneus"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=819958"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Planorbarius_corneus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2290946"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4JKHZ"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/150979"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Posthornschnecke"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/planorbe-2.jpg",
+      "legende": "Planorbarius corneus",
+      "auteur": "Bj.schoenmakers",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Planorbarius_corneus_(Great_Ramshorn_Snail),_Elst_(Gld),_the_Netherlands_-_2.jpg"
+    },
+    "droite": {
+      "image": "images/planorbe-3.jpg",
+      "legende": "Planorbarius corneus",
+      "auteur": "Bj.schoenmakers",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Planorbarius_corneus_(Great_Ram's_Horn_Snail),_Arnhem,_the_Netherlands.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

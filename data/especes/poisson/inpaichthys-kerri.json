@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra royal",
+  "nomScientifique": "Inpaichthys kerri",
+  "famille": "Characidae",
+  "genre": "Inpaichthys",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-royal.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Son corps mauve à bleu-violet, relevé d'une bande iridescente, justifie son titre de « tétra royal ». Il vit dans les eaux claires et courantes des affluents forestiers du Rio Aripuanã, au Brésil, où il chasse les insectes tombés à la surface. Actif et courageux, il se garde en banc avec des poissons de taille voisine : attention à ne pas le confondre avec le tétra empereur, qui n'a pas de nageoire adipeuse.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — bassin du Rio Aripuanã et haut Rio Madeira (Brésil)",
+    "biotope": "Affluents forestiers lents ou courants, à eau douce, claire à teintée de tanins et acide (pH 6,0-6,8)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3,5 à 4 cm",
+    "esperanceDeVie": "3 à 4 ans",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Mâle plus coloré aux nageoires plus développées ; femelle plus terne et plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "70 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 38 cm de base",
+    "temperature": "24 - 27 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "1 - 12 °dGH",
+    "kh": "1 - 6 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Actif et courageux, paisible",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus",
+    "cohabitation": "Compatible avec des poissons de taille et de caractère similaires ; éviter les espèces trop grandes ou agressives."
+  },
+  "amenagement": "Bac planté, racines et feuilles mortes, éclairage tamisé ; eau douce et acide, stable.",
+  "alimentation": "Omnivore à tendance insectivore : micro-granulés, flocons, petites proies vivantes ou surgelées.",
+  "reproduction": "Pondeur en banc ; reproduit régulièrement en aquarium dans une eau douce et acide, avec des plantes fines ; les parents mangent les œufs.",
+  "sources": {
+    "photo": {
+      "auteur": "Juan R. Lascorz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:04.Inpaichtys_kerri.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/inpaichthys-kerri"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/inpaichthys-kerri/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Inpaichthys_kerri"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Royal_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Inpaichthys-kerri.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Inpaichthys_kerri"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1383677"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354732"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-royal-2.jpg",
+      "legende": "Inpaichthys kerri",
+      "auteur": "SOK",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hane_av_kerritetra_Inpaichthys_kerri.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-royal-3.jpg",
+      "legende": "Inpaichthys kerri",
+      "auteur": "Mosamik",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Inpaichthys_kerri.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "nom": "Bengali rouge",
+  "nomScientifique": "Amandava amandava",
+  "accroche": "Le Bengali rouge est un minuscule oiseau dont le mâle, en livrée nuptiale, est rouge cramoisi piqueté de petits points blancs, comme saupoudré de grains de riz ; la femelle est brun-gris, plus discrète. Originaire d'Asie du Sud, il vit dans les hautes herbes et les roselières, en bandes qui se rassemblent hors saison. Vif, sociable et facile à nourrir, il convient bien à une volière paisible, où il se plaît en groupe.",
+  "filtres": [
+    "Grégaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Estrildidae",
+  "genre": "Amandava",
+  "milieu": "Oiseaux de cage et de volière",
+  "regne": "Oiseaux",
+  "type": "Pinson",
+  "image": "images/bengali-rouge.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est (Pakistan, Inde, Népal, Bangladesh, Asie du Sud-Est) ; populations introduites ailleurs",
+    "biotope": "Prairies humides, hautes herbes, roselières, cultures et lisières de jardins, toujours près de l'eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "9 à 10 cm",
+    "poids": "Environ 9 g",
+    "esperanceDeVie": "Environ 5 à 7 ans en captivité (estimation d'éleveurs ; peu de données publiées)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Très marqué en période de reproduction : le mâle est rouge cramoisi, piqueté de blanc, avec un bec rouge ; la femelle est brun-gris, avec une croupe rouge et de petits points blancs. Hors saison, le mâle prend une livrée plus terne, proche de celle de la femelle."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 60 cm de long pour un couple ; volière à privilégier, plantée si possible. Un abri chaud est nécessaire en hiver.",
+    "temperature": "20 - 25 °C ; ne tolère pas le froid prolongé en dessous de 15 °C.",
+    "eclairage": "Lumière naturelle ou éclairage plein spectre ; 10 à 12 heures de jour.",
+    "substrat": "Fond lavable, litière pour oiseaux ou sable, changé régulièrement.",
+    "equipement": "Perchoirs fins, touffes de graminées, nichoirs fermés ou paniers, baignoire peu profonde, mangeoires multiples."
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et pacifique : en groupe, il vit sans conflit majeur avec ses voisins ; les mâles peuvent se poursuivre pendant la saison de reproduction.",
+    "tailleGroupe": "Au minimum un couple ; un petit groupe de plusieurs oiseaux en volière.",
+    "cohabitation": "Compatible avec d'autres estrildidés de petite taille (diamants, moineaux du Japon) dans une grande volière."
+  },
+  "amenagement": "Planter ou garnir la volière de touffes d'herbes, de branches souples et d'abris protégés du vent. Prévoir une zone chauffée en hiver et plusieurs points d'eau ; les nichoirs fermés ou semi-fermés sont bien acceptés.",
+  "alimentation": "Granivore : mélange de graines pour exotiques (millet, alpiste, panic) et graines germées, complété par des insectes (pâtée aux œufs, petits invertébrés) pendant la reproduction et un peu de verdure. Eau propre et os de seiche à disposition.",
+  "reproduction": "La femelle pond 4 à 6 œufs, incubés environ 11 à 13 jours selon les sources ; les jeunes quittent le nid vers 20 jours environ. Le nid, globuleux, est construit au sol ou dans les herbes hautes.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Aneesh15",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Munia_red-_Tukai_hill-_Jaysingpur-_27Sept20.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Bengali_rouge"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Red_avadavat"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/T%C3%BCpfelastrild"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Amandava_amandava"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Amandava_amandava"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2493698"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/13959"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=179606"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Amandava_amandava/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/redava"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/bengali.rouge.html"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/finch-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/bengali-rouge-2.jpg",
+      "legende": "Mâle en plumage nuptial",
+      "auteur": "Sifat Sharker",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Red_Avadavat_(Amandava_amandava),_Dhaka,_Bangladesh.jpg"
+    },
+    "droite": {
+      "image": "images/bengali-rouge-3.jpg",
+      "legende": "Femelle",
+      "auteur": "Hari K Patibanda",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:A_Female_Red_Avadavat_Strawberry_Finch_playing_games_(51587763439).jpg"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "nom": "Trèfle d'eau",
+  "nomScientifique": "Marsilea hirsuta",
+  "famille": "Marsileaceae",
+  "genre": "Marsilea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "image": "images/plante-marsilea-hirsuta.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Avec ses feuilles en forme de trèfle à quatre feuilles, le Trèfle d'eau est, malgré les apparences, une fougère aquatique. Originaire des plaines inondables et marécages d'Australie, où on la connaît sous le nom de « nardoo », elle développe des feuilles très variables : sous l'eau, surtout de petites feuilles rondes et simples (parfois à 2, 3 ou 4 lobes) ; la forme en trèfle à quatre feuilles apparaît surtout hors de l'eau. Facile et robuste, elle forme un joli tapis bas original qui change d'apparence selon les conditions.",
+  "filtres": [
+    "Premier plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Australie — plaines inondables et marécages",
+    "biotope": "Zones humides temporaires, flaques et marécages asséchés une partie de l'année."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 10 cm selon les conditions de culture",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Tapis rampant à feuilles simples ou lobées (2 à 4 lobes), se propage par stolons"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin, petites touffes plantées à quelques centimètres d'écart",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille occasionnelle des zones trop denses pour laisser passer la lumière au tapis"
+  },
+  "compatibilite": "Bon choix pour un bac à crevettes ou à poissons calmes. Sa forme change avec la lumière, à anticiper pour un rendu homogène dans l'aquascape.",
+  "fertilisation": "Besoins modérés, le CO2 favorise une croissance plus dense ; sous l'eau, les feuilles restent surtout simples et arrondies.",
+  "multiplication": "Division des touffes ; les stolons produisent régulièrement de nouvelles pousses qui s'enracinent.",
+  "sources": {
+    "photo": {
+      "auteur": "Macleay Grass Man (Harry Rose)",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_hirsuta_plant_NC1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/marsilea-hirsuta-010/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Marsilea_hirsuta"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/Marsilea-hirsuta"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/marsilea-hirsuta"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-marsilea-hirsuta-2.jpg",
+      "legende": "Marsilea hirsuta",
+      "auteur": "Macleay Grass Man (Harry Rose)",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_hirsuta_plant_NC2.jpg"
+    },
+    "droite": {
+      "image": "images/plante-marsilea-hirsuta-3.jpg",
+      "legende": "Marsilea hirsuta",
+      "auteur": "Macleay Grass Man (Harry Rose)",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_hirsuta_leaf_NC1.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "nom": "Garra rufa",
+  "nomScientifique": "Garra rufa",
+  "accroche": "Connu du grand public pour la pratique controversée de la « pédicure de poisson », le Garra rufa est pourtant un poisson d'aquarium à part entière, bien plus intéressant que son usage commercial en spa. Il vit dans les rivières fraîches et parfois géothermales du bassin du Tigre et de l'Euphrate, au Moyen-Orient, où il broute le biofilm sur les rochers. Actif et original, il tolère l'eau fraîche et peut se passer de chauffage dans une pièce tempérée.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore",
+    "Omnivore",
+    "Grégaire"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Garra",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/garra-rufa.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Moyen-Orient — bassin du Tigre et de l'Euphrate (Turquie, Syrie, Irak, Iran) ; les populations du Jourdain et de l'Oronte (Israël, Jordanie, Liban) relèvent de la définition traditionnelle de l'espèce, plusieurs espèces en ayant été séparées depuis 2014",
+    "biotope": "Rivières et sources d'eau fraîche à courant modéré, parfois naturellement chaudes dans certaines zones géothermales."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 14 cm",
+    "esperanceDeVie": "6 à 8 ans (davantage possible)",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Peu marqué, femelle plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "200 Litres",
+    "dimensionsBacMin": "120 x 45 cm minimum",
+    "temperature": "15 - 25 °C (tolère l'eau fraîche ; les poissons d'élevage sont souvent habitués à 24-26 °C)",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 19 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Globalement paisible mais peut se montrer compétitif en espace restreint",
+    "tailleGroupe": "Groupe de 3 à 4 individus minimum si l'espace le permet",
+    "cohabitation": "Connu pour son usage controversé en « pédicure de poisson » (consommation de peau morte humaine), une pratique déconseillée pour le bien-être de l'animal. En aquarium, compatible avec d'autres poissons d'eau fraîche actifs."
+  },
+  "amenagement": "Eau très bien oxygénée, fort renouvellement (plus de 10 fois le volume par heure), décor avec zones de courant.",
+  "alimentation": "Omnivore à tendance algivore. Biofilm, légumes, vers de vase, compléments congelés.",
+  "reproduction": "Pondeur, reproduction peu documentée en aquarium amateur.",
+  "sources": {
+    "photo": {
+      "auteur": "Dances",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Garra_Rufa.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/garra-rufa"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/garra-rufa"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Garra_rufa"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Garra-rufa.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Garra_rufa"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-1693-garra-rufa.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/garra-rufa-2.jpg",
+      "legende": "Garra rufa",
+      "auteur": "Giniro",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Garrarufa.JPG"
+    },
+    "droite": {
+      "image": "images/garra-rufa-3.jpg",
+      "legende": "Garra rufa",
+      "auteur": "Giniro",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Garra_rufa.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

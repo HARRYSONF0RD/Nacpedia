@@ -1,0 +1,95 @@
+{
+  "nom": "Otocinclus",
+  "nomScientifique": "Otocinclus vittatus",
+  "accroche": "Minuscule poisson-chat mesurant à peine 4 cm, l'Otocinclus passe le plus clair de son temps collé aux vitres et aux feuilles à brouter patiemment le film d'algues. Dans les eaux calmes d'Amérique du Sud, il vit en groupes qui nettoient en permanence le bois et les roches recouverts de biofilm. Très utile contre les algues mais fragile, il a besoin d'un aquarium déjà mature avant d'être introduit.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Loricariidae",
+  "genre": "Otocinclus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/otocinclus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud — bassins de l'Amazone (Xingu, Tocantins), de l'Orénoque et du Paraná-Paraguay",
+    "biotope": "Eaux calmes à faible courant, peu profondes, souvent teintées par les tanins, près des berges végétalisées, zones riches en biofilm et algues sur bois et roches."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond et parois du bac",
+    "dimorphismeSexuel": "Femelle plus large vue de dessus."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac mature avec biofilm/algues déjà établi indispensable",
+    "temperature": "22 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et très paisible",
+    "tailleGroupe": "Groupe d'au moins 6 individus indispensable",
+    "cohabitation": "Excellent poisson de communauté avec toutes les espèces paisibles. À n'introduire que dans un bac déjà cyclé et mature (algues disponibles) : espèce sensible en bac trop jeune."
+  },
+  "amenagement": "Bois et roches couverts de biofilm/algues, végétation établie, bonne oxygénation.",
+  "alimentation": "Herbivore/algivore. Complément en tablettes de spiruline si les algues naturelles sont insuffisantes.",
+  "reproduction": "Pondeur, œufs déposés sur les vitres ou les feuilles. Reproduction occasionnelle en bac bien établi, aucun soin parental.",
+  "sources": {
+    "photo": {
+      "auteur": "Evan Baldonado // AquariumKids.org",
+      "licence": "CC BY 4.0 / CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Otocinclus_Catfish_(Otocinclus_sp.)_on_Malaysian_driftwood.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/otocinclus-vittatus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Otocinclus-vittatus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Otocinclus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Otocinclus"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-3494-otocinclus-vittatus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/otocinclus-2.jpg",
+      "legende": "Otocinclus vittatus",
+      "auteur": "Fremen",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Otocinclus_vestitus.jpg"
+    },
+    "droite": {
+      "image": "images/otocinclus-4.jpg",
+      "legende": "Otocinclus vittatus (groupe)",
+      "auteur": "Chle",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Otocinclus_vittatus.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

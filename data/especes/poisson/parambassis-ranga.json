@@ -1,0 +1,120 @@
+{
+  "nom": "Poisson-verre indien",
+  "nomScientifique": "Parambassis ranga",
+  "famille": "Ambassidae",
+  "genre": "Parambassis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/poisson-verre-indien.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un corps presque transparent teinté de jaune, une vessie natatoire bien visible et, chez le mâle, des nageoires bordées de bleu : le Poisson-verre indien est un petit poisson timide qui vit en bancs. On le trouve dans les eaux calmes ou stagnantes d'Asie du Sud, parfois en eau légèrement saumâtre. Paisible mais sensible, il convient à un aquariophile attentif qui dispose d'un bac sombre et planté.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est — du Pakistan au Vietnam, en passant par l'Inde, le Bangladesh, la Birmanie, la Thaïlande et la Malaisie ; eaux douces ou légèrement saumâtres",
+    "biotope": "Zones d'eau calme ou stagnante ; peut vivre en eau douce comme en légèrement saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 8 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; quelques années en aquarium",
+    "zoneDeNage": "Mi-hauteur",
+    "dimorphismeSexuel": "Le mâle a les nageoires dorsale et anale bordées de bleu et une teinte jaune un peu plus marquée ; sa vessie natatoire a un bord postérieur pointu."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 70 litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 30 × 30 cm",
+    "temperature": "20 - 30 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "8 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et timide ; ne doit pas être mélangé à des espèces vigoureuses ou agressives.",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus.",
+    "cohabitation": "En eau douce avec des barbus paisibles, des vivipares, de petits poissons arc-en-ciel et des loches ; en légèrement saumâtre, voir les espèces adaptées."
+  },
+  "amenagement": "Fond sombre pour réduire la nervosité, plantes denses sur certaines zones, plantes flottantes, roches et racines.",
+  "alimentation": "Carnivore : aliments vivants, surgelés et secs de qualité (peu exigeant).",
+  "reproduction": "Pas trop difficile mais les alevins sont difficiles à élever : bac planté de 30 × 12 × 12 pouces environ, 6 à 8 adultes, lumière matinale ; alimentation riche et variée.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "w:en:User:Quatermass",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Painted_Indian_Glassy_Fish.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Parambassis_ranga"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Parambassis_ranga"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Indischer_Glasbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Parambassis_ranga"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Parambassis_ranga"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2387235"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/108575"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=645431"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/parambassis-ranga/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Parambassis-ranga.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282072"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-verre-indien-2.jpg",
+      "legende": "Parambassis ranga",
+      "auteur": "opencage",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Parambassis_ranga_2.jpg"
+    },
+    "droite": {
+      "image": "images/poisson-verre-indien-3.jpg",
+      "legende": "Parambassis ranga",
+      "auteur": "MGB_CEE",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A8%E0%A5%80_Chandni.jpg"
+    }
+  }
+}

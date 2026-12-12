@@ -1,0 +1,100 @@
+{
+  "nom": "Loche kuhli",
+  "nomScientifique": "Pangio kuhlii",
+  "accroche": "Avec son corps serpentiforme rayé de brun et de jaune, la Loche kuhli ressemble davantage à une petite anguille qu'à un poisson classique. Dans les ruisseaux forestiers d'Asie du Sud-Est, elle passe ses journées enfouie dans les feuilles mortes et ne sort véritablement chasser que la nuit. Discrète et fouisseuse, elle a besoin d'un sable fin pour s'épanouir et révéler son comportement naturel.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Cobitidae",
+  "genre": "Pangio",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/loche-kuhli.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Java (Indonésie), signalée en Malaisie péninsulaire et à Sumatra. La plupart des « kuhli » du commerce sont en réalité Pangio semicincta, espèce presque impossible à distinguer",
+    "biotope": "Ruisseaux forestiers à fond de feuilles mortes, eaux douces et acides, peu de courant."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 12 cm",
+    "esperanceDeVie": "10 ans environ (jusqu'à 14-15 ans)",
+    "zoneDeNage": "Fond, fouisseur",
+    "dimorphismeSexuel": "Femelle plus large juste derrière la tête, surtout gravide."
+  },
+  "parametresEau": {
+    "volumeMinimum": "120 Litres (en groupe)",
+    "dimensionsBacMin": "Substrat fin (sable) indispensable, nombreuses cachettes",
+    "temperature": "24 - 28 °C",
+    "pH": "5.5 - 6.5",
+    "gh": "2 - 10 °dGH",
+    "kh": "1 - 5 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et nocturne, discret le jour",
+    "tailleGroupe": "Groupe d'au moins 6 individus indispensable",
+    "cohabitation": "Excellent poisson de fond discret en bac communautaire paisible. Prudence dans les bacs à poissons de fond agressifs ou trop grands."
+  },
+  "amenagement": "Substrat sableux non abrasif indispensable (espèce fouisseuse), cachettes abondantes (tubes, racines), couvercle car il peut se faufiler hors du bac.",
+  "alimentation": "Omnivore/détritivore. Tablettes de fond, vers de vase, restes de nourriture coulée au fond.",
+  "reproduction": "Pondeur. Reproduction rarement observée en aquarium, les conditions de déclenchement restent mal connues des amateurs.",
+  "sources": {
+    "photo": {
+      "auteur": "Iidkk",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kuhli_loach_in_aquarium.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/pangio-kuhlii"
+      },
+      {
+        "nomSite": "SeriouslyFish (fiche Pangio semicincta, espèce la plus souvent vendue sous ce nom)",
+        "lien": "https://seriouslyfish.com/species/pangio-kuhlii"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pangio_kuhlii"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Kuhli_loach"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Pangio-kuhlii.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-432-pangio-kuhlii.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/loche-kuhli-2.jpg",
+      "legende": "Pangio kuhlii",
+      "auteur": "Linton Tuleja",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kuhli_loach.JPG"
+    },
+    "droite": {
+      "image": "images/loche-kuhli-3.jpg",
+      "legende": "Pangio kuhlii",
+      "auteur": "Linton Tuleja",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kuhli_loaches.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

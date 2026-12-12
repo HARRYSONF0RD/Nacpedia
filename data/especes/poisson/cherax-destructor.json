@@ -1,0 +1,120 @@
+{
+  "nom": "Yabby",
+  "alerteUE": "Espèce interdite dans toute l'Union européenne depuis 2025 (exotique envahissante préoccupante) : détention, élevage, transport, commerce et relâcher prohibés.",
+  "nomScientifique": "Cherax destructor",
+  "accroche": "Le Yabby tire son nom d'un mot aborigène et sa réputation d'une habileté redoutable à creuser : cette écrevisse australienne peut rester active même en eau trouble grâce à ses antennes qui lui servent de véritables capteurs tactiles et chimiques. Elle vit dans des milieux aussi variés que les marais, rivières, réservoirs et mares d'Australie du Sud-Est, entrant même en dormance partielle lorsque l'eau devient trop fraîche. Robuste et increvable, son potentiel envahissant lui vaut aujourd'hui une interdiction de détention dans toute l'Union européenne.",
+  "filtres": [
+    "Solitaire",
+    "Fond",
+    "Omnivore",
+    "Interdit en UE"
+  ],
+  "famille": "Parastacidae",
+  "genre": "Cherax",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "image": "images/ecrevisse-yabby-2.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Intérieur de l'est et du centre de l'Australie (bassin Murray-Darling et une partie du bassin du lac Eyre, jusqu'au Territoire du Nord) : la plus vaste répartition des crustacés d'eau douce australiens",
+    "biotope": "Marais, cours d'eau, rivières, réservoirs et mares d'altitude faible à moyenne, aussi bien en eau claire qu'en eau turbide."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 20 cm, jusqu'à 30 cm",
+    "esperanceDeVie": "Jusqu'à 5 ans",
+    "zoneDeNage": "Fond, fouisseuse",
+    "dimorphismeSexuel": "Peu marqué."
+  },
+  "parametresEau": {
+    "volumeMinimum": "150 Litres",
+    "dimensionsBacMin": "Substrat meuble pour le terrier, couvercle impératif",
+    "temperature": "16 - 25 °C (entre en état de dormance partielle en dessous de 16 °C)",
+    "pH": "7.0 - 8.0",
+    "gh": "8 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Nocturne et fouisseuse, s'oriente surtout par le toucher et la chimioréception plutôt que par la vue",
+    "tailleGroupe": "Maintien en solitaire recommandé",
+    "cohabitation": "ATTENTION — espèce inscrite sur la liste des espèces exotiques envahissantes préoccupantes pour l'Union européenne : importation, détention, élevage, transport, commerce et relâcher interdits dans toute l'UE depuis 2025 (règlement d'exécution (UE) 2025/1422)."
+  },
+  "amenagement": "Substrat meuble propice au terrier, décor robuste.",
+  "alimentation": "Omnivore opportuniste. Végétaux, détritus, zooplancton et restes animaux.",
+  "reproduction": "Accouplement au-dessus de 15 °C ; 100 à 300 œufs chez les jeunes femelles (plus de 1 000 chez les plus âgées), incubation de 19 à 40 jours selon la température, maturité dès 12 mois.",
+  "sources": {
+    "photo": {
+      "auteur": "OpenCage (Daiju Azuma)",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_destructor_by_OpenCage.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Cherax_destructor"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Cherax_destructor"
+      },
+      {
+        "nomSite": "CDR-EEE (Centre de ressources espèces exotiques envahissantes)",
+        "lien": "https://especes-exotiques-envahissantes.fr/base-documentaire/liste-despeces/"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Cherax_destructor"
+      },
+      {
+        "nomSite": "Règlement d'exécution (UE) 2025/1422 (EUR-Lex)",
+        "lien": "https://eur-lex.europa.eu/eli/reg_impl/2025/1422/oj"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-yabby.jpg",
+      "legende": "Juvénile",
+      "auteur": "TarnishedPath",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_destructor.jpg"
+    },
+    "droite": {
+      "image": "images/ecrevisse-yabby-3.jpg",
+      "legende": "Variété bleue",
+      "auteur": "TarnishedPath",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_destructor_(landscape).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2025). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

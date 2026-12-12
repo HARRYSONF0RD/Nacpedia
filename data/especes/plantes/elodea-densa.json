@@ -1,0 +1,109 @@
+{
+  "nom": "Égéria dense",
+  "nomScientifique": "Elodea densa (anciennement Egeria densa)",
+  "famille": "Hydrocharitaceae",
+  "genre": "Elodea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-egeria.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Aux feuilles groupées en verticilles de quatre à huit, l'égéria dense forme de longues tiges qui montent vers la surface. Originaire du sud-est du Brésil, d'Argentine, du Chili et d'Uruguay, elle est devenue une plante envahissante dans de nombreuses régions à cause de son usage en aquarium et de lâchers dans la nature. Facile et très oxygénante, elle convient aux bacs d'eau fraîche, mais il ne faut jamais la jeter dans un cours d'eau.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique du Sud tempérée chaude — sud-est du Brésil, Argentine, Chili, Uruguay (envahissante ailleurs)",
+    "biotope": "Eaux douces calmes jusqu'à 4 m de profondeur, tiges traînantes de 2 m ou plus."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 100 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tiges verticillées, racines à intervalles réguliers"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou fond sableux ; bouturage direct.",
+    "fixation": "Libre dans le substrat ou flottante",
+    "taille": "Couper régulièrement les tiges qui atteignent la surface ; éclaircir."
+  },
+  "compatibilite": "Excellente pour les bacs communautaires et pour les poissons d'eau fraîche ; certains herbivores la mangent.",
+  "fertilisation": "Prélève ses nutriments dans l'eau ; peu d'engrais nécessaire.",
+  "multiplication": "Bouturage de tiges ; ne jamais jeter les boutures dans la nature : plante envahissante.",
+  "sources": {
+    "photo": {
+      "auteur": "Lamiot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Egeria_densa_%C3%A9tang_de_Saint-Nolf_14_ao%C3%BBt_2015a1.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/egeria-densa"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Egeria_densa"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Elodea_densa"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Elodea_densa"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6DXH3"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5329260"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38972"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Dichtbl%C3%A4ttrige_Wasserpest"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-egeria-2.jpg",
+      "legende": "Elodea densa",
+      "auteur": "Lara Gudmundsdottir",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Egeria_densa_iceland.JPG"
+    },
+    "droite": {
+      "image": "images/plante-egeria-3.jpg",
+      "legende": "Elodea densa",
+      "auteur": "Lamiot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Egeria_densa_%C3%A9tang_de_Saint-Nolf_14_ao%C3%BBt_2015b4.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

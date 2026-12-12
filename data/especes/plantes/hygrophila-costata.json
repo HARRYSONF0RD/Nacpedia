@@ -1,0 +1,104 @@
+{
+  "nom": "Hygrophila costata",
+  "nomScientifique": "Hygrophila costata",
+  "famille": "Acanthaceae",
+  "genre": "Hygrophila",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-hygrophila-costata.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Cette grande plante à tiges est originaire de Floride, des Caraïbes, du sud du Mexique, d'Amérique centrale et d'Amérique du Sud, où elle pousse dans les zones humides. Très facile et très rapide, l'hygrophila costata est utilisée en aquariophilie, mais elle est devenue envahissante dans certaines régions du monde, notamment en Australie, après avoir été relâchée. Il faut donc la manipuler avec prudence.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Floride, Caraïbes, Mexique, Amérique centrale et du Sud — zones humides",
+    "biotope": "Marais, fossés et berges d'eau douce, plante amphibie ; Cerrado du Brésil."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 60 cm",
+    "vitesseCroissance": "Très rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tiges dressées, feuilles opposées ovales à lancéolées"
+  },
+  "parametresEau": {
+    "temperature": "20 - 30 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Sable ou gravier fin, légèrement nutritif.",
+    "fixation": "Plantée dans le substrat",
+    "taille": "Tailler fréquemment ; ne jamais la jeter dans la nature."
+  },
+  "compatibilite": "Poissons d'eau fraîche non brouteurs.",
+  "fertilisation": "Engrais liquide léger.",
+  "multiplication": "Boutures de tige : se multiplie très facilement.",
+  "sources": {
+    "photo": {
+      "auteur": "Dr. Alexey Yakovlev",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_costata_(Acanthaceae)_(43983246765).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Hygrophila_costata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hygrophila_costata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5415348"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3NBPL"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=514948"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/163902"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Hygrophila_costata"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hygrophila-costata-2.jpg",
+      "legende": "Hygrophila costata",
+      "auteur": "Andrés, G.",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_costata_flowering.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hygrophila-costata-3.jpg",
+      "legende": "Hygrophila costata",
+      "auteur": "Andrés González",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_costata_1.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

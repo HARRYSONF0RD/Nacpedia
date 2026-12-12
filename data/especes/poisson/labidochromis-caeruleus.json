@@ -1,0 +1,96 @@
+{
+  "nom": "Labidochromis yellow",
+  "nomScientifique": "Labidochromis caeruleus",
+  "accroche": "D'un jaune citron si intense qu'il semble peint, le Labidochromis yellow est l'un des cichlidés africains les plus populaires pour débuter dans l'univers si particulier des lacs du Rift. Dans les eaux rocheuses et alcalines du lac Malawi, la femelle incube ses œufs puis ses alevins directement dans sa bouche pendant trois à quatre semaines pour les protéger. Semi-territorial mais coloré et robuste, il nécessite impérativement une eau dure et alcaline, à l'opposé de la plupart des poissons d'Amazonie.",
+  "filtres": [
+    "Territorial",
+    "Pleine eau",
+    "Herbivore / Algivore",
+    "Omnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Labidochromis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/labidochromis-yellow.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Endémique du lac Malawi (Afrique de l'Est), côte ouest ; la forme jaune provient de la zone Charo – Lion's Cove, et les poissons vendus sont presque tous d'élevage",
+    "biotope": "Zones rocheuses peu profondes (« rocky shore »), eaux claires, alcalines et dures, riches en cachettes entre les roches."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 10 cm",
+    "esperanceDeVie": "6 à 10 ans",
+    "zoneDeNage": "Pleine eau et zones rocheuses",
+    "dimorphismeSexuel": "Mâle légèrement plus grand avec des points anaux (« egg-spots ») plus marqués ; femelle plus discrète."
+  },
+  "parametresEau": {
+    "volumeMinimum": "200 Litres",
+    "dimensionsBacMin": "Bac type « Malawi » avec structures rocheuses",
+    "temperature": "24 - 27 °C",
+    "pH": "7.5 - 8.8 (spécificité du lac Malawi : eau alcaline et dure)",
+    "gh": "10 - 20 °dGH",
+    "kh": "10 - 20 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Semi-territorial, hiérarchie de groupe marquée",
+    "tailleGroupe": "1 mâle pour plusieurs femelles (harem), à maintenir avec d'autres Mbunas de gabarit similaire",
+    "cohabitation": "Réservé à un bac communautaire de Cichlidés du lac Malawi (Mbunas). Incompatible avec les poissons d'Amérique du Sud dont les paramètres d'eau sont opposés."
+  },
+  "amenagement": "Empilements rocheux formant de nombreuses cachettes, substrat sableux, décor minéral uniquement (pas de bois qui acidifie l'eau).",
+  "alimentation": "Omnivore à tendance insectivore. Base de granulés spécifiques Malawi (spiruline), complétée de petites proies (artémias, krill) ; éviter les aliments trop riches (sensibilité au « Malawi bloat »).",
+  "reproduction": "Incubateur buccal maternel : la femelle garde les œufs puis les alevins dans sa bouche pendant 3 à 4 semaines.",
+  "sources": {
+    "photo": {
+      "auteur": "Jmatz (Julian Matz)",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Labidochromis_caeruleus_(male).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/labidochromis-caeruleus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/labidochromis-caeruleus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Labidochromis_caeruleus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Labidochromis_caeruleus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Labidochromis-caeruleus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/labido-1.jpg",
+      "legende": "Labidochromis caeruleus",
+      "auteur": "Doronenko",
+      "licence": "CC BY 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Labidochromis_caeruleus_01.jpg"
+    },
+    "droite": {
+      "image": "images/labido-2.jpg",
+      "legende": "Labidochromis caeruleus",
+      "auteur": "Gerard Delany",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Labidochromis_caeruleus_from_Lake_Malawi.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

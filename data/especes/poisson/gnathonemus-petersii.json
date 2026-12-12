@@ -1,0 +1,129 @@
+{
+  "nom": "Poisson éléphant",
+  "nomScientifique": "Gnathonemus petersii",
+  "famille": "Mormyridae",
+  "genre": "Gnathonemus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/poisson-elephant.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Un « nez » allongé en forme de trompe, des yeux minuscules et un champ électrique qu'il utilise pour se repérer et communiquer : le Poisson éléphant est un habitant singulier des rivières africaines. Il vit dans les fonds sombres et vaseux ou les zones très végétalisées, à courant lent, et chasse la nuit. Fascinant mais timide et exigeant, il convient à des aquariophiles expérimentés.",
+  "filtres": [
+    "Grégaire",
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Ouest et centrale — bassins du Niger au Congo (rivières à courant lent)",
+    "biotope": "Fonds sombres et vaseux et zones très végétalisées des rivières, avec un courant lent."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 22 cm (SL) ; jusqu'à 23 à 25 cm de longueur moyenne d'après Wikipédia",
+    "esperanceDeVie": "Environ 6 à 10 ans d'après Wikipédia (souvent moins en captivité)",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Impossible à distinguer à l'œil ; les sexes se reconnaissent à leur champ électrique."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 240 litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 45 × 45 cm",
+    "temperature": "23 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Calme mais territorial envers ses congénères ; paisible envers les autres espèces mais facilement dominé à l'heure du repas.",
+    "tailleGroupe": "Un seul ou un petit groupe dans un grand bac planté.",
+    "cohabitation": "Avec d'autres espèces africaines calmes (poisson-papillon, petits bichirs, etc.) ; éviter les espèces agressives ou très actives et les autres mormyridés."
+  },
+  "amenagement": "Lumière tamisée, sable fin indispensable, nombreux abris (racines, pierres lisses, plantes supportant la faible lumière : Anubias, fougère de Java, Vallisneria).",
+  "alimentation": "Carnivore : vers de toutes sortes (vers de vase, tubifex, petits vers de terre), aliments surgelés et secs de qualité ; l'espèce est exigeante en variété de proies.",
+  "reproduction": "Jamais obtenue de manière fiable en aquarium ; le champ électrique serait perturbé par la captivité.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "John P. Friel Ph.D.",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gnathonemus_petersii_53146270.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Poisson-%C3%A9l%C3%A9phant"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Peters%27s_elephantnose_fish"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Elefantenr%C3%BCsselfisch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Gnathonemus_petersii"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Gnathonemus_petersii"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Olifantsvis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Gnathonemus_petersii"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2402409"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/101561"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=161918"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/gnathonemus-petersii/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Gnathonemus-petersii.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015207"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-elephant-2.jpg",
+      "legende": "Gnathonemus petersii",
+      "auteur": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gnathonemus_petersii_captivity.jpg"
+    },
+    "droite": {
+      "image": "images/poisson-elephant-3.jpg",
+      "legende": "Gnathonemus petersii",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mormyridae_Gnathonemus_petersii_2.jpg"
+    }
+  }
+}

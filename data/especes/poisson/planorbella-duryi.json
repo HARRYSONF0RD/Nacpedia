@@ -1,0 +1,109 @@
+{
+  "nom": "Planorbe de Floride",
+  "nomScientifique": "Planorbella duryi",
+  "famille": "Planorbidae",
+  "genre": "Planorbella",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/planorbella.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Coloration brun sauvage, mais l'élevage a produit des escargots bleus, rouges, roses, verts ou violets : la planorbe de Floride est l'escargot à coquille plate le plus coloré du hobby. Endémique de Floride, elle ne cause pas les dégâts des escargots pomme et reste facile à garder. Elle nettoie les algues et les restes mais se multiplie vite si l'on nourrit trop.",
+  "filtres": [
+    "Fond",
+    "Détritivore",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — Floride (endémique)",
+    "biotope": "Eaux douces calmes de Floride, mares, canaux et marais végétalisés."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3 cm de diamètre",
+    "esperanceDeVie": "1 à 2 ans",
+    "zoneDeNage": "Fond, plantes et parois",
+    "dimorphismeSexuel": "Hermaphrodite ; pas de dimorphisme."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Aucune exigence particulière",
+    "temperature": "18 - 28 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "6 - 18 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec tous les poissons paisibles et les crevettes ; à éviter avec les mangeurs d'escargots."
+  },
+  "amenagement": "Aucune exigence ; eau minérale pour la coquille ; couvercle conseillé.",
+  "alimentation": "Omnivore détritivore : algues, détritus, restes de nourriture, légumes blanchis, galettes d'algues.",
+  "reproduction": "Hermaphrodite : pond des capsules gélatineuses sur les plantes ; reproduction rapide.",
+  "sources": {
+    "photo": {
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Planorbella_duryi_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Planorbella_duryi"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Planorbella_duryi"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=1001496"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Planorbella_duryi"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5189745"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4JKLC"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=76662"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/129200"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/planorbella-2.jpg",
+      "legende": "Planorbella duryi",
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Planorbella_duryi_04.jpg"
+    },
+    "droite": {
+      "image": "images/planorbella-3.jpg",
+      "legende": "Planorbella duryi",
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Planorbella_duryi_05.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

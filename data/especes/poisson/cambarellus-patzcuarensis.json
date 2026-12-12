@@ -1,0 +1,96 @@
+{
+  "nom": "Écrevisse naine orange (CPO)",
+  "nomScientifique": "Cambarellus patzcuarensis",
+  "accroche": "Minuscule écrevisse qui ne dépasse guère 4 cm, le CPO (pour Cambarellus patzcuarensis « Orange ») est l'une des rares écrevisses réellement adaptées à un bac communautaire grâce à sa petite taille inoffensive. Elle ne vit à l'état sauvage que dans le lac Pátzcuaro et quelques sources voisines, au Mexique, un lac aujourd'hui menacé par la pollution et le pompage de l'eau — la quasi-totalité des individus en aquarium proviennent d'élevages. Facile et spectaculairement orange, c'est une excellente première écrevisse pour qui veut sortir des poissons classiques.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Cambaridae",
+  "genre": "Cambarellus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "image": "images/ecrevisse-cpo.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Mexique — endémique du lac Pátzcuaro et de quelques sources voisines (Chapultepec, Opopeo, Tzurumutaro, Michoacán). La forme sauvage est brun-gris rayé ; l'orange (CPO) est une variété d'élevage",
+    "biotope": "Rives peu profondes à courant faible ou nul, riches en végétation. Espèce classée En danger (UICN) à l'état sauvage du fait du pompage et de la pollution du lac."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 cm en moyenne, jusqu'à 4 cm (femelles plus grandes)",
+    "esperanceDeVie": "2 ans",
+    "zoneDeNage": "Fond et végétation",
+    "dimorphismeSexuel": "Femelle plus grande et plus large."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac bien planté, couvercle recommandé (bonne grimpeuse)",
+    "temperature": "15 - 25 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "8 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Diurne, territoriale mais relativement paisible entre congénères",
+    "tailleGroupe": "Vit en groupes lâches, prévoir une cachette par individu",
+    "cohabitation": "Compatible avec de petits poissons calmes et rapides (elle ne peut pas les attraper). Sensible au cuivre : proscrire tout traitement à base de cuivre dans le bac."
+  },
+  "amenagement": "Végétation abondante, cachettes nombreuses, substrat meuble.",
+  "alimentation": "Omnivore. Granulés spécifiques crustacés, légumes blanchis, compléments vivants ou congelés occasionnels.",
+  "reproduction": "Pondeuse, 25 à 50 œufs par ponte, 3 à 4 pontes possibles sur sa durée de vie. Considérée comme facile à reproduire en captivité.",
+  "sources": {
+    "photo": {
+      "auteur": "Veitw",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cambarellus_patzcuarensis_var._Orange.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/crustacea/cambarellus-patzcuarensis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Cambarellus_patzcuarensis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Cambarellus_patzcuarensis"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Cambarellus_patzcuarensis"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-2209-cambarellus-patzcuarensis-var-orange.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-cpo-2.jpg",
+      "legende": "Variété orange",
+      "auteur": "Carnat Joel",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cambarellus_patzcuarensis_sp._Orange_1_-_2013.jpg"
+    },
+    "droite": {
+      "image": "images/ecrevisse-cpo-3.jpg",
+      "legende": "Mâle",
+      "auteur": "HellSpawn754",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:CPO_male.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

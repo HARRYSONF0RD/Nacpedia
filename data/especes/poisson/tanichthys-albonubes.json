@@ -1,0 +1,108 @@
+{
+  "nom": "Danio de Chine (Tanichthys)",
+  "nomScientifique": "Tanichthys albonubes",
+  "accroche": "Vif, robuste et sans prétention, le « néon du pauvre » doit son nom à une fine ligne lumineuse à reflets métalliques qui rappelle celle du néon bleu. Il a été découvert dans les années 1930 sur la montagne du Nuage Blanc, près de Canton (Guangzhou), et il a presque disparu à l'état sauvage, alors qu'il abonde en aquarium. Il aime l'eau fraîche et vit très bien en bac non chauffé : c'est un bon choix pour les débutants.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Tanichthys",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tanichthys.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie — sud de la Chine (Guangdong, Hainan) et nord-est du Vietnam ; presque disparu à l'état sauvage",
+    "biotope": "Ruisseaux et mares de montagne frais, à courant faible à modéré, en eau claire, aux températures plus fraîches que la moyenne des espèces tropicales."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 5 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Pleine eau, tous les niveaux",
+    "dimorphismeSexuel": "Mâle plus mince et plus coloré ; femelle plus ronde, surtout lorsqu'elle est pleine d'œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base",
+    "temperature": "14 - 22 °C (supporte brièvement des eaux plus chaudes)",
+    "pH": "6.0 - 8.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, sociable et grégaire",
+    "tailleGroupe": "Banc d'au moins 6 à 10 individus",
+    "cohabitation": "Excellente avec d'autres poissons paisibles d'eau fraîche à tempérée (danios, corydoras, petits loches). Éviter les espèces plus grandes qui pourraient le manger ou celles qui exigent des eaux très chaudes."
+  },
+  "amenagement": "Bac planté avec espace de nage libre, filtration douce, substrat fin et plantes pour la ponte ; éclairage moyen.",
+  "alimentation": "Omnivore : paillettes fines, micro-granulés, petites proies vivantes ou surgelées.",
+  "reproduction": "Reproduction très facile : les œufs sont dispersés dans les plantes fines, les parents ne les protègent pas et peuvent les manger. Éclosion en 24 à 48 h ; les alevins se nourrissent d'infusoires puis de nauplii. Les souches issues de consanguinité intense sont plus fragiles.",
+  "sources": {
+    "photo": {
+      "auteur": "Ethmostigmus",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:White_Cloud_Mountain_minnow_(Tanichthys_albonubes)_captive_adult_female.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/tanichthys-albonubes"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/tanichthys-albonubes/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/N%C3%A9on_du_pauvre"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/White_Cloud_Mountain_minnow"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Tanichthys-albonubes.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Tanichthys_albonubes"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014958"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5207572"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tanichthys-2.jpg",
+      "legende": "Variété gold",
+      "auteur": "DefenderRegina",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tanichthys_albonubes_gold.jpg"
+    },
+    "droite": {
+      "image": "images/tanichthys-3.jpg",
+      "legende": "Tanichthys albonubes",
+      "auteur": "Elma",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:White_cloud_-_male_(4057199382).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

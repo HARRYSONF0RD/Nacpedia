@@ -1,0 +1,117 @@
+{
+  "nom": "Diamant de Gould",
+  "nomScientifique": "Chloebia gouldiae (anciennement Erythrura gouldiae)",
+  "accroche": "Tête rouge, noire ou jaune orangé, poitrine violette, ventre jaune et dos vert : le Diamant de Gould passe pour l'un des plus beaux oiseaux du monde. Endémique du nord de l'Australie, il y a beaucoup régressé à l'état sauvage, alors que des milliers d'oiseaux d'élevage sont aujourd'hui élevés en captivité. Magnifique mais plus délicat que les autres diamants (froid, parasites, alimentation), il convient à un éleveur déjà un peu expérimenté.",
+  "filtres": [
+    "Grégaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Estrildidae",
+  "genre": "Chloebia",
+  "milieu": "Oiseaux de cage et de volière",
+  "regne": "Oiseaux",
+  "type": "Pinson",
+  "image": "images/diamant-de-gould.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Nord de l'Australie (Kimberley, Territoire du Nord)",
+    "biotope": "Savanes à graminées et à eucalyptus, avec des arbres creux pour nicher et des points d'eau ; il suit les cycles saisonniers de la végétation."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "13 à 15 cm",
+    "poids": "Environ 14 à 15 g",
+    "esperanceDeVie": "Environ 5 à 8 ans en captivité (estimation d'éleveurs ; peu de données publiées)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle a des couleurs plus vives (poitrine violette plus intense) ; la femelle est plus terne, le violet de sa poitrine plus pâle. La tête peut être rouge (le plus fréquent), noire ou jaune orangé, ces trois variantes existant dans les deux sexes."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 80 cm de long, 50 cm de profondeur et 60 cm de haut pour un couple ; volière à privilégier. Espace nécessaire pour voler horizontalement.",
+    "temperature": "20 - 25 °C ; ne pas descendre sous 18 °C et éviter les courants d'air.",
+    "eclairage": "Lumière naturelle abondante ou éclairage plein spectre avec UV ; 10 à 12 heures de jour.",
+    "substrat": "Fond de cage lavable, litière ou papier, changé fréquemment pour limiter les parasites.",
+    "equipement": "Perchoirs de diamètres variés, nichoirs fermés, branches naturelles, baignoire peu profonde, mangeoires et abreuvoirs facilement nettoyables."
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et doux : vit en couples ou en groupes dans la nature et reste en volière avec d'autres diamants. Craintif en cas de dérangement, il dépérit s'il est stressé ou isolé.",
+    "tailleGroupe": "Au moins un couple ; un petit groupe de plusieurs couples en volière avec assez de nichoirs.",
+    "cohabitation": "Cohabite avec d'autres estrildidés calmes ; en élevage, les moineaux du Japon sont souvent utilisés comme couveurs de remplacement."
+  },
+  "amenagement": "Prévoir des nichoirs fermés en nombre suffisant (au moins un par couple), un abri calme, des perchoirs naturels à différents niveaux et un éclairage de bonne qualité. L'hygiène stricte (fond, gamelles, eau) limite parasites et infections, notamment les acariens des voies respiratoires.",
+  "alimentation": "Granivore : mélange de graines pour exotiques (millet, alpiste, graines de panic), graines germées, verdure fraîche (mouron, épinards, laitue), os de seiche et grit ; pâtée aux œufs et insectes pendant l'élevage. Besoins élevés : l'espèce peut consommer jusqu'à 30 % de son poids en nourriture par jour.",
+  "reproduction": "La femelle pond 4 à 8 œufs, couvés par les deux parents environ 14 jours ; les jeunes s'envolent après 19 à 25 jours et sont indépendants vers 40 jours. Le plumage adulte n'est acquis qu'à environ 3 mois. Des mutations de couleur existent (jaune, bleu, blanc, etc.) mais les formes sauvages restent les plus recherchées.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée. Les oiseaux en circulation sont issus d'élevages (l'exportation d'oiseaux sauvages depuis l'Australie est interdite).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Charles Patrick Ewing",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gouldian_Finch.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Diamant_de_Gould"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Gouldian_finch"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gouldamadine"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Chloebia_gouldiae"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Erythrura_gouldiae"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2493720"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=559200"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/diamant.de.gould.html"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/finch-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/diamant-de-gould-2.jpg",
+      "legende": "Chloebia gouldiae, tête rouge",
+      "auteur": "lwolfartist",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gouldian_finch_Toledo_Zoo_8.18_DSC_0700_3.jpg"
+    },
+    "droite": {
+      "image": "images/diamant-de-gould-3.jpg",
+      "legende": "Variante à tête orange",
+      "auteur": "lwolfartist",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gouldian_finch_Toledo_Zoo_8.18_DSC_0909.jpg"
+    }
+  }
+}

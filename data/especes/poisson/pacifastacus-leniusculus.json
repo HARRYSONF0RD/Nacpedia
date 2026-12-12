@@ -1,0 +1,136 @@
+{
+  "nom": "Écrevisse signal",
+  "nomScientifique": "Pacifastacus leniusculus",
+  "accroche": "Une tache blanche bleutée à la jointure des pinces rappelle les drapeaux blancs des signaleurs de chemin de fer, d'où son nom d'écrevisse « signal ». Originaire du nord-ouest de l'Amérique du Nord, elle a été introduite en Europe au XXᵉ siècle pour remplacer les écrevisses locales décimées par la peste de l'écrevisse, mais elle est devenue envahissante. En Europe, elle ne doit pas être maintenue en captivité : sa fiche sert à informer, pas à encourager sa détention.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Astacidae",
+  "genre": "Pacifastacus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "acces": "beta",
+  "alerteUE": "Espèce exotique envahissante interdite dans toute l'Union européenne (règlement d'exécution 2016/1141) : détention, élevage, transport, commerce et relâcher prohibés. Ne jamais la relâcher.",
+  "image": "images/pacifastacus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Nord — nord-ouest (bassin du fleuve Columbia) ; introduite et envahissante en Europe et au Japon",
+    "biotope": "Cours d'eau, lacs et eaux stagnantes d'eau fraîche ; elle supporte des conditions variées, ce qui facilite son installation dans de nouveaux milieux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 9 cm (jusqu'à 16-20 cm)",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Mâle à pinces plus grosses ; femelle à abdomen plus large qui porte les œufs sous la queue."
+  },
+  "parametresEau": {
+    "volumeMinimum": "150 Litres",
+    "dimensionsBacMin": "Détention interdite dans l'Union européenne",
+    "temperature": "10 - 22 °C",
+    "pH": "6.5 - 8.5",
+    "gh": "4 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Agressive et opportuniste, territoriale",
+    "tailleGroupe": "Sans objet : détention interdite dans l'UE",
+    "cohabitation": "Prédatrice et agressive envers les autres espèces ; porteuse saine de la peste de l'écrevisse, qui décime les écrevisses européennes indigènes."
+  },
+  "amenagement": "Sans objet pour l'aquarium : détention interdite en Union européenne.",
+  "alimentation": "Omnivore polytrophe : plantes, détritus, invertébrés, petits poissons.",
+  "reproduction": "Pondeuse à l'automne ; la femelle porte les œufs sous la queue pendant l'hiver et les petits sont libérés au printemps. Sa grande capacité de dispersion et de reproduction explique son caractère envahissant.",
+  "sources": {
+    "photo": {
+      "auteur": "JIP",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Living_signal_crayfish_in_Helsinki.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/crustacea/pacifastacus-leniusculus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pacifastacus_leniusculus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Signal_crayfish"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=885106"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2226990"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7W7FR"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97326"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/53708"
+      },
+      {
+        "nomSite": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/pacifastacus-2.jpg",
+      "legende": "Pacifastacus leniusculus",
+      "auteur": "Holger.Ellgaard",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4ftor_levande,_2019.jpg"
+    },
+    "droite": {
+      "image": "images/pacifastacus-3.jpg",
+      "legende": "Pacifastacus leniusculus",
+      "auteur": "Aerygtuh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ecrevisses....................jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

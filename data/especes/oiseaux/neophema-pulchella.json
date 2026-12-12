@@ -1,0 +1,121 @@
+{
+  "nom": "Perruche turquoisine",
+  "nomScientifique": "Neophema pulchella",
+  "accroche": "Face et épaules bleu turquoise, dos vert, ventre jaune vif et, chez le mâle, une tache rouge sur l'épaule : la Perruche turquoisine est l'une des plus belles petites perruches australiennes. Dans les forêts claires et les prairies du sud-est de l'Australie, elle se nourrit de graines d'herbes au sol, en couple ou en petits groupes. Douce, discrète et peu bruyante, elle convient à un éleveur attentif qui dispose d'une volière calme.",
+  "filtres": [
+    "Couple",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Psittacidae",
+  "genre": "Neophema",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Perruche turquoisine",
+  "image": "images/perruche-turquoisine.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Sud-est de l'Australie (Queensland, Nouvelle-Galles du Sud, Victoria), aux abords de la Cordillère australienne",
+    "biotope": "Prairies et forêts claires d'eucalyptus et de Callitris, près de points d'eau ; elle se nourrit surtout au sol de graines d'herbacées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 22 cm",
+    "poids": "Environ 37 à 46 g (40 g en moyenne)",
+    "esperanceDeVie": "Environ 10 à 12 ans en captivité",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle est plus coloré, avec une face bleu turquoise vif et une tache rouge sur l'épaule ; la femelle est plus terne, avec moins de bleu sur la face. Les jeunes mâles montrent une petite tache rouge au poignet de l'aile."
+  },
+  "parametresHabitat": {
+    "logement": "Volière d'au moins 2 m de long pour un couple, plus longue que haute ; l'espèce vole peu en hauteur mais apprécie les grands espaces. Peu adaptée à de petites cages.",
+    "temperature": "10 - 28 °C ; supporte le froid sec si elle est abritée mais pas l'humidité.",
+    "eclairage": "Lumière naturelle abondante ; 10 à 12 heures de jour.",
+    "substrat": "Sable ou litière pour oiseaux ; l'espèce apprécie de picorer au sol, nettoyer souvent.",
+    "equipement": "Perchoirs bas, branches naturelles, baignoire peu profonde, nichoir fermé de 20 × 20 × 30 cm environ, mangeoires au sol."
+  },
+  "comportement": {
+    "sociabilite": "Calme et douce, peu bruyante : vit en couples ou en petits groupes. Les mâles peuvent s'affronter en période de reproduction.",
+    "tailleGroupe": "Un couple, ou un petit groupe dans une grande volière.",
+    "cohabitation": "Compatible avec d'autres perruches paisibles et avec de petits oiseaux (diamants, bengalis) dans une volière spacieuse ; éviter les espèces agressives."
+  },
+  "amenagement": "Volière longue avec sol propre et zone de grattage, perchoirs bas, nichoirs fermés et abris contre le vent et la pluie. Évitez les dérangements fréquents : l'espèce est farouche et sensible au stress.",
+  "alimentation": "Granivore : mélange de graines pour perruches australiennes (millet, alpiste, avoine) complété par des graines germées, des herbes, des légumes verts et des fruits. Les granulés sont possibles. Toxiques : avocat, chocolat, caféine, alcool, noyaux et pépins de fruits.",
+  "reproduction": "La femelle pond 2 à 5 œufs (4 à 5 en captivité), couvés seule 18 à 21 jours. Les jeunes sont presque entièrement emplumés vers 21 jours et quittent le nid vers 23 jours à l'état sauvage, jusqu'à 30 jours en captivité. Environ 56 % des œufs aboutissent à un jeune volant en milieu naturel.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des oiseaux nés en captivité : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union, mais inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97, les perroquets étant inscrits en bloc depuis 1981). Se procurer des oiseaux bagués ou identifiés, accompagnés d'un justificatif d'origine.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "JJ Harrison",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Turquoise_Parrot_2471_(cropped).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Perruche_turquoisine"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Turquoise_parrot"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Sch%C3%B6nsittich"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Neophema_pulchella"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Neophema_pulchella"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2479509"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/18883"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177592"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/turpar1"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/perruche.turquoisine.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/perruche-turquoisine-2.jpg",
+      "legende": "Femelle",
+      "auteur": "JJ Harrison (https://www.jjharrison.com.au/)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neophema_pulchella_female_-_Glen_Davis.jpg"
+    },
+    "droite": {
+      "image": "images/perruche-turquoisine-3.jpg",
+      "legende": "Perruche turquoisine",
+      "auteur": "Barb",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neophema_pulchella_251672269.jpg"
+    }
+  }
+}

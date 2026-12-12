@@ -1,0 +1,109 @@
+{
+  "nom": "Ampullaire dorée (escargot pomme)",
+  "nomScientifique": "Pomacea canaliculata",
+  "accroche": "Grande, globuleuse, de couleur dorée à brun selon les lignées, l'ampullaire dorée est surnommée « escargot-pomme » en raison de sa coquille. Originaire d'Argentine, de Bolivie, du Paraguay, d'Uruguay et du Brésil, elle figure parmi les 100 espèces envahissantes les plus nuisibles au monde et parmi les pires espèces exotiques en Europe. Elle ravage les rizières et les plantes aquatiques : sa détention est réglementée ou interdite selon les pays, il faut donc vérifier la réglementation locale avant tout achat et ne jamais la relâcher.",
+  "filtres": [
+    "Fond",
+    "Omnivore",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Ampullariidae",
+  "genre": "Pomacea",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/pomacea-canaliculata.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud — Argentine, Bolivie, Paraguay, Uruguay, Brésil ; introduite et envahissante en Asie, aux États-Unis et en Europe",
+    "biotope": "Eaux douces tropicales et subtropicales : marais, rizières et plans d'eau riches en végétation."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 6 cm de large, parfois plus de 10 cm",
+    "esperanceDeVie": "2 à 4 ans",
+    "zoneDeNage": "Fond, plantes et surface (respiration branchiale et pulmonaire)",
+    "dimorphismeSexuel": "Sexes séparés, sans dimorphisme évident."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Bac d'au moins 50 × 30 cm, couvercle avec un espace d'air au-dessus de l'eau",
+    "temperature": "18 - 28 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "6 - 18 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus selon le volume du bac",
+    "cohabitation": "Elle dévore les plantes tendres et peut s'attaquer à des pontes de poissons. Compatible avec les poissons paisibles ; certains poissons mangeurs d'escargots la limitent."
+  },
+  "amenagement": "Bac avec un espace d'air au-dessus de l'eau, plantes robustes (anubias, fougères), eau minérale pour la coquille ; couvercle ajusté.",
+  "alimentation": "Omnivore : plantes, algues, détritus ; très gourmande de plantes tendres, légumes blanchis et galettes d'algues.",
+  "reproduction": "La femelle pond sur des surfaces hors de l'eau de grandes grappes d'œufs roses qui éclosent après quelques semaines ; cette fécondité très élevée explique son caractère envahissant. Ne jamais la relâcher dans la nature.",
+  "sources": {
+    "photo": {
+      "auteur": "FlyingBatt",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:A_golden_apple_snail_(Pomacea_canaliculata)_freshly_collected_from_rice_fields_in_rural_Hunan,_China.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pomacea_canaliculata"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Pomacea_canaliculata"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=741113"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pomacea_canaliculata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2292582"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4LQ8R"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=568121"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/122278"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/pomacea-canaliculata-2.jpg",
+      "legende": "Pomacea canaliculata",
+      "auteur": "Judgefloro",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:02049jfMaestrang_Kikay_Bugtong_Snails_Hall_Gulod_Talavera_Ecijafvf_01.JPG"
+    },
+    "droite": {
+      "image": "images/pomacea-canaliculata-3.jpg",
+      "legende": "Pomacea canaliculata",
+      "auteur": "FlyingBatt",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:A_Golden_Apple_Snail,_also_known_as_the_Channeled_Apple_Snail_(Pomacea_canaliculata)_collected_in_Hunan,_China.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

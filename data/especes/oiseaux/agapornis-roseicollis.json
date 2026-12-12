@@ -1,0 +1,125 @@
+{
+  "nom": "Inséparable rosegorge",
+  "nomScientifique": "Agapornis roseicollis",
+  "accroche": "Vert vif, avec une face et une gorge rose saumon, une croupe bleue et un bec ivoire, l'Inséparable rosegorge est l'un des petits perroquets les plus colorés de la volière. Dans les régions sèches du sud-ouest de l'Afrique, il vit en petites bandes qui s'abritent dans des nids de républicains sociables (tisserins) ou dans des cavités de falaise, toujours à portée d'un point d'eau. Vif, taquin et très attaché à son partenaire, il convient aux débutants prêts à lui offrir une grande cage et beaucoup de stimulation.",
+  "filtres": [
+    "Couple",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Psittaculidae",
+  "genre": "Agapornis",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Inséparable",
+  "image": "images/inseparable-rosegorge.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Sud-ouest de l'Afrique (Namibie, nord-ouest de l'Afrique du Sud, sud-ouest de l'Angola)",
+    "biotope": "Régions arides et semi-arides : savanes sèches, versants rocheux, lits de rivières, jusqu'à 1 600 m d'altitude, où il dépend d'un point d'eau régulier et niche dans des cavités ou des nids de tisserins sociables."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 18 cm",
+    "poids": "46 à 63 g (environ 55 g)",
+    "esperanceDeVie": "Environ 10 à 15 ans en captivité (estimation d'éleveurs ; peu de données publiées)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Très faible : la femelle est en général un peu plus grosse et plus large du bassin ; le sexage fiable repose sur un test ADN ou sur le comportement (la femelle déchiquète des bandes de papier et les glisse dans son plumage pour construire son nid)."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 80 × 50 × 60 cm pour un couple, volière à privilégier ; barreaux horizontaux pour grimper, espace de vol quotidien.",
+    "temperature": "18 - 28 °C ; supporte la chaleur sèche mais craint l'humidité, le froid prolongé et les courants d'air.",
+    "eclairage": "Lumière naturelle abondante ou éclairage plein spectre avec UV ; 10 à 12 heures de jour et nuit calme et sombre.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé tous les jours ou presque.",
+    "equipement": "Perchoirs en bois naturel de diamètres variés, cordes, balançoires, branches à ronger, jouets en bois, baignoire peu profonde ou brumisation, nichoir adapté à la reproduction."
+  },
+  "comportement": {
+    "sociabilite": "Très attaché à son partenaire, et vif, joueur, parfois territorial et querelleur envers d'autres espèces. À l'état sauvage il vit en petites bandes de quelques dizaines d'individus.",
+    "tailleGroupe": "De préférence un couple ou un petit groupe d'au moins deux oiseaux ; un oiseau seul exige plusieurs heures d'attention par jour.",
+    "cohabitation": "Déconseillée avec les petits oiseaux (diamants, canaris) dont il peut devenir agressif ; en volière, privilégier une espèce de gabarit comparable, avec nichoirs et perchoirs multipliés pour éviter les conflits."
+  },
+  "amenagement": "Cage ou volière garnie de perchoirs naturels, de jouets à ronger renouvelés et d'un bain régulier. Les inséparables rongent tout : éviter les matériaux toxiques (zinc, plomb, peintures) et surveiller les sorties hors de la cage.",
+  "alimentation": "Granivore : mélange de graines pour inséparables (millet, alpiste, avoine, tournesol en petite quantité) à compléter avec des granulés, des légumes et quelques fruits frais ; une alimentation tout-graines mène à l'obésité et à des carences. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits.",
+  "reproduction": "Maturité sexuelle vers 9 à 13 mois ; la femelle pond 4 à 6 œufs (parfois plus), à intervalles de deux jours, couvés environ 23 jours. Les jeunes s'envolent à environ 43 jours. Les couples nichent en cavité ; en captivité, un nichoir de 15 à 20 cm de côté convient.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; elle fait partie des rares perroquets non inscrits aux annexes de la CITES (exception à l'inscription de l'ordre des Psittaciformes).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_-_Vogelburg_Weilrod_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Ins%C3%A9parable_rosegorge"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Rosy-faced_lovebird"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Rosenk%C3%B6pfchen"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Agapornis_roseicollis"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Agapornis_roseicollis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/9770031"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/19079"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177626"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/peflov"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/inseparable.rosegorge.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/inseparable-rosegorge-2.jpg",
+      "legende": "Plumage sauvage",
+      "auteur": "Johann Alexi",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_-_Rosenk%C3%B6pfchen_-_Wildfarbig_-_Deutscher_Kanarien-_und_Vogelz%C3%BCchterbund_(DKB)_-_Vogelbund_-_Johann_Alexi.jpg"
+    },
+    "droite": {
+      "image": "images/inseparable-rosegorge-3.jpg",
+      "legende": "Couple en vol",
+      "auteur": "Giles Laurent",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:164_Rosy-faced_lovebird_couple_taking_off_in_Damaraland_Photo_by_Giles_Laurent.jpg"
+    }
+  }
+}

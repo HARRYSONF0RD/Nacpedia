@@ -1,0 +1,132 @@
+{
+  "nom": "Danio choprae",
+  "nomScientifique": "Danio choprae",
+  "famille": "Cyprinidae",
+  "genre": "Danio",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/danio-choprae.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un corps orangé traversé d'une bande lumineuse dorée, d'où son nom anglais de « glowlight danio » : le Danio choprae est l'un des petits danios les plus populaires depuis le début des années 2000. Il vit dans les petits ruisseaux rocheux de la rivière Mogaung, dans le nord de la Birmanie. Minuscule, actif et facile, il convient aux débutants qui disposent d'un petit bac bien fermé.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — nord de la Birmanie (système de la rivière Mogaung Chaung)",
+    "biotope": "Petits ruisseaux rocheux d'un affluent de l'Irrawaddy dans l'État Kachin."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 3 à 3,9 cm",
+    "esperanceDeVie": "Environ 3 ans, jusqu'à plus de 6 ans avec de bons soins (d'après Wikipédia)",
+    "zoneDeNage": "Pleine eau et surface",
+    "dimorphismeSexuel": "Le mâle est plus mince et plus coloré ; la femelle est plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 30 cm",
+    "temperature": "19 - 26 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "1 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Actif, paisible et grégaire.",
+    "tailleGroupe": "Banc d'au moins 8 individus.",
+    "cohabitation": "Avec d'autres petits poissons paisibles ; l'espèce saute, prévoir un couvercle."
+  },
+  "amenagement": "Bac planté, avec plantes flottantes ; couvercle bien ajusté ; courant modéré.",
+  "alimentation": "Omnivore : micro-granulés, flocons, petites proies vivantes ou surgelées.",
+  "reproduction": "Pondeur en banc : œufs dispersés dans les plantes fines ; les parents mangent les œufs.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Sergev1001",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Glowlight_Danio_-_Danio_Choprae.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Danio_choprae"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Glowlight_danio"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Rubinb%C3%A4rbling"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Danio_choprae"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Danio_choprai"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Danio_choprae"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Danio_choprae"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2362712"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/99074"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=688970"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/343ZT"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/danio-choprae/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Danio-choprae.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016028"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/danio-choprae-2.jpg",
+      "legende": "Danio choprae",
+      "auteur": "Sergev1001",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Glowlight_Danio_-_Danio_Choprae_(cropped).JPG"
+    },
+    "droite": {
+      "image": "images/danio-choprae-3.jpg",
+      "legende": "Danio choprae",
+      "auteur": "Neale Monks",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Danio-choprae.jpg"
+    }
+  }
+}

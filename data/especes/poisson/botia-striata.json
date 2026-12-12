@@ -1,0 +1,124 @@
+{
+  "nom": "Loche zébrée",
+  "nomScientifique": "Botia striata",
+  "famille": "Cobitidae",
+  "genre": "Botia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/loche-zebree.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un corps jaune à doré barré de bleu, vert, gris ou noir et une bouche souvent rouge : la Loche zébrée est l'une des plus belles loches du genre Botia. Elle vient du système de la rivière Krishna, dans le sud de l'Inde, où elle a été décrite dans la Tunga au Karnataka. Paisible, elle convient aux aquariophiles qui disposent d'un grand bac bien structuré.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud — sud de l'Inde (système de la rivière Krishna, Karnataka)",
+    "biotope": "Rivières du système Tungabhadra, à fond de roche, sable et galets ; en saison sèche, eau à 21 °C, pH 7,0 et environ 2,5 °dH d'après SeriouslyFish."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 9 cm (SL) ; le plus grand individu mesuré faisait 9,5 cm",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Les femelles matures sont plus rondes que les mâles et souvent remplies d'œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 110 litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 30 cm",
+    "temperature": "21 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "1 - 10 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible ; mais les très petits poissons peuvent être intimidés par sa taille et son activité.",
+    "tailleGroupe": "Un groupe d'au moins 5 individus.",
+    "cohabitation": "Avec des cyprinidés paisibles de pleine eau ; éviter les espèces lentes à longues nageoires (bettas, guppys, nombreux cichlidés)."
+  },
+  "amenagement": "Fond de sable ou de gravier fin, galets, racines ; lumière tamisée ; plantes résistantes ; nombreuses cachettes.",
+  "alimentation": "Principalement carnivore (mollusques, insectes, vers) ; aliments secs, surgelés et vivants ; quelques végétaux acceptés.",
+  "reproduction": "Pas de reproduction connue chez les amateurs ; production commerciale à l'aide d'hormones.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Lerdsuwa",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Botia_striata.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Zebra_loach"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zebra-Prachtschmerle"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Botia_striata"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Botia_striata"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Botia_striata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Botia_striata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2368019"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/95925"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640127"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/botia-striata/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Botia-striata.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016860"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/loche-zebree-2.jpg",
+      "legende": "Botia striata",
+      "auteur": "Actuallychaos",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Botia_striata_in_a_home_aquarium.jpg"
+    },
+    "droite": {
+      "image": "images/loche-zebree-3.jpg",
+      "legende": "Botia striata",
+      "auteur": "Hugues CREPIN",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Botia_striata2.jpg"
+    }
+  }
+}

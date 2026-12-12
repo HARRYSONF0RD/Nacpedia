@@ -1,0 +1,109 @@
+{
+  "nom": "Artémia",
+  "nomScientifique": "Artemia salina",
+  "famille": "Artemiidae",
+  "genre": "Artemia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Autres crustacés",
+  "acces": "beta",
+  "image": "images/artemia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "L'artémia, ou « crevette de saumure », vit dans les lacs salés et mares temporaires de Méditerranée, d'Anatolie et d'Afrique du Nord, pas dans la mer. Sa lignée n'a presque pas changé depuis 100 millions d'années et elle porte de l'hémoglobine dans son sang. Ses œufs, vendus secs, donnent des nauplii qui nourrissent les alevins de nombreuses espèces.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Filtreur"
+  ],
+  "origine": {
+    "region": "Méditerranée du Sud, Anatolie et Afrique du Nord — lacs et mares salés",
+    "biotope": "Lacs salés, mares et eaux temporaires hypersalines (pas la mer)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1 à 1,5 cm",
+    "esperanceDeVie": "3 à 6 mois",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Mâle avec des antennes préhensiles ; femelle avec une poche à œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "2 Litres (éclosoir)",
+    "dimensionsBacMin": "Éclosoir conique ou bocal avec aération",
+    "temperature": "24 - 30 °C",
+    "pH": "8.0 - 9.0",
+    "gh": "Eau salée (20-35 g/L)",
+    "kh": "Eau salée"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire",
+    "tailleGroupe": "Culture de nauplii ou d'adultes",
+    "cohabitation": "Aliment vivant ; ne vit qu'en eau salée : à ne pas placer dans un aquarium d'eau douce."
+  },
+  "amenagement": "Eau salée aérée, forte lumière et chaleur, éclosoir.",
+  "alimentation": "Filtreur : algues unicellulaires, levure, poudres de spiruline.",
+  "reproduction": "Les cystes secs éclosent en 24 à 48 h dans une eau salée aérée et chaude ; ils sont un aliment pour alevins.",
+  "sources": {
+    "photo": {
+      "auteur": "Hans Hillewaert",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Artemia_salina_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Artemia_salina"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Artemia_salina"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Artemia_salina"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=480246"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2235237"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/GVWB"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=83691"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/130080"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/artemia-2.jpg",
+      "legende": "Artemia salina",
+      "auteur": "Hans Hillewaert",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Artemia_salina_3.jpg"
+    },
+    "droite": {
+      "image": "images/artemia-3.jpg",
+      "legende": "Artemia salina",
+      "auteur": "Fundacionvallesalado",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Artemia_parthenogenetica_(Salinas_de_A%C3%B1ana).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

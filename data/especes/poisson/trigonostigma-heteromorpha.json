@@ -1,0 +1,96 @@
+{
+  "nom": "Rasbora arlequin",
+  "nomScientifique": "Trigonostigma heteromorpha",
+  "accroche": "Avec sa tache noire en forme de triangle qui semble peinte sur un corps orange-rosé, le Rasbora arlequin est l'un des petits poissons de banc les plus élégants de l'aquariophilie. Dans les tourbières et ruisseaux d'Asie du Sud-Est, les couples pondent leurs œufs accrochés la tête en bas sous une feuille large — une méthode de ponte originale chez les rasboras. Paisible et peu exigeant, il forme de superbes bancs dans un bac planté.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Danionidae",
+  "genre": "Trigonostigma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/rasbora-arlequin.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud-Est — Malaisie péninsulaire, Singapour, Indonésie (Sumatra, Bornéo)",
+    "biotope": "Ruisseaux et tourbières forestières à eau claire ou brune, courant faible, très végétalisés."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm",
+    "esperanceDeVie": "5 à 6 ans",
+    "zoneDeNage": "Mi-hauteur",
+    "dimorphismeSexuel": "Femelle plus ronde avec la tache noire triangulaire plus arrondie ; mâle plus svelte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "60 x 30 x 30 cm",
+    "temperature": "23 - 28 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "1 - 10 °dGH",
+    "kh": "1 - 5 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et paisible",
+    "tailleGroupe": "Banc d'au moins 15 individus recommandé ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Excellent poisson de communauté, compatible avec Corydoras, crevettes et autres petits characidés/cyprinidés paisibles."
+  },
+  "amenagement": "Végétation dense, eau légèrement acide et douce, éclairage tamisé.",
+  "alimentation": "Omnivore. Paillettes, micro-granulés, proies congelées (artémias, daphnies).",
+  "reproduction": "Pondeur original : les œufs sont déposés sous une feuille large à laquelle le couple s'accroche à l'envers. Aucun soin parental : retirer les parents après la ponte, ils peuvent manger les œufs.",
+  "sources": {
+    "photo": {
+      "auteur": "Stefan Maurer",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trigonostigma_heteromorpha2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/trigonostigma-heteromorpha"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/trigonostigma-heteromorpha"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Trigonostigma_heteromorpha"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trigonostigma-heteromorpha.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Harlequin_rasbora"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/rasbora-arlequin-2.jpg",
+      "legende": "Trigonostigma heteromorpha",
+      "auteur": "Roel Balingit",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Harlequin_rasboras_01.jpg"
+    },
+    "droite": {
+      "image": "images/rasbora-arlequin-4.jpg",
+      "legende": "Trigonostigma heteromorpha",
+      "auteur": "-serwacy01-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rasbora_h.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

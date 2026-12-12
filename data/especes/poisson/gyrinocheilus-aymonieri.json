@@ -1,0 +1,108 @@
+{
+  "nom": "Mangeur d'algues chinois",
+  "nomScientifique": "Gyrinocheilus aymonieri",
+  "famille": "Gyrinocheilidae",
+  "genre": "Gyrinocheilus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/gyrinocheilus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Vendu comme « mangeur d'algues », ce poisson à la bouche en ventouse devient souvent gros, territorial et peu efficace contre les algues. Le gyrinocheilus vient des rivières du Chao Phraya, du Mékong et du Mae Klong, où il se fixe aux pierres dans le courant ; il n'est ni une loche ni originaire de Chine. À considérer comme un grand poisson d'eau courante, pas comme un nettoyeur pour petit bac.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Chao Phraya, Mékong, Mae Klong (Thaïlande, Laos, Cambodge, Vietnam, Yunnan)",
+    "biotope": "Grandes rivières à courant fort, où il s'accroche aux roches grâce à sa bouche ventouse."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 28 cm",
+    "esperanceDeVie": "10 à 15 ans",
+    "zoneDeNage": "Fond et parois",
+    "dimorphismeSexuel": "Peu marqué ; mâle avec des tubercules sur la tête en période de reproduction."
+  },
+  "parametresEau": {
+    "volumeMinimum": "400 Litres",
+    "dimensionsBacMin": "Bac d'au moins 150 × 45 cm de base",
+    "temperature": "22 - 26 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "2 - 20 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial, agressif avec ses congénères et les poissons ressemblants",
+    "tailleGroupe": "Un individu",
+    "cohabitation": "Avec de grands poissons rapides et robustes ; il peut gratter les flancs des poissons lents."
+  },
+  "amenagement": "Bac long avec courant, roches lisses et racines, forte oxygénation ; couvercle.",
+  "alimentation": "Algivore à omnivore : algues, légumes, galettes d'algues, vers ; il devient peu algivore avec l'âge.",
+  "reproduction": "Non obtenue en aquarium d'amateur ; élevage commercial important (formes albinos, dorées).",
+  "sources": {
+    "photo": {
+      "auteur": "Alter welt",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gyrinocheilus_aymonieri_(Glonojad_syjamski).JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/gyrinocheilus-aymonieri"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/gyrinocheilus-aymonieri/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Gyrinocheilus_aymonieri"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Gyrinocheilus-aymonieri.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Gyrinocheilus_aymonieri"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026903"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2368346"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3HYRX"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gyrinocheilus-2.jpg",
+      "legende": "Gyrinocheilus aymonieri",
+      "auteur": "Alter welt",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Glonojad_syjamski_(Gyrinocheilus_aymonieri).JPG"
+    },
+    "droite": {
+      "image": "images/gyrinocheilus-3.jpg",
+      "legende": "Variété dorée",
+      "auteur": "Gourami Watcher",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Golden_Gyrinocheilus_aymonieri_-_20100122.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

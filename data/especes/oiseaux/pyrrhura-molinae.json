@@ -1,0 +1,125 @@
+{
+  "nom": "Conure à joues vertes",
+  "nomScientifique": "Pyrrhura molinae",
+  "accroche": "Petite perruche vert vif, au front brun, aux joues vertes, à la poitrine écaillée de gris-brun et à la queue rouge, la Conure à joues vertes (ou conure de Molina) est vive et affectueuse. Dans les forêts claires et les lisières d'Amérique du Sud, elle vit en bandes bruyantes dont les cris stridents s'entendent de loin. Très sociable et joueuse, elle convient bien à un propriétaire qui accepte un oiseau actif, joueur et bruyant par moments.",
+  "filtres": [
+    "Grégaire",
+    "Omnivore",
+    "Diurne"
+  ],
+  "famille": "Psittacidae",
+  "genre": "Pyrrhura",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Conure à joues vertes",
+  "image": "images/conure-a-joues-vertes.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud : Argentine, Bolivie, Brésil et Paraguay",
+    "biotope": "Forêts claires, lisières et zones boisées jusqu'à haute altitude ; elle vit en bandes qui se déplacent selon la maturité des fruits et des graines."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "25 à 26 cm",
+    "poids": "62 à 81 g (environ 80 g)",
+    "esperanceDeVie": "25 à 30 ans à l'état sauvage ; environ 10 ans en moyenne en captivité, souvent à cause d'une alimentation inadaptée ou de négligences",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Pas de différence visible ; un test ADN confirme le sexe. Plusieurs mutations de couleur existent (ananas, cannelle, turquoise, etc.)."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 80 × 60 × 80 cm pour un oiseau ; volière à privilégier, avec vol libre quotidien dans une pièce sécurisée.",
+    "temperature": "18 - 28 °C ; elle ne supporte pas les températures inférieures à 10 °C et exige un abri chauffé en extérieur.",
+    "eclairage": "Lumière naturelle ou éclairage plein spectre avec UV ; 10 à 12 heures de jour et nuit calme et sombre.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé tous les jours.",
+    "equipement": "Perchoirs de diamètres variés, cordes, échelles, branches à ronger, jouets à détruire, huttes ou tentes pour dormir, baignoire ou brumisation."
+  },
+  "comportement": {
+    "sociabilite": "Très sociable et joueuse : vit en bandes dans la nature et recherche l'attention de son propriétaire. Elle aime dormir dans des cachettes (tentes, huttes) et peut être bruyante, surtout à l'aube et au crépuscule.",
+    "tailleGroupe": "Un oiseau très entouré, ou deux oiseaux ; elle supporte mal l'isolement prolongé.",
+    "cohabitation": "Déconseillée avec de petites espèces ; possible avec d'autres conures de gabarit similaire dans une grande volière."
+  },
+  "amenagement": "Grande cage ou volière avec jouets variés et renouvelés (bois, papier, cordes), plusieurs perchoirs, coin de sommeil protégé et bain régulier. Évitez les poêles antiadhésives et aérosols ; surveiller les câbles et petits objets lors du vol libre.",
+  "alimentation": "Omnivore : base de granulés de qualité, complétée par des graines (millet, avoine) en petite quantité, des légumes, des fruits frais, des fleurs et des herbes. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits.",
+  "reproduction": "En captivité, la femelle pond 4 à 6 œufs (3 à 7 selon les sources), couvés 22 à 25 jours par les deux parents ; les jeunes s'envolent vers 7 semaines après l'éclosion. Le nichoir est un nichoir en bois de 25 × 25 × 35 cm environ.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des oiseaux nés en captivité : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union, mais inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97, les perroquets étant inscrits en bloc depuis 1981). Se procurer des oiseaux bagués ou identifiés, accompagnés d'un justificatif d'origine.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Brandon Lim",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pyrrhura_molinae_-captive-perch-6a.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Conure_de_Molina"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Green-cheeked_parakeet"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Molinasittich"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pyrrhura_molinae"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Pyrrhura_molinae"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2479804"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/19152"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177712"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Pyrrhura_molinae/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/gncpar"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/conure.de.molina.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/conure-a-joues-vertes-2.jpg",
+      "legende": "Pyrrhura molinae australis (Argentine)",
+      "auteur": "hhulsberg",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Green-cheeked_Parakeet_(Pyrrhura_molinae_australis),_Santa_B%C3%A1rbara,_Jujuy,_Argentina_1.jpg"
+    },
+    "droite": {
+      "image": "images/conure-a-joues-vertes-3.jpg",
+      "legende": "Vue de profil",
+      "auteur": "Arthur Chapman",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pyrrhura_molinae_-side_-captive-4a.jpg"
+    }
+  }
+}

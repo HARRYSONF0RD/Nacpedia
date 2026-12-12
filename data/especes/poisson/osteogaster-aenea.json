@@ -1,0 +1,96 @@
+{
+  "nom": "Corydoras bronze",
+  "nomScientifique": "Osteogaster aenea (anciennement Corydoras aeneus)",
+  "accroche": "Avec son éclat bronze-vert métallique et ses moustaches toujours actives, le Corydoras bronze est le Corydoras le plus répandu au monde dans l'aquariophilie. Originaire d'un territoire immense qui s'étend de la Colombie jusqu'à l'Argentine, il doit sa robustesse à sa capacité de remonter régulièrement avaler une bulle d'air en surface, absorbée par son intestin en complément des branchies. Increvable et sociable, c'est l'un des tout premiers poissons de fond que l'on conseille à un débutant.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Callichthyidae",
+  "genre": "Osteogaster",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/corydoras-aeneus-2.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — de la Colombie, du Venezuela et de Trinité jusqu'à l'Argentine (bassins Amazone, Orénoque, Rio de la Plata)",
+    "biotope": "Rivières calmes à fond sableux ou vaseux, zones végétalisées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 7,5 cm (femelles un peu plus grandes)",
+    "esperanceDeVie": "8 à 10 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Femelle plus large et plus ronde vue de dessus."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "80 x 30 x 30 cm, substrat sableux",
+    "temperature": "21 - 27 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et très paisible",
+    "tailleGroupe": "Groupe d'au moins 6 individus",
+    "cohabitation": "Excellent poisson de communauté, l'un des Corydoras les plus répandus et robustes. Nombreuses variétés d'élevage (albinos, noire)."
+  },
+  "amenagement": "Substrat fin et non abrasif, cachettes, bonne oxygénation.",
+  "alimentation": "Omnivore et détritivore. Tablettes de fond, granulés coulants, vers de vase.",
+  "reproduction": "Pondeur, œufs collés sur les vitres ou les plantes, souvent stimulée par un changement d'eau fraîche. Parents non protecteurs.",
+  "sources": {
+    "photo": {
+      "auteur": "h080",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_aeneus_h080.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/corydoras-aeneus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/corydoras-aeneus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Corydoras_aeneus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Corydoras-aeneus.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Corydoras_aeneus"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/corydoras-aeneus.jpg",
+      "legende": "Variété albinos",
+      "auteur": "Gabriel Resende Veiga (GABS)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_aeneus_01.jpg"
+    },
+    "droite": {
+      "image": "images/corydoras-aeneus-3.jpg",
+      "legende": "Corydoras aeneus",
+      "auteur": "Henryk Niestrój",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kirysek_spi%C5%BCowy_(Corydoras_aeneus)_ryba_akwariowa.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

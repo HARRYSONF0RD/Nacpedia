@@ -1,0 +1,105 @@
+{
+  "nom": "Écrevisse à pattes grêles",
+  "nomScientifique": "Pontastacus leptodactylus (anciennement Astacus leptodactylus)",
+  "accroche": "Grande écrevisse aux pinces longues et étroites et au corps rugueux, jaune pâle à verdâtre, elle atteint couramment 15 cm et jusqu'à 30 cm. Originaire de l'Europe de l'Est et de l'Asie occidentale (régions pontique et caspienne), elle a été introduite dans de nombreux pays européens, notamment pour l'élevage et la consommation. Rustique et peu exigeante, elle se garde en bac d'eau fraîche, mais ne doit jamais être relâchée en nature.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Astacidae",
+  "genre": "Pontastacus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "acces": "beta",
+  "image": "images/astacus-leptodactylus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Europe de l'Est et Asie occidentale — bassins de la mer Noire, du Danube, du Dniepr, du Don, de la Volga, Turquie ; introduite dans de nombreux pays d'Europe",
+    "biotope": "Eaux douces et saumâtres de la région pontique-caspienne : rivières, lacs et plans d'eau ; elle s'est étendue par les canaux russes puis par des introductions pour l'astaciculture."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 cm en moyenne, jusqu'à 30 cm",
+    "esperanceDeVie": "6 à 10 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Mâle à pinces plus grandes ; femelle plus large à l'abdomen."
+  },
+  "parametresEau": {
+    "volumeMinimum": "200 Litres",
+    "dimensionsBacMin": "Bac d'au moins 100 × 50 cm de base, avec cachettes",
+    "temperature": "8 - 22 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "8 - 20 °dGH",
+    "kh": "5 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territoriale, plutôt agressive entre congénères",
+    "tailleGroupe": "Un individu ou un couple dans un bac très aménagé",
+    "cohabitation": "À maintenir seule ou avec de grands poissons d'eau fraîche qui ne sont pas des proies ; porteuse saine de la peste de l'écrevisse."
+  },
+  "amenagement": "Bac d'eau fraîche avec abris, pierres, racines, sol meuble, couvercle (elle escalade) ; bien oxygéné et non chauffé.",
+  "alimentation": "Omnivore : végétaux, feuilles mortes, granulés pour écrevisses, petits morceaux de poisson, escargots.",
+  "reproduction": "Pond à l'automne : la femelle porte les œufs pendant l'hiver ; les petits sont libérés au printemps. Introduite dans de nombreux pays, elle peut y devenir envahissante : jamais de relâcher dans la nature.",
+  "sources": {
+    "photo": {
+      "auteur": "Lorenz Seebauer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Galizischer_Sumpfkrebs.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/%C3%89crevisse_%C3%A0_pattes_gr%C3%AAles"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Pontastacus_leptodactylus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=885871"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/637"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7R7D9"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1133589"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Galizischer_Sumpfkrebs"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/astacus-leptodactylus-2.jpg",
+      "legende": "Pontastacus leptodactylus",
+      "auteur": "Lorenz Seebauer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Galizischer_Sumpfkrebs_(Nahaufnahme).jpg"
+    },
+    "droite": {
+      "image": "images/astacus-leptodactylus-3.jpg",
+      "legende": "Variété bleue",
+      "auteur": "Lord Mountbatten",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Blue_Crayfish.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

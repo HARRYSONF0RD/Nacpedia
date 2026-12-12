@@ -1,0 +1,108 @@
+{
+  "nom": "Ludwigia arcuata",
+  "nomScientifique": "Ludwigia arcuata",
+  "famille": "Onagraceae",
+  "genre": "Ludwigia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-ludwigia-arcuata.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses feuilles fines et arquées, vertes à rougeâtres, lui donnent un air de buisson délicat, très apprécié en aquascaping. La ludwigie arquée vient des marais du sud-est des États-Unis et se développe vite sous une lumière franche. Elle demande une eau douce et un peu de CO2 pour garder des couleurs vives.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — sud-est des États-Unis",
+    "biotope": "Marais, fossés et eaux acides peu profondes, plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 40 cm",
+    "vitesseCroissance": "Modérée à rapide",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tiges dressées à feuilles étroites et arquées"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "2 - 10 °dGH",
+    "kh": "1 - 6 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif acide.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les sommets pour maintenir un buisson dense."
+  },
+  "compatibilite": "Adaptée aux bacs plantés de poissons paisibles et de crevettes.",
+  "fertilisation": "Fer et oligo-éléments pour la couleur rouge.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_arcuata_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ludwigia_arcuata"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3WD9Y"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5421037"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=27339"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/164849"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand, genre Ludwigia)",
+        "lien": "https://de.wikipedia.org/wiki/Heusenkr%C3%A4uter"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Ludwigia)",
+        "lien": "https://en.wikipedia.org/wiki/Ludwigia"
+      },
+      {
+        "nomSite": "Wikipédia (genre Ludwigia)",
+        "lien": "https://fr.wikipedia.org/wiki/Ludwigia"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-ludwigia-arcuata-2.jpg",
+      "legende": "Ludwigia arcuata",
+      "auteur": "阿橋 HQ",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%E4%B8%81%E9%A6%99%E6%B0%B4%E9%BE%8D_Ludwigia_arcuata_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_(9213290367).jpg"
+    },
+    "droite": {
+      "image": "images/plante-ludwigia-arcuata-3.jpg",
+      "legende": "Ludwigia arcuata",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_arcuata_kz02.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "nom": "Cichlidé coquillage",
+  "nomScientifique": "Neolamprologus multifasciatus",
+  "famille": "Cichlidae",
+  "genre": "Neolamprologus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/cichlide-coquillage.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "L'un des plus petits cichlidés connus, il vit dans les coquilles vides d'escargots qui jonchent le fond du lac Tanganyika. Chaque poisson défend un territoire d'une quinzaine de centimètres de large autour de sa coquille, et un groupe forme une colonie. Minuscule mais très actif, il est parfait pour un petit bac d'espèce avec un fond de sable et de nombreuses coquilles.",
+  "filtres": [
+    "Grégaire",
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Est — lac Tanganyika (endémique)",
+    "biotope": "Eaux assez profondes autour du rivage, sur des fonds meubles où s'accumulent les coquilles vides d'escargots."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 4,5 cm (SL) ; mâle jusqu'à 5 cm, femelle 2,5 cm",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond, autour des coquilles",
+    "dimorphismeSexuel": "Les mâles adultes sont nettement plus grands que les femelles, avec une couleur un peu plus intense et une teinte rougeâtre en haut de la nageoire dorsale."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres pour un couple, 100 litres pour une colonie",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm pour un couple ; 100 litres environ pour une colonie",
+    "temperature": "24 - 27 °C",
+    "pH": "7.5 - 9.0",
+    "gh": "8 - 25 °dGH",
+    "kh": "Non précisé (eau dure alcaline stable)"
+  },
+  "comportement": {
+    "sociabilite": "Territorial : chaque poisson défend sa coquille ; une colonie se forme si les coquilles sont assez nombreuses.",
+    "tailleGroupe": "Plusieurs poissons avec plus de coquilles que de poissons ; plus de femelles que de mâles.",
+    "cohabitation": "Avec de petites espèces d'autres zones du bac (Neolamprologus brichardi, petits Julidochromis, Cyprichromis)."
+  },
+  "amenagement": "Sable fin sur au moins 5 cm (l'espèce creuse) et un bon nombre de coquilles vides (escargots de Bourgogne par exemple), davantage que de poissons.",
+  "alimentation": "Carnivore : aliments vivants ou surgelés (artémias, daphnies, vers) ; aliments secs en complément.",
+  "reproduction": "Pondeur en coquille : les femelles pondent dans les coquilles et les alevins restent dans la colonie. Reproduction assez facile ; avec plusieurs femelles par mâle, les conflits diminuent.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Richard A. Ingebrigtsen",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neolamprologus_multifasciatus_male.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Neolamprologus_multifasciatus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Neolamprologus_multifasciatus"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Vielgestreifter_Schneckenbuntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Neolamprologus_multifasciatus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Neolamprologus_multifasciatus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Neolamprologus_multifasciatus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Neolamprologus_multifasciatus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2371798"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/106769"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=648810"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/46K3G"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/neolamprologus-multifasciatus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Neolamprologus-multifasciatus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018460"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cichlide-coquillage-2.jpg",
+      "legende": "Neolamprologus multifasciatus",
+      "auteur": "Richard Andre Ingebrigtsen, Department of Aquatic Biosciences, University of Tromsø, Rex shock at en.wikipedia",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neolamprologus_multifasciatus_3.jpg"
+    },
+    "droite": {
+      "image": "images/cichlide-coquillage-3.jpg",
+      "legende": "Neolamprologus multifasciatus",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cichlidae_Neolamprologus_multifasciatus_1.jpg"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "nom": "Poisson hachette marbré",
+  "nomScientifique": "Carnegiella strigata",
+  "accroche": "Avec son ventre bombé et sa silhouette aplatie qui rappelle une tête de hachette, ce petit poisson est capable de bonds puissants hors de l'eau pour échapper à un prédateur. Il vit en surface des eaux noires et calmes d'Amazonie, sous la canopée, où il reste quasiment toujours à fleur d'eau. Fascinant mais fragile hors d'un groupe suffisant, il réclame impérativement un couvercle bien ajusté.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Surface",
+    "Carnivore"
+  ],
+  "famille": "Gasteropelecidae",
+  "genre": "Carnegiella",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/poisson-hachette-2.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud — bassins de l'Amazone (dont le Rio Negro, le Tocantins et le Caquetá en Colombie), de l'Orénoque et fleuves côtiers des Guyanes",
+    "biotope": "Eaux calmes en surface, souvent des eaux noires acides, zones ombragées sous la canopée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3,5 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Strictement en surface",
+    "dimorphismeSexuel": "Femelle au corps plus large et plus bombé, notamment gravide."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "80 x 30 x 30 cm minimum, large surface",
+    "temperature": "24 - 28 °C",
+    "pH": "4.0 - 7.0",
+    "gh": "1 - 12 °dGH",
+    "kh": "0 - 6 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très grégaire, paisible",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Exclusivement poisson de surface, à associer avec des espèces de pleine eau ou de fond pour ne pas se marcher dessus. Couvercle indispensable : peut bondir hors de l'eau pour échapper au danger."
+  },
+  "amenagement": "Végétation de surface (plantes flottantes), courant très faible, couvercle hermétique.",
+  "alimentation": "Carnivore de surface. Petites proies vivantes ou congelées flottantes (drosophiles, artémias).",
+  "reproduction": "Œufs dispersés, qui tombent sur la végétation ou au fond ; reproduction rare en aquarium, nécessite une eau très stable et acide.",
+  "sources": {
+    "photo": {
+      "auteur": "Emőke Dénes",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Characiformes_-_Carnegiella_strigata_-_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/carnegiella-strigata"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/carnegiella-strigata"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Carnegiella_strigata"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Carnegiella-strigata.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Marbled_hatchetfish"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-744-carnegiella-strigata.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-hachette.jpg",
+      "legende": "Carnegiella strigata",
+      "auteur": "Sven Kullander (SOK)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Carnegiella_strigata_lateral_view.jpg"
+    },
+    "droite": {
+      "image": "images/poisson-hachette-3.jpg",
+      "legende": "Carnegiella strigata",
+      "auteur": "Cwsbln",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Beilbauchsalmler.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

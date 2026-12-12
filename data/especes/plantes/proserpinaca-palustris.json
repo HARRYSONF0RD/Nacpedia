@@ -1,0 +1,108 @@
+{
+  "nom": "Proserpinaca palustris",
+  "nomScientifique": "Proserpinaca palustris",
+  "famille": "Haloragaceae",
+  "genre": "Proserpinaca",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-proserpinaca.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses feuilles immergées, découpées en fines lanières, ressemblent à des plumes, tandis que ses feuilles émergées sont larges et dentées. La proserpinaque des marais est originaire d'Amérique du Nord, des Caraïbes et d'Amérique centrale. Elle change de forme selon l'humidité, ce qui lui donne un charme exotique dans les bacs bien éclairés.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amérique du Nord, Caraïbes, Amérique centrale",
+    "biotope": "Marais, fossés et eaux peu profondes ; plante amphibie hétérophylle."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 30 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tiges dressées à feuilles pennées fines (immergées) ou dentées (émergées)"
+  },
+  "parametresEau": {
+    "temperature": "15 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "2 - 8 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les sommets pour garder des plants denses."
+  },
+  "compatibilite": "Adaptée aux bacs plantés de poissons paisibles.",
+  "fertilisation": "Fer et oligo-éléments ; sensible aux carences.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Ryan Hodnett",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsh_Mermaidweed_(Proserpinaca_palustris)_-_Great_Swamp_National_Wildlife_Refuge,_New_Jersey_2023-04-04.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Proserpinaca_palustris"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Proserpinaca_palustris"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4MVHT"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2984291"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=27049"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/156531"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Proserpinaca)",
+        "lien": "https://en.wikipedia.org/wiki/Proserpinaca"
+      },
+      {
+        "nomSite": "Wikipédia (en italien)",
+        "lien": "https://it.wikipedia.org/wiki/Proserpinaca_palustris"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-proserpinaca-2.jpg",
+      "legende": "Proserpinaca palustris",
+      "auteur": "Ryan Hodnett",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsh_Mermaidweed_(Proserpinaca_palustris)_-_Great_Swamp_National_Wildlife_Refuge,_New_Jersey_2023-04-23.jpg"
+    },
+    "droite": {
+      "image": "images/plante-proserpinaca-3.jpg",
+      "legende": "Proserpinaca palustris",
+      "auteur": "Michael Ellis",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Proserpinaca_palustris_Ocean_County,_New_Jersey.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

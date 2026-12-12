@@ -1,0 +1,133 @@
+{
+  "nom": "Nénuphar blanc",
+  "nomScientifique": "Nymphaea alba",
+  "famille": "Nymphaeaceae",
+  "genre": "Nymphaea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-nymphaea-alba.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses grandes fleurs blanches étalées sur l'eau et ses feuilles rondes en font la reine des bassins européens. Le nénuphar blanc est originaire d'Europe, d'Afrique du Nord et d'Asie ; son rhizome riche en amidon était utilisé autrefois. Plante de bassin ou de grand bac d'eau fraîche, il se plaît dans une eau calme et un sol vaseux.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe, Afrique du Nord, Asie tempérée",
+    "biotope": "Lacs, étangs et rivières lentes ; plante à feuilles flottantes et rhizome profondément enraciné."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles de 10 à 30 cm, fleurs de 10 à 20 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan (bassin)",
+    "modeDeCroissance": "Rhizome épais, feuilles rondes flottantes"
+  },
+  "parametresEau": {
+    "temperature": "5 - 25 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat vaseux et riche.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Supprimer les feuilles fanées ; éclaircir pour laisser passer la lumière."
+  },
+  "compatibilite": "Poissons de bassin (carassins, poissons rouges) ; ombre utile aux poissons.",
+  "fertilisation": "Engrais racinaire en pastilles.",
+  "multiplication": "Division du rhizome au printemps.",
+  "sources": {
+    "photo": {
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20180525Nymphaea_alba2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/N%C3%A9nuphar_blanc"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Nymphaea_alba"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Nymphaea_alba"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/48696"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2882437"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=503972"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/62009"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Wei%C3%9Fe_Seerose"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-nymphaea-alba-2.jpg",
+      "legende": "Nymphaea alba",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nymphaea_alba_0002.JPG"
+    },
+    "droite": {
+      "image": "images/plante-nymphaea-alba-3.jpg",
+      "legende": "Nymphaea alba",
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20170617Nymphaea_alba1.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Suisse",
+        "interdit": [
+          "cueillette",
+          "arrachage"
+        ],
+        "precision": "Espèce protégée par l'ordonnance fédérale sur la protection de la nature.",
+        "source": {
+          "nom": "Nymphaea alba (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Nymphaea_alba"
+        }
+      },
+      {
+        "pays": "Autriche (Vienne)",
+        "interdit": [
+          "cueillette",
+          "arrachage"
+        ],
+        "precision": "Strictement protégée à Vienne (ordonnance viennoise sur la protection de la nature).",
+        "source": {
+          "nom": "Nymphaea alba (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Nymphaea_alba"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

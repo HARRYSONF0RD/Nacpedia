@@ -1,0 +1,108 @@
+{
+  "nom": "Mayaca fluviatilis",
+  "nomScientifique": "Mayaca fluviatilis",
+  "famille": "Mayacaceae",
+  "genre": "Mayaca",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-mayaca.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses tiges garnies de feuilles molles, fines et disposées en spirale rappellent un feuillage de mousse géante. Mayaca fluviatilis, la mousse des marais, est originaire d'Amérique centrale et du Sud, des Caraïbes et des États-Unis, et a été décrite en Guyane par Aublet. Elle apprécie une eau douce et acide et une lumière franche ; en bac, elle se naturalise parfois (Sri Lanka, Singapour, Chine).",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amérique centrale et du Sud, Caraïbes, États-Unis",
+    "biotope": "Eaux douces calmes et acides, marais et tourbières, souvent à courant très lent."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 40 cm",
+    "vitesseCroissance": "Modérée à rapide",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tiges fines à feuilles molles en spirale"
+  },
+  "parametresEau": {
+    "temperature": "18 - 26 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "1 - 8 °dGH",
+    "kh": "0 - 5 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif acide ou sable fin.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les sommets régulièrement ; lumière forte conseillée."
+  },
+  "compatibilite": "Bacs plantés de poissons paisibles et de crevettes.",
+  "fertilisation": "Fer et micro-éléments ; CO2 conseillé.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mayaca_fluviatilis_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/mayaca-fluviatilis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Mayaca_fluviatilis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Mayaca_fluviatilis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Mayaca_fluviatilis"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3YH4S"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2707865"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=39122"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/165206"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-mayaca-2.jpg",
+      "legende": "Mayaca fluviatilis",
+      "auteur": "João Medeiros",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Mayaca_fluviatilis.jpg"
+    },
+    "droite": {
+      "image": "images/plante-mayaca-3.jpg",
+      "legende": "Mayaca fluviatilis",
+      "auteur": "João Medeiros",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mayaca_fluviatilis_flower.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

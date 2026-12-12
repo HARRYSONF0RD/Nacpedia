@@ -1,0 +1,109 @@
+{
+  "nom": "Molly voilier",
+  "nomScientifique": "Poecilia latipinna",
+  "accroche": "Le mâle déploie une immense nageoire dorsale en forme de voile qu'il hisse pour séduire les femelles : de là son nom de molly voilier. Dans la nature, il vit dans les canaux, les marais, les lagunes et les estuaires de la côte est des États-Unis jusqu'au Mexique, en eau douce comme légèrement saumâtre. Vif, robuste et très prolifique, il convient aux débutants qui disposent d'un grand bac à l'eau dure.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Poeciliidae",
+  "genre": "Poecilia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/molly-voilier.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Nord — de la Caroline du Nord au Veracruz (Mexique), côte atlantique et golfe du Mexique ; introduit dans de nombreux pays",
+    "biotope": "Cours d'eau côtiers, canaux, étangs, marais, lagunes et estuaires, souvent au bord de la mer ; milieux riches en algues, en eau douce à saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 cm (femelle) à 15 cm (mâle)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Mâle muni d'une grande nageoire dorsale en voile et d'un gonopode ; femelle plus ronde et plus grande, à dorsale courte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "150 Litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 40 cm de base, très planté",
+    "temperature": "21 - 28 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "10 - 30 °dGH",
+    "kh": "6 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible mais les mâles se disputent entre eux",
+    "tailleGroupe": "Un mâle pour plusieurs femelles (3 femelles pour 1 mâle)",
+    "cohabitation": "Convient avec des poissons paisibles tolérant l'eau dure (platys, guppys, danios, corydoras). Les mâles peuvent harceler les femelles et se battre ; éviter les espèces d'eau douce et acide."
+  },
+  "amenagement": "Bac long avec plantes denses, espace de nage libre en surface, algues tolérées ; eau dure, bien oxygénée ; un peu de sel marin est parfois utilisé mais n'est pas indispensable.",
+  "alimentation": "Omnivore à forte composante végétale : algues, spiruline, légumes blanchis, paillettes et granulés végétaux, avec proies vivantes ou surgelées en complément.",
+  "reproduction": "Ovovivipare : la gestation dure environ 28 jours et la femelle donne naissance à 10 à 100 alevins bien formés, à protéger des adultes dans les plantes. Reproduction très facile.",
+  "sources": {
+    "photo": {
+      "auteur": "Tia Offner",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Poecilia_latipinna_170400954.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/poecilia-latipinna"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/poecilia-latipinna/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Poecilia_latipinna"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Sailfin_molly"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Poecilia-latipinna.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Poecilia_latipinna"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275348"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5203752"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/molly-voilier-2.jpg",
+      "legende": "Poecilia latipinna",
+      "auteur": "Nick Tobler (Cowturtle)",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Poecilia_latipinna_-_Nick_Tobler_(Cowturtle)_-_360070513.jpeg"
+    },
+    "droite": {
+      "image": "images/molly-voilier-3.jpg",
+      "legende": "Femelle",
+      "auteur": "geosesarma",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Poecilia_latipinna_a_female.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

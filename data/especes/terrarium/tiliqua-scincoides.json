@@ -1,0 +1,127 @@
+{
+  "nom": "Scinque à langue bleue",
+  "nomScientifique": "Tiliqua scincoides",
+  "famille": "Scincidae",
+  "genre": "Tiliqua",
+  "milieu": "Reptiles",
+  "climat": "Terrarium tempéré",
+  "regne": "Reptiles",
+  "type": "Lézard",
+  "image": "images/scinque-a-langue-bleue.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Un gros lézard trapu aux pattes courtes et au corps à rayures, qui tire soudain une langue d'un bleu éclatant pour effrayer ses prédateurs : le Scinque à langue bleue est l'un des lézards les plus faciles à vivre. Vivant dans les prairies, les forêts claires et les jardins d'Australie, il se nourrit de tout ce qu'il trouve, insectes, escargots, fruits et fleurs. Calme, robuste et très long à vivre, il convient aux débutants prêts à s'occuper d'un animal de grande taille pour plus de trente ans.",
+  "filtres": [
+    "Solitaire",
+    "Omnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Australie (est, nord et centre du pays) ; sous-espèces en Nouvelle-Guinée et dans les Moluques (Indonésie)",
+    "biotope": "Prairies, forêts claires, broussailles et jardins ; l'animal vit au sol, se réfugie sous les pierres, les troncs et les herbes et se déplace lentement en journée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 45 à 60 cm queue comprise, plus pour certaines sous-espèces",
+    "esperanceDeVie": "Plus de 30 ans en captivité d'après les sources",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Peu visible : le mâle a en général la tête plus large et une base de queue plus épaisse ; la femelle est plus ronde à l'approche de la gestation. Le sexage demande un œil exercé."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Grand terrarium nettement plus long que haut (grande surface au sol)",
+    "temperatureJourChaud": "Zone chaude d'environ 32 à 36 °C",
+    "temperatureJourFroid": "Zone fraîche d'environ 24 à 27 °C",
+    "temperatureNuit": "Baisse de quelques degrés la nuit",
+    "hygrometrie": "Faible à modérée, avec une zone un peu plus humide pour les mues",
+    "uvb": "Modéré à élevé (éclairage UVB recommandé)",
+    "substrat": "Substrat meuble et stable qui retient un peu l'humidité (mélange terreux, copeaux adaptés), jamais de sable fin en vrac pur."
+  },
+  "comportement": {
+    "sociabilite": "Calme et peu agressif envers l'humain ; peut siffler et montrer sa langue bleue en cas de menace.",
+    "tailleGroupe": "Un seul animal par terrarium de préférence ; deux mâles ne doivent jamais cohabiter.",
+    "cohabitation": "La cohabitation est déconseillée : dominance, stress et blessures peuvent survenir."
+  },
+  "amenagement": "Décor sobre avec plusieurs cachettes au sol (écorces, demi-troncs), une zone de bronzage stable et un point d'eau accessible. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Omnivore : mélange d'insectes ou de pâtées pour reptiles, de végétaux (légumes verts, herbes, fleurs) et de fruits en petite quantité. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. Toujours disposer d'eau fraîche.",
+  "reproduction": "Vivipare : la femelle met bas des jeunes complètement formés après une gestation de plusieurs mois. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce australienne : l'Australie interdit l'exportation de faune sauvage indigène ; les sujets disponibles en Europe sont issus d'élevages.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Σ64",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tiliqua_scincoides_scincoides_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Tiliqua_scincoides"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Tiliqua_scincoides"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gemeiner_Blauzungenskink"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Tiliqua_scincoides"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Tiliqua_scincoides"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Gewone_blauwtongskink"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Tiliqua_scincoides"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2462503"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/37456"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1182843"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Tiliqua&species=scincoides"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/scinque-a-langue-bleue-2.jpg",
+      "legende": "Scinque à langue bleue",
+      "auteur": "Elizaveta Alenchenko",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lizard_RnD.jpg"
+    },
+    "droite": {
+      "image": "images/scinque-a-langue-bleue-3.jpg",
+      "legende": "Scinque à langue bleue, portrait",
+      "auteur": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Eastern_blue-tongue_lizard_-_AndrewMercer_-_DSC03155.jpg"
+    }
+  }
+}

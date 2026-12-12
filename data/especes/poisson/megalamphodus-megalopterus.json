@@ -1,0 +1,128 @@
+{
+  "nom": "Tétra fantôme noir",
+  "nomScientifique": "Megalamphodus megalopterus (anciennement Hyphessobrycon megalopterus)",
+  "famille": "Characidae",
+  "genre": "Megalamphodus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-fantome-noir.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Une grande tache noire sur le flanc, un corps argenté aux reflets gris et des nageoires noires bordées de blanc chez le mâle : le Tétra fantôme noir doit son nom à sa silhouette presque fantomatique. Dans les eaux calmes et les bras morts du haut Rio Madeira et du haut Paraguay, il se tient en bancs lâches autour des plantes marginales et des racines immergées. Très paisible, il est idéal pour un bac de communauté, en groupe d'au moins huit à dix individus.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — haut Rio Madeira et haut Paraguay (Bolivie et Brésil ; surtout le Rio Guaporé)",
+    "biotope": "Affluents et bras morts calmes, étangs et petits lacs, où l'espèce forme des agrégats autour de la végétation marginale ou des racines immergées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 4,4 cm (SL) ; jusqu'à 5 cm au maximum",
+    "esperanceDeVie": "Plus de 2 ans en aquarium d'après Wikipédia (non précisé ailleurs)",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Les mâles adultes portent des nageoires noires, dont les ventrales, dorsale et anale agrandies ; les femelles sont plus hautes de corps, avec des nageoires ventrales, anale et adipeuse rougeâtres."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 60 litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 30 cm",
+    "temperature": "20 - 28 °C",
+    "pH": "5.0 - 7.0",
+    "gh": "1 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible.",
+    "tailleGroupe": "Un groupe d'au moins 8 à 10 individus de préférence mixte.",
+    "cohabitation": "Avec d'autres characidés de taille comparable, des poissons-hachettes, des lebiasinidés, de petits silures callichthyidés ou loricariidés et de petits cichlidés non prédateurs."
+  },
+  "amenagement": "Sable et bois, plantes denses ou litière de feuilles mortes ; lumière tamisée, eau douce et plutôt acide.",
+  "alimentation": "Omnivore : petites proies vivantes ou surgelées (larves de moustique, vers de vase), aliments secs de qualité.",
+  "reproduction": "Pondeur en banc sans soins parentaux : œufs dispersés ; il peut apparaître spontanément quelques alevins dans un bac mûr ; pour une production plus élevée, prévoir un bac séparé.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "R.workoran",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Black_phantom_tetra.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Hyphessobrycon_megalopterus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Black_phantom_tetra"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Schwarzer_Phantomsalmler"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Hyphessobrycon_megalopterus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Hyphessobrycon_megalopterus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Zwarte_fantoomzalm"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hyphessobrycon_megalopterus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354646"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/103084"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=162872"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hyphessobrycon-megalopterus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-megalopterus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016501"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-fantome-noir-2.jpg",
+      "legende": "Megalamphodus megalopterus",
+      "auteur": "Vidalsasoon",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0%E3%83%86%E3%83%88%E3%83%A9.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-fantome-noir-3.jpg",
+      "legende": "Megalamphodus megalopterus",
+      "auteur": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_megalopterus_Porte_Doree.jpg"
+    }
+  }
+}

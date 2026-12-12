@@ -1,0 +1,124 @@
+{
+  "nom": "Corydoras pygmée",
+  "nomScientifique": "Gastrodermus pygmaeus (anciennement Corydoras pygmaeus)",
+  "famille": "Callichthyidae",
+  "genre": "Gastrodermus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/corydoras-pygmee.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Une ligne noire continue court du bout du museau jusqu'à la queue sur ce minuscule silure argenté, qui dépasse à peine 3 cm. Dans les petits affluents et les forêts inondées du bassin du Madeira, il vit en grand nombre à l'abri de la végétation et des racines. Contrairement à la plupart des corydoras, il nage volontiers en pleine eau ; timide, il se montre à son avantage dans un petit bac calme, en groupe d'au moins six.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — bassin du Madeira (Brésil), avec des signalements dans des affluents du Nanay (Pérou) et de l'Aguarico (Équateur)",
+    "biotope": "Petits affluents, ruisseaux, mares et zones de forêt inondée ; on le trouve souvent en grand nombre à l'abri de la végétation de berge ou des racines."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 2 à 3 cm (maximum signalé : 3,2 cm ; les mâles sont plus petits que les femelles)",
+    "esperanceDeVie": "Non précisée par les sources consultées",
+    "zoneDeNage": "Fond et mi-hauteur (nage souvent en pleine eau)",
+    "dimorphismeSexuel": "La femelle est plus grande, plus ronde et plus large que le mâle, surtout quand elle est pleine d'œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres pour un groupe",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm",
+    "temperature": "22 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "0 - 8 °dGH (jusqu'à 15 °dGH tolérés)",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et facilement intimidé par des voisins plus gros ; ne convient pas aux bacs animés.",
+    "tailleGroupe": "Au moins 6 individus (plus on est nombreux, plus ils se montrent).",
+    "cohabitation": "Avec d'autres espèces minuscules et tranquilles : petits characidés, rasboras, petits poissons-hachettes ; à éviter avec les poissons plus gros ou remuants."
+  },
+  "amenagement": "Bac planté et peu éclairé, racines et bois pour les cachettes, fond de sable fin ; une couche de plantes flottantes tamise la lumière ; eau stable. Un décor de type biotope avec feuilles mortes (hêtre ou chêne) convient aussi.",
+  "alimentation": "Petits aliments vivants ou surgelés (nauplies d'artémias, daphnies, vers grindal), micro-granulés et paillettes broyées ; s'assurer que chacun mange malgré sa petite taille.",
+  "reproduction": "La femelle tient 2 à 4 œufs entre ses nageoires pelviennes, où le mâle les féconde, puis elle les colle sur un support ; le couple répète le geste jusqu'à une centaine d'œufs environ ; éclosion en 2 à 3 jours ; les alevins ont des bandes verticales qui s'effacent au bout d'un mois.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Softepaul",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:PXL_20260810_003453528~2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Corydoras_pygmaeus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pygmy_corydoras"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zwergpanzerwels"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Corydoras_pygmaeus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Corydoras_pygmaeus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Corydoras_pygmaeus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Corydoras_pygmaeus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2342634"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/609702"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=164319"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/corydoras-pygmaeus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Corydoras-pygmaeus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/corydoras-pygmee-2.jpg",
+      "legende": "Gastrodermus pygmaeus",
+      "auteur": "AquaTuer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg"
+    },
+    "droite": {
+      "image": "images/corydoras-pygmee-3.jpg",
+      "legende": "Gastrodermus pygmaeus",
+      "auteur": "Anastasiya Lvova",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%BF%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%9E%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC%D0%B0_10_(cropped).jpg"
+    }
+  }
+}

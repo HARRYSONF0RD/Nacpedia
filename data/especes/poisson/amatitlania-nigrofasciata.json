@@ -1,0 +1,133 @@
+{
+  "nom": "Cichlidé convict",
+  "nomScientifique": "Amatitlania nigrofasciata",
+  "famille": "Cichlidae",
+  "genre": "Amatitlania",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/cichlide-convict.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Son corps gris-bleu barré de rayures noires verticales lui a valu le nom de « convict », en référence aux uniformes rayés des prisonniers. Dans les rivières, lacs et étangs d'Amérique centrale, il se cache dans les anfractuosités et défend farouchement son territoire dès qu'il se reproduit. Robuste et très facile à faire pondre, il convient aux débutants… à condition de le garder dans un bac d'espèce, car il est très agressif envers les autres poissons.",
+  "filtres": [
+    "Couple",
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique centrale — du Guatemala au Panama (espèce introduite aux États-Unis, en Australie et ailleurs)",
+    "biotope": "Rivières, lacs et étangs d'eaux très variées ; l'espèce reste presque toujours près d'un abri (rochers, racines, anfractuosités) et s'aventure rarement en pleine eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 15 cm (le mâle est plus grand ; environ 15 cm SL selon SeriouslyFish)",
+    "esperanceDeVie": "Environ 8 à 10 ans en aquarium (estimation d'éleveurs ; non précisé par les sources consultées)",
+    "zoneDeNage": "Fond et mi-hauteur près des abris",
+    "dimorphismeSexuel": "Le mâle est plus grand et développe des nageoires dorsale et anale pointues, parfois une bosse sur le front ; la femelle porte une tache sombre dans la nageoire dorsale et est plus colorée (orangée) en période de reproduction."
+  },
+  "parametresEau": {
+    "volumeMinimum": "120 litres pour un couple (bac de 90 cm de long au moins)",
+    "dimensionsBacMin": "Bac d'au moins 90 × 30 cm pour un couple ; beaucoup plus grand pour plusieurs couples ou d'autres cichlidés",
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "5 - 25 °dGH",
+    "kh": "Non précisé (eau dure ou moyenne bien tolérée)"
+  },
+  "comportement": {
+    "sociabilite": "Territorial et agressif, surtout à la reproduction ; il peut tenir tête à des poissons bien plus gros que lui.",
+    "tailleGroupe": "Un couple ; en bac plus grand, plusieurs couples seulement si les territoires sont bien séparés.",
+    "cohabitation": "Pas un poisson de communauté, même s'il est souvent vendu comme tel ; en très grand bac, avec d'autres cichlidés d'Amérique centrale robustes."
+  },
+  "amenagement": "Rochers, racines et pots en terre cuite couchés pour les cachettes et sites de ponte ; sable en fond (l'espèce creuse), plantes peu fiables car déterrées.",
+  "alimentation": "Omnivore peu difficile : granulés et flocons de qualité, paillettes végétales, proies vivantes ou surgelées ; varier l'alimentation.",
+  "reproduction": "Pond dans une cavité ; reproduction très facile. Les deux parents gardent les œufs (une centaine à plus de cent cinquante) puis les alevins ; les couples peuvent se reproduire toutes les deux semaines environ en aquarium.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "KoS",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Archocentrus_nigrofasciatus2.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Amatitlania_nigrofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Convict_cichlid"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zebrabuntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Amatitlania_nigrofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Amatitlania_nigrofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Zebracichlide"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Amatitlania_nigrofasciata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2370027"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/132342"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=648207"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/CJC9"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/amatitlania-nigrofasciata/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Amatitlania-nigrofasciata.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991202"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cichlide-convict-2.jpg",
+      "legende": "Amatitlania nigrofasciata",
+      "auteur": "S. Olkowicz - User Hippocampus on pl.wikipedia",
+      "licence": "CC BY 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Archocentrus_nigrofasciatus_female.jpg"
+    },
+    "droite": {
+      "image": "images/cichlide-convict-3.jpg",
+      "legende": "Amatitlania nigrofasciata",
+      "auteur": "Шатилло Г.В.",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%B0%D1%8F_%D1%86%D0%B8%D1%85%D0%BB%D0%B0%D0%B7%D0%BE%D0%BC%D0%B0_%D0%93%D1%80%D0%BE%D0%B4%D0%BD%D0%BE.JPG"
+    }
+  }
+}

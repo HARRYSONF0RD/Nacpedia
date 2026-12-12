@@ -1,0 +1,108 @@
+{
+  "nom": "Barbus de Denison",
+  "nomScientifique": "Sahyadria denisonii (anciennement Puntius denisonii)",
+  "accroche": "Un corps en torpille argenté, une ligne rouge qui part du museau en traversant l'œil et une bande noire jusqu'à la queue : le barbus de Denison est l'un des plus beaux poissons d'aquarium. Il vit dans les torrents et les rivières à fort courant des Ghâts occidentaux, dans le sud de l'Inde, où il est en danger à cause de la capture pour l'aquariophilie. Actif et en banc, il demande un grand bac long, bien oxygéné et une eau stable.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Sahyadria",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/barbus-denisoni.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud — Ghâts occidentaux (Kerala et Karnataka, Inde)",
+    "biotope": "Rivières et torrents d'altitude à courant rapide, eaux claires, fonds de roches et de galets ; populations très fragmentées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "9 à 11 cm (jusqu'à 15 cm)",
+    "esperanceDeVie": "5 ans et plus",
+    "zoneDeNage": "Pleine eau et milieu du bac",
+    "dimorphismeSexuel": "Peu marqué ; femelle plus ronde, mâle plus fin."
+  },
+  "parametresEau": {
+    "volumeMinimum": "300 Litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 45 cm de base",
+    "temperature": "15 - 25 °C (idéalement 22 - 25 °C)",
+    "pH": "6.5 - 7.8",
+    "gh": "5 - 25 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Actif, pacifique, grégaire",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus",
+    "cohabitation": "Avec des espèces robustes et rapides de taille voisine (barbus, danios, loches). Les juvéniles sont plus pacifiques que certains sujets adultes. À éviter avec les espèces timides ou à nageoires voilées."
+  },
+  "amenagement": "Bac long, fort courant, eau bien oxygénée, substrat de galets et de sable, racines, quelques plantes robustes ; couvercle (il saute).",
+  "alimentation": "Omnivore : paillettes, granulés, aliments vivants ou surgelés (vers, artémias, larves), spiruline et végétaux.",
+  "reproduction": "Poissons produits surtout par des élevages d'Asie du Sud-Est et d'Europe de l'Est ; reproduction difficile pour l'amateur. Espèce classée « en danger » (UICN) : acheter des poissons issus d'élevage.",
+  "sources": {
+    "photo": {
+      "auteur": "Vassil",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Barbus_crayon_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/sahyadria-denisonii"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/sahyadria-denisonii/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Denison_barb"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Sahyadria-denisonii.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Sahyadria_denisonii"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1020961"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8395052"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4TZFG"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/barbus-denisoni-2.jpg",
+      "legende": "Sahyadria denisonii",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cyprinidae_Sahyadria_denisonii_1.2.jpg"
+    },
+    "droite": {
+      "image": "images/barbus-denisoni-3.jpg",
+      "legende": "Sahyadria denisonii",
+      "auteur": "KoS",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_-_Puntius_denisonii.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

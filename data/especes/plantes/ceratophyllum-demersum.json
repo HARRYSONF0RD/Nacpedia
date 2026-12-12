@@ -1,0 +1,109 @@
+{
+  "nom": "Cératophylle",
+  "nomScientifique": "Ceratophyllum demersum",
+  "famille": "Ceratophyllaceae",
+  "genre": "Ceratophyllum",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-ceratophyllum.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Dépourvu de racines, ce long tapis de tiges garnies de feuilles raides en forme de cornes de cerf flotte librement dans l'eau. Le cératophylle, ou « queue de renard », est cosmopolite et pousse sur tous les continents sauf l'Antarctique. Très tolérant et gros consommateur de nutriments, il est apprécié pour freiner les algues, mais il perd ses aiguilles dans une eau trop chaude ou trop pauvre.",
+  "filtres": [
+    "Flottante",
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Cosmopolite — tous les continents sauf l'Antarctique",
+    "biotope": "Lacs, étangs et rivières lentes ; plante immergée libre, sans racines."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 100 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan ou flottante libre",
+    "modeDeCroissance": "Tiges immergées sans racines, feuilles verticillées en aiguilles"
+  },
+  "parametresEau": {
+    "temperature": "12 - 26 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 20 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis ; peut être lestée ou laissée libre.",
+    "fixation": "Libre (flottante dans la colonne d'eau) ou lestée dans le substrat",
+    "taille": "Éclaircir régulièrement ; retirer les parties fanées."
+  },
+  "compatibilite": "Excellente pour les poissons d'eau froide, les pontes de poissons et les alevins.",
+  "fertilisation": "Prélève ses nutriments directement dans l'eau ; l'eau très pauvre la fait perdre ses aiguilles.",
+  "multiplication": "Bouturage de tiges : toute partie de tige s'enracine ou continue de flotter.",
+  "sources": {
+    "photo": {
+      "auteur": "Bernd Haynold",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophyllum_demersum_240907.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/ceratophyllum-demersum"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Ceratophyllum_demersum"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Ceratophyllum_demersum"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ceratophyllum_demersum"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/SNVM"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2882398"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=18403"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/60997"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-ceratophyllum-2.jpg",
+      "legende": "Ceratophyllum demersum",
+      "auteur": "Bernd Haynold",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophyllum_demersum_240907a.jpg"
+    },
+    "droite": {
+      "image": "images/plante-ceratophyllum-3.jpg",
+      "legende": "Ceratophyllum demersum",
+      "auteur": "velodrome",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophyllum_demersum_140542782.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

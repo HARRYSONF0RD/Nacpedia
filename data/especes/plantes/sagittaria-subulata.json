@@ -1,0 +1,96 @@
+{
+  "nom": "Sagittaire naine",
+  "nomScientifique": "Sagittaria subulata",
+  "famille": "Alismataceae",
+  "genre": "Sagittaria",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "image": "images/plante-sagittaria-subulata.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Avec ses longues feuilles fines et souples en forme de ruban, la Sagittaire naine est l'une des plantes de premier plan les plus simples à vivre de l'aquariophilie. Originaire des côtes d'Amérique, du Massachusetts jusqu'en Louisiane, elle envoie parfois une longue tige florale jusqu'à la surface où s'épanouissent de petites fleurs blanches, un spectacle inhabituel pour une plante de premier plan. Increvable mais parfois imprévisible, elle peut s'allonger jusqu'à 60 cm, surtout quand elle est plantée serrée — un comportement à anticiper en la replaçant alors vers l'arrière-plan.",
+  "filtres": [
+    "Premier plan",
+    "Lumière faible",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique du Nord et du Sud — côte est des États-Unis (du Massachusetts à la Louisiane), Colombie, Venezuela",
+    "biotope": "Marais côtiers, estuaires et eaux calmes peu profondes, parfois légèrement saumâtres."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 30 cm, parfois davantage en vieillissant",
+    "vitesseCroissance": "Modérée à rapide",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Touffes de feuilles rubanées, se propage par courts stolons"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 20 °dGH",
+    "kh": "2 - 15 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire (le CO2 accélère toutefois la croissance)"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou gravier, plants espacés de 2 à 4 cm",
+    "fixation": "Libre dans le substrat",
+    "taille": "Retirer les feuilles qui jaunissent ; déplacer les touffes qui grandissent trop vers l'arrière-plan plutôt que de les tailler sévèrement"
+  },
+  "compatibilite": "Tolère une légère salinité, utilisable en bassin extérieur ou bac légèrement saumâtre. Compatible avec la quasi-totalité des poissons et crevettes.",
+  "fertilisation": "Se contente de peu de CO2 (un apport accélère la croissance), apprécie un substrat riche en nutriments.",
+  "multiplication": "Division des touffes ; stolons courts formant de nouvelles pousses autour de la plante mère.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_subulata_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/sagittaria-subulata-079/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Sagittaria_subulata"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/Sagittaria-subulata"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/sagittaria-subulata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Sagittaria_subulata"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-sagittaria-subulata-2.jpg",
+      "legende": "Sagittaria subulata",
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_subulata_kz02.jpg"
+    },
+    "droite": {
+      "image": "images/plante-sagittaria-subulata-3.jpg",
+      "legende": "Sagittaria subulata",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_subulata_kz04.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

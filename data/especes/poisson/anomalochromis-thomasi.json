@@ -1,0 +1,109 @@
+{
+  "nom": "Cichlidé papillon africain",
+  "nomScientifique": "Anomalochromis thomasi",
+  "accroche": "Son corps argenté à reflets verdâtres est zébré de fines barres sombres et orné d'une tache en forme de papillon à la base de la queue. Il vit dans les petits ruisseaux forestiers d'Afrique de l'Ouest (Sierra Leone, Guinée, Liberia), souvent en eau teintée de tanins et bien oxygénée, près de cichlidés comme les Pelvicachromis. Paisible et peu exigeant, c'est un très bon premier cichlidé nain, qui forme des couples soudés.",
+  "filtres": [
+    "Couple",
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Anomalochromis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/anomalochromis.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Afrique de l'Ouest — rivières côtières de Guinée, Sierra Leone et Liberia",
+    "biotope": "Petits cours d'eau forestiers ombragés, aux eaux teintées de tanins, oxygénées, parfois près de 30 °C en saison sèche ; peut s'enfouir dans la vase quand il est inquiété."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 8 cm",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Fond et milieu du bac",
+    "dimorphismeSexuel": "Mâle plus grand à nageoires plus prolongées ; femelle plus petite, au ventre arrondi et plus colorée lors de la ponte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 30 cm de base",
+    "temperature": "23 - 27 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "1 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Pacifique, territorial seulement autour de la ponte",
+    "tailleGroupe": "Un couple ; plusieurs couples seulement dans un grand bac aménagé",
+    "cohabitation": "Bonne avec des poissons paisibles de taille voisine (tétras, rasboras, corydoras). Pendant la ponte, il peut devenir territorial : prévoir de l'espace."
+  },
+  "amenagement": "Racines, grottes, plantes, feuilles mortes ; sable ou gravier fin pour qu'il puisse creuser ; filtration douce.",
+  "alimentation": "Omnivore : granulés pour cichlidés, aliments surgelés ou vivants (artémias, daphnies, vers de vase), un peu de végétaux.",
+  "reproduction": "Le couple choisit une feuille ou une pierre plate qu'il nettoie, la femelle y dépose ses œufs et assure surtout les soins ; le mâle la relaie parfois. Dans les 72 h suivant l'éclosion, les larves sont déplacées dans des dépressions du substrat jusqu'à la nage libre.",
+  "sources": {
+    "photo": {
+      "auteur": "Klaus Rudloff",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anomalochromis_thomasi_A.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/anomalochromis-thomasi"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/anomalochromis-thomasi/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Anomalochromis_thomasi"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Anomalochromis"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Anomalochromis-thomasi.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1017217"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2372864"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5V74V"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/anomalochromis-2.jpg",
+      "legende": "Anomalochromis thomasi",
+      "auteur": "Klaus Rudloff",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anomalochromis_thomasi_B.jpg"
+    },
+    "droite": {
+      "image": "images/anomalochromis-3.jpg",
+      "legende": "Anomalochromis thomasi",
+      "auteur": "D.W.",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anomalochromis_thomasi_2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

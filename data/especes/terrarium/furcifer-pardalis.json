@@ -1,0 +1,135 @@
+{
+  "nom": "Caméléon panthère",
+  "nomScientifique": "Furcifer pardalis",
+  "famille": "Chamaeleonidae",
+  "genre": "Furcifer",
+  "milieu": "Reptiles",
+  "climat": "Terrarium tropical",
+  "regne": "Reptiles",
+  "type": "Caméléon",
+  "image": "images/cameleon-panthere.jpg",
+  "niveauDifficulte": "Expert",
+  "acces": "beta",
+  "accroche": "Vert, bleu, rouge, orange : le mâle du Caméléon panthère est l'un des reptiles les plus colorés du monde, avec des teintes qui varient selon la région de Madagascar d'où il provient. Il vit dans les arbres et les arbustes des forêts du nord et de l'est de l'île, où il guette ses proies de longues heures avant de projeter sa langue. Magnifique mais sensible et exigeant, il convient à un amateur expérimenté capable de gérer un terrarium aéré, éclairé et humidifié.",
+  "filtres": [
+    "Territorial",
+    "Insectivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Madagascar (nord et est de l'île) ; populations introduites à La Réunion et à Maurice",
+    "biotope": "Forêts, lisières et zones arbustives, de la côte aux régions plus intérieures ; l'animal vit dans les arbres et les buissons."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 40 à 55 cm queue comprise pour les mâles ; les femelles sont plus petites",
+    "esperanceDeVie": "Environ 5 à 7 ans en captivité (valeur indicative ; plus courte chez les femelles)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle est plus grand, très coloré, avec un renflement à la base de la queue ; la femelle reste plus petite et plus terne (brun, orange, rose)."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Grand terrarium grillagé ou semi-ventilé, bien plus haut que large",
+    "temperatureJourChaud": "Point chaud d'environ 30 à 34 °C",
+    "temperatureJourFroid": "Zone plus fraîche d'environ 24 à 28 °C",
+    "temperatureNuit": "Baisse nocturne nette (environ 18 à 22 °C)",
+    "hygrometrie": "Modérée avec de fortes pulvérisations ; l'air doit pouvoir sécher entre deux arrosages",
+    "uvb": "Élevé (éclairage UVB indispensable)",
+    "substrat": "Substrat qui retient l'humidité sans stagner, avec plantes denses."
+  },
+  "comportement": {
+    "sociabilite": "Solitaire et territorial ; les rencontres entre mâles sont très stressantes.",
+    "tailleGroupe": "Un seul animal par terrarium ; ne jamais loger deux mâles ensemble.",
+    "cohabitation": "La cohabitation est déconseillée, sauf brièvement pour l'accouplement."
+  },
+  "amenagement": "Terrarium très ventilé, planté de lianes, de ficus et de branches variées pour offrir des perchoirs à différentes hauteurs. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée, avec un arrosage fin qui permet à l'animal de boire.",
+  "alimentation": "Insectivore : insectes de taille adaptée et variés. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. L'animal boit les gouttes d'eau déposées sur les feuilles.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence ; la femelle creuse une cavité pour pondre. La reproduction est exigeante.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture n'est à prévoir dans la nature ; se procurer des sujets nés en élevage, avec leur justificatif d'origine.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des animaux nés en captivité et d'origine légale prouvée : Espèce inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97) et ne figure pas sur la liste des espèces exotiques envahissantes préoccupantes pour l'Union. Se procurer un justificatif d'acquisition ; la vente et la détention peuvent exiger des documents.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (CE) n° 338/97 (contrôle du commerce des espèces sauvages)",
+        "lien": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+      },
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et CITES (statut à confirmer sur Species+ avant tout achat, transport ou vente). D'autres règles nationales, régionales ou locales peuvent exister (déclaration, certificat, capacité) : vérifier auprès des autorités."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Emmanuel BROEKS",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Furcifer_Pardalis.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Furcifer_pardalis"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Panther_chameleon"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Panthercham%C3%A4leon"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Furcifer_pardalis"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Furcifer_pardalis"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Panterkameleon"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Furcifer_pardalis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5221988"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/33004"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=715210"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Furcifer_pardalis/"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Furcifer&species=pardalis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cameleon-panthere-2.jpg",
+      "legende": "Mâle de couleur bleue",
+      "auteur": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg"
+    },
+    "droite": {
+      "image": "images/cameleon-panthere-3.jpg",
+      "legende": "Femelle",
+      "auteur": "Christophe Germain",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Furcifer_pardalis_005.jpg"
+    }
+  }
+}

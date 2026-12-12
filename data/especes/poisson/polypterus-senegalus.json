@@ -1,0 +1,95 @@
+{
+  "nom": "Bichir du Sénégal",
+  "nomScientifique": "Polypterus senegalus",
+  "accroche": "Avec son corps serpentiforme couvert d'écailles épaisses et ses nageoires pectorales qui ressemblent à de petites pattes, le Bichir du Sénégal a des allures de fossile vivant — il appartient à une lignée de poissons très ancienne. Il vit dans les marais et rivières peu oxygénées d'Afrique, où une paire de poumons primitifs, à la place de la vessie natatoire, lui permet de respirer l'air en surface. Impressionnant mais prédateur et imposant à l'âge adulte, il réclame un très grand bac et des proies à sa taille.",
+  "filtres": [
+    "Solitaire",
+    "Fond",
+    "Carnivore"
+  ],
+  "famille": "Polypteridae",
+  "genre": "Polypterus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/bichir-senegal.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Afrique — vaste répartition nilo-soudanienne, du Sénégal au Nil, y compris le lac Tchad",
+    "biotope": "Marais, lagunes et rivières à courant faible, eaux souvent peu oxygénées, d'où une respiration aérienne grâce à une paire de poumons primitifs."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 40 cm en aquarium, davantage dans la nature",
+    "esperanceDeVie": "15 à 30 ans, record de plus de 34 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Peu visible, nageoire anale du mâle légèrement plus large à maturité."
+  },
+  "parametresEau": {
+    "volumeMinimum": "400 Litres (pour un adulte)",
+    "dimensionsBacMin": "Bac long avec couvercle hermétique (excellent évadé)",
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Solitaire, nocturne, peu agressif envers les poissons trop gros pour être mangés",
+    "tailleGroupe": "Maintien en solitaire généralement recommandé",
+    "cohabitation": "Prédateur qui avale tout ce qui rentre dans sa bouche : à maintenir uniquement avec de grands poissons robustes. Incompatible avec les petites espèces."
+  },
+  "amenagement": "Cachettes (bois, roches, tubes), substrat meuble non abrasif, couvercle impératif.",
+  "alimentation": "Carnivore opportuniste (insectes, crustacés, petits poissons). Proies vivantes ou congelées (poissons, crevettes, vers), granulés carnivores une fois acclimaté.",
+  "reproduction": "Pondeur, reproduction en aquarium rare et peu documentée pour l'amateur.",
+  "sources": {
+    "photo": {
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Polypterus_senegalus_-_Senegal-Fl%C3%B6sselhecht_Portrait.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/polypterus-senegalus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Polypterus_senegalus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Polypterus-senegalus.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Gray_bichir"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-2441-polypterus-senegalus-senegalus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/bichir-senegal-albinos.jpg",
+      "legende": "Variété albinos",
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Polypterus_senegalus_-_Senegal-Fl%C3%B6sselhecht_-_Albino.jpg"
+    },
+    "droite": {
+      "image": "images/bichir-senegal-3.jpg",
+      "legende": "Polypterus senegalus",
+      "auteur": "Mattia Nocciola",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Polypterus_senegalus_Natural_History_Museum_University_of_Pisa.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

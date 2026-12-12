@@ -1,0 +1,28 @@
+# Artefacts de build Wrangler (dev-*/worker.js, bundle-*, middleware)
+.wrangler/
+node_modules/
+
+# dist/ = copie générée par build.ps1 (doublons de app.js, portail.js, etc.)
+dist/
+
+# Sortie de graphify elle-même
+graphify-out/
+
+# Données et médias : pas du code, trop volumineux pour le graphe
+images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+migrations/
+
+# Cache des vignettes générées par build.ps1
+.cache-images/
+.agents/
+sauvegardes/
+
+# Travaux en cours (scripts + brouillons de fiches, pas du code du site)
+travaux/
+public/
+.genere/
+archives/

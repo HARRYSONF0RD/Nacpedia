@@ -1,0 +1,110 @@
+{
+  "nom": "Hétéranthère à feuilles de zostère",
+  "nomScientifique": "Heteranthera zosterifolia",
+  "famille": "Pontederiaceae",
+  "genre": "Heteranthera",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-heteranthera.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles linéaires et souples ondulent comme de l'herbe sous l'eau et donnent un effet de pelouse aérienne. Cette hétéranthère appartient à la famille de la jacinthe d'eau et pousse dans les eaux et les sols humides d'Amérique tropicale. Facile à bouturer, elle forme vite des touffes fournies.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique tropicale et subtropicale (Brésil, Paraguay)",
+    "biotope": "Eaux douces calmes et sols humides ; feuilles linéaires immergées, feuilles rondes flottantes en surface."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 40 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Tiges grêles à feuilles linéaires alternes"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou sable fin.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les sommets ; éviter les feuilles flottantes qui font de l'ombre."
+  },
+  "compatibilite": "Bonne pour les bacs communautaires ; peut être mangée par certains herbivores.",
+  "fertilisation": "Engrais liquide léger.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Heteranthera_zosterifolia_kz1.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Heteranthera"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Heteranthera_zosterifolia"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3L7CM"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2766146"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1222036"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/119893"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Heteranthera"
+      },
+      {
+        "nomSite": "Wikipédia (genre Heteranthera)",
+        "lien": "https://fr.wikipedia.org/wiki/Heteranthera"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-heteranthera-2.jpg",
+      "legende": "Heteranthera zosterifolia",
+      "auteur": "Daderot",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Heteranthera_zosterifolia_-_Copenhagen_Botanical_Garden_-_DSC07959.JPG"
+    },
+    "droite": {
+      "image": "images/plante-heteranthera-3.jpg",
+      "legende": "Heteranthera zosterifolia",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Heteranthera_zosterifolia_kz03.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

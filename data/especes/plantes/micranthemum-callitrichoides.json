@@ -1,0 +1,91 @@
+{
+  "nom": "HC Cuba",
+  "nomScientifique": "Micranthemum callitrichoides",
+  "famille": "Linderniaceae",
+  "genre": "Micranthemum",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "image": "images/plante-hc-cuba.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Avec ses feuilles rondes à peine plus grosses qu'une tête d'épingle, le HC Cuba forme l'un des tapis les plus denses et les plus recherchés de l'aquascaping. Connue des botanistes depuis 1862, cette minuscule plante des Antilles n'a été récoltée pour l'aquariophilie qu'en 2003, dans une petite zone humide à l'est de La Havane, à Cuba, avant de conquérir immédiatement les aquascapeurs. Spectaculaire en tapis uniforme mais exigeante en lumière et en CO2, elle réclame une taille régulière pour ne pas s'étioler en hauteur.",
+  "filtres": [
+    "Premier plan",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Antilles (Bahamas, Cuba, Hispaniola, Jamaïque, Porto Rico) ; la souche d'aquarium a été récoltée en 2003 à Las Pozas, à environ 90 km à l'est de La Havane (Cuba)",
+    "biotope": "Zones humides et marécageuses peu profondes, îles des Caraïbes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1 à 3 cm de haut en tapis (jusqu'à 5 cm)",
+    "vitesseCroissance": "Moyenne (tapis dense en 3 à 4 semaines en bonnes conditions)",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Tapis rampant très dense, se propage par stolons"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Forte",
+    "co2": "Fortement recommandé (20 à 40 mg/L)"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin, planté en petites touffes espacées de quelques centimètres",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille régulière indispensable : les parties basses non éclairées meurent et peuvent faire pourrir l'ensemble du tapis si la coupe n'est pas assez fréquente"
+  },
+  "compatibilite": "Idéale en bac à crevettes nain grâce à sa densité qui offre de nombreuses cachettes aux juvéniles. À éviter avec les poissons ou escargots qui broutent agressivement les jeunes pousses tant que le tapis n'est pas bien installé.",
+  "fertilisation": "Besoins élevés en macro et micro-nutriments (azote, phosphore, potassium, fer) en complément du CO2, typiques d'une plante de premier plan à croissance rapide.",
+  "multiplication": "Division du tapis en petites touffes, chacune repart en formant de nouveaux stolons.",
+  "sources": {
+    "photo": {
+      "auteur": "Ranjith-chemmad",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Freshwater_aquarium_U.A.E.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/cuba-4442"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Hemianthus_callitrichoides"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/Hemianthus-callitrichoides-Cuba"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/hemianthus-callitrichoides-cuba"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hc-cuba-2.jpg",
+      "legende": "Micranthemum callitrichoides",
+      "auteur": "Ranjith-chemmad",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Freshwater_aquariums_Sharjah.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hc-cuba-3.jpg",
+      "legende": "Micranthemum callitrichoides",
+      "auteur": "Lennart Jöhnk",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aquascaping-minilandschaft-lennart.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

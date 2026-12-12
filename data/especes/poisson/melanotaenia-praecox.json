@@ -1,0 +1,109 @@
+{
+  "nom": "Arc-en-ciel nain (praecox)",
+  "nomScientifique": "Melanotaenia praecox",
+  "accroche": "Son corps bleu irisé et ses nageoires colorées lui valent le nom de « néon des poissons arcs-en-ciel » : un banc de praecox illumine tout un aquarium. Il est endémique du bassin du fleuve Mamberamo, en Papouasie occidentale (Nouvelle-Guinée), où il vit dans des affluents clairs et des marais, près des racines et des plantes immergées. Vif, paisible et assez petit pour un bac de taille moyenne, c'est un bon choix pour débuter avec les poissons arcs-en-ciel.",
+  "filtres": [
+    "Banc",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Melanotaeniidae",
+  "genre": "Melanotaenia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/arc-en-ciel-praecox.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie / Océanie — bassin du Mamberamo, Papouasie occidentale (Indonésie, Nouvelle-Guinée)",
+    "biotope": "Affluents rapides du Mamberamo bordés de forêt, ainsi que marais et zones humides ; les poissons se tiennent près de la végétation aquatique, des racines et des troncs immergés."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 8 cm",
+    "esperanceDeVie": "4 à 6 ans",
+    "zoneDeNage": "Surface et pleine eau",
+    "dimorphismeSexuel": "Mâle plus coloré et au corps plus haut, nageoires plus vives ; femelle plus terne et plus mince."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base, long et couvert",
+    "temperature": "23 - 28 °C",
+    "pH": "6.8 - 7.8",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, vif et grégaire",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus",
+    "cohabitation": "Bonne avec d'autres petites espèces paisibles (tétras, rasboras, corydoras). Éviter les poissons agressifs ou timides très sensibles au mouvement."
+  },
+  "amenagement": "Bac long et dense en plantes sur les côtés, espace de nage dégagé, plantes flottantes pour diffuser la lumière ; courant modéré ; couvercle (il saute facilement).",
+  "alimentation": "Omnivore : paillettes, micro-granulés, artémias, daphnies, vers de vase surgelés ou vivants, un peu de végétaux.",
+  "reproduction": "Pondeur de fins œufs adhésifs sur des plantes fines ou un mop, souvent le matin, de façon étalée sur plusieurs jours ; les œufs éclosent en une semaine environ. Retirer les œufs pour protéger la ponte des adultes.",
+  "sources": {
+    "photo": {
+      "auteur": "7TP (Krzysztof Bartosik)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanotaenia_praecox.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/melanotaenia-praecox"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/melanotaenia-praecox/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Melanotaenia_praecox"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Dwarf_rainbowfish"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Melanotaenia-praecox.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Melanotaenia_praecox"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1525674"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2411715"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/arc-en-ciel-praecox-2.jpg",
+      "legende": "Melanotaenia praecox",
+      "auteur": "Anandarajkumar at en.wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dwarf_neon_rainbows.jpg"
+    },
+    "droite": {
+      "image": "images/arc-en-ciel-praecox-3.jpg",
+      "legende": "Melanotaenia praecox",
+      "auteur": "Raimond Spekking",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Diamant_Regenbogenfisch_(Melanotaenia_praecox).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

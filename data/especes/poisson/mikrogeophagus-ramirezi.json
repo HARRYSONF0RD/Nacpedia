@@ -1,0 +1,100 @@
+{
+  "nom": "Ramirezi",
+  "nomScientifique": "Mikrogeophagus ramirezi",
+  "accroche": "Minuscule cichlidé aux couleurs électriques (bleu, jaune, rose), le Ramirezi est aussi l'un des poissons les plus exigeants de cette liste malgré sa taille. Il vit dans les llanos du Venezuela et de Colombie, des plaines inondables où l'eau reste chaude, douce et acide toute l'année — des conditions qu'il faut reproduire avec une grande rigueur en aquarium. Magnifique mais fragile, en particulier dans ses souches commerciales sélectionnées, il est réservé aux aquariophiles expérimentés.",
+  "filtres": [
+    "Solitaire",
+    "Couple",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Mikrogeophagus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/ram-male.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Venezuela et Colombie — les llanos du bassin de l'Orénoque",
+    "biotope": "Plaines inondables, eaux calmes et chaudes, douces et acides."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 5 cm",
+    "esperanceDeVie": "2 à 4 ans",
+    "zoneDeNage": "Basses couches et fond",
+    "dimorphismeSexuel": "Femelle au ventre plus rond et souvent teinté de rose ; mâle légèrement plus grand avec un 2e rayon de la nageoire dorsale allongé."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres (pour un couple)",
+    "dimensionsBacMin": "60 x 30 x 30 cm minimum",
+    "temperature": "27 - 30 °C",
+    "pH": "4.0 - 7.0",
+    "gh": "1 - 10 °dGH",
+    "kh": "1 - 5 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible mais craintif, forme des couples",
+    "tailleGroupe": "Maintien en couple ou solitaire parmi d'autres espèces",
+    "cohabitation": "Nécessite une eau irréprochable, mauvais compétiteur pour la nourriture. Compatible avec de petits characidés calmes. Les souches commerciales (dorée, balloon, bleu électrique) sont souvent plus fragiles que la forme sauvage (fertilité réduite, santé plus délicate, soins aux jeunes moins assidus)."
+  },
+  "amenagement": "Végétation dense, cachettes, substrat meuble, eau très stable.",
+  "alimentation": "Omnivore. Paillettes, granulés, proies vivantes ou congelées de qualité.",
+  "reproduction": "Pondeur biparental sur substrat : les deux parents gardent et protègent ensemble les œufs puis les alevins.",
+  "sources": {
+    "photo": {
+      "auteur": "Sven Kullander (SOK)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mikrogeophagus_ramirezi_male.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/mikrogeophagus-ramirezi"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/mikrogeophagus-ramirezi"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Mikrogeophagus_ramirezi"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Mikrogeophagus-ramirezi.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Mikrogeophagus_ramirezi"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-172-mikrogeophagus-ramirezi.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ram-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Sven Kullander (SOK)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mikrogeophagus_ramirezi_female.jpg"
+    },
+    "droite": {
+      "image": "images/ram-bleu-couple.jpg",
+      "legende": "Mikrogeophagus ramirezi",
+      "auteur": "Aquakeeper14",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pair_of_Blue_Rams_(Male_and_Female).JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

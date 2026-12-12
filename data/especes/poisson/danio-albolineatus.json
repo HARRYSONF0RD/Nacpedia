@@ -1,0 +1,132 @@
+{
+  "nom": "Danio perlé rayé",
+  "nomScientifique": "Danio albolineatus",
+  "famille": "Cyprinidae",
+  "genre": "Danio",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/danio-perle-raye.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un corps allongé aux reflets nacrés et une bande rose ou orangée sur les flancs : le Danio perlé est un petit poisson vif qui passe son temps à fouiller les eaux de surface. Dans les ruisseaux et rivières de Birmanie et d'Indochine jusqu'à Sumatra, il vit en bancs. Résistant et très actif, il convient aux débutants qui disposent d'un bac allongé et bien fermé, car il saute.",
+  "filtres": [
+    "Banc",
+    "Surface",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Birmanie, Thaïlande, Laos, Cambodge, Vietnam, Malaisie péninsulaire et Sumatra",
+    "biotope": "Ruisseaux et rivières de plusieurs grands bassins (Mékong, Chao Phraya, Irrawaddy, Salween) ; les populations diffèrent selon les localités."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 5,5 à 6,6 cm",
+    "esperanceDeVie": "Environ 3 à 5 ans en aquarium d'après les sources",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus mince et plus coloré (rose à orangé) ; la femelle est plus ronde et plus pâle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 60 litres",
+    "dimensionsBacMin": "Bac allongé d'au moins 90 × 30 cm",
+    "temperature": "20 - 25 °C (tolère de 16 à 25 °C)",
+    "pH": "6.0 - 8.0",
+    "gh": "1 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Très actif et pacifique.",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus.",
+    "cohabitation": "Avec d'autres poissons actifs et paisibles de petite taille ; éviter les espèces trop lentes ou à longues nageoires."
+  },
+  "amenagement": "Bac allongé, bien fermé (l'espèce saute) ; plantes denses sur les côtés et grand espace de nage.",
+  "alimentation": "Omnivore : flocons, micro-granulés, proies vivantes ou surgelées.",
+  "reproduction": "Pondeur en banc : œufs dispersés parmi les plantes fines ou une grille ; les parents mangent les œufs ; reproduction facile.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Павлик Лисицын",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/254555018"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Danio_perl%C3%A9"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pearl_danio"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Schillerb%C3%A4rbling"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Danio_albolineatus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Danio_albolineatus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Gouddanio"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Danio_albolineatus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2362695"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/187319"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640161"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/343ZF"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/danio-albolineatus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Danio-albolineatus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013988"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/danio-perle-raye-2.jpg",
+      "legende": "Danio albolineatus",
+      "auteur": "Павлик Лисицын",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Danio_albolineatus_254555018.jpg"
+    },
+    "droite": {
+      "image": "images/danio-perle-raye-3.jpg",
+      "legende": "Danio albolineatus",
+      "auteur": "Cheryl Stinchcomb",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/140126697"
+    }
+  }
+}

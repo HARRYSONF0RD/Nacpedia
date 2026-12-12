@@ -1,0 +1,121 @@
+{
+  "nom": "Scarabée Hercule",
+  "nomScientifique": "Dynastes hercules",
+  "famille": "Scarabaeidae",
+  "genre": "Dynastes",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Coléoptère",
+  "image": "images/scarabee-hercule.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "L'un des plus grands coléoptères du monde : le mâle du Scarabée Hercule porte deux longues cornes dont la supérieure, prolongeant le thorax, lui donne un air de géant préhistorique. Dans les forêts tropicales d'Amérique centrale et des Antilles, sa larve se nourrit de bois en décomposition pendant des mois avant de se transformer. Spectaculaire mais demandant un élevage patient, il convient aux amateurs d'insectes motivés.",
+  "filtres": [
+    "Solitaire",
+    "Folivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Amérique centrale et du Sud (Mexique au Pérou) et Antilles",
+    "biotope": "Forêts tropicales humides, dans la litière et le bois pourri ; l'adulte vit au sol et dans les arbres, la larve dans le bois en décomposition."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Mâle jusqu'à environ 14 cm (cornes comprises, parfois plus), femelle plus petite sans corne",
+    "esperanceDeVie": "Adulte vivant quelques mois ; la larve met plus d'un an à se développer (potentiel total de quelques années)",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Très marqué : le mâle porte deux grandes cornes ; la femelle n'en a pas et est plus petite."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium de taille proportionnée avec une épaisse couche de substrat pour la larve",
+    "temperature": "Température douce, de l'ordre de 20 à 26 °C",
+    "hygrometrie": "Modérée à élevée, avec un substrat humide mais pas détrempé",
+    "lumiere": "Lumière naturelle ; l'adulte reste le plus souvent à l'ombre",
+    "substrat": "Épaisse couche de terreau, de bois pourri ou de feuilles décomposées pour les larves."
+  },
+  "comportement": {
+    "sociabilite": "Solitaire ; les mâles se battent à l'aide de leurs cornes.",
+    "tailleGroupe": "Un mâle par terrarium ; un mâle peut être gardé avec une femelle pour la reproduction.",
+    "cohabitation": "Deux mâles ne doivent jamais cohabiter."
+  },
+  "amenagement": "Terrarium de grande taille avec épaisse couche de terreau et de bois pourri, branches pour grimper et quelques cachettes. L'humidité doit rester stable et la température maîtrisée.",
+  "alimentation": "Adulte : fruits mûrs ou gelées sucrées ; larve : bois pourri, feuilles décomposées ou substrats adaptés. De l'eau est apportée par humidification du substrat.",
+  "reproduction": "Holométabole : œuf, larve (plusieurs stades), nymphe puis adulte. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence ; le développement larvaire est long.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "山田力",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:IMGheracress.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Dynaste_Hercule"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Hercules_beetle"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Herkulesk%C3%A4fer"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Dynastes_hercules"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Dynastes_hercules"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Herculeskever"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Dynastes_hercules"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1074504"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/267022"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Dynastes_hercules/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/scarabee-hercule-2.jpg",
+      "legende": "Mâle sur un morceau de liège",
+      "auteur": "Franz Xaver",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dynastes_hercules.jpg"
+    },
+    "droite": {
+      "image": "images/scarabee-hercule-3.jpg",
+      "legende": "Mâle",
+      "auteur": "Adrian Pingstone",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hercules.beetle.arp.jpg"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "nom": "Hydrocotyle verticillata",
+  "nomScientifique": "Hydrocotyle verticillata",
+  "famille": "Araliaceae",
+  "genre": "Hydrocotyle",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-hydrocotyle-verticillata.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses feuilles rondes et dentelées, portées par de longs pétioles, forment un petit parasol qui se dresse du substrat. Cette hydrocotyle d'Amérique du Nord et centrale peut pousser immergée ou émergée et s'étaler sur le sol en rampant. Plus exigeante en lumière que les mousses, elle donne de beaux tapis au premier plan avec un peu de CO2.",
+  "filtres": [
+    "Premier plan",
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amériques — de l'est de l'Amérique du Nord à l'Amérique du Sud",
+    "biotope": "Mares, fossés et rives d'eau douce, plante amphibie des zones humides."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 15 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Premier plan à plan intermédiaire",
+    "modeDeCroissance": "Tiges rampantes avec feuilles rondes sur pétioles dressés"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper régulièrement les tiges trop hautes ; pincer pour garder un tapis régulier."
+  },
+  "compatibilite": "Compatible avec les poissons non fouisseurs ; certains herbivores la broutent.",
+  "fertilisation": "Engrais liquide complet, fer et CO2 pour un tapis dense.",
+  "multiplication": "Boutures de tiges ou stolons rampants.",
+  "sources": {
+    "photo": {
+      "auteur": "Alex Abair",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocotyle_verticillata_270051540.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3N6SV"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3034602"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=29515"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/60121"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand, genre Hydrocotyle)",
+        "lien": "https://de.wikipedia.org/wiki/Wassernabel_%28Gattung%29"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Hydrocotyle)",
+        "lien": "https://en.wikipedia.org/wiki/Hydrocotyle"
+      },
+      {
+        "nomSite": "Wikipédia (genre Hydrocotyle)",
+        "lien": "https://fr.wikipedia.org/wiki/Hydrocotyle"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hydrocotyle-verticillata-2.jpg",
+      "legende": "Hydrocotyle verticillata",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Araliaceae_Hydrocotyle_verticillata_1.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hydrocotyle-verticillata-3.jpg",
+      "legende": "Hydrocotyle verticillata",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocotyle_verticillata_kz01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

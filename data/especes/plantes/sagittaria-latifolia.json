@@ -1,0 +1,128 @@
+{
+  "nom": "Sagittaire d'Amérique",
+  "nomScientifique": "Sagittaria latifolia",
+  "famille": "Alismataceae",
+  "genre": "Sagittaria",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-sagittaria-latifolia.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses grandes feuilles en fer de flèche et ses fleurs blanches ont fait de cette espèce un classique des bassins, mais ses formes immergées en rubans se plaisent aussi en aquarium. Elle est originaire d'Amérique du Nord et de nombreuses régions chaudes à tempérées. Robuste mais vigoureuse, elle convient aux aquariophiles qui disposent d'un grand bac.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — Canada et États-Unis ; plante largement cultivée",
+    "biotope": "Marais, berges et eaux peu profondes ; plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 80 cm en immergé",
+    "vitesseCroissance": "Modérée à rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Rosette de feuilles en rubans produisant des stolons"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif épais.",
+    "fixation": "Plantée dans le substrat.",
+    "taille": "Couper les feuilles âgées ; contrôler les stolons."
+  },
+  "compatibilite": "Poissons et crevettes paisibles ; les herbivores peuvent la brouter.",
+  "fertilisation": "Engrais radiculaire.",
+  "multiplication": "Stolons et tubercules.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Hugues Tinguy",
+      "licence": "CC BY-SA 2.0 fr",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_latifolia_flower_(01).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Sagittaire_latifoli%C3%A9e"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Sagittaria_latifolia"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Breitbl%C3%A4ttriges_Pfeilkraut"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Sagittaria_latifolia"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Breed_pijlkruid"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Sagittaria_latifolia"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5328909"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/48070"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38908"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4TYQL"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1435889"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000736839"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/225280-2"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-sagittaria-latifolia-2.jpg",
+      "legende": "Sagittaria latifolia",
+      "auteur": "Michel Gaubert",
+      "licence": "CC BY-SA 2.0 fr",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_latifolia_flower_(02).jpg"
+    },
+    "droite": {
+      "image": "images/plante-sagittaria-latifolia-3.jpg",
+      "legende": "Sagittaria latifolia",
+      "auteur": "Hugues Tinguy",
+      "licence": "CC BY-SA 2.0 fr",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_latifolia_leaf_(01).jpg"
+    }
+  }
+}

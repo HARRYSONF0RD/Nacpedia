@@ -1,0 +1,94 @@
+{
+  "nom": "Crabe thaïlandais",
+  "nomScientifique": "Limnopilos naiyanetri",
+  "accroche": "Avec une carapace d'à peine 1 cm de large, le Crabe thaïlandais est l'un des plus petits crustacés que l'on puisse maintenir en aquarium — et le seul crabe de cette liste qui reste entièrement aquatique, contrairement à la plupart de ses cousins semi-terrestres. Décrit en 1991 mais arrivé en aquariophilie seulement en 2008, il vient de la rivière Tha Chin, en Thaïlande, il vit caché parmi les racines de jacinthes d'eau où ses longues pattes poilues collectent les particules organiques. Minuscule et très sensible à la qualité de l'eau, il reste une espèce rare réservée aux aquariophiles expérimentés en nano-bac mature.",
+  "filtres": [
+    "Détritivore"
+  ],
+  "famille": "Hymenosomatidae",
+  "genre": "Limnopilos",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crabes",
+  "image": "images/crabe-thailandais.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Thaïlande — endémique de la rivière Tha Chin (province de Nakhon Pathom)",
+    "biotope": "Rivière parmi les racines de jacinthes d'eau et autres plantes aquatiques flottantes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Carapace d'environ 1 cm, envergure des pattes jusqu'à 2,5 cm",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Entièrement aquatique, parmi la végétation et les mousses",
+    "dimorphismeSexuel": "Non documenté de façon fiable."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Nano-bac très planté (mousses, racines), seule espèce de crabe de cette liste entièrement aquatique",
+    "temperature": "21 - 27 °C",
+    "pH": "6.5 - 7.3",
+    "gh": "3 - 10 °dGH",
+    "kh": "1 - 6 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Nocturne, discret, très sensible à la qualité de l'eau",
+    "tailleGroupe": "Peut être maintenu en petit groupe dans un bac mature et stable",
+    "cohabitation": "Uniquement avec de très petites espèces paisibles (crevettes naines, micro-poissons) dans un bac mature. Espèce rare et délicate, peu adaptée aux débutants malgré sa taille minuscule."
+  },
+  "amenagement": "Végétation et mousses denses pour fournir du détritus à filtrer et de nombreuses cachettes, paramètres d'eau stables indispensables.",
+  "alimentation": "Omnivore : filtre les micro-organismes et détritus grâce aux soies de sa carapace et de ses pattes, mange aussi des algues et de petits escargots, et peut dévorer ses propres juvéniles.",
+  "reproduction": "Aucune reproduction en captivité documentée à ce jour ; les larves sont libres-nageuses mais leur développement complet en aquarium reste non confirmé.",
+  "sources": {
+    "photo": {
+      "auteur": "Sean Murray",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnopilos_naiyanetri.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Limnopilos_naiyanetri"
+      },
+      {
+        "nomSite": "Wikipédia (genre Limnopilos)",
+        "lien": "https://en.wikipedia.org/wiki/Limnopilos"
+      },
+      {
+        "nomSite": "Practical Fishkeeping (article de référence)",
+        "lien": "https://www.practicalfishkeeping.co.uk/features/thai-micro-crab-limnopilos-naiyanetri/"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Limnopilos_naiyanetri"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-2320-limnopilos-naiyanetri.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crabe-thailandais-2.jpg",
+      "legende": "Limnopilos naiyanetri",
+      "auteur": "Sean Murray",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnopilos_naiyanetri_-_(1).jpg"
+    },
+    "droite": {
+      "image": "images/crabe-thailandais-3.jpg",
+      "legende": "Limnopilos naiyanetri",
+      "auteur": "Sean Murray",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnopilos_naiyanetri_-_(2).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

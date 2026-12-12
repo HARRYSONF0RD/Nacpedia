@@ -1,0 +1,101 @@
+{
+  "nom": "Écrevisse naine de Louisiane",
+  "nomScientifique": "Cambarellus shufeldtii",
+  "famille": "Cambaridae",
+  "genre": "Cambarellus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "acces": "beta",
+  "image": "images/ecrevisse-naine-de-louisiane.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Une minuscule écrevisse brune rayée de quatre lignes sombres, qui ne dépasse guère quatre ou cinq centimètres : l'Écrevisse naine de Louisiane (ou « Cajun dwarf crayfish ») vit dans les eaux calmes des États-Unis. Elle supporte l'assèchement temporaire en s'enfouissant dans la vase humide. Plus calme que les grandes écrevisses mais agressive entre congénères, elle convient à un petit bac planté.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — États-Unis (Alabama, Arkansas, Illinois, Kentucky, Louisiane, Mississippi, Missouri, Tennessee, Texas ; introduite en Géorgie)",
+    "biotope": "Eaux lentes ou stagnantes de profondeur faible, avec couverture végétale ; l'espèce s'enfouit dans le substrat pendant les sécheresses."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Céphalothorax de 7 à 12 mm chez les mâles et jusqu'à 14 mm chez les femelles (environ 4 à 5 cm au total)",
+    "esperanceDeVie": "Environ 1 an pour les femelles et jusqu'à 18 mois pour les mâles (Wikipédia DE)",
+    "zoneDeNage": "Fond et végétation",
+    "dimorphismeSexuel": "Les mâles portent des gonopodes visibles sous l'abdomen ; les femelles portent leurs œufs sous l'abdomen."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 30 litres",
+    "dimensionsBacMin": "Bac d'au moins 40 × 25 cm, planté",
+    "temperature": "Environ 15 - 24 °C (repère d'usage)",
+    "pH": "Environ 6.5 - 8.0 (repère d'usage)",
+    "gh": "Environ 6 - 15 °dGH (repère d'usage)",
+    "kh": "Environ 3 - 10 °dKH (repère d'usage)"
+  },
+  "comportement": {
+    "sociabilite": "Agressive entre écrevisses et envers d'autres espèces ; plus calme que les grandes écrevisses.",
+    "tailleGroupe": "Plusieurs individus dans un bac assez grand avec de nombreuses cachettes.",
+    "cohabitation": "Avec des poissons de fond paisibles ; pas avec des crevettes ou de petits poissons que l'écrevisse peut attraper."
+  },
+  "amenagement": "Bac planté avec nombreuses cachettes (tuyaux, pierres, racines) ; couvercle (elle peut sortir) ; fond meuble.",
+  "alimentation": "Omnivore : granulés pour crevettes ou écrevisses, légumes blanchis, feuilles mortes, petites proies.",
+  "reproduction": "Les femelles portent 30 à 40 œufs sous l'abdomen et peuvent pondre deux fois par an ; la femelle porte ses œufs puis les jeunes.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Chris Lukhaup/USDA-FS",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cambarellus_shufeldtii.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cambarellus_shufeldtii"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Louisiana-Zwergflusskrebs"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2227429"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/96523"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97625"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=885134"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-naine-de-louisiane-2.jpg",
+      "legende": "Cambarellus shufeldtii",
+      "auteur": "Dan Johnson",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/53939299"
+    },
+    "droite": {
+      "image": "images/ecrevisse-naine-de-louisiane-3.jpg",
+      "legende": "Cambarellus shufeldtii",
+      "auteur": "Fishes of Texas team",
+      "licence": "CC BY-SA (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/62882083"
+    }
+  }
+}

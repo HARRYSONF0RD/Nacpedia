@@ -1,0 +1,104 @@
+{
+  "nom": "Utriculaire à feuilles de gazon",
+  "nomScientifique": "Utricularia graminifolia",
+  "famille": "Lentibulariaceae",
+  "genre": "Utricularia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-utricularia-graminifolia.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Cette petite plante carnivore d'Asie du Sud et du Sud-Est forme en aquarium un fin gazon de feuilles linéaires vert vif, qui rappelle une pelouse. L'utriculaire à feuilles de gazon n'est pas une vraie plante aquatique : elle vit en milieu humide ou rattachée au substrat, et se cultive immergée par les aquariophiles. Elle capture de petits organismes avec ses minuscules utricules.",
+  "filtres": [
+    "Premier plan",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est — Birmanie, Chine, Inde, Sri Lanka, Thaïlande",
+    "biotope": "Sols humides et marais d'altitude basse, parfois jusqu'à 1 500 m."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 8 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Tapis de feuilles linéaires, stolons, minuscules utricules"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "1 - 8 °dGH",
+    "kh": "0 - 5 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Sable fin ou sol nutritif ; eau douce.",
+    "fixation": "Plantée en petites touffes",
+    "taille": "Pas de taille ; elle peut être capricieuse."
+  },
+  "compatibilite": "Poissons et crevettes naines ; supporte mal l'eau dure.",
+  "fertilisation": "Peu exigeante mais sensible à l'excès d'engrais.",
+  "multiplication": "Division des stolons ; reproduction par fragments.",
+  "sources": {
+    "photo": {
+      "auteur": "KENPEI",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Utricularia_graminifolia_by_KENPEI_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Utricularia_graminifolia"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Utricularia_graminifolia"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7447672"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7F5BN"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/118975"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Utricularia_graminifolia"
+      },
+      {
+        "nomSite": "Wikipédia (en russe)",
+        "lien": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D0%B7%D0%BB%D0%B0%D0%BA%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-utricularia-graminifolia-2.jpg",
+      "legende": "Utricularia graminifolia",
+      "auteur": "fischermans",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Utricularia_graminifolia.jpg"
+    },
+    "droite": {
+      "image": "images/plante-utricularia-graminifolia-3.jpg",
+      "legende": "Utricularia graminifolia",
+      "auteur": "Gabriel O. Keller",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Utricularia_graminifolia_-_Gabriel_O._Keller_-_653789707.jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

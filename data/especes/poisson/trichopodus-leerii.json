@@ -1,0 +1,102 @@
+{
+  "nom": "Gourami perlé",
+  "nomScientifique": "Trichopodus leerii",
+  "accroche": "Avec son corps constellé de petits points blanc nacré qui scintillent comme des perles, le Gourami perlé est l'un des gouramis les plus élégants de l'aquariophilie. Il vit dans les marais de plaine acides d'Asie du Sud-Est, où son organe labyrinthique lui permet de respirer l'air ambiant dans des eaux souvent pauvres en oxygène. Plutôt calme pour un gourami, il s'épanouit dans un bac planté à la surface tranquille.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Couple",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Osphronemidae",
+  "genre": "Trichopodus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/gourami-perle.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud-Est — Thaïlande, Malaisie, Indonésie (Sumatra, Bornéo) ; espèce classée Quasi menacée par l'UICN (2019), les poissons vendus étant presque tous d'élevage",
+    "biotope": "Eaux calmes et acides des marais de plaine, souvent côtiers, très végétalisées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 cm (le mâle est un peu plus grand)",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Mâle à la gorge et à la poitrine orange vif, nageoire dorsale pointue et allongée ; femelle plus terne, nageoires arrondies."
+  },
+  "parametresEau": {
+    "volumeMinimum": "200 Litres",
+    "dimensionsBacMin": "Bac large avec surface d'eau calme",
+    "temperature": "23 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible en général, le mâle peut devenir territorial en période de reproduction",
+    "tailleGroupe": "Maintien en couple ou solitaire parmi d'autres espèces",
+    "cohabitation": "Bon poisson de communauté calme, compatible avec characidés et Corydoras paisibles. À éviter avec des cohabitants turbulents ou d'autres gouramis mâles territoriaux."
+  },
+  "amenagement": "Végétation dense avec plantes flottantes, surface calme, peu de courant.",
+  "alimentation": "Omnivore. Paillettes, granulés, proies vivantes ou congelées.",
+  "reproduction": "Pondeur à nid de bulles construit par le mâle en surface. Celui-ci garde le nid et les alevins.",
+  "sources": {
+    "photo": {
+      "auteur": "h080",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopodus_leerii_h080.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/trichopodus-leerii"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/trichopodus-leerii"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Trichopodus_leerii"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trichopodus-leerii.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-733-trichopodus-leerii.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pearl_gourami"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-perle-2.jpg",
+      "legende": "Trichopodus leerii",
+      "auteur": "פעיל למען זכויות אדם",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pearl_gourami_(cropped).jpg"
+    },
+    "droite": {
+      "image": "images/gourami-perle-3.jpg",
+      "legende": "Trichopodus leerii",
+      "auteur": "Chmee2",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopodus_leerii_in_Botanic_garden_in_Teplice_(1).JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

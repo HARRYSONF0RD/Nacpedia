@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra pingouin",
+  "nomScientifique": "Thayeria boehlkei",
+  "accroche": "Il nage en biais, la tête vers le haut, avec une large bande noire sur le flanc : un drôle de petit poisson qui rappelle un pingouin en train de glisser. Il vit dans les petits cours d'eau et les marges des rivières du bassin amazonien (Araguaia au Brésil, haut Amazone au Pérou). Paisible, facile et vivant en banc, il convient très bien aux débutants dans un bac communautaire.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Thayeria",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-pingouin.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — haut Amazone (Pérou) et bassin de l'Araguaia (Brésil)",
+    "biotope": "Petits cours d'eau et marges de rivières de plaine, des zones humides très végétalisées aux ruisseaux de forêt à végétation de berge dense."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 6 cm",
+    "esperanceDeVie": "5 ans environ",
+    "zoneDeNage": "Pleine eau (mi-hauteur) et partie haute",
+    "dimorphismeSexuel": "Femelle plus grande et plus ronde ; mâle plus mince."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 38 cm de base",
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "5 - 19 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, très grégaire",
+    "tailleGroupe": "Banc d'au moins 6 individus, idéalement 8 à 10",
+    "cohabitation": "Compatible avec tous les poissons calmes de taille voisine. À éviter avec des espèces agressives ou mordeuses de nageoires."
+  },
+  "amenagement": "Bac planté avec espace de nage libre, substrat sombre, plantes flottantes, racines et quelques pierres lisses. Un éclairage tamisé met en valeur sa bande noire.",
+  "alimentation": "Omnivore : paillettes, micro-granulés, aliments surgelés ou vivants (artémias, daphnies, larves), un peu de végétaux.",
+  "reproduction": "Pondeur en banc ou en couples, dans une eau douce et légèrement acide ; les œufs adhésifs sont dispersés dans les plantes (jusqu'à 1 000 par ponte, embryons noirs). Éclosion vers 20 h, alevins nageant librement après 4 jours environ.",
+  "sources": {
+    "photo": {
+      "auteur": "Kkonstan",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Penguin_Tetra.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/thayeria-boehlkei"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/thayeria-boehlkei/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Poisson-pingouin"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Thayeria_boehlkei"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Thayeria-boehlkei.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Thayeria_boehlkei"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013942"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5204168"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-pingouin-2.jpg",
+      "legende": "Thayeria boehlkei",
+      "auteur": "Juan R. Lascorz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:02.Thayeria_boehlkei.JPG"
+    },
+    "droite": {
+      "image": "images/tetra-pingouin-3.jpg",
+      "legende": "Thayeria boehlkei",
+      "auteur": "Juan R. Lascorz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:03.Thayeria_boehlkei.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

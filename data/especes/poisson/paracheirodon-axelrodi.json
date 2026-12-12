@@ -1,0 +1,96 @@
+{
+  "nom": "Néon cardinalis",
+  "nomScientifique": "Paracheirodon axelrodi",
+  "accroche": "Souvent confondu avec son cousin le Néon bleu, le Néon cardinalis s'en distingue par sa ligne rouge qui court sur tout le corps, de la tête à la queue. Il vit dans les eaux noires très acides du Rio Negro, en Amazonie, où l'absence quasi totale de minéraux colore l'eau comme du thé fort. Très grégaire et sensible au stress hors groupe, il forme des bancs spectaculaires dans un bac suffisamment planté.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Paracheirodon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/neon-cardinalis.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — bassins du Rio Negro et de l'Orénoque (Brésil, Colombie, Venezuela)",
+    "biotope": "Eaux noires acides et très pauvres en minéraux, ombragées par la canopée, riches en tanins."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm",
+    "esperanceDeVie": "4 à 5 ans en aquarium (souvent moins d'un an dans la nature)",
+    "zoneDeNage": "Pleine eau, basses couches",
+    "dimorphismeSexuel": "Peu marqué, femelle légèrement plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "60 x 30 x 30 cm minimum, façade longue pour le banc",
+    "temperature": "23 - 29 °C",
+    "pH": "4.5 - 7.0",
+    "gh": "1 - 10 °dGH",
+    "kh": "0 - 4 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très grégaire, sensible au stress hors groupe",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Très proche du Néon bleu (ligne rouge plus étendue sur tout le corps). Compatible avec les mêmes espèces calmes de petite taille. À éviter avec les prédateurs."
+  },
+  "amenagement": "Végétation dense, bois flotté, eau douce et acide, substrat sombre.",
+  "alimentation": "Omnivore à tendance carnivore. Petites proies vivantes ou congelées, micro-granulés.",
+  "reproduction": "Pondeur en pleine eau, eau très douce et acide indispensable, 70 à 250 œufs par ponte.",
+  "sources": {
+    "photo": {
+      "auteur": "CHUCAO",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cardinal_Paracheirodon_axelrodi_(3).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/paracheirodon-axelrodi"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/paracheirodon-axelrodi"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Paracheirodon_axelrodi"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cardinal_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Paracheirodon-axelrodi.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/neon-cardinalis-2.jpg",
+      "legende": "Paracheirodon axelrodi",
+      "auteur": "CHUCAO",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cardinal_Paracheirodon_axelrodi_(1).jpg"
+    },
+    "droite": {
+      "image": "images/neon-cardinalis-3.jpg",
+      "legende": "Paracheirodon axelrodi",
+      "auteur": "Axel Rouvin",
+      "licence": "CC BY",
+      "lien": "https://commons.wikimedia.org/wiki/File:Paracheirodon_cardinalis.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

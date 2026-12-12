@@ -1,0 +1,132 @@
+{
+  "nom": "Escargot mystère chinois",
+  "nomScientifique": "Cipangopaludina chinensis",
+  "accroche": "Grande, olive à brun, la vivipare chinoise peut atteindre 7 cm et se ferme dans sa coquille grâce à un opercule, comme une trappe. Originaire d'Asie du Sud-Est, de Chine, du Japon, de Corée et de l'est de la Russie, elle fréquente les eaux calmes à fond vaseux et supporte de grandes différences de température (0-30 °C). Introduite en Amérique du Nord dès la fin du XIXᵉ siècle, elle y est devenue envahissante, et elle est désormais interdite dans l'Union européenne : ne jamais la relâcher.",
+  "filtres": [
+    "Fond",
+    "Détritivore",
+    "Filtreur"
+  ],
+  "famille": "Viviparidae",
+  "genre": "Cipangopaludina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "alerteUE": "Espèce exotique envahissante préoccupante pour l'Union européenne (inscrite sur la liste de l'Union en 2025) : détention, élevage, transport, commerce et relâcher prohibés (des mesures transitoires peuvent s'appliquer aux particuliers : vérifier la réglementation en vigueur). Ne jamais la relâcher.",
+  "image": "images/cipangopaludina.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie — Asie du Sud-Est, Chine, Japon, Corée, est de la Russie ; introduite et envahissante en Amérique du Nord",
+    "biotope": "Eaux stagnantes et cours d'eau à faible débit, fonds boueux ou limoneux ; profondeur de 20 cm à 3 m ; grande tolérance environnementale."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 7 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Sexes séparés ; le mâle a le tentacule droit modifié pour la copulation."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Bac d'au moins 50 × 30 cm, couvercle conseillé",
+    "temperature": "5 - 28 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "6 - 18 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec poissons d'eau fraîche ou tempérée et grandes crevettes ; à éviter avec des poissons agressifs."
+  },
+  "amenagement": "Fond de sable fin ou de vase, plantes, eau bien minérale pour la coquille ; couvercle.",
+  "alimentation": "Détritivore filtreur : algues, biofilm, détritus, phytoplancton ; compléments de légumes blanchis ou de granulés.",
+  "reproduction": "Vivipare : la femelle libère des jeunes déjà formés, par lots, au cours de la saison chaude. Les jeunes sont autonomes dès la naissance.",
+  "sources": {
+    "photo": {
+      "auteur": "Ryan Hodnett",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Chinese_Mystery_Snail_(Cipangopaludina_chinensis)_-_Waterloo,_Ontario_2018-07-13.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Cipangopaludina_chinensis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Margarya_chinensis"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=594807"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/9738098"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/VFND"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=70329"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Cipangopaludina_chinensis"
+      },
+      {
+        "nomSite": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cipangopaludina-2.jpg",
+      "legende": "Cipangopaludina chinensis",
+      "auteur": "Ryan Hodnett",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Chinese_Mystery_Snail_(Cipangopaludina_chinensis)_-_Waterloo,_Ontario.jpg"
+    },
+    "droite": {
+      "image": "images/cipangopaludina-3.jpg",
+      "legende": "Cipangopaludina chinensis",
+      "auteur": "Peterwchen",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cipangopaludina_chinensis.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2025). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

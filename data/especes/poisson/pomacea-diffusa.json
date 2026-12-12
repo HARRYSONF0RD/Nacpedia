@@ -1,0 +1,105 @@
+{
+  "nom": "Ampullaire de Bridges",
+  "nomScientifique": "Pomacea diffusa",
+  "accroche": "Grand escargot arrondi, d'un jaune doré à brun selon les lignées, l'ampullaire respire de l'air grâce à un long siphon qu'elle sort en surface. Originaire du bassin de l'Amazone (Brésil, Pérou, Bolivie), elle est vendue sous le nom d'« escargot mystère ». Elle pond hors de l'eau et mange volontiers les plantes tendres : mieux vaut s'assurer qu'il s'agit bien de cette espèce, et non d'une espèce interdite en Europe.",
+  "filtres": [
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Ampullariidae",
+  "genre": "Pomacea",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/pomacea.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — bassin de l'Amazone (Brésil, Pérou, Bolivie) ; type : Santa Cruz de la Sierra (Bolivie) ; introduite en Floride",
+    "biotope": "Eaux douces calmes et marais du bassin amazonien, riches en végétation."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 6 cm",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Fond, plantes et surface (respire l'air)",
+    "dimorphismeSexuel": "Sexes séparés, sans dimorphisme extérieur ; le mâle a un organe copulateur interne."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac d'au moins 40 × 25 cm, couvercle avec un peu d'air au-dessus de l'eau",
+    "temperature": "18 - 28 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "8 - 15 °dGH",
+    "kh": "4 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus selon le volume du bac",
+    "cohabitation": "Compatible avec presque tous les poissons paisibles ; grandes ampullaires parfois chassées par des poissons agressifs."
+  },
+  "amenagement": "Bac avec un espace d'air au-dessus de l'eau ; eau minérale pour la coquille ; plantes résistantes (anubias, fougères) ; couvercle ajusté.",
+  "alimentation": "Omnivore détritivore : algues, détritus, légumes blanchis, galettes d'algues ; elle broute aussi les plantes tendres.",
+  "reproduction": "Sexes séparés : la femelle pond une grappe d'œufs hors de l'eau, sur la vitre ou le couvercle, qui éclôt en quelques semaines et les jeunes tombent dans l'eau. Ne jamais relâcher dans la nature : des Pomacea sont devenues envahissantes.",
+  "sources": {
+    "photo": {
+      "auteur": "Angel Ramos",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pomacea_bridgesii_marfil.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Pomacea_diffusa"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=848365"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pomacea_diffusa"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8110535"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4LQ9C"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/479977"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Pomacea_diffusa"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/pomacea-2.jpg",
+      "legende": "Variété ivoire à rayures brunes",
+      "auteur": "Angel Ramos",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_marfil_marr%C3%B3n_rayado.jpg"
+    },
+    "droite": {
+      "image": "images/pomacea-3.jpg",
+      "legende": "Variété violette rayée",
+      "auteur": "Angel Ramos",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_morado_rayado.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

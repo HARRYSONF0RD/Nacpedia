@@ -1,0 +1,96 @@
+{
+  "nom": "Tetra empereur",
+  "nomScientifique": "Nematobrycon palmeri",
+  "accroche": "Avec son iris bleu électrique qui brille comme un petit phare et ses nageoires prolongées en pointes élégantes, le mâle Tetra empereur porte bien son nom royal. Il vit dans les cours d'eau végétalisés de Colombie, où sa coloration violacée se dévoile pleinement sous un éclairage tamisé. Paisible et facile à reproduire, c'est un beau poisson de banc pour qui veut sortir des espèces les plus communes.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Nematobrycon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/tetra-empereur.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Colombie — bassins des fleuves San Juan et Atrato",
+    "biotope": "Cours d'eau riches en végétation, eaux douces et acides."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 5 cm",
+    "esperanceDeVie": "4 à 5 ans",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Marqué : mâle aux nageoires dorsale, anale et caudale prolongées avec un iris bleu ; femelle aux nageoires plus courtes et à l'iris vert."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "90 x 30 x 30 cm",
+    "temperature": "23 - 27 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et paisible, mais les mâles sont un peu territoriaux entre eux (prévoir plusieurs femelles par mâle)",
+    "tailleGroupe": "Banc d'au moins 10 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Excellent poisson de communauté, compatible avec les characidés et Corydoras calmes."
+  },
+  "amenagement": "Végétation dense, bois flotté, éclairage tamisé.",
+  "alimentation": "Omnivore à tendance carnivore. Paillettes, granulés fins, proies congelées ou vivantes (daphnies, artémias).",
+  "reproduction": "Pondeur en pleine eau, relativement facile à reproduire en couple ou en groupe avec une eau douce et acide.",
+  "sources": {
+    "photo": {
+      "auteur": "7TP (Krzysztof Bartosik)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nematobrycon_palmeri_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/nematobrycon-palmeri"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/nematobrycon-palmeri"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Emperor_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Nematobrycon-palmeri.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-2970-nematobrycon-palmeri.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-empereur-2.jpg",
+      "legende": "Nematobrycon palmeri",
+      "auteur": "7TP (Krzysztof Bartosik)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nematobrycon_palmeri_2.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-empereur-3.jpg",
+      "legende": "Nematobrycon palmeri",
+      "auteur": "Citron",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Emperor_tetra.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

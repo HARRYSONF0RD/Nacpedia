@@ -1,0 +1,112 @@
+{
+  "nom": "Arc-en-ciel splendide",
+  "nomScientifique": "Melanotaenia splendida",
+  "famille": "Melanotaeniidae",
+  "genre": "Melanotaenia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/arc-en-ciel-splendide.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un corps argenté aux reflets irisés et une grande diversité de formes : le poisson arc-en-ciel splendide est l'un des plus courants de la famille. Il vit dans toutes sortes de cours d'eau, lacs et réservoirs d'Australie, souvent en grands bancs près de la surface des fosses profondes. Robuste, paisible et actif, il convient aux débutants qui disposent d'un bac long.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Océanie — Australie (nord et nord-est, bassin du lac Eyre pour la sous-espèce tatei)",
+    "biotope": "Cours d'eau, lacs et réservoirs, d'eau claire à trouble, souvent à proximité de la surface des fosses profondes, avec ou sans végétation abondante."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 20 cm (SL) d'après FishBase ; environ 11 cm en général",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus coloré, plus haut de corps et a des nageoires plus longues ; la femelle est plus terne et plus mince."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 150 litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 40 cm",
+    "temperature": "20 - 30 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "10 - 30 °dGH (FishBase)",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et très actif.",
+    "tailleGroupe": "Banc d'au moins 6 individus.",
+    "cohabitation": "Avec d'autres poissons arc-en-ciel, des characidés, des danios, des barbus et des Corydoras ; éviter les très petits poissons."
+  },
+  "amenagement": "Bac long avec beaucoup d'espace de nage, plantes sur les côtés et courant doux.",
+  "alimentation": "Omnivore : algues filamenteuses, insectes, petits crustacés en nature ; en aquarium, aliments secs, surgelés et vivants variés.",
+  "reproduction": "Pondeur toute l'année : le couple pond 60 à 70 œufs dorés collés à la végétation par un filament ; éclosion en une semaine environ ; larves de 4 mm.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Emőke Dénes",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hal_-_Melanotaenia_splendida_-_2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Melanotaenia_splendida"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Melanotaenia_splendida"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Melanotaenia_splendida"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4284264"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/368117"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=630796"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3ZBN5"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Melanotaenia-splendida.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991277"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/arc-en-ciel-splendide-2.jpg",
+      "legende": "Melanotaenia splendida",
+      "auteur": "Emőke Dénes",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hal_-_Melanotaenia_splendida_-_1.jpg"
+    },
+    "droite": {
+      "image": "images/arc-en-ciel-splendide-3.jpg",
+      "legende": "Melanotaenia splendida",
+      "auteur": "Jesse de Vries",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanotaenia_splendida_splendida_188164829.jpg"
+    }
+  }
+}

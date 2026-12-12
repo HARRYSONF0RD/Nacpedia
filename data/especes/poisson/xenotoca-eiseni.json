@@ -1,0 +1,133 @@
+{
+  "nom": "Goodéidé à queue rouge",
+  "nomScientifique": "Xenotoca eiseni",
+  "famille": "Goodeidae",
+  "genre": "Xenotoca",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/goodeide-a-queue-rouge.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un mâle bleu nuit avec une queue orange vif, une femelle plus terne et trapue : le Goodéidé à queue rouge est un vivipare mexicain très actif. Dans les ruisseaux de montagne clairs comme dans les fossés pollués du bord des routes, il fouille la végétation. Spectaculaire mais imprévisible avec les autres poissons, il se garde de préférence dans un bac d'espèce.",
+  "filtres": [
+    "Grégaire",
+    "Territorial",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — Mexique (Jalisco, bassins du Río Ameca et voisins)",
+    "biotope": "Milieux très variés, des ruisseaux de montagne clairs aux fossés routiers pollués."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Mâle environ 5 à 6 cm, femelle 7 à 8 cm",
+    "esperanceDeVie": "Environ 5 ans en aquarium d'après Wikipédia",
+    "zoneDeNage": "Mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est bien plus coloré, a le dos plus haut à maturité et possède un andropode (nageoire anale encochée) ; la femelle est plus grosse et plus trapue."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 70 litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm",
+    "temperature": "15 - 30 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "10 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Imprévisible : certains individus sont de bons habitants de bac de communauté, d'autres mordillent les nageoires ou attaquent les autres espèces, notamment les silures.",
+    "tailleGroupe": "Un groupe avec plusieurs femelles par mâle.",
+    "cohabitation": "De préférence dans un bac d'espèce ; éviter les Corydoras et autres silures, qui peuvent être attaqués."
+  },
+  "amenagement": "Bac très planté avec fond sombre pour mettre en valeur les couleurs ; nombreuses cachettes.",
+  "alimentation": "Omnivore peu difficile : aliments secs, surgelés et vivants, avec des végétaux.",
+  "reproduction": "Vivipare de type goodéidé : les embryons baignent dans l'embryotrophe ; gestation d'environ 60 jours d'après Wikipédia ; les femelles ne stockent pas le sperme et doivent être accouplées à chaque portée ; bac très planté.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Livebearerguy",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Xenotoca_doadrioi_(1).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Xenotoca_eiseni"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Redtail_splitfin"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Banderolenk%C3%A4rpfling"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Xenotoca_eiseni"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Xenotoca_eiseni"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Xenotoca_eiseni"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Xenotoca_eiseni"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2347678"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/206829"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=646965"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7FW8N"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/xenotoca-eiseni/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Xenotoca-eiseni.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019288"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/goodeide-a-queue-rouge-2.jpg",
+      "legende": "Xenotoca eiseni",
+      "auteur": "Mattia Nocciola",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Xenotoca_eiseni_Natural_History_Museum_University_of_Pisa_male.jpg"
+    },
+    "droite": {
+      "image": "images/goodeide-a-queue-rouge-3.jpg",
+      "legende": "Xenotoca eiseni",
+      "auteur": "Livebearerguy",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Xenotoca_doadrioi_(2).jpg"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "nom": "Panchax à rayures",
+  "nomScientifique": "Aplocheilus lineatus",
+  "famille": "Aplocheilidae",
+  "genre": "Aplocheilus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/aplocheilus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Cet élégant killi à bandes dorées possède un « œil pariétal » qui lui permet de repérer sur la surface les insectes et les prédateurs. Le panchax à rayures vit dans les rivières, marais et rizières d'Inde et du Sri Lanka, en eau douce ou légèrement saumâtre. Prédateur et sauteur, il se garde dans un bac couvert, loin de petits poissons ; la variété « golden wonder » est une forme sélectionnée.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud — péninsule indienne et nord du Sri Lanka",
+    "biotope": "Ruisseaux de montagne, rivières, lacs, marais et rizières ; eau douce ou saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "7 à 10 cm",
+    "esperanceDeVie": "5 à 6 ans",
+    "zoneDeNage": "Surface",
+    "dimorphismeSexuel": "Mâle plus coloré, à nageoires plus pointues ; femelle plus terne."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac d'au moins 75 × 30 cm de base, couvert",
+    "temperature": "24 - 27 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible entre congénères mais prédateur",
+    "tailleGroupe": "Un mâle et plusieurs femelles",
+    "cohabitation": "À éviter avec de petits poissons ou des alevins qu'il avale ; compatible avec de grands poissons paisibles."
+  },
+  "amenagement": "Plantes flottantes et racines pour se cacher en surface ; couvercle très ajusté (excellent sauteur).",
+  "alimentation": "Carnivore : insectes, vers, petits poissons, proies vivantes ou surgelées ; il peut accepter des granulés.",
+  "reproduction": "Pond dans les plantes fines ou les mops ; les œufs sont déposés isolément et éclosent en environ deux semaines ; les alevins sont élevés à part.",
+  "sources": {
+    "photo": {
+      "auteur": "Christopher",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aplocheilus_lineatus_65035261.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/aplocheilus-lineatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/aplocheilus-lineatus/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Striped_panchax"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Aplocheilus-lineatus.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Aplocheilus_lineatus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279651"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2347854"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/FPBD"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/aplocheilus-2.jpg",
+      "legende": "Aplocheilus lineatus",
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aplo_male.jpg"
+    },
+    "droite": {
+      "image": "images/aplocheilus-3.jpg",
+      "legende": "Aplocheilus lineatus",
+      "auteur": "Christopher",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aplocheilus_lineatus_68014544.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

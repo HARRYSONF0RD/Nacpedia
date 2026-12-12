@@ -1,0 +1,132 @@
+{
+  "nom": "Poisson-hachette argenté",
+  "nomScientifique": "Gasteropelecus sternicla",
+  "famille": "Gasteropelecidae",
+  "genre": "Gasteropelecus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/poisson-hachette-argente.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un ventre en forme de lame de hachette et de grandes nageoires pectorales qui lui permettent de planer au-dessus de l'eau : le Poisson-hachette argenté est un petit poisson de surface acrobatique. Il vit dans les ruisseaux et marais forestiers lents d'Amérique du Sud, sous les plantes de surface. Très paisible mais nerveux, il convient à un bac calme et couvert.",
+  "filtres": [
+    "Banc",
+    "Surface",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — décrit au Suriname ; signalé dans le moyen Amazone, le Venezuela, la Guyana, la Guyane et le bassin du Río Paraguay",
+    "biotope": "Ruisseaux forestiers lents, affluents et marais, souvent avec une abondante végétation de surface."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 4 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; quelques années en aquarium",
+    "zoneDeNage": "Surface",
+    "dimorphismeSexuel": "Les femelles sont plus rondes que les mâles quand elles sont pleines d'œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 110 litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 30 cm (surface importante), couvercle serré",
+    "temperature": "20 - 28 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible mais nerveux et timide ; ne rivalise pas avec les espèces bruyantes à l'heure du repas.",
+    "tailleGroupe": "Au moins 6 individus.",
+    "cohabitation": "Avec d'autres petits poissons qui occupent d'autres zones (tétras, cichlidés nains, Corydoras, petits loricariidés)."
+  },
+  "amenagement": "Couvrir une bonne partie de la surface de plantes flottantes (réduit la nervosité) ; sable et bois, litière de feuilles ; couvercle bien ajusté (le poisson saute).",
+  "alimentation": "Mange des insectes en surface et au-dessus, des crustacés, des vers ; au début, parfois réticent aux aliments secs : proposer des petits aliments vivants ou surgelés.",
+  "reproduction": "Reproduction inconnue en aquarium ; probablement comparable à celle du poisson-hachette marbré (Carnegiella strigata).",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Amada44",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gasteropelecus_sternicla_-_9326.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Gasteropelecus_sternicla"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Common_hatchetfish"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Silberbeilbauchfisch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Gasteropelecus_sternicla"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Gasteropelecus_sternicla"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Gasteropelecus_sternicla"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2355737"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/614170"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=163132"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3FCJX"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/gasteropelecus-sternicla/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Gasteropelecus-sternicla.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1023060"
+      },
+      {
+        "nomSite": "Animal Diversity Web",
+        "lien": "https://animaldiversity.org/accounts/Gasteropelecus_sternicla/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-hachette-argente-2.jpg",
+      "legende": "Gasteropelecus sternicla",
+      "auteur": "Neale Monks at English Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gasteropelecus_sternicla.JPG"
+    },
+    "droite": {
+      "image": "images/poisson-hachette-argente-3.jpg",
+      "legende": "Gasteropelecus sternicla",
+      "auteur": "Michael Bakker Paiva",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/18551514"
+    }
+  }
+}

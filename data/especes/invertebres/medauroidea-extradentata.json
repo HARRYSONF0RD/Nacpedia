@@ -1,0 +1,109 @@
+{
+  "nom": "Phasme du Vietnam",
+  "nomScientifique": "Medauroidea extradentata",
+  "famille": "Phasmatidae",
+  "genre": "Medauroidea",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Phasme",
+  "image": "images/phasme-du-vietnam.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Un bâton vivant, brun ou vert, d'une dizaine de centimètres : le Phasme du Vietnam (ou phasme d'Annam) est le plus facile à élever des phasmes et un classique des débutants. Originaire des forêts du nord du Vietnam, il se nourrit de feuilles de ronce, de chêne ou de lierre et reste immobile le jour. Très résistant et peu exigeant, il convient parfaitement aux débutants et aux enfants accompagnés.",
+  "filtres": [
+    "Solitaire",
+    "Folivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Nord du Vietnam",
+    "biotope": "Forêts et broussailles ; l'insecte reste immobile dans le feuillage le jour et se déplace la nuit."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Femelle d'environ 10 à 12 cm, mâle plus fin (jusqu'à environ 7,5 cm)",
+    "esperanceDeVie": "Environ un an à un an et demi",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "La femelle est plus grande et plus massive ; le mâle est plus fin et plus petit."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut et aéré",
+    "temperature": "Température ambiante de la maison, de l'ordre de 20 à 27 °C",
+    "hygrometrie": "Modérée avec pulvérisations régulières",
+    "lumiere": "Lumière naturelle",
+    "substrat": "Fond de papier absorbant, de terreau ou de fibres de coco."
+  },
+  "comportement": {
+    "sociabilite": "Paisible et solitaire ; il reste immobile et supporte bien la manipulation.",
+    "tailleGroupe": "Peut être gardé en petit groupe.",
+    "cohabitation": "Compatible avec d'autres phasmes paisibles ; éviter les prédateurs."
+  },
+  "amenagement": "Terrarium haut très aéré avec branches, tiges de ronce, de lierre ou de chêne qui servent de nourriture et de supports de mue. Le fond doit rester propre.",
+  "alimentation": "Folivore : feuilles de ronce, de chêne, de lierre, de framboisier ou de noisetier ; renouveler régulièrement. De l'eau est apportée par pulvérisation.",
+  "reproduction": "Ovipare. Les femelles laissent tomber leurs œufs au sol ; sans fécondation, elles pondent aussi (parthénogenèse). La reproduction se fait très facilement.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Holger Krisp",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Annam-Stabschrecke_Medauroidea_extradentata_3.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Medauroidea_extradentata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Medauroidea_extradentata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Annam-Stabschrecke"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Medauroidea_extradentata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Medauroidea_extradentata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1414348"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/504195"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/phasme-du-vietnam-2.jpg",
+      "legende": "Phasme du Vietnam",
+      "auteur": "Jacek Halicki",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2015_Patyczak_rogaty,_g%C5%82owa_(samica).jpg"
+    },
+    "droite": {
+      "image": "images/phasme-du-vietnam-3.jpg",
+      "legende": "Phasme du Vietnam, portrait",
+      "auteur": "",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Medauroidea.extradentata.jpg"
+    }
+  }
+}

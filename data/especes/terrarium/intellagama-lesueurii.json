@@ -1,0 +1,123 @@
+{
+  "nom": "Dragon d'eau australien",
+  "nomScientifique": "Intellagama lesueurii",
+  "famille": "Agamidae",
+  "genre": "Intellagama",
+  "milieu": "Reptiles",
+  "climat": "Terrarium tropical",
+  "regne": "Reptiles",
+  "type": "Lézard",
+  "image": "images/dragon-d-eau-australien.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Un grand lézard arboricole au dos écailleux, à la crête dorsale découpée et à la poitrine rouge chez le mâle : le Dragon d'eau australien est un nageur et un plongeur remarquable, qui se jette à l'eau au moindre danger. Dans les forêts humides et le long des cours d'eau de l'est de l'Australie, il se chauffe sur les rochers et les branches au-dessus de l'eau. Spectaculaire mais très exigeant en espace et en eau, il convient surtout aux amateurs expérimentés disposant d'un grand terrarium aménagé en aquaterrarium.",
+  "filtres": [
+    "Territorial",
+    "Omnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Est de l'Australie (de Victoria au nord du Queensland)",
+    "biotope": "Forêts humides, rives de cours d'eau, lacs et zones boisées ; l'animal vit à proximité de l'eau, grimpe aux arbres et plonge pour fuir."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 60 cm pour les femelles et jusqu'à plus d'un mètre pour les mâles, queue comprise (les deux tiers de la longueur)",
+    "esperanceDeVie": "Plusieurs années à plus de dix ans selon les soins (valeur indicative)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle est plus grand et plus massif, avec une poitrine rouge plus vive et une crête plus développée ; la femelle est plus petite et plus terne."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Très grand terrarium haut et profond, avec une grande partie aquatique",
+    "temperatureJourChaud": "Zone chaude d'environ 30 à 35 °C",
+    "temperatureJourFroid": "Zone fraîche d'environ 24 à 27 °C",
+    "temperatureNuit": "Baisse de quelques degrés la nuit",
+    "hygrometrie": "Modérée à élevée",
+    "uvb": "Élevé (éclairage UVB indispensable)",
+    "substrat": "Substrat humide et stable, avec une grande surface d'eau propre et filtrée ; éviter le sable fin."
+  },
+  "comportement": {
+    "sociabilite": "Vif et nerveux, il peut devenir familier mais reste territorial entre mâles.",
+    "tailleGroupe": "Un seul mâle par terrarium ; un couple ou un trio est possible dans un très grand espace.",
+    "cohabitation": "La cohabitation de plusieurs mâles est à proscrire ; toute cohabitation doit être surveillée."
+  },
+  "amenagement": "Aquaterrarium avec grande partie d'eau propre et filtrée, branches et rochers pour bronzer au-dessus de l'eau et cachettes. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Omnivore : insectes, petits vertébrés et végétaux selon l'âge. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. Eau toujours propre et accessible.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. La femelle creuse un terrier pour y déposer ses œufs.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce australienne : l'Australie interdit l'exportation de faune sauvage indigène ; les sujets disponibles en Europe sont issus d'élevages.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:AndrewMercerIMG_5618_Australian_Water_Dragon.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Intellagama_lesueurii"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Australian_water_dragon"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Australische_Wasseragame"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Physignathus_lesueurii"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Lesueurs_wateragame"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Intellagama_lesueurii"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8161292"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/146186"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1056671"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Intellagama&species=lesueurii"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/dragon-d-eau-australien-2.jpg",
+      "legende": "Mâle à la poitrine rouge",
+      "auteur": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Intellagama_Lesueurii_andrewmercer_img30630.jpg"
+    },
+    "droite": {
+      "image": "images/dragon-d-eau-australien-3.jpg",
+      "legende": "Dragon d'eau australien",
+      "auteur": "Gökhan Tolun",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:A_head_of_a_water_dragon_in_Blue_Mountains_National_Park,_New_South_Wales.jpg"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "nom": "Bacopa monnieri",
+  "nomScientifique": "Bacopa monnieri",
+  "famille": "Plantaginaceae",
+  "genre": "Bacopa",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-bacopa-monnieri.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses petites feuilles charnues, oblongues, rangées par paires sur des tiges rampantes en font une plante facile et très répandue. Le bacopa de Monnier pousse dans les zones humides du monde entier et est aussi utilisé en médecine traditionnelle ayurvédique. En aquarium, il donne un joli buisson de plan intermédiaire sans exigence particulière.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Zones humides du monde entier — régions tropicales et subtropicales",
+    "biotope": "Marais, rives de cours d'eau et rizières ; plante rampante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 30 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tiges rampantes ou dressées, feuilles charnues opposées"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Pincer les tiges pour densifier ; couper les sommets pour bouturer."
+  },
+  "compatibilite": "Compatible avec la plupart des poissons ; peu appréciée par les herbivores.",
+  "fertilisation": "Engrais liquide léger ; elle profite du CO2 mais n'en dépend pas.",
+  "multiplication": "Bouturage de tiges, repiquage des rejets.",
+  "sources": {
+    "photo": {
+      "auteur": "Dinesh Valke",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bacopa_monnieri_(L.)_Wettst._(2465019988).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/bacopa-monnieri"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Bacopa_monnieri"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Bacopa_monnieri"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Bacopa_monnieri"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5VYG8"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3171169"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=33038"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/75732"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-bacopa-monnieri-2.jpg",
+      "legende": "Bacopa monnieri",
+      "auteur": "David Eickhoff",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bacopa_monnieri_(6423342493).jpg"
+    },
+    "droite": {
+      "image": "images/plante-bacopa-monnieri-3.jpg",
+      "legende": "Bacopa monnieri",
+      "auteur": "Vengolis",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bacopa_monnieri_08820.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

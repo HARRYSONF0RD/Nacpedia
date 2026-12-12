@@ -1,0 +1,113 @@
+{
+  "nom": "Canari domestique",
+  "nomScientifique": "Serinus canaria domestica",
+  "accroche": "Du jaune éclatant au rouge orangé, en passant par le vert ou le panaché, le Canari domestique est un petit chanteur dont la sélection a donné plusieurs centaines de coloris, de postures et de chants. Son ancêtre sauvage, le Serin des Canaries, vit dans les îles de la Macaronésie (Canaries, Açores, Madère) ; ramené en Europe après les conquêtes espagnoles, il est devenu un oiseau de cage prisé dès le XVIIe siècle. Peu exigeant et robuste, il se contente d'une grande cage bien placée et vit volontiers seul, à condition d'avoir une alimentation variée et un peu d'attention quotidienne.",
+  "filtres": [
+    "Solitaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Fringillidae",
+  "genre": "Serinus",
+  "milieu": "Oiseaux de cage et de volière",
+  "regne": "Oiseaux",
+  "type": "Canari",
+  "image": "images/canari-domestique.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Archipels de la Macaronésie (Canaries, Açores, Madère) pour l'ancêtre sauvage ; forme domestique élevée dans le monde entier",
+    "biotope": "L'ancêtre sauvage fréquente les lisières, les bois clairsemés, les buissons, les vergers et les zones cultivées des îles ; la forme domestique, issue de 500 ans de sélection, vit en cage ou en volière."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 à 14 cm pour un canari de couleur ou de chant ; de 11 cm (Fife Fancy) à 23 cm (Lancashire) selon les races de posture",
+    "poids": "15 à 20 g (canari commun)",
+    "esperanceDeVie": "7 à 12 ans en général, parfois 15 ans avec de bons soins (6 à 10 ans selon d'autres sources)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Pas de différence de plumage fiable : le mâle chante, la femelle ne chante pas ou peu et avec moins d'intensité. Le sexe se confirme surtout au chant et, en saison de reproduction, à la région du cloaque."
+  },
+  "parametresHabitat": {
+    "logement": "Cage la plus grande possible, d'au moins 60 cm de long pour un oiseau seul (volière pour un groupe), plus large que haute pour qu'il puisse voler ; barreaux espacés de 1 cm au plus. Placée dans un endroit lumineux, à l'abri des courants d'air et du plein soleil.",
+    "temperature": "18 - 27 °C ; éviter les variations brutales et les courants d'air.",
+    "eclairage": "Lumière naturelle indirecte ou éclairage dédié aux oiseaux ; la durée du jour règle la mue et le chant, avec une nuit calme et sombre de 10 à 12 heures. Une exposition aux UV (sortie en volière extérieure sécurisée) aide à synthétiser la vitamine D.",
+    "substrat": "Papier ou litière pour oiseaux (sable), changé très régulièrement ; fond de cage nettoyé avec des produits adaptés aux oiseaux.",
+    "equipement": "Perchoirs de diamètres variés, baignoire peu profonde, os de seiche (calcium), mangeoire et abreuvoir propres, balançoire ou échelle, nichoir en panier pour la reproduction."
+  },
+  "comportement": {
+    "sociabilite": "Plutôt solitaire et discret : il vit très bien seul en cage mais reste farouche et ne devient jamais aussi familier qu'une perruche. Hors saison de reproduction il est pacifique et sociable ; en saison, les mâles défendent farouchement leur territoire.",
+    "tailleGroupe": "Un oiseau seul convient ; ne jamais réunir deux mâles dans une même cage. En volière, on peut garder un groupe en dehors de la reproduction.",
+    "cohabitation": "Possible en grande volière avec de petits oiseaux pacifiques de même gabarit (diamants, bengalis) ; éviter les espèces plus grosses ou envahissantes."
+  },
+  "amenagement": "Cage placée à hauteur des yeux dans une pièce vivante mais à l'abri des fumées de cuisine, des aérosols et des poêles revêtues de PTFE (très toxiques pour les oiseaux). Offrir des jouets simples (miroir, clochette, balançoire), un bain régulier et une sortie surveillée dans une pièce sécurisée si l'oiseau est assez confiant.",
+  "alimentation": "Granivore : mélange de graines pour canaris (alpiste, navette, millet), idéalement complété par des granulés de bonne qualité (60 à 70 % de la ration selon PetMD), des légumes verts, quelques fruits et une pâtée aux œufs en période de reproduction. Les graines grasses ne doivent pas être la base de la ration. Toxiques : avocat, chocolat, caféine, alcool, noyaux et pépins de fruits.",
+  "reproduction": "Saison de reproduction au printemps ; la femelle construit son nid dans un panier ou un nichoir semi-ouvert (herbes, fibres de coco, laine, peluches), pond 3 à 5 œufs bleu-vert tachetés de brun, couvés environ 13 à 14 jours. Les jeunes quittent le nid vers 14-16 jours mais sont nourris par les parents jusqu'à environ 30 jours. La mue a lieu de l'été au début de l'automne ; le mâle cesse alors souvent de chanter.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce domestique, absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "NEWSchr",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Deutsche_Haube_Gelb_nichtintensiv.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Canari"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Domestic_canary"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Kanarienvogel"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Canarino_domestico"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/11221569"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/121532"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/serin.des.canaries.html"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/canary-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/canari-domestique-2.jpg",
+      "legende": "Canari rouge (facteur rouge)",
+      "auteur": "NEWSchr",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:RotB.JPG"
+    },
+    "droite": {
+      "image": "images/canari-domestique-3.jpg",
+      "legende": "Canari Lizard",
+      "auteur": "NEWSchr",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lizard_gelb_intensiv.jpg"
+    }
+  }
+}

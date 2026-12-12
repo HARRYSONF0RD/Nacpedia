@@ -1,0 +1,108 @@
+{
+  "nom": "Corydoras panda",
+  "nomScientifique": "Hoplisoma panda (anciennement Corydoras panda)",
+  "accroche": "Un corps clair, de grands masques noirs autour des yeux et deux autres taches sombres sur le dos et la queue : on dirait un petit panda qui fouille le sable. Dans la nature, il vit dans des ruisseaux de l'Amazonie péruvienne alimentés en partie par la fonte des neiges des Andes, où l'eau peut descendre vers 19 °C. Paisible, grégaire et quasi toujours issu d'élevage, c'est un très bon petit poisson de fond pour un bac communautaire.",
+  "filtres": [
+    "Banc",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Callichthyidae",
+  "genre": "Hoplisoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/corydoras-panda.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — haut bassin amazonien, Pérou (régions de Huánuco, Río Ucayali et affluents)",
+    "biotope": "Ruisseaux et affluents d'eau claire ou noire, au fond de sable, parfois alimentés par la fonte des neiges andines (eau plus fraîche, jusqu'à environ 19 °C)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 5 cm",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Femelle plus grande et plus ronde, vue du dessus ; mâle plus petit et plus fin."
+  },
+  "parametresEau": {
+    "volumeMinimum": "50 Litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm de base, substrat de sable fin",
+    "temperature": "20 - 25 °C (supporte brièvement des eaux plus fraîches)",
+    "pH": "6.0 - 7.4",
+    "gh": "1 - 12 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible, grégaire",
+    "tailleGroupe": "Groupe d'au moins 6 individus",
+    "cohabitation": "Idéal avec des poissons calmes d'eau douce tempérée à tropicale (tétras, rasboras, danios). Éviter les espèces agressives ou chaudes à plus de 27 °C en permanence."
+  },
+  "amenagement": "Substrat de sable fin (les barbillons s'abîment sur du gravier tranchant), racines, feuilles mortes, plantes et cachettes. Une eau bien oxygénée et propre.",
+  "alimentation": "Omnivore à tendance carnivore : granulés et pastilles qui coulent, vers de vase, artémias, daphnies ; veiller à ce que la nourriture atteigne le fond.",
+  "reproduction": "Se reproduit en bac : après des changements d'eau froide, les œufs sont déposés sur les vitres et les plantes en forme de « T » (position typique). Il est conseillé de les retirer pour l'éclosion (3-5 jours) ; les alevins sont élevés en bac à part.",
+  "sources": {
+    "photo": {
+      "auteur": "PRODornenwolf",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_panda_Dornenwolf.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/corydoras-panda"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/corydoras-panda/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Corydoras_panda"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Hoplisoma_panda"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Corydoras-panda.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Corydoras_panda"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013132"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2342738"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/corydoras-panda-2.jpg",
+      "legende": "Hoplisoma panda",
+      "auteur": "Giniro",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_panda.JPG"
+    },
+    "droite": {
+      "image": "images/corydoras-panda-3.jpg",
+      "legende": "Hoplisoma panda",
+      "auteur": "MGorges at German Wikipedia",
+      "licence": "CC BY-SA 3.0 de",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_panda_paar.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

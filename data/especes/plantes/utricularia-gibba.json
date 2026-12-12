@@ -1,0 +1,109 @@
+{
+  "nom": "Utriculaire",
+  "nomScientifique": "Utricularia gibba",
+  "famille": "Lentibulariaceae",
+  "genre": "Utricularia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-utricularia.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Cette petite carnivore aquatique piège de minuscules animaux dans de petites vésicules en forme d'outre. L'utriculaire bossue est présente sur tous les continents sauf l'Antarctique, et son génome est l'un des plus petits connus chez les plantes à fleurs. En aquarium, elle forme des tapis flottants dans une eau douce, mais elle peut aussi piéger les alevins.",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Cosmopolite — tous les continents sauf l'Antarctique",
+    "biotope": "Eaux douces stagnantes, mares et tourbières ; plante carnivore libre ou accrochée au substrat en eau peu profonde."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 30 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante ou tapis en surface",
+    "modeDeCroissance": "Tiges filiformes à feuilles divisées munies de petits pièges"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "5.0 - 7.0",
+    "gh": "1 - 8 °dGH",
+    "kh": "0 - 5 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Éclaircir régulièrement ; retirer les fragments morts."
+  },
+  "compatibilite": "À éviter avec des alevins ou de très petites crevettes qu'elle peut capturer.",
+  "fertilisation": "Très peu de nutriments dans l'eau ; éviter les engrais, elle prélève sa nourriture par ses pièges.",
+  "multiplication": "Fragmentation de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Alex Abair",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Utricularia_gibba_utricles.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Utricularia_gibba"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Utricularia_gibba"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Utricularia_gibba"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7F5BK"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3172407"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=34452"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/79464"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Zwerg-Wasserschlauch"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-utricularia-2.jpg",
+      "legende": "Utricularia gibba",
+      "auteur": "Victoria",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Utricularia_gibba_and_scenedesmus.jpg"
+    },
+    "droite": {
+      "image": "images/plante-utricularia-3.jpg",
+      "legende": "Utricularia gibba",
+      "auteur": "Kevin Thiele",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Utricularia_gibba_(6968961715).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "nom": "Néritine diadème",
+  "nomScientifique": "Clithon diadema",
+  "famille": "Neritidae",
+  "genre": "Clithon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/neritine-diademe.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Une petite coquille ronde ornée de motifs sombres et de petits points, une limace nettoyeuse d'algues : la Néritine diadème est un petit escargot à opercule vendu en aquariophilie. Elle vit en eau saumâtre ou douce. Peu envahissante (elle ne se reproduit pas en eau douce), elle convient aux débutants qui veulent un nettoyeur d'algues discret.",
+  "filtres": [
+    "Solitaire",
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est et Pacifique — régions tropicales côtières (eau douce et saumâtre)",
+    "biotope": "Eau saumâtre et douce, sur les pierres et les racines."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Quelques centimètres (coquille de l'ordre de 1 à 2 cm ; repère d'usage)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; environ 1 à 2 ans en aquarium (estimation d'éleveurs)",
+    "zoneDeNage": "Fond et parois",
+    "dimorphismeSexuel": "Pas de dimorphisme visible décrit."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 20 litres",
+    "dimensionsBacMin": "Bac d'au moins 30 cm de long, couvercle (l'escargot sort volontiers)",
+    "temperature": "Environ 22 - 28 °C (repère d'usage)",
+    "pH": "Environ 7.5 - 8.5 (repère d'usage)",
+    "gh": "Environ 8 - 15 °dGH (repère d'usage)",
+    "kh": "Environ 4 - 10 °dKH (repère d'usage)"
+  },
+  "comportement": {
+    "sociabilite": "Paisible.",
+    "tailleGroupe": "Un ou plusieurs individus selon le volume.",
+    "cohabitation": "Avec poissons et crevettes paisibles ; éviter les espèces qui mangent les escargots."
+  },
+  "amenagement": "Pierres et bois couverts d'algues ; l'eau doit contenir assez de minéraux pour la coquille ; couvercle bien ajusté.",
+  "alimentation": "Algivore : algues et biofilm sur les roches ; compléter avec des légumes blanchis ou des pastilles pour escargots si le bac manque d'algues.",
+  "reproduction": "Reproduction impossible en eau douce : les larves nécessitent de l'eau saumâtre ; les œufs pondus sur le décor ne donnent pas d'escargots.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Clithon_diadema_01.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Clithon_diadema"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Clithon_diadema"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7528741"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/1159051"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/W85W"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=737508"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/neritine-diademe-2.jpg",
+      "legende": "Clithon diadema",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neritina_horrida_(MNHN-IM-2000-32581)_001.jpeg"
+    },
+    "droite": {
+      "image": "images/neritine-diademe-3.jpg",
+      "legende": "Clithon diadema",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neritina_horrida_(MNHN-IM-2000-32581)_002.jpeg"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "nom": "Cératophylle submergé",
+  "nomScientifique": "Ceratophyllum submersum",
+  "famille": "Ceratophyllaceae",
+  "genre": "Ceratophyllum",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-ceratophyllum-submersum.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Cette plante sans racines dérive librement dans l'eau, avec des verticilles de feuilles fines et molles, divisées en filaments. Le cératophylle submergé, ou cornifle, ressemble beaucoup au cératophylle émergé, dont il se distingue par ses feuilles plus molles et plus fines, divisées trois à quatre fois. Il tolère des températures de 4 à 30 °C et épure l'eau en absorbant les nutriments.",
+  "filtres": [
+    "Arrière-plan",
+    "Flottante",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe, Asie centrale, Afrique du Nord et tropicale, Turquie, Oman, Floride — eaux calmes",
+    "biotope": "Étangs, lacs et canaux d'eau calme, plutôt chaude et riche."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 45 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan ou flottante",
+    "modeDeCroissance": "Tiges sans racines, verticilles de feuilles filamenteuses molles"
+  },
+  "parametresEau": {
+    "temperature": "4 - 30 °C",
+    "pH": "6.0 - 8.5",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante ou lestée au fond",
+    "taille": "Éclaircir les touffes trop denses."
+  },
+  "compatibilite": "Poissons d'eau fraîche ; refuge pour les alevins.",
+  "fertilisation": "Prélève ses nutriments dans l'eau.",
+  "multiplication": "Fragments de tige ; la plante se multiplie vite.",
+  "sources": {
+    "photo": {
+      "auteur": "Stefan.lefnaer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophyllum_submersum_sl10.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Ceratophyllum_submersum"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Ceratophyllum_submersum"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=394611"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ceratophyllum_submersum"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2882404"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/SNWF"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=18405"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/273940"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-ceratophyllum-submersum-2.jpg",
+      "legende": "Ceratophyllum submersum",
+      "auteur": "Stefan.lefnaer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophyllum_submersum_sl11.jpg"
+    },
+    "droite": {
+      "image": "images/plante-ceratophyllum-submersum-3.jpg",
+      "legende": "Ceratophyllum submersum",
+      "auteur": "Stefan.lefnaer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophyllum_submersum_sl107.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "nom": "Tétrodon nain",
+  "nomScientifique": "Carinotetraodon travancoricus",
+  "famille": "Tetraodontidae",
+  "genre": "Carinotetraodon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetrodon-nain.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "L'un des plus petits tétrodons du monde, le Tétrodon nain ne dépasse guère 2,5 cm : un corps rond, jaune et vert tacheté, des yeux mobiles et un comportement curieux. Dans les eaux lentes et très végétalisées du sud de l'Inde, il chasse des petits invertébrés. Amusant à observer mais mordilleur et exigeant en nourriture vivante, il convient à des aquariophiles attentifs qui le gardent seul ou dans un bac d'espèce.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud — Inde (Kerala et sud du Karnataka, Ghats occidentaux ; localité type : rivière Pamba)",
+    "biotope": "Eaux douces lentes et très végétalisées de l'intérieur des terres ; espèce exclusivement dulçaquicole."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 2,5 cm (SL) ; jusqu'à 3,5 cm au maximum",
+    "esperanceDeVie": "Environ 4 ans en aquarium (estimation d'éleveurs ; non précisé par les sources consultées)",
+    "zoneDeNage": "Mi-hauteur et fond",
+    "dimorphismeSexuel": "Les mâles adultes portent une ligne sombre sur le ventre et des lignes serrées derrière l'œil ; les femelles sont souvent plus rondes."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 30 litres pour un petit groupe",
+    "dimensionsBacMin": "Bac d'au moins 40 × 20 cm pour un seul poisson, plus grand pour un groupe",
+    "temperature": "22 - 28 °C",
+    "pH": "6.8 - 8.0",
+    "gh": "5 - 25 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Curieux mais mordilleur : il peut mordre les nageoires des poissons lents ou à longues nageoires ; deux mâles peuvent se battre.",
+    "tailleGroupe": "Plusieurs femelles par mâle, ou un seul individu.",
+    "cohabitation": "Pas recommandé en bac de communauté : il mord les nageoires et peut être mangé par de plus gros compagnons ; compagnons choisis avec soin (petits loricariidés, par exemple)."
+  },
+  "amenagement": "Bac très planté avec racines et branches pour casser les lignes de vue (réduit l'agressivité) ; eau de bonne qualité.",
+  "alimentation": "Carnivore : escargots avec leur coquille (pour user ses dents qui poussent en permanence), vers, mollusques, aliments vivants et surgelés.",
+  "reproduction": "Pond de petites pontes (1 à 5 œufs) à intervalles de 1 à 4 jours ; reproduction régulière en aquarium avec un mâle et plusieurs femelles ; les mâles peuvent se battre à mort.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Chunbin",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%99%E3%83%8B%E3%83%BC%E3%83%91%E3%83%95%E3%82%A1%E3%83%BC.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Carinotetraodon_travancoricus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Dwarf_pufferfish"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zwerg-Kugelfisch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Carinotetraodon_travancoricus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Carinotetraodon_travancoricus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Carinotetraodon_travancoricus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2407801"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/96797"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=646287"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/RDRH"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/carinotetraodon-travancoricus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Carinotetraodon-travancoricus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014801"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetrodon-nain-2.jpg",
+      "legende": "Carinotetraodon travancoricus",
+      "auteur": "Beta Mahatvaraj",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Carinotetraodon_travancoricus_hi_res.jpg"
+    },
+    "droite": {
+      "image": "images/tetrodon-nain-3.jpg",
+      "legende": "Carinotetraodon travancoricus",
+      "auteur": "Michelle Jo",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dwarf_Freshwater_Puffer_Fish_2.jpg"
+    }
+  }
+}

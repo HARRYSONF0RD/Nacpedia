@@ -1,0 +1,128 @@
+{
+  "nom": "Labeotropheus trewavasae",
+  "nomScientifique": "Labeotropheus trewavasae",
+  "famille": "Cichlidae",
+  "genre": "Labeotropheus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/labeotropheus-trewavasae.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Sa bouche en forme de museau charnu, tournée vers le bas, lui permet de racler les algues collées aux roches : le Labeotropheus est un « mbuna » du lac Malawi aux couleurs vives, bleues, orangées ou marbrées selon la population. Il vit sur les fonds rocheux battus par les vagues, riches en algues et en oxygène. Spectaculaire mais très agressif envers ses semblables, il se garde dans un grand bac rocheux avec d'autres mbunas bien choisis.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Est — lac Malawi (endémique, largement répandu autour des rives rocheuses et des îles)",
+    "biotope": "Rivages et îles rocheux avec une forte croissance d'algues ; à faible profondeur l'eau est souvent agitée et très oxygénée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 11 cm (SL) ; jusqu'à 11,7 cm de longueur totale pour les mâles",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et rochers",
+    "dimorphismeSexuel": "Le mâle est plus grand et plus coloré que la femelle ; selon les populations, certaines femelles peuvent présenter des taches orangées."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 150 litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 45 × 38 cm",
+    "temperature": "24 - 28 °C",
+    "pH": "7.6 - 8.8 (idéal vers 8.0)",
+    "gh": "10 - 25 °dGH",
+    "kh": "Non précisé (eau dure et alcaline)"
+  },
+  "comportement": {
+    "sociabilite": "Très agressif envers ses congénères ; territorial.",
+    "tailleGroupe": "Un petit groupe avec peu de mâles dans un grand bac rocheux, ou un couple dans un bac moyen.",
+    "cohabitation": "Avec d'autres mbunas de tempérament compatible dans un grand bac ; ne pas mélanger plusieurs formes de couleur de l'espèce (hybridation)."
+  },
+  "amenagement": "De grandes piles de roches formant des grottes avec de petits espaces libres, sable en fond, eau bien oxygénée ; inutile de mettre des plantes (elles seront mangées).",
+  "alimentation": "Herbivore algivore : paillettes à la spiruline, épinards blanchis, végétaux, complétés de temps en temps par des aliments vivants ou surgelés.",
+  "reproduction": "Incubateur buccal : la femelle garde les œufs puis les alevins dans la bouche pendant plusieurs semaines. Reproduction possible dans un bac rocheux bien structuré.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Victor Sounds",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Labeotropheus_trewavasae.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Labeotropheus_trewavasae"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Scrapermouth_mbuna"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gestreckter_Schabemund-Buntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Labeotropheus_trewavasae"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Labeotropheus_trewavasae"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Labeotropheus_trewavasae"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2372166"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/103869"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169957"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3RJ8H"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/labeotropheus-trewavasae/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Labeotropheus-trewavasae.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013982"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/labeotropheus-trewavasae-2.jpg",
+      "legende": "Labeotropheus trewavasae",
+      "auteur": "Jutta234",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Labeotropheus_trewawasae_-_Zoo_Frankfurt.jpg"
+    },
+    "droite": {
+      "image": "images/labeotropheus-trewavasae-3.jpg",
+      "legende": "Labeotropheus trewavasae",
+      "auteur": "Klaus Rudloff",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Labeotropheus_trewawasae.jpg"
+    }
+  }
+}

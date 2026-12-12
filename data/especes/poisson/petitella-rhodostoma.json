@@ -1,0 +1,96 @@
+{
+  "nom": "Tetra nez rouge",
+  "nomScientifique": "Petitella rhodostoma (anciennement Hemigrammus rhodostomus)",
+  "accroche": "Avec son museau rouge vif et sa queue rayée de noir et blanc, le Tetra nez rouge est réputé pour la synchronisation parfaite de ses déplacements en banc, comme un seul organisme qui vire et accélère d'un bloc. Dans les eaux noires très acides d'Amazonie, cette couleur rouge sert aussi d'indicateur naturel de sa santé : elle pâlit dès que la qualité de l'eau se dégrade. Magnifique en grand banc mais exigeant sur la stabilité de l'eau, il réclame une bonne expérience de l'aquariophilie.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Petitella",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/tetra-nez-rouge.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Bas Amazone (État du Pará, Brésil) ; les mentions dans l'Orénoque concerneraient l'espèce voisine Petitella bleheri. Trois « nez rouges » très proches sont vendus sous ce nom (avec P. bleheri, le plus courant, et P. georgiae)",
+    "biotope": "Eaux noires et claires, calmes, acides et très douces, riches en tanins."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 5 cm",
+    "esperanceDeVie": "5 ans",
+    "zoneDeNage": "Basses couches et mi-hauteur",
+    "dimorphismeSexuel": "Peu marqué, femelle légèrement plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "80 x 30 x 30 cm, façade longue pour le banc",
+    "temperature": "24 - 28 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "1 - 8 °dGH",
+    "kh": "0 - 4 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, réputé pour sa nage extrêmement synchronisée en banc",
+    "tailleGroupe": "Banc d'au moins 10 à 15 individus indispensable pour observer son comportement naturel ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Excellent indicateur de la qualité de l'eau (le rouge du nez pâlit si l'eau se dégrade). Compatible avec Corydoras, petits characidés et crevettes."
+  },
+  "amenagement": "Eau très stable et irréprochable, végétation dense, bois flotté, substrat sombre.",
+  "alimentation": "Omnivore. Micro-granulés, paillettes fines, proies congelées (artémias, micro-vers).",
+  "reproduction": "Pondeur en pleine eau, difficile à reproduire en captivité ; nécessite une eau extrêmement douce et acide.",
+  "sources": {
+    "photo": {
+      "auteur": "-serwacy01-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Petitella_rhodostoma.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/hemigrammus-rhodostomus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/petitella-rhodostoma"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Rummy-nose_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hemigrammus-rhodostomus.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-742-hemigrammus-rhodostomus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-nez-rouge-2.jpg",
+      "legende": "Hemigrammus rhodostomus",
+      "auteur": "Bernat Arlandis",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Petitella_rhodostoma,_Bernat_Arlandis,_2013.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-nez-rouge-3.jpg",
+      "legende": "Hemigrammus rhodostomus",
+      "auteur": "-serwacy01-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Petrhod.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

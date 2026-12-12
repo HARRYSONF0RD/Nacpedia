@@ -1,0 +1,108 @@
+{
+  "nom": "Néon vert",
+  "nomScientifique": "Paracheirodon simulans",
+  "accroche": "Une fine ligne bleu-vert électrique court sur toute la longueur de son corps, jusqu'à la base de la queue, ce qui le distingue du néon bleu classique. Dans la nature, il ne vit que dans les petits cours d'eau forestiers d'eau noire des bassins du Rio Negro et de l'Orénoque, des eaux brunes et très acides qui rendent son éclat encore plus saisissant. Minuscule (2 cm) et très paisible, il se plaît en banc dans un bac planté, mais il se montre un peu plus délicat que ses cousins : mieux vaut déjà avoir quelques bases en aquariophilie.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Paracheirodon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/neon-vert.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud — haut bassin du Rio Negro (Brésil) et Orénoque (Colombie, Venezuela)",
+    "biotope": "Petits cours d'eau forestiers d'eau noire, lents à modérément courants, aux eaux brunes, très acides et quasi dépourvues de minéraux, avec berges végétalisées, branches immergées et litière de feuilles."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 2,5 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Femelle un peu plus ronde ; mâle plus svelte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm de base, planté et sombre",
+    "temperature": "22 - 28 °C (tolère des pointes plus chaudes)",
+    "pH": "4.5 - 6.8",
+    "gh": "1 - 8 °dGH",
+    "kh": "0 - 4 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible, grégaire",
+    "tailleGroupe": "Banc d'au moins 10 individus",
+    "cohabitation": "Excellente avec les petits poissons calmes (tétras, rasboras, petits corydoras). À éviter avec des espèces assez grandes pour l'avaler ou trop vives."
+  },
+  "amenagement": "Bac bien planté, substrat de sable sombre, racines et feuilles mortes (aulne, chêne, ketapa) pour teinter l'eau, éclairage doux et plantes flottantes. Filtration douce.",
+  "alimentation": "Omnivore à tendance carnivore : petits aliments secs (micro-granulés, flocons), compléments vivants ou surgelés (artémias, daphnies, larves de moustique). Varier l'alimentation.",
+  "reproduction": "Rarement obtenue en captivité : il faut une eau très douce et très acide, une lumière tamisée et de fines plantes pour recevoir les œufs (environ 130 par ponte). Les parents sont retirés après la ponte ; les œufs, sensibles à la lumière, éclosent en environ 24 h.",
+  "sources": {
+    "photo": {
+      "auteur": "Sascha Biedermann",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Paracheirodon_simulans.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/paracheirodon-simulans"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/paracheirodon-simulans/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Paracheirodon_simulans"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Green_neon_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Paracheirodon-simulans.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Paracheirodon_simulans"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013641"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2353914"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/neon-vert-2.jpg",
+      "legende": "Paracheirodon simulans",
+      "auteur": "Atulbhats",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Green_neon_tetra.jpg"
+    },
+    "droite": {
+      "image": "images/neon-vert-3.jpg",
+      "legende": "Paracheirodon simulans",
+      "auteur": "Cangadoba",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Paracheirodon_IMG_0423.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

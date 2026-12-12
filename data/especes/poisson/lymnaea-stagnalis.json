@@ -1,0 +1,109 @@
+{
+  "nom": "Limnée des étangs",
+  "nomScientifique": "Lymnaea stagnalis",
+  "accroche": "Avec sa coquille pointue, brun clair, pouvant atteindre 5 à 6 cm, la grande limnée est la plus grande espèce de son genre. Elle vit dans les étangs, les lacs et les rivières lentes d'Europe, d'Asie et d'Amérique du Nord, et remonte régulièrement respirer l'air en surface. Souvent vendue pour les bassins, elle convient aux aquariums d'eau fraîche : elle dévore volontiers les plantes tendres.",
+  "filtres": [
+    "Fond",
+    "Omnivore",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Lymnaeidae",
+  "genre": "Lymnaea",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/lymnaea.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Zones tempérées de l'hémisphère Nord — Europe, Asie, Amérique du Nord (jusqu'au nord de la Norvège ; en montagne jusqu'à 1 700 m)",
+    "biotope": "Étangs, lacs et rivières à courant très lent riches en végétation aquatique ; elle indique une eau de bonne qualité."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4,5 à 6 cm de haut",
+    "esperanceDeVie": "1 à 2 ans environ",
+    "zoneDeNage": "Surface, plantes et fond",
+    "dimorphismeSexuel": "Hermaphrodite ; deux individus suffisent à fonder une descendance."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac d'au moins 50 × 30 cm, couvercle avec un espace d'air",
+    "temperature": "5 - 25 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "6 - 20 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec des poissons d'eau froide ou fraîche ; elle est souvent porteuse de parasites."
+  },
+  "amenagement": "Bac d'eau fraîche, plantes résistantes, espace d'air ; elle respire l'air par une trompe qui communique avec son poumon.",
+  "alimentation": "Biofilm, algues, plantes tendres, détritus ; légumes blanchis en complément.",
+  "reproduction": "Hermaphrodite très prolifique : pond des paquets d'œufs gélatineux sur les plantes et les parois ; la prolifération peut devenir importante.",
+  "sources": {
+    "photo": {
+      "auteur": "Slimguy04",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2014_08_01_Wasserschnecke2.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Grande_limn%C3%A9e"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Lymnaea_stagnalis"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=181582"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Lymnaea_stagnalis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2291253"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3WS6G"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=76487"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/61770"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/lymnaea-2.jpg",
+      "legende": "Lymnaea stagnalis",
+      "auteur": "Emőke Dénes",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Csiga_W151.jpg"
+    },
+    "droite": {
+      "image": "images/lymnaea-3.jpg",
+      "legende": "Lymnaea stagnalis",
+      "auteur": "Aung",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Blotniarka_stagnalis.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

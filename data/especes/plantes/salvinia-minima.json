@@ -1,0 +1,108 @@
+{
+  "nom": "Salvinia minima",
+  "nomScientifique": "Salvinia minima",
+  "famille": "Salviniaceae",
+  "genre": "Salvinia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-salvinia-minima.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses petites feuilles ovales et velues à la surface rappellent de la mousse flottante. Cette fougère aquatique est originaire d'Amérique du Sud et centrale. Facile mais envahissante dans certains pays, elle convient aux débutants, avec la consigne de ne jamais la relâcher (Salvinia molesta, une autre espèce, est réglementée dans l'UE).",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique du Sud, Amérique centrale et Antilles ; introduite aux États-Unis dans les années 1920-1930",
+    "biotope": "Eaux calmes et stagnantes ; fougère flottante."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles de 0,4 à 2 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante",
+    "modeDeCroissance": "Petites feuilles oblongues sur un rhizome flottant"
+  },
+  "parametresEau": {
+    "temperature": "18 - 30 °C",
+    "pH": "5.0 - 8.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat.",
+    "fixation": "Laisser flotter à la surface.",
+    "taille": "Éclaircir régulièrement ; ne jamais la jeter dans la nature."
+  },
+  "compatibilite": "Poissons paisibles et crevettes.",
+  "fertilisation": "Engrais liquide léger.",
+  "multiplication": "Division : multiplication rapide par fragmentation.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Salvinia_minima_kz04.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Salvinia_minima"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Salvinia_minima"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5274860"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/78975"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=181822"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/79GL9"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0001109618"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/227109-2"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-salvinia-minima-2.jpg",
+      "legende": "Salvinia minima",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Salvinia_minima_kz03.jpg"
+    },
+    "droite": {
+      "image": "images/plante-salvinia-minima-3.jpg",
+      "legende": "Salvinia minima",
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kleiner_B%C3%BCschelfarn_02.jpg"
+    }
+  }
+}

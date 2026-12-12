@@ -1,0 +1,98 @@
+{
+  "nom": "Gourami nain",
+  "nomScientifique": "Trichogaster lalius",
+  "accroche": "Avec ses rayures rouges et bleues électriques qui zèbrent tout son corps, le mâle Gourami nain est l'un des poissons les plus colorés que l'on puisse maintenir en petit aquarium. Comme le Combattant, il vit dans les eaux calmes et peu oxygénées d'Inde et du Bangladesh, où son organe labyrinthique lui permet de respirer l'air en surface. Plutôt paisible mais capable de défendre son territoire en période de reproduction, c'est un beau poisson pour un bac planté et calme.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Couple",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Osphronemidae",
+  "genre": "Trichogaster",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/gourami-nain.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Sous-continent indien — Inde, Bangladesh, Pakistan (bassins du Gange et du Brahmapoutre)",
+    "biotope": "Eaux calmes et peu profondes, densément végétalisées (mares, étangs, rizières, canaux lents)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 8 cm (le mâle est plus grand et plus coloré)",
+    "esperanceDeVie": "4 à 6 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Mâle très coloré (rayures rouges et bleues), nageoire dorsale pointue ; femelle plus terne (gris-argenté), nageoire dorsale arrondie."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "Surface d'eau calme indispensable pour l'accès à l'air via son organe labyrinthique",
+    "temperature": "23 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Généralement paisible mais le mâle peut devenir territorial, surtout en période de reproduction",
+    "tailleGroupe": "Maintien idéal en couple ou solitaire parmi d'autres espèces ; éviter deux mâles dans un bac de taille moyenne",
+    "cohabitation": "Compatible avec les characidés et Corydoras paisibles. Santé : l'espèce est souvent porteuse de l'iridovirus du gourami nain (DGIV), contagieux, incurable et transmissible à d'autres espèces ; acheter des individus en bonne santé et faire une quarantaine. À éviter avec les poissons turbulents ou mordeurs de nageoires, et avec d'autres gouramis mâles territoriaux."
+  },
+  "amenagement": "Végétation dense avec plantes flottantes (support pour le nid de bulles), surface calme, peu de courant.",
+  "alimentation": "Omnivore. Paillettes, granulés, proies vivantes ou congelées (artémias, vers de vase).",
+  "reproduction": "Pondeur à nid de bulles construit par le mâle en surface. Celui-ci garde le nid et les alevins ; la femelle est généralement chassée après la ponte.",
+  "sources": {
+    "photo": {
+      "auteur": "Jvarszegi",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Dwarf_gourami_common_color_morph.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/trichogaster-lalius"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/trichogaster-lalius"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Trichogaster_lalius"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Dwarf_gourami"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trichogaster-lalius.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-neon-blue.jpg",
+      "legende": "Variété Néon bleu",
+      "auteur": "Fred Hsu",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Colisa_lalia_Neon_Blue_1.jpg"
+    },
+    "droite": {
+      "image": "images/gourami-rouge.jpg",
+      "legende": "Variété rouge",
+      "auteur": "Kennyannydenny",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichogaster_lalius_%27Red%27.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

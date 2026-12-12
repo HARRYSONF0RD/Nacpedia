@@ -1,0 +1,125 @@
+{
+  "nom": "Perruche de Bourke",
+  "nomScientifique": "Neopsephotus bourkii",
+  "accroche": "Dos brun-gris finement ourlé, ventre rose saumon et croupe bleue, la Perruche de Bourke est une petite perruche aux couleurs douces et au regard tendre. Dans les plaines de mulga et de spinifex d'Australie, elle se nourrit surtout à l'aube et au crépuscule, d'où son surnom de « perruche du crépuscule ». Calme, silencieuse et peu destructrice, elle convient très bien aux débutants qui cherchent un oiseau discret.",
+  "filtres": [
+    "Couple",
+    "Granivore",
+    "Crépusculaire"
+  ],
+  "famille": "Psittacidae",
+  "genre": "Neopsephotus",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Perruche de Bourke",
+  "image": "images/perruche-de-bourke.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Australie (intérieur aride et semi-aride, du sud du Queensland à l'ouest de l'Australie)",
+    "biotope": "Plaines sèches à acacias (mulga) et spinifex, bois de cyprès et d'eucalyptus ; espèce nomade qui suit l'eau et la nourriture et peut former des groupes de plusieurs centaines d'oiseaux en période de sécheresse."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "18 à 23 cm (environ 19 cm), dont environ 9 cm de queue",
+    "poids": "Environ 40 à 50 g (45 g en moyenne)",
+    "esperanceDeVie": "10 à 15 ans en captivité, parfois davantage",
+    "activite": "Crépusculaire (surtout actif à l'aube et au crépuscule)",
+    "dimorphismeSexuel": "Chez la forme sauvage, le mâle porte une bande bleu clair au-dessus du bec et la croupe bleue plus marquée ; la femelle est plus terne, sans ou avec très peu de bleu sur le front. Les mutations (rosea, isabelle, lutino) existent et rendent le sexage visuel plus difficile."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 80 × 40 × 50 cm pour un couple ; volière à privilégier, plus longue que haute car l'espèce vole peu en hauteur.",
+    "temperature": "15 - 25 °C ; supporte bien la fraîcheur sèche mais craint l'humidité et les courants d'air.",
+    "eclairage": "Lumière naturelle douce ; l'espèce est peu active en plein jour et apprécie les zones d'ombre. 10 à 12 heures de jour et nuit calme.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé régulièrement.",
+    "equipement": "Perchoirs bas et de diamètres variés, branches à ronger, baignoire peu profonde, nichoir fermé (nichoir de 20 cm environ)."
+  },
+  "comportement": {
+    "sociabilite": "Douce, paisible et peu bruyante : vit en couples ou en groupes en liberté. Active surtout aux heures fraîches, elle passe la journée à se reposer à l'ombre.",
+    "tailleGroupe": "Au moins deux oiseaux (de préférence un couple) ; un petit groupe en volière.",
+    "cohabitation": "Compatible avec d'autres perruches calmes et avec de petits oiseaux de volière ; éviter les espèces agressives ou trop actives."
+  },
+  "amenagement": "Volière longue, avec des zones d'ombre, des perchoirs bas, un sol propre et un nichoir fermé pour la reproduction. L'espèce apprécie de gratter et de se baigner : prévoir un bain peu profond et un coin calme.",
+  "alimentation": "Granivore : mélange de graines pour perruches australiennes (millet, alpiste, avoine, un peu de tournesol) complété par des graines germées, des légumes verts, des fruits et des herbes. Les granulés peuvent compléter la ration. Toxiques : avocat, chocolat, caféine, alcool, noyaux et pépins de fruits.",
+  "reproduction": "La femelle pond 3 à 6 œufs, couvés surtout par elle pendant 18 à 19 jours ; les jeunes quittent le nid vers 4 semaines et deviennent indépendants 8 à 10 jours plus tard. Les deux parents nourrissent les poussins.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des oiseaux nés en captivité : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union, mais inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97, les perroquets étant inscrits en bloc depuis 1981). Se procurer des oiseaux bagués ou identifiés, accompagnés d'un justificatif d'origine.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Greg5030",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bourke's_Parrot_-_Neopsephotus_bourkii.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Perruche_de_Bourke"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Bourke%27s_parrot"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Bourkesittich"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Neopsephotus_bourkii"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Neopsephotus_bourkii"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2479795"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/144564"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=554881"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Neopsephotus_bourkii/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/boupar2"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/perruche.de.bourke.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/perruche-de-bourke-2.jpg",
+      "legende": "Perruche de Bourke",
+      "auteur": "Flickr user Jan Tik",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bourke's_parrot_from_Flickr_290288102_877e046cac_b.jpg"
+    },
+    "droite": {
+      "image": "images/perruche-de-bourke-3.jpg",
+      "legende": "Dans son milieu naturel (parc national de Sturt, Australie)",
+      "auteur": "JJ Harrison (https://www.jjharrison.com.au/)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bourke's_Parrot_1_-_Sturt_National_Park.jpg"
+    }
+  }
+}

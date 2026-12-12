@@ -1,0 +1,102 @@
+{
+  "nom": "Labéo vert",
+  "nomScientifique": "Epalzeorhynchos frenatum",
+  "accroche": "Avec sa silhouette élancée, sa nageoire dorsale haute et dressée, et son allure qui rappelle un requin miniature, le Labéo vert (souvent vendu sous le nom de « requin arc-en-ciel ») intrigue immédiatement les visiteurs d'un magasin d'aquariophilie. Dans les rivières à courant modéré de Thaïlande, du Laos et du Cambodge, il racle inlassablement les algues sur les roches à l'aide de sa bouche en ventouse. Spectaculaire mais territorial, il devient agressif envers ses semblables en grandissant et doit être maintenu seul.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Pleine eau",
+    "Fond",
+    "Herbivore / Algivore",
+    "Omnivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Epalzeorhynchos",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/barbus-requin.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud-Est — bassins du Mékong, du Chao Phraya, du Mae Klong et de la Xe Bangfai (Thaïlande, Laos, Cambodge)",
+    "biotope": "Rivières à fond sableux, près des surfaces dures ; migre vers les zones inondées à la saison des pluies."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 à 15 cm",
+    "esperanceDeVie": "8 à 10 ans",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Peu marqué, femelle légèrement plus ronde et plus pâle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "200 Litres",
+    "dimensionsBacMin": "120 x 45 cm minimum, bac mature avec nombreuses cachettes",
+    "temperature": "20 - 27 °C",
+    "pH": "6.5 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial, de plus en plus agressif envers ses congénères en grandissant",
+    "tailleGroupe": "Maintien en solitaire généralement recommandé",
+    "cohabitation": "À maintenir seul ou avec des poissons actifs de taille moyenne ne lui ressemblant pas. Agressif envers ses congénères et les poissons de forme ou couleur similaire."
+  },
+  "amenagement": "Nombreuses cachettes (roches, racines), bac mature avec algues, bon courant.",
+  "alimentation": "Omnivore à tendance algivore. Tablettes d'algues, légumes, compléments vivants ou congelés occasionnels.",
+  "reproduction": "Reproduction en aquarium très rare et difficile ; la quasi-totalité des individus commercialisés proviennent d'élevages avec stimulation hormonale.",
+  "sources": {
+    "photo": {
+      "auteur": "MerlinSenger",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fransenlipper.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/epalzeorhynchos-frenatum"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/epalzeorhynchos-frenatum"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Epalzeorhynchos_frenatum"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Epalzeorhynchos-frenatum.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Rainbow_shark"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-3273-epalzeorhynchos-frenatum.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/barbus-requin-2.jpg",
+      "legende": "Epalzeorhynchos frenatus",
+      "auteur": "Gonzalo Valenzuela",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Labeo_Frenatus.jpg"
+    },
+    "droite": {
+      "image": "images/barbus-requin-3.jpg",
+      "legende": "Epalzeorhynchos frenatus",
+      "auteur": "Gonzalo Valenzuela",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_frenatum.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

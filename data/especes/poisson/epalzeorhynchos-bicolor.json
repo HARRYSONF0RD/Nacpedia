@@ -1,0 +1,109 @@
+{
+  "nom": "Labéo bicolore",
+  "nomScientifique": "Epalzeorhynchos bicolor",
+  "accroche": "Noir profond avec une queue rouge vif, le labéo bicolore ressemble à un petit requin, d'où son surnom de « requin à queue rouge » (sans aucun lien de parenté avec eux). Endémique de la Thaïlande (bassins du Chao Phraya et du Mae Klong), il a été déclaré éteint en 1996 avant d'être retrouvé en 2011 ; tous les poissons du commerce sont issus d'élevage. Très territorial, il doit être maintenu seul de son espèce dans un grand bac.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Epalzeorhynchos",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/labeo-bicolore.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud-Est — Thaïlande centrale et ouest (bassins du Chao Phraya et du Mae Klong) ; en danger critique d'extinction à l'état sauvage",
+    "biotope": "Ruisseaux et rivières de Thaïlande ; l'espèce, déclarée éteinte en 1996, a été redécouverte en 2011."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 à 16 cm (jusqu'à 20 cm)",
+    "esperanceDeVie": "10 ans et plus (jusqu'à 15 ans)",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Femelle plus ronde et plus massive ; mâle plus fin et plus allongé."
+  },
+  "parametresEau": {
+    "volumeMinimum": "250 Litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 45 cm de base",
+    "temperature": "22 - 26 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial, plus agressif avec l'âge, surtout envers des poissons de même silhouette",
+    "tailleGroupe": "Un seul individu par bac",
+    "cohabitation": "Peut vivre en bac communautaire avec des poissons rapides, robustes et de nage différente (barbus, danios, loches). À éviter avec d'autres labéos, des poissons très sombres et des espèces timides."
+  },
+  "amenagement": "Bac long avec nombreuses cachettes (tubes, grottes, racines), plantes robustes, courant modéré ; couvercle conseillé.",
+  "alimentation": "Omnivore à forte composante algivore : algues, granulés végétaux, légumes blanchis, proies vivantes ou surgelées.",
+  "reproduction": "Reproduction assurée par des élevages professionnels ; rarement obtenue par l'amateur. Espèce « en danger critique » : acheter des poissons d'élevage.",
+  "sources": {
+    "photo": {
+      "auteur": "Astellar87",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/epalzeorhynchos-bicolor"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/epalzeorhynchos-bicolor/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Lab%C3%A9o_bicolore"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Red-tailed_black_shark"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Epalzeorhynchos-bicolor.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Epalzeorhynchos_bicolor"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015830"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2360397"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/labeo-bicolore-2.jpg",
+      "legende": "Epalzeorhynchos bicolor",
+      "auteur": "Astellar87",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor2.jpg"
+    },
+    "droite": {
+      "image": "images/labeo-bicolore-3.jpg",
+      "legende": "Epalzeorhynchos bicolor",
+      "auteur": "Caveman99 at German Wikipedia.",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

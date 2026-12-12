@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Portail Aquariophilie &amp; Terrariophilie</title>
+    <link rel="preload" href="polices/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="polices/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="transition.js"></script>
+    <link rel="stylesheet" href="style-portail.css">
+    <link rel="stylesheet" href="portail.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#3f5f4a">
+    <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
+    <link rel="apple-touch-icon" href="pwa/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Nacpedia">
+    <script src="pwa.js" defer></script>
+</head>
+<body>
+
+    <!-- Vue 1 : accueil, les grandes catégories (plus seront ajoutées plus tard) -->
+    <div id="vue-accueil">
+        <header class="site-header">
+            <p class="eyebrow">Portail passion animaux &amp; plantes</p>
+            <h1><svg class="logo" viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.5 12c3-4.5 8-5 12-2.5-1 3.5-4 6-8 6.5L5 19l1.5-7z"/><circle cx="15.5" cy="10.5" r=".6" fill="currentColor"/><path d="M2.5 9c1.5.5 2.5 1.5 4 3"/></svg>Nacpedia</h1>
+            <p class="subtitle">Choisis une passion pour explorer ses fiches.</p>
+        </header>
+
+        <div id="grille-hobbies"></div>
+
+        <footer class="pied-portail">
+            <a href="fonctionnement.html">Comment fonctionne ce site</a>
+            <span aria-hidden="true">·</span>
+            <a href="journal.html">Journal des mises à jour</a>
+        </footer>
+    </div>
+
+    <!-- Vue 2 : détail d'un hobby (ex. Aquariophilie) -->
+    <div id="vue-hobby" style="display:none;">
+        <header class="site-header">
+            <button type="button" id="btn-retour-accueil" class="retour-portail">← Retour</button>
+            <p class="eyebrow" id="hobby-eyebrow"></p>
+            <h1 id="hobby-titre"></h1>
+            <p class="subtitle" id="hobby-soustitre"></p>
+        </header>
+
+        <div id="colonnes-milieux"></div>
+    </div>
+
+    <script src="portail.js" defer></script>
+    <script src="beta.js" defer></script>
+</body>
+</html>

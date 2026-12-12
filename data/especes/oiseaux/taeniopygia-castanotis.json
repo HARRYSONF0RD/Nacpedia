@@ -1,0 +1,117 @@
+{
+  "nom": "Diamant mandarin",
+  "nomScientifique": "Taeniopygia castanotis (anciennement Taeniopygia guttata castanotis)",
+  "accroche": "Joues orange, flancs roux piquetés de blanc et poitrine zébrée de noir : le Diamant mandarin mâle est l'un des plus petits et des plus gais oiseaux d'ornement. Dans les zones arides d'Australie, il vit en bandes bruyantes qui se rassemblent autour des points d'eau et se reproduisent dès que la pluie revient. Robuste, très sociable et facile à faire nicher, il convient aux débutants, à condition d'être au moins deux dans une cage ou une volière spacieuse.",
+  "filtres": [
+    "Grégaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Estrildidae",
+  "genre": "Taeniopygia",
+  "milieu": "Oiseaux de cage et de volière",
+  "regne": "Oiseaux",
+  "type": "Diamant mandarin",
+  "image": "images/diamant-mandarin.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Australie (sauf la côte tropicale du nord et la pointe sud-est) ; l'espèce voisine Taeniopygia guttata vit aux petites îles de la Sonde",
+    "biotope": "Plaines herbeuses, brousse sèche, lisières de forêts claires et zones agricoles ; il reste toujours à proximité d'un point d'eau et se déplace en bandes selon les pluies."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 10 cm (forme sauvage) ; 11 à 12 cm pour les oiseaux d'élevage",
+    "poids": "Environ 10 à 12 g (forme sauvage) ; jusqu'à 40 g chez certains oiseaux domestiques",
+    "esperanceDeVie": "5 à 9 ans en captivité, jusqu'à 12 ans ; 2 à 3 ans seulement à l'état sauvage",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Bien marqué sur le plumage sauvage : le mâle porte des joues orange, des flancs roux tachetés de blanc et une poitrine zébrée ; la femelle est grise et unie, avec un bec orange plus clair. Chez les variétés d'élevage, le dimorphisme peut s'atténuer."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 60 cm de long pour un couple, nettement plus grande pour un groupe ; volière préférable, avec de la place pour voler horizontalement. Les cages rondes ou trop hautes sont à éviter.",
+    "temperature": "18 - 25 °C ; tolère la chaleur sèche mais craint le froid prolongé (en dessous de 10 °C, des problèmes apparaissent).",
+    "eclairage": "Lumière naturelle ou éclairage plein spectre, 10 à 12 heures de jour ; nuit calme et sombre.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé régulièrement ; sable fin ou terre dans une écuelle si les oiseaux aiment gratter.",
+    "equipement": "Plusieurs perchoirs de diamètres variés, baignoire peu profonde, nichoirs fermés ou paniers, branches de saule ou de noisetier, mangeoires multiples pour limiter les disputes."
+  },
+  "comportement": {
+    "sociabilite": "Très grégaire : à l'état sauvage il vit en bandes bruyantes et reste en couple fidèle toute l'année. Un oiseau seul dépérit ; les contacts sociaux (toilettage mutuel, chant en groupe) sont essentiels.",
+    "tailleGroupe": "Au minimum un couple ; un petit groupe de 4 à 6 oiseaux dans une volière.",
+    "cohabitation": "Peut cohabiter avec d'autres petits estrildidés pacifiques (diamants de Gould, bengalis, moineaux du Japon) dans une grande volière ; attention aux nichées nombreuses si aucun contrôle des pontes."
+  },
+  "amenagement": "Garnir la volière de branches naturelles à différents niveaux, de plusieurs mangeoires et points d'eau, de nichoirs en nombre suffisant (un par couple) et d'un coin de verdure ou de graminées. Retirer les œufs en trop si l'on ne souhaite pas de nichées répétées : les oiseaux domestiques pondent presque en permanence.",
+  "alimentation": "Granivore : mélange de graines pour exotiques (millet, alpiste) complété par des graines germées, des légumes verts, des pousses et, à l'occasion, un peu de pâtée aux œufs et des insectes pour les jeunes. Eau fraîche à volonté, os de seiche et grit. Éviter l'avocat, le chocolat, la caféine, l'alcool et les aliments très gras ou salés.",
+  "reproduction": "Maturité sexuelle vers 3-4 mois chez la femelle et 4 mois chez le mâle. Le mâle construit un nid en dôme ; la femelle pond 3 à 8 œufs, couvés à tour de rôle par les deux parents pendant environ 14 jours. Les jeunes quittent le nid entre 18 et 25 jours et reviennent y dormir quelque temps ; ils sont indépendants vers 5-6 semaines.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "JJ Harrison",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Australian_Zebra_Finch_0A2A3013.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Mandarin_d%27Australie"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Australian_zebra_finch"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zebraamadine"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Taeniopygia_castanotis"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Taeniopygia"
+      },
+      {
+        "nomSite": "Wikipédia (FR) — Diamant mandarin",
+        "lien": "https://fr.wikipedia.org/wiki/Diamant_mandarin"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4845808"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/mandarin.d.australie.html"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/finch-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/diamant-mandarin-2.jpg",
+      "legende": "Mâle sur une branche",
+      "auteur": "Ruben van Kuik",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:A_captive_finch.jpg"
+    },
+    "droite": {
+      "image": "images/diamant-mandarin-3.jpg",
+      "legende": "Mâle, plumage sauvage",
+      "auteur": "HLI-Photography",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Zebrafink_(Taeniopygia_guttata).jpg"
+    }
+  }
+}

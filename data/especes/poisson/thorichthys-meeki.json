@@ -1,0 +1,97 @@
+{
+  "nom": "Meeki",
+  "nomScientifique": "Thorichthys meeki",
+  "accroche": "Avec sa gorge qui s'embrase de rouge-orangé vif, surtout lorsqu'il se sent menacé, le Meeki (ou Firemouth) peut gonfler ses opercules comme un véritable bouclier pour intimider ses rivaux, souvent sans en venir aux mains. Il vit dans les cenotes et rivières calmes de la péninsule du Yucatán, au Mexique, où il fouille le fond sableux à la recherche de nourriture. Cichlidé relativement facile pour le groupe, il forme des couples très protecteurs envers leurs alevins.",
+  "filtres": [
+    "Territorial",
+    "Couple",
+    "Pleine eau",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Thorichthys",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/firemouth.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique centrale — péninsule du Yucatán (Mexique), Belize, nord du Guatemala",
+    "biotope": "Eaux calmes à peu courantes, cenotes, lagunes et rivières à fond sableux ou vaseux, végétation dense."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 cm (femelle) à 15-17 cm (mâle)",
+    "esperanceDeVie": "8 à 10 ans",
+    "zoneDeNage": "Pleine eau et fond",
+    "dimorphismeSexuel": "Mâle plus grand à la gorge rouge-orangé plus intense ; femelle plus petite et plus terne."
+  },
+  "parametresEau": {
+    "volumeMinimum": "250 Litres",
+    "dimensionsBacMin": "120 x 30 x 30 cm minimum",
+    "temperature": "22 - 29 °C",
+    "pH": "6.5 - 8.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Peu agressif en dehors de la reproduction, territorial à la ponte",
+    "tailleGroupe": "Maintien en couple, forme des paires monogames",
+    "cohabitation": "Compatible avec d'autres cichlidés d'Amérique centrale de taille similaire et des poissons de surface paisibles. Creuse et réaménage volontiers le décor."
+  },
+  "amenagement": "Substrat sableux ou vaseux (espèce fouisseuse), roches et racines stables, végétation robuste.",
+  "alimentation": "Omnivore fouisseur, avec une part végétale. Granulés pour cichlidés, petits crustacés, vers de vase, compléments végétaux.",
+  "reproduction": "Pondeur sur substrat découvert, très facile à reproduire, parents très protecteurs envers leurs alevins.",
+  "sources": {
+    "photo": {
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Thorichthys_meeki_-_Wilhelma_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/thorichthys-meeki"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/thorichthys-meeki"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Thorichthys_meeki"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Thorichthys-meeki.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-3616-thorichthys-meeki.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/firemouth-2.jpg",
+      "legende": "Thorichthys meeki",
+      "auteur": "Mattia Nocciola",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Thorichthys_meeki_Natural_History_Museum_University_of_Pisa.jpg"
+    },
+    "droite": {
+      "image": "images/firemouth-3.jpg",
+      "legende": "Thorichthys meeki",
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Thorichthys_meeki_-_Feuermaulbuntbarsch.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

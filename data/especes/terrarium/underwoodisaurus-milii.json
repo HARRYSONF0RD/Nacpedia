@@ -1,0 +1,115 @@
+{
+  "nom": "Gecko à queue en carotte",
+  "nomScientifique": "Underwoodisaurus milii",
+  "famille": "Carphodactylidae",
+  "genre": "Underwoodisaurus",
+  "milieu": "Reptiles",
+  "climat": "Terrarium désertique",
+  "regne": "Reptiles",
+  "type": "Gecko",
+  "image": "images/gecko-a-queue-en-carotte.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Une queue courte, épaisse et en forme de carotte, un corps parsemé de petits tubercules blancs et un cri qui ressemble à un aboiement : le Gecko à queue en carotte (ou gecko épineux) est un petit gecko terrestre robuste. Dans les régions rocheuses et semi-arides du sud de l'Australie, il passe la journée à l'abri des pierres et sort la nuit pour chasser. Calme et facile à entretenir, il convient aux débutants qui disposent d'un petit terrarium désertique.",
+  "filtres": [
+    "Solitaire",
+    "Insectivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Sud de l'Australie (du sud-ouest de l'Australie-Occidentale au sud-est du Queensland)",
+    "biotope": "Zones rocheuses, broussailles et forêts claires semi-arides ; l'animal se réfugie le jour sous les pierres et les écorces."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 12 à 14 cm queue comprise",
+    "esperanceDeVie": "Environ 10 ans ou plus en captivité (valeur indicative)",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Le mâle porte des pores préanaux visibles et un renflement à la base de la queue ; la femelle est plus discrète."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium de taille modeste, plus long que haut",
+    "temperatureJourChaud": "Zone chaude d'environ 28 à 32 °C",
+    "temperatureJourFroid": "Zone fraîche d'environ 20 à 25 °C",
+    "temperatureNuit": "Baisse nocturne notable (environ 15 à 20 °C)",
+    "hygrometrie": "Faible, avec une cachette plus humide pour les mues",
+    "uvb": "Faible (éclairage UVB facultatif)",
+    "substrat": "Substrat sec et stable (terre sableuse compactée, dalles) ; éviter le sable fin en vrac pur."
+  },
+  "comportement": {
+    "sociabilite": "Calme et peu agressif ; peut aboyer ou sauter en cas de peur.",
+    "tailleGroupe": "Un seul animal par terrarium de préférence ; deux mâles ne doivent jamais cohabiter.",
+    "cohabitation": "La cohabitation est possible entre femelles dans un espace suffisant, mais doit être surveillée."
+  },
+  "amenagement": "Décor rocheux avec cachettes sèches et une cachette humide, pierres plates stables et un point chaud modéré. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Insectivore : insectes de taille adaptée. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. Toujours disposer d'eau fraîche.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. La femelle dépose ses œufs dans un substrat légèrement humide.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce australienne : l'Australie interdit l'exportation de faune sauvage indigène ; les sujets disponibles en Europe sont issus d'élevages.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Will Brown",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Barking_Gecko_(30682568676).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Underwoodisaurus_milii"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Underwoodisaurus_milii"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Dikstaartschorsgekko"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Underwoodisaurus_milii"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2447563"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/33535"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=819427"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Underwoodisaurus&species=milii"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gecko-a-queue-en-carotte-2.jpg",
+      "legende": "Gecko à queue en carotte",
+      "auteur": "Matt from Melbourne, Australia",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Thick-tailed_Gecko_(Underwoodisaurus_milii)_(9390973818).jpg"
+    },
+    "droite": {
+      "image": "images/gecko-a-queue-en-carotte-3.jpg",
+      "legende": "Jeune individu",
+      "auteur": "Matt from Melbourne, Australia",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Thick-tailed_Gecko_(Underwoodisaurus_milii)_(8636519219).jpg"
+    }
+  }
+}

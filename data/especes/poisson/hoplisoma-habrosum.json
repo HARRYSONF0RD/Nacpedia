@@ -1,0 +1,132 @@
+{
+  "nom": "Corydoras poivre et sel",
+  "nomScientifique": "Hoplisoma habrosum (anciennement Corydoras habrosus)",
+  "famille": "Callichthyidae",
+  "genre": "Hoplisoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/corydoras-poivre-et-sel.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un petit silure cuirassé d'à peine 3,5 cm, couleur crème poivrée de points sombres : le Corydoras poivre et sel est l'un des plus petits Corydoras. Dans les lagunes, ruisseaux et prairies inondées des Llanos, aux affluents de gauche de l'Orénoque en Colombie et au Venezuela, il vit à courant faible. Paisible et grégaire, il convient aux aquariophiles qui disposent d'un petit bac rodé, en groupe d'au moins dix individus idéalement.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — Colombie et Venezuela (affluents de gauche du haut Orénoque, surtout Río Apure dans les Llanos)",
+    "biotope": "Lagunes, ruisseaux, forêts et prairies inondées des Llanos Orientales, avec peu de courant."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 3,5 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Les femelles sont plus grandes et plus larges que les mâles à maturité."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm",
+    "temperature": "20 - 26 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 10 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et grégaire.",
+    "tailleGroupe": "Groupe d'au moins 4 à 6 individus, idéalement 10 ou plus.",
+    "cohabitation": "Avec de très petits poissons paisibles ; éviter les espèces vives ou prédatrices."
+  },
+  "amenagement": "Fond de sable fin (ou gravier arrondi très propre) et quelques cachettes.",
+  "alimentation": "Omnivore fouilleur : granulés coulants et aliments vivants ou surgelés fins (vers de vase, tubifex) ; ne pas compter sur les restes des autres poissons.",
+  "reproduction": "Reproduction comme chez beaucoup de Corydoras : deux mâles ou plus par femelle ; gros changement d'eau douce et fraîche (50 à 70 %) et plus d'oxygénation ; œufs collés sur les vitres ou les plantes.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "D.W.",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_habrosus-Weibchen.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Corydoras_habrosus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Salt_and_pepper_catfish"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Marmorierter_Zwergpanzerwels"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Corydoras_habrosus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Corydoras_habrosus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Venezolaanse_dwergpantsermeerval"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Corydoras_habrosus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2342708"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/609655"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=164305"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/YPX8"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/corydoras-habrosus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Corydoras-habrosus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013766"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/corydoras-poivre-et-sel-2.jpg",
+      "legende": "Hoplisoma habrosum",
+      "auteur": "D.W.",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras-habrosus-Jungfisch-Seite.jpg"
+    },
+    "droite": {
+      "image": "images/corydoras-poivre-et-sel-3.jpg",
+      "legende": "Hoplisoma habrosum",
+      "auteur": "D.W.",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_habrosus_-_Kopf_eines_Weibchens.jpg"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "nom": "Myriophylle du Brésil",
+  "nomScientifique": "Myriophyllum aquaticum",
+  "famille": "Haloragaceae",
+  "genre": "Myriophyllum",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-myriophyllum.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "alerteUE": "Interdite de vente, de transport et de détention dans l'Union européenne depuis 2016 (règlement UE n°1143/2014, liste des espèces exotiques envahissantes préoccupantes pour l'Union) ; en France, également visée par l'arrêté du 14 février 2018.",
+  "accroche": "Avec ses verticilles de feuilles plumeuses qui émergent souvent de la surface de l'eau comme de petites fougères, le Myriophylle du Brésil est une plante spectaculaire — mais aussi l'une des plus problématiques de cette liste. Originaire du bassin amazonien où elle pousse dans les cours d'eau et mares riches en nutriments, elle s'est répandue sur tous les continents sauf l'Antarctique depuis son introduction comme plante ornementale à la fin du XIXe siècle (vers 1880 en France, dans des jardins botaniques du Bordelais). Son appétit vorace pour les nutriments et sa croissance explosive en ont fait une espèce envahissante classée préoccupante pour l'Union européenne depuis 2016, où sa vente, son transport et sa détention sont désormais interdits.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Bassin amazonien, Amérique du Sud",
+    "biotope": "Cours d'eau, étangs, lacs et canaux riches en nutriments, climats chauds."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 30 cm immergé, pousse hors de l'eau si la surface est atteinte",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tige dressée portant des verticilles de feuilles finement divisées"
+  },
+  "parametresEau": {
+    "temperature": "20 - 26 °C",
+    "pH": "6 - 8",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille fréquente pour l'empêcher de sortir de l'eau et de fleurir"
+  },
+  "compatibilite": "Espèce réglementée : interdite à la vente, au transport et à la détention dans toute l'Union européenne depuis 2016 — à ne jamais introduire dans un bac ni relâcher en milieu naturel.",
+  "fertilisation": "Pousse vite dans une eau riche en nutriments ; peu exigeante par ailleurs. Hors d'Amérique du Sud, on ne trouve que des pieds femelles : toute la propagation se fait par fragments de tiges.",
+  "multiplication": "Bouturage de tige — justement la raison de sa réglementation stricte, le moindre fragment pouvant redémarrer une nouvelle plante en milieu naturel.",
+  "sources": {
+    "photo": {
+      "auteur": "André Karwath (aka Aka)",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Myriophyllum_aquaticum_-_side_(aka).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Myriophyllum_aquaticum"
+      },
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/myriophyllum-aquaticum"
+      },
+      {
+        "nomSite": "especes-exotiques-envahissantes.fr (portail officiel français)",
+        "lien": "https://especes-exotiques-envahissantes.fr/wp-content/uploads/2020/05/200505_liste_rue_eee.pdf"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Myriophyllum_aquaticum"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-myriophyllum-2.jpg",
+      "legende": "Myriophyllum aquaticum, vue de dessus",
+      "auteur": "André Karwath (aka Aka)",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Myriophyllum_aquaticum_-_top_(aka).jpg"
+    },
+    "droite": {
+      "image": "images/plante-myriophyllum-3.jpg",
+      "legende": "Myriophyllum aquaticum",
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Myriophyllum_aquaticum_kz01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      },
+      {
+        "pays": "Royaume-Uni",
+        "interdit": [
+          "vente"
+        ],
+        "precision": "Interdite à la vente depuis avril 2014 (une des cinq plantes aquatiques invasives).",
+        "source": {
+          "nom": "Myriophyllum aquaticum (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/Myriophyllum_aquaticum"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

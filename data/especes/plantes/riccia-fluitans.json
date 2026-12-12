@@ -1,0 +1,109 @@
+{
+  "nom": "Riccia flottante",
+  "nomScientifique": "Riccia fluitans",
+  "famille": "Ricciaceae",
+  "genre": "Riccia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-riccia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un enchevêtrement de petits rubans vert vif qui flottent en tapis moelleux : la riccie flottante est une hépatique, pas une mousse. Elle vit dans les mares et les étangs, flottant souvent à la surface ou sur la vase des berges, et sert de refuge aux alevins et aux petits invertébrés. On l'aime aussi fixée sur une pierre ou un bois avec un filet, pour former un tapis d'aspect aérien.",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Régions tempérées et subtropicales — Europe, Asie, Amérique",
+    "biotope": "Mares, étangs et eaux calmes ; elle flotte en tapis dense ou pousse sur la vase des berges."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Rubans de 1 à 5 cm formant un tapis",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante ou fixée sur support",
+    "modeDeCroissance": "Thalles ramifiés en rubans entrelacés"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface ou fixée avec un filet sur un support",
+    "taille": "Éclaircir régulièrement : un tapis trop épais prive les voisines de lumière ; éviter les lentilles d'eau qui l'étouffent."
+  },
+  "compatibilite": "Parfaite pour les alevins, les crevettes et les poissons vivipares ; incompatible avec les lentilles d'eau.",
+  "fertilisation": "Besoins modérés en azote et en fer ; sensible aux algues filamenteuses.",
+  "multiplication": "Toute portion de tige ou de bourgeon peut former une nouvelle colonie.",
+  "sources": {
+    "photo": {
+      "auteur": "BerndH",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Riccia_fluitans_030911.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/riccia-fluitans"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Riccia_fluitans"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Riccia_fluitans"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Riccia_fluitans"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4SZB6"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8244689"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=15633"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/56415"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-riccia-2.jpg",
+      "legende": "Riccia fluitans",
+      "auteur": "Piotr Kuczynski",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Riccia_fluitans_1_(Piotr_Kuczynski).jpg"
+    },
+    "droite": {
+      "image": "images/plante-riccia-3.jpg",
+      "legende": "Riccia fluitans",
+      "auteur": "Stefan.lefnaer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Riccia_fluitans_sl11.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "nom": "Anolis vert",
+  "nomScientifique": "Anolis carolinensis",
+  "famille": "Dactyloidae",
+  "genre": "Anolis",
+  "milieu": "Reptiles",
+  "climat": "Terrarium tropical",
+  "regne": "Reptiles",
+  "type": "Lézard",
+  "image": "images/anolis-vert.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Vert vif ou brun selon l'humeur et la température, avec une gorge rose que le mâle déploie comme un éventail pour séduire les femelles ou impressionner ses rivaux : l'Anolis vert est un petit lézard arboricole familier, connu comme le « caméléon américain ». Dans le sud-est des États-Unis, on le voit chasser les insectes sur les murs, les clôtures et les buissons. Facile à nourrir et peu coûteux, il convient aux débutants qui disposent d'un terrarium haut et bien garni de végétation.",
+  "filtres": [
+    "Territorial",
+    "Insectivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Sud-est des États-Unis (de la Caroline du Nord à la Floride et au Texas) ; populations introduites ailleurs",
+    "biotope": "Forêts claires, lisières, jardins et zones urbaines ; l'animal vit dans la végétation et grimpe sur murs et clôtures."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 12 à 20 cm queue comprise (60 à 70 % pour la queue)",
+    "esperanceDeVie": "Environ 3 à 5 ans, parfois jusqu'à 8 ans en captivité",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle est plus grand et porte un fanon rose déployable sous la gorge ; la femelle est plus fine, avec un fanon petit ou absent."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut, aéré, garni de végétation",
+    "temperatureJourChaud": "Point chaud d'environ 30 à 32 °C",
+    "temperatureJourFroid": "Zone plus fraîche d'environ 24 à 27 °C",
+    "temperatureNuit": "Baisse nocturne douce (environ 18 à 22 °C)",
+    "hygrometrie": "Modérée avec des pulvérisations régulières (l'animal boit les gouttes d'eau)",
+    "uvb": "Modéré (éclairage UVB recommandé)",
+    "substrat": "Substrat humide et propre (terreau, fibres de coco) ; plantes vivantes appréciées."
+  },
+  "comportement": {
+    "sociabilite": "Vif et nerveux ; il supporte mal la manipulation. Les mâles sont très territoriaux entre eux.",
+    "tailleGroupe": "Un seul mâle par terrarium ; un mâle peut cohabiter avec plusieurs femelles dans un espace suffisant.",
+    "cohabitation": "Deux mâles ne doivent jamais cohabiter. Toute cohabitation doit être surveillée."
+  },
+  "amenagement": "Terrarium tropical haut avec branches, lianes, plantes denses et un point de chauffe. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Insectivore : insectes de petite taille et variés. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. L'animal boit surtout les gouttes d'eau pulvérisées.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. La femelle enfouit ses œufs dans un substrat humide.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage. Ne jamais la relâcher (espèce envahissante dans certaines régions du monde).",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Jawdagger",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:CarolinaAnole.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Anolis_carolinensis"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Anolis_carolinensis"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Rotkehlanolis"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Anolis_carolinensis"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Anolis_carolinensis"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Roodkeelanolis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Anolis_carolinensis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2466939"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/36514"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=173885"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Anolis&species=carolinensis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/anolis-vert-2.jpg",
+      "legende": "Mâle, fanon déployé",
+      "auteur": "Mgoodyear",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anolis_carolinensis_I.JPG"
+    },
+    "droite": {
+      "image": "images/anolis-vert-3.jpg",
+      "legende": "Anolis vert, portrait",
+      "auteur": "Surfer43",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Carolina_Anole_in_South_Carolina.JPG"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "nom": "Tétra cœur saignant",
+  "nomScientifique": "Megalamphodus erythrostigma (anciennement Hyphessobrycon erythrostigma)",
+  "famille": "Characidae",
+  "genre": "Megalamphodus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-c-ur-saignant.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Une tache rouge vif en forme de cœur sur le flanc, un corps rosé et des nageoires orangées : le Tétra cœur saignant est l'un des plus beaux petits characidés d'Amazonie. Dans les affluents lents, les bras morts et les lacs forestiers aux eaux teintées de tanins, il se tient parmi les racines et les branches immergées. Paisible en groupe, il convient aux aquariophiles qui disposent d'un bac rodé et acide.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — haute Amazonie (Brésil, Pérou, Colombie, du Rio Purus au bassin du Nanay)",
+    "biotope": "Affluents lents, bras morts et lacs forestiers, souvent près de racines, branches et végétation immergée ; eaux très peu minéralisées, tamponnées faiblement et brunes de tanins."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 6 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; quelques années en aquarium",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Le mâle est plus coloré avec une nageoire dorsale plus longue et pointue ; la femelle est plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 100 litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 30 cm",
+    "temperature": "21 - 28 °C",
+    "pH": "4.0 - 7.5 (de préférence acide)",
+    "gh": "1 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible ; les mâles adultes peuvent être légèrement territoriaux.",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus.",
+    "cohabitation": "Avec d'autres petits poissons paisibles d'eau douce et acide ; éviter les espèces agitées ou mordilleuses."
+  },
+  "amenagement": "Bac planté avec racines, branches et feuilles mortes ; lumière tamisée, eau douce et acide très stable.",
+  "alimentation": "Omnivore : micro-granulés, flocons, petites proies vivantes ou surgelées.",
+  "reproduction": "Pondeur en banc dans les plantes fines ; reproduction possible en eau très douce et acide ; les parents mangent les œufs.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_erythrostigma_-_Wilhelma_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/C%C5%93ur_saignant"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Bleeding_heart_tetra"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Kirschflecksalmler"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Hyphessobrycon_erythrostigma"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Hyphessobrycon_erythrostigma"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Bloedvlektetra"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hyphessobrycon_erythrostigma"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354681"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/354808"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=162874"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hyphessobrycon-erythrostigma/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-erythrostigma.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1026685"
+      },
+      {
+        "nomSite": "Animal Diversity Web",
+        "lien": "https://animaldiversity.org/accounts/Hyphessobrycon_erythrostigma/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-c-ur-saignant-2.jpg",
+      "legende": "Megalamphodus erythrostigma",
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_erythrostigma_-_Kirschflecksalmer.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-c-ur-saignant-3.jpg",
+      "legende": "Megalamphodus erythrostigma",
+      "auteur": "Francesco Loda",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_erythrostigma_-_20090109.jpeg"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "nom": "Acore graminée",
+  "nomScientifique": "Acorus gramineus",
+  "famille": "Acoraceae",
+  "genre": "Acorus",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-acorus.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles longues, étroites et légèrement recourbées forment une touffe en éventail d'un vert frais, parfois panachée de crème. L'acore graminée, ou « acore du Japon », est originaire du Japon, de Corée et d'Asie orientale, où elle pousse en eau peu profonde et dans les zones humides. Plante de pourtour de bassin ou de premier plan en aquarium d'eau fraîche, elle tolère mal la chaleur permanente.",
+  "filtres": [
+    "Premier plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie de l'Est — Japon, Corée, est de l'Asie",
+    "biotope": "Zones humides et eaux peu profondes, bords de ruisseaux ; plante semi-aquatique."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 30 cm",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Premier plan (semi-aquatique)",
+    "modeDeCroissance": "Touffe de feuilles en éventail à partir d'un rhizome"
+  },
+  "parametresEau": {
+    "temperature": "10 - 24 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ; rhizome non enterré.",
+    "fixation": "Libre dans le substrat (rhizome hors du sol)",
+    "taille": "Éclaircir les touffes ; elle tolère mal une immersion totale prolongée en eau chaude."
+  },
+  "compatibilite": "Poissons d'eau froide ou tempérée ; tolère les bacs fermés si l'eau reste fraîche.",
+  "fertilisation": "Besoins faibles.",
+  "multiplication": "Division de touffes.",
+  "sources": {
+    "photo": {
+      "auteur": "Daderot",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Acorus_gramineus_-_San_Francisco_Botanical_Garden_-_DSC00064.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Acorus_gramineus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Acorus_gramineus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Acorus_gramineus"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/9HGQ"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2873807"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=897112"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/327370"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Schmalbl%C3%A4ttriger_Kalmus"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-acorus-2.jpg",
+      "legende": "Acorus gramineus",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Acorus_gramineus_'Pusillus'_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-acorus-3.jpg",
+      "legende": "Variété panachée",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Acorus_gramineus_'Variegatus'_kz01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

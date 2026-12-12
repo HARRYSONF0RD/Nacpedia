@@ -1,0 +1,115 @@
+{
+  "nom": "Grenouille cornue de Cranwell",
+  "nomScientifique": "Ceratophrys cranwelli",
+  "famille": "Ceratophryidae",
+  "genre": "Ceratophrys",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tropical",
+  "regne": "Amphibiens",
+  "type": "Grenouille",
+  "image": "images/grenouille-cornue-de-cranwell.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Une bouche immense, un corps rond et des « cornes » au-dessus des yeux : la Grenouille cornue de Cranwell est un redoutable prédateur à l'affût, qui reste enterrée dans le sol et bondit sur tout ce qui passe à portée de bouche. Dans les zones sèches du Gran Chaco d'Amérique du Sud, elle passe de longues périodes enfouie pendant la saison sèche. Calme et sédentaire, elle convient aux amateurs qui acceptent un animal peu actif et qui mord sans hésiter.",
+  "filtres": [
+    "Solitaire",
+    "Carnivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Amérique du Sud (Gran Chaco : Argentine, Paraguay, Bolivie, Brésil)",
+    "biotope": "Zones sèches et marécageuses du Gran Chaco jusqu'à environ 700 m d'altitude ; l'animal s'enterre et se camoufle."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 8 à 13 cm, la femelle étant plus grande que le mâle",
+    "esperanceDeVie": "Environ 10 ans en captivité (valeur indicative)",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "La femelle est plus grande et plus massive ; le mâle est plus petit et a une gorge plus sombre en période de reproduction."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium de taille moyenne, plus large que haut",
+    "temperature": "Température chaude et stable, de l'ordre de 24 à 28 °C",
+    "hygrometrie": "Modérée à élevée avec un substrat humide",
+    "uvb": "Faible (éclairage UVB facultatif)",
+    "substrat": "Substrat humide et meuble permettant à l'animal de s'enterrer (terreau, fibres de coco)."
+  },
+  "parametresEau": {
+    "partAquatique": "Récipient d'eau peu profond propre",
+    "temperature": "Température de l'eau proche de celle du terrarium",
+    "pH": "Eau douce neutre (valeur indicative)",
+    "qualite": "Eau déchlorée, renouvelée régulièrement."
+  },
+  "comportement": {
+    "sociabilite": "Solitaire et agressive : elle avale tout ce qui entre dans sa bouche, y compris ses congénères.",
+    "tailleGroupe": "Un seul animal par terrarium.",
+    "cohabitation": "La cohabitation est à proscrire : les animaux se mangent entre eux."
+  },
+  "amenagement": "Terrarium avec épais substrat meuble pour s'enterrer, quelques cachettes et un bac d'eau accessible. L'humidité et la température doivent rester stables et maîtrisées.",
+  "alimentation": "Carnivore : proies vivantes de taille adaptée (insectes, vers) puis, avec l'âge, petites proies plus grosses. Ne pas surnourrir ; éviter les proies trop grosses. Des suppléments alimentaires sont à apporter lorsque cela est nécessaire.",
+  "reproduction": "Reproduction généralement simple en période de pluie simulée ; la femelle pond de nombreux œufs dans l'eau. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Reuber Brandão",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophrys_cranwelli_703695438.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Ceratophrys_cranwelli"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cranwell%27s_horned_frog"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Ceratophrys_cranwelli"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ceratophrys_cranwelli"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2424459"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/22844"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=663271"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/grenouille-cornue-de-cranwell-2.jpg",
+      "legende": "Grenouille cornue de Cranwell",
+      "auteur": "Grosscha",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophrys_ornata_(Pacman_Frog).JPG"
+    },
+    "droite": {
+      "image": "images/grenouille-cornue-de-cranwell-3.jpg",
+      "legende": "Variante albinos",
+      "auteur": "Pablo H Capovilla",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratophrys_cranwelli_126037780.jpg"
+    }
+  }
+}

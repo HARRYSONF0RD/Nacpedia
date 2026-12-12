@@ -1,0 +1,108 @@
+{
+  "nom": "Néritine fluviatile",
+  "nomScientifique": "Theodoxus fluviatilis",
+  "accroche": "Sa coquille épaisse, ornée de motifs très variés (taches, zigzags, rayures), la fait ressembler à un petit galet coloré. Elle vit sur les pierres des rivières, des fleuves et des lacs d'Europe, en eau douce comme en eau légèrement saumâtre, où elle broute le biofilm et les diatomées. Plus adaptée aux eaux fraîches et oxygénées qu'à l'aquarium tropical, elle séduit les amateurs d'eau froide.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Neritidae",
+  "genre": "Theodoxus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/theodoxus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Europe jusqu'à l'Asie centrale",
+    "biotope": "Rivières, fleuves et lacs, sur pierres et substrats durs ; eau douce ou légèrement saumâtre ; elle broute le biofilm et les diatomées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1 à 1,5 cm",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Fond, pierres",
+    "dimorphismeSexuel": "Sexes séparés ; la femelle pond des capsules d'œufs qui ne contiennent chacune qu'un seul jeune éclos."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac d'eau fraîche bien oxygéné, au moins 40 × 25 cm",
+    "temperature": "5 - 22 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "8 - 20 °dGH",
+    "kh": "6 - 14 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Groupe de plusieurs individus",
+    "cohabitation": "Compatible avec des poissons d'eau fraîche paisibles et des crevettes ; éviter les mangeurs d'escargots."
+  },
+  "amenagement": "Pierres propres pour brouter le biofilm, courant et oxygénation, eau minéralisée ; température fraîche.",
+  "alimentation": "Algivore : biofilm, diatomées et algues ; peu d'autres compléments.",
+  "reproduction": "La femelle pond des capsules d'œufs collées sur les pierres ; une capsule contient un grand nombre d'œufs mais un seul jeune en sort. Maturité sexuelle à environ 1 an.",
+  "sources": {
+    "photo": {
+      "auteur": "Lamiot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Faune_de_la_%22S%C3%A8vre_niortaise%22_Aout_2016_F.Lamiot_15.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Theodoxus_fluviatilis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Theodoxus_fluviatilis"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=153558"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Theodoxus_fluviatilis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2291444"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/56C5W"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=70178"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/151234"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/theodoxus-2.jpg",
+      "legende": "Theodoxus fluviatilis",
+      "auteur": "Lamiot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Faune_de_la_%22S%C3%A8vre_niortaise%22_Aout_2016_F.Lamiot_03.jpg"
+    },
+    "droite": {
+      "image": "images/theodoxus-3.jpg",
+      "legende": "Theodoxus fluviatilis",
+      "auteur": "Lamiot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Faune_de_la_%22S%C3%A8vre_niortaise%22_Aout_2016_F.Lamiot_18.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

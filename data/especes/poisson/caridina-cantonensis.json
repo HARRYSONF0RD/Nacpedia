@@ -1,0 +1,106 @@
+{
+  "nom": "Crevette Crystal Red",
+  "nomScientifique": "Caridina cantonensis",
+  "accroche": "Rouge vif rayé de blanc translucide, la Crystal Red est la star des élevages de crevettes : chaque individu a son motif, et les éleveurs en sélectionnent des dizaines de lignées. Elle dérive de la Caridina cantonensis, une crevette des ruisseaux du sud de la Chine, découverte sous forme rouge en 1996 par le Japonais Hisayasu Suzuki au sein de ses crevettes noires. Joyau pour aquariophiles expérimentés, elle ne pardonne ni les variations ni l'eau trop dure.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Atyidae",
+  "genre": "Caridina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "acces": "beta",
+  "image": "images/crystal-red.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Asie — sud de la Chine (région de Canton), Hong Kong, peut-être Vietnam (espèce sauvage C. cantonensis ; la forme Crystal Red est une sélection d'élevage)",
+    "biotope": "Petits ruisseaux de montagne ou de forêt, aux eaux douces et légèrement acides, claires et fraîches, riches en biofilm sur les pierres et les débris végétaux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3 cm",
+    "esperanceDeVie": "environ 18 mois à 2 ans",
+    "zoneDeNage": "Fond et végétation",
+    "dimorphismeSexuel": "Femelle plus grande et à l'abdomen plus profond ; mâle plus petit et plus fin. Les femelles portent leurs œufs sous l'abdomen."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac bien cyclé, stable, planté de mousses et de plantes ; éviter les bacs trop petits ou mal rodés",
+    "temperature": "20 - 24 °C",
+    "pH": "6.0 - 7.0",
+    "gh": "4 - 6 °dGH",
+    "kh": "0 - 2 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, grégaire",
+    "tailleGroupe": "Groupe d'au moins 10 individus",
+    "cohabitation": "Seulement avec des espèces très calmes (petits escargots, autres Caridina) ; à éviter avec tous les poissons capables de les manger. Ne pas mélanger avec des Neocaridina (croisements possibles entre variétés proches)."
+  },
+  "amenagement": "Eau douce et acide (osmose avec reminéralisation adaptée), sol actif ou neutre, mousses, racines et feuilles mortes pour le biofilm. Aucune fluctuation brutale de paramètres : changements d'eau lents.",
+  "alimentation": "Omnivore détritivore : biofilm, algues, feuilles mortes, plus granulés et aliments spécifiques pour crevettes en petite quantité.",
+  "reproduction": "Développement direct : la femelle porte les œufs plusieurs semaines sous l'abdomen, puis libère de minuscules crevettes déjà formées. La sélection des lignées demande des compétences ; les croisements non maîtrisés font perdre les couleurs.",
+  "sources": {
+    "photo": {
+      "auteur": "Bahersayana",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Caridina_cf._cantonensis_(crysta_red_shrimp).JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Caridina_cantonensis"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=586158"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5863061"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/8VK5D"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1173917"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/430054"
+      },
+      {
+        "nomSite": "Wikipédia (en italien)",
+        "lien": "https://it.wikipedia.org/wiki/Caridina_cantonensis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crystal-red-2.jpg",
+      "legende": "Femelle",
+      "auteur": "Zappster",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bienengarnele.jpg"
+    },
+    "droite": {
+      "image": "images/crystal-red-3.jpg",
+      "legende": "Caridina cantonensis",
+      "auteur": "Christophe cagé",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Caridina_cf._cantonensis_-_crystal_red_-_1_adult.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

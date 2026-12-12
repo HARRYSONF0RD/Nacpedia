@@ -1,0 +1,121 @@
+{
+  "nom": "Gobie paon",
+  "nomScientifique": "Tateurndina ocellicauda",
+  "famille": "Eleotridae",
+  "genre": "Tateurndina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/gobie-paon.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un petit corps rond aux flancs roses et jaunes, une tache bleue à la base de la queue et des rayures sur les joues : le Gobie paon est un petit poisson d'eau douce de Papouasie-Nouvelle-Guinée aux couleurs éclatantes. Dans les ruisseaux et les étangs forestiers de l'est de l'île, il vit en petits groupes lâches. Paisible et facile à faire pondre, il convient aux débutants qui disposent d'un petit bac planté.",
+  "filtres": [
+    "Grégaire",
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Océanie — Papouasie-Nouvelle-Guinée (est de l'île)",
+    "biotope": "Ruisseaux, étangs et rivières de plaine à l'est de l'île, surtout en forêt tropicale, où il nage en bancs lâches."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 7,5 cm (SL) ; mâle plus grand",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus coloré, un peu plus grand et développe une bosse nucale à la ponte ; la femelle a le ventre jaune."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 × 30 cm",
+    "temperature": "22 - 26 °C",
+    "pH": "6.5 - 7.5",
+    "gh": "5 - 10 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Un peu territorial envers ses congénères mais paisible avec les autres poissons.",
+    "tailleGroupe": "Un petit groupe, avec plus de femelles que de mâles.",
+    "cohabitation": "Avec d'autres petites espèces paisibles de Nouvelle-Guinée (poissons arc-en-ciel), des tétras, rasboras et Corydoras."
+  },
+  "amenagement": "Eau douce légèrement acide, fond sombre, végétation flottante et bois pour de nombreuses cachettes.",
+  "alimentation": "Carnivore : aliments vivants et surgelés (vers de vase, daphnies, artémias) ; aliments secs acceptés.",
+  "reproduction": "Pondeur en cavité : la femelle colle de 50 à 100 œufs au plafond ou aux parois ; le mâle les évente pendant 8 à 10 jours ; éclosion puis nage libre après 2 jours environ.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Cisamarc",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tateurndina_ocellicauda,_male.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Tateurndina_ocellicauda"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Peacock_gudgeon"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Pastellgrundel"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Tateurndina_ocellicauda"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2386263"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/613994"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=638128"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/54YY4"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/tateurndina-ocellicauda/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Tateurndina-ocellicauda.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1383558"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gobie-paon-2.jpg",
+      "legende": "Tateurndina ocellicauda",
+      "auteur": "Cisamarc",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tateurndina_ocellicauda,_male_after_lunch.jpg"
+    },
+    "droite": {
+      "image": "images/gobie-paon-3.jpg",
+      "legende": "Tateurndina ocellicauda",
+      "auteur": "Dirk Godlinski",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tateurndina_ocellicauda_male_DG.jpg"
+    }
+  }
+}

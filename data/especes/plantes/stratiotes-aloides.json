@@ -1,0 +1,136 @@
+{
+  "nom": "Aloès d'eau",
+  "nomScientifique": "Stratiotes aloides",
+  "famille": "Hydrocharitaceae",
+  "genre": "Stratiotes",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-stratiotes.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Rosette de feuilles dentées en forme de lames, évoquant un ananas, qui s'immerge l'hiver et remonte à la surface en été : l'aloès d'eau, ou « soldat d'eau », est une plante d'Europe et d'Asie du Nord-Ouest. Autrefois commune en Angleterre dans les fossés, elle est devenue plus rare. Elle convient à un bassin ou à un grand bac d'eau froide, avec une lumière forte.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Flottante",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe et nord-ouest de l'Asie",
+    "biotope": "Fossés, canaux et mares d'eau douce propre, calcaire et calme."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Rosette de 20 à 40 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Plan intermédiaire ou flottante",
+    "modeDeCroissance": "Rosette de feuilles dentées, stolons"
+  },
+  "parametresEau": {
+    "temperature": "8 - 22 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "6 - 20 °dGH",
+    "kh": "4 - 12 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis, ou fond nutritif pour les racines.",
+    "fixation": "Libre dans l'eau ou ancrée sans enterrer",
+    "taille": "Éclaircir les stolons ; retirer les feuilles mortes."
+  },
+  "compatibilite": "Poissons d'eau froide ; ne supporte pas l'eau chaude en permanence.",
+  "fertilisation": "Besoin modéré en nutriments ; eau claire et dure.",
+  "multiplication": "Stolons produisant de nouvelles rosettes ; plante dioïque.",
+  "sources": {
+    "photo": {
+      "auteur": "Jerzy Opioła",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Stratiotes_aloides_1-OB9.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Stratiotes_aloides"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Stratiotes_aloides"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Stratiotes_aloides"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/52WLH"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5329192"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=505383"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/60467"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Krebsschere"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-stratiotes-2.jpg",
+      "legende": "Stratiotes aloides",
+      "auteur": "Meneerke bloem",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Stratiotes_aloides_emerging.jpg"
+    },
+    "droite": {
+      "image": "images/plante-stratiotes-3.jpg",
+      "legende": "Stratiotes aloides",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Stratiotes_aloides_kz02.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "France (Bourgogne, Champagne-Ardenne, Franche-Comté, Île-de-France, Haute-Normandie, Nord-Pas-de-Calais)",
+        "interdit": [
+          "cueillette",
+          "arrachage",
+          "transport",
+          "vente"
+        ],
+        "precision": "Espèce protégée au niveau régional.",
+        "source": {
+          "nom": "Stratiotes aloides (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Stratiotes_aloides"
+        }
+      },
+      {
+        "pays": "Belgique",
+        "interdit": [
+          "cueillette",
+          "arrachage"
+        ],
+        "precision": "Espèce légalement protégée.",
+        "source": {
+          "nom": "Stratiotes aloides (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Stratiotes_aloides"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "nom": "Fourmi moissonneuse",
+  "nomScientifique": "Messor barbarus",
+  "famille": "Formicidae",
+  "genre": "Messor",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tempéré",
+  "regne": "Invertébrés",
+  "type": "Fourmi",
+  "image": "images/fourmi-moissonneuse.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Des colonnes d'ouvrières noires qui transportent des graines jusqu'à leur nid : la Fourmi moissonneuse est une espèce méditerranéenne réputée pour ses « pistes » permanentes et ses greniers souterrains. Dans les prairies sèches et les garrigues du sud de l'Europe et du nord de l'Afrique, elle récolte les graines et s'en nourrit toute l'année. Fascinante à observer en formicarium, elle convient aux débutants prêts à suivre une colonie qui évolue lentement.",
+  "filtres": [
+    "Grégaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Sud de l'Europe (péninsule Ibérique, sud de la France) et nord-ouest de l'Afrique",
+    "biotope": "Prairies sèches, garrigues et zones cultivées ; la colonie creuse un nid profond et suit des pistes permanentes jusqu'aux zones de récolte."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Ouvrières jusqu'à environ 8 mm (12 mm pour les plus grosses) ; reine d'environ 9 à 15 mm",
+    "esperanceDeVie": "Reine jusqu'à une vingtaine d'années ; ouvrières environ 3 à 5 ans",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Très marqué : la reine est la plus grosse ; les ouvrières sont polymorphes (petites, moyennes et grosses « soldats ») ; les mâles sont ailés et vivent peu."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Formicarium (bac à sable ou à plâtre) de taille adaptée à la colonie, avec une aire de récolte reliée",
+    "temperature": "Température douce à chaude, de l'ordre de 20 à 28 °C selon la saison",
+    "hygrometrie": "Faible à modérée avec une zone un peu plus humide pour le couvain",
+    "lumiere": "Lumière naturelle ; protéger le nid de la lumière directe",
+    "substrat": "Mélange de sable et d'argile ou formicarium en plâtre."
+  },
+  "comportement": {
+    "sociabilite": "Très sociale : colonie composée d'une reine, d'ouvrières et de couvain, avec une organisation en sous-castes.",
+    "tailleGroupe": "Une colonie avec une reine fertile ; le nombre d'ouvrières augmente avec le temps.",
+    "cohabitation": "Ne pas mélanger plusieurs colonies ; la compétition est violente."
+  },
+  "amenagement": "Formicarium sécurisé (barrière anti-évasion) avec une aire de récolte reliée, un nid dans une zone sombre et un point d'eau. L'espèce est creusante : prévoir un substrat adapté et éviter les secousses.",
+  "alimentation": "Granivore : graines variées (millet, alpiste, graines d'herbacées) et petites sources de protéines occasionnelles ; de l'eau est apportée dans un tube ou un coton humide.",
+  "reproduction": "Colonie fondée par une reine fécondée après le vol nuptial ; elle élève d'abord quelques ouvrières avant que la colonie ne grandisse lentement. Le couvain évolue en œuf, larve, nymphe et adulte.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène dans le sud de l'Europe : prélever une reine dans la nature peut être soumis à des règles locales ; privilégier une colonie issue d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Philmarin",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:M._barbarus_obrera-1.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Messor_barbarus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Messor_barbarus"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Messor_barbarus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Messor_barbarus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Oogstmier"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Messor_barbarus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1316376"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/118487"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=579901"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/fourmi-moissonneuse-2.jpg",
+      "legende": "Ouvrière",
+      "auteur": "liesvanrompaey",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Messor_barbarus_21-10-31_02_(51709714886).jpg"
+    },
+    "droite": {
+      "image": "images/fourmi-moissonneuse-3.jpg",
+      "legende": "Ouvrières avec des graines",
+      "auteur": "liesvanrompaey",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Messor_barbarus_17-09-29_01_(36899584294).jpg"
+    }
+  }
+}

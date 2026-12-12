@@ -1,0 +1,124 @@
+{
+  "nom": "Tétra de Bentos",
+  "nomScientifique": "Megalamphodus bentosi (anciennement Hyphessobrycon bentosi)",
+  "famille": "Characidae",
+  "genre": "Megalamphodus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-de-bentos.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Argenté à reflets rosés, avec une nageoire dorsale noire à bout blanc et une tache sombre derrière les ouïes : le Tétra de Bentos est un tétra de quatre à cinq centimètres. Il vit dans les affluents lents, les bras latéraux et les lacs de forêt de l'Amazone, souvent près des racines et des plantes immergées. Très paisible, il convient à un bac de communauté bien établi, en groupe d'au moins huit à dix individus, mais il exige une eau stable et impeccable.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — bas Amazone (localité type : Óbidos, Brésil) et affluents au Brésil et au Pérou",
+    "biotope": "Affluents lents, bras latéraux et lacs de forêt, souvent près de bois immergés, de racines ou de plantes aquatiques ; eau brune, très peu minéralisée et peu tamponnée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 4,5 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées",
+    "zoneDeNage": "Pleine eau et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est un peu plus petit, moins haut de corps et plus coloré que la femelle, surtout aux nageoires dorsale et anale."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 80 litres pour un groupe",
+    "dimensionsBacMin": "Bac d'au moins 90 × 30 cm",
+    "temperature": "20 - 28 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible ; le groupe forme des hiérarchies temporaires entre mâles qui rendent l'ensemble plus vivant et plus coloré.",
+    "tailleGroupe": "Au moins 8 à 10 individus, de préférence mixtes.",
+    "cohabitation": "Avec des characidés de taille similaire, des poissons-hachettes, des lebiasinidés, de petits callichthyidés ou loricariidés et de petits cichlidés non prédateurs ; il est souvent confondu avec le tétra rose (Hyphessobrycon rosaceus)."
+  },
+  "amenagement": "Bac bien planté avec fond sombre, racines et feuilles mortes pour un esprit biotope, lumière tamisée, plantes flottantes ; eau impeccable (changements d'eau hebdomadaires) ; ne jamais l'introduire dans un bac immature.",
+  "alimentation": "Omnivore : aliments secs de qualité complétés d'aliments vivants ou surgelés (larves de moustique, vers de vase, daphnies, moina).",
+  "reproduction": "Pondeur libre dispersant ses œufs sans soins parentaux ; bac de ponte faiblement éclairé avec maillage, fibres synthétiques ou plantes fines (mousse de Java) ; eau légèrement acide à neutre, température haute de la plage ; alevins nourris de micro-aliments (infusoires) puis d'artémias.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Holger Krisp",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Schmucksalmler_Hyphessobrycon_bentosi.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/T%C3%A9tra_rose"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Megalamphodus_bentosi"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Megalamphodus_bentosi"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Hyphessobrycon_bentosi"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Hyphessobrycon_bentosi"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Hyphessobrycon_bentosi"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hyphessobrycon_bentosi"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354507"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/103083"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=162867"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hyphessobrycon-bentosi/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-bentosi.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-de-bentos-2.jpg",
+      "legende": "Megalamphodus bentosi",
+      "auteur": "--Nightflyer (talk) 19:58, 7 October 2019 (UTC)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nordrhein-Westfalen,_Wuppertal,_Wikicon_2019_NIK_9364.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-de-bentos-3.jpg",
+      "legende": "Megalamphodus bentosi",
+      "auteur": "karsten_s",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_rosaceus_35474466.jpg"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "nom": "Azolla fausse-fougère",
+  "nomScientifique": "Azolla filiculoides",
+  "famille": "Salviniaceae",
+  "genre": "Azolla",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-azolla.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Cette petite fougère flottante rose, orangée ou rouge sur les bords porte dans ses feuilles une cyanobactérie qui fixe l'azote de l'air, une association ancienne qui en fait un engrais vert. Originaire des régions tempérées chaudes et tropicales des Amériques, elle s'est introduite en Europe, en Afrique du Nord, en Chine, au Japon et en Nouvelle-Zélande, où elle peut proliférer. À garder sous contrôle.",
+  "filtres": [
+    "Flottante",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amériques tempérées chaudes et tropicales (introduite en Europe, Afrique, Asie, Océanie)",
+    "biotope": "Eaux calmes et riches en nutriments ; elle couvre vite les plans d'eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1 à 2 cm par plante",
+    "vitesseCroissance": "Très rapide",
+    "positionBac": "Flottante en surface",
+    "modeDeCroissance": "Fougère flottante ramifiée, frondes minuscules en deux lobes"
+  },
+  "parametresEau": {
+    "temperature": "10 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Éclaircir en permanence ; elle peut recouvrir tout un plan d'eau en quelques mois."
+  },
+  "compatibilite": "Poissons d'eau fraîche ; mauvaise pour les plantes immergées qui manquent de lumière.",
+  "fertilisation": "Fixe l'azote atmosphérique ; très peu d'engrais.",
+  "multiplication": "Fragmentation ; bourgeons d'hiver immergés ; ne jamais la relâcher.",
+  "sources": {
+    "photo": {
+      "auteur": "Don Loarie",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Azolla_filiculoides_102288588.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Azolla_filiculoides"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Azolla_filiculoides"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Azolla_filiculoides"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2650107"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/67YM7"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=18007"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/58754"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Algenfarn"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-azolla-2.jpg",
+      "legende": "Azolla filiculoides",
+      "auteur": "Jonathan Haars",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Azolla_filiculoides_01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-azolla-3.jpg",
+      "legende": "Azolla filiculoides",
+      "auteur": "Kevin Thiele",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Azolla_filiculoides_-_Flickr_-_Kevin_Thiele.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

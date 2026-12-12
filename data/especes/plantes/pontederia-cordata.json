@@ -1,0 +1,109 @@
+{
+  "nom": "Pontédérie cordée",
+  "nomScientifique": "Pontederia cordata",
+  "famille": "Pontederiaceae",
+  "genre": "Pontederia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-pontederia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles en cœur luisantes et ses épis de fleurs bleu-violet en font une plante de bordure très décorative. La pontédérie cordée pousse dans les eaux peu profondes du Canada à l'Argentine, dans les marais, les mares et les Everglades. Plante émergente de bassin, elle supporte l'immersion partielle et s'installe vite dans un sol riche.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amériques — de l'est du Canada à l'Argentine",
+    "biotope": "Marais, bords de lacs et d'étangs, eaux peu profondes ; plante émergente."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 100 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan, plante de bordure",
+    "modeDeCroissance": "Tiges dressées à feuilles cordiformes, rhizome"
+  },
+  "parametresEau": {
+    "temperature": "10 - 30 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat (en eau de 5 à 30 cm)",
+    "taille": "Couper les tiges fanées ; diviser les touffes."
+  },
+  "compatibilite": "Poissons de bassin ; les racines offrent des abris.",
+  "fertilisation": "Engrais racinaire régulier.",
+  "multiplication": "Division du rhizome, graines.",
+  "sources": {
+    "photo": {
+      "auteur": "Malcolm Manners",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pickerelweed,_Pontederia_cordata_(50228588893).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pont%C3%A9d%C3%A9rie_%C3%A0_feuilles_en_c%C5%93ur"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Pontederia_cordata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pontederia_cordata"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4LTW3"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2766030"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42620"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/52599"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Herzbl%C3%A4ttriges_Hechtkraut"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-pontederia-2.jpg",
+      "legende": "Pontederia cordata",
+      "auteur": "Cephas",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pontederia_cordata_1_PP.jpg"
+    },
+    "droite": {
+      "image": "images/plante-pontederia-3.jpg",
+      "legende": "Pontederia cordata",
+      "auteur": "Frank Vincentz",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pontederia_cordata_01_ies.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

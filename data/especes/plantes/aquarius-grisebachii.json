@@ -1,0 +1,109 @@
+{
+  "nom": "Echinodorus grisebachii",
+  "nomScientifique": "Aquarius grisebachii (anciennement Echinodorus grisebachii)",
+  "famille": "Alismataceae",
+  "genre": "Aquarius",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-echinodorus-grisebachii.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses grandes feuilles lancéolées, qui peuvent atteindre 60 cm, en font l'« épée amazone » classique des aquariums spacieux. Elle pousse dans les marais et les eaux calmes de l'Amérique centrale et du Sud, de Cuba au Brésil et à la Bolivie. Gourmande par les racines, elle demande un grand bac et un substrat riche, et gagne à être placée en solitaire au centre ou en arrière-plan.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique centrale et du Sud — de Cuba à la Bolivie et au Brésil",
+    "biotope": "Marais, fossés et cours d'eau calmes, plante de sol fortement nutritif, en eau douce."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "40 à 60 cm de feuilles, jusqu'à 50 cm de large",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan (plante solitaire)",
+    "modeDeCroissance": "Rosette de grandes feuilles émise depuis un rhizome puissant"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif épais (au moins 8 cm) avec engrais racinaire.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les vieilles feuilles à la base ; éviter les feuilles flottantes qui font de l'ombre aux voisines."
+  },
+  "compatibilite": "Bonne avec les poissons paisibles ; les cichlidés fouisseurs peuvent la déraciner. Le bac doit être spacieux.",
+  "fertilisation": "Grande consommatrice d'engrais racinaire ; compléter en fer et micro-éléments dans l'eau.",
+  "multiplication": "Se propage par hampes florales qui portent de petites plantes filles à marcotter.",
+  "sources": {
+    "photo": {
+      "auteur": "Brianza2008",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Echinozziodestateyeah.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Echinodorus_grisebachii"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Echinodorus_grisebachii"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Aquarius_grisebachii"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6DVKL"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5328812"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/356233"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Grisebachs_Schwertpflanze"
+      },
+      {
+        "nomSite": "Wikipédia (en italien)",
+        "lien": "https://it.wikipedia.org/wiki/Aquarius_grisebachii"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-echinodorus-grisebachii-2.jpg",
+      "legende": "Aquarius grisebachii",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Echinodorus_grisebachii_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-echinodorus-grisebachii-3.jpg",
+      "legende": "Aquarius grisebachii",
+      "auteur": "Fan Wen",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Echinodorus_grisebachii_-_flower_view_01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

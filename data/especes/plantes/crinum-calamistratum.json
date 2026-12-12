@@ -1,0 +1,104 @@
+{
+  "nom": "Crinum calamistratum",
+  "nomScientifique": "Crinum calamistratum",
+  "famille": "Amaryllidaceae",
+  "genre": "Crinum",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-crinum-calamistratum.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses longues feuilles étroites et frisées sortent d'un gros bulbe pareil à un oignon et peuvent dépasser deux mètres dans la nature. Cette plante du Cameroun, découverte en 1948, pousse dans une rivière temporaire. Élégante et lente, elle convient aux grands bacs, au fond ou au centre.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière faible",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Afrique centrale — Cameroun (région de Kumba) ; aire naturelle peu connue",
+    "biotope": "Rivière éphémère ; plante aquatique à bulbe."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "60 à 100 cm en aquarium ; feuilles pouvant dépasser 2 m dans la nature",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Bulbe d'où partent de longues feuilles frisées"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "2 - 8 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Planter le bulbe en laissant le haut à l'air, sans l'enterrer complètement.",
+    "taille": "Retirer les feuilles abîmées ; éviter de déplacer la plante."
+  },
+  "compatibilite": "Poissons paisibles ; évite les fouisseurs et les gros brouteurs.",
+  "fertilisation": "Engrais radiculaire.",
+  "multiplication": "Bulbilles et drageons.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Crinum_calamistratum_kz03.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Crinum_calamistratum"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Crinum_calamistratum"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2853952"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/817532"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/ZGPM"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000764439"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/932906-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-crinum-calamistratum-2.jpg",
+      "legende": "Crinum calamistratum",
+      "auteur": "Daderot",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Crinum_calamistratum_-_Victoriahuset,_Bergianska_tr%C3%A4dg%C3%A5rden_-_Stockholm,_Sweden_-_DSC00286.JPG"
+    },
+    "droite": {
+      "image": "images/plante-crinum-calamistratum-3.jpg",
+      "legende": "Crinum calamistratum",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Crinum_calamistratum_kz02.jpg"
+    }
+  }
+}

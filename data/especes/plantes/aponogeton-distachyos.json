@@ -1,0 +1,109 @@
+{
+  "nom": "Aponogeton à deux épis",
+  "nomScientifique": "Aponogeton distachyos",
+  "famille": "Aponogetonaceae",
+  "genre": "Aponogeton",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-aponogeton-distachyos.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses fleurs blanches en forme de fourchette à deux épis, parfumées de vanille, flottent sur des feuilles ovales parfois marbrées. L'aponogeton à deux épis (« waterblommetjie ») est originaire du Cap-Occidental et du Mpumalanga, en Afrique du Sud, où il pousse dans des mares qui s'assèchent en été. Il fleurit surtout en automne et en hiver dans les régions tempérées chaudes.",
+  "filtres": [
+    "Arrière-plan",
+    "Flottante",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Afrique du Sud — Cap-Occidental et Mpumalanga (introduit dans de nombreuses régions)",
+    "biotope": "Mares et vleis temporaires qui s'assèchent en été et se remplissent à l'automne."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles de 6 à 25 cm, pétioles jusqu'à 1 m",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan (plante de bassin)",
+    "modeDeCroissance": "Tubercule rhizomateux, feuilles flottantes ovales, épis floraux en fourche"
+  },
+  "parametresEau": {
+    "temperature": "5 - 22 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "4 - 18 °dGH",
+    "kh": "3 - 12 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Terreau riche en pot.",
+    "fixation": "Plantée en pot de 20 à 50 cm de profondeur",
+    "taille": "Retirer les feuilles fanées ; la plante peut entrer en dormance estivale."
+  },
+  "compatibilite": "Poissons de bassin ; sensible à la chaleur estivale intense.",
+  "fertilisation": "Engrais racinaire modéré.",
+  "multiplication": "Division du tubercule ; graines.",
+  "sources": {
+    "photo": {
+      "auteur": "Dwergenpaartje",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aponogeton_distachyos_Flipphi_2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Aponogeton_distachyos"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Aponogeton_distachyos"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Aponogeton_distachyos"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5328593"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5VP92"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38980"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/75490"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Zwei%C3%A4hrige_Wasser%C3%A4hre"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-aponogeton-distachyos-2.jpg",
+      "legende": "Aponogeton distachyos",
+      "auteur": "Dwergenpaartje",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aponogeton_distachyos_Flipphi_3.jpg"
+    },
+    "droite": {
+      "image": "images/plante-aponogeton-distachyos-3.jpg",
+      "legende": "Aponogeton distachyos",
+      "auteur": "Greenplanet.co.za",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aponogeton_distachyos_flower.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

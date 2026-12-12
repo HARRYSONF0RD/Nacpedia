@@ -1,0 +1,133 @@
+{
+  "nom": "Acara bleu",
+  "nomScientifique": "Andinoacara pulcher (anciennement Aequidens pulcher)",
+  "famille": "Cichlidae",
+  "genre": "Andinoacara",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/acara-bleu.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un corps trapu bleu-gris barré de sombre, avec des reflets bleu-vert sur les opercules : l'Acara bleu est un cichlidé sud-américain qui fait partie des classiques de l'aquariophilie. Dans les eaux troubles et les ruisseaux clairs de Trinité-et-Tobago et du Venezuela, il fouille le fond à la recherche de proies. Robuste et facile à faire pondre, il convient aux débutants disposant d'un grand bac.",
+  "filtres": [
+    "Couple",
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — Trinité-et-Tobago et nord du Venezuela (espèce introduite ailleurs)",
+    "biotope": "Eaux très variées : marais et eaux troubles calmes, mais aussi ruisseaux et rivières claires."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 15 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus grand, avec des nageoires plus longues et pointues ; la femelle est plus petite et plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 150 litres pour un couple",
+    "dimensionsBacMin": "Bac d'au moins 120 × 30 cm pour un couple",
+    "temperature": "22 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 25 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Plutôt paisible mais territorial à la reproduction.",
+    "tailleGroupe": "Un couple, ou un petit groupe dans un très grand bac.",
+    "cohabitation": "Avec des poissons de taille comparable et de caractère paisible ; éviter les petites espèces (proies)."
+  },
+  "amenagement": "Fond de sable, racines et plantes flottantes ; les plantes enracinées sont souvent déterrées. Filtration efficace et eau de bonne qualité (espèce sensible à l'eau dégradée).",
+  "alimentation": "Surtout carnivore : vers de vase, artémias, moules, crevettes et vers de terre, ainsi que la plupart des aliments secs.",
+  "reproduction": "Pondeur sur substrat : œufs déposés sur une pierre plate ; les deux parents gardent la ponte (jusqu'à 500 œufs d'après Wikipédia) puis les alevins, qui acceptent des nauplies d'artémias.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Andinoacara_pulcher_spec._neonblue.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Andinoacara_pulcher"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Blue_acara"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Blaupunktbuntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Andinoacara_pulcher"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Andinoacara_pulcher"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Aequidens_pulcher"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Andinoacara_pulcher"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7525430"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/607397"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169837"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/DQDJ"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/andinoacara-pulcher/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Andinoacara-pulcher.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991177"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/acara-bleu-2.jpg",
+      "legende": "Andinoacara pulcher",
+      "auteur": "Emőke Dénes",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cichlide_species_1.jpg"
+    },
+    "droite": {
+      "image": "images/acara-bleu-3.jpg",
+      "legende": "Andinoacara pulcher",
+      "auteur": "Gpkp",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fishes_at_Shri_Bande_Mahakali_Temple_(2024)_21.jpg"
+    }
+  }
+}

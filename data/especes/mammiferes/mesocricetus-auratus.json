@@ -1,0 +1,89 @@
+{
+  "nom": "Hamster doré",
+  "nomScientifique": "Mesocricetus auratus",
+  "accroche": "Avec ses abajoues qui se gonflent comme de petits ballons de provisions et sa truffe rose toujours en mouvement, le Hamster doré est l'un des compagnons les plus attachants à observer. Tous les hamsters dorés domestiques descendent d'une femelle et de ses 12 petits capturés en 1930 près d'Alep, en Syrie, par des chercheurs de l'Université hébraïque de Jérusalem. Nocturne et strictement solitaire, il vit seul dans une grande cage où il peut creuser et courir : un premier animal idéal, à condition de le laisser dormir le jour.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Omnivore",
+    "Nocturne"
+  ],
+  "famille": "Cricetidae",
+  "genre": "Mesocricetus",
+  "milieu": "Rongeurs",
+  "regne": "Mammifères",
+  "type": "Hamster",
+  "image": "images/hamster-dore.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Syrie (plateau d'Alep) et sud de la Turquie",
+    "biotope": "Steppes semi-désertiques et zones agricoles, près des points d'eau et des cultures de légumineuses ; il vit dans un terrier qui le protège de la chaleur et des prédateurs."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "13 à 18 cm",
+    "poids": "100 à 150 g (la femelle est souvent plus grosse que le mâle)",
+    "esperanceDeVie": "2 à 3 ans en moyenne, rarement plus",
+    "activite": "Nocturne et crépusculaire : actif surtout la nuit, dort le jour dans son terrier",
+    "dimorphismeSexuel": "Peu visible à première vue ; le sexe se détermine surtout par la distance entre l'anus et les organes génitaux (plus grande chez le mâle)."
+  },
+  "parametresHabitat": {
+    "logement": "100 x 50 cm au sol et 50 cm de haut au minimum (recommandation reprise par la PDSA et la Blue Cross), avec 25 cm de substrat ou plus pour pouvoir creuser",
+    "temperature": "18 - 24 °C",
+    "eclairage": "Alternance naturelle jour/nuit, à l'abri du soleil direct et du bruit pendant la journée",
+    "substrat": "Litière épaisse peu poussiéreuse (papier ou copeaux dépoussiérés), assez profonde pour qu'il creuse des galeries",
+    "equipement": "Roue pleine (sans barreaux) de 30 cm de diamètre minimum, cachette, tunnels, bac à sable, branches à ronger"
+  },
+  "comportement": {
+    "sociabilite": "Strictement solitaire et territorial : il défend son terrier et peut devenir agressif envers tout congénère qui y entre.",
+    "tailleGroupe": "Un seul hamster par cage, dès le sevrage et pour toute sa vie.",
+    "cohabitation": "Ne jamais le faire cohabiter avec un autre hamster ni avec un autre animal. Le manipuler en douceur et plutôt en soirée : il est réveillé en pleine période de sommeil le jour."
+  },
+  "amenagement": "Plusieurs cachettes et tunnels pour retrouver l'impression d'un terrier, une épaisse couche de litière pour creuser, une roue de bonne taille pour dépenser son énergie nocturne et des bois à ronger pour user ses incisives, qui poussent toute sa vie.",
+  "alimentation": "Omnivore : mélange de graines et de céréales adapté aux hamsters, complété de légumes frais et, en petite quantité, de protéines animales (insectes séchés, vers de farine). Il remplit ses abajoues pour stocker ses provisions dans son terrier.",
+  "reproduction": "Gestation courte de 16 à 18 jours, portées de 6 à 12 petits en général (jusqu'à 16), sevrage vers 21 jours. Les femelles sont fertiles très tôt (vers 4 semaines) : ne pas lancer de reproduction sans projet sérieux, la femelle ne tolérant le mâle que le temps de l'accouplement.",
+  "sources": {
+    "photo": {
+      "auteur": "Lo",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hamster_in_the_yard.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Hamster_dor%C3%A9"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Golden_hamster"
+      },
+      {
+        "nomSite": "Merck Veterinary Manual",
+        "lien": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rodents/hamsters"
+      },
+      {
+        "nomSite": "RSPCA",
+        "lien": "https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters"
+      },
+      {
+        "nomSite": "Wikipédia (EN, Hamster cage)",
+        "lien": "https://en.wikipedia.org/wiki/Hamster_cage"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/hamster-dore-2.jpg",
+      "legende": "Mesocricetus auratus",
+      "auteur": "Tux",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hamster_im_Gras.jpg"
+    },
+    "droite": {
+      "image": "images/hamster-dore-3.jpg",
+      "legende": "Variété dappled récessif",
+      "auteur": "Hathorhamstery",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Recessive_Dappled_Syrian_Hamster.jpg"
+    }
+  }
+}

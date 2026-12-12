@@ -1,0 +1,109 @@
+{
+  "nom": "Crevette africaine à éventails",
+  "nomScientifique": "Atya gabonensis",
+  "accroche": "Imposante pour une crevette (jusqu'à 15 cm), la crevette africaine à éventails n'a pas de pinces : elle brasse l'eau avec deux « éventails » de poils qui capturent les particules en suspension, d'où ses noms de crevette-balai ou « vampire ». Elle vit dans les cours d'eau d'Afrique de l'Ouest, du Sénégal au Congo, où elle se poste en plein courant. Pacifique mais exigeante sur le courant et la nourriture, elle convient à un grand bac bien établi.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Filtreur"
+  ],
+  "famille": "Atyidae",
+  "genre": "Atya",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "acces": "beta",
+  "image": "images/atya-gabonensis.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Afrique de l'Ouest — du Sénégal à la République démocratique du Congo (les signalements en Amérique du Sud correspondent à une autre espèce)",
+    "biotope": "Cours d'eau courants, bien oxygénés, où elle se poste sur les pierres et racines pour filtrer les particules du courant."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 15 cm",
+    "esperanceDeVie": "Plusieurs années (jusqu'à 5 ans selon les sources)",
+    "zoneDeNage": "Fond et décor, poste en plein courant",
+    "dimorphismeSexuel": "Femelle plus grande et plus massive que le mâle ; la couleur (du blanc crémeux au brun rouille ou au bleu foncé) varie selon l'individu et les mues."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Grand bac avec courant, au moins 80 × 40 cm de base",
+    "temperature": "23 - 29 °C",
+    "pH": "6.5 - 7.8",
+    "gh": "5 - 12 °dGH",
+    "kh": "3 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Pacifique et sociable",
+    "tailleGroupe": "Un ou plusieurs individus ; groupe possible dans un grand bac",
+    "cohabitation": "Convient aux poissons paisibles et plus grands que ses pattes. Très sensible au cuivre et aux traitements médicamenteux."
+  },
+  "amenagement": "Courant modéré à fort, roches et racines pour se poster, cachettes pour la mue, eau très propre et bien oxygénée.",
+  "alimentation": "Filtreur omnivore : particules en suspension, plancton, poudre de spiruline et aliments finement broyés à distribuer près de lui ; s'il se met à gratter le sol, il ne mange pas assez.",
+  "reproduction": "Le développement passe par des larves qui ont besoin d'eau saumâtre pour survivre : la reproduction en eau douce n'est pas obtenue en aquarium. Les animaux proposés sont prélevés dans la nature.",
+  "sources": {
+    "photo": {
+      "auteur": "Citron",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Atyagabonensis.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/crustacea/atya-gabonensis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Atya_gabonensis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Atya_gabonensis"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=240816"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2223031"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/8V6XS"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97273"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/434587"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/atya-gabonensis-2.jpg",
+      "legende": "Atya gabonensis",
+      "auteur": "Citron",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Atya_gabonensis.JPG"
+    },
+    "droite": {
+      "image": "images/atya-gabonensis-3.jpg",
+      "legende": "Atya gabonensis",
+      "auteur": "Ursus sapien",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Atya_gabonensis_trio.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

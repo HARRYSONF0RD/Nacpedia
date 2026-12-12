@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra flamme",
+  "nomScientifique": "Hyphessobrycon flammeus",
+  "famille": "Characidae",
+  "genre": "Hyphessobrycon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-flamme.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "La moitié arrière de son corps rougeoie comme une flamme tandis que l'avant reste argenté, barré de deux traits sombres : le tétra flamme (ou tétra de Rio) est un classique des bacs plantés. Il vit dans les rivières et ruisseaux peu profonds du sud-est du Brésil (région de Rio de Janeiro et de São Paulo), mais il a fortement décliné à l'état sauvage. Robuste et pacifique, c'est un excellent poisson pour débuter.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — sud-est du Brésil (Rio de Janeiro et São Paulo)",
+    "biotope": "Rivières et ruisseaux peu profonds (moins de 50 cm) à courant lent, végétalisés ; il a fortement régressé dans la nature."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2,5 à 4 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Mâle avec l'extrémité noire des nageoires anale et pelviennes ; femelle plus ronde et sans noir."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base",
+    "temperature": "20 - 26 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "1 - 12 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, grégaire",
+    "tailleGroupe": "Banc d'au moins 8 individus",
+    "cohabitation": "Excellent avec des espèces calmes de petite taille ; éviter les poissons très vifs ou agressifs."
+  },
+  "amenagement": "Bac bien planté avec espace de nage, substrat sombre, racines ; filtration douce.",
+  "alimentation": "Omnivore : flocons, micro-granulés, petites proies vivantes ou surgelées.",
+  "reproduction": "Pondeur en banc qui disperse ses œufs dans les plantes fines, en eau douce et acide ; parents à retirer après la ponte.",
+  "sources": {
+    "photo": {
+      "auteur": "PiaH",
+      "licence": "CC BY 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_flammeus_2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-flammeus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hyphessobrycon-flammeus/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/T%C3%A9tra_de_Rio"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Flame_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-flammeus.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hyphessobrycon_flammeus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016408"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354538"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-flamme-2.jpg",
+      "legende": "Hyphessobrycon flammeus",
+      "auteur": "Mosasaurus",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_flammeus_3.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-flamme-3.jpg",
+      "legende": "Hyphessobrycon flammeus",
+      "auteur": "Graf zu Pappenheim",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_flammeus_5.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

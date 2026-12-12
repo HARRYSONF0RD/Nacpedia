@@ -1,0 +1,110 @@
+{
+  "nom": "Crevette d'eau douce européenne",
+  "nomScientifique": "Atyaephyra desmarestii",
+  "accroche": "Cette petite crevette translucide à la livrée discrète se rencontre dans la plupart des cours d'eau d'Europe centrale et méridionale, notamment en France, loin des couleurs vives des crevettes tropicales. Très présente dans les eaux fraîches et calmes, elle s'adapte à un aquarium d'eau froide ou tempérée. Elle convient à un bac d'eau fraîche, mais sa reproduction en bac reste délicate.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Atyidae",
+  "genre": "Atyaephyra",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "acces": "beta",
+  "image": "images/atyaephyra.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Europe centrale et méridionale, présente aussi en Afrique du Nord (absente du Royaume-Uni et du Danemark)",
+    "biotope": "Cours d'eau, canaux et plans d'eau calmes, parmi les plantes et les débris végétaux ; eaux douces à légèrement dures."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm",
+    "esperanceDeVie": "environ 2 ans",
+    "zoneDeNage": "Fond, plantes et racines",
+    "dimorphismeSexuel": "Femelle plus grande et plus ronde, portant les œufs sous l'abdomen."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac planté avec cachettes",
+    "temperature": "12 - 24 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "8 - 18 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, grégaire",
+    "tailleGroupe": "Groupe d'au moins 8 à 10 individus",
+    "cohabitation": "Avec des poissons d'eau fraîche petits et calmes (vairons, petits cyprinidés) ; attention aux espèces plus grandes qui la mangent."
+  },
+  "amenagement": "Plantes et mousses, racines et pierres ; filtration douce et eau bien oxygénée ; bac peu chauffé.",
+  "alimentation": "Omnivore : détritus, algues, biofilm, plus petits granulés ou aliments spécifiques pour crevettes.",
+  "reproduction": "Difficile à réaliser en bac : les femelles portent les œufs mais le développement larvaire est plus délicat que chez les crevettes à développement direct (Neocaridina). Les résultats sont rares en aquarium amateur.",
+  "sources": {
+    "photo": {
+      "auteur": "Duarte Frade",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Atyaephyra_desmarestii_1687661.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/crustacea/atyaephyra-desmarestii"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Atyaephyra_desmarestii"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Atyaephyra_desmarestii"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=240817"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4309705"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/8VJSN"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1173860"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/366174"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/atyaephyra-2.jpg",
+      "legende": "Atyaephyra desmarestii",
+      "auteur": "Laura FLAMME",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hippolyte_desmarestii_(MNHN-IU-2009-2273).jpeg"
+    },
+    "droite": {
+      "image": "images/atyaephyra-3.jpg",
+      "legende": "Atyaephyra desmarestii",
+      "auteur": "Laura FLAMME",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hippolyte_desmarestii_(MNHN-IU-2009-2272).jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

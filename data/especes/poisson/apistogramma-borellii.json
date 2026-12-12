@@ -1,0 +1,132 @@
+{
+  "nom": "Apistogramma de Borelli",
+  "nomScientifique": "Apistogramma borellii",
+  "famille": "Cichlidae",
+  "genre": "Apistogramma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/apistogramma-de-borelli.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un petit cichlidé nain jaune et bleu au dos parfois orangé, au caractère paisible : l'Apistogramma de Borelli est aussi appelé « parapluie » à cause de sa grande nageoire dorsale. Il vit dans les ruisseaux et affluents du bassin du Rio Paraguay et du bas Paraná, dans le sud du Brésil, en Argentine et en Uruguay. Facile à vivre, il convient aux aquariophiles qui disposent d'un petit bac soigné.",
+  "filtres": [
+    "Couple",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — sud du Brésil, Paraguay, nord de l'Argentine et Uruguay (bassins du Rio Paraguay, bas Paraná et Uruguay)",
+    "biotope": "Ruisseaux et affluents du Rio Paraguay et du bas Rio Paraná."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Mâle environ 6,5 cm, femelle environ 5 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; quelques années en aquarium",
+    "zoneDeNage": "Fond et près des cachettes",
+    "dimorphismeSexuel": "Le mâle est plus grand, plus coloré, avec une nageoire dorsale plus haute ; la femelle est plus petite et jaune pendant la garde des œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres pour un couple",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm pour un couple ; plus grand pour un groupe",
+    "temperature": "20 - 26 °C",
+    "pH": "5.0 - 8.0 (de préférence 6.0 - 7.5)",
+    "gh": "1 - 15 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible ; le mâle défend un territoire autour de la grotte de ponte.",
+    "tailleGroupe": "Un mâle avec plusieurs femelles, ou un couple.",
+    "cohabitation": "Compatible avec de petits poissons paisibles ; préférer des sujets nés en captivité en bac de communauté."
+  },
+  "amenagement": "Sable fin, racines et branches, feuilles mortes (hêtre, chêne, catappa) et nombreuses cachettes (pots, tubes).",
+  "alimentation": "Carnivore : aliments vivants et surgelés (artémias, daphnies, vers de vase), granulés fins pour cichlidés nains.",
+  "reproduction": "Pondeur en caverne : la femelle garde les œufs (une trentaine d'heures avant l'éclosion) et les alevins ; le mâle protège le territoire.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Dornenwolf (https://www.flickr.com/photos/gartenfreuden/)",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Apistogramma_borellii_%22Opal%22_male.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Apistogramma_borellii"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Apistogramma_borellii"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Borellis_Zwergbuntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Apistogramma_borellii"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Apistogramma_borellii"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Borelli%27s_dwergcichlide"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Apistogramma_borellii"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2371268"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/611208"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169866"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5VNMP"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/apistogramma-borellii/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Apistogramma-borellii.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014998"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/apistogramma-de-borelli-2.jpg",
+      "legende": "Apistogramma borellii",
+      "auteur": "Leo-nie-weh-oh",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Apistogramma_borelli_opal.JPG"
+    },
+    "droite": {
+      "image": "images/apistogramma-de-borelli-3.jpg",
+      "legende": "Apistogramma borellii",
+      "auteur": "Gordon Axmann",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Apistogramma_borellii.jpg"
+    }
+  }
+}

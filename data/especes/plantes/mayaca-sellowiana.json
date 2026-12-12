@@ -1,0 +1,104 @@
+{
+  "nom": "Mayaca sellowiana",
+  "nomScientifique": "Mayaca sellowiana",
+  "famille": "Mayacaceae",
+  "genre": "Mayaca",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-mayaca-sellowiana.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses tiges fines garnies de feuilles minuscules en forme d'aiguilles font des petits buissons verts légers. Elle est originaire d'Amérique tropicale, du Costa Rica à l'Argentine. Plutôt lente et exigeante en lumière, elle convient aux aquariophiles qui disposent d'un bac bien éclairé.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amérique tropicale — du Costa Rica à l'Argentine (Amazonie, Orénoque, Colombie, Équateur, Guyane, Paraguay, etc.)",
+    "biotope": "Eaux calmes et zones humides ; plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 30 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tiges fines à feuilles minuscules en aiguilles"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "5.0 - 7.0",
+    "gh": "1 - 8 °dGH",
+    "kh": "1 - 4 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat fin et acide.",
+    "fixation": "Plantée en petits bouquets.",
+    "taille": "Tailler les tiges pour les ramifier."
+  },
+  "compatibilite": "Poissons et crevettes paisibles.",
+  "fertilisation": "Engrais liquide complet et CO2.",
+  "multiplication": "Boutures de tige.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Andrés González",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mayaca_sellowiana_15.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Mayaca_sellowiana"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Mayaca_sellowiana"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2707884"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/842650"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3YH4Z"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000470846"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/565399-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-mayaca-sellowiana-2.jpg",
+      "legende": "Mayaca sellowiana",
+      "auteur": "Edson Luis Fabro Gasperin",
+      "licence": "CC BY-SA (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/37982138"
+    },
+    "droite": {
+      "image": "images/plante-mayaca-sellowiana-3.jpg",
+      "legende": "Mayaca sellowiana",
+      "auteur": "Yoannis Domínguez",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/285273697"
+    }
+  }
+}

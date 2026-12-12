@@ -1,0 +1,108 @@
+{
+  "nom": "Hydrocotyle à fleurs blanches",
+  "nomScientifique": "Hydrocotyle sibthorpioides",
+  "famille": "Araliaceae",
+  "genre": "Hydrocotyle",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-hydrocotyle-sibthorpioides.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses petites feuilles rondes et dentelées, portées par de fines tiges rampantes, forment des tapis légers. Cette petite plante est originaire d'Asie du Sud-Est et se répand aux États-Unis et ailleurs ; elle est aussi utilisée en médecine traditionnelle en Asie. Facile, elle convient aux débutants qui veulent un premier plan léger.",
+  "filtres": [
+    "Premier plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est et Asie de l'Est ; introduite et naturalisée dans d'autres régions",
+    "biotope": "Pelouses humides, bords d'eau et zones humides ; plante amphibie à tiges rampantes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 10 cm de hauteur",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Tiges rampantes à feuilles rondes"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Sable ou gravier fin légèrement nutritif.",
+    "fixation": "Plantée en petits bouquets ; les tiges rampent au sol.",
+    "taille": "Tailler pour garder un tapis ras ; ne jamais la jeter dans la nature."
+  },
+  "compatibilite": "Poissons et crevettes paisibles.",
+  "fertilisation": "Engrais liquide léger.",
+  "multiplication": "Boutures de tige : se multiplie très facilement.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Vengolis",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocotyle_sibthorpioides_6129.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Hydrocotyle_sibthorpioides"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hydrocotyle_sibthorpioides"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3034604"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/128684"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=29521"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3N6R9"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000726583"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/843698-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hydrocotyle-sibthorpioides-2.jpg",
+      "legende": "Hydrocotyle sibthorpioides",
+      "auteur": "Dinkun Chen",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocotyle_sibthorpioides_in_China.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hydrocotyle-sibthorpioides-3.jpg",
+      "legende": "Hydrocotyle sibthorpioides",
+      "auteur": "Vengolis",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sibthorpioides_03457.jpg"
+    }
+  }
+}

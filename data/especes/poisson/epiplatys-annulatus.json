@@ -1,0 +1,108 @@
+{
+  "nom": "Killi clown",
+  "nomScientifique": "Epiplatys annulatus",
+  "accroche": "Quatre larges bandes noires sur un corps clair, et un mâle à la queue prolongée en pointe, d'où ses noms de killi clown ou « rocket killi ». Il habite les basses terres côtières d'Afrique de l'Ouest, en Guinée, en Sierra Leone et au Liberia, dans des eaux douces et acides, au milieu des plantes. Petit, paisible mais parfois farouche, il se garde dans un bac planté qui reste calme.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Carnivore"
+  ],
+  "famille": "Nothobranchiidae",
+  "genre": "Epiplatys",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/killi-clown.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Afrique de l'Ouest — basses terres côtières de Guinée, Sierra Leone et Liberia",
+    "biotope": "Eaux douces calmes des plaines côtières (cours d'eau, marais, fossés) avec végétation ; populations locales aux couleurs variables selon la provenance."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Surface et haut du bac",
+    "dimorphismeSexuel": "Mâle plus grand, à nageoire caudale prolongée en pointe et à couleurs plus vives ; femelle plus petite et plus terne."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm de base, couvert",
+    "temperature": "22 - 26 °C",
+    "pH": "5.0 - 7.0",
+    "gh": "1 - 8 °dGH",
+    "kh": "1 - 5 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible mais peut être farouche et se cacher",
+    "tailleGroupe": "Petit groupe d'un mâle et de plusieurs femelles",
+    "cohabitation": "Seulement avec des poissons très petits et calmes ; éviter les espèces vives ou grandes qui le stresseraient."
+  },
+  "amenagement": "Bac planté avec plantes flottantes ; éclairage doux, eau douce et légèrement acide ; couvercle (il saute).",
+  "alimentation": "Carnivore : proies vivantes ou surgelées (artémias, daphnies, moustiques), parfois flocons fins acceptés.",
+  "reproduction": "Pond dans les plantes ou les mops ; les œufs sont déposés dans la végétation fine et éclosent en quelques jours, l'alevinage se fait de préférence en bac séparé. L'espèce se reproduit relativement facilement.",
+  "sources": {
+    "photo": {
+      "auteur": "Dornenwolf",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ringelhechtling_-Epiplatys_annulatus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/epiplatys-annulatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/epiplatys-annulatus/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Epiplatys_annulatus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Clown_killi"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Epiplatys-annulatus.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Epiplatys_annulatus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1017207"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2348780"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/killi-clown-2.jpg",
+      "legende": "Epiplatys annulatus",
+      "auteur": "Andrew Bogott",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Epiplatys_annulatus.JPG"
+    },
+    "droite": {
+      "image": "images/killi-clown-3.jpg",
+      "legende": "Epiplatys annulatus",
+      "auteur": "Oscar le poisson",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Epiplaty_annulatus_-_Panchax_%C3%A0_bandes.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

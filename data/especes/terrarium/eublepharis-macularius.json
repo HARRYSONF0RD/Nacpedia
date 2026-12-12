@@ -1,0 +1,90 @@
+{
+  "nom": "Gecko léopard",
+  "nomScientifique": "Eublepharis macularius",
+  "famille": "Eublepharidae",
+  "genre": "Eublepharis",
+  "milieu": "Reptiles",
+  "climat": "Terrarium désertique",
+  "regne": "Reptiles",
+  "type": "Gecko",
+  "image": "images/gecko léopard.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Contrairement à presque tous les autres geckos, le Gecko léopard peut fermer les yeux et cligner des paupières — une particularité si rare chez les geckos qu'elle a donné son nom au genre Eublepharis, « les vraies paupières ». Il vit caché le jour dans les failles rocheuses et terriers des zones désertiques et semi-désertiques du Pakistan, d'Afghanistan et du nord-ouest de l'Inde, ne sortant chasser qu'à la tombée de la nuit. Calme, robuste et increvable (certains individus dépassent 20 ans en captivité), c'est le reptile de compagnie le plus recommandé pour débuter en terrariophilie.",
+  "origine": {
+    "region": "Asie du Sud — Pakistan, sud de l'Afghanistan, nord-ouest de l'Inde, ouest du Népal",
+    "biotope": "Zones rocheuses et accidentées, désertiques à semi-désertiques, sols argileux plutôt que sableux. Vit caché dans les failles de roche et les terriers, jusqu'à environ 2500 m d'altitude."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "24 à 26 cm pour le mâle, 20 à 22 cm pour la femelle (queue comprise)",
+    "esperanceDeVie": "15 à 20 ans, des cas documentés dépassant 24 ans en captivité",
+    "activite": "Nocturne et crépusculaire",
+    "dimorphismeSexuel": "Mâle plus grand à la tête et au cou plus massifs, présentant une rangée de pores fémoraux marqués et un renflement à la base de la queue (hémipénis) ; femelle plus menue, pores fémoraux discrets."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "60 x 45 x 45 cm minimum pour un adulte seul, plus large pour un groupe",
+    "temperatureJourChaud": "30 à 32 °C au point chaud (jusqu'à 35 °C en point de bronzage)",
+    "temperatureJourFroid": "26 à 28 °C côté frais",
+    "temperatureNuit": "20 à 22 °C",
+    "hygrometrie": "30 à 40 % en général, 60 à 80 % dans la cachette humide (indispensable à la mue)",
+    "uvb": "Faible",
+    "substrat": "Tapis de type \"sable compacté\" ou substrat bioactif meuble. Ne jamais utiliser de sable fin en vrac non compacté : risque réel d'impaction digestive si le gecko en ingère en chassant."
+  },
+  "comportement": {
+    "sociabilite": "Calme et peu agressif envers l'humain, mais mâles très territoriaux entre eux",
+    "tailleGroupe": "Règle stricte : ne jamais loger deux mâles ensemble, les combats peuvent être violents voire mortels, quels que soient la taille du terrarium ou le nombre de cachettes. Deux femelles cohabitent généralement mieux, mais ce n'est jamais sans risque : des dominances, du stress ou des blessures restent possibles même entre femelles. Un mâle avec plusieurs femelles est possible mais occasionne du stress pour celles-ci (sollicitations répétées).",
+    "cohabitation": "Toute cohabitation (même entre deux femelles) doit être surveillée de près : baisse d'appétit, léthargie, morsures ou un individu qui monopolise systématiquement la nourriture ou les meilleures cachettes sont des signaux à prendre au sérieux. Prévoir au minimum 3 cachettes (zone chaude, zone froide, cachette humide), davantage en cas de cohabitation pour que chaque individu puisse s'isoler. Toujours garder un terrarium de secours prêt à l'emploi pour séparer immédiatement les individus en cas de conflit."
+  },
+  "amenagement": "Décor désertique avec roches stables, racines, plusieurs cachettes dont une humide (substrat humidifié ; éviter la sphaigne, qui peut provoquer une occlusion si elle est avalée) indispensable à une bonne mue. Point chaud créé de préférence par un spot halogène au-dessus d'une pierre plate ; un tapis chauffant peut compléter sous la cachette chaude. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Insectivore strict. Grillons, criquets et vers de farine de taille adaptée, complétés par des suppléments alimentaires (calcium et vitamines) lorsque cela est nécessaire. Nourrissage plus fréquent pour les juvéniles que pour les adultes. Toujours disposer d'une coupelle d'eau fraîche.",
+  "reproduction": "Ovipare. Il n'y a de reproduction que si un mâle et une femelle sont mis en présence (sans rencontre, pas d'œufs fécondés). La femelle pond des œufs par petites pontes, dont l'incubation dépend de la température ; particularité remarquable, le sexe des juvéniles est déterminé par la température d'incubation et non génétiquement.",
+  "sources": {
+    "photo": {
+      "auteur": "Fourni par l'utilisateur",
+      "licence": "Non vérifiée",
+      "lien": null
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Gecko_l%C3%A9opard"
+      },
+      {
+        "nomSite": "Exo Terra (fiche d'élevage)",
+        "lien": "https://exo-terra.com/explore/care-guides/lizards/eublepharis-macularius/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Leopard_gecko"
+      },
+      {
+        "nomSite": "Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Eublepharis&species=macularius"
+      },
+      {
+        "nomSite": "Animal Diversity Web",
+        "lien": "https://animaldiversity.org/accounts/Eublepharis_macularius/"
+      },
+      {
+        "nomSite": "ReptiFiles (températures et humidité)",
+        "lien": "https://reptifiles.com/leopard-gecko-care/leopard-gecko-temperatures-humidity/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gecko-leopard-male.jpg",
+      "legende": "Mâle",
+      "auteur": "Jerome66",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gecko_l%C3%A9opard_m%C3%A2le_adulte.jpg"
+    },
+    "droite": {
+      "image": "images/gecko-leopard-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Jerome66",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gecko_l%C3%A9opard_femelle_adulte.jpg"
+    }
+  }
+}

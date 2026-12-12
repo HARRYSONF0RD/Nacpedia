@@ -1,0 +1,108 @@
+{
+  "nom": "Scalaire altum",
+  "nomScientifique": "Pterophyllum altum",
+  "accroche": "Plus haut et plus élancé que le scalaire commun, avec une encoche caractéristique au-dessus du museau, le scalaire altum peut dépasser 30 cm de hauteur nageoires comprises. Il vit dans les eaux noires, très acides et presque dépourvues de minéraux, de l'Orénoque et du haut Rio Negro, entre racines et branches immergées. Magnifique mais exigeant (eau très douce et chaude, grand bac haut), il est réservé aux aquariophiles très expérimentés.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Pterophyllum",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/scalaire-altum.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Amérique du Sud — bassin de l'Orénoque et haut Rio Negro (Venezuela, Colombie, nord du Brésil)",
+    "biotope": "Eaux noires transparentes, très acides (pH 4,5-5,8), presque sans minéraux, chaudes (26-29 °C), à faible courant, parmi des branchages et des racines immergés."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 20 cm de long et 30 à 40 cm de haut, nageoires comprises",
+    "esperanceDeVie": "10 ans environ",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Pas de dimorphisme sexuel sûr en dehors de la période de reproduction."
+  },
+  "parametresEau": {
+    "volumeMinimum": "400 Litres",
+    "dimensionsBacMin": "Bac haut d'au moins 150 × 50 cm de base et 60 cm de hauteur",
+    "temperature": "27 - 31 °C",
+    "pH": "4.5 - 6.2",
+    "gh": "0 - 3 °dGH",
+    "kh": "0 - 2 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, grégaire mais hiérarchisé",
+    "tailleGroupe": "Groupe de 5 à 6 individus ou plus dans un grand bac",
+    "cohabitation": "Avec des tétras paisibles et des poissons d'eau très douce et chaude (Paracheirodon, corydoras sud-américains). À éviter avec des espèces agressives, trop actives ou qui mordillent les nageoires."
+  },
+  "amenagement": "Bac très haut, dense en plantes à larges feuilles, racines hautes, plantes flottantes pour tamiser la lumière ; eau très douce et acide, chaude, stable ; filtration douce.",
+  "alimentation": "Carnivore à tendance omnivore : proies vivantes, surgelées ou lyophilisées (artémias, mysis, vers, larves), granulés fins pour cichlidés ; les sauvages sont parfois difficiles à nourrir.",
+  "reproduction": "Difficile en captivité : l'espèce ne se reproduit que dans des conditions très strictes d'eau (très douce, très acide) ; elle pond sur des feuilles ou des supports verticaux et les parents assurent les soins.",
+  "sources": {
+    "photo": {
+      "auteur": "Daniel Kruczynski",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Daniel_Kruczynski_-_4251752117_(cropped).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/pterophyllum-altum"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/pterophyllum-altum/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pterophyllum_altum"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Pterophyllum_altum"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Pterophyllum-altum.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pterophyllum_altum"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018251"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5208522"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/scalaire-altum-2.jpg",
+      "legende": "Pterophyllum altum",
+      "auteur": "Citron",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Altum.jpg"
+    },
+    "droite": {
+      "image": "images/scalaire-altum-3.jpg",
+      "legende": "Pterophyllum altum",
+      "auteur": "Jeff Kubina",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Group_of_Pterophyllum_Altum.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

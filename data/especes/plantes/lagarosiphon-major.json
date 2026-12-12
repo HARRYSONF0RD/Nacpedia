@@ -1,0 +1,135 @@
+{
+  "nom": "Lagarosiphon",
+  "nomScientifique": "Lagarosiphon major",
+  "famille": "Hydrocharitaceae",
+  "genre": "Lagarosiphon",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "alerteUE": "Espèce exotique envahissante préoccupante pour l'Union européenne (liste de 2016) : détention, élevage, transport, commerce et relâcher prohibés. Ne jamais la relâcher.",
+  "image": "images/plante-lagarosiphon.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Aux tiges recourbées garnies de petites feuilles raides et incurvées, le lagarosiphon, ou « élodée d'Afrique », est originaire du sud de l'Afrique. Elle a été vendue comme plante oxygénante d'aquarium et de bassin, avant de devenir envahissante en Europe, en Nouvelle-Zélande et ailleurs. Elle figure sur la liste de l'Union européenne : sa détention est interdite.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Afrique australe (originaire) ; envahissante en Europe, Nouvelle-Zélande, États-Unis",
+    "biotope": "Lacs et rivières lentes d'eau douce, tiges immergées sur plusieurs mètres."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 cm à plusieurs mètres",
+    "vitesseCroissance": "Très rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tiges immergées à feuilles recourbées en spirale"
+  },
+  "parametresEau": {
+    "temperature": "10 - 26 °C",
+    "pH": "6.5 - 8.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 14 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat sableux.",
+    "fixation": "Détention interdite dans l'Union européenne",
+    "taille": "Détention interdite dans l'Union européenne."
+  },
+  "compatibilite": "Sans objet : plante interdite en Union européenne.",
+  "fertilisation": "Prélève ses nutriments dans l'eau ; croissance très rapide.",
+  "multiplication": "Bouturage de tiges : la moindre portion repart, d'où son caractère envahissant.",
+  "sources": {
+    "photo": {
+      "auteur": "Lorenz Seebauer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lagarosiphon_major_Detail.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Lagarosiphon_major"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Lagarosiphon_major"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Lagarosiphon_major"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3RVTM"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2865565"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=565981"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/208800"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Wechselblatt-Wasserpest"
+      },
+      {
+        "nomSite": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lagarosiphon-2.jpg",
+      "legende": "Lagarosiphon major",
+      "auteur": "Dr Mary Gillham Archive Project",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lagarasiphon_major,_Howardian,_August_1992_(34388714862).jpg"
+    },
+    "droite": {
+      "image": "images/plante-lagarosiphon-3.jpg",
+      "legende": "Lagarosiphon major",
+      "auteur": "Dr Mary Gillham Archive Project",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lagarosiphon_major._Howardian_Reserve,_Cardiff,_August_1992_(30491279013).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

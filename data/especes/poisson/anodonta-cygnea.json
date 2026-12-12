@@ -1,0 +1,121 @@
+{
+  "nom": "Anodonte des cygnes (moule d'étang)",
+  "nomScientifique": "Anodonta cygnea",
+  "accroche": "C'est l'une des plus grandes moules d'eau douce d'Europe : sa coquille fine, ovale et verdâtre mesure de 10 à 20 cm. Elle vit enfoncée à moitié dans la vase des étangs et des lacs à l'eau propre, de l'Irlande à la Sibérie, et filtre l'eau en continu. Elle est protégée dans plusieurs pays et demande beaucoup de volume : on la réserve aux grands bassins, pas aux aquariums ordinaires.",
+  "filtres": [
+    "Fond",
+    "Filtreur"
+  ],
+  "famille": "Unionidae",
+  "genre": "Anodonta",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Moules",
+  "acces": "beta",
+  "image": "images/anodonta.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Eurasie — des îles Britanniques à la Sibérie, jusqu'en Afrique du Nord",
+    "biotope": "Vase et fond graveleux d'eaux stagnantes ou à faible courant, étangs et lacs propres ; elle s'enfouit à demi dans le substrat."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 20 cm",
+    "esperanceDeVie": "Plus de 10 ans",
+    "zoneDeNage": "Fond (enfouie à demi)",
+    "dimorphismeSexuel": "Sexes séparés (parfois hermaphrodite) ; les femelles gardent les larves (glochidies) dans leurs branchies."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Bassin de plusieurs centaines de litres",
+    "dimensionsBacMin": "Fond de vase ou de sable fin d'au moins 15 cm de profondeur",
+    "temperature": "4 - 24 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "6 - 20 °dGH",
+    "kh": "4 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Passive",
+    "tailleGroupe": "Individuel ; tolère la proximité d'autres animaux",
+    "cohabitation": "Compatible avec les poissons d'étang ; les larves (glochidies) s'accrochent temporairement aux branchies et aux nageoires de poissons hôtes. Ne pas prélever en nature (espèce protégée dans plusieurs pays)."
+  },
+  "amenagement": "Bassin ou grand aquarium d'eau froide à fond de vase ou de sable fin, eau propre riche en plancton ; pas de produits toxiques ni de cuivre.",
+  "alimentation": "Filtreuse : plancton, phytoplancton, bactéries et particules fines en suspension ; l'eau doit en contenir suffisamment.",
+  "reproduction": "Les glochidies, larves minuscules, doivent se fixer sur un poisson hôte pour se transformer en jeunes moules : le cycle est difficile à réaliser hors milieu naturel. Espèce protégée dans plusieurs pays européens (Allemagne, Pologne, République tchèque...).",
+  "sources": {
+    "photo": {
+      "auteur": "gailhampshire",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:.Anodonta_cygnea_._Fresh_water_'Swan'_Mussel_-_Flickr_-_gailhampshire.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Anodonte_des_cygnes"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Swan_mussel"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=234103"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Anodonta_cygnea"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4374774"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5V66R"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=983691"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/151517"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/anodonta-2.jpg",
+      "legende": "Anodonta cygnea",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anodonta_cygnea_(MNHN-IM-2000-22102).jpeg"
+    },
+    "droite": {
+      "image": "images/anodonta-3.jpg",
+      "legende": "Anodonta cygnea",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anodonta_cygnea_(MNHN-IM-2000-22166).jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Allemagne",
+        "interdit": [
+          "prélèvement dans la nature",
+          "commerce"
+        ],
+        "precision": "Espèce protégée (annexe 1 du Bundesartenschutzverordnung) ; non protégée en France.",
+        "source": {
+          "nom": "Anodonte des cygnes (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Anodonta_cygnea"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

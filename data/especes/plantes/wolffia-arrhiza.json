@@ -1,0 +1,109 @@
+{
+  "nom": "Wolffia sans racines",
+  "nomScientifique": "Wolffia arrhiza",
+  "famille": "Araceae",
+  "genre": "Wolffia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-wolffia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Elle mesure à peine 1 mm et ne possède ni racine ni tige : la wolffie est la plus petite plante vasculaire de la planète. Originaire d'Europe, d'Afrique et de certaines régions d'Asie, elle pousse à la surface des eaux calmes des étangs. Utilisée parfois comme nourriture, elle forme un tapis de sable vert qui absorbe les nutriments.",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe, Afrique et Asie (naturalisée ailleurs)",
+    "biotope": "Eaux calmes et riches en nutriments, étangs et mares."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "0,5 à 1,5 mm",
+    "vitesseCroissance": "Très rapide",
+    "positionBac": "Flottante en surface",
+    "modeDeCroissance": "Frondes sphériques sans racine, sans tige"
+  },
+  "parametresEau": {
+    "temperature": "10 - 30 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Écumer pour éclaircir ; très difficile à éliminer une fois installée."
+  },
+  "compatibilite": "Poissons et alevins ; peut couvrir la surface.",
+  "fertilisation": "Absorbe nitrates et phosphates.",
+  "multiplication": "Division végétative rapide ; fleurit très rarement.",
+  "sources": {
+    "photo": {
+      "auteur": "Christian Fischer",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:LemnaGibba%2BWolffiaArrhiza.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Wolffia_arrhiza"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Wolffia_arrhiza"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Wolffia_arrhiza"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5330092"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5C2XD"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=505748"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/79525"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Wurzellose_Zwergwasserlinse"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-wolffia-2.jpg",
+      "legende": "Wolffia arrhiza",
+      "auteur": "Torque",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ortobotanico_-_Wolffia_arrhiza.jpg"
+    },
+    "droite": {
+      "image": "images/plante-wolffia-3.jpg",
+      "legende": "Wolffia arrhiza",
+      "auteur": "Stefan.lefnaer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Wolffia_arrhiza_%2B_Spirodela_polyrhiza_sl1.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

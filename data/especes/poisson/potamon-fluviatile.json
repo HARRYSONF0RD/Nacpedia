@@ -1,0 +1,109 @@
+{
+  "nom": "Crabe d'eau douce européen",
+  "nomScientifique": "Potamon fluviatile",
+  "accroche": "Ce crabe d'eau douce à la carapace carrée (environ 5 cm) vit près des ruisseaux, des rivières et des lacs boisés du sud de l'Europe, des Balkans à l'Italie, et creuse des terriers. Connu depuis l'Antiquité, où on le mangeait, il a même figuré sur les pièces maltaises de 5 centimes. Aujourd'hui en net déclin, il est protégé dans plusieurs pays : cette fiche vise à le faire connaître, pas à encourager sa capture.",
+  "filtres": [
+    "Territorial",
+    "Terrestre",
+    "Omnivore"
+  ],
+  "famille": "Potamidae",
+  "genre": "Potamon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crabes",
+  "acces": "beta",
+  "image": "images/potamon.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Europe du Sud — pourtour méditerranéen, Balkans, Grèce et îles (Malte, Chypre, Crète), Italie jusqu'au Pô et à Rome",
+    "biotope": "Cours d'eau calmes de plaine jusqu'à moyenne altitude, ruisseaux, rivières et lacs boisés ; il creuse des terriers sur les berges."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 cm de carapace",
+    "esperanceDeVie": "10 à 12 ans",
+    "zoneDeNage": "Berge, terrier et eau peu profonde",
+    "dimorphismeSexuel": "Mâle plus grand que la femelle ; abdomen étroit chez le mâle, large chez la femelle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Sans objet : espèce en déclin",
+    "dimensionsBacMin": "Capture et détention soumises à autorisation dans plusieurs pays",
+    "temperature": "8 - 24 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "8 - 20 °dGH",
+    "kh": "5 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Agressif, territorial",
+    "tailleGroupe": "Sans objet",
+    "cohabitation": "Concurrence les écrevisses locales et se montre agressif envers ses semblables."
+  },
+  "amenagement": "Sans objet pour l'aquarium : espèce de terrier, à observer en nature ; un paludarium très spacieux serait nécessaire.",
+  "alimentation": "Omnivore à large tolérance écologique : feuilles, détritus, petits invertébrés, poissons morts.",
+  "reproduction": "Accouplement de 30 minutes à 21 heures ; ponte surtout en août ; la femelle garde les œufs sous l'abdomen et les jeunes sortent déjà formés, sans stade larvaire libre.",
+  "sources": {
+    "photo": {
+      "auteur": "Bjorn Spiteri",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Potamon_fluviatile_lanfrancoi_Qabru_Bahrija_Malta.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Potamon_fluviatile"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Potamon_fluviatile"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442952"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8699970"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/77VMR"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/110232"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Gemeine_Flusskrabbe"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Potamon_fluviatile"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/potamon-2.jpg",
+      "legende": "Potamon fluviatile",
+      "auteur": "YungLito",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Maltese_Freshwater_Crab_(Potamon_fluviatile).jpg"
+    },
+    "droite": {
+      "image": "images/potamon-3.jpg",
+      "legende": "Potamon fluviatile",
+      "auteur": "AronTanti",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:The_Maltese_Freshwater_Crab.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "nom": "Écrevisse marbrée",
+  "alerteUE": "Espèce interdite dans toute l'Union européenne depuis 2016 (exotique envahissante préoccupante) : détention, élevage, transport, commerce et relâcher prohibés.",
+  "nomScientifique": "Procambarus virginalis",
+  "accroche": "L'Écrevisse marbrée est sans doute l'animal le plus étrange de tout ce wiki : chaque individu est une femelle, génétiquement identique à sa mère, née sans qu'aucun mâle n'ait jamais existé chez cette espèce. Découverte en 1995 dans le commerce aquariophile allemand, probablement issue d'une mutation unique chez une écrevisse américaine ordinaire, elle n'a jamais existé à l'état sauvage avant d'être relâchée par des aquariophiles. Son potentiel de clonage illimité en fait une espèce si envahissante qu'elle est aujourd'hui interdite dans toute l'Union européenne.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Fond",
+    "Omnivore",
+    "Interdit en UE"
+  ],
+  "famille": "Cambaridae",
+  "genre": "Procambarus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "image": "images/ecrevisse-marbree.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Aucune population naturelle connue : espèce apparue dans le commerce aquariophile allemand en 1995, probablement issue d'un unique individu mutant de l'écrevisse américaine Procambarus fallax",
+    "biotope": "S'est établie depuis dans des milieux dulcicoles variés en Europe, à Madagascar et ailleurs suite à des relâchers."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 12 cm (jusqu'à 15 cm)",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Aucun : l'espèce est exclusivement femelle et se reproduit par parthénogenèse (clonage), un cas unique chez les crustacés."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac avec cachettes, couvercle recommandé",
+    "temperature": "18 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territoriale mais globalement calme",
+    "tailleGroupe": "Maintien en solitaire recommandé pour limiter la reproduction incontrôlée",
+    "cohabitation": "ATTENTION — espèce formellement interdite dans toute l'Union européenne depuis 2016 (détention, élevage, transport, commerce et relâcher), classée parmi les espèces exotiques envahissantes les plus préoccupantes : chaque individu se clone, une seule femelle suffit à coloniser un milieu."
+  },
+  "amenagement": "Cachettes nombreuses, décor robuste.",
+  "alimentation": "Omnivore peu exigeante.",
+  "reproduction": "Parthénogenèse stricte, un cas unique chez les décapodes (écrevisses, crevettes, crabes) : chaque individu est une femelle génétiquement identique à sa mère, aucun mâle n'existe chez cette espèce. Une seule écrevisse suffit à fonder une population entière, ce qui explique son potentiel envahissant exceptionnel.",
+  "sources": {
+    "photo": {
+      "auteur": "Lorenz Seebauer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marmorkrebs_im_Singliser_See.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Procambarus_virginalis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Procambarus_virginalis"
+      },
+      {
+        "nomSite": "CDR-EEE (Centre de ressources espèces exotiques envahissantes)",
+        "lien": "https://especes-exotiques-envahissantes.fr/base-documentaire/liste-despeces/"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Marmorkrebs"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-2410-procambarus-virginalis-marmor.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-marbree-2.jpg",
+      "legende": "Variété rougeâtre",
+      "auteur": "Lorenz Seebauer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:R%C3%B6tliches_Exemplar_des_Marmorkrebs.jpg"
+    },
+    "droite": {
+      "image": "images/ecrevisse-marbree-3.jpg",
+      "legende": "Procambarus virginalis",
+      "auteur": "Zfaulkes",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Procambarus_fallax_forma_virginalis.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

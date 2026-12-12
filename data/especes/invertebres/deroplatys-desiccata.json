@@ -1,0 +1,105 @@
+{
+  "nom": "Mante feuille morte",
+  "nomScientifique": "Deroplatys desiccata",
+  "famille": "Mantidae",
+  "genre": "Deroplatys",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Mante",
+  "image": "images/mante-feuille-morte.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Brune, aplatie, avec un pronotum en forme de feuille sèche : la Mante feuille morte (ou mante des feuilles mortes d'Asie) disparaît dans la litière de la forêt. Lorsqu'elle se sent menacée, elle déploie ses ailes ornées de grands « yeux » et lève ses pattes antérieures marquées de rouge et d'orange. Peu exigeante mais impressionnante, elle convient aux amateurs d'insectes qui souhaitent un terrarium sobre et bien aéré.",
+  "filtres": [
+    "Solitaire",
+    "Carnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est (Malaisie, Bornéo, Indonésie)",
+    "biotope": "Forêts tropicales, dans la litière de feuilles mortes ou sur les troncs ; l'insecte se camoufle et chasse à l'affût."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Femelle d'environ 75 à 80 mm, mâle un peu plus petit (environ 65 à 70 mm)",
+    "esperanceDeVie": "Environ un an (valeur indicative)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "La femelle est plus grande et plus massive ; le mâle est plus fin et possède des ailes plus développées."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut et aéré, garni de branches et d'écorces",
+    "temperature": "Température douce à chaude, de l'ordre de 22 à 28 °C",
+    "hygrometrie": "Modérée avec pulvérisations légères",
+    "lumiere": "Lumière naturelle ou éclairage doux",
+    "substrat": "Litière de feuilles mortes et substrat léger."
+  },
+  "comportement": {
+    "sociabilite": "Solitaire et prédatrice.",
+    "tailleGroupe": "Un seul animal par terrarium.",
+    "cohabitation": "La cohabitation est déconseillée (cannibalisme)."
+  },
+  "amenagement": "Terrarium haut avec écorces, branches et feuilles mortes qui offrent des cachettes et des supports de mue, une aération suffisante et une humidité maîtrisée. La température doit rester stable.",
+  "alimentation": "Carnivore : insectes vivants adaptés à la taille de la mante (mouches, criquets, grillons). De l'eau est fournie par pulvérisation fine sur le décor.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. La femelle fabrique une oothèque fixée à un support.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Bernard DUPONT from FRANCE",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Malaysian_Dead_Leaf_Mantis_(Deroplatys_lobata)_threat_display_(8739099692).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Deroplatys_desiccata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Deroplatys_desiccata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Deroplatys_desiccata"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Deroplatys_desiccata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1405421"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/548630"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/mante-feuille-morte-2.jpg",
+      "legende": "Posture de menace, pattes antérieures levées",
+      "auteur": "Bernard DUPONT from FRANCE",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Malaysian_Dead_Leaf_Mantis_(Deroplatys_lobata)_threat_display_(8738000645).jpg"
+    },
+    "droite": {
+      "image": "images/mante-feuille-morte-3.jpg",
+      "legende": "Posture de menace, ailes déployées",
+      "auteur": "Greg Hume",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Deroplatys_dessicata.jpg"
+    }
+  }
+}

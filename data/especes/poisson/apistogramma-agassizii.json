@@ -1,0 +1,108 @@
+{
+  "nom": "Apistogramma d'Agassiz",
+  "nomScientifique": "Apistogramma agassizii",
+  "accroche": "Le mâle déploie ses nageoires effilées dans toutes les couleurs, du jaune-orangé au bleu, avec une large bande noire de la bouche à la queue. Dans la nature, il vit dans les eaux peu profondes du bassin de l'Amazone, parmi des tapis de feuilles mortes où il se cache des prédateurs. Cet apisto vit en harem, un mâle entouré de plusieurs femelles : il demande une eau douce et acide, et un peu d'expérience.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Apistogramma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/apisto-agassizii.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud — bassin de l'Amazone, du Río Ucayali (Pérou) au Capim (Brésil)",
+    "biotope": "Eaux peu profondes à courant très faible : tributaires, bras morts et criques recouverts de feuilles mortes et de débris végétaux, dans des eaux acides et douces."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Mâle 7 à 8 cm, femelle 5 à 6 cm",
+    "esperanceDeVie": "4 à 6 ans",
+    "zoneDeNage": "Fond et partie basse",
+    "dimorphismeSexuel": "Mâle plus grand, plus coloré, aux nageoires dorsale, caudale et anale prolongées ; femelle plus petite, jaune quand elle est en période de ponte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base",
+    "temperature": "22 - 29 °C",
+    "pH": "5.0 - 7.0",
+    "gh": "0 - 10 °dGH",
+    "kh": "0 - 5 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial ; harems avec un mâle pour plusieurs femelles",
+    "tailleGroupe": "Un mâle avec 2 à 4 femelles",
+    "cohabitation": "Bonne avec des poissons de banc calmes (petits tétras, rasboras, corydoras). Deux mâles dans le même bac imposent un très grand volume et de nombreuses cachettes."
+  },
+  "amenagement": "Bac bien planté avec cachettes (grottes, noix de coco, racines), feuilles mortes au sol, éclairage tamisé ; eau douce, acide, très propre.",
+  "alimentation": "Micro-prédateur : alimentation principalement carnée (artémias, daphnies, vers de vase surgelés) complétée de granulés fins pour cichlidés nains.",
+  "reproduction": "La femelle pond dans une cavité et protège les œufs et les alevins ; le mâle garde le territoire et fréquente plusieurs femelles. Eau très douce et acide, bac séparé conseillé pour l'élevage des alevins.",
+  "sources": {
+    "photo": {
+      "auteur": "Guérin Nicolas",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Apistogramma_agassizii_(Wroclaw_zoo)-2.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/apistogramma-agassizii"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/apistogramma-agassizii/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Apistogramma_agassizii"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Apistogramma_agassizii"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Apistogramma-agassizii.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Apistogramma_agassizii"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015817"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2371326"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/apisto-agassizii-2.jpg",
+      "legende": "Apistogramma agassizii",
+      "auteur": "Cisamarc",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Apistogramma_agassizii_in_aquarium.jpg"
+    },
+    "droite": {
+      "image": "images/apisto-agassizii-3.jpg",
+      "legende": "Apistogramma agassizii",
+      "auteur": "harum.koh",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Agassiz's_dwarf_cichlid_(Apistogramma_agassizii)_(15443591763).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

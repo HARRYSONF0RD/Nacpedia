@@ -1,0 +1,109 @@
+{
+  "nom": "Crevette de rivière géante (carcinus)",
+  "nomScientifique": "Macrobrachium carcinus",
+  "accroche": "C'est la plus grande crevette d'eau douce du Nouveau Monde : elle peut atteindre 30 cm et près d'un kilo, avec de longues pinces fines, bleutées ou verdâtres. Elle vit dans les rivières, ruisseaux et criques depuis la Floride jusqu'au sud du Brésil, où on la pêche localement (ouassou aux Antilles, pitu au Brésil). Impressionnante mais très territoriale et prédatrice, elle demande un très grand aquarium et ne se maintient qu'avec des espèces robustes.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Palaemonidae",
+  "genre": "Macrobrachium",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "acces": "beta",
+  "image": "images/macrobrachium-carcinus.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Amériques — de la Floride au sud du Brésil, Antilles (ouassou en Guadeloupe, zabitan en Martinique)",
+    "biotope": "Cours d'eau, ruisseaux et criques tropicaux, de l'eau douce à la proximité des estuaires ; elle se tient dans les creux, les racines et sous les roches."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 30 cm",
+    "esperanceDeVie": "Plusieurs années",
+    "zoneDeNage": "Fond et mi-hauteur près des abris",
+    "dimorphismeSexuel": "Mâle à grandes pinces fines (bleues ou vertes) très développées ; femelle plus petite aux pinces plus courtes."
+  },
+  "parametresEau": {
+    "volumeMinimum": "400 Litres",
+    "dimensionsBacMin": "Bac d'au moins 150 × 60 cm de base, avec de nombreux abris",
+    "temperature": "22 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territoriale et prédatrice",
+    "tailleGroupe": "Un individu par bac, ou un couple dans un très grand volume",
+    "cohabitation": "À maintenir avec de grands poissons rapides uniquement ; elle chasse les petits poissons, les escargots et les autres crustacés."
+  },
+  "amenagement": "Nombreuses cachettes (racines, tubes, roches), sol de sable, eau bien oxygénée et filtrée, couvercle bien fermé.",
+  "alimentation": "Omnivore : mollusques, petits poissons, algues, feuilles mortes, insectes ; en bac, crevettes et poissons surgelés, granulés pour crustacés, légumes.",
+  "reproduction": "Les adultes vivent en rivière mais les larves se développent en eau saumâtre ou à proximité des estuaires, ce qui rend la reproduction en aquarium d'eau douce pratiquement impossible. Espèce pêchée localement pour l'alimentation.",
+  "sources": {
+    "photo": {
+      "auteur": "Clinton & Charles Robertson",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Big-claw_river_shrimp_(Macrobrachium_carcinus)_(3683752164).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Macrobrachium_carcinus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Macrobrachium_carcinus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Macrobrachium_carcinus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=246169"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2224580"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/9GQ6N"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=96227"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/224298"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/macrobrachium-carcinus-2.jpg",
+      "legende": "Macrobrachium carcinus",
+      "auteur": "Clinton & Charles Robertson",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Big-claw_river_shrimp_(Macrobrachium_carcinus)_(3682941053).jpg"
+    },
+    "droite": {
+      "image": "images/macrobrachium-carcinus-3.jpg",
+      "legende": "Macrobrachium carcinus",
+      "auteur": "Clinton & Charles Robertson",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Big-claw_river_shrimp_(Macrobrachium_carcinus)_(3683751732).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

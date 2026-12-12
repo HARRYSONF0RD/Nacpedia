@@ -1,0 +1,96 @@
+{
+  "nom": "Rasbora nain",
+  "nomScientifique": "Boraras maculatus",
+  "accroche": "Avec à peine 2 cm de long à l'âge adulte, le Rasbora nain compte parmi les plus petits poissons d'aquarium au monde. Il vit dans les ruisseaux et mares forestiers calmes d'Asie du Sud-Est, à l'eau acide teintée par les débris végétaux, où sa petite taille lui permet de se faufiler partout. Idéal en nano-aquarium planté, il doit être maintenu en groupe suffisant pour surmonter son tempérament craintif.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Danionidae",
+  "genre": "Boraras",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/microrasbora.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud-Est — Malaisie péninsulaire, sud de la Thaïlande, Sumatra, Singapour, îles Riau (Indonésie)",
+    "biotope": "Ruisseaux et mares forestiers calmes, souvent stagnants, eaux acides et teintées, riches en débris végétaux en décomposition."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1,5 à 2,5 cm (l'un des plus petits poissons d'aquarium)",
+    "esperanceDeVie": "4 à 5 ans",
+    "zoneDeNage": "Mi-hauteur",
+    "dimorphismeSexuel": "Femelle au ventre plus arrondi ; mâle plus svelte et plus coloré."
+  },
+  "parametresEau": {
+    "volumeMinimum": "45 Litres",
+    "dimensionsBacMin": "45 x 30 x 30 cm minimum",
+    "temperature": "20 - 28 °C",
+    "pH": "4.0 - 6.5",
+    "gh": "1 - 5 °dGH",
+    "kh": "0 - 3 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, paisible et craintif",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Facilement intimidé par de plus grandes espèces. Idéal en nano-bac avec crevettes et autres espèces miniatures calmes."
+  },
+  "amenagement": "Végétation dense, feuilles de Catappa ou d'aulne pour reproduire les eaux noires, éclairage tamisé, bac mature indispensable.",
+  "alimentation": "Omnivore. Micro-nourritures (nauplies d'artémias, micro-granulés), petites proies vivantes.",
+  "reproduction": "Pondeur disperseur parmi la mousse ou la végétation fine, parents non protecteurs.",
+  "sources": {
+    "photo": {
+      "auteur": "Atulbhats",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Boraras_Maculata.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/boraras-maculatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/boraras-maculatus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Boraras_maculatus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Boraras-maculatus.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-659-boraras-maculatus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/microrasbora-2.jpg",
+      "legende": "Boraras maculatus",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cyprinidae_Boraras_maculatus_1.jpg"
+    },
+    "droite": {
+      "image": "images/microrasbora-3.jpg",
+      "legende": "Boraras maculatus",
+      "auteur": "R.workoran",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:LK-%E0%B8%8B%E0%B8%B4%E0%B8%A7%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A21_(cropped).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

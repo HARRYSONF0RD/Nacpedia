@@ -1,0 +1,100 @@
+{
+  "nom": "Hydrocotyle du Brésil",
+  "nomScientifique": "Hydrocotyle leucocephala",
+  "famille": "Araliaceae",
+  "genre": "Hydrocotyle",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-hydrocotyle-leucocephala.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles rondes et dentelées, portées par de longues tiges fines, forment des rideaux verts légers qui se faufilent dans le décor. Originaire d'Amérique du Sud, de la Colombie au Brésil et à l'Argentine, cette petite plante peut ramper, flotter ou monter en tiges. Facile et rapide, elle convient aux débutants qui veulent un feuillage léger.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique tropicale et subtropicale — Colombie, Bolivie, Brésil, Argentine, etc.",
+    "biotope": "Berges humides, marais et eaux calmes ; plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 40 cm ou plus (tiges rampantes)",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Premier plan à plan intermédiaire, ou flottante",
+    "modeDeCroissance": "Tiges rampantes ou flottantes à feuilles rondes"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat fin ; elle prend aussi nutriments dans l'eau.",
+    "fixation": "Plantée ou laissée flotter ; ne pas l'enterrer trop profond.",
+    "taille": "Tailler régulièrement les tiges pour éviter qu'elle ne forme un tapis flottant dense."
+  },
+  "compatibilite": "Poissons paisibles, crevettes et escargots.",
+  "fertilisation": "Engrais liquide léger si nécessaire.",
+  "multiplication": "Boutures de tige : se multiplie très facilement.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Wouter Hagens",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocotyle_leucocephala_B.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hydrocotyle_leucocephala"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/6026968"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/287387"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3N6MF"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000726479"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/843574-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hydrocotyle-leucocephala-2.jpg",
+      "legende": "Hydrocotyle leucocephala",
+      "auteur": "Hannes Wilms",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hydrocotyle_leucocephala_HannesWilms.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hydrocotyle-leucocephala-3.jpg",
+      "legende": "Hydrocotyle leucocephala",
+      "auteur": "Lorenzarius",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Water_pennywort.jpg"
+    }
+  }
+}

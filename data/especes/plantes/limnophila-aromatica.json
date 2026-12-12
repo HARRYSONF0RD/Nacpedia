@@ -1,0 +1,110 @@
+{
+  "nom": "Limnophila aromatica",
+  "nomScientifique": "Limnophila aromatica",
+  "famille": "Plantaginaceae",
+  "genre": "Limnophila",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-limnophila-aromatica.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Cette limnophile au feuillage aromatique pousse dans les rizières inondées d'Asie du Sud-Est, où elle est aussi cuisinée comme herbe (ngò ôm au Vietnam, ma om au Cambodge). Ses tiges garnies de feuilles vert tendre, rougissant sous une lumière forte, forment de beaux buissons. Introduite en Amérique du Nord dans les années 1970, elle est aussi cultivée comme plante d'aquarium.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Vietnam, Cambodge, Thaïlande",
+    "biotope": "Rizières inondées et sols humides sablonneux, chaleur et humidité élevées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 40 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Tiges dressées à feuilles opposées ou verticillées"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "2 - 8 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper régulièrement les sommets pour garder des buissons denses."
+  },
+  "compatibilite": "Compatible avec la plupart des poissons ; certains herbivores l'abîment.",
+  "fertilisation": "Fer et nutriments dans l'eau ; sensible aux carences.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Nguyễn Thanh Quang",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ng%E1%BB%95_(Limnophila_aromatica).JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Limnophila_aromatica"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Limnophila_aromatica"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/72D3P"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5415005"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=507349"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/244828"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Aromatischer_Sumpffreund"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Limnophila_aromatica"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-limnophila-aromatica-2.jpg",
+      "legende": "Limnophila aromatica",
+      "auteur": "Vinayaraj",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnophila_aromatica_12.JPG"
+    },
+    "droite": {
+      "image": "images/plante-limnophila-aromatica-3.jpg",
+      "legende": "Limnophila aromatica",
+      "auteur": "Vinayaraj",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnophila_aromatica_08.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

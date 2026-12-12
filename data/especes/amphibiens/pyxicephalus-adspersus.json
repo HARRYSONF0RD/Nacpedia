@@ -1,0 +1,123 @@
+{
+  "nom": "Grenouille taureau africaine",
+  "nomScientifique": "Pyxicephalus adspersus",
+  "famille": "Pyxicephalidae",
+  "genre": "Pyxicephalus",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tropical",
+  "regne": "Amphibiens",
+  "type": "Grenouille",
+  "image": "images/grenouille-taureau-africaine.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "L'une des plus grosses grenouilles d'Afrique : le mâle de la Grenouille taureau africaine peut dépasser vingt centimètres et peser plus d'un kilo. Dans les savanes d'Afrique australe, elle s'enterre pendant la saison sèche et émerge avec les premières pluies pour se reproduire en masse. Puissante mais agressive et mordeuse, elle convient aux amateurs qui acceptent un animal robuste et peu manipulable.",
+  "filtres": [
+    "Territorial",
+    "Carnivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Afrique australe et de l'Est (Afrique du Sud, Namibie, Botswana, Zimbabwe, Tanzanie, etc.)",
+    "biotope": "Savanes, prairies et zones semi-arides ; l'animal s'enterre pendant la saison sèche et se reproduit dans les mares temporaires."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Le mâle atteint jusqu'à environ 24 cm de longueur tête-corps et plus d'un kilo ; la femelle est plus petite",
+    "esperanceDeVie": "Jusqu'à une quarantaine d'années en captivité d'après les sources",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Le mâle est bien plus grand que la femelle et porte une gorge jaune ; la femelle est plus petite."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium de grande taille, plus large que haut",
+    "temperature": "Température chaude et stable, de l'ordre de 24 à 28 °C",
+    "hygrometrie": "Modérée avec un substrat un peu humide",
+    "uvb": "Faible (éclairage UVB facultatif)",
+    "substrat": "Épais substrat meuble pour que l'animal puisse s'enterrer."
+  },
+  "parametresEau": {
+    "partAquatique": "Bac d'eau peu profond accessible",
+    "temperature": "Température de l'eau proche de celle du terrarium",
+    "pH": "Eau douce neutre (valeur indicative)",
+    "qualite": "Eau déchlorée, renouvelée régulièrement."
+  },
+  "comportement": {
+    "sociabilite": "Agressive et très territoriale : elle mord avec ses dents et ses crochets osseux.",
+    "tailleGroupe": "Un seul animal par terrarium.",
+    "cohabitation": "La cohabitation est à proscrire : les individus se mangent entre eux."
+  },
+  "amenagement": "Terrarium spacieux avec épais substrat meuble, quelques cachettes et un bac d'eau. L'humidité et la température doivent rester stables et maîtrisées.",
+  "alimentation": "Carnivore : proies vivantes de taille adaptée (insectes, vers, petits vertébrés selon la taille). Ne pas surnourrir. Des suppléments alimentaires sont à apporter lorsque cela est nécessaire.",
+  "reproduction": "En nature, la reproduction suit les fortes pluies ; les mâles gardent les têtards. La reproduction en captivité demande des conditions précises. Elle n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Steven G. Johnson",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pyxicephalus_adspersus,_Boston_Aquarium.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Pyxicephalus_adspersus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/African_bullfrog"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Afrikanischer_Ochsenfrosch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Pyxicephalus_adspersus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Afrikaanse_stierkikker"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pyxicephalus_adspersus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2429965"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/26196"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=665251"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/grenouille-taureau-africaine-2.jpg",
+      "legende": "Grenouille taureau africaine",
+      "auteur": "Sergey A. Demidov",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20251212_Pyxicephalus_adspersus_(86909).jpg"
+    },
+    "droite": {
+      "image": "images/grenouille-taureau-africaine-3.jpg",
+      "legende": "Couple en milieu naturel",
+      "auteur": "Ltshears",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:African_Bullfrogs.jpg"
+    }
+  }
+}

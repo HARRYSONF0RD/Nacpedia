@@ -1,0 +1,110 @@
+{
+  "nom": "Écrevisse bleue de Papouasie (pulcher)",
+  "nomScientifique": "Cherax pulcher",
+  "accroche": "Cephalothorax rose, abdomen bleu sombre, pattes et pinces bleues bordées de crème : « pulcher » signifie « beau » en latin, et le nom lui va bien. Cette écrevisse de Nouvelle-Guinée a d'abord été repérée dans les bacs d'aquariophilie avant que des scientifiques ne retrouvent son origine, sur la péninsule de la Tête d'oiseau, et ne la décrivent en 2015. Plus petite que beaucoup d'écrevisses (environ 8 à 10 cm), elle est appréciée des collectionneurs.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Parastacidae",
+  "genre": "Cherax",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "acces": "beta",
+  "image": "images/cherax-pulcher.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Océanie — péninsule de la Tête d'oiseau (Doberai), Papouasie occidentale, Indonésie (Hoa Creek)",
+    "biotope": "Cours d'eau d'eau douce tropicale de la péninsule de Doberai ; l'espèce est la 19e du genre Cherax décrite en Papouasie occidentale."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "7,5 à 10 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Mâle un peu plus long, à pinces plus grosses ; femelle plus large, qui porte les œufs sous l'abdomen."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 40 cm de base",
+    "temperature": "22 - 28 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "6 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territoriale, généralement solitaire",
+    "tailleGroupe": "Un individu ou un couple pour la reproduction",
+    "cohabitation": "À maintenir seule ou avec de grands poissons rapides ; elle chasse les petites crevettes et les poissons de fond."
+  },
+  "amenagement": "Cachettes en grand nombre (tubes, racines, pierres), substrat meuble, couvercle conseillé ; eau propre et bien oxygénée.",
+  "alimentation": "Omnivore détritivore : granulés pour écrevisses, légumes blanchis, feuilles mortes, petits aliments carnés.",
+  "reproduction": "La femelle porte les œufs sous l'abdomen et les jeunes, déjà formés, restent proches avant d'être séparés des adultes. Des hybrides avec d'autres Cherax existent dans le commerce : la pureté des lignées demande de la rigueur.",
+  "sources": {
+    "photo": {
+      "auteur": "Christian Lukhaup",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_pulcher_43003_(1).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Cherax_pulcher"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Cherax_pulcher"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cherax_pulcher"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=885571"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/9227560"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7S74C"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1133954"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/782785"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cherax-pulcher-2.jpg",
+      "legende": "Femelle",
+      "auteur": "Christian Lukhaup",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_pulcher_43003_(3).jpg"
+    },
+    "droite": {
+      "image": "images/cherax-pulcher-3.jpg",
+      "legende": "Cherax pulcher",
+      "auteur": "Christian Lukhaup",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_pulcher_43003_(2).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

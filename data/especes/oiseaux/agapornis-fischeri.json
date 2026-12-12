@@ -1,0 +1,125 @@
+{
+  "nom": "Inséparable de Fischer",
+  "nomScientifique": "Agapornis fischeri",
+  "accroche": "Tête orangée, anneau blanc autour des yeux, bec rouge vif et corps vert : l'Inséparable de Fischer est un petit perroquet gai dont les mutations (bleu, jaune, lutino) font les délices des éleveurs. Originaire des savanes du nord de la Tanzanie, il vit en bandes bruyantes et se rassemble volontiers aux points d'eau. Vif, curieux et très sociable, il se plaît en couple ou en petit groupe dans une volière bien garnie.",
+  "filtres": [
+    "Couple",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Psittaculidae",
+  "genre": "Agapornis",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Inséparable",
+  "image": "images/inseparable-de-fischer.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Nord de la Tanzanie, au sud du lac Victoria ; populations férales en Afrique de l'Est",
+    "biotope": "Savanes à acacias près de points d'eau, entre 1 100 et 2 200 m d'altitude ; il niche dans un trou d'arbre situé à 2 à 15 m du sol."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 à 15 cm",
+    "poids": "42 à 58 g",
+    "esperanceDeVie": "Environ 10 à 15 ans en captivité (estimation d'éleveurs ; peu de données publiées)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Pas de différence visible ; un test ADN confirme le sexe. La femelle est parfois un peu plus massive."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 80 × 50 × 60 cm pour un couple, volière à privilégier ; barreaux horizontaux pour grimper, vol quotidien.",
+    "temperature": "18 - 28 °C ; supporte la chaleur sèche mais craint l'humidité et le froid.",
+    "eclairage": "Lumière naturelle abondante ou éclairage plein spectre avec UV ; 10 à 12 heures de jour et nuit calme et sombre.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), nettoyé quotidiennement.",
+    "equipement": "Perchoirs en bois de diamètres variés, cordes, balançoires, branches à ronger, jouets en bois, baignoire ou brumisation, nichoir."
+  },
+  "comportement": {
+    "sociabilite": "Très sociable avec ses congénères : vit en bandes bruyantes dans la nature et reste étroitement lié à son partenaire. Peut se montrer territorial et querelleur envers les autres espèces.",
+    "tailleGroupe": "Au moins deux oiseaux, de préférence un couple ou un petit groupe ; un oiseau seul demande beaucoup d'attention humaine.",
+    "cohabitation": "Mieux vaut éviter les petits oiseaux (diamants, canaris) ; en volière, privilégier plusieurs couples d'inséparables avec nichoirs et perchoirs multipliés."
+  },
+  "amenagement": "Perchoirs naturels et jouets à ronger renouvelés régulièrement ; surveiller le bois et les matériaux (toxicité du zinc, du plomb, de certaines peintures). Les nichoirs sont rongés et construits par la femelle avec des brins de papier ou d'écorce.",
+  "alimentation": "Granivore : mélange pour inséparables (millet, alpiste, avoine) complété par des granulés, des légumes, des fruits frais et des germinations. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits ; éviter les aliments gras, salés ou sucrés.",
+  "reproduction": "Maturité sexuelle vers 8 à 12 mois ; la femelle pond généralement 4 à 6 œufs, couvés environ 21 à 23 jours. Les jeunes s'envolent entre 38 et 42 jours après l'éclosion et deviennent indépendants quelques semaines plus tard.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des oiseaux nés en captivité : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union, mais inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97, les perroquets étant inscrits en bloc depuis 1981). Se procurer des oiseaux bagués ou identifiés, accompagnés d'un justificatif d'origine.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Roel Balingit",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Green_Fischer's_lovebird.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Ins%C3%A9parable_de_Fischer"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Fischer%27s_lovebird"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Pfirsichk%C3%B6pfchen"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Agapornis_fischeri"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Agapornis_fischeri"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2479544"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/19075"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177621"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Agapornis_fischeri/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/fislov1"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/inseparable.de.fischer.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/inseparable-de-fischer-2.jpg",
+      "legende": "Dans son milieu naturel (Serengeti, Tanzanie)",
+      "auteur": "Giles Laurent",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:046_Fischer's_lovebird_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+    },
+    "droite": {
+      "image": "images/inseparable-de-fischer-3.jpg",
+      "legende": "Couple",
+      "auteur": "Mara 1",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Agapornis_fischeri_-World_of_Birds-8a.jpg"
+    }
+  }
+}

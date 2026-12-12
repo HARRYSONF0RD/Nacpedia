@@ -1,0 +1,132 @@
+{
+  "nom": "Limia à bosse",
+  "nomScientifique": "Limia nigrofasciata",
+  "famille": "Poeciliidae",
+  "genre": "Limia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/limia-a-bosse.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un mâle plus petit et plus coloré que la femelle, une bosse dorsale caractéristique et des barres noires sur le flanc qui lui valent son nom : la Limia à bosse est un petit vivipare haïtien robuste, menacé dans la nature. Dans les eaux peu profondes et très végétalisées, elle vit en grands bancs et tolère même les eaux saumâtres. Facile à vivre et à reproduire, elle convient parfaitement aux débutants, à condition d'éviter l'eau trop douce et trop acide.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Caraïbes — Haïti (endémique ; espèce classée en danger critique dans la nature d'après Wikipédia)",
+    "biotope": "Eaux peu profondes, généralement très végétalisées, où l'espèce nage en grands bancs ; elle se rencontre parfois aussi en eau saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 6 cm pour le mâle et 7 cm pour la femelle (jusqu'à environ 6,3 cm SL d'après SeriouslyFish)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; quelques années en aquarium",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Le mâle possède un gonopode, est un peu plus petit et plus coloré, et développe une bosse caractéristique ; la femelle est plus grande et plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 × 30 cm",
+    "temperature": "22 - 26 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "10 - 25 °dGH",
+    "kh": "Non précisé (éviter l'eau douce et acide)"
+  },
+  "comportement": {
+    "sociabilite": "Paisible ; les mâles harcèlent les femelles.",
+    "tailleGroupe": "Un mâle pour plusieurs femelles (3 ou 4), de préférence en petit groupe.",
+    "cohabitation": "En bac de communauté avec d'autres vivipares, des tétras robustes, des loricariidés et des Corydoras, si l'eau n'est ni trop douce ni trop acide."
+  },
+  "amenagement": "Bac planté avec des zones libres pour nager ; eau plutôt dure et alcaline.",
+  "alimentation": "Omnivore peu difficile : flocons et granulés, avec des végétaux (spiruline, légumes) et de petits aliments vivants.",
+  "reproduction": "Vivipare : gestation d'environ 28 jours d'après Wikipédia ; reproduction très facile en eau non acide ; prévoir des plantes denses pour protéger les femelles et les alevins.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce menacée dans son milieu naturel (UICN) : ne se procurer que des sujets nés en élevage ; aucune capture à prévoir dans la nature.",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Livebearerguy",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limia_nigrofasciata_(1).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Limia_nigrofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Humpbacked_limia"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Schwarzbandk%C3%A4rpfling"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Limia_nigrofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Limia_nigrofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Limia_nigrofasciata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Limia_nigrofasciata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5203853"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/619477"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=165901"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6QB57"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/limia-nigrofasciata/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Limia-nigrofasciata.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1017366"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/limia-a-bosse-2.jpg",
+      "legende": "Limia nigrofasciata",
+      "auteur": "Dulcedandan",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limia_nigrofasciata_009.JPG"
+    },
+    "droite": {
+      "image": "images/limia-a-bosse-3.jpg",
+      "legende": "Limia nigrofasciata",
+      "auteur": "Janet Cremetti",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hump-backed_Limia.jpg"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "nom": "Poisson zèbre",
+  "nomScientifique": "Danio rerio",
+  "accroche": "Rayé de bandes bleues et argentées de la tête à la queue, le Poisson zèbre est aussi connu pour être l'un des animaux les plus étudiés en recherche scientifique dans le monde, et l'un des rares poissons à avoir été envoyés dans l'espace. Dans les ruisseaux et rizières d'Inde, il vit en bancs très actifs dans des eaux claires et peu profondes. Increvable, bon marché et hyperactif, c'est un classique parfait pour un bac débutant dynamique.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Danionidae",
+  "genre": "Danio",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/danio-rerio.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Sous-continent indien — Inde, Bangladesh, Népal, Pakistan",
+    "biotope": "Eaux claires et peu profondes, calmes à modérément courantes (rizières, mares, bras morts, petits ruisseaux), fond souvent limoneux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 5 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Surface et mi-hauteur, très actif",
+    "dimorphismeSexuel": "Femelle plus ronde avec un ventre argenté/doré proéminent ; mâle plus fin et élancé, couleurs plus vives."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "60 x 30 x 30 cm, façade longue pour exprimer son dynamisme",
+    "temperature": "18 - 24 °C (apprécie une eau plus fraîche que la plupart des poissons tropicaux)",
+    "pH": "6.0 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, très actif et paisible",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus indispensable, idéalement 10 ou plus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Excellent poisson de communauté dynamique, compatible avec la majorité des espèces paisibles de taille similaire. À éviter avec des poissons très lents ou aux longues nageoires, que son hyperactivité peut stresser."
+  },
+  "amenagement": "Léger courant, végétation sur les bords en laissant un espace de nage libre, éclairage standard.",
+  "alimentation": "Omnivore à tendance carnivore (micro-prédateur dans la nature), peu exigeant en aquarium. Paillettes, granulés fins, proies vivantes ou congelées (artémias, daphnies).",
+  "reproduction": "Pondeur disperseur sans soin parental, fraie souvent déclenchée tôt le matin. Les œufs tombent au fond : prévoir un grillage de protection pour éviter que les parents ne les consomment.",
+  "sources": {
+    "photo": {
+      "auteur": "Pogrebnoj-Alexandroff (Cherus)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Danio_rerio.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/poissons/danio-rerio"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/danio-rerio"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Poisson-z%C3%A8bre"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Zebrafish"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Danio-rerio.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-336-danio-rerio.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/danio-leopard.jpg",
+      "legende": "Variété léopard",
+      "auteur": "carolineCCB",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Leopard_Danio_(4050116019).jpg"
+    },
+    "droite": {
+      "image": "images/danio-glofish.jpg",
+      "legende": "Variété GloFish (transgénique)",
+      "auteur": "Karol Głąb",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Danio_rerio_GloFish-science_institute_aquaria_05.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

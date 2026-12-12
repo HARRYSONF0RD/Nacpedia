@@ -1,0 +1,89 @@
+{
+  "nom": "Crevette Fantôme",
+  "nomScientifique": "Palaemon paludosus (anciennement Palaemonetes paludosus)",
+  "accroche": "Presque totalement transparente, la Crevette Fantôme ne laisse deviner sa présence que par deux petits points noirs — ses yeux — qui semblent flotter seuls dans l'aquarium. Elle vit cachée le jour dans les herbiers denses des lacs du sud-est des États-Unis, et n'ose sortir se nourrir que la nuit, pour échapper aux nombreux prédateurs qui la guettent. Discrète et peu exigeante, elle reste une proie facile et doit être maintenue avec des cohabitants très calmes.",
+  "filtres": [
+    "Pleine eau",
+    "Fond",
+    "Omnivore",
+    "Grégaire"
+  ],
+  "famille": "Palaemonidae",
+  "genre": "Palaemon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "image": "images/crevette-fantome.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Sud-est des États-Unis, à l'est des Appalaches ; présente aussi en Louisiane, au Texas et en Californie (origine incertaine ou introduite)",
+    "biotope": "Lacs et eaux calmes à forte végétation (notamment les herbiers de Polygonum), qui offrent un refuge contre les prédateurs."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 2,5 cm",
+    "esperanceDeVie": "1 an environ (meurt après la saison de reproduction)",
+    "zoneDeNage": "Pleine eau et végétation, près du fond",
+    "dimorphismeSexuel": "Femelle plus grande ; populations sauvages comptant naturellement plus de femelles que de mâles."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac planté avec zones d'ombre",
+    "temperature": "18 - 26 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, discrète, nocturne",
+    "tailleGroupe": "Groupe de plusieurs individus, reste cachée dans la végétation le jour et sort se nourrir la nuit",
+    "cohabitation": "Entièrement transparente, elle est une proie facile pour la plupart des poissons : à maintenir uniquement avec des espèces très calmes ou en bac dédié."
+  },
+  "amenagement": "Végétation dense pour se cacher le jour, éclairage tamisé.",
+  "alimentation": "Omnivore. Algues, diatomées et petits insectes aquatiques la nuit ; accepte aussi les granulés fins.",
+  "reproduction": "Pondeuse, jusqu'à 85 œufs par ponte, espèce polygyne (un mâle féconde plusieurs femelles). Le cycle de reproduction dépend de la température de l'eau ; les adultes meurent généralement après la saison de ponte.",
+  "sources": {
+    "photo": {
+      "auteur": "Robert Aguilar / Smithsonian Environmental Research Center",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Palaemon_paludosus_(I1689)_0992_(25496984387).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Palaemonetes_paludosus"
+      },
+      {
+        "nomSite": "FishBase / SeaLifeBase",
+        "lien": "https://www.sealifebase.ca/summary/Palaemonetes-paludosus.html"
+      },
+      {
+        "nomSite": "Aquaportail (Palaemon paludosus)",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-3838-palaemon-paludosus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crevette-fantome-2.jpg",
+      "legende": "Palaemonetes paludosus",
+      "auteur": "Smithsonian Environmental Research Center",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Palaemon_paludosus_(I2052)_0773_(44226581975).jpg"
+    },
+    "droite": {
+      "image": "images/crevette-fantome-3.jpg",
+      "legende": "Palaemonetes paludosus",
+      "auteur": "Smithsonian Environmental Research Center",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Palaemon_paludosus_(I2054)_0779_(44226582195).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

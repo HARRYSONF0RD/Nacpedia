@@ -1,0 +1,135 @@
+{
+  "nom": "Jacinthe d'eau",
+  "nomScientifique": "Pontederia crassipes (anciennement Eichhornia crassipes)",
+  "famille": "Pontederiaceae",
+  "genre": "Pontederia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "alerteUE": "Espèce exotique envahissante préoccupante pour l'Union européenne (liste de 2016) : détention, élevage, transport, commerce et relâcher prohibés. Ne jamais la relâcher.",
+  "image": "images/plante-eichhornia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Sa fleur lavande et ses feuilles renflées en bulbes flottants en font l'une des plantes d'eau les plus décoratives, mais aussi l'une des pires envahisseuses du monde, surnommée « terreur du Bengale ». La jacinthe d'eau est originaire d'Amérique du Sud et a colonisé les eaux tropicales de la planète. En Union européenne, sa détention est interdite : cette fiche existe pour informer et pour éviter qu'on la relâche.",
+  "filtres": [
+    "Flottante",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique du Sud (originaire) ; naturalisée et envahissante dans le monde entier",
+    "biotope": "Lacs, rivières lentes et eaux douces tropicales chaudes ; plante flottante libre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 40 cm de haut, racines pendantes",
+    "vitesseCroissance": "Très rapide",
+    "positionBac": "Flottante en surface",
+    "modeDeCroissance": "Rosette flottante avec pétioles renflés et stolons"
+  },
+  "parametresEau": {
+    "temperature": "18 - 32 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 20 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Détention interdite dans l'Union européenne."
+  },
+  "compatibilite": "Sans objet : plante interdite en Union européenne.",
+  "fertilisation": "Très gourmande en nutriments ; absorbe les nitrates et phosphates.",
+  "multiplication": "Stolons et graines ; sa prolifération rapide explique son caractère envahissant.",
+  "sources": {
+    "photo": {
+      "auteur": "Christian Hummert (Ixitixel)",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Eichhornia_crassipes_(Habitus).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/eichhornia-crassipes"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Jacinthe_d%27eau"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Pontederia_crassipes"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pontederia_crassipes"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/38V65"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2765940"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42623"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Dickstielige_Wasserhyazinthe"
+      },
+      {
+        "nomSite": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-eichhornia-2.jpg",
+      "legende": "Pontederia crassipes",
+      "auteur": "Bernard DUPONT",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Day_33_Common_Water_Hyacinth_(Pontederia_crassipes),_an_invasive_plant_from_South_America_..._(53278953746).jpg"
+    },
+    "droite": {
+      "image": "images/plante-eichhornia-3.jpg",
+      "legende": "Pontederia crassipes",
+      "auteur": "Bernard DUPONT",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Day_33_Common_Water_Hyacinths_(Pontederia_crassipes),_an_invasive_plant_from_South_America_..._(53589198221).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

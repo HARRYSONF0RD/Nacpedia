@@ -1,0 +1,96 @@
+{
+  "nom": "Poisson-chat de verre",
+  "nomScientifique": "Kryptopterus vitreolus",
+  "accroche": "Totalement transparent, le Poisson-chat de verre laisse voir à l'œil nu sa colonne vertébrale et ses organes internes flotter dans l'aquarium — une vision saisissante pour qui le découvre pour la première fois. Dans les eaux calmes et teintées de Thaïlande, il vit en banc serré ; sa transparence l'aiderait à échapper aux prédateurs. Spectaculaire mais fragile hors d'un groupe suffisant, il dépérit rapidement s'il est maintenu seul ou en trop petit nombre.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Siluridae",
+  "genre": "Kryptopterus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/poisson-chat-verre.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Thaïlande péninsulaire et sud-est de la Thaïlande. Longtemps confondu avec K. bicirrhis et K. minor",
+    "biotope": "Eaux calmes à faible courant, souvent teintées (brunes ou noires) ; en aquarium, un courant modéré et une eau bien oxygénée lui conviennent."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 7 cm (jusqu'à 8 cm)",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Pleine eau, mi-hauteur",
+    "dimorphismeSexuel": "Femelle plus large, parfois visible par transparence lorsqu'elle est gravide."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "100 x 40 x 40 cm, bon courant",
+    "temperature": "23 - 27 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et calme, très stressé si maintenu seul ou en groupe trop petit",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus impératif ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Compatible avec des poissons calmes et non agressifs. À éviter avec tout cohabitant stressant ou mordeur de nageoires."
+  },
+  "amenagement": "Bon courant, végétation en périphérie, zone de nage dégagée, eau irréprochable.",
+  "alimentation": "Carnivore. Petites proies vivantes ou congelées (artémias, daphnies, vers de vase), accepte parfois les granulés fins avec le temps.",
+  "reproduction": "Reproduction en aquarium exceptionnelle et peu documentée chez l'amateur.",
+  "sources": {
+    "photo": {
+      "auteur": "-serwacy01-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kryptopterus_vitreolus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/kryptopterus-vitreolus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/kryptopterus-vitreolus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Kryptopterus_vitreolus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Kryptopterus-vitreolus.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-3209-kryptopterus-vitreolus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-chat-verre-2.jpg",
+      "legende": "Kryptopterus vitreolus",
+      "auteur": "-serwacy01-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kryptopterus_vitreolus02.jpg"
+    },
+    "droite": {
+      "image": "images/poisson-chat-verre-3.jpg",
+      "legende": "Kryptopterus vitreolus",
+      "auteur": "Martin Fisch",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Glaswelse.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

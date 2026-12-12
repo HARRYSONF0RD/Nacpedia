@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra à œil rouge",
+  "nomScientifique": "Bario sanctaefilomenae (anciennement Moenkhausia sanctaefilomenae)",
+  "accroche": "Argenté, orné d'un fin cercle rouge autour de l'œil et d'une tache jaune à la base de la queue, le tétra à œil rouge est vif et robuste. Il vit dans les rivières claires qui alimentent le Pantanal (Brésil, Paraguay, Argentine), parmi de vastes radeaux de plantes flottantes. Pacifique mais très actif, il est excellent pour un premier aquarium communautaire spacieux.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Bario",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-oeil-rouge.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — bassins du São Francisco, du haut Paraná, du Paraguay et de l'Uruguay (Brésil, Paraguay, Argentine)",
+    "biotope": "Rivières à eaux claires du Pantanal, riches en végétation aquatique dense et en radeaux de plantes flottantes (Eichhornia, Salvinia)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 7 cm",
+    "esperanceDeVie": "5 ans environ",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Femelle plus ronde et plus grande ; mâle plus fin."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 38 cm de base",
+    "temperature": "22 - 26 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 20 °dGH",
+    "kh": "2 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Pacifique mais très actif et un peu turbulent",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus",
+    "cohabitation": "Convient avec des poissons actifs de taille voisine (autres tétras, rasboras, barbus, poissons arcs-en-ciel). Peut intimider des espèces plus placides (gouramis, cichlidés nains)."
+  },
+  "amenagement": "Grand bac planté avec zones de nage libres, plantes flottantes, racines et substrat sombre ; filtration moyenne.",
+  "alimentation": "Omnivore : paillettes, granulés, aliments vivants ou surgelés (artémias, daphnies, vers de vase) et végétaux.",
+  "reproduction": "Pondeur en banc qui disperse ses œufs dans les plantes ; les parents sont à retirer ensuite. Tous les poissons du commerce sont issus d'élevages.",
+  "sources": {
+    "photo": {
+      "auteur": "Cedricguppy - Loury Cédric",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Moenkhausia_sanctaefilomenae_-_T%C3%A9tra_yeux_rouge_-_Aqua_Porte_Dor%C3%A9e_05.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/moenkhausia-sanctaefilomenae"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/moenkhausia-sanctaefilomenae/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Moenkhausia_sanctaefilomenae"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Redeye_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Moenkhausia-sanctaefilomenae.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Moenkhausia_sanctaefilomenae"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1526113"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2352615"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-oeil-rouge-2.jpg",
+      "legende": "Bario sanctaefilomenae",
+      "auteur": "Cedricguppy - Loury Cédric",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Moenkhausia_sanctaefilomenae_-_T%C3%A9tra_yeux_rouge_-_Aqua_Porte_Dor%C3%A9e_06.JPG"
+    },
+    "droite": {
+      "image": "images/tetra-oeil-rouge-3.jpg",
+      "legende": "Bario sanctaefilomenae",
+      "auteur": "Cedricguppy - Loury Cédric",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Moenkhausia_sanctaefilomenae_-_T%C3%A9tra_yeux_rouge_-_Aqua_Porte_Dor%C3%A9e_09.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

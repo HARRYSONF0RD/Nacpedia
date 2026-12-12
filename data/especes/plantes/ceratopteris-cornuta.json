@@ -1,0 +1,100 @@
+{
+  "nom": "Fougère d'eau d'Afrique",
+  "nomScientifique": "Ceratopteris cornuta",
+  "famille": "Pteridaceae",
+  "genre": "Ceratopteris",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-ceratopteris-cornuta.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses frondes finement découpées, vert tendre, peuvent flotter ou s'enraciner : la fougère d'eau d'Afrique est une plante rapide qui sert aussi d'abri aux alevins. Elle vient d'Afrique tropicale, du Sénégal à la RD Congo. Facile et robuste, elle convient aux débutants.",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Afrique tropicale — du Sénégal et du Cap-Vert à la RD Congo",
+    "biotope": "Marécages et eaux calmes ; plante aquatique flottante ou enracinée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 50 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante ou arrière-plan",
+    "modeDeCroissance": "Rosettes de frondes découpées produisant des plantules"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "5.0 - 8.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat fin si enracinée ; sinon aucun.",
+    "fixation": "Laisser flotter ou planter dans le substrat.",
+    "taille": "Éclaircir régulièrement les plantules."
+  },
+  "compatibilite": "Poissons paisibles et crevettes.",
+  "fertilisation": "Engrais liquide léger.",
+  "multiplication": "Plantules naissant sur les frondes ; division de la plante.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratopteris_cornuta_kz06.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ceratopteris_cornuta"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3594822"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/142806"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/SPLQ"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0001107456"
+      },
+      {
+        "nomSite": "Wikidata",
+        "lien": "https://www.wikidata.org/wiki/Q12168487"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-ceratopteris-cornuta-2.jpg",
+      "legende": "Ceratopteris cornuta",
+      "auteur": "Carlosar",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratopteris_cornuta_in_aquarium.jpg"
+    },
+    "droite": {
+      "image": "images/plante-ceratopteris-cornuta-3.jpg",
+      "legende": "Ceratopteris cornuta",
+      "auteur": "Vojtěch Zavadil",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:7744-Ceratopteris_cornuta-Akv%C3%A1rium-10.15.jpg"
+    }
+  }
+}

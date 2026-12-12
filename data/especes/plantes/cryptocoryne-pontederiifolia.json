@@ -1,0 +1,100 @@
+{
+  "nom": "Cryptocoryne pontederiifolia",
+  "nomScientifique": "Cryptocoryne pontederiifolia",
+  "famille": "Araceae",
+  "genre": "Cryptocoryne",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-cryptocoryne-pontederiifolia.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses grandes feuilles en cœur, portées par de longs pétioles, rappellent celles des pontédéries : c'est l'une des cryptocorynes les plus grandes et les plus décoratives. Elle vient de Sumatra, en Asie du Sud-Est, où elle pousse dans des eaux calmes et forestières. Robuste mais sensible aux changements brusques, elle convient aux aquariophiles qui disposent d'un grand bac.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Sumatra (Indonésie)",
+    "biotope": "Eaux calmes ou marécageuses de forêt ; plante amphibie à rhizome."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 60 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Rosette de feuilles cordées à longs pétioles"
+  },
+  "parametresEau": {
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "2 - 8 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Planter le rhizome sans l'enterrer complètement ; éviter de la déplacer.",
+    "taille": "Retirer les feuilles âgées ; patience en cas de fonte des feuilles après un changement."
+  },
+  "compatibilite": "Poissons paisibles et crevettes.",
+  "fertilisation": "Engrais radiculaire.",
+  "multiplication": "Stolons produisant de nouveaux plants.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Daderot",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cryptocoryne_pontederiifolia_-_Victoriahuset,_Bergianska_tr%C3%A4dg%C3%A5rden_-_Stockholm,_Sweden_-_DSC00254.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cryptocoryne_pontederiifolia"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2869266"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/817976"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/ZWWD"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000933251"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/86722-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-cryptocoryne-pontederiifolia-2.jpg",
+      "legende": "Cryptocoryne pontederiifolia",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cryptocoryne_pontederiifolia_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-cryptocoryne-pontederiifolia-3.jpg",
+      "legende": "Cryptocoryne pontederiifolia",
+      "auteur": "No machine-readable author provided. S.Tanaka~commonswiki assumed (based on copyright claims).",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cryptocoryne_Flower.JPG"
+    }
+  }
+}

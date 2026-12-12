@@ -1,0 +1,100 @@
+{
+  "nom": "Corydoras sterbai",
+  "nomScientifique": "Hoplisoma sterbai (anciennement Corydoras sterbai)",
+  "accroche": "Facilement reconnaissable à ses nageoires pectorales orange vif qui tranchent sur son corps tacheté, le Corydoras sterbai est l'un des rares Corydoras capables de supporter la chaleur d'un bac à Discus. Originaire des rivières chaudes du bassin du Rio Guaporé entre le Brésil et la Bolivie, il fouille sans relâche le sable à la recherche de nourriture avec ses moustaches sensibles. Robuste et sociable, c'est un poisson de fond increvable pour peu que le substrat reste fin et non abrasif.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Callichthyidae",
+  "genre": "Hoplisoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/corydoras-sterbai.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud (Brésil, Bolivie), bassin du Rio Guaporé",
+    "biotope": "Petites rivières et mares de forêt inondée, eaux chaudes, douces et acides, souvent teintées, fond sableux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 7 cm",
+    "esperanceDeVie": "10 à 15 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Femelle plus large et ronde vue de dessus."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac large, substrat sableux",
+    "temperature": "24 - 28 °C (supporte des températures plus élevées que la plupart des Corydoras, compatible avec les bacs à Discus)",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et paisible",
+    "tailleGroupe": "Groupe d'au moins 8 individus indispensable",
+    "cohabitation": "Excellent poisson de communauté, l'un des rares Corydoras compatibles avec les bacs chauds (notamment les Discus)."
+  },
+  "amenagement": "Substrat fin et non abrasif (sable), cachettes, bonne oxygénation.",
+  "alimentation": "Omnivore/détritivore. Tablettes de fond, granulés coulants, vers de vase.",
+  "reproduction": "Pondeur, œufs collés sur les vitres ou les plantes après stimulation par un changement d'eau fraîche. Parents non protecteurs.",
+  "sources": {
+    "photo": {
+      "auteur": "Matthew Mannell",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_Sterbai.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/corydoras-sterbai"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/corydoras-sterbai"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Corydoras_sterbai"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Corydoras-sterbai.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Corydoras_sterbai"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-1657-corydoras-sterbai.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/corydoras-sterbai-2.jpg",
+      "legende": "Corydoras sterbai",
+      "auteur": "Tino Strauss",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras_sterbai_02.jpg"
+    },
+    "droite": {
+      "image": "images/corydoras-sterbai-3.jpg",
+      "legende": "Corydoras sterbai",
+      "auteur": "Nicklas Iversen",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Corydoras-sterbai.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

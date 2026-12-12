@@ -1,0 +1,104 @@
+{
+  "nom": "Escargot assassin",
+  "nomScientifique": "Anentome helena",
+  "accroche": "Sa coquille conique rayée de jaune et de brun lui vaut le surnom de « bumblebee snail », mais ses habitudes de chasse lui ont donné son nom d'escargot assassin : il mange d'autres escargots. Originaire d'Asie du Sud-Est (Malaisie, Thaïlande, Sumatra), il passe une bonne partie de son temps enfoui dans le sable et sort quand il sent de la nourriture. Il sert à réguler les escargots envahissants, mais menace aussi tous les escargots que l'on voudrait garder.",
+  "filtres": [
+    "Fond",
+    "Carnivore"
+  ],
+  "famille": "Nassariidae",
+  "genre": "Anentome",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/anentome.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud-Est — Malaisie, Thaïlande, Sumatra (lac Toba), Java, Chine, Vietnam",
+    "biotope": "Zones sablonneuses de rivières et de marécages ; passe beaucoup de temps enfoui dans le substrat."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3 cm",
+    "esperanceDeVie": "Environ 2 ans",
+    "zoneDeNage": "Fond (sable)",
+    "dimorphismeSexuel": "Sexes séparés, sans dimorphisme visible : il faut plusieurs individus pour espérer une ponte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac d'au moins 30 cm de long, fond de sable fin",
+    "temperature": "22 - 28 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "6 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible envers les poissons, prédateur d'escargots",
+    "tailleGroupe": "Quelques individus pour réguler les escargots ; un seul si l'on garde des escargots à protéger",
+    "cohabitation": "À éviter avec d'autres escargots que l'on veut garder (néritines, planorbes) ; compatible avec les poissons et grandes crevettes."
+  },
+  "amenagement": "Sable fin pour s'enfouir, quelques pierres et racines ; il détecte ses proies grâce à son siphon (organe olfactif).",
+  "alimentation": "Carnivore : physes, planorbes, mélanoïdes et autres escargots ; en l'absence de proies, mange des restes de nourriture et de la nourriture carnée.",
+  "reproduction": "Les sexes sont séparés ; la femelle dépose ses œufs un à un sur une surface dure (pierre, bois) ; ils éclosent en quelques semaines et les jeunes s'enfouissent dans le substrat. Croissance et reproduction sont lentes.",
+  "sources": {
+    "photo": {
+      "auteur": "DeeJay86",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anentoma_Helena.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Anentome_helena"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Anentome_helena"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=1027029"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/9510074"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/DXWP"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Raubturmdeckelschnecke"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Anentome_helena"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/anentome-2.jpg",
+      "legende": "Anentome helena",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anentome_helena_(MNHN-IM-2000-6943).jpeg"
+    },
+    "droite": {
+      "image": "images/anentome-3.jpg",
+      "legende": "Anentome helena",
+      "auteur": "Manuel CABALLER",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anentome_helena_(MNHN-IM-2000-27678).jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

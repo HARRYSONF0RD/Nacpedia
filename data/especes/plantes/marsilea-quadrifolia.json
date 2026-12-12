@@ -1,0 +1,125 @@
+{
+  "nom": "Marsilée à quatre feuilles",
+  "nomScientifique": "Marsilea quadrifolia",
+  "famille": "Marsileaceae",
+  "genre": "Marsilea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-marsilea-quadrifolia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles à quatre folioles évoquent un trèfle à quatre feuilles, d'où son nom de « trèfle d'eau ». Cette fougère aquatique vit naturellement en Europe centrale et méridionale, dans le Caucase, en Sibérie occidentale, en Afghanistan, en Inde, en Chine, au Japon et au Vietnam. En aquarium, elle forme un tapis dense au premier plan si la lumière est forte ; elle est classée mauvaise herbe dans le nord-est des États-Unis.",
+  "filtres": [
+    "Premier plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Europe centrale et méridionale, Caucase, Sibérie occidentale, Afghanistan, Inde, Chine, Japon, Vietnam",
+    "biotope": "Mares, marais et eaux peu profondes ; fougère amphibie aux feuilles flottantes ou immergées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 15 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Rhizome rampant, feuilles à quatre folioles"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les rhizomes pour limiter la propagation."
+  },
+  "compatibilite": "Bonne avec les poissons paisibles ; les herbivores la broutent.",
+  "fertilisation": "Engrais liquide complet.",
+  "multiplication": "Division du rhizome, plantules rampantes.",
+  "sources": {
+    "photo": {
+      "auteur": "DiAuras",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Kleefarn_(Marsilea_quadrifolia)_(1).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Marsilea_quadrifolia"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Marsilea_quadrifolia"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Marsilea_quadrifolia"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3Y9C6"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5274875"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=17995"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/82570"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Kleefarn"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-marsilea-quadrifolia-2.jpg",
+      "legende": "Marsilea quadrifolia",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_quadrifolia_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-marsilea-quadrifolia-3.jpg",
+      "legende": "Marsilea quadrifolia",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_quadrifolia_kz03.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "France",
+        "interdit": [
+          "cueillette",
+          "arrachage",
+          "transport",
+          "vente",
+          "achat"
+        ],
+        "precision": "Espèce protégée sur tout le territoire (arrêté du 20 janvier 1982, annexe I).",
+        "source": {
+          "nom": "Marsilea quadrifolia (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Marsilea_quadrifolia"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "nom": "Apistogramma cacatoès",
+  "nomScientifique": "Apistogramma cacatuoides",
+  "accroche": "Avec ses nageoires en pointes et sa robe orangée électrique, le mâle Apistogramma cacatoès ressemble à un petit poisson tropical miniature haut en couleur. Dans les ruisseaux forestiers d'Amazonie, il vit caché parmi les feuilles mortes en formant des couples ou petits harems où chaque femelle défend farouchement son propre territoire. Un cichlidé nain fascinant à observer, mais qui demande une eau douce et acide bien maîtrisée.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Apistogramma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/Apistogramma-cacatuoides-couple.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Haut bassin amazonien : affluents de l'Ucayali, de l'Amazone et du Solimões (Pérou, Colombie)",
+    "biotope": "Petits cours d'eau et ruisseaux forestiers à faible courant, fond jonché de feuilles mortes et de bois, eaux douces et acides, très ombragées par la canopée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 9 cm (mâle), jusqu'à 5 cm (femelle)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond et basses couches d'eau",
+    "dimorphismeSexuel": "Très marqué : mâle plus grand aux nageoires dorsale, anale et caudale très développées en pointes, coloration vive (orange, jaune, bleu) ; femelle plus petite, jaune vif en période de reproduction, nageoires arrondies."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres (pour un trio)",
+    "dimensionsBacMin": "Bac bas et large privilégié, avec de nombreuses cachettes au sol",
+    "temperature": "23 - 28 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "2 - 12 °dGH",
+    "kh": "1 - 6 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Semi-territorial, polygame en milieu naturel",
+    "tailleGroupe": "1 mâle pour 2 à 3 femelles dans un bac suffisamment grand avec des territoires séparés par le décor",
+    "cohabitation": "Compatible avec les characidés paisibles de pleine eau (Néons, Tetras) et les Corydoras. À éviter avec d'autres Cichlidés nains territoriaux et avec les très petits poissons ou crevettes en période de reproduction."
+  },
+  "amenagement": "Nombreuses cachettes (racines, noix de coco, plantes denses, feuilles de Catappa), substrat sombre et meuble, zones brisant la ligne de vue entre femelles pour limiter les conflits.",
+  "alimentation": "Omnivore à tendance carnivore, préfère le vivant et le congelé. Vers de vase, artémias, daphnies et granulés fins pour carnivores.",
+  "reproduction": "Pondeur sur cachette (grotte, noix de coco). La femelle garde et défend farouchement les œufs puis les alevins, tandis que le mâle surveille un territoire plus large.",
+  "sources": {
+    "photo": {
+      "auteur": "Fourni par l'utilisateur",
+      "licence": "Non vérifiée",
+      "lien": null
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/apistogramma-cacatuoides"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/apistogramma-cacatuoides"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Apistogramma_cacatuoides"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Apistogramma-cacatuoides.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Apistogramma_cacatuoides"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-1653-apistogramma-cacatuoides.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/apisto-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Gregdonohoe",
+      "licence": "CC BY 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Femaleapistocacatuides.png"
+    },
+    "droite": {
+      "image": "images/apisto-male.jpg",
+      "legende": "Mâle",
+      "auteur": "Apisto (de.wikipedia)",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Apistogramma_cacatuoides_male.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

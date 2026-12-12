@@ -1,0 +1,99 @@
+{
+  "nom": "Botia clown",
+  "nomScientifique": "Chromobotia macracanthus",
+  "accroche": "Orange vif rayé de bandes noires comme un petit clown aquatique, le Botia clown est aussi connu pour émettre de petits clics audibles lorsqu'il communique avec ses congénères. Dans les rivières rapides de Sumatra et de Bornéo, il peut grandir jusqu'à 30 cm et vivre plus de 20 ans. Son allure enfantine cache donc un poisson énorme à l'âge adulte, réservé à de très grands bacs et aux aquariophiles patients.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Botiidae",
+  "genre": "Chromobotia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/botia-clown.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Indonésie (Sumatra, Bornéo)",
+    "biotope": "Rivières à courant modéré à fort, eaux claires à teintées et bien oxygénées, fond de graviers et de bois ; migration saisonnière vers les zones inondées pendant la mousson."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 20 cm en aquarium, environ 30 cm à l'état sauvage",
+    "esperanceDeVie": "20 ans et plus",
+    "zoneDeNage": "Fond et basses couches",
+    "dimorphismeSexuel": "Peu marqué ; femelle plus ronde à maturité."
+  },
+  "parametresEau": {
+    "volumeMinimum": "600 Litres (adulte, en groupe)",
+    "dimensionsBacMin": "Très grand volume indispensable à l'âge adulte, nombreuses cachettes",
+    "temperature": "25 - 30 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 12 °dGH",
+    "kh": "2 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, émet des « clics » audibles, hiérarchie de groupe marquée",
+    "tailleGroupe": "Groupe d'au moins 5 individus indispensable à son équilibre psychologique",
+    "cohabitation": "Compatible avec des poissons robustes de taille moyenne à grande. À ne jamais maintenir seul (stress important) ni avec de petits poissons une fois adulte (risque de prédation)."
+  },
+  "amenagement": "Nombreuses cachettes (racines, tubes), substrat meuble, forte oxygénation.",
+  "alimentation": "Omnivore à tendance carnivore, friand d'escargots. Granulés coulants, escargots (aide à réguler leur population), légumes, proies congelées.",
+  "reproduction": "Reproduction en aquarium exceptionnelle : elle nécessite des migrations et des conditions proches du milieu naturel. La quasi-totalité des individus commercialisés proviennent de captures sauvages ou d'élevages hormonaux.",
+  "sources": {
+    "photo": {
+      "auteur": "Vlad Butsky",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Chromobotia_macracanthus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/chromobotia-macracanthus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/chromobotia-macracanthus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Chromobotia_macracanthus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Chromobotia-macracanthus.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Clown_loach"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-163-chromobotia-macracanthus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/botia-clown-2.jpg",
+      "legende": "Chromobotia macracanthus",
+      "auteur": "Citron",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Locheclown.jpg"
+    },
+    "droite": {
+      "image": "images/botia-clown-3.jpg",
+      "legende": "Chromobotia macracanthus",
+      "auteur": "Fish-Hed",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Clown_Loach_and_L_144_Pleco.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

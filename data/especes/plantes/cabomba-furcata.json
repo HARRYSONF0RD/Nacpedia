@@ -1,0 +1,116 @@
+{
+  "nom": "Cabomba rouge",
+  "nomScientifique": "Cabomba furcata",
+  "famille": "Cabombaceae",
+  "genre": "Cabomba",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-cabomba-furcata.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Ses feuilles en éventail, pourpre à rouge sombre, ressemblent à des mains aux doigts fins : le Cabomba rouge est l'une des plantes à tiges les plus décoratives. Il est originaire d'Amérique tropicale. Exigeant en lumière, en CO2 et en nutriments, il convient aux aquariophiles confirmés (ne pas confondre avec Cabomba caroliniana, réglementé dans l'UE).",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "CO2 indispensable"
+  ],
+  "origine": {
+    "region": "Amérique tropicale — Colombie, Brésil, Bolivie, Équateur, Guyana, Cuba, Costa Rica, Honduras, etc.",
+    "biotope": "Eaux calmes ; plante aquatique à rhizomes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 60 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tiges ramifiées à feuilles verticillées en éventail"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "5.0 - 7.0",
+    "gh": "2 - 8 °dGH",
+    "kh": "1 - 4 °dKH",
+    "lumiere": "Forte",
+    "co2": "Indispensable"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin.",
+    "fixation": "Planter en bouquets peu serrés.",
+    "taille": "Tailler régulièrement ; très sensible à la carence de lumière et de nutriments."
+  },
+  "compatibilite": "Poissons paisibles ; évite les herbivores.",
+  "fertilisation": "Engrais liquide complet, fer et CO2.",
+  "multiplication": "Boutures de tige.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "阿橋 HQ",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E8%8F%8A%E8%8A%B1%E8%8D%89_Cabomba_piauhyensis_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_(9200928562).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cabomba_furcata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gegabelte_Haarnixe"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Cabomba_furcata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cabomba_furcata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4925544"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/708799"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=565035"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/P483"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000705570"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/273584-2"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-cabomba-furcata-2.jpg",
+      "legende": "Cabomba furcata",
+      "auteur": "Diogo Luiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cabomba_furcata_45686704.jpg"
+    },
+    "droite": {
+      "image": "images/plante-cabomba-furcata-3.jpg",
+      "legende": "Cabomba furcata",
+      "auteur": "Bernard DUPONT from FRANCE",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Forked_Fanwort_(Cabomba_furcata)_flowers_(27695860894).jpg"
+    }
+  }
+}

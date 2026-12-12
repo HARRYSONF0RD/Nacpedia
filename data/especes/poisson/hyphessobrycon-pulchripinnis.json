@@ -1,0 +1,100 @@
+{
+  "nom": "Tetra citron",
+  "nomScientifique": "Hyphessobrycon pulchripinnis",
+  "accroche": "Avec son corps jaune citron éclatant souligné d'un fin liseré noir sur les nageoires, le Tetra citron illumine littéralement un aquarium planté. Il vit au Brésil, dans des ruisseaux aux eaux claires et légèrement acides du bassin du Tapajós, en bancs pouvant compter des milliers d'individus. Facile à vivre et très sociable, c'est une valeur sûre pour un bac communautaire débutant.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Hyphessobrycon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/hyphessobrycon-pulchripinnis-tetra-citron.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Bassin du Rio Tapajós et affluents proches (Curuá-Una), Pará, Brésil",
+    "biotope": "Petits affluents et ruisseaux à eau claire, légèrement acide, courant faible à modéré, végétation abondante, eaux douces et acides."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 5 cm",
+    "esperanceDeVie": "5 ans",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Mâle plus svelte avec un liseré noir net sur la nageoire anale ; femelle plus ronde, coloration jaune moins intense."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "80 x 30 x 30 cm, façade longue favorisant la nage en banc",
+    "temperature": "22 - 28 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, paisible et actif",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Excellent poisson de communauté, compatible avec les autres characidés, les Corydoras et les poissons nains pacifiques. À éviter avec les gros Cichlidés."
+  },
+  "amenagement": "Végétation dense agrémentée de zones de nage dégagées, bois flotté, éclairage modéré.",
+  "alimentation": "Omnivore. Paillettes, granulés fins, proies congelées ou vivantes (artémias, daphnies).",
+  "reproduction": "Pondeur en pleine eau parmi la végétation fine. Œufs photosensibles, parents non protecteurs. Eau douce et acide nécessaire pour déclencher le frai.",
+  "sources": {
+    "photo": {
+      "auteur": "Fourni par l'utilisateur",
+      "licence": "Non vérifiée",
+      "lien": null
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-pulchripinnis"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/hyphessobrycon-pulchripinnis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Hyphessobrycon_pulchripinnis"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-pulchripinnis.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Lemon_tetra"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-1688-hyphessobrycon-pulchripinnis.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-citron-portrait.jpg",
+      "legende": "Hyphessobrycon pulchripinnis",
+      "auteur": "SOK",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Citrontetra_Hyphessobrycon_pulchripinnis.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-citron-banc.jpg",
+      "legende": "Hyphessobrycon pulchripinnis",
+      "auteur": "Bloopityboop",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lemon_Tetras.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

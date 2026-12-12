@@ -1,0 +1,133 @@
+{
+  "nom": "Goodéidé papillon",
+  "nomScientifique": "Ameca splendens",
+  "famille": "Goodeidae",
+  "genre": "Ameca",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/goodeide-papillon.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un mâle aux flancs scintillants, bordé de noir et de jaune à la queue : le Goodéidé papillon est l'un des vivipares mexicains les plus fascinants. Il vit dans les sources claires où les plantes aquatiques abondent, mais l'espèce a presque disparu de la nature, alors que de solides populations existent en aquariophilie. Spectaculaire mais agressif, il est de préférence maintenu dans un bac d'espèce.",
+  "filtres": [
+    "Grégaire",
+    "Territorial",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — Mexique (bassin du Río Ameca et vallée voisine de Sayula, Jalisco) ; presque éteint dans la nature",
+    "biotope": "Sources claires abondamment pourvues de plantes aquatiques."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Mâle 6 à 8 cm, femelle 7 à 12 cm",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Mi-hauteur",
+    "dimorphismeSexuel": "Les mâles sont plus petits et plus colorés, avec des écailles réfléchissantes sur les flancs, un bord noir et jaune à la nageoire caudale et un andropode ; les femelles sont plus grandes."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 80 litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 30 cm",
+    "temperature": "20 - 25 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "10 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Peut être très agressif, surtout les mâles ; compétitif à l'heure du repas.",
+    "tailleGroupe": "Un groupe avec plusieurs femelles par mâle.",
+    "cohabitation": "Dans un bac d'espèce ou avec des espèces robustes de taille comparable."
+  },
+  "amenagement": "Bac très planté avec fond sombre, eau bien oxygénée avec courant modéré ; filtration efficace (espèce salissante et sensible à l'eau dégradée).",
+  "alimentation": "Omnivore gourmand : aliments secs, végétaux (épinards blanchis, nori, spiruline) en bonne proportion.",
+  "reproduction": "Vivipare : les jeunes sont nourris par des trophotaenies ; naissance d'alevins pouvant atteindre 2 cm ; environ 54 jours minimum entre deux portées en aquarium ; reproduction facile dans un bac très planté.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce menacée dans son milieu naturel (UICN) : ne se procurer que des sujets nés en élevage ; aucune capture à prévoir dans la nature.",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Usien",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ameca_splendens_Jungtier_Dez_2016.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Ameca_splendens"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Butterfly_splitfin"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Ameca-K%C3%A4rpfling"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Ameca_splendens"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Ameca_splendens"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Ameca_splendens"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ameca_splendens"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2347699"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/93842"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=165863"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/CQ5T"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/ameca-splendens/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Ameca-splendens.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013148"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/goodeide-papillon-2.jpg",
+      "legende": "Ameca splendens",
+      "auteur": "domdomegg",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Butterfly_Splitfin_(Ameca_splendens)_(1).jpg"
+    },
+    "droite": {
+      "image": "images/goodeide-papillon-3.jpg",
+      "legende": "Ameca splendens",
+      "auteur": "Przemysław Malkowski",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ameca_splendens.jpg"
+    }
+  }
+}

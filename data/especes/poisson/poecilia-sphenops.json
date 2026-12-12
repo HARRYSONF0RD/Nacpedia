@@ -1,0 +1,100 @@
+{
+  "nom": "Molly",
+  "nomScientifique": "Poecilia sphenops",
+  "accroche": "Trapu, robuste et décliné dans des dizaines de couleurs (noir uni, dalmatien, orangé...), le Molly est l'un des poissons vivipares les plus costauds de l'aquariophilie. Originaire des eaux côtières d'Amérique centrale, il fréquente aussi bien les rivières douces que les lagunes saumâtres, d'où sa tolérance exceptionnelle aux variations de salinité. Dynamique et facile à vivre, c'est un poisson parfait pour qui aime observer les naissances, très fréquentes chez cette espèce.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Poeciliidae",
+  "genre": "Poecilia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/molly.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Mexique et nord de l'Amérique centrale (Guatemala, Honduras) ; aire plus large selon certaines sources, l'espèce étant souvent confondue avec Poecilia mexicana",
+    "biotope": "Eaux douces à saumâtres, calmes et bien végétalisées, souvent riches en minéraux (zones côtières, mangroves)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 8 cm (beaucoup de variétés du commerce — voile, ballon, noir — sont des hybrides avec P. latipinna et P. velifera)",
+    "esperanceDeVie": "3 ans environ (2 à 5 ans)",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Mâle plus fin avec un gonopode (nageoire anale modifiée) ; femelle plus grande et ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "140 Litres",
+    "dimensionsBacMin": "100 x 40 x 40 cm, bac long",
+    "temperature": "22 - 28 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "15 - 30 °dGH",
+    "kh": "8 - 20 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Pacifique, grégaire et dynamique",
+    "tailleGroupe": "Groupe mixte avec un ratio d'1 mâle pour 2 à 3 femelles",
+    "cohabitation": "Bon poisson de communauté avec Platy, Guppy, Corydoras. À éviter avec des poissons très calmes ou à longues nageoires qu'il peut occasionnellement pincer."
+  },
+  "amenagement": "Végétation dense, bonne oxygénation, eau légèrement minéralisée (une pincée de sel non iodé est parfois recommandée).",
+  "alimentation": "Omnivore à forte appétence végétale. Paillettes, granulés à base de spiruline, compléments congelés.",
+  "reproduction": "Vivipare et très prolifique. Gestation de 4 à 6 semaines, alevins immédiatement autonomes. Prévoir des plantes refuge pour les protéger des adultes.",
+  "sources": {
+    "photo": {
+      "auteur": "Dnoerholm",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:PoeciliaSphenops.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/poecilia-sphenops"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/poecilia-sphenops"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Molly_(poisson)"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Poecilia_sphenops"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Poecilia-sphenops.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-959-poecilia-sphenops.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/molly-noire.jpg",
+      "legende": "Variété voile (Black Molly)",
+      "auteur": "Hugo Torres",
+      "licence": "CC BY 2.5 ES",
+      "lien": "https://commons.wikimedia.org/wiki/File:Poecilia_sphenops.jpg"
+    },
+    "droite": {
+      "image": "images/molly-animalerie.jpg",
+      "legende": "Variétés dalmatien et argentée",
+      "auteur": "Cybularny",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2026_Warszawa_CH_Arkadia,_sklep_zoologiczny,_dzia%C5%82_akwarystyczny,_molinezje,_3.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

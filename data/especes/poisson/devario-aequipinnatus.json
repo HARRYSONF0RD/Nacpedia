@@ -1,0 +1,93 @@
+{
+  "nom": "Danio géant",
+  "nomScientifique": "Devario aequipinnatus",
+  "accroche": "Grand cousin du Poisson zèbre, le Danio géant file dans l'aquarium à une vitesse impressionnante, toujours en mouvement. Dans les torrents de montagne d'Asie du Sud, son corps fuselé et sa nage puissante le rendent à l'aise dans les eaux vives des ruisseaux de collines. Dynamique et increvable, il a besoin d'un bac long pour exprimer pleinement son énergie.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Danionidae",
+  "genre": "Devario",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/danio-geant.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud — Inde, Népal, Bangladesh, Myanmar, Thaïlande. Les danios géants vendus en aquariophilie sont souvent Devario malabaricus, espèce très proche",
+    "biotope": "Rivières et torrents de montagne à courant vif, eaux fraîches et bien oxygénées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 15 cm",
+    "esperanceDeVie": "5 à 7 ans",
+    "zoneDeNage": "Surface et mi-hauteur, très actif et rapide",
+    "dimorphismeSexuel": "Femelle plus grande et ventrue ; mâle plus coloré et svelte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "170 Litres",
+    "dimensionsBacMin": "Bac long impératif (nageur véloce), 120 x 40 x 40 cm minimum",
+    "temperature": "18 - 25 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "5 - 19 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, très vif et dynamique",
+    "tailleGroupe": "Banc d'au moins 5 à 6 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Compatible avec des poissons robustes et actifs de taille moyenne. À éviter avec de très petites espèces que son dynamisme pourrait stresser."
+  },
+  "amenagement": "Bon courant, zone de nage dégagée, végétation en périphérie.",
+  "alimentation": "Omnivore peu exigeant. Paillettes, granulés, proies vivantes ou congelées.",
+  "reproduction": "Pondeur disperseur sans soin parental, fraie facilitée par un léger courant et une eau fraîche.",
+  "sources": {
+    "photo": {
+      "auteur": "Faucon",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Devario_aequipinnatus.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/devario-aequipinnatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/devario-aequipinnatus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Giant_danio"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Devario-aequipinnatus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/danio-geant-2.jpg",
+      "legende": "Devario malabaricus (espèce proche, vendue sous le même nom commercial)",
+      "auteur": "Shifu Tanks",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Devario_malabaricus_-_left-facing_lateral_view_near_water_surface_(aquarium).jpg"
+    },
+    "droite": {
+      "image": "images/danio-geant-3.jpg",
+      "legende": "Devario malabaricus (espèce proche, vendue sous le même nom commercial)",
+      "auteur": "Shifu Tanks",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Devario_malabaricus_(Malabar_danio)_-_lateral_view_in_planted_aquarium_(right-facing).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

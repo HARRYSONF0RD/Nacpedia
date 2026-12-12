@@ -1,0 +1,104 @@
+{
+  "nom": "Downoi",
+  "nomScientifique": "Pogostemon helferi",
+  "famille": "Lamiaceae",
+  "genre": "Pogostemon",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-pogostemon-helferi.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Ses petites feuilles gaufrées, vert vif, forment des tapis compacts d'aspect presque sculptural. Ce Pogostemon rare vient de Birmanie et de l'ouest de la Thaïlande, où ses populations régressent à cause de la forte demande de l'aquariophilie. Exigeant en lumière et en CO2, il convient aux aquascapeurs expérimentés qui cherchent un tapis dense au premier plan.",
+  "filtres": [
+    "Premier plan",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Birmanie et ouest de la Thaïlande (province de Kanchanaburi) ; extension jusqu'à l'Himalaya indien d'après une revue de 2024",
+    "biotope": "Cours d'eau et zones humides ; localité type : district de Sangkhla Buri, Kanchanaburi."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 10 cm",
+    "vitesseCroissance": "Lente à modérée",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Rosettes serrées formant un tapis de plus en plus dense"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 10 °dGH",
+    "kh": "1 - 5 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin et stable.",
+    "fixation": "Plantée en petits bouquets séparés ; ne pas l'enterrer trop profond.",
+    "taille": "Tailler et séparer les touffes qui s'élèvent pour garder un tapis ras ; entretien exigeant."
+  },
+  "compatibilite": "Poissons et crevettes paisibles ; évite les herbivores et les fouisseurs.",
+  "fertilisation": "Engrais liquide complet et CO2 ; carences rapides.",
+  "multiplication": "Division de touffes ou boutures de rosettes.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Yercaud-elango",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pogostemon_helferi-3-veda_aquarium-R.M.Nagar-bengaluru-India.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pogostemon_helferi"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pogostemon_helferi"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3900041"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/818734"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4KWDQ"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000279686"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/911131-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-pogostemon-helferi-2.jpg",
+      "legende": "Pogostemon helferi",
+      "auteur": "Apichart Songsangchun",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/179595655"
+    },
+    "droite": {
+      "image": "images/plante-pogostemon-helferi-3.jpg",
+      "legende": "Pogostemon helferi",
+      "auteur": "Apichart Songsangchun",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/299100467"
+    }
+  }
+}

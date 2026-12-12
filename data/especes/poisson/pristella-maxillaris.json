@@ -1,0 +1,132 @@
+{
+  "nom": "Tétra pristella",
+  "nomScientifique": "Pristella maxillaris",
+  "famille": "Characidae",
+  "genre": "Pristella",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-pristella.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Son corps translucide laisse voir sa vessie natatoire et ses nageoires rayées de jaune, de noir et de blanc, d'où son nom anglais de « X-ray tetra ». Dans les rivières côtières claires du Venezuela, des Guyanes et du nord du Brésil, il migre dans les savanes inondées pour pondre à la saison des pluies. Robuste, paisible et peu coûteux, il convient parfaitement aux débutants.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — côtes du Venezuela, Guyana, Suriname, Guyane et nord du Brésil",
+    "biotope": "Ruisseaux clairs en saison sèche ; à la saison des pluies, savanes inondées où il pond parmi la végétation immergée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4,5 à 5 cm",
+    "esperanceDeVie": "Environ 3 à 5 ans en aquarium (estimation d'éleveurs ; non précisé par les sources consultées)",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Le mâle est un peu plus petit (environ 3,5 cm) et plus mince ; la femelle atteint environ 4,5 cm et est plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 60 litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm",
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et sociable.",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus.",
+    "cohabitation": "Avec de petits poissons paisibles de taille comparable."
+  },
+  "amenagement": "Bac planté avec racines et feuilles mortes ; l'espèce est tolérante mais plus colorée dans un décor naturel.",
+  "alimentation": "Omnivore : flocons, micro-granulés, proies vivantes ou surgelées fines.",
+  "reproduction": "Pondeur en banc : 300 à 400 œufs d'après Wikipédia ; reproduction facile en eau douce et légèrement acide.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Debivort",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pristella_tetra1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Pristella_maxillaris"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pristella_maxillaris"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Sternflecksalmler"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Pristella_maxillaris"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Pristella_maxillaris"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Pristella_maxillaris"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pristella_maxillaris"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2353616"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/484029"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=163004"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4MJ26"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/pristella-maxillaris/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Pristella-maxillaris.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1467890"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-pristella-2.jpg",
+      "legende": "Pristella maxillaris",
+      "auteur": "Richard Bartz, Munich Makro Freak",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pristella_maxillaris.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-pristella-3.jpg",
+      "legende": "Pristella maxillaris",
+      "auteur": "Debivort at en.wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Golden_pristella_tetra_1.jpg"
+    }
+  }
+}

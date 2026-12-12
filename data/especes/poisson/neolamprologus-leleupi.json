@@ -1,0 +1,129 @@
+{
+  "nom": "Cichlidé citron du Tanganyika",
+  "nomScientifique": "Neolamprologus leleupi",
+  "famille": "Cichlidae",
+  "genre": "Neolamprologus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/cichlide-citron-du-tanganyika.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Une robe orange à jaune vif qui change légèrement selon la variété : le Neolamprologus leleupi est l'un des cichlidés les plus colorés du lac Tanganyika. Dans les zones rocheuses du rivage, il vit dans les fissures et se montre territorial à la ponte. Il convient aux aquariophiles qui disposent d'un bac Tanganyika avec des roches et du sable.",
+  "filtres": [
+    "Couple",
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Est — lac Tanganyika (zones rocheuses du rivage)",
+    "biotope": "Zones rocheuses le long du rivage."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 10 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et rochers",
+    "dimorphismeSexuel": "Difficile à sexer à l'œil ; les mâles adultes sont en général plus grands que les femelles."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 70 litres pour un couple",
+    "dimensionsBacMin": "Bac d'au moins 75 × 30 × 30 cm pour un couple",
+    "temperature": "23 - 27 °C",
+    "pH": "7.5 - 9.0",
+    "gh": "8 - 25 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Territorial et agressif à la ponte, plutôt placide le reste du temps.",
+    "tailleGroupe": "Un couple, ou un groupe de jeunes avant de former un couple.",
+    "cohabitation": "Avec d'autres cichlidés du Tanganyika de taille petite à moyenne qui occupent d'autres zones (Cyprichromis ; éventuellement Julidochromis ou Altolamprologus dans un grand bac)."
+  },
+  "amenagement": "Sable en fond et grandes piles de roches formant des grottes.",
+  "alimentation": "Carnivore : aliments vivants et surgelés en grande partie, aliments secs plus rarement, avec un peu de végétal (spiruline).",
+  "reproduction": "Pondeur en cavité, parents bi-parentaux : 50 à 150 œufs sur la voûte d'une grotte ; la formation du couple peut prendre un an ou plus ; retirer les autres individus quand le couple est formé.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "HblairH",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Large_Neolamprologus_leleupi.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Neolamprologus_leleupi"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Neolamprologus_leleupi"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Neolamprologus_leleupi"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Neolamprologus_leleupi"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Neolamprologus_leleupi"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Neolamprologus_leleupi"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2371746"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/106763"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=648223"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/46K36"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/neolamprologus-leleupi/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Neolamprologus-leleupi.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014018"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cichlide-citron-du-tanganyika-2.jpg",
+      "legende": "Neolamprologus leleupi",
+      "auteur": "Mattia Nocciola",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neolamprologus_leleupi_Natural_History_Museum_University_of_Pisa.jpg"
+    },
+    "droite": {
+      "image": "images/cichlide-citron-du-tanganyika-3.jpg",
+      "legende": "Neolamprologus leleupi",
+      "auteur": "VivienneHarper",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neolamprologus_Leleupi_Tanganjika.JPG"
+    }
+  }
+}

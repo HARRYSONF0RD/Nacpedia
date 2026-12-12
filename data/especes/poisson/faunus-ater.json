@@ -1,0 +1,105 @@
+{
+  "nom": "Faunus noir",
+  "nomScientifique": "Faunus ater",
+  "famille": "Pachychilidae",
+  "genre": "Faunus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/faunus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Longue coquille noire à une vingtaine de tours, brun foncé à noir, ornée de deux profondes encoches : le faunus noir est unique parmi les escargots de sa famille. Il vit en eau légèrement saumâtre (parfois en eau douce) de l'Inde à la Nouvelle-Guinée et à l'Australie du Nord, parfois en grande densité. Il a besoin d'un peu de sel dans l'eau.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore",
+    "Détritivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est, Océanie — de l'Inde à la Nouvelle-Guinée et à l'Australie du Nord",
+    "biotope": "Estuaires, mangroves et eaux légèrement saumâtres, parfois eau douce."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 6 cm de haut (jusqu'à 9 cm)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond vaseux et sable",
+    "dimorphismeSexuel": "Sexes séparés."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Aucune exigence particulière",
+    "temperature": "24 - 30 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "8 - 20 °dGH",
+    "kh": "5 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec les poissons et crustacés paisibles de milieu saumâtre."
+  },
+  "amenagement": "Eau légèrement saumâtre, fond vaseux, cachettes, eau chaude ; surveiller le niveau de sel.",
+  "alimentation": "Brouteur : algues, biofilm, détritus.",
+  "reproduction": "Ovipare : les larves nageuses se développent en eau saumâtre ; reproduction non obtenue par l'amateur.",
+  "sources": {
+    "photo": {
+      "auteur": "Mário NET",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Black_Faunus_-_Faunus_ater_(Linnaeus,_1758)_-_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Faunus_ater"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=581169"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Faunus_ater"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5857723"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3DW45"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/150432"
+      },
+      {
+        "nomSite": "Wikipédia (en néerlandais)",
+        "lien": "https://nl.wikipedia.org/wiki/Faunus_ater"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/faunus-2.jpg",
+      "legende": "Faunus ater",
+      "auteur": "-serwacy01-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Faunus_ater.jpg"
+    },
+    "droite": {
+      "image": "images/faunus-3.jpg",
+      "legende": "Faunus ater",
+      "auteur": "-serwacy01-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Faunus_aterr.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "nom": "Ctenopoma léopard",
+  "nomScientifique": "Ctenopoma acutirostre",
+  "famille": "Anabantidae",
+  "genre": "Ctenopoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/ctenopoma-leopard.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un corps brun jaune parsemé de taches sombres qui imite les feuilles mortes et les débris pour surprendre ses proies : le Ctenopoma léopard est un labyrinthidé africain à l'affût. Il vit dans le bassin moyen du fleuve Congo, entre le Malebo Pool et les chutes Boyoma. Très robuste et pouvant vivre plus de quinze ans, il convient aux débutants disposant d'un grand bac, mais il mange les petits poissons.",
+  "filtres": [
+    "Solitaire",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique centrale — bassin moyen du fleuve Congo (du Malebo Pool aux chutes Boyoma)",
+    "biotope": "Eaux douces tropicales du bassin du Congo, souvent sous les plantes de surface ; le poisson mime les feuilles et les débris pour chasser à l'affût."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 20 cm",
+    "esperanceDeVie": "Plus de 15 ans en aquarium d'après SeriouslyFish et Wikipédia",
+    "zoneDeNage": "Mi-hauteur et surface",
+    "dimorphismeSexuel": "Les mâles ont plus de pointes sur les opercules et une zone rugueuse à la base du pédoncule caudal ; les femelles non."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 200 litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 30 cm",
+    "temperature": "20 - 28 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible mais prédateur ; croissance lente.",
+    "tailleGroupe": "Un couple ou un petit groupe dans un grand bac.",
+    "cohabitation": "Avec des poissons trop grands pour être mangés ; jamais avec des petits poissons."
+  },
+  "amenagement": "Bac faiblement éclairé avec plantes de surface (Ceratopteris), racines, branches et litière de feuilles ; couvercle bien ajusté (l'espèce saute et respire l'air).",
+  "alimentation": "Prédateur obligatoire : proies mortes ou vivantes (vers de vase, petits vers de terre, crevettes hachées) ; les aliments secs ne doivent pas être la base.",
+  "reproduction": "Très peu de reproductions rapportées en aquarium : grand bac avec beaucoup de plantes flottantes et un couvercle serré.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Karelj",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ctenopoma_acutirostre_1.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Ctenopoma_acutirostre"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Leopard_bush_fish"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Leopard-Buschfisch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Ctenopoma_acutirostre"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Ctenopoma_acutirostre"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ctenopoma_acutirostre"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5210826"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/98762"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=172588"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/326QP"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/ctenopoma-acutirostre/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Ctenopoma-acutirostre.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019019"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ctenopoma-leopard-2.jpg",
+      "legende": "Ctenopoma acutirostre",
+      "auteur": "Zaire",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Leopard-Buschfisch.jpg"
+    },
+    "droite": {
+      "image": "images/ctenopoma-leopard-3.jpg",
+      "legende": "Ctenopoma acutirostre",
+      "auteur": "Fish91",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Leopard_Bush_Fish.JPG"
+    }
+  }
+}

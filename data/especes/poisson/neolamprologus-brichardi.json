@@ -1,0 +1,109 @@
+{
+  "nom": "Cichlidé princesse du Burundi",
+  "nomScientifique": "Neolamprologus brichardi",
+  "famille": "Cichlidae",
+  "genre": "Neolamprologus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/brichardi.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Cette « princesse du Burundi » aux nageoires effilées en lyre vit en colonies sur les rives rocheuses du lac Tanganyika, où les jeunes aident leurs parents à garder la nichée suivante. Elle exige une eau dure et alcaline et un aménagement de roches ; plus calme que d'autres cichlidés du lac, elle reste très territoriale autour de sa grotte.",
+  "filtres": [
+    "Territorial",
+    "Couple",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Est — lac Tanganyika (Burundi, Tanzanie, Congo)",
+    "biotope": "Rives rocheuses du lac Tanganyika, eau dure, alcaline et bien oxygénée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "9 à 12 cm",
+    "esperanceDeVie": "8 à 10 ans",
+    "zoneDeNage": "Fond et milieu du bac, autour des roches",
+    "dimorphismeSexuel": "Dimorphisme très faible ; mâle un peu plus grand."
+  },
+  "parametresEau": {
+    "volumeMinimum": "150 Litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 30 cm de base",
+    "temperature": "23 - 26 °C",
+    "pH": "8.0 - 9.0",
+    "gh": "9 - 19 °dGH",
+    "kh": "8 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial autour de sa grotte, vit en colonie familiale",
+    "tailleGroupe": "Un couple, ou une colonie dans un grand bac",
+    "cohabitation": "Avec des cichlidés du Tanganyika de tempérament calme ; ne pas associer à N. pulcher (hybridation)."
+  },
+  "amenagement": "Amoncellements de roches formant des grottes, sable ou gravier, eau dure et alcaline, forte oxygénation.",
+  "alimentation": "Carnivore à tendance omnivore : zooplancton, artémias, mysis, granulés pour cichlidés du Tanganyika.",
+  "reproduction": "Pondeur en grotte ; les jeunes plus âgés aident leurs parents à garder les nouvelles pontes (élevage coopératif).",
+  "sources": {
+    "photo": {
+      "auteur": "David J. Stang",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lamprologus_brichardi_1zz.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/neolamprologus-brichardi"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/neolamprologus-brichardi/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Neolamprologus_brichardi"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Neolamprologus_brichardi"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Neolamprologus-brichardi.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Neolamprologus_brichardi"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1012923"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2371754"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/brichardi-2.jpg",
+      "legende": "Neolamprologus brichardi",
+      "auteur": "Przemysław Malkowski",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neolamprologus_brichardi_young.jpg"
+    },
+    "droite": {
+      "image": "images/brichardi-3.jpg",
+      "legende": "Neolamprologus brichardi",
+      "auteur": "FakirNL",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neolamprologus_brichardi_in_Ouwehands_Dierenpark.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

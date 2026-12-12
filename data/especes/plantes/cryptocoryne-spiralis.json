@@ -1,0 +1,108 @@
+{
+  "nom": "Cryptocoryne spiralis",
+  "nomScientifique": "Cryptocoryne spiralis",
+  "famille": "Araceae",
+  "genre": "Cryptocoryne",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-cryptocoryne-spiralis.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles lancéolées, de forme variable (vert pur ou nervurées de rouge) et ses fleurs au spadice enroulé dans le sens des aiguilles d'une montre font sa singularité. Elle est endémique de l'Inde, où elle pousse dans des marais qui s'assèchent en saison sèche. Robuste mais sensible aux changements brusques (fonte des crypto), elle convient aux débutants patients.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière faible",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud — endémique de l'Inde (présente aussi au Bangladesh)",
+    "biotope": "Marais qui s'assèchent en saison sèche : le rhizome survit en perdant ses feuilles et repart avec les pluies."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 30 cm",
+    "vitesseCroissance": "Lente à modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Rosettes de feuilles issues d'un rhizome"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "2 - 8 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin.",
+    "fixation": "Planter le rhizome sans l'enterrer complètement ; éviter de la déplacer.",
+    "taille": "Retirer les feuilles abîmées ; patience après un changement (fonte des crypto)."
+  },
+  "compatibilite": "Poissons et crevettes paisibles.",
+  "fertilisation": "Engrais radiculaire.",
+  "multiplication": "Stolons (nouveaux plants).",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Ruppia2000",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fig._06_Cryptocoryne_spiralis.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cryptocoryne_spiralis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cryptocoryne_spiralis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2869170"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/818111"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=182567"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/ZWWR"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000933267"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/86733-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-cryptocoryne-spiralis-2.jpg",
+      "legende": "Cryptocoryne spiralis",
+      "auteur": "Kephalian",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cryptocorne_spiralis_var_spiralis_submerged_growth.jpg"
+    },
+    "droite": {
+      "image": "images/plante-cryptocoryne-spiralis-3.jpg",
+      "legende": "Cryptocoryne spiralis",
+      "auteur": "Arckenhausen.; Blume, Karl Ludwig; Henry, Aimé; Henry, AimeÌ; Payen.; Sulpke, C. G.",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rumphia,_sive,_Commentationes_botanic%C3%A6%C2%A6_imprimis_de_plantis_Indi%C3%A6%C2%A6_Orientalis_(8329498767).jpg"
+    }
+  }
+}

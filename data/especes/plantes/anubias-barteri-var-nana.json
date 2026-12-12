@@ -1,0 +1,109 @@
+{
+  "nom": "Anubias nain",
+  "nomScientifique": "Anubias barteri var. nana",
+  "famille": "Araceae",
+  "genre": "Anubias",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-anubias-nana.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles épaisses, vert foncé et ovales, comptent parmi les plus petites et les plus compactes du genre Anubias : une vraie miniature qui ne dépasse pas une dizaine de centimètres. Elle n'est connue à l'état sauvage que de la région de Victoria, au Cameroun, mais elle est cultivée partout dans le monde. Robuste et quasi indestructible, c'est la plante idéale pour décorer racines et pierres dans un bac sans CO2.",
+  "filtres": [
+    "Sur support",
+    "Lumière faible",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Afrique de l'Ouest — connue uniquement de la région de Victoria (Cameroun)",
+    "biotope": "Bords de cours d'eau et zones humides, fixée sur les racines et les pierres, souvent partiellement émergée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 12 cm au total",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Sur support (bois/roche), premier plan",
+    "modeDeCroissance": "Rhizome rampant, feuilles courtes à long pétiole"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis : la plante se fixe sur bois ou roche ; les racines peuvent aussi plonger dans un substrat.",
+    "fixation": "À fixer sur bois/roche (jamais enterrer le rhizome)",
+    "taille": "Retirer les feuilles abîmées ou couvertes d'algues ; couper le rhizome pour diviser la plante."
+  },
+  "compatibilite": "Compatible avec tous les poissons et crustacés, y compris les herbivores qui la boudent à cause de ses feuilles coriaces. Excellente en aquascape nano et en bac à cichlidés.",
+  "fertilisation": "Besoins très faibles ; un peu d'engrais liquide suffit. Une lumière trop forte favorise les algues sur les feuilles.",
+  "multiplication": "Division du rhizome ou séparation des rejets latéraux.",
+  "sources": {
+    "photo": {
+      "auteur": "S.Tanaka",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:-A.barteri_var_nana-_with_blackwood.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/anubias-barteri"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Anubias_barteri_var._nana"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Anubias_barteri_var._nana"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Anubias_barteri"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/F4S7"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2871871"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/326760"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Zwerg-Speerblatt"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-anubias-nana-2.jpg",
+      "legende": "Anubias barteri var. nana",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anubias_barteri_var._nana_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-anubias-nana-3.jpg",
+      "legende": "Anubias barteri var. nana",
+      "auteur": "Daderot",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Anubias_barteri_var._nana_-_Botanischer_Garten_-_Heidelberg,_Germany_-_DSC01278.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

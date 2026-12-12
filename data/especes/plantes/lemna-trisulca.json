@@ -1,0 +1,108 @@
+{
+  "nom": "Lentille d'eau à trois lobes",
+  "nomScientifique": "Lemna trisulca",
+  "famille": "Araceae",
+  "genre": "Lemna",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-lemna-trisulca.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Contrairement aux autres lentilles d'eau, cette espèce reste plongée sous la surface, avec des frondes de 14 mm au plus reliées en chaînes ramifiées en forme de croix ou d'étoile. La lentille d'eau à trois sillons (lenticule trisulquée) ne remonte à la surface que pour fleurir. Subcosmopolite, elle se plaît dans les eaux calmes à fraîches et propres.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Subcosmopolite — Europe, Asie, Amérique du Nord et du Sud, Océanie",
+    "biotope": "Lacs, étangs et fossés d'eau calme à fraîche, immergée sous les plantes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Frondes de 8 à 14 mm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Immergée (sous la surface)",
+    "modeDeCroissance": "Frondes oblongues-lancéolées en chaînes ramifiées, submergées"
+  },
+  "parametresEau": {
+    "temperature": "5 - 25 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante entre deux eaux",
+    "taille": "Éclaircir les tapis trop denses."
+  },
+  "compatibilite": "Poissons d'eau fraîche, crevettes ; elle sert de refuge aux alevins.",
+  "fertilisation": "Prélève ses nutriments dans l'eau.",
+  "multiplication": "Bourgeonnement des frondes.",
+  "sources": {
+    "photo": {
+      "auteur": "Amdb73",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lemna_trisulca_01.png"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Lemna_trisulca"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Lemna_trisulca"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=715973"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Lemna_trisulca"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2867579"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6P8RF"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42595"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/77655"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lemna-trisulca-2.jpg",
+      "legende": "Lemna trisulca",
+      "auteur": "Radio Tonreg",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lemna_trisulca_(8405373366).jpg"
+    },
+    "droite": {
+      "image": "images/plante-lemna-trisulca-3.jpg",
+      "legende": "Lemna trisulca",
+      "auteur": "Stefan.lefnaer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lemna_trisulca_%2B_Lemna_minor_sl5.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

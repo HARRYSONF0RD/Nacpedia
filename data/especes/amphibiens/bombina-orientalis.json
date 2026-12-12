@@ -1,0 +1,127 @@
+{
+  "nom": "Sonneur à ventre de feu oriental",
+  "nomScientifique": "Bombina orientalis",
+  "famille": "Bombinatoridae",
+  "genre": "Bombina",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tempéré",
+  "regne": "Amphibiens",
+  "type": "Grenouille",
+  "image": "images/sonneur-a-ventre-de-feu-oriental.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Dessus vert vif tacheté de noir, ventre orange rouge marbré de noir : le Sonneur à ventre de feu oriental dissimule sa couleur de danger sous son dos verdâtre. Dans les mares, les marais et les rizières de Corée, du nord-est de la Chine et du sud-est de la Russie, il s'expose en cas de menace en se renversant pour montrer son ventre. Robuste et diurne, il convient bien aux débutants qui disposent d'un aquaterrarium.",
+  "filtres": [
+    "Grégaire",
+    "Insectivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Asie de l'Est (Corée, nord-est de la Chine, sud-est de la Russie)",
+    "biotope": "Mares, marais, rizières et ruisseaux lents de plaine ou de montagne ; l'animal vit dans ou près de l'eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 4 à 5 cm",
+    "esperanceDeVie": "Jusqu'à une trentaine d'années en captivité d'après les sources",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Faible : le mâle a des avant-bras plus épais et des callosités nuptiales en saison ; il chante en saison de reproduction."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Aquaterrarium de taille moyenne avec partie aquatique importante",
+    "temperature": "Température douce, de l'ordre de 18 à 24 °C ; éviter la chaleur excessive",
+    "hygrometrie": "Élevée",
+    "uvb": "Faible (éclairage UVB facultatif)",
+    "substrat": "Zone terrestre avec mousse, écorces et plantes ; zone aquatique."
+  },
+  "parametresEau": {
+    "partAquatique": "Partie aquatique importante avec zones peu profondes",
+    "temperature": "Eau fraîche à tempérée (environ 18 à 24 °C)",
+    "pH": "Eau douce neutre (valeur indicative)",
+    "qualite": "Eau déchlorée, filtrée et renouvelée régulièrement."
+  },
+  "comportement": {
+    "sociabilite": "Sociable ; vit en petits groupes et chante en groupe.",
+    "tailleGroupe": "Petit groupe dans un aquaterrarium spacieux.",
+    "cohabitation": "Ne pas mélanger avec d'autres amphibiens ou des poissons (toxines sur la peau)."
+  },
+  "amenagement": "Aquaterrarium avec partie terrestre (mousse, écorces, plantes) et partie aquatique propre. La température doit rester fraîche et stable ; éviter les courants d'air.",
+  "alimentation": "Insectivore : petits insectes et vers adaptés à la taille de l'animal. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire.",
+  "reproduction": "Les œufs sont pondus en petits paquets fixés sur des plantes aquatiques ; la reproduction a lieu en saison chaude. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "No machine-readable author provided. Yan.h assumed (based on copyright claims).",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bombina_orientalis_y.h.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Bombina_orientalis"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Oriental_fire-bellied_toad"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Chinesische_Rotbauchunke"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Bombina_orientalis"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Chinese_vuurbuikpad"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Bombina_orientalis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2423441"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/24501"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=661630"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Bombina_orientalis/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/sonneur-a-ventre-de-feu-oriental-2.jpg",
+      "legende": "Sonneur à ventre de feu oriental",
+      "auteur": "Laurent Lebois",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Oriental_fire-bellied_toad.jpg"
+    },
+    "droite": {
+      "image": "images/sonneur-a-ventre-de-feu-oriental-3.jpg",
+      "legende": "Posture sur écorce",
+      "auteur": "Vassil",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bombina_orientalis_Gen%C3%A8ve_24102014.jpg"
+    }
+  }
+}

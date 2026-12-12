@@ -1,0 +1,108 @@
+{
+  "nom": "Tétra serpae",
+  "nomScientifique": "Megalamphodus eques (anciennement Hyphessobrycon eques)",
+  "accroche": "Rouge sang à brun orangé, avec une tache noire en virgule derrière l'opercule et une dorsale noire, le tétra serpae (ou « tétra joyau ») est coloré et très actif. Il se rencontre dans d'immenses régions d'Amazonie et du Rio Paraguay, souvent en eaux noires, où il vit en banc parmi la végétation. Il a la réputation de mordiller les nageoires des voisins quand il est en trop petit nombre : mieux vaut le garder en banc nombreux.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Megalamphodus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/tetra-serpae.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — grande partie du bassin amazonien (Brésil, Pérou, Bolivie) et Rio Paraguay",
+    "biotope": "Eaux calmes et souvent noires, à végétation riche, dans de nombreux types de milieux amazoniens."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 cm",
+    "esperanceDeVie": "4 à 5 ans",
+    "zoneDeNage": "Pleine eau (mi-hauteur)",
+    "dimorphismeSexuel": "Femelle un peu plus pâle et au ventre plus rebondi ; mâle plus coloré."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 30 cm de base",
+    "temperature": "22 - 27 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Vif, peut mordiller les nageoires en petit nombre ou en espace réduit",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus",
+    "cohabitation": "Avec des poissons vifs de taille similaire (autres tétras, barbus robustes, corydoras). À éviter avec des espèces à longues nageoires (combattants, scalaires, gouramis)."
+  },
+  "amenagement": "Bac planté avec un espace de nage libre, racines, feuilles mortes ; substrat sombre ; filtration moyenne.",
+  "alimentation": "Omnivore : paillettes, granulés, petites proies vivantes ou surgelées (artémias, daphnies, vers de vase) et un peu de végétaux.",
+  "reproduction": "Pondeur en banc qui disperse ses œufs dans les plantes fines, en eau douce et acide ; les parents mangent les œufs et sont à retirer ensuite. Variétés voilées et ballon dans le commerce.",
+  "sources": {
+    "photo": {
+      "auteur": "Francesco Loda",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_serpae_-_Serpae_Tetra.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-eques"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/hyphessobrycon-eques/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Hyphessobrycon_eques"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Serpae_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Hyphessobrycon-eques.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hyphessobrycon_eques"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018225"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2354612"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-serpae-2.jpg",
+      "legende": "Megalamphodus eques",
+      "auteur": "Douglas Lopes",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyphessobrycon_eques_347048436.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-serpae-3.jpg",
+      "legende": "Megalamphodus eques",
+      "auteur": "Dezidor",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Akvarijn%C3%AD_rybka.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

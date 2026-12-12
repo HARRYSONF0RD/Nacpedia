@@ -1,0 +1,96 @@
+{
+  "nom": "Poisson crayon nain",
+  "nomScientifique": "Nannostomus marginatus",
+  "accroche": "Fin comme un trait de crayon, rayé de noir et de jaune sur toute sa longueur, le Poisson crayon nain doit son nom à sa silhouette très fine, argentée et dorée, barrée d'une bande noire du museau à la queue et ponctuée de taches rouges. Il vit caché dans la végétation dense des petits affluents d'Amazonie et des Guyanes, où sa discrétion naturelle le rend difficile à repérer. Minuscule et craintif, il a besoin d'un bac mature et stable pour oser se montrer.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Lebiasinidae",
+  "genre": "Nannostomus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/crayon-nain.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Amérique du Sud — Venezuela (à l'est des Andes), Guyana, Suriname, bassin moyen et inférieur de l'Amazone (Pérou, Colombie, Brésil)",
+    "biotope": "Petits affluents, rivières lentes et zones marécageuses, eaux douces et acides, très végétalisées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2,5 à 3,5 cm",
+    "esperanceDeVie": "4 ans",
+    "zoneDeNage": "Mi-hauteur",
+    "dimorphismeSexuel": "Femelle plus ronde, en particulier gravide ; mâle plus svelte et légèrement plus coloré."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "45 x 30 x 30 cm minimum",
+    "temperature": "22 - 28 °C",
+    "pH": "4.0 - 7.0",
+    "gh": "1 - 10 °dGH",
+    "kh": "0 - 5 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, plutôt craintif et discret",
+    "tailleGroupe": "Banc d'au moins 10 individus pour réduire son caractère craintif ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Compatible avec d'autres petites espèces calmes (micro-rasboras, crevettes). Nécessite un bac mature et stable, peu adapté aux débutants malgré sa petite taille."
+  },
+  "amenagement": "Végétation très dense, filtration douce, éclairage tamisé pour reproduire son biotope forestier.",
+  "alimentation": "Micro-proies vivantes ou congelées quotidiennes (nauplies d'artémias, grindal), complément de paillettes fines.",
+  "reproduction": "Pondeur parmi la végétation fine, délicate à réussir, nécessite une eau très douce et acide.",
+  "sources": {
+    "photo": {
+      "auteur": "Fanch from Paris, France",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nannostomus_marginatus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/nannostomus-marginatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/nannostomus-marginatus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Nannostomus_marginatus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Nannostomus-marginatus.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-908-nannostomus-marginatus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crayon-nain-male.jpg",
+      "legende": "Mâle",
+      "auteur": "D.W.",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nannostomus_marginatus,_adultes_M%C3%A4nnchen.jpg"
+    },
+    "droite": {
+      "image": "images/crayon-nain-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "D.W.",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nannostomus_marginatus-adultes_Weibchen.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

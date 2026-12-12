@@ -1,0 +1,92 @@
+{
+  "nom": "Crevette géante de Malaisie",
+  "nomScientifique": "Macrobrachium rosenbergii",
+  "accroche": "Avec ses longues pinces bleues qui peuvent dépasser la taille de son propre corps, le mâle dominant de la Crevette géante de Malaisie n'a plus rien d'une petite crevette d'aquarium : elle peut atteindre 34 cm. Dans les rivières et rizières d'Asie, une hiérarchie stricte s'installe entre mâles, les plus grands dominant les plus petits jusqu'à ce qu'ils soient détrônés. Impressionnante mais clairement prédatrice, elle n'est pas adaptée à un bac communautaire classique.",
+  "filtres": [
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Palaemonidae",
+  "genre": "Macrobrachium",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "image": "images/crevette-malaisie.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Indo-Pacifique tropical — de l'Inde à l'Asie du Sud-Est et au nord de l'Australie. La forme d'Asie continentale (du Pakistan à Java et Bornéo), élevée en aquaculture, est aujourd'hui souvent séparée sous le nom Macrobrachium dacqueti ; M. rosenbergii au sens strict vit du nord de l'Australie aux Philippines",
+    "biotope": "Rivières, canaux, rizières et zones estuariennes ; les adultes vivent en eau douce mais les larves ont besoin d'eau saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 34 cm pour les mâles, 26 cm pour les femelles",
+    "esperanceDeVie": "Jusqu'à 3 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Mâle bien plus grand avec une 2e paire de pattes (pinces) nettement plus développée, notamment chez les mâles dominants « à pince bleue »."
+  },
+  "parametresEau": {
+    "volumeMinimum": "300 Litres (pour un adulte)",
+    "dimensionsBacMin": "Bac long, couvercle impératif, décor pour délimiter des territoires",
+    "temperature": "24 - 30 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territoriale, hiérarchie sociale stricte entre mâles (petits mâles, mâles à pince orange, mâles dominants à pince bleue)",
+    "tailleGroupe": "Un seul mâle dominant par bac recommandé ; les combats entre grands mâles peuvent être violents",
+    "cohabitation": "Prédatrice opportuniste envers tout ce qui est assez petit pour être attrapé, y compris les petits poissons. À maintenir avec de grandes espèces robustes uniquement."
+  },
+  "amenagement": "Nombreuses cachettes et décor varié pour diluer la hiérarchie territoriale, couvercle hermétique.",
+  "alimentation": "Omnivore. Granulés carnivores, proies congelées ou vivantes, légumes.",
+  "reproduction": "Les femelles pondent de 10 000 à 50 000 œufs jusqu'à 5 fois par an. Les larves, planctoniques, nécessitent une eau saumâtre pour se développer (stade zoé puis post-larve en 32 à 35 jours) — reproduction donc impossible en aquarium d'eau douce pure.",
+  "sources": {
+    "photo": {
+      "auteur": "Citron",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Macrobrachium_rosenbergii.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Macrobrachium_rosenbergii"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Macrobrachium_rosenbergii"
+      },
+      {
+        "nomSite": "SeaLifeBase",
+        "lien": "https://www.sealifebase.se/summary/Macrobrachium-rosenbergii.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-2754-macrobrachium-rosenbergii.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crevette-malaisie-2.jpg",
+      "legende": "Macrobrachium rosenbergii",
+      "auteur": "Syrist",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Giant_Malaysian_Prawn.JPG"
+    },
+    "droite": {
+      "image": "images/crevette-malaisie-3.jpg",
+      "legende": "Macrobrachium rosenbergii",
+      "auteur": "Andrew Butko",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:2013._%D0%9A%D1%80%D1%8B%D0%BC_920.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

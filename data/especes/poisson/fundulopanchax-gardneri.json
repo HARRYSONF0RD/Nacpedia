@@ -1,0 +1,128 @@
+{
+  "nom": "Killi de Gardner",
+  "nomScientifique": "Fundulopanchax gardneri",
+  "famille": "Nothobranchiidae",
+  "genre": "Fundulopanchax",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/killi-de-gardner.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un corps bleu acier ponctué de rouge et une nageoire caudale en forme de lyre : le Killi de Gardner est l'un des meilleurs choix pour découvrir les killis. Dans les ruisseaux, marais et mares de savane humide du Nigeria et du Cameroun, il vit dans des milieux qui peuvent s'assécher et ses œufs résistent à la sécheresse. Robuste mais bondissant, il demande un couvercle bien ajusté.",
+  "filtres": [
+    "Territorial",
+    "Surface",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Ouest — système de la Cross River (Nigeria, Cameroun) et bassin de la Bénoué",
+    "biotope": "Ruisseaux, marais, cours d'eau et mares de savanes humides de plateau et de forêt, parfois temporaires."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 5,5 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; environ 2 à 3 ans en aquarium (estimation d'éleveurs)",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus grand, plus coloré et a des nageoires plus longues ; la femelle est plus terne."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres",
+    "dimensionsBacMin": "Bac d'au moins 50 × 30 cm, bien couvert",
+    "temperature": "20 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "1 - 10 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Robuste ; les mâles peuvent être agressifs entre eux si le bac manque de cachettes.",
+    "tailleGroupe": "2 à 3 femelles par mâle.",
+    "cohabitation": "Peut être gardé avec d'autres poissons paisibles mais ne convient pas à un bac de communauté général."
+  },
+  "amenagement": "Couvercle bien ajusté (l'espèce saute), nombreuses plantes ou mops en laine pour la ponte ; filtre à éponge à air pour ne pas aspirer les œufs et alevins.",
+  "alimentation": "Carnivore : aliments vivants ou surgelés (artémias, daphnies, vers de vase), aliments secs de qualité.",
+  "reproduction": "Stratégie de ponte « à bascule » : les œufs résistent à un assèchement mais éclosent aussi s'ils restent immergés (14 à 21 jours en eau) ; reproduction possible avec des mops de ponte.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Alexander Prokoshev",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fundulopanchax_gardneri_gardneri.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Blue_lyretail"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Stahlblauer_Prachtk%C3%A4rpfling"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Fundulopanchax_gardneri"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Fundulopanchax_gardneri"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Fundulopanchax_gardneri_gardneri"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Fundulopanchax_gardneri"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2348519"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/101029"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=646985"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6JRTC"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/fundulopanchax-gardneri/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Fundulopanchax-gardneri.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013634"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/killi-de-gardner-2.jpg",
+      "legende": "Fundulopanchax gardneri",
+      "auteur": "Alexander Prokoshev",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Fundulopanchax_gardneri.jpg"
+    },
+    "droite": {
+      "image": "images/killi-de-gardner-3.jpg",
+      "legende": "Fundulopanchax gardneri",
+      "auteur": "opencage",
+      "licence": "CC BY 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Guatemalan_Killifish_Fundulopanchax_gardneri.jpg"
+    }
+  }
+}

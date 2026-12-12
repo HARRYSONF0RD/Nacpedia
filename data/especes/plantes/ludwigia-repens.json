@@ -1,0 +1,92 @@
+{
+  "nom": "Ludwigia repens",
+  "nomScientifique": "Ludwigia repens",
+  "famille": "Onagraceae",
+  "genre": "Ludwigia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-ludwigia-repens.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ludwigia repens doit son nom à son habitude de ramper et de s'enraciner à chaque nœud qui touche le sol, formant un feuillage qui varie du vert au rouge cuivré selon la lumière reçue. On la trouve à l'état sauvage dans les marais et zones humides du sud des États-Unis, du Mexique, d'Amérique centrale et des Caraïbes, où elle pousse aussi bien immergée qu'au-dessus de l'eau. Robuste et tolérante, elle pousse vite sans exiger de CO2, ce qui en fait une valeur sûre pour les débutants qui veulent une touche de couleur sans complication.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amériques — sud des États-Unis, Mexique, Amérique centrale, Caraïbes",
+    "biotope": "Marais, berges et zones humides peu profondes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 50 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Tige rampante puis dressée, s'enracine aux nœuds"
+  },
+  "parametresEau": {
+    "temperature": "18 - 26 °C",
+    "pH": "5 - 7",
+    "gh": "2 - 15 °dGH",
+    "kh": "0 - 10 °dKH",
+    "lumiere": "Modérée (une lumière forte accentue la couleur rouge)",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Gravier standard ou substrat nutritif",
+    "fixation": "Libre dans le substrat",
+    "taille": "Taille régulière des tiges avant qu'elles n'atteignent la surface, pour éviter les racines aquatiques indésirables"
+  },
+  "compatibilite": "Excellente plante de communauté, tolérante et peu exigeante.",
+  "fertilisation": "Apprécie un apport en macro et micronutriments via le substrat ; pousse bien même en bac peu fertilisé.",
+  "multiplication": "Bouturage de tête ou de tiges latérales.",
+  "sources": {
+    "photo": {
+      "auteur": "Show_ryu",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_repens.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Ludwigia_repens"
+      },
+      {
+        "nomSite": "Dennerle Plants",
+        "lien": "https://dennerleplants.com/en/plants/plantdetails/Ludwigia-repens-(30178)/23024"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/ludwigia-repens"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/ludwigia-repens"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-ludwigia-repens-2.jpg",
+      "legende": "Ludwigia repens",
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_repens_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-ludwigia-repens-3.jpg",
+      "legende": "Ludwigia repens (syn. Ludwigia natans)",
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_natans_kz01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

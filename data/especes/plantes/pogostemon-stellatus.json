@@ -1,0 +1,104 @@
+{
+  "nom": "Pogostemon stellatus",
+  "nomScientifique": "Pogostemon stellatus",
+  "famille": "Lamiaceae",
+  "genre": "Pogostemon",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-pogostemon-stellatus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Des tiges verticales couvertes de feuilles étroites en étoile, vertes, brunes ou rouge cuivré selon la variété et la lumière : Pogostemon stellatus est un grand classique des aquascapes. Il est répandu de l'Asie de l'Est et du Sud-Est au sous-continent indien, à la Nouvelle-Guinée et au nord de l'Australie, ce qui explique la variété de ses formes. Décoratif et facile avec un bon éclairage, il convient à un bac enrichi en CO2.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Asie de l'Est et du Sud-Est, sous-continent indien, Nouvelle-Guinée et nord de l'Australie",
+    "biotope": "Zones humides et eaux peu profondes ; plante amphibie, de formes variées selon les régions."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 40 cm",
+    "vitesseCroissance": "Modérée à rapide",
+    "positionBac": "Arrière-plan ou plan intermédiaire",
+    "modeDeCroissance": "Tiges dressées à feuilles verticillées étroites"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "1 - 6 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif fin.",
+    "fixation": "Plantée dans le substrat en bouquets.",
+    "taille": "Tailler les sommets pour provoquer des ramifications ; replanter les boutures."
+  },
+  "compatibilite": "Poissons paisibles et crevettes ; éviter les herbivores.",
+  "fertilisation": "Engrais liquide complet (fer notamment) et CO2.",
+  "multiplication": "Boutures de tige.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pogostemon_stellatus_kz02.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pogostemon_stellatus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pogostemon_stellatus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7308820"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/442316"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4KWFN"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000279750"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/454904-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-pogostemon-stellatus-2.jpg",
+      "legende": "Pogostemon stellatus",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pogostemon_stellatus_kz03.jpg"
+    },
+    "droite": {
+      "image": "images/plante-pogostemon-stellatus-3.jpg",
+      "legende": "Pogostemon stellatus",
+      "auteur": "Show_ryu",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pogostemon_stellatus_flowers.JPG"
+    }
+  }
+}

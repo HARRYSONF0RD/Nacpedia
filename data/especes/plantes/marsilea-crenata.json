@@ -1,0 +1,116 @@
+{
+  "nom": "Trèfle d'eau crénelé",
+  "nomScientifique": "Marsilea crenata",
+  "famille": "Marsileaceae",
+  "genre": "Marsilea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-marsilea-crenata.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses feuilles à quatre folioles vert tendre ressemblent à celles d'un trèfle. Cette fougère aquatique d'Asie du Sud-Est vit dans les rizières, les fossés et les flaques, et ses feuilles se consomment même dans certaines cuisines d'Indonésie et de Thaïlande. Plus petite et plus compacte que d'autres trèfles d'eau, elle convient aux aquariophiles qui veulent un premier plan délicat.",
+  "filtres": [
+    "Premier plan",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Thaïlande, Laos, Vietnam, Malaisie, Bornéo, Philippines, Java, Nouvelle-Guinée, Australie",
+    "biotope": "Rizières, flaques peu profondes et fossés boueux ; plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 10 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Rhizome rampant à feuilles à quatre folioles"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 10 °dGH",
+    "kh": "1 - 6 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat fin et nutritif.",
+    "fixation": "Plantée en petites touffes ; le rhizome rampe en surface.",
+    "taille": "Tailler les feuilles trop hautes pour garder un tapis ras."
+  },
+  "compatibilite": "Poissons et crevettes paisibles.",
+  "fertilisation": "Engrais liquide, CO2 pour une croissance compacte.",
+  "multiplication": "Rhizomes rampants (stolons) à diviser.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_crenata_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Marsilea_crenata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Marsilea_crenata"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Marsilea_crenata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Marsilea_crenata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5613335"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/369385"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=899183"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3Y99Q"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0001107353"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/17274610-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-marsilea-crenata-2.jpg",
+      "legende": "Marsilea crenata",
+      "auteur": "Meneerke bloem",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_crenataRHu1.JPG"
+    },
+    "droite": {
+      "image": "images/plante-marsilea-crenata-3.jpg",
+      "legende": "Marsilea crenata",
+      "auteur": "Show ryu",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marsilea_crenata.JPG"
+    }
+  }
+}

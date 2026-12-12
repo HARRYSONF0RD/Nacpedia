@@ -1,0 +1,108 @@
+{
+  "nom": "Néritine pulligère",
+  "nomScientifique": "Neritina pulligera",
+  "famille": "Neritidae",
+  "genre": "Neritina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/neritina-pulligera.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Sa coquille vert olive à noire, haute de 20 à 26 mm, recouvre presque tout le corps de l'escargot : la néritine pulligère (« black racer », « steel helmet ») est une nettoyeuse d'algues très efficace. La femelle fabrique une capsule durcie pour les œufs, mais les larves n'éclosent pas en eau douce. Résistante, elle se garde sans difficulté dans un bac d'eau dure.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Asie et Pacifique — rivières côtières",
+    "biotope": "Rivières côtières et estuaires d'eau douce à saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 2,6 cm",
+    "esperanceDeVie": "1 à 2 ans",
+    "zoneDeNage": "Fond, roches et parois",
+    "dimorphismeSexuel": "Sexes séparés ; la femelle pond des capsules d'œufs sur le décor."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Aucune exigence particulière",
+    "temperature": "22 - 28 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "8 - 15 °dGH",
+    "kh": "6 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec les poissons et crevettes paisibles ; à éviter avec les mangeurs d'escargots."
+  },
+  "amenagement": "Décor lisse (pierres, racines), eau minérale (calcium), couvercle indispensable.",
+  "alimentation": "Algivore : algues et biofilm ; légumes blanchis ou galettes d'algues si le bac manque d'algues.",
+  "reproduction": "Les larves ne survivent qu'en eau saumâtre : pas de reproduction en bac d'eau douce.",
+  "sources": {
+    "photo": {
+      "auteur": "Linnaeus, 1767",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.152137_-_Neritina_pulligera_(Linnaeus,_1767)_-_Neritidae_-_Mollusc_shell.jpeg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Neritina_pulligera"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=207646"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Neritina_%28Vittina%29_pulligera"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2291424"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/475ZD"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=70161"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/150883"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Neritina_pulligera"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/neritina-pulligera-2.jpg",
+      "legende": "Spécimens de collection",
+      "auteur": "Linnaeus, 1767",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.152135_-_Neritina_pulligera_(Linnaeus,_1767)_-_Neritidae_-_Mollusc_shell.jpeg"
+    },
+    "droite": {
+      "image": "images/neritina-pulligera-3.jpg",
+      "legende": "Spécimens de collection",
+      "auteur": "Linnaeus, 1767",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.152136_-_Neritina_pulligera_(Linnaeus,_1767)_-_Neritidae_-_Mollusc_shell.jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

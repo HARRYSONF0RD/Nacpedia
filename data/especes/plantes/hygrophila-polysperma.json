@@ -1,0 +1,93 @@
+{
+  "nom": "Hygrophila polysperma",
+  "nomScientifique": "Hygrophila polysperma",
+  "famille": "Acanthaceae",
+  "genre": "Hygrophila",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-hygrophila-polysperma.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Hygrophila polysperma est considérée comme l'une des plantes d'aquarium les plus increvables qui soient, capable de pousser dans presque n'importe quelle condition d'eau. Originaire des zones humides du Bangladesh, de l'Inde, de Chine et de Malaisie, elle est entrée dans le commerce aquariophile dès 1945 sous le nom de « ludwigia orientale », avant d'être inscrite sur la liste fédérale américaine des plantes nuisibles : elle est envahissante en Floride et au Texas, et sa vente est interdite dans plusieurs États. En bac, sa croissance très rapide impose une taille toutes les deux à trois semaines, mais sa robustesse à toute épreuve en fait un excellent choix pour un aquariophile débutant.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Arrière-plan",
+    "Lumière faible",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est — Inde, Bhoutan, Bangladesh, Chine, Malaisie",
+    "biotope": "Zones humides, rizières et cours d'eau peu profonds."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "25 à 40 cm",
+    "vitesseCroissance": "Très rapide",
+    "positionBac": "Plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Tige ramifiée formant des touffes denses"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "5 - 8",
+    "gh": "2 - 20 °dGH",
+    "kh": "0 - 10 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Gravier standard",
+    "fixation": "Libre dans le substrat",
+    "taille": "Pincer les pousses régulièrement (toutes les 2-3 semaines) pour l'empêcher d'étouffer les autres plantes"
+  },
+  "compatibilite": "Excellente plante de communauté, mais sa croissance rapide peut concurrencer les plantes plus lentes pour la lumière et les nutriments. Interdite à la vente dans plusieurs États américains (liste des mauvaises herbes nuisibles) — vérifier la réglementation locale hors UE.",
+  "fertilisation": "Peu exigeante, pousse bien même sans fertilisation dédiée.",
+  "multiplication": "Bouturage de tige ; les feuilles détachées flottant à la surface peuvent aussi développer de nouvelles pousses.",
+  "sources": {
+    "photo": {
+      "auteur": "Pinpin",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_polysperma.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/4483/4483"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Hygrophila_polysperma"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/hygrophila-polysperma"
+      },
+      {
+        "nomSite": "Flowgrow",
+        "lien": "https://www.flowgrow.de/db/aquaticplants/hygrophila-polysperma"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hygrophila-polysperma-2.jpg",
+      "legende": "Hygrophila polysperma",
+      "auteur": "Krzysztof Ziarnek (Kenraiz)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_polysperma_kz01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hygrophila-polysperma-3.jpg",
+      "legende": "Hygrophila polysperma 'Rosanervig'",
+      "auteur": "Averater",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_polysperma_'Rosanervig'.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

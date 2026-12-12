@@ -1,0 +1,108 @@
+{
+  "nom": "Dentelle de Madagascar",
+  "nomScientifique": "Aponogeton madagascariensis",
+  "famille": "Aponogetonaceae",
+  "genre": "Aponogeton",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-aponogeton-madagascariensis.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Ses feuilles réduites à un réseau de nervures, sans tissu entre elles, ressemblent à de la dentelle : c'est l'une des plantes d'aquarium les plus singulières. L'aponogeton de Madagascar, aussi appelé « dentelle de Madagascar », est endémique de l'île. Délicate et exigeante, elle demande une eau douce et fraîche, très propre, et une période de repos pour tenir longtemps.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Madagascar — espèce endémique",
+    "biotope": "Eaux douces limpides, fraîches et bien oxygénées, parmi les rochers ; tubercule enfoui dans le sol."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles de 15 à 55 cm, 65 cm avec le pétiole",
+    "vitesseCroissance": "Lente à modérée",
+    "positionBac": "Arrière-plan ou milieu du bac",
+    "modeDeCroissance": "Rosette de feuilles ajourées, tubercule enterré"
+  },
+  "parametresEau": {
+    "temperature": "18 - 24 °C",
+    "pH": "6.0 - 7.2",
+    "gh": "3 - 8 °dGH",
+    "kh": "1 - 5 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif, tubercule à demi enterré ; engrais racinaire.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Supprimer les feuilles abîmées ; éviter les algues sur le feuillage ajouré."
+  },
+  "compatibilite": "Poissons paisibles et eau douce propre ; les algues et les eaux dures la fragilisent.",
+  "fertilisation": "Engrais racinaire modéré ; éviter l'excès de nutriments dans l'eau.",
+  "multiplication": "Division du tubercule, graines ; période de repos conseillée.",
+  "sources": {
+    "photo": {
+      "auteur": "Laila_",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aponogeton_madagascariensis_in_aquarium.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/aponogeton-madagascariensis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Aponogeton_madagascariensis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Aponogeton_madagascariensis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Aponogeton_madagascariensis"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5VP9S"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5328626"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/472470"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Gitterpflanze"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-aponogeton-madagascariensis-2.jpg",
+      "legende": "Aponogeton madagascariensis",
+      "auteur": "NasserHalaweh",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aponogetonaceae_Aponogeton_madagascariensis_1.jpg"
+    },
+    "droite": {
+      "image": "images/plante-aponogeton-madagascariensis-3.jpg",
+      "legende": "Aponogeton madagascariensis",
+      "auteur": "William Jackson Hooker",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aponogeton_madagascariensis.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

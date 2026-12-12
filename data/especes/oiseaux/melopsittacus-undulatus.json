@@ -1,0 +1,92 @@
+{
+  "nom": "Perruche ondulée",
+  "nomScientifique": "Melopsittacus undulatus",
+  "accroche": "Petit perroquet au plumage ondulé de fines vagues noires, aux joues ornées de petites perles bleues, la Perruche ondulée est l'un des oiseaux de compagnie les plus répandus au monde. Dans les régions arides d'Australie, elle vit en bandes nomades qui suivent la nourriture et l'eau au fil des pluies, d'où son besoin de compagnie et d'espace pour voler. Docile, curieuse et facile à nourrir, elle convient aux débutants, à condition d'être au moins deux et de disposer d'une grande cage ou d'une volière.",
+  "filtres": [
+    "Grégaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Psittaculidae",
+  "genre": "Melopsittacus",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Perruche ondulée",
+  "image": "images/perruche-ondulee.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Australie (intérieur du continent)",
+    "biotope": "Régions arides et semi-arides : plaines herbeuses et bush ouvert, où des bandes nomades se déplacent en fonction de la disponibilité de la nourriture et de l'eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 18 cm (30 cm d'envergure)",
+    "poids": "29 à 40 g",
+    "esperanceDeVie": "7 à 12 ans selon les soins, parfois bien plus",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Visible à la cire (zone charnue au-dessus du bec) : d'un bleu uni chez le mâle ; chez la femelle, bleu pâle, blanchâtre ou brun-beige selon les cycles hormonaux."
+  },
+  "parametresHabitat": {
+    "logement": "La plus grande cage possible (au moins 75 cm de long pour un couple) ou, mieux, une volière ; vol libre quotidien dans une pièce sécurisée recommandé. Une étude a montré qu'en cage les perruches grossissent et volent de façon répétitive : la volière est préférable dès que possible.",
+    "temperature": "18 - 24 °C ; elle supporte bien la chaleur sèche mais craint les courants d'air, l'humidité durable et les variations brutales de température.",
+    "eclairage": "Bonne lumière naturelle (ou éclairage plein spectre) et 10 à 12 heures de nuit calme et sombre pour réguler ses hormones.",
+    "substrat": "Fond de cage lavable (papier ou litière pour oiseaux), changé très régulièrement.",
+    "equipement": "Plusieurs perchoirs de diamètres variés, branches à ronger, jouets, miroir à réserver comme jouet occasionnel (il ne remplace pas un congénère), bain peu profond ou brumisation."
+  },
+  "comportement": {
+    "sociabilite": "Très grégaire : à l'état sauvage elle vit en bandes nomades, communique en permanence et dort en groupe.",
+    "tailleGroupe": "Au minimum deux oiseaux de la même espèce, idéalement une paire ou un petit groupe ; un oiseau seul exige plusieurs heures d'attention par jour.",
+    "cohabitation": "Possible avec des oiseaux de gabarit et de tempérament proches dans une grande volière ; éviter les espèces plus grosses ou territoriales."
+  },
+  "amenagement": "Perchoirs placés à différentes hauteurs et distants des mangeoires, espace dégagé pour voler d'un bout à l'autre, jouets renouvelés, bains et zones de repos à l'abri des courants d'air.",
+  "alimentation": "Granivore : mélange de graines (millet, graines d'herbacées) à compléter avec des granulés, des légumes et quelques fruits frais ; une alimentation uniquement à base de graines mène à des carences et à l'obésité. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits, aliments très salés, gras ou sucrés ; persil, tomate et viande sont aussi déconseillés.",
+  "reproduction": "Maturité sexuelle vers 6 mois (mieux vaut attendre 1 an avant de reproduire) ; la femelle pond 2 à 10 œufs, incubés 17 à 19 jours, et les jeunes s'envolent vers 30 jours. Plumage adulte acquis à 3-4 mois.",
+  "sources": {
+    "photo": {
+      "auteur": "Drcbrothephotographer",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:A_yellow_budgie_(Melopsittacus_undulatus)_in_Gyeongju_Bird_Park.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Perruche_ondul%C3%A9e"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Budgerigar"
+      },
+      {
+        "nomSite": "Animal Welfare (Cambridge) — étude sur la taille des volières",
+        "lien": "https://resolve.cambridge.org/core/journals/animal-welfare/article/effects-of-aviary-and-box-sizes-on-body-mass-and-behaviour-of-domesticated-budgerigars-melopsittacus-undulatus/B237B99317268E45B43DA03C075A0871"
+      },
+      {
+        "nomSite": "BirdLife Australia",
+        "lien": "https://www.birdlife.org.au/bird-profiles/budgerigar/"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://petmd.com/bird/budgie-care-sheet"
+      },
+      {
+        "nomSite": "Budgerigar Council of South Australia",
+        "lien": "https://bcsa.com.au/budgerigar-cages/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/perruche-ondulee-2.jpg",
+      "legende": "Melopsittacus undulatus",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melopsittacus_undulatus_-_Vogelpark_Steinen_02.jpg"
+    },
+    "droite": {
+      "image": "images/perruche-ondulee-3.jpg",
+      "legende": "Variété jaune",
+      "auteur": "Halfirien",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melopsittacus_undulatus_yellow.jpg"
+    }
+  }
+}

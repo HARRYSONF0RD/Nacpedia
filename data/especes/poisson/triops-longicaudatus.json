@@ -1,0 +1,108 @@
+{
+  "nom": "Triops longicaudatus",
+  "nomScientifique": "Triops longicaudatus",
+  "famille": "Triopsidae",
+  "genre": "Triops",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Autres crustacés",
+  "acces": "beta",
+  "image": "images/triops-longicaudatus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Cet « American tadpole shrimp » ressemble à un mini-limule : carapace brune en bouclier, corps segmenté et longs filaments terminaux. Il habite les mares et flaques temporaires, là où peu d'autres formes de vie survivent. Il est fréquemment vendu en kit avec des œufs secs ; il se développe en quelques semaines dans un petit bac chaud.",
+  "filtres": [
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Nord (et ailleurs par introduction) — mares temporaires",
+    "biotope": "Mares et flaques d'eau douce temporaires, chaudes et pauvres en prédateurs."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 8 cm",
+    "esperanceDeVie": "2 à 3 mois",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Peu marqué ; hermaphrodisme fréquent selon les populations."
+  },
+  "parametresEau": {
+    "volumeMinimum": "5 Litres",
+    "dimensionsBacMin": "Bac d'élevage de 20 × 15 cm minimum",
+    "temperature": "22 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "4 - 12 °dGH",
+    "kh": "2 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Peu sociable, cannibale",
+    "tailleGroupe": "Quelques individus de même taille",
+    "cohabitation": "À maintenir seul ou avec des animaux qu'il ne peut pas manger."
+  },
+  "amenagement": "Eau non chlorée, sable fin, éclairage chaud, peu de décor.",
+  "alimentation": "Omnivore : granulés, légumes, daphnies, petits morceaux de nourriture carnée.",
+  "reproduction": "Œufs durables qui éclosent après réhydratation ; la génération suivante peut naître d'œufs pondus dans le sable.",
+  "sources": {
+    "photo": {
+      "auteur": "Emilia Murray",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Triops_longicaudatus_-_Flickr_-_threefingeredlord.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Triops_longicaudatus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Triops_longicaudatus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Triops_longicaudatus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1561244"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2235060"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/58WLQ"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=83766"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/60399"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/triops-longicaudatus-2.jpg",
+      "legende": "Triops longicaudatus",
+      "auteur": "Dr.Triops",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Triops_Longicaudatus.jpg"
+    },
+    "droite": {
+      "image": "images/triops-longicaudatus-3.jpg",
+      "legende": "Triops longicaudatus",
+      "auteur": "",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Triops_longicaudatus2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

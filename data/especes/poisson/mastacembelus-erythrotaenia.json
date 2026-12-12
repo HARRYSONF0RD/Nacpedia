@@ -1,0 +1,120 @@
+{
+  "nom": "Anguille de feu",
+  "nomScientifique": "Mastacembelus erythrotaenia",
+  "famille": "Mastacembelidae",
+  "genre": "Mastacembelus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/anguille-de-feu.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Un corps serpentiforme brun sombre orné de rayures et de taches orange-rouge vif : l'Anguille de feu est un poisson impressionnant qui peut dépasser un mètre. Elle vit dans les eaux calmes de basse altitude, les plaines inondables et les rivières lentes d'Asie, et se camoufle dans le fond. Fascinante mais carnivore et très grande, elle est réservée aux aquariophiles expérimentés disposant d'un très grand bac.",
+  "filtres": [
+    "Solitaire",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Laos, Vietnam, Cambodge, Thaïlande, Malaisie et Indonésie (rivières lentes et plaines inondables de basse altitude)",
+    "biotope": "Eaux calmes de basse altitude, plaines inondables et rivières lentes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 1 m (SL selon SeriouslyFish)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; de nombreuses années en aquarium",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "La femelle est plus ronde de corps à l'approche de la ponte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 430 litres (jeune dans un bac plus petit)",
+    "dimensionsBacMin": "Bac d'au moins 120 × 60 × 60 cm pour un adulte",
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 7.0",
+    "gh": "5 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Généralement paisible avec les poissons trop gros pour être des proies, mais peut manger des poissons plus petits ; agressive envers ses congénères.",
+    "tailleGroupe": "Un seul individu par bac.",
+    "cohabitation": "Avec des espèces trop grandes pour être mangées ; une seule anguille de feu par bac."
+  },
+  "amenagement": "Bac bien planté avec plantes flottantes, nombreux abris (bois, grottes de roche, tuyaux), sable fin en fond (l'espèce s'y enfouit), lumière tamisée.",
+  "alimentation": "Omnivore à dominante carnée : crevettes, krill, poisson ; aliments vivants ou surgelés, mais cela ne suffit pas pour les grands sujets ; certains acceptent des végétaux.",
+  "reproduction": "Reproduction accidentelle occasionnelle en aquarium.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Гурьева Светлана (zooclub.ru)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%81%D1%82%D0%B0%D1%86%D0%B5%D0%BC%D0%B1%D0%B5%D0%BB_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D1%8B%D0%B9_(Mastacembelus_erythrotaenia).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Fire_eel"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Feuer-Stachelaal"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Mastacembelus_erythrotaenia"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Mastacembelus_erythrotaenia"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2351804"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/187653"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=172695"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3YCJS"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/mastacembelus-erythrotaenia/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Mastacembelus-erythrotaenia.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021164"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/anguille-de-feu-2.jpg",
+      "legende": "Mastacembelus erythrotaenia",
+      "auteur": "Nils Schaudig",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:FeuerstachelAal_-_Nils_Schaudig.jpg"
+    },
+    "droite": {
+      "image": "images/anguille-de-feu-3.jpg",
+      "legende": "Mastacembelus erythrotaenia",
+      "auteur": "Гурьева Светлана (zooclub.ru)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mastacembelus-erythroia.jpg"
+    }
+  }
+}

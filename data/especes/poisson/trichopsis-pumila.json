@@ -1,0 +1,124 @@
+{
+  "nom": "Gourami scintillant",
+  "nomScientifique": "Trichopsis pumila",
+  "famille": "Osphronemidae",
+  "genre": "Trichopsis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/gourami-scintillant.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un petit corps brun orangé traversé d'une bande sombre et des reflets bleu-vert sur les flancs, des nageoires rouge cuivré : le Gourami scintillant est un minuscule labyrinthidé qui « croasse » grâce à un mécanisme situé dans ses nageoires pectorales. Il vit dans les marais, canaux, rizières et fossés du bas Mékong et du centre et du sud de la Thaïlande, où la végétation est dense et l'eau calme. Timide et paisible, il convient aux aquariophiles qui disposent d'un bac planté et calme.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — bas bassin du Mékong, centre et sud de la Thaïlande",
+    "biotope": "Eaux calmes à lentes de basse altitude : forêts marécageuses, tourbières, plaines inondables, canaux d'irrigation, rizières et fossés, avec une végétation dense."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 4 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; quelques années en aquarium",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus coloré avec des nageoires ventrale, anale, dorsale et caudale plus longues ; la femelle est plus terne (ses ovaires sont visibles à contre-jour sous la vessie natatoire)."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 30 litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm",
+    "temperature": "22 - 28 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 12 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Timide et paisible ; les mâles peuvent se défier sans se blesser.",
+    "tailleGroupe": "Un couple ou un petit groupe.",
+    "cohabitation": "Avec de très petites espèces calmes (Boraras, Microdevario, Trigonostigma, loches naines) ; éviter les compagnons trop gros ou trop vifs."
+  },
+  "amenagement": "Bac bien planté et ombragé : plantes à tiges, plantes flottantes, nénuphars, Cryptocoryne, racines ; couvercle bien ajusté pour garder l'air chaud et humide au-dessus de l'eau.",
+  "alimentation": "Carnivore : petites proies vivantes ou surgelées (daphnies, artémias, vers de vase), aliments secs fins acceptés.",
+  "reproduction": "Constructeur de nid de bulles : le mâle garde le nid et les œufs ; éclosion en 1 à 2 jours. Reproduction possible dans un bac séparé.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "BEDO (Thailand)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopsis_pumila,.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pygmy_gourami"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Knurrender_Zwerggurami"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Trichopsis_pumila"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Trichopsis_pumila"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Trichopsis_pumila"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5211204"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/188584"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=638783"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7D4R7"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/trichopsis-pumila/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trichopsis-pumila.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1015186"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-scintillant-2.jpg",
+      "legende": "Trichopsis pumila",
+      "auteur": "Zikamoi",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopsis_pumila4.jpg"
+    },
+    "droite": {
+      "image": "images/gourami-scintillant-3.jpg",
+      "legende": "Trichopsis pumila",
+      "auteur": "Zikamoi",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichopsis_pumila.jpg"
+    }
+  }
+}

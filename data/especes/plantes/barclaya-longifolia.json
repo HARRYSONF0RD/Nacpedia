@@ -1,0 +1,116 @@
+{
+  "nom": "Orchidée d'eau",
+  "nomScientifique": "Barclaya longifolia",
+  "famille": "Nymphaeaceae",
+  "genre": "Barclaya",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-barclaya-longifolia.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses feuilles ondulées, vertes dessus et rouges dessous, et ses fleurs tubulaires qui s'ouvrent parfois sous l'eau lui valent le nom d'« orchidée d'eau ». Elle pousse en Indochine et au nord-ouest de la péninsule malaise. Décorative mais sensible aux changements brusques, elle convient aux aquariophiles patients.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Indochine (Birmanie, Thaïlande, Laos, Vietnam, Cambodge), nord-ouest de la péninsule malaise, îles Andaman",
+    "biotope": "Eaux peu profondes ; plante aquatique à rhizomes tubéreux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles de 12 à 30 cm de long",
+    "vitesseCroissance": "Lente à modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Rhizome ovoïde produisant des feuilles ondulées"
+  },
+  "parametresEau": {
+    "temperature": "24 - 30 °C",
+    "pH": "5.0 - 7.0",
+    "gh": "2 - 8 °dGH",
+    "kh": "1 - 4 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif avec engrais radiculaire.",
+    "fixation": "Planter le rhizome sans enterrer entièrement son sommet.",
+    "taille": "Retirer les feuilles abîmées ; éviter de déplacer la plante."
+  },
+  "compatibilite": "Poissons paisibles ; pas de fouisseurs.",
+  "fertilisation": "Engrais radiculaire ; eau douce et stable.",
+  "multiplication": "Division des rhizomes ou drageons.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Oleg Kosterin",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/67763434"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Barclaya_longifolia"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Barclaya_longifolia"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Barclaya_longifolia"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Barclaya_longifolia"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Barclaya_longifolia"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3697755"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/184673"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/68C89"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0000560106"
+      },
+      {
+        "nomSite": "IPNI",
+        "lien": "https://www.ipni.org/n/605259-1"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-barclaya-longifolia-2.jpg",
+      "legende": "Barclaya longifolia",
+      "auteur": "Oleg Kosterin",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/67763412"
+    },
+    "droite": {
+      "image": "images/plante-barclaya-longifolia-3.jpg",
+      "legende": "Barclaya longifolia",
+      "auteur": "Navapol Komanasin",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/309935305"
+    }
+  }
+}

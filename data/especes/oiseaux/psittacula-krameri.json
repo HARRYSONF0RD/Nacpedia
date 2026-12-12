@@ -1,0 +1,125 @@
+{
+  "nom": "Perruche à collier",
+  "nomScientifique": "Psittacula krameri",
+  "accroche": "Vert pomme, avec un bec rouge et, chez le mâle adulte, un fin collier noir et rose, la Perruche à collier est un grand perroquet élancé, bruyant et très intelligent. Originaire d'Afrique tropicale et du sous-continent indien, elle a colonisé de nombreuses grandes villes du monde à partir d'oiseaux échappés de captivité. Spectaculaire mais criarde et destructrice, elle convient aux amateurs expérimentés qui disposent d'une grande volière extérieure.",
+  "filtres": [
+    "Couple",
+    "Omnivore",
+    "Diurne"
+  ],
+  "famille": "Psittaculidae",
+  "genre": "Psittacula",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Perruche à collier",
+  "image": "images/perruche-a-collier.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Afrique tropicale (du Sénégal à l'Ouganda) et sous-continent indien ; populations introduites dans le monde entier",
+    "biotope": "Lisières de forêt, savanes arborées, cultures, parcs et villes ; elle dort en groupes dans des arbres communs et niche dans des cavités."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "37 à 43 cm, dont environ la moitié pour la queue",
+    "poids": "Environ 90 à 145 g (116 à 137 g en moyenne ; 51 à 93 g chez les sujets africains)",
+    "esperanceDeVie": "Plus de 20 ans en captivité, jusqu'à 34 ans selon l'Animal Diversity Web",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle adulte porte un collier noir et rose autour du cou ; la femelle et les jeunes n'ont qu'un collier à peine visible, voire pas du tout. Les mutations (bleu, lutino, albinos) existent et sont largement élevées."
+  },
+  "parametresHabitat": {
+    "logement": "Grande volière d'au moins 3 m de long, abritée et partiellement couverte, avec un abri hors gel ; une cage d'intérieur reste insuffisante pour un oiseau de cette taille.",
+    "temperature": "Supporte le froid sec en volière si elle est abritée ; un abri tempéré est préférable en dessous de 5 °C.",
+    "eclairage": "Lumière du jour naturelle ou éclairage plein spectre ; 10 à 12 heures de jour.",
+    "substrat": "Sable, litière pour oiseaux ou fond lavable, nettoyé très régulièrement.",
+    "equipement": "Perchoirs épais, branches à ronger, cordes, jouets durables en bois, baignoire, nichoir en tronc ou en caisse en bois."
+  },
+  "comportement": {
+    "sociabilite": "Très sociable avec ses congénères, bruyante (cris perçants), intelligente et capable d'imiter la voix humaine ; elle peut être destructrice si elle s'ennuie.",
+    "tailleGroupe": "Au minimum deux oiseaux ; un couple en volière est idéal.",
+    "cohabitation": "Déconseillée avec d'autres espèces plus petites ; conflits possibles avec les voisins à cause du bruit."
+  },
+  "amenagement": "Volière solide (grillage soudé de gros fil) avec nichoir et abris contre le vent, la pluie et le froid. Prévoir de nombreuses branches fraîches et des jouets à détruire pour canaliser le rongement.",
+  "alimentation": "Omnivore opportuniste : graines (tournesol, chanvre, millet), complétées par des granulés, des fruits, des légumes et des fleurs ; à l'état sauvage elle consomme aussi des fruits, des bourgeons et des cultures. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits.",
+  "reproduction": "La femelle pond habituellement 3 à 4 œufs (de 2 à 6, parfois 1 à 7), couvés environ 22 à 23 jours (21 jours selon certaines sources) ; les jeunes s'envolent vers 45 jours environ. Elle niche dans une cavité d'arbre, en captivité dans un nichoir de 30 × 30 × 50 cm environ.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; non inscrite aux annexes de la CITES. Attention : des populations férales sont établies dans plusieurs régions d'Europe et l'espèce est classée envahissante localement : ne jamais la relâcher.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "GeorgeTan#5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Always_back_for_the_rambutans_-_Flickr_-_GeorgeTan%5E5.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Perruche_%C3%A0_collier"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Halsbandsittich"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Psittacula_krameri"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Psittacula_krameri"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2479226"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/18911"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177650"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Psittacula_krameri/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/rorpar"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/perruche.a.collier.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/perruche-a-collier-2.jpg",
+      "legende": "Perruches à collier",
+      "auteur": "Jakub Hałun",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20191215_Papugi_w_Puszkarze_1430_8806.jpg"
+    },
+    "droite": {
+      "image": "images/perruche-a-collier-3.jpg",
+      "legende": "Mutation bleue (forme domestique)",
+      "auteur": "Inaisrat",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bird_at_Safari_Park.jpg"
+    }
+  }
+}

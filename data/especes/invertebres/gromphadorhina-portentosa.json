@@ -1,0 +1,117 @@
+{
+  "nom": "Blatte siffleuse de Madagascar",
+  "nomScientifique": "Gromphadorhina portentosa",
+  "famille": "Blaberidae",
+  "genre": "Gromphadorhina",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Blatte",
+  "image": "images/blatte-siffleuse-de-madagascar.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Grosse blatte lisse et sans ailes, brun-rouge à noir, qui émet un sifflement audible en expulsant de l'air par ses stigmates : la Blatte siffleuse de Madagascar est l'un des insectes de terrarium les plus faciles à observer. Dans la litière des forêts tropicales de Madagascar, elle se nourrit de fruits tombés et de matières végétales en décomposition. Calme, inoffensive et robuste, elle convient aux débutants et aux curieux.",
+  "filtres": [
+    "Grégaire",
+    "Omnivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Madagascar",
+    "biotope": "Litière des forêts tropicales ; l'insecte se cache sous les écorces et les feuilles mortes et sort la nuit pour se nourrir."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 5 à 9 cm ; les mâles sont plus grands que les femelles et portent des « cornes » sur le pronotum",
+    "esperanceDeVie": "Jusqu'à environ 5 ans en captivité d'après les sources",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Le mâle est plus grand et porte des protubérances (cornes) sur le thorax ; la femelle est plus petite et plus ronde."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium de taille moyenne avec fermeture solide (l'insecte grimpe sur les parois lisses si elles sont mal protégées)",
+    "temperature": "Température douce à chaude, de l'ordre de 25 à 30 °C",
+    "hygrometrie": "Modérée, avec une zone un peu plus humide",
+    "lumiere": "Lumière naturelle ; l'espèce préfère l'obscurité",
+    "substrat": "Substrat meuble et propre (terreau, fibres de coco), avec cachettes."
+  },
+  "comportement": {
+    "sociabilite": "Très sociable ; vit en groupe avec une hiérarchie. Les mâles peuvent se défier en sifflant.",
+    "tailleGroupe": "Peut être gardée en colonie dans un terrarium adapté.",
+    "cohabitation": "Ne pas mélanger avec des prédateurs ; sinon peu de problèmes de cohabitation."
+  },
+  "amenagement": "Terrarium avec fond meuble, écorces, morceaux de carton ou de bois comme cachettes, ventilation correcte et un couvercle bien fermé. L'enduit antidérapant sur le haut des parois empêche les évasions.",
+  "alimentation": "Omnivore : fruits et légumes frais, granulés pour animaux, matières végétales ; retirer les restes pour éviter les moisissures. Eau fournie dans un récipient peu profond ou un coton imbibé.",
+  "reproduction": "Vivipare : la femelle porte les œufs dans une oothèque interne et met bas des larves complètement formées. La reproduction se déroule sans difficulté si un mâle et une femelle sont présents.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Matěj Baťha",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A1b_sy%C4%8Div%C3%BD_8890.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Blatte_de_Madagascar"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Madagascar_hissing_cockroach"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Madagaskar-Fauchschabe"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Gromphadorhina_portentosa"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Gromphadorhina_portentosa"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Sissende_kakkerlak"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1994576"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/322550"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Gromphadorhina_portentosa/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/blatte-siffleuse-de-madagascar-2.jpg",
+      "legende": "Blatte siffleuse de Madagascar",
+      "auteur": "Nixisanalien",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:FemaleMadagascarHissingRoach.jpeg"
+    },
+    "droite": {
+      "image": "images/blatte-siffleuse-de-madagascar-3.jpg",
+      "legende": "Blatte siffleuse de Madagascar, vue de profil",
+      "auteur": "Markbenecke",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gromphadorhina_portentosa_(outside).jpg"
+    }
+  }
+}

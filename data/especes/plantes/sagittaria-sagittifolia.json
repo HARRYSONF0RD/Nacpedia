@@ -1,0 +1,108 @@
+{
+  "nom": "Sagittaire flèche d'eau",
+  "nomScientifique": "Sagittaria sagittifolia",
+  "famille": "Alismataceae",
+  "genre": "Sagittaria",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-sagittaria-sagittifolia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles émergées en fer de flèche, de 15 à 25 cm, lui ont valu son nom, et ses feuilles immergées sont rubanées. La sagittaire flèche d'eau est une plante vivace d'Europe et d'Asie qui pousse dans 10 à 50 cm d'eau. Elle convient aux bassins et aux grands bacs à eau fraîche.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe et Asie (Ancien Monde)",
+    "biotope": "Eaux douces calmes, bords d'étangs, fossés et cours d'eau lents, sur 10 à 50 cm de profondeur."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 50 cm (feuilles de 15 à 25 cm)",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Rosette de feuilles aériennes et rubanées immergées, tubercules"
+  },
+  "parametresEau": {
+    "temperature": "5 - 25 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Retirer les feuilles abîmées ; éclaircir les tubercules."
+  },
+  "compatibilite": "Poissons d'eau froide ; supporte mal les eaux chaudes permanentes.",
+  "fertilisation": "Engrais racinaire.",
+  "multiplication": "Tubercules, stolons, graines.",
+  "sources": {
+    "photo": {
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20190801Sagittaria_sagittifolia2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Sagittaire_%C3%A0_feuilles_en_fl%C3%A8che"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Sagittaria_sagittifolia"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Sagittaria_sagittifolia"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4TYS8"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5328882"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38931"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/69814"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Gew%C3%B6hnliches_Pfeilkraut"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-sagittaria-sagittifolia-2.jpg",
+      "legende": "Sagittaria sagittifolia",
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20150908Sagittaria_sagittifolia2.jpg"
+    },
+    "droite": {
+      "image": "images/plante-sagittaria-sagittifolia-3.jpg",
+      "legende": "Sagittaria sagittifolia",
+      "auteur": "AnRo0002",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:20150911Sagittaria_sagittifolia4.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

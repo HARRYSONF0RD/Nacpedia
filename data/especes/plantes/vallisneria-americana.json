@@ -1,0 +1,109 @@
+{
+  "nom": "Vallisnérie américaine",
+  "nomScientifique": "Vallisneria americana",
+  "famille": "Hydrocharitaceae",
+  "genre": "Vallisneria",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-vallisneria-americana.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Aussi appelée « céleri sauvage » ou herbe à la barbotte, la vallisnérie d'Amérique forme de longs rubans qui peuvent dépasser un mètre. Originaire de l'est de l'Amérique du Nord, elle supporte même de l'eau légèrement salée (jusqu'à 18 ‰ selon la littérature). Très vigoureuse, elle convient aux grands bacs, et ses fleurs femelles portent d'extraordinaires hampes de plus de 3 m de long.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amériques — surtout l'est de l'Amérique du Nord",
+    "biotope": "Lacs, rivières lentes et estuaires d'eau douce à légèrement saumâtre (0 à 18 ‰), herbiers sur fond vaseux ou sableux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "50 à 150 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Rubans plats à nervure verte, émis depuis un rhizome, se multiplient par stolons"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 18 °dGH",
+    "kh": "3 - 12 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ; ne pas enterrer le collet.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les rubans trop longs ; éclaircir régulièrement les touffes."
+  },
+  "compatibilite": "Bonne avec les poissons d'eau tempérée ou tropicale ; elle est consommée par certains herbivores.",
+  "fertilisation": "Engrais racinaire et fer ; elle profite d'une eau dure.",
+  "multiplication": "Stolons ; elle peut aussi se reproduire par graines en milieu naturel.",
+  "sources": {
+    "photo": {
+      "auteur": "Fredlyfish4",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vallisneria_americana_in_Bay_Springs_Branch_2016.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/vallisneria-americana"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Vallisn%C3%A9rie_d%27Am%C3%A9rique"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Vallisneria_americana"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Vallisneria_americana"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7FDKC"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2865501"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38951"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/123050"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-vallisneria-americana-2.jpg",
+      "legende": "Vallisneria americana",
+      "auteur": "Fredlyfish4",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vallisneria_americana_UMFS_1.JPG"
+    },
+    "droite": {
+      "image": "images/plante-vallisneria-americana-3.jpg",
+      "legende": "Vallisneria americana",
+      "auteur": "Ayotte, Gilles, 1948-",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vallisneria_americana_15-p.bot-valis.amer-2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

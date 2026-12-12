@@ -1,0 +1,135 @@
+{
+  "nom": "Laitue d'eau",
+  "nomScientifique": "Pistia stratiotes",
+  "famille": "Araceae",
+  "genre": "Pistia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "alerteUE": "Espèce exotique envahissante préoccupante pour l'Union européenne (inscrite sur la liste de l'Union en 2022, application en 2024) : détention, culture, transport, commerce et relâcher prohibés (des mesures transitoires peuvent s'appliquer aux particuliers : vérifier la réglementation en vigueur). Ne jamais la relâcher.",
+  "image": "images/plante-pistia.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Sa rosette de feuilles gaufrées, douces et velues, rappelle une petite laitue qui flotte sur l'eau, d'où son nom de « laitue d'eau ». Pistia stratiotes est probablement pantropicale et a été décrite d'après des plantes du Nil, près du lac Victoria. Elle prospère dans une eau chaude et très lumineuse, mais elle est devenue envahissante et figure sur la liste des espèces préoccupantes de l'Union européenne : sa détention y est interdite, et il ne faut jamais la relâcher.",
+  "filtres": [
+    "Flottante",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Probablement pantropicale ; décrite d'après des plantes du Nil (lac Victoria) ; présente partout ailleurs par introduction",
+    "biotope": "Lacs, étangs, rivières lentes et canaux tropicaux, plante flottante libre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Rosettes de 5 à 20 cm, racines de 20 à 50 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante en surface",
+    "modeDeCroissance": "Rosette flottante à feuilles gaufrées, racines plumeuses"
+  },
+  "parametresEau": {
+    "temperature": "22 - 30 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Détention interdite dans l'Union européenne."
+  },
+  "compatibilite": "Sans objet : plante interdite en Union européenne.",
+  "fertilisation": "Absorbe les nutriments de l'eau ; apprécie un bac riche et bien éclairé.",
+  "multiplication": "Stolons produisant de nouvelles rosettes ; envahissante dans plusieurs régions chaudes.",
+  "sources": {
+    "photo": {
+      "auteur": "Syariful Msth",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Apu-apu_(Pistia_stratiotes).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pistia_stratiotes"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Pistia"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pistia_stratiotes"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4J9VH"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2870583"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42542"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/78589"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Wassersalat"
+      },
+      {
+        "nomSite": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-pistia-2.jpg",
+      "legende": "Pistia stratiotes",
+      "auteur": "Katrin Schneider / korina.info",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Korina_2015-09-13_Pistia_stratiotes_1.jpg"
+    },
+    "droite": {
+      "image": "images/plante-pistia-3.jpg",
+      "legende": "Pistia stratiotes",
+      "auteur": "Aris riyanto",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%22%2Barya%2B%22_Pistia_stratiotes_%EA%A6%B2%EA%A6%A5%EA%A6%B8%EA%A6%B2%EA%A6%A5%EA%A6%B8_apu-apu-Bulak_Lor_2019_0.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2024). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

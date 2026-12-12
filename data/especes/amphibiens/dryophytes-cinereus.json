@@ -1,0 +1,127 @@
+{
+  "nom": "Rainette verte américaine",
+  "nomScientifique": "Dryophytes cinereus",
+  "famille": "Hylidae",
+  "genre": "Dryophytes",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tempéré",
+  "regne": "Amphibiens",
+  "type": "Grenouille",
+  "image": "images/rainette-verte-americaine.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Un petit corps vert pomme, élancé, souligné d'un trait blanc ou jaune le long des flancs : la Rainette verte américaine est l'une des rainettes les plus faciles à élever. Dans le sud-est des États-Unis, on la trouve près des mares, des marais et des jardins, où elle chante la nuit en groupe. Robuste, calme et peu coûteuse, elle convient aux débutants qui disposent d'un terrarium humide et bien aéré.",
+  "filtres": [
+    "Grégaire",
+    "Insectivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Sud-est des États-Unis (de la Virginie au Texas et du Delaware à la Floride)",
+    "biotope": "Zones humides, marais, bords de mares et jardins ; l'animal vit dans la végétation basse et les roseaux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 3,2 à 6,4 cm",
+    "esperanceDeVie": "Environ 5 à 6 ans en captivité (valeur indicative)",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Le mâle est plus petit et possède un sac vocal jaune-vert sous la gorge ; la femelle est plus grande."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut avec de nombreux supports pour grimper",
+    "temperature": "Température douce, de l'ordre de 21 à 27 °C ; pas de chauffage intense",
+    "hygrometrie": "Modérée à élevée avec pulvérisations régulières",
+    "uvb": "Faible (éclairage UVB facultatif)",
+    "substrat": "Substrat humide et propre (terreau, fibres de coco) avec plantes."
+  },
+  "parametresEau": {
+    "partAquatique": "Petit bac d'eau propre accessible",
+    "temperature": "Température de l'eau proche de celle du terrarium",
+    "pH": "Eau douce neutre (valeur indicative)",
+    "qualite": "Eau déchlorée, renouvelée régulièrement."
+  },
+  "comportement": {
+    "sociabilite": "Sociable et paisible ; vit en petits groupes et chante le soir.",
+    "tailleGroupe": "Petit groupe dans un terrarium haut et spacieux.",
+    "cohabitation": "Compatible avec des individus de même espèce ; ne pas mélanger avec des espèces plus grosses."
+  },
+  "amenagement": "Terrarium tropical avec lianes, plantes à larges feuilles, branches et un point d'eau. L'humidité doit rester stable et la température maîtrisée.",
+  "alimentation": "Insectivore : insectes de taille adaptée (grillons, mouches, vers). Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire.",
+  "reproduction": "Les œufs sont déposés dans l'eau et éclosent rapidement en têtards. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des sujets nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Christina Butler from Georgia, United States",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Green_Tree_Frog_-_Hyla_cinerea_(50064869521).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Dryophytes_cinereus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/American_green_tree_frog"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Karolina-Laubfrosch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Dryophytes_cinereus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Hyla_cinerea"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Groene_boomkikker"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Dryophytes_cinereus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2427574"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/23969"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=173505"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/rainette-verte-americaine-2.jpg",
+      "legende": "Rainette verte américaine",
+      "auteur": "Fredlyfish4",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyla_cinerea_male.jpg"
+    },
+    "droite": {
+      "image": "images/rainette-verte-americaine-3.jpg",
+      "legende": "Rainette verte américaine, vue de profil",
+      "auteur": "Fredlyfish4",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hyla_cinerea_UMFS_2015_1.JPG"
+    }
+  }
+}

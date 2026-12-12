@@ -1,0 +1,132 @@
+{
+  "nom": "Poisson-corde",
+  "nomScientifique": "Erpetoichthys calabaricus",
+  "famille": "Polypteridae",
+  "genre": "Erpetoichthys",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/poisson-corde.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un corps allongé et serpentiforme, des petites nageoires dorsales en série et des poumons qui lui permettent de respirer l'air en surface : le Poisson-corde est un étonnant poisson d'Afrique. Il vit dans les eaux peu profondes et très végétalisées de l'ouest et du centre du continent. Paisible mais fugueur, il convient à un aquariophile expérimenté disposant d'un grand bac parfaitement fermé.",
+  "filtres": [
+    "Solitaire",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Ouest et centrale — du fleuve Ouémé (Bénin) à la Sanaga (Cameroun), en passant par le Nigeria ; eaux douces et saumâtres",
+    "biotope": "Eaux douces peu profondes et très végétalisées, parfois peu oxygénées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 37 cm au maximum d'après Wikipédia (jusqu'à 90 cm sont parfois affirmés à tort)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle compte 12 à 14 rayons à la nageoire dorsale et sa nageoire anale gonfle en période de reproduction ; la femelle n'en compte que 9 à 12."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 540 litres",
+    "dimensionsBacMin": "Bac d'au moins 150 × 60 × 60 cm, avec un couvercle étanche",
+    "temperature": "23 - 30 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Relativement paisible ; pas territorial ; peut manger les petits poissons qui tiennent dans sa bouche.",
+    "tailleGroupe": "Peut être gardé en petit groupe.",
+    "cohabitation": "Avec des espèces de taille comparable ou plus grandes (Synodontis, gros characidés, cichlidés comme le Sévère ou le Scalaire) ; pas avec des petits poissons."
+  },
+  "amenagement": "Bac très planté avec fond doux et racines ; couvercle parfaitement ajusté (le poisson s'évade très facilement) ; accès à l'air en surface.",
+  "alimentation": "Carnivore : aliments vivants ou surgelés (crevettes, vers de terre, moules, vers de vase) ; les aliments secs sont rarement acceptés.",
+  "reproduction": "Aucune reproduction rapportée en aquarium ; en nature, les larves éclosent en 70 heures environ et restent accrochées à la végétation jusqu'à la résorption du vitellus (environ 22 jours).",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Daiju Azuma",
+      "licence": "CC BY-SA 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Erpetoichthys_calabaricus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Erpetoichthys_calabaricus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Reedfish"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Fl%C3%B6sselaal"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Erpetoichthys_calabaricus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Erpetoichthys_calabaricus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Wimpelaal"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Erpetoichthys_calabaricus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2346564"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/100381"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=161058"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3B9FN"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/erpetoichthys-calabaricus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Erpetoichthys-calabaricus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280711"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poisson-corde-2.jpg",
+      "legende": "Erpetoichthys calabaricus",
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Erpetoichthys_calabaricus_-_Fl%C3%B6sselaal.jpg"
+    },
+    "droite": {
+      "image": "images/poisson-corde-3.jpg",
+      "legende": "Erpetoichthys calabaricus",
+      "auteur": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Polypterus_ornatipinnis.jpg"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "nom": "Alternanthera sessilis",
+  "nomScientifique": "Alternanthera sessilis",
+  "famille": "Amaranthaceae",
+  "genre": "Alternanthera",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-alternanthera-sessilis.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses petites feuilles étroites, vertes à rouge cuivré, en font un « amarante naine » appréciée en aquascaping. L'Alternanthera sessilis est cultivée comme légume dans plusieurs régions tropicales et pousse dans les zones humides de l'Ancien Monde. Elle est classée comme mauvaise herbe dans le sud des États-Unis.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Régions tropicales et subtropicales de l'Ancien Monde (introduite dans le sud des États-Unis)",
+    "biotope": "Zones humides, bords de mares et rizières ; plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 30 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tiges rampantes ou dressées à feuilles opposées étroites"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les sommets pour garder des buissons denses."
+  },
+  "compatibilite": "Compatible avec la plupart des poissons paisibles.",
+  "fertilisation": "Fer et nutriments pour des couleurs vives.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Thamizhpparithi Maari",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aesthetic_Alternanthera_sessilis-Ponnankanni.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Alternanthera_sessilis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Alternanthera_sessilis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Alternanthera_sessilis"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/C9KQ"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/3084939"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=20773"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/158232"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Alternanthera_sessilis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-alternanthera-sessilis-2.jpg",
+      "legende": "Alternanthera sessilis",
+      "auteur": "Nativeplants garden",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Alternanthera_sessilis_(46264).jpg"
+    },
+    "droite": {
+      "image": "images/plante-alternanthera-sessilis-3.jpg",
+      "legende": "Alternanthera sessilis",
+      "auteur": "Len Worthington",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Alternanthera_sessilis_(L.)_Amaranthaceae_Alligator_Weed_(18428703743).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

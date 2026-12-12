@@ -1,0 +1,104 @@
+{
+  "nom": "Néritine tigre",
+  "nomScientifique": "Vittina turrita (anciennement Neritina turrita)",
+  "accroche": "Rayée de bandes noires sur fond brun clair à rouge, la néritine tigre est une championne du nettoyage des algues vendue sous le nom de « tiger nerite ». Elle vient des eaux saumâtres et des mangroves de l'Indo-Pacifique (Madagascar, Indonésie, Papouasie, Japon), mais l'adulte prospère en eau douce suffisamment minéralisée. Elle ne se reproduit pas en aquarium d'eau douce.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Neritidae",
+  "genre": "Vittina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/neritina-turrita.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Indo-Pacifique — Madagascar, Indonésie, Papouasie-Nouvelle-Guinée, Vietnam, Japon, Taïwan, îles du Pacifique",
+    "biotope": "Eaux saumâtres liées aux marées, mangroves et estuaires ; les adultes vivent aussi en eau douce minéralisée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2,5 cm",
+    "esperanceDeVie": "1 à 2 ans",
+    "zoneDeNage": "Fond, parois, décor",
+    "dimorphismeSexuel": "Sexes séparés ; les femelles pondent des œufs durs, mais les larves ne survivent qu'en eau saumâtre."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac de 20 L minimum, couvercle bien fermé",
+    "temperature": "22 - 28 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "8 - 15 °dGH",
+    "kh": "6 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "1 individu par 20 à 30 L environ",
+    "cohabitation": "Compatible avec les poissons et les crevettes paisibles ; à éviter avec les mangeurs d'escargots."
+  },
+  "amenagement": "Décor lisse (pierres, racines), eau minérale (calcium), couvercle indispensable.",
+  "alimentation": "Algivore : algues et biofilm, avec des légumes blanchis ou des galettes d'algues en complément.",
+  "reproduction": "Les larves ne survivent qu'en eau saumâtre : pas de reproduction en bac d'eau douce.",
+  "sources": {
+    "photo": {
+      "auteur": "Dat doris",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:GrumpySnail.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Vittina_turrita"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=737532"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Neritina_%28Vittina%29_turrita"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/10970244"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7SBWF"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Neritina_turrita"
+      },
+      {
+        "nomSite": "Wikipédia (en japonais)",
+        "lien": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%9E%E3%82%AB%E3%83%8E%E3%82%B3%E3%82%AC%E3%82%A4"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/neritina-turrita-2.jpg",
+      "legende": "Vittina turrita",
+      "auteur": "Naturalis Biodiversity Center",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.152642_-_Vittina_turrita_(Gmelin,_1791)_-_Neritidae_-_Mollusc_shell.jpeg"
+    },
+    "droite": {
+      "image": "images/neritina-turrita-3.jpg",
+      "legende": "Vittina turrita",
+      "auteur": "Naturalis Biodiversity Center",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.152644_-_Vittina_turrita_(Gmelin,_1791)_-_Neritidae_-_Mollusc_shell.jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

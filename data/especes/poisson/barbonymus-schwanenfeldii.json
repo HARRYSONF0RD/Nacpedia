@@ -1,0 +1,112 @@
+{
+  "nom": "Barbus argenté de Schwanenfeld",
+  "nomScientifique": "Barbonymus schwanenfeldii",
+  "famille": "Cyprinidae",
+  "genre": "Barbonymus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/barbus-argente-de-schwanenfeld.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un grand corps argenté aux reflets dorés, une nageoire dorsale rouge ornée d'une tache noire et une queue rouge cernée de noir : le Barbus argenté de Schwanenfeld est un poisson imposant, très actif. Dans les fleuves, ruisseaux, canaux et rizières d'Asie du Sud-Est, il vit en bancs et se nourrit surtout de végétaux. Il atteint plus de trente centimètres et se maintient en groupe dans un très grand bac.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — bassins du Mékong et du Chao Phraya (Thaïlande, Cambodge, Laos, Vietnam), péninsule malaise, Sumatra et Bornéo",
+    "biotope": "Fleuves, ruisseaux, canaux et fossés ; l'espèce entre aussi dans les champs inondés."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 35 cm (SL) selon FishBase ; 36 cm au maximum d'après Wikipédia",
+    "esperanceDeVie": "10 à 15 ans d'après Wikipédia",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Pas de dimorphisme marqué décrit par les sources consultées."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Au moins 400 litres pour un banc",
+    "dimensionsBacMin": "Très grand bac d'au moins 150 cm de long (et davantage pour un groupe)",
+    "temperature": "22 - 25 °C d'après FishBase",
+    "pH": "6.5 - 7.0 (FishBase)",
+    "gh": "Jusqu'à 10 °dGH (FishBase)",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Très actif et grégaire ; peut manger les plantes et les petits poissons.",
+    "tailleGroupe": "Banc d'au moins 6 individus.",
+    "cohabitation": "Avec d'autres grands poissons paisibles et actifs ; pas avec des poissons petits ou timides."
+  },
+  "amenagement": "Très grand bac avec de l'espace libre pour nager, courant modéré, couvercle (l'espèce saute) ; les plantes tendres sont mangées.",
+  "alimentation": "Omnivore à dominante végétale : légumes, flocons végétaux, granulés ; aliments vivants ou surgelés en complément.",
+  "reproduction": "Peu d'informations sur la reproduction en aquarium dans les sources consultées ; espèce potamodrome dans la nature.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Tylwyth Eldar",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Micro_Zoo_de_Saint_Malo_-_Barbonymus_schwanenfeldii_01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Tinfoil_barb"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Barbonymus_schwanefeldii"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Barbonymus_schwanenfeldii"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Barbonymus_schwanenfeldii"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2366101"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/187126"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=688445"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Barbonymus-schwanenfeldii.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021642"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/barbus-argente-de-schwanenfeld-2.jpg",
+      "legende": "Barbonymus schwanenfeldii",
+      "auteur": "Dguendel",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Leipzig,_Zoo,_Schwanefelds_Barbe.jpg"
+    },
+    "droite": {
+      "image": "images/barbus-argente-de-schwanenfeld-3.jpg",
+      "legende": "Barbonymus schwanenfeldii",
+      "auteur": "Tylwyth Eldar",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Micro_Zoo_de_Saint_Malo_-_Barbonymus_schwanenfeldii_02.jpg"
+    }
+  }
+}

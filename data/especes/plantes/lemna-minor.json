@@ -1,0 +1,110 @@
+{
+  "nom": "Lentille d'eau",
+  "nomScientifique": "Lemna minor",
+  "famille": "Araceae",
+  "genre": "Lemna",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-lemna.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un point vert, quelques millimètres, une racine fine : la petite lentille d'eau est l'une des plantes à fleurs les plus petites et les plus répandues. Cosmopolite, elle forme des tapis qui couvrent les mares et les eaux calmes de presque toute la planète, où les oiseaux la dispersent sur leurs plumes. En aquarium, elle offre de l'ombre et capte les nitrates, mais elle prolifère si vite qu'il faut l'éclaircir en permanence.",
+  "filtres": [
+    "Flottante",
+    "Lumière faible",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Cosmopolite — presque tous les continents",
+    "biotope": "Eaux douces calmes, mares, étangs et fossés ; plante flottante qui se disperse par les oiseaux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "1 à 8 mm par fronde, racine de 1 à 2 cm",
+    "vitesseCroissance": "Très rapide",
+    "positionBac": "Flottante en surface",
+    "modeDeCroissance": "Frondes flottantes ovales avec une racine pendante"
+  },
+  "parametresEau": {
+    "temperature": "10 - 30 °C",
+    "pH": "5.0 - 8.0",
+    "gh": "2 - 20 °dGH",
+    "kh": "1 - 12 °dKH",
+    "lumiere": "Faible à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Écumer régulièrement : très difficile à éliminer une fois installée."
+  },
+  "compatibilite": "Utile pour les poissons timides et les alevins ; peut étouffer les plantes immergées en cas de couverture totale.",
+  "fertilisation": "Absorbe les nitrates et phosphates excédentaires, bonne plante dépolluante.",
+  "multiplication": "Division végétative très rapide ; la floraison est rare.",
+  "sources": {
+    "photo": {
+      "auteur": "Mokkie",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Common_Duckweed_(Lemna_minor).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Lemna_minor"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Lemna_minor"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Lemna_minor"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6P8RH"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2867589"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42590"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/54518"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Kleine_Wasserlinse"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lemna-2.jpg",
+      "legende": "Lemna minor",
+      "auteur": "Rasbak",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Klein_kroos_Lemna_minor.jpg"
+    },
+    "droite": {
+      "image": "images/plante-lemna-3.jpg",
+      "legende": "Lemna minor",
+      "auteur": "Oxfordian Kissuth",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lemna_minor_-_Entengr%C3%BCtze.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "nom": "Ludwigia palustris",
+  "nomScientifique": "Ludwigia palustris",
+  "famille": "Onagraceae",
+  "genre": "Ludwigia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-ludwigia-palustris.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses tiges semi-succulentes, rougeâtres, s'étalent en tapis ou se dressent en petit buisson, avec des feuilles ovales vert-rouge. La ludwigie des marais pousse dans les zones humides ou inondées, parfois comme mauvaise herbe, en Amérique du Nord, en Europe et ailleurs. Colorée sous une lumière forte, elle convient aux bacs d'eau tempérée ou tropicale.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amérique du Nord, Europe, Afrique, Asie — répartition large",
+    "biotope": "Zones humides, bords de mares et fossés, parfois en eau libre ; pousse aussi bien émergée qu'immergée."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 40 cm",
+    "vitesseCroissance": "Modérée à rapide",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Tiges rampantes ou dressées, racines aux nœuds"
+  },
+  "parametresEau": {
+    "temperature": "15 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les sommets pour obtenir des buissons denses."
+  },
+  "compatibilite": "Adaptée aux bacs communautaires ; elle peut être mangée par les poissons herbivores.",
+  "fertilisation": "Fer et oligo-éléments favorisent la couleur rouge.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_palustris_kz1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Ludwigia_palustris"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Ludwigia_palustris"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ludwigia_palustris"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6R2DK"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5421025"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=27336"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/60221"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Sumpf-Heusenkraut"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-ludwigia-palustris-2.jpg",
+      "legende": "Ludwigia palustris",
+      "auteur": "Agnieszka Kwiecień, Nova",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_palustris_Ludwigia_b%C5%82otna_2010-05-29_01.jpg"
+    },
+    "droite": {
+      "image": "images/plante-ludwigia-palustris-3.jpg",
+      "legende": "Ludwigia palustris",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ludwigia_palustris_kz01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "nom": "Rotala macrandra",
+  "nomScientifique": "Rotala macrandra",
+  "famille": "Lythraceae",
+  "genre": "Rotala",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "image": "images/plante-rotala-macrandra.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Avec ses larges feuilles ondulées capables de virer au rouge rubis profond sous forte lumière, la Rotala macrandra est considérée comme l'une des tiges rouges les plus spectaculaires — et les plus exigeantes — de l'aquascaping. Elle pousse à l'état sauvage dans les cours d'eau, les rizières et les berges ensoleillées périodiquement inondées du sud de l'Inde. En aquarium, elle réclame un éclairage puissant, du CO2 et une eau douce pour exprimer pleinement sa couleur, ce qui en fait un choix réservé aux aquariophiles expérimentés.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Arrière-plan",
+    "Lumière forte",
+    "CO2 indispensable"
+  ],
+  "origine": {
+    "region": "Sud de l'Inde",
+    "biotope": "Cours d'eau, rizières et berges ensoleillées périodiquement inondées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 30+ cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Plan intermédiaire à arrière-plan",
+    "modeDeCroissance": "Tige dressée, larges feuilles opposées"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "5 - 7",
+    "gh": "0 - 15 °dGH",
+    "kh": "0 - 8 °dKH",
+    "lumiere": "Forte, indispensable à la coloration rouge",
+    "co2": "Indispensable"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif riche",
+    "fixation": "Libre dans le substrat, plantation en groupe espacé pour laisser la lumière atteindre les feuilles basses",
+    "taille": "Couper les tiges 5 à 10 cm au-dessus du substrat et replanter les têtes régulièrement"
+  },
+  "compatibilite": "À réserver aux bacs bien équipés (forte lumière + CO2) ; sensible à la concurrence des algues si l'éclairage est mal dosé.",
+  "fertilisation": "Besoins élevés en fer et micronutriments ; sensible aux carences, nécessite un apport équilibré et régulier.",
+  "multiplication": "Bouturage des pointes et des pousses latérales.",
+  "sources": {
+    "photo": {
+      "auteur": "Yercaud-elango",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rotala_macrandra_pink-1-veda_aquarium-bengaluru-India.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "TFH Magazine (article de référence)",
+        "lien": "https://tfhmagazine.com/articles/aquatic-plants/rotala-macrandra"
+      },
+      {
+        "nomSite": "Aquasabi",
+        "lien": "https://aquasabi.com/rotala-macrandra"
+      },
+      {
+        "nomSite": "Flowgrow (base de données plantes aquatiques)",
+        "lien": "https://flowgrow.de/db/aquaticplants/rotala-macrandra"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-rotala-macrandra-2.jpg",
+      "legende": "Rotala macrandra, forme émergée en fleur",
+      "auteur": "Dinesh Valke",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rotala_macrandra_(8582263568).jpg"
+    },
+    "droite": {
+      "image": "images/plante-rotala-macrandra-3.jpg",
+      "legende": "Rotala macrandra, forme émergée en fleur",
+      "auteur": "Dinesh Valke",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rotala_macrandra_(8583650062).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

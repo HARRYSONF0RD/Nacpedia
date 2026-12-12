@@ -1,0 +1,124 @@
+{
+  "nom": "Synodontis coucou",
+  "nomScientifique": "Synodontis multipunctatus",
+  "famille": "Mochokidae",
+  "genre": "Synodontis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/synodontis-coucou.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un poisson-chat tacheté qui pratique un parasitisme de couvée unique chez les poissons : il fait élever ses œufs et ses alevins par des cichlidés incubateurs buccaux du lac Tanganyika. En nature, il vit en bancs à environ 40 mètres de profondeur et se nourrit de tout ce qu'il trouve. Actif en bac cichlidés, il se maintient en petit groupe et peut se reproduire si l'on dispose d'espèces hôtes.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Est — lac Tanganyika (endémique)",
+    "biotope": "Eaux profondes du lac, jusqu'à environ 40 mètres, en grands bancs ; régime généraliste."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 27,5 cm en milieu naturel ; environ 15 cm en aquarium",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Non précisé par les sources consultées."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 200 litres pour un petit groupe",
+    "dimensionsBacMin": "Grand bac d'au moins 120 cm de long",
+    "temperature": "21 - 25 °C d'après FishBase ; 24 - 27 °C en aquarium Tanganyika",
+    "pH": "7.5 - 9.0 (eau dure et alcaline, type Tanganyika)",
+    "gh": "15 - 35 °dGH (FishBase)",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Peut être agressif et territorial envers d'autres Synodontis ; actif de jour comme de nuit.",
+    "tailleGroupe": "Groupe d'au moins 3 individus pour éviter la compétition entre deux seulement.",
+    "cohabitation": "Avec des cichlidés du Tanganyika de taille comparable ou plus grande ; prévoir des espèces hôtes si l'on souhaite une reproduction."
+  },
+  "amenagement": "Bac Tanganyika avec roches en grottes, sable et cachettes en nombre suffisant.",
+  "alimentation": "Omnivore : granulés coulants, aliments vivants ou surgelés, végétaux ; régime généraliste en nature.",
+  "reproduction": "Parasite de couvée : les œufs sont pondus et fécondés au milieu de ceux d'un cichlidé incubateur buccal (Ctenochromis horei, Simochromis babaulti) ; les alevins éclosent dans la bouche de l'hôte et mangent ses œufs. Reproduction possible en captivité avec des hôtes adaptés.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Mario Rubio García",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Synodontis-multipunctatus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Synodontis_multipunctatus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Synodontis_multipunctatus"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Synodontis_multipunctatus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Synodontis_multipunctata"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Synodontis_multipunctatus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Synodontis_multipunctatus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2344374"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/113645"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=681638"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7B9YS"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Synodontis-multipunctatus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019139"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/synodontis-coucou-2.jpg",
+      "legende": "Synodontis multipunctatus",
+      "auteur": "Tylwyth Eldar",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aquarium_de_la_Porte_Dor%C3%A9e_-_Poisson_90.jpg"
+    },
+    "droite": {
+      "image": "images/synodontis-coucou-3.jpg",
+      "legende": "Synodontis multipunctatus",
+      "auteur": "Tylwyth Eldar",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aquarium_de_la_Porte_Dor%C3%A9e_-_Poisson_91.jpg"
+    }
+  }
+}

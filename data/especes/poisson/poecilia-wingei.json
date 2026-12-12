@@ -1,0 +1,96 @@
+{
+  "nom": "Guppy Endler",
+  "nomScientifique": "Poecilia wingei",
+  "accroche": "Minuscule mais flamboyant, le mâle Guppy Endler arbore des motifs métalliques complexes qui varient d'un individu à l'autre comme une signature unique. Dans la nature, il ne survit plus que dans trois lagunes côtières du Venezuela, un territoire si réduit que l'espèce est aujourd'hui classée En danger — les Endler purs viennent de lignées préservées par des éleveurs spécialisés, et beaucoup de ceux du commerce sont hybridés avec le Guppy. Facile et prolifique comme son cousin le Guppy, il ne doit cependant jamais être mélangé avec lui sous peine d'hybridation.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Poeciliidae",
+  "genre": "Poecilia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/endler-male.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Venezuela, nord-est — lagunes côtières de Campoma et Buena Vista (la population de la Laguna de Patos, localité type, serait éteinte) et ruisseau El Tigre (péninsule de Paria), dans l'État de Sucre",
+    "biotope": "Petits cours d'eau et lagunes côtières peu profondes, parfois légèrement saumâtres, riches en végétation. Aire de répartition naturelle extrêmement réduite, aujourd'hui menacée par la pollution et la pêche commerciale pour l'aquariophilie (espèce classée En danger par l'UICN à l'état sauvage)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3 cm (mâle), nettement plus grande chez la femelle (jusqu'à 4-5 cm)",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Très marqué : mâle petit à la coloration métallique intense et très variable selon la souche (orange, vert, noir en motifs complexes, parfois une marque noire en forme de virgule) ; femelle bien plus grande, de couleur gris-jaune uniforme et discrète."
+  },
+  "parametresEau": {
+    "volumeMinimum": "50 Litres",
+    "dimensionsBacMin": "60 x 30 x 30 cm, bac planté avec zones refuge",
+    "temperature": "23 - 29 °C",
+    "pH": "6.8 - 8.0",
+    "gh": "5 - 30 °dGH",
+    "kh": "3 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible et grégaire, vif et actif",
+    "tailleGroupe": "Groupe mixte avec plusieurs femelles par mâle (au moins 2 à 3) pour répartir les sollicitations",
+    "cohabitation": "Excellent poisson de communauté pour petit bac. À ne jamais mélanger avec le Guppy commun (Poecilia reticulata) : les deux espèces s'hybrident facilement en captivité, ce qui fait disparaître les caractéristiques pures de chacune — toujours les maintenir dans des bacs séparés."
+  },
+  "amenagement": "Végétation dense, notamment flottante, pour offrir des caches aux femelles et diffuser la lumière ; espèce très peu exigeante par ailleurs.",
+  "alimentation": "Omnivore peu difficile. Paillettes et micro-granulés, complétés par des proies vivantes ou congelées (artémias, daphnies).",
+  "reproduction": "Vivipare et extrêmement prolifique : nouvelles portées environ toutes les 3 à 4 semaines, 5 à 25 alevins par portée. Maturité sexuelle très précoce (dès 2 mois chez la femelle). Comme chez le Guppy commun, prévoir des plantes flottantes pour protéger les alevins des adultes.",
+  "sources": {
+    "photo": {
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Endler_male_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/poecilia-wingei"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/poecilia-wingei"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Poecilia_wingei"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Endler%27s_livebearer"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Poecilia-wingei.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/endler-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 4.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Poecilia_wingei_female.jpg"
+    },
+    "droite": {
+      "image": "images/endler-campoma.jpg",
+      "legende": "Mâle (haut) et femelle (bas)",
+      "auteur": "Usien",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Endlers_Guppy_Poecilia_wingei.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

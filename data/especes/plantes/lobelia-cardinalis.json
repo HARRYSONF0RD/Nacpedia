@@ -1,0 +1,108 @@
+{
+  "nom": "Lobélie cardinale",
+  "nomScientifique": "Lobelia cardinalis",
+  "famille": "Campanulaceae",
+  "genre": "Lobelia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-lobelia-cardinalis.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Dans la nature, elle porte des épis de fleurs rouge vif de plus d'un mètre de haut le long des rivières et des marais d'Amérique du Nord. Cultivée immergée, la lobélie cardinale donne un feuillage vert foncé finement denté, parfois rougeâtre. Elle s'épanouit mieux dans une eau fraîche à tempérée et sous une lumière franche.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "CO2 recommandé"
+  ],
+  "origine": {
+    "region": "Amériques — du sud-est du Canada au nord de la Colombie",
+    "biotope": "Berges de rivières, marais et tourbières ; plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 60 cm immergée (jusqu'à 1,2 m émergée)",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tiges dressées à feuilles lancéolées denticulées"
+  },
+  "parametresEau": {
+    "temperature": "15 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "2 - 8 °dKH",
+    "lumiere": "Forte",
+    "co2": "Recommandé"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Pincer ou couper les sommets ; elle fleurit hors de l'eau."
+  },
+  "compatibilite": "Adaptée aux bacs de poissons d'eau fraîche ou tempérée.",
+  "fertilisation": "Fer et oligo-éléments ; CO2 conseillé.",
+  "multiplication": "Bouturage de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "John Rusk",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:H20120823-5379%E2%80%94Lobelia_cardinalis--RPBG_(48546935411).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/lobelia-cardinalis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Lobelia_cardinalis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Lobelia_cardinalis"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3VRHJ"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5408269"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=34505"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/48038"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Kardinals-Lobelie"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-lobelia-cardinalis-2.jpg",
+      "legende": "Lobelia cardinalis",
+      "auteur": "sonnia hill",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lobelia_cardinalis_-_51500370772.jpg"
+    },
+    "droite": {
+      "image": "images/plante-lobelia-cardinalis-3.jpg",
+      "legende": "Lobelia cardinalis",
+      "auteur": "Stan Shebs",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lobelia_cardinalis_1.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

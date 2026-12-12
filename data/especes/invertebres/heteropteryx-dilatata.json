@@ -1,0 +1,109 @@
+{
+  "nom": "Phasme géant de Malaisie",
+  "nomScientifique": "Heteropteryx dilatata",
+  "famille": "Heteropterygidae",
+  "genre": "Heteropteryx",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Phasme",
+  "image": "images/phasme-geant-de-malaisie.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "L'un des insectes les plus lourds du monde : la femelle du Phasme géant de Malaisie, verte et trapue, est couverte d'épines et peut atteindre une quinzaine de centimètres. Dans les forêts tropicales de Malaisie, elle reste dans les arbustes, immobile le jour, et ne sort que la nuit pour se nourrir. Impressionnante mais peu agile, elle convient aux amateurs d'insectes qui disposent d'un grand terrarium.",
+  "filtres": [
+    "Solitaire",
+    "Folivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Malaisie péninsulaire",
+    "biotope": "Forêts tropicales humides, dans les arbustes et le feuillage ; l'insecte reste camouflé le jour."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Femelle d'environ 14 à 17 cm, mâle plus fin (environ 9 à 13 cm)",
+    "esperanceDeVie": "Environ un à deux ans en captivité",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Très marqué : la femelle est grande, trapue et verte, pesant plusieurs dizaines de grammes ; le mâle est plus petit, brun et ailé."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Grand terrarium haut et aéré",
+    "temperature": "Température douce, de l'ordre de 22 à 27 °C",
+    "hygrometrie": "Modérée à élevée avec pulvérisations légères",
+    "lumiere": "Lumière naturelle ou éclairage doux",
+    "substrat": "Fond de terreau ou de fibres de coco légèrement humide pour recevoir les œufs."
+  },
+  "comportement": {
+    "sociabilite": "Paisible ; l'insecte se défend en frottant ses pattes épineuses ou en les agitant.",
+    "tailleGroupe": "Peut être gardé en petit groupe dans un grand terrarium.",
+    "cohabitation": "Compatible avec d'autres insectes paisibles ; éviter les prédateurs."
+  },
+  "amenagement": "Grand terrarium haut avec branches solides, feuilles fraîches de ronce, chêne ou framboisier, un substrat légèrement humide pour la ponte et des zones d'ombre. La température et l'humidité doivent rester stables.",
+  "alimentation": "Folivore : feuilles de ronce, de chêne, de framboisier ou de noisetier ; renouveler régulièrement. De l'eau est apportée par pulvérisation.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. Les œufs, volumineux, sont enfouis dans le sol et mettent longtemps à éclore.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Bernard DUPONT from FRANCE",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Jungle_Nymph_(Heteropteryx_dilatata)_(8756039675).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Heteropteryx_dilatata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Heteropteryx"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Malaiische_Riesengespenstschrecke"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Heteropteryx_dilatata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Heteropteryx"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1416099"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/460459"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/phasme-geant-de-malaisie-2.jpg",
+      "legende": "Phasme géant de Malaisie, femelle",
+      "auteur": "Acrocynus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Heteropteryx_dilatata_0034b_L.D.jpg"
+    },
+    "droite": {
+      "image": "images/phasme-geant-de-malaisie-3.jpg",
+      "legende": "Phasme géant de Malaisie",
+      "auteur": "Acrocynus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Heteropteryx_dilatata_0036b_L.D.jpg"
+    }
+  }
+}

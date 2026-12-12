@@ -1,0 +1,97 @@
+{
+  "nom": "Écrevisse bleue de Floride",
+  "nomScientifique": "Procambarus alleni",
+  "accroche": "D'un bleu électrique saisissant, l'Écrevisse bleue de Floride doit cette couleur à la sélection : dans la nature, la plupart des individus sont brun-beige, les bleus restant rares, et les aquariophiles ont fixé ce bleu cobalt. Elle vit dans les marais et lacs de la péninsule de Floride, où elle creuse des terriers pour se protéger durant la journée avant de sortir chasser à la nuit tombée. Magnifique mais territoriale et grimpeuse hors pair, elle doit impérativement être maintenue seule dans un bac bien fermé.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Cambaridae",
+  "genre": "Procambarus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "image": "images/ecrevisse-floride.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "États-Unis — Floride : est de la rivière St. Johns et sud de la péninsule, jusqu'à certaines îles des Keys",
+    "biotope": "Lacs, marais et cours d'eau sur substrat sableux à humifère."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 12 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Peu visible hormis la taille, légèrement supérieure chez la femelle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "120 Litres (pour un individu seul)",
+    "dimensionsBacMin": "Bac hermétiquement fermé (excellente grimpeuse et évadée)",
+    "temperature": "20 - 26 °C",
+    "pH": "7.2 - 8.0",
+    "gh": "1 - 15 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Tempérament plutôt calme mais territoriale, ne tolère aucune intrusion",
+    "tailleGroupe": "Maintien en solitaire recommandé ; les mâles peuvent se livrer à des combats violents, parfois mortels",
+    "cohabitation": "Nocturne, active surtout après la tombée de la nuit. À maintenir seule ou avec de grands poissons rapides qu'elle ne peut pas attraper."
+  },
+  "amenagement": "Cachettes nombreuses, décor robuste, couvercle impératif.",
+  "alimentation": "Omnivore à tendance carnivore.",
+  "reproduction": "Après plusieurs semaines d'incubation, la femelle donne naissance à des juvéniles totalement formés et autonomes. Maturité sexuelle atteinte dès 3,5 à 6 cm selon les sources ; cannibalisme possible envers les individus fraîchement mués.",
+  "sources": {
+    "photo": {
+      "auteur": "A Captain D",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Female_Blue_Crayfish.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/crustacea/procambarus-alleni"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Procambarus_alleni"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Procambarus_alleni"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Procambarus_alleni"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-2985-procambarus-alleni.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-floride-2.jpg",
+      "legende": "Mâle",
+      "auteur": "A Captain D",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Male_Blue_Crayfish.jpg"
+    },
+    "droite": {
+      "image": "images/ecrevisse-floride-3.jpg",
+      "legende": "Procambarus alleni",
+      "auteur": "Nathan Daly",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Blue_Crayfish_in_Aquarium.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

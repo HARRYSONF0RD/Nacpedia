@@ -1,0 +1,128 @@
+{
+  "nom": "Combattant paisible",
+  "nomScientifique": "Betta imbellis",
+  "famille": "Osphronemidae",
+  "genre": "Betta",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/combattant-paisible.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Un corps svelte aux reflets bleu-vert, des flancs barrés de rouge et des nageoires en voile : le Betta imbellis est l'un des plus élégants cousins du Combattant. Dans les rizières, marais, fossés et petits cours d'eau du sud de la Thaïlande, de la Malaisie péninsulaire et du nord de Sumatra, il se cache sous la végétation, souvent dans une eau pauvre en oxygène qu'il compense en avalant l'air en surface. Plus calme que Betta splendens mais territorial, il convient à un aquariophile attentif qui dispose d'un petit bac bien planté.",
+  "filtres": [
+    "Territorial",
+    "Surface",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — sud de la Thaïlande, Malaisie péninsulaire et nord de Sumatra (formes ornementales hybridées avec B. splendens)",
+    "biotope": "Eaux calmes ou lentes (rizières, marais, fossés, ruisseaux, étangs), ombragées par la végétation, parfois pauvres en oxygène ; les conditions changent vite pendant la mousson."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 6 cm (SL)",
+    "esperanceDeVie": "Jusqu'à environ 5 ans en aquarium (d'après Wikipédia)",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus coloré et développe des nageoires plus longues à l'âge adulte ; la femelle est plus terne."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 40 litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm, bien fermé",
+    "temperature": "20 - 28 °C",
+    "pH": "5.0 - 7.5",
+    "gh": "1 - 10 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Territorial et plus calme que Betta splendens ; les mâles se montrent agressifs entre eux.",
+    "tailleGroupe": "Un mâle seul, ou un couple ; plusieurs femelles dans un grand bac planté.",
+    "cohabitation": "Pas recommandé pour un bac de communauté standard ; avec des espèces très paisibles de petite taille (petits rasboras, loches naines) après recherche."
+  },
+  "amenagement": "Bac planté et ombragé, avec de nombreuses plantes à tiges et flottantes (Salvinia, Riccia), nénuphars, racines ; couvercle bien ajusté (l'espèce respire l'air en surface).",
+  "alimentation": "Carnivore : petits aliments vivants ou surgelés (daphnies, artémias, vers de vase) ; les aliments secs sont acceptés une fois reconnus.",
+  "reproduction": "Constructeur de nid de bulles : le mâle garde le nid et les œufs ; il faut prévoir beaucoup d'abris pour la femelle. Éclosion en 1 à 2 jours.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "DefenderRegina",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Betta_imbellis_(male)_20100512.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Betta_imbellis"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Peaceful_betta"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Friedlicher_Kampffisch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Betta_imbellis"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Betta_imbellis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Betta_imbellis"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2394051"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/95739"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=172615"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/LNZN"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/betta-imbellis/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Betta-imbellis.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1012837"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/combattant-paisible-2.jpg",
+      "legende": "Betta imbellis",
+      "auteur": "DefenderRegina",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Betta_imbellis_(female)_20100511.jpg"
+    },
+    "droite": {
+      "image": "images/combattant-paisible-3.jpg",
+      "legende": "Betta imbellis",
+      "auteur": "A.H Idham",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Betta_imbellis.jpg"
+    }
+  }
+}

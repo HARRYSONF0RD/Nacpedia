@@ -1,0 +1,132 @@
+{
+  "nom": "Ramirezi bolivien",
+  "nomScientifique": "Mikrogeophagus altispinosus",
+  "famille": "Cichlidae",
+  "genre": "Mikrogeophagus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/ramirezi-bolivien.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Plus grand et moins coloré que son cousin le Ramirezi, le Ramirezi bolivien arbore une tache sombre sur le flanc et une nageoire dorsale ornée de rouge. Dans les eaux douces, chaudes et calmes du haut bassin du Rio Madeira, en Bolivie et au Brésil, il fouille le sable à la recherche de petites proies. Paisible et plus tolérant que le Ramirezi, il convient aux aquariophiles qui disposent d'un bac rodé au fond sableux.",
+  "filtres": [
+    "Couple",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — haut bassin du Rio Madeira (Bolivie et Brésil : Mamoré et Guaporé)",
+    "biotope": "Affluents, zones marginales et lacs à fond sableux ou vaseux ; eaux douces, chaudes et proches de la neutralité (pH 6,3 à 7,6 d'après Wikipédia)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 8 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Le mâle est un peu plus grand, avec des nageoires dorsales plus longues ; la femelle est plus petite et plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 100 litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 45 cm",
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "1 - 10 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, parfois territorial à la ponte.",
+    "tailleGroupe": "Un couple ou un petit groupe dans un grand bac.",
+    "cohabitation": "Avec de petits poissons de banc calmes (tétras, rasboras) ; éviter les espèces agitées."
+  },
+  "amenagement": "Sable fin indispensable (l'espèce le tamise), racines, feuilles mortes et plantes ; eau très propre.",
+  "alimentation": "Omnivore à tendance carnée : aliments vivants et surgelés, granulés fins, aliments végétaux.",
+  "reproduction": "Pond sur une pierre plate (100 à 300 œufs d'après les sources) ; la femelle s'en occupe ; éclosion en 60 heures environ à 27 °C.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Aquakeeper14",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Red_Ram_(Male)_4.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Mikrogeophagus_altispinosus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Mikrogeophagus_altispinosus"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Bolivianischer_Schmetterlingsbuntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Mikrogeophagus_altispinosus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Mikrogeophagus_altispinosus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Mikrogeophagus_altispinosus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Mikrogeophagus_altispinosus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2373109"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/470947"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=649519"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/43BTP"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/mikrogeophagus-altispinosus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Mikrogeophagus-altispinosus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1017752"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ramirezi-bolivien-2.jpg",
+      "legende": "Mikrogeophagus altispinosus",
+      "auteur": "Corpse89",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:A_Bolivian_Ram_-_Mikrogeophagus_altispinosus.JPG"
+    },
+    "droite": {
+      "image": "images/ramirezi-bolivien-3.jpg",
+      "legende": "Mikrogeophagus altispinosus",
+      "auteur": "Frederic.aula",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Mikrogeophagus_altispinosa.JPG"
+    }
+  }
+}

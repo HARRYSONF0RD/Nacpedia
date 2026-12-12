@@ -1,0 +1,16 @@
+{
+  "name": "Nacpedia",
+  "short_name": "Nacpedia",
+  "description": "Wiki des animaux et plantes de compagnie : aquariophilie, terrariophilie, petits mammifères, oiseaux.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe6",
+  "theme_color": "#3f5f4a",
+  "icons": [
+    { "src": "pwa/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "pwa/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "pwa/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "nom": "Écrevisse à pattes blanches",
+  "nomScientifique": "Austropotamobius pallipes",
+  "accroche": "Olivâtre à brun, avec le dessous des pinces pâle (d'où son nom d'écrevisse à pattes blanches), elle vit dans les ruisseaux d'eau claire et fraîche, au fond rocheux, d'Europe de l'Ouest. Elle est devenue rare à cause de la dégradation de l'eau, de la pêche et de la concurrence des écrevisses américaines introduites. Protégée dans de nombreux pays, elle ne s'achète pas : cette fiche sert à la connaître et à la respecter.",
+  "filtres": [
+    "Fond",
+    "Omnivore"
+  ],
+  "famille": "Astacidae",
+  "genre": "Austropotamobius",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "acces": "beta",
+  "image": "images/austropotamobius.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Europe de l'Ouest — de la péninsule balkanique à l'Espagne, Grande-Bretagne et Irlande (introduite en Corse, au Liechtenstein et au Portugal)",
+    "biotope": "Rivières et ruisseaux d'environ 1 m de profondeur, d'eau fraîche, claire et bien oxygénée, souvent calcaire, avec rochers et troncs immergés ; elle vit aussi dans certains lacs."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 12 cm",
+    "esperanceDeVie": "8 à 10 ans",
+    "zoneDeNage": "Fond (cachettes rocheuses)",
+    "dimorphismeSexuel": "Mâle à pinces plus fortes, femelle plus large à l'abdomen qui porte les œufs."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Sans objet : espèce protégée",
+    "dimensionsBacMin": "Capture et détention soumises à autorisation dans de nombreux pays",
+    "temperature": "4 - 18 °C",
+    "pH": "7.0 - 8.2",
+    "gh": "8 - 20 °dGH",
+    "kh": "5 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territoriale, active la nuit",
+    "tailleGroupe": "Sans objet",
+    "cohabitation": "Très sensible à la peste de l'écrevisse portée par les écrevisses américaines ; ne doit jamais côtoyer d'autres espèces d'écrevisses."
+  },
+  "amenagement": "Sans objet pour l'aquarium : espèce patrimoniale et bioindicatrice d'une eau de bonne qualité ; à observer dans la nature sans la déranger.",
+  "alimentation": "Omnivore : feuilles, détritus, petits invertébrés, parfois charognes.",
+  "reproduction": "Reproduction en automne : la femelle porte les œufs sous l'abdomen pendant l'hiver, les jeunes sont libérés au printemps. Les populations régressent à cause de la dégradation des milieux, du braconnage et des espèces introduites.",
+  "sources": {
+    "photo": {
+      "auteur": "David Gerke",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Austropotamobius_pallipes.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/crustacea/austropotamobius-pallipes"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/%C3%89crevisse_%C3%A0_pattes_blanches"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Austropotamobius_pallipes"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Austropotamobius_pallipes"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=246227"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4312658"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7RCB7"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1133567"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/austropotamobius-2.jpg",
+      "legende": "Austropotamobius pallipes",
+      "auteur": "Ch. Chucholl",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:White-clawed_crayfish_Austropotamobius_pallipes_Dohlenkrebs.JPG"
+    },
+    "droite": {
+      "image": "images/austropotamobius-3.jpg",
+      "legende": "Austropotamobius pallipes",
+      "auteur": "Pmau",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Austropotamobius_pallipes_-_img_04083.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "France",
+        "interdit": [
+          "capture",
+          "pêche",
+          "transport",
+          "vente",
+          "achat"
+        ],
+        "precision": "Espèce protégée (arrêté du 21 juillet 1983 sur les écrevisses protégées) ; pêche strictement interdite.",
+        "source": {
+          "nom": "Écrevisse à pattes blanches (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Austropotamobius_pallipes"
+        }
+      },
+      {
+        "pays": "Union européenne",
+        "interdit": [
+          "prélèvement non encadré"
+        ],
+        "precision": "Annexes II et V de la directive Habitats ; annexe III de la convention de Berne.",
+        "source": {
+          "nom": "Directive Habitats 92/43/CEE",
+          "lien": "https://eur-lex.europa.eu/eli/dir/1992/43/oj"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

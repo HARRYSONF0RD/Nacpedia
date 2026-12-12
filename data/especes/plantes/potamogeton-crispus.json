@@ -1,0 +1,109 @@
+{
+  "nom": "Potamot crépu",
+  "nomScientifique": "Potamogeton crispus",
+  "famille": "Potamogetonaceae",
+  "genre": "Potamogeton",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-potamogeton-crispus.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles allongées et ondulées, aux bords crépus, forment une sorte de ruban dentelé qui oscille dans le courant. Le potamot crépu est originaire d'Eurasie ; il a été introduit en Amérique du Nord, où il est devenu une mauvaise herbe aquatique. Robuste et adapté à l'eau fraîche, il convient aux bassins et aux aquariums d'eau froide.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Eurasie (originaire) ; introduit et envahissant en Amérique du Nord",
+    "biotope": "Rivières lentes, canaux, lacs et étangs d'eau douce, souvent en eaux calcaires."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 100 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan",
+    "modeDeCroissance": "Tiges aplaties ramifiées à feuilles alternes ondulées"
+  },
+  "parametresEau": {
+    "temperature": "5 - 24 °C",
+    "pH": "6.5 - 8.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 14 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat sableux ou vaseux.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Éclaircir régulièrement pour éviter l'envahissement."
+  },
+  "compatibilite": "Idéale pour les poissons d'eau froide ; elle ne supporte pas une eau trop chaude.",
+  "fertilisation": "Prélève ses nutriments dans l'eau ; eau dure favorable.",
+  "multiplication": "Turions d'hiver et fragmentation de tiges.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Potamogeton_crispus_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Potamot_cr%C3%A9pu"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Potamogeton_crispus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Potamogeton_crispus"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4M3NH"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5301162"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=39007"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/78707"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Krauses_Laichkraut"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-potamogeton-crispus-2.jpg",
+      "legende": "Potamogeton crispus",
+      "auteur": "Botaurus",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Potamogeton_crispus_01-07-2010.jpg"
+    },
+    "droite": {
+      "image": "images/plante-potamogeton-crispus-3.jpg",
+      "legende": "Potamogeton crispus",
+      "auteur": "Meneerke bloem",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Potamogeton_crispus_%26_Stratiotes_aloides.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

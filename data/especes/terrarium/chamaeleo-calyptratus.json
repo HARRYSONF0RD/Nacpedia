@@ -1,0 +1,131 @@
+{
+  "nom": "Caméléon casqué",
+  "nomScientifique": "Chamaeleo calyptratus",
+  "famille": "Chamaeleonidae",
+  "genre": "Chamaeleo",
+  "milieu": "Reptiles",
+  "climat": "Terrarium désertique",
+  "regne": "Reptiles",
+  "type": "Caméléon",
+  "image": "images/cameleon-casque.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Un casque osseux sur la tête, une longue langue à ventouse et des couleurs qui changent selon l'humeur : le Caméléon casqué (ou caméléon du Yémen) est un grand lézard arboricole au tempérament bien trempé. Il vit dans les régions montagneuses du Yémen et du sud-ouest de l'Arabie saoudite, où il se nourrit d'insectes et de feuilles. Spectaculaire mais sensible au stress, aux erreurs d'éclairage et d'hygrométrie, il convient surtout à des amateurs déjà avertis.",
+  "filtres": [
+    "Territorial",
+    "Omnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Péninsule arabique (Yémen et sud-ouest de l'Arabie saoudite)",
+    "biotope": "Régions montagneuses semi-arides et zones plus humides en altitude ; l'animal vit dans les arbres et les arbustes et se nourrit d'insectes et de végétaux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 40 à 60 cm queue comprise (mâle plus grand que la femelle)",
+    "esperanceDeVie": "Environ 5 à 8 ans en captivité (valeur indicative, plus courte chez la femelle)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le mâle porte un casque plus haut, un éperon à l'arrière des pattes postérieures et des couleurs plus vives ; la femelle est plus petite et plus terne."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Grand terrarium grillagé très ventilé et nettement plus haut que large",
+    "temperatureJourChaud": "Point chaud d'environ 32 à 38 °C",
+    "temperatureJourFroid": "Zone fraîche d'environ 24 à 28 °C",
+    "temperatureNuit": "Baisse nocturne marquée (environ 18 à 22 °C)",
+    "hygrometrie": "Faible à modérée, avec une pulvérisation d'eau pour la boisson (l'animal boit les gouttes)",
+    "uvb": "Élevé (éclairage UVB indispensable)",
+    "substrat": "Substrat sec et propre ; plantes vivantes ou artificielles denses."
+  },
+  "comportement": {
+    "sociabilite": "Solitaire et territorial : chaque animal se montre agressif envers ses congénères et facilement stressé.",
+    "tailleGroupe": "Un seul animal par terrarium ; ne jamais loger deux animaux ensemble.",
+    "cohabitation": "La cohabitation est à proscrire, même entre mâle et femelle en dehors de l'accouplement."
+  },
+  "amenagement": "Terrarium très ventilé, garni de lianes, de branches et de plantes denses pour offrir des perchoirs à différents niveaux et des zones d'ombre. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Omnivore : insectes de taille adaptée et végétaux (feuilles, légumes verts). Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. L'animal boit surtout les gouttes d'eau déposées sur les feuilles.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence ; la femelle creuse un terrier pour y déposer ses œufs. La reproduction est exigeante et peut épuiser la femelle.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture n'est à prévoir dans la nature ; se procurer des sujets nés en élevage, avec leur justificatif d'origine.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des animaux nés en captivité et d'origine légale prouvée : Espèce inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97) et ne figure pas sur la liste des espèces exotiques envahissantes préoccupantes pour l'Union. Se procurer un justificatif d'acquisition ; la vente et la détention peuvent exiger des documents.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (CE) n° 338/97 (contrôle du commerce des espèces sauvages)",
+        "lien": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+      },
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et CITES (statut à confirmer sur Species+ avant tout achat, transport ou vente). D'autres règles nationales, régionales ou locales peuvent exister (déclaration, certificat, capacité) : vérifier auprès des autorités."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Σ64",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Chamaeleo_calyptratus_03.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Cam%C3%A9l%C3%A9on_casqu%C3%A9"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Veiled_chameleon"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Jemencham%C3%A4leon"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Chamaeleo_calyptratus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Chamaeleo_calyptratus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Jemenkameleon"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Chamaeleo_calyptratus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2449133"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/32873"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=690738"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Chamaeleo_calyptratus/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cameleon-casque-2.jpg",
+      "legende": "Caméléon casqué, mâle",
+      "auteur": "Σ64",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Chamaeleo_calyptratus_02.jpg"
+    },
+    "droite": {
+      "image": "images/cameleon-casque-3.jpg",
+      "legende": "Caméléon casqué",
+      "auteur": "Edelmauswaldgeist",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Schmetterlingshaus_Pfronten-_Wei%C3%9Fbach_3.jpg"
+    }
+  }
+}

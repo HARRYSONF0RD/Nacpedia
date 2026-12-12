@@ -1,0 +1,23 @@
+# Générés ou caches (refaits par scripts/construire.py)
+dist/
+public/
+.genere/
+.cache-images/
+.wrangler/
+node_modules/
+graphify-out/
+__pycache__/
+# Locaux, jamais publiés
+.env
+.env.*
+.claude/settings.local.json
+sauvegardes/
+travaux/
+.agents/
+cache/
+# Notes internes et ancien hébergement : gardés sur le PC, jamais publiés
+notes/
+CLAUDE.md
+MAJ-PLAN-pour-le-redacteur.md
+rapport-verification.md
+archives/cloudflare/

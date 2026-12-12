@@ -1,0 +1,132 @@
+{
+  "nom": "Nageoires sanglantes",
+  "nomScientifique": "Aphyocharax anisitsi",
+  "famille": "Characidae",
+  "genre": "Aphyocharax",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/nageoires-sanglantes.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Un corps argenté et des nageoires rouge sang (d'où son nom) : le Nageoires sanglantes est un petit characidé très robuste, capable de vivre dix ans en aquarium. Dans les ruisseaux, rivières et affluents du bassin du Paraná, en Argentine, au Paraguay et au Brésil, il se tient à l'ombre de la végétation flottante. Vif et très résistant, il convient aux débutants, mais il peut mordiller les nageoires des poissons lents.",
+  "filtres": [
+    "Banc",
+    "Surface",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — bassin du Paraná (Brésil, Paraguay, Argentine)",
+    "biotope": "Ruisseaux, rivières et affluents, surtout dans les zones ombragées par la végétation flottante ou surplombante."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 5,5 cm (SL)",
+    "esperanceDeVie": "Parfois plus de 10 ans en aquarium d'après SeriouslyFish",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Les mâles sont plus minces que les femelles et développent de petits crochets sur certains rayons des nageoires ventrales et anale."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 55 litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm",
+    "temperature": "18 - 28 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 25 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Assez paisible mais peut mordiller les poissons lents ou à longues nageoires.",
+    "tailleGroupe": "Un groupe d'au moins 6 individus.",
+    "cohabitation": "En banc mixte avec d'autres characidés, des Corydoras et de petits loricariidés ; couvercle bien ajusté (l'espèce saute)."
+  },
+  "amenagement": "Bac planté avec de grands espaces de nage, racines et plantes flottantes ; couvercle serré.",
+  "alimentation": "Omnivore peu difficile : aliments secs, surgelés et vivants.",
+  "reproduction": "Pondeur en banc : bac séparé avec des plantes fines (mousse de Java) ; éviter l'eau trop alcaline ; filtre à éponge à air.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Douglas Lopes",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/516825384"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Aphyocharax_anisitsi"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Bloodfin_tetra"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Rotflossensalmler"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Aphyocharax_anisitsi"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Aphyocharax_anisitsi"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Roodvinzalm"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Aphyocharax_anisitsi"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2353650"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/346466"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=163011"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/FKZX"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/aphyocharax-anisitsi/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Aphyocharax-anisitsi.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016638"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/nageoires-sanglantes-2.jpg",
+      "legende": "Aphyocharax anisitsi",
+      "auteur": "Zakqary Roy",
+      "licence": "CC BY (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/467231623"
+    },
+    "droite": {
+      "image": "images/nageoires-sanglantes-3.jpg",
+      "legende": "Aphyocharax anisitsi",
+      "auteur": "demianlescano",
+      "licence": "CC0 (iNaturalist)",
+      "lien": "https://www.inaturalist.org/photos/63954585"
+    }
+  }
+}

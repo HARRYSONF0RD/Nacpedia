@@ -1,0 +1,125 @@
+{
+  "nom": "Tourterelle diamant",
+  "nomScientifique": "Geopelia cuneata",
+  "accroche": "Minuscule colombe grise piquetée de petites taches blanches, avec un contour de l'œil rouge vif, la Tourterelle diamant (ou géopélie diamant) est l'une des plus petites tourterelles du monde. Dans les régions arides d'Australie, elle vit au sol, près des points d'eau, et résiste très bien à la chaleur. Douce, silencieuse et facile à vivre, elle convient aux débutants qui disposent d'une volière abritée.",
+  "filtres": [
+    "Couple",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Columbidae",
+  "genre": "Geopelia",
+  "milieu": "Autres oiseaux",
+  "regne": "Oiseaux",
+  "type": "Colombe",
+  "image": "images/tourterelle-diamant.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Australie (presque tout le continent, hors le sud-ouest, le sud-est et les côtes du sud-est du Queensland et de la Nouvelle-Galles du Sud)",
+    "biotope": "Savanes arborées, bois clairs et zones semi-arides toujours proches d'un point d'eau ; elle se nourrit surtout au sol de petites graines d'herbacées."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "19 à 21 cm",
+    "poids": "Environ 30 à 50 g",
+    "esperanceDeVie": "Non précisée par les sources consultées ; de l'ordre de 8 à 10 ans en captivité selon les éleveurs",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Discret : le mâle est un peu plus gris et plus contrasté, avec un cercle oculaire rouge plus large ; la femelle est plus terne et brunâtre. Le mâle roucoule en faisant la révérence."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 60 × 40 × 40 cm pour un couple, volière à privilégier ; l'espèce passe beaucoup de temps au sol.",
+    "temperature": "15 - 30 °C ; tolère bien la chaleur, mais dans les climats tempérés il faut un abri hors gel en hiver.",
+    "eclairage": "Lumière naturelle ; 10 à 12 heures de jour.",
+    "substrat": "Sable, litière pour oiseaux ou fond lavable, changé régulièrement.",
+    "equipement": "Perchoirs bas, plateformes ou paniers de nidification (nichoir de 12 cm de côté), baignoire peu profonde, mangeoire au sol."
+  },
+  "comportement": {
+    "sociabilite": "Très doux et discret : vit en couples fidèles ou en petits groupes. Les mâles peuvent se poursuivre pendant la saison de reproduction.",
+    "tailleGroupe": "Un couple ou un petit groupe dans une volière spacieuse.",
+    "cohabitation": "Compatible avec de petits oiseaux de volière calmes (diamants, bengalis) ; éviter les espèces agressives."
+  },
+  "amenagement": "Volière avec sol propre, perchoirs bas, plateformes de nidification, abri contre le vent et la pluie et coin d'eau peu profond. L'espèce supporte la chaleur sèche mais pas le froid humide.",
+  "alimentation": "Granivore : mélange de graines pour colombes et petites tourterelles (millet, alpiste, petites graines), complété par du grit, de l'os de seiche et de la verdure fraîche. Eau propre à volonté.",
+  "reproduction": "La femelle pond 2 œufs blancs, couvés par les deux parents pendant 12 à 14 jours. Les jeunes sont nidicoles, s'envolent vers 11 à 12 jours et atteignent la maturité sexuelle à environ 4 mois. Le couple construit un nid fragile dans un buisson ou sur une plateforme.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Ruben van Kuik",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Diamond_doves_on_a_branch.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/G%C3%A9op%C3%A9lie_diamant"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Diamond_dove"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Diamantt%C3%A4ubchen"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Geopelia_cuneata"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Geopelia_cuneata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2495494"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/3609"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177194"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/diadov1"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/geopelie.diamant.html"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/dove-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tourterelle-diamant-2.jpg",
+      "legende": "Portrait",
+      "auteur": "Maurice van Bruggen",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Geopelia_cuneata.JPG"
+    },
+    "droite": {
+      "image": "images/tourterelle-diamant-3.jpg",
+      "legende": "Au sol",
+      "auteur": "Jim Bendon from Karratha, Australia",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Diamond_Dove_1_(20039112449).jpg"
+    }
+  }
+}

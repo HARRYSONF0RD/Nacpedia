@@ -1,0 +1,117 @@
+{
+  "nom": "Écrevisse de Louisiane",
+  "alerteUE": "Espèce interdite dans toute l'Union européenne depuis 2016 (exotique envahissante préoccupante) : détention, élevage, transport, commerce et relâcher prohibés.",
+  "nomScientifique": "Procambarus clarkii",
+  "accroche": "Rouge vif et increvable, l'Écrevisse de Louisiane est aussi l'une des espèces les plus problématiques de toute l'aquariophilie : introduite comme espèce comestible un peu partout dans le monde, elle a colonisé des cours d'eau entiers en Europe en creusant des terriers qui fragilisent les berges et en éliminant jusqu'à 99% de la végétation aquatique locale. Porteuse saine de la peste de l'écrevisse, mortelle pour les écrevisses européennes, elle survit au froid comme à la sécheresse en s'enfouissant dans des terriers. Son incroyable robustesse explique pourquoi sa détention est aujourd'hui interdite dans toute l'Union européenne.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Fond",
+    "Omnivore",
+    "Interdit en UE"
+  ],
+  "famille": "Cambaridae",
+  "genre": "Procambarus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "image": "images/ecrevisse-louisiane.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Centre-sud des États-Unis (États du golfe du Mexique, bassin du Mississippi) et nord-est du Mexique, aujourd'hui invasive sur tous les continents",
+    "biotope": "Zones peu profondes près des berges, bras morts, canaux d'irrigation, marais et plaines inondables, sur substrat sableux ou vaseux riche en racines."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 cm en moyenne, jusqu'à 12 cm",
+    "esperanceDeVie": "Jusqu'à 6 ans",
+    "zoneDeNage": "Fond, creuse des terriers",
+    "dimorphismeSexuel": "Peu marqué, femelle légèrement plus large."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Substrat fouisseur, couvercle impératif",
+    "temperature": "10 - 28 °C (très résistante, survit même proche de 0 °C en s'enterrant)",
+    "pH": "7.0 - 8.0",
+    "gh": "8 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Solitaire et territoriale, ne tolère aucune intrusion dans son espace vital",
+    "tailleGroupe": "Maintien en solitaire recommandé",
+    "cohabitation": "Prédatrice opportuniste de tout ce qu'elle peut attraper, porteuse saine de la peste de l'écrevisse. ATTENTION — espèce classée parmi les « espèces exotiques envahissantes préoccupantes pour l'Union européenne » depuis 2016 : son importation, sa détention, son élevage, son transport, sa commercialisation et son relâcher dans la nature sont interdits dans toute l'UE, y compris en France."
+  },
+  "amenagement": "Substrat meuble pour le terrier, décor robuste, couvercle hermétique (bonne évadée).",
+  "alimentation": "Omnivore à tendance opportuniste. Végétaux et restes animaux, très peu exigeante.",
+  "reproduction": "Pondeuse, 100 à 500 œufs par ponte (jusqu'à 700 par an), jusqu'à deux pontes par an (automne et printemps). Œufs fixés sous l'abdomen de la femelle.",
+  "sources": {
+    "photo": {
+      "auteur": "Mike Murphy",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Procambarus_clarkii.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/crustacea/procambarus-clarkii"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Procambarus_clarkii"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Procambarus_clarkii"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Roter_Amerikanischer_Sumpfkrebs"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-louisiane-2.jpg",
+      "legende": "Procambarus clarkii",
+      "auteur": "Eugene Zelenko",
+      "licence": "CC BY-SA / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Procambarus_clarkii-1.jpg"
+    },
+    "droite": {
+      "image": "images/ecrevisse-louisiane-3.jpg",
+      "legende": "Procambarus clarkii",
+      "auteur": "Lorenz Seebauer",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Roter_Sumpfkrebs.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "détention",
+          "élevage",
+          "transport",
+          "vente et échange",
+          "relâcher dans la nature",
+          "capture pour la garder"
+        ],
+        "precision": "Espèce exotique envahissante préoccupante pour l'Union (inscrite en 2016). Des mesures transitoires peuvent s'appliquer aux particuliers qui la détenaient avant l'inscription.",
+        "source": {
+          "nom": "Liste de l'Union européenne des espèces exotiques envahissantes (Wikipédia, en anglais)",
+          "lien": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite pour la garder (détention interdite).",
+    "ailleurs": "Pays européens non cités (hors Union européenne) : pas d'interdiction relevée dans nos vérifications.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

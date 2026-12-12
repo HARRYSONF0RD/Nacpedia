@@ -1,0 +1,120 @@
+{
+  "nom": "Loche papillon tigrée",
+  "nomScientifique": "Sewellia lineolata",
+  "famille": "Balitoridae",
+  "genre": "Sewellia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/loche-papillon-tigree.jpg",
+  "niveauDifficulte": "Expert",
+  "accroche": "Un corps plat et rayé de trois à cinq lignes sombres, des nageoires pectorales élargies en ailes et une bouche en ventouse : la Sewellia est une loche de torrent qui s'accroche aux galets dans le courant. Elle vit dans les cours d'eau rapides et très oxygénés du Vietnam et du Laos. Magnifique mais exigeante en courant et en oxygénation, elle convient aux aquariophiles qui disposent d'un bac type « torrent ».",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Vietnam et bassin du Mékong au Laos",
+    "biotope": "Cours d'eau et affluents rapides et très oxygénés, avec des radiers et des cascades sur des fonds de galets, de graviers et de blocs de roche."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 6,5 cm (SL)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond (collée aux roches)",
+    "dimorphismeSexuel": "Les femelles ont un corps plus large avec un museau continu avec les pectorales ; les mâles sont plus fins et le museau est plus carré."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 60 litres",
+    "dimensionsBacMin": "Bac d'au moins 75 × 30 cm",
+    "temperature": "20 - 24 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "1 - 10 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Dominante parmi les loches à ventouse mais pas agressive envers les poissons d'aspect différent.",
+    "tailleGroupe": "Un petit groupe.",
+    "cohabitation": "Avec de petits cyprinidés pélagiques (Tanichthys, Danio, Devario, Rasbora) et des gobies de torrent ; pas d'espèces trop actives ou territoriales."
+  },
+  "amenagement": "Bac type torrent : eau propre, très oxygénée et courante (renouvellement de l'ordre de 15 à 20 fois par heure), galets, blocs et bois ancien ; filtre surdimensionné et pompes de brassage.",
+  "alimentation": "Herbivore algivore : algues benthiques et micro-organismes ; aliments faits maison à base de légumes et de spiruline, aliments secs adaptés.",
+  "reproduction": "Probablement la loche la plus facile à faire se reproduire en aquarium dans un bac type torrent ; les alevins sont souvent découverts dans le filtre.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Spiketooth",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hillstream_Loach.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Sewellia_lineolata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Prachtflossensauger"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Sewellia_lineolata"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Sewellia_lineolata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5205384"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/112514"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=639799"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4X3LS"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/sewellia-lineolata/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Sewellia-lineolata.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021995"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/loche-papillon-tigree-2.jpg",
+      "legende": "Sewellia lineolata",
+      "auteur": "Mistumitsu",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%E3%82%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%AA%E3%82%A2.jpg"
+    },
+    "droite": {
+      "image": "images/loche-papillon-tigree-3.jpg",
+      "legende": "Sewellia lineolata",
+      "auteur": "5snake5",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sewellia_lineolata_-_Pracht-Flossensauger.jpg"
+    }
+  }
+}

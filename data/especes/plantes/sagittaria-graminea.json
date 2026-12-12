@@ -1,0 +1,108 @@
+{
+  "nom": "Sagittaria graminea",
+  "nomScientifique": "Sagittaria graminea",
+  "famille": "Alismataceae",
+  "genre": "Sagittaria",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-sagittaria-graminea.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles étroites, longues et rubanées, de 20 cm environ, ressemblent à de l'herbe, et sa hampe florale peut atteindre 60 cm au-dessus de l'eau. La sagittaire graminée est une plante d'eau originaire de l'est de l'Amérique du Nord. Facile en bassin comme en aquarium, elle forme des touffes serrées sans exigence particulière.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Amérique du Nord — est des États-Unis et du Canada",
+    "biotope": "Rives de cours d'eau, marais et fossés, plante amphibie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "20 à 60 cm immergée (jusqu'à 100 cm émergée)",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Rosette de feuilles rubanées à partir d'un rhizome, se propage par stolons"
+  },
+  "parametresEau": {
+    "temperature": "15 - 26 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "3 - 18 °dGH",
+    "kh": "2 - 12 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Supprimer les vieilles feuilles ; éclaircir les stolons."
+  },
+  "compatibilite": "Compatible avec la plupart des poissons d'eau froide ou tempérée.",
+  "fertilisation": "Engrais racinaire ; elle prospère dans une eau dure.",
+  "multiplication": "Stolons et division de touffes.",
+  "sources": {
+    "photo": {
+      "auteur": "peganum",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_graminea_(14158688593).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Sagittaire_gramino%C3%AFde"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Sagittaria_graminea"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Sagittaria_graminea"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4TYPW"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5329038"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38907"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/69810"
+      },
+      {
+        "nomSite": "Wikipédia (en suédois)",
+        "lien": "https://sv.wikipedia.org/wiki/Sagittaria_graminea"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-sagittaria-graminea-2.jpg",
+      "legende": "Sagittaria graminea",
+      "auteur": "gailhampshire",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Grassy_Arrowhead_(Sagittaria_graminea)_(38859446112).jpg"
+    },
+    "droite": {
+      "image": "images/plante-sagittaria-graminea-3.jpg",
+      "legende": "Sagittaria graminea",
+      "auteur": "Alex Abair",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sagittaria_graminea_261165977.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

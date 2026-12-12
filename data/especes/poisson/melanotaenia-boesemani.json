@@ -1,0 +1,96 @@
+{
+  "nom": "Arc-en-ciel de Boeseman",
+  "nomScientifique": "Melanotaenia boesemani",
+  "accroche": "Avec son corps coupé en deux couleurs tranchées — bleu argenté à l'avant, orange vif à l'arrière — le mâle Arc-en-ciel de Boeseman ressemble à un poisson peint par un artiste. Il ne vit à l'état sauvage que dans la petite région des lacs Ajamaru et du lac voisin d'Aitinjo, en Papouasie occidentale, en Indonésie, où la surpêche aquariophile des années 1980 a bien failli le faire disparaître. Aujourd'hui élevé en captivité, c'est un poisson actif et grégaire qui a besoin d'un grand bac long pour s'épanouir.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Melanotaeniidae",
+  "genre": "Melanotaenia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/rainbow-boesemani.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Indonésie — endémique des lacs Ajamaru et du lac Aitinjo, péninsule de la Vogelkop (Papouasie occidentale)",
+    "biotope": "Lacs et zones marécageuses associées, eaux claires, légèrement alcalines et dures. Espèce classée En danger (EN) par l'UICN à l'état sauvage (surexploitation aquariophile dans les années 1980)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "9 à 11 cm",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Marqué : mâle bicolore très contrasté (avant bleu-argenté, arrière orangé) ; femelle plus terne, argentée avec des reflets verts."
+  },
+  "parametresEau": {
+    "volumeMinimum": "300 Litres",
+    "dimensionsBacMin": "120 x 30 x 30 cm minimum, bac long indispensable",
+    "temperature": "27 - 30 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "9 - 19 °dGH",
+    "kh": "5 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, paisible et actif",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Bon poisson de communauté dynamique, compatible avec d'autres poissons actifs de taille moyenne. Privilégier les individus issus d'élevage plutôt que sauvages."
+  },
+  "amenagement": "Bac planté avec large espace de nage dégagé, eau bien oxygénée et courant modéré.",
+  "alimentation": "Omnivore. Paillettes, granulés, petits insectes et larves, compléments congelés.",
+  "reproduction": "Pondeur disperseur parmi la végétation fine. La coloration complète des juvéniles peut prendre plus d'un an.",
+  "sources": {
+    "photo": {
+      "auteur": "Cangadoba",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanotaenia_boesemani_-_IMG_0448.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/melanotaenia-boesemani"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/melanotaenia-boesemani"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Melanotaenia_boesemani"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Melanotaenia-boesemani.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-669-melanotaenia-boesemani.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/rainbow-boesemani-2.jpg",
+      "legende": "Melanotaenia boesemani",
+      "auteur": "Mattia Nocciola",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanotaenia_boesemani_Natural_History_Museum_University_of_Pisa.jpg"
+    },
+    "droite": {
+      "image": "images/rainbow-boesemani-3.jpg",
+      "legende": "Melanotaenia boesemani",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanotaenia_boesemani_-_Karlsruhe_Zoo_01.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

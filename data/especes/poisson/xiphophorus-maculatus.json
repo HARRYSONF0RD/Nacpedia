@@ -1,0 +1,96 @@
+{
+  "nom": "Platy",
+  "nomScientifique": "Xiphophorus maculatus",
+  "accroche": "Avec son corps trapu aux couleurs vives (rouge, orange, noir, bleu selon les souches), le Platy est l'un des poissons vivipares les plus populaires de l'aquariophilie. Originaire des eaux calmes du Mexique et d'Amérique centrale, il donne naissance à des alevins déjà totalement formés plutôt que de pondre des œufs — une stratégie qui a largement contribué à son immense succès en élevage. Paisible et très facile à vivre, c'est un poisson parfait pour débuter, à condition d'accepter sa reproduction rapide.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Poeciliidae",
+  "genre": "Xiphophorus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/platy.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique centrale, versant atlantique — de Veracruz (Mexique) au nord du Belize",
+    "biotope": "Eaux douces calmes à faible courant (rivières lentes, fossés, étangs), bien végétalisées et exposées au soleil."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "jusqu'à 4 cm (mâle), 6 à 7 cm (femelle)",
+    "esperanceDeVie": "3 à 4 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Mâle plus petit avec un gonopode (nageoire anale modifiée) ; femelle plus grande, ventre arrondi, nageoire anale en éventail."
+  },
+  "parametresEau": {
+    "volumeMinimum": "60 Litres",
+    "dimensionsBacMin": "60 x 30 x 30 cm",
+    "temperature": "20 - 26 °C",
+    "pH": "7.0 - 8.2",
+    "gh": "10 - 28 °dGH",
+    "kh": "5 - 15 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très pacifique et grégaire",
+    "tailleGroupe": "Groupe avec un ratio d'1 mâle pour 2 à 3 femelles pour limiter le stress de reproduction",
+    "cohabitation": "Excellent poisson de communauté, compatible avec Guppys, Mollys, Corydoras et crevettes. À éviter avec les poissons agressifs ou mordeurs de nageoires."
+  },
+  "amenagement": "Végétation dense avec zones refuge pour les alevins, bonne luminosité.",
+  "alimentation": "Omnivore peu difficile. Paillettes, granulés, compléments végétaux (algues) et proies congelées occasionnelles.",
+  "reproduction": "Vivipare et très prolifique, gestation d'environ 4 semaines (24 à 30 jours), jusqu'à 6 selon la température, alevins autonomes dès la naissance. Prévoir des plantes flottantes pour les protéger des adultes.",
+  "sources": {
+    "photo": {
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Red_wag_platy.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/xiphophorus-maculatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/xiphophorus-maculatus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Xiphophorus_maculatus"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Xiphophorus-maculatus.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Southern_platyfish"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/platy-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Cucumberkvp",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Southern_platyfish_(Xiphophorus_maculatus),_female.jpg"
+    },
+    "droite": {
+      "image": "images/platy-male2.jpg",
+      "legende": "Mâle",
+      "auteur": "Gourami Watcher",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Orange_Platy_male.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

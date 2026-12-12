@@ -1,0 +1,96 @@
+{
+  "nom": "Gourami miel",
+  "nomScientifique": "Trichogaster chuna",
+  "accroche": "D'un brun-orangé discret qui s'embrase de jaune et de rouge quand il parade, le Gourami miel est un cousin plus paisible et plus petit du Combattant. Il vit dans les mares et petits cours d'eau très végétalisés d'Inde et du Bangladesh, où son organe labyrinthique lui permet de respirer directement l'air en surface. Calme et peu exigeant, c'est un excellent choix pour un petit bac planté débutant.",
+  "filtres": [
+    "Surface",
+    "Pleine eau",
+    "Omnivore",
+    "Grégaire"
+  ],
+  "famille": "Osphronemidae",
+  "genre": "Trichogaster",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/gourami-miel.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud — Inde et Bangladesh (bassins du Gange et du Brahmapoutre)",
+    "biotope": "Mares, marais et petits cours d'eau calmes et très végétalisés, souvent chargés en végétation flottante."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "4 à 6 cm",
+    "esperanceDeVie": "2 à 4 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Très marqué : mâle brun-orangé virant au jaune et au rouge vif en période de parade avec une gorge sombre ; femelle plus terne, argentée à gris-beige."
+  },
+  "parametresEau": {
+    "volumeMinimum": "54 Litres",
+    "dimensionsBacMin": "60 x 30 x 30 cm, surface calme",
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible et peu actif, vit en petit groupe",
+    "tailleGroupe": "Groupe de 4 à 6 individus, idéalement un seul mâle par bac pour éviter les rivalités",
+    "cohabitation": "Compatible avec des poissons calmes de pleine eau ou de fond. À éviter avec des espèces trop vives qui pourraient l'intimider."
+  },
+  "amenagement": "Végétation dense, plantes flottantes pour tamiser la lumière, couvercle bien ajusté car l'espèce respire l'air atmosphérique grâce à son labyrinthe.",
+  "alimentation": "Omnivore. Granulés, complétés par des proies vivantes ou congelées (daphnies, artémias, vers de vase) pour une coloration optimale.",
+  "reproduction": "Pondeur à nid de bulles. Le mâle construit et garde farouchement le nid puis les alevins, comme chez le Combattant.",
+  "sources": {
+    "photo": {
+      "auteur": "Marcus Cyron",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Colisa_chuna_male.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/trichogaster-chuna"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/trichogaster-chuna"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Trichogaster_chuna"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Honey_gourami"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-215-trichogaster-chuna.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-miel-rouge.jpg",
+      "legende": "Variété rouge",
+      "auteur": "Eevaya",
+      "licence": "CC BY-SA 4.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Honey_gourami_red_variant.jpg"
+    },
+    "droite": {
+      "image": "images/gourami-miel-jaune.jpg",
+      "legende": "Variété jaune",
+      "auteur": "Vincent Lim Show Chen",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Honey_gourami_yellow.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

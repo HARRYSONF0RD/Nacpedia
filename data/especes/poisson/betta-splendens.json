@@ -1,0 +1,101 @@
+{
+  "nom": "Combattant",
+  "nomScientifique": "Betta splendens",
+  "accroche": "Avec ses longues nageoires soyeuses qui ondulent comme de la soie, le Combattant (ou Betta) est l'un des poissons les plus célèbres au monde — et l'un des plus mal compris. Dans les rizières et mares peu oxygénées d'Asie du Sud-Est, il possède un organe spécial, le labyrinthe (commun aux gouramis et aux combattants), qui lui permet de respirer de l'air directement en surface, ce qui lui a longtemps valu (à tort) une réputation de poisson capable de survivre dans un simple bocal. Magnifique mais solitaire et territorial, il ne tolère aucun congénère mâle à ses côtés.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Surface",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Osphronemidae",
+  "genre": "Betta",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/betta-splendens.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud-Est — surtout Thaïlande (bassins du Chao Phraya et du Mae Khlong) ; présence au Cambodge, au Laos et au Vietnam selon les sources",
+    "biotope": "Eaux stagnantes peu profondes et chaudes (rizières, mares, fossés), souvent pauvres en oxygène : le Combattant a développé un organe de respiration aérienne (le labyrinthe) pour y faire face. L'espèce sauvage est classée Vulnérable par l'UICN (destruction de son habitat)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 7 cm (jusqu'à 8 cm pour les souches d'élevage)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Très marqué : mâle aux nageoires amples et très colorées ; femelle plus petite, nageoires courtes, couleurs ternes."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 à 30 Litres minimum pour un individu seul (54 Litres et plus reste une option grand confort) ; contrairement aux idées reçues, aucun maintien en bocal n'est acceptable",
+    "dimensionsBacMin": "Bac spécifique bien planté, impérativement couvert (excellent sauteur), sans courant et chauffé, surface calme pour faciliter l'accès à l'air",
+    "temperature": "24 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Solitaire et territorial, très agressif envers ses congénères mâles",
+    "tailleGroupe": "Un seul mâle par bac (jamais deux mâles ensemble). Les femelles peuvent parfois vivre en groupe (« sororité ») dans un grand volume très aménagé, sous surveillance.",
+    "cohabitation": "À maintenir seul ou avec des espèces calmes de fond (Corydoras, crevettes adultes). À éviter avec les poissons aux nageoires longues ou colorées (risque de confusion/agression) et avec tout autre Betta mâle."
+  },
+  "amenagement": "Végétation dense flottante et de surface, courant très faible (filtre à débit réduit), couvercle hermétique et nombreuses cachettes.",
+  "alimentation": "Carnivore. Granulés spécifiques Betta, larves de moustiques, vers de vase, artémias.",
+  "reproduction": "Pondeur à nid de bulles construit par le mâle en surface. Celui-ci garde et s'occupe seul des œufs puis des alevins ; la femelle doit être retirée après la ponte pour éviter qu'il ne l'agresse.",
+  "sources": {
+    "photo": {
+      "auteur": "Henryk Niestrój",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bojownik_syjamski.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/betta-splendens"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/betta-splendens"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Betta_splendens"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Betta-splendens.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Siamese_fighting_fish"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-154-betta-splendens.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/betta-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "HAH",
+      "licence": "CC BY 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Betta_splendens_female.jpg"
+    },
+    "droite": {
+      "image": "images/betta-halfmoon.jpg",
+      "legende": "Variété Halfmoon",
+      "auteur": "Eduardoblas",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Betta_halfmoon.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

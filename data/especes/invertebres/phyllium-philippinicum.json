@@ -1,0 +1,105 @@
+{
+  "nom": "Phyllie des Philippines",
+  "nomScientifique": "Phyllium philippinicum",
+  "famille": "Phylliidae",
+  "genre": "Phyllium",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Phasme",
+  "image": "images/phyllie-des-philippines.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Un corps plat, vert, veiné comme une feuille, avec des bords « rongés » et des pattes élargies en lobes : la Phyllie des Philippines (ou feuille marcheuse) est le maître du camouflage végétal. Dans les forêts tropicales des Philippines, elle se balance au gré du vent comme une feuille et reste immobile le jour. Délicate à élever et exigeante en humidité, elle convient aux amateurs d'insectes déjà expérimentés.",
+  "filtres": [
+    "Solitaire",
+    "Folivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Philippines",
+    "biotope": "Forêts tropicales humides, dans les arbustes et les arbres ; l'insecte reste camouflé dans le feuillage le jour."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Femelle d'environ 65 à 98 mm, mâle plus petit et plus fin (environ 55 à 68 mm)",
+    "esperanceDeVie": "Environ un an à un an et demi (valeur indicative)",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Très marqué : la femelle est large, trapue et aptère ; le mâle est plus mince et possède des ailes fonctionnelles."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium haut et aéré, avec de la place pour les mues",
+    "temperature": "Température douce, de l'ordre de 22 à 27 °C",
+    "hygrometrie": "Élevée (de l'ordre de 60 à 80 %) avec bonne aération",
+    "lumiere": "Lumière naturelle ou éclairage doux",
+    "substrat": "Fond légèrement humide (terreau, fibres de coco) pour les œufs et les déjections."
+  },
+  "comportement": {
+    "sociabilite": "Paisible et lent ; l'insecte reste immobile et se déplace peu.",
+    "tailleGroupe": "Petit groupe dans un terrarium spacieux.",
+    "cohabitation": "Évitez la cohabitation avec d'autres espèces, surtout les carnivores."
+  },
+  "amenagement": "Terrarium haut avec branches et feuilles fraîches de ronce, chêne ou framboisier, de l'humidité stable mais sans excès, avec beaucoup d'air. L'insecte supporte mal la stagnation de l'air et la sécheresse.",
+  "alimentation": "Folivore : feuilles de ronce, de chêne, de framboisier, de goyavier ou d'autres plantes selon la disponibilité ; renouveler régulièrement. De l'eau est fournie par pulvérisation.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence ; la femelle laisse tomber ses œufs au sol. Sans fécondation, des œufs peuvent produire des femelles (parthénogenèse).",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Ebe.wiki",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Phyllium_Philippinicum.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Phyllium_philippinicum"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Phyllium_philippinicum"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Phyllium_philippinicum"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Phyllium_philippinicum"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1415423"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/744264"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/phyllie-des-philippines-2.jpg",
+      "legende": "Phyllie des Philippines",
+      "auteur": "Frank Hennemann",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Phyllium_philippinicum_Hennemann_et_al.,_2009_female.jpg"
+    },
+    "droite": {
+      "image": "images/phyllie-des-philippines-3.jpg",
+      "legende": "Phyllie sur une feuille",
+      "auteur": "Drägüs",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Phyllium_siccifolium_-_female.JPG"
+    }
+  }
+}

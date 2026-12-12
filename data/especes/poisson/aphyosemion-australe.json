@@ -1,0 +1,108 @@
+{
+  "nom": "Aphyosemion du Cap Lopez",
+  "nomScientifique": "Aphyosemion australe",
+  "accroche": "Sa queue en forme de lyre et sa robe brune (forme sauvage « chocolat ») ou orange (forme élevage « gold ») en font l'un des killis les plus répandus. Il est originaire des marais et petits cours d'eau du Gabon et du Congo, autour du cap Lopez, et il vit en harem avec un mâle pour plusieurs femelles. Facile à reproduire et peu exigeant, c'est un très bon premier killi, à garder sous couvercle car il saute.",
+  "filtres": [
+    "Grégaire",
+    "Surface",
+    "Carnivore"
+  ],
+  "famille": "Nothobranchiidae",
+  "genre": "Aphyosemion",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/aphyosemion.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Afrique centrale — plaines côtières du Gabon et du Congo, autour du cap Lopez",
+    "biotope": "Marais et petits cours d'eau de basse altitude, eaux douces et légèrement acides ; espèce non annuelle (vit plusieurs années)."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 6 cm (mâle), 4 à 5 cm (femelle)",
+    "esperanceDeVie": "3 ans et plus",
+    "zoneDeNage": "Surface et haut du bac",
+    "dimorphismeSexuel": "Mâle plus grand et nettement plus coloré, à queue en lyre ; femelle plus petite, beige clair, aux nageoires plus arrondies."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 25 cm de base, couvert",
+    "temperature": "21 - 26 °C",
+    "pH": "5.5 - 7.0",
+    "gh": "1 - 10 °dGH",
+    "kh": "1 - 6 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, vit en harem",
+    "tailleGroupe": "Un mâle avec deux à trois femelles",
+    "cohabitation": "Seulement avec des espèces petites et paisibles ; il peut avaler de très petits poissons et des alevins."
+  },
+  "amenagement": "Plantes flottantes, mousses de Java, racines ; éclairage doux ; couvercle très ajusté (excellent sauteur).",
+  "alimentation": "Carnivore opportuniste : proies vivantes ou surgelées (artémias, daphnies, larves de moustique, vers) ; accepte parfois des flocons.",
+  "reproduction": "Ovipare : les œufs sont déposés dans la végétation fine ou la mousse et se développent environ quinze jours. Les alevins se nourrissent de proies vivantes dès l'éclosion. Se reproduit facilement et on conserve les variétés par localité.",
+  "sources": {
+    "photo": {
+      "auteur": "KKPCW",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aphyosemion_australe_in_Higashiyama_Zoo.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/aphyosemion-australe"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/aphyosemion-australe/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Aphyosemion_australe"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Aphyosemion_australe"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Aphyosemion-australe.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Aphyosemion_australe"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016536"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2348299"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/aphyosemion-2.jpg",
+      "legende": "Variété sauvage",
+      "auteur": "Violaine2",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aphyosemion_australe_wild_type.jpg"
+    },
+    "droite": {
+      "image": "images/aphyosemion-3.jpg",
+      "legende": "Variété gold",
+      "auteur": "Alexander Prokoshev",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Aphyosemion_australe_gold.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "nom": "Pellia corail (Mini Pellia)",
+  "nomScientifique": "Riccardia chamedryfolia",
+  "famille": "Aneuraceae",
+  "genre": "Riccardia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "acces": "beta",
+  "image": "images/plante-riccardia-chamedryfolia.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses petites ramifications vert foncé, qui rappellent du corail sous l'eau, lui valent le nom de « Mini Pellia ». Cette hépatique, originaire des forêts humides d'Asie du Sud-Est mais aujourd'hui présente dans le monde entier, est utilisée par les aquariophiles pour décorer racines et pierres. Pas difficile mais lente, elle convient aux aquariophiles patients.",
+  "filtres": [
+    "Sur support",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est (forêts humides) et répartition mondiale",
+    "biotope": "Forêts humides ; hépatique terrestre adaptée à la vie aquatique par les aquariophiles."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 5 cm",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Sur support (bois, roche)",
+    "modeDeCroissance": "Thalle ramifié formant des petits « coraux »"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "5.0 - 8.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat : se fixe sur bois ou roche.",
+    "fixation": "À fixer sur bois ou roche (fil, colle gel).",
+    "taille": "Tailler avec des ciseaux pour garder la forme."
+  },
+  "compatibilite": "Poissons et crevettes paisibles.",
+  "fertilisation": "Peu exigeante.",
+  "multiplication": "Division des touffes et fragments.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce présente à l'état sauvage en Europe : privilégier des plants de culture ; le prélèvement dans la nature peut être réglementé localement.",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "BerndH",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Riccardia_chamaedryfolia_110812.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Riccardia_chamedryfolia"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Buchtiges_Riccardimoos"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Riccardia_chamedryfolia"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2689533"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/56462"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=15466"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4SYYX"
+      },
+      {
+        "nomSite": "World Flora Online",
+        "lien": "https://www.worldfloraonline.org/taxon/wfo-0001196724"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-riccardia-chamedryfolia-2.jpg",
+      "legende": "Riccardia chamedryfolia",
+      "auteur": "BerndH",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Riccardia_chamaedryfolia_110812b.JPG"
+    },
+    "droite": {
+      "image": "images/plante-riccardia-chamedryfolia-3.jpg",
+      "legende": "Riccardia chamedryfolia",
+      "auteur": "Kristian Peters (Fabelfroh)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Riccardia_chamedryfolia.jpeg"
+    }
+  }
+}

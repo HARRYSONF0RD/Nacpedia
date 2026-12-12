@@ -1,0 +1,125 @@
+{
+  "nom": "Nannacara à tête rayée",
+  "nomScientifique": "Nannacara anomala",
+  "famille": "Cichlidae",
+  "genre": "Nannacara",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/nannacara-a-tete-rayee.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Une petite robe verte aux reflets dorés, des yeux or et un tempérament de poisson de caractère : le Nannacara est un petit cichlidé sud-américain très apprécié des débutants. Dans les prairies inondées des plaines côtières de Guyana et du Suriname, il guette les vers et les insectes. Facile à nourrir et à faire pondre, il peut cependant devenir très agressif quand la femelle garde ses alevins.",
+  "filtres": [
+    "Couple",
+    "Territorial",
+    "Fond",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Amérique du Sud — du Rio Aruka (Guyana) au bas Rio Marowijne (Suriname)",
+    "biotope": "Prairies inondées des plaines côtières basses ; la plupart des sujets du commerce sont produits en élevage en Extrême-Orient ou en Europe de l'Est."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 7,5 cm (SL), le mâle plus grand que la femelle",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus grand et plus coloré, avec des nageoires plus longues ; la femelle est plus petite et devient jaunâtre en période de ponte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 50 litres",
+    "dimensionsBacMin": "Bac d'au moins 46 × 38 cm",
+    "temperature": "22 - 27 °C",
+    "pH": "5.0 - 7.5 (de préférence 6.0 - 7.5)",
+    "gh": "3 - 8 °dGH (de préférence)",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Territorial, surtout quand la femelle garde sa ponte ; paisible le reste du temps.",
+    "tailleGroupe": "Un mâle avec une ou deux femelles, ou un couple.",
+    "cohabitation": "Avec des poissons de banc calmes des couches supérieures ; éviter les espèces timides et les autres cichlidés plus petits."
+  },
+  "amenagement": "Bac bien planté avec racines, bois et cachettes ; sable fin en fond.",
+  "alimentation": "Carnivore (micropréateur) : granulés pour cichlidés, daphnies, artémias, vers de vase, avec des végétaux (spiruline, concombre) en complément.",
+  "reproduction": "Pondeur en cavité : la femelle garde les œufs et les alevins avec une grande agressivité. Reproduction facile.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Borkowski.robert",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nannacara_anomala_male1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Goldeneye_cichlid"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gl%C3%A4nzender_Zwergbuntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Nannacara_anomala"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Nannacara_anomala"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Nannacara_anomala"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5208106"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/605387"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169978"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/45M3J"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/nannacara-anomala/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Nannacara-anomala.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018499"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/nannacara-a-tete-rayee-2.jpg",
+      "legende": "Nannacara anomala",
+      "auteur": "Borkowski.robert",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nannacara_anomala09.JPG"
+    },
+    "droite": {
+      "image": "images/nannacara-a-tete-rayee-3.jpg",
+      "legende": "Nannacara anomala",
+      "auteur": "Soulkeeper",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nannacara_anomala_juvenile1.jpg"
+    }
+  }
+}

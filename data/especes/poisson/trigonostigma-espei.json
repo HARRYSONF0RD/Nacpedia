@@ -1,0 +1,108 @@
+{
+  "nom": "Rasbora d'Espe",
+  "nomScientifique": "Trigonostigma espei",
+  "accroche": "Son flanc cuivré à orangé est marqué d'un triangle noir en forme de côtelette d'agneau, d'où son nom anglais de « lambchop rasbora ». Il vit dans les ruisseaux forestiers calmes et très végétalisés du sud de la Thaïlande, du Cambodge et de l'île de Phú Quốc, parfois dans des eaux teintées de tanins. Petit (3 cm), pacifique et grégaire, c'est un poisson d'ornement facile pour un bac communautaire planté.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Danionidae",
+  "genre": "Trigonostigma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/rasbora-espei.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud-Est — sud de la Thaïlande, sud-ouest du Cambodge et île de Phú Quốc (Vietnam)",
+    "biotope": "Sections calmes de ruisseaux et d'affluents forestiers où poussent densément des plantes immergées ; eau faiblement teintée de tanins, douce et de neutre à légèrement acide, substrat de feuilles et de branches mortes, parfois mares calcaires claires."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2,5 à 3 cm",
+    "esperanceDeVie": "5 à 6 ans",
+    "zoneDeNage": "Pleine eau, entre les plantes",
+    "dimorphismeSexuel": "Femelle plus ronde et plus grande ; mâle plus mince, à marque triangulaire plus pointue vers le bas."
+  },
+  "parametresEau": {
+    "volumeMinimum": "50 Litres",
+    "dimensionsBacMin": "Bac d'au moins 60 × 30 cm de base",
+    "temperature": "23 - 28 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "1 - 10 °dGH",
+    "kh": "1 - 6 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très pacifique, grégaire",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus",
+    "cohabitation": "Idéale avec des espèces calmes de petite taille (autres rasboras, tétras nains, corydoras, crevettes). À éviter avec des poissons plus gros ou fortement actifs."
+  },
+  "amenagement": "Bac planté de façon dense avec plantes fines et mousses, quelques racines et feuilles mortes, plantes flottantes pour tamiser la lumière ; courant modéré.",
+  "alimentation": "Omnivore : petits aliments secs de qualité, complétés de petites proies vivantes ou surgelées (artémias, daphnies, cyclops).",
+  "reproduction": "Les œufs sont déposés sur la face inférieure de larges feuilles (cryptocorynes, anubias) : le couple se retourne pour en coller quelques-uns à la fois. Les parents sont à retirer ensuite car ils mangent les œufs. Eau douce, acide, 26-28 °C pour de meilleurs résultats.",
+  "sources": {
+    "photo": {
+      "auteur": "AverageWalrus",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trigonostigma_espei_2023.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/trigonostigma-espei"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/trigonostigma-espei/"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Trigonostigma_espei"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trigonostigma-espei.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Trigonostigma_espei"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1524546"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2367616"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7D635"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/rasbora-espei-2.jpg",
+      "legende": "Trigonostigma espei",
+      "auteur": "R.workoran",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trigonostigma_espei_Thai_(cropped).jpg"
+    },
+    "droite": {
+      "image": "images/rasbora-espei-3.jpg",
+      "legende": "Trigonostigma espei",
+      "auteur": "Lerdsuwa",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trigonostigma_espei.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

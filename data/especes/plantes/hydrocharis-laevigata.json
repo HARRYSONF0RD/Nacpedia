@@ -1,0 +1,109 @@
+{
+  "nom": "Limnobium (grenouillette d'Amazonie)",
+  "nomScientifique": "Hydrocharis laevigata (anciennement Limnobium laevigatum)",
+  "famille": "Hydrocharitaceae",
+  "genre": "Hydrocharis",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-limnobium.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses feuilles rondes, épaissies à la base par un tissu spongieux qui les fait flotter, rappellent celles d'une grenouillette, d'où son surnom de « grenouillette d'Amazonie ». Originaire du Mexique, d'Amérique centrale, des Caraïbes et d'Amérique du Sud, elle a été introduite dans plusieurs régions par l'aquariophilie et l'aquascape. Elle y est devenue envahissante : il ne faut jamais la relâcher dans la nature, et il faut vérifier la réglementation locale.",
+  "filtres": [
+    "Flottante",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Mexique, Amérique centrale, Caraïbes, Amérique du Sud ; introduite en Amérique du Nord, en Europe, en Asie et en Australie",
+    "biotope": "Eaux douces calmes tropicales et subtropicales, plante flottante qui forme des tapis."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Rosettes de 3 à 6 cm, racines de 20 à 40 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Flottante en surface",
+    "modeDeCroissance": "Rosette flottante avec racines pendantes et stolons"
+  },
+  "parametresEau": {
+    "temperature": "20 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "Flottante en surface",
+    "taille": "Éclaircir fréquemment ; éviter que les feuilles ne touchent les parois en condensation."
+  },
+  "compatibilite": "Excellente pour les alevins et les poissons qui apprécient la pénombre ; les racines longues servent de refuge.",
+  "fertilisation": "Prélève ses nutriments dans l'eau ; apprécie un bac riche en nitrates.",
+  "multiplication": "Stolons rapides ; jamais de relâcher dans la nature (plante envahissante dans plusieurs régions).",
+  "sources": {
+    "photo": {
+      "auteur": "Cardex",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnobium_laevigatum.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Hydrocharis_laevigata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hydrocharis_laevigata"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/Q7DQ4"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5329643"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=515935"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/850573"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/S%C3%BCdamerikanischer_Froschbiss"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Limnobium)",
+        "lien": "https://en.wikipedia.org/wiki/Hydrocharis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-limnobium-2.jpg",
+      "legende": "Hydrocharis laevigata",
+      "auteur": "Pawel W.",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Limnobium_laevigatum_flower.png"
+    },
+    "droite": {
+      "image": "images/plante-limnobium-3.jpg",
+      "legende": "Hydrocharis laevigata",
+      "auteur": "FrozenAvatar",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Amazon_Frogbit.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

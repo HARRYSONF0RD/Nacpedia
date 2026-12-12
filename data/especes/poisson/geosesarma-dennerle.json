@@ -1,0 +1,93 @@
+{
+  "nom": "Crabe vampire",
+  "nomScientifique": "Geosesarma dennerle",
+  "accroche": "Avec ses yeux jaune vif qui tranchent sur une carapace sombre, le Crabe vampire doit son nom inquiétant à ce regard perçant plutôt qu'à un quelconque comportement sanguinaire. Contrairement à la plupart des crustacés d'aquarium, il vit en réalité presque exclusivement sur la terre ferme, dans les forêts humides de Java en Indonésie, où il ne retourne à l'eau que brièvement. Fascinant mais essentiellement terrestre, il a besoin d'un paludarium et se noierait dans un aquarium classique entièrement immergé.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Terrestre",
+    "Carnivore"
+  ],
+  "famille": "Sesarmidae",
+  "genre": "Geosesarma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crabes",
+  "image": "images/crabe-vampire.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Indonésie — endémique de Java, décrit officiellement en 2015",
+    "biotope": "Cours d'eau de forêt tropicale et berges humides environnantes, végétation dense, substrat rocheux et terre meuble propice au terrier."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 2,2 cm de large",
+    "esperanceDeVie": "2 à 3 ans",
+    "zoneDeNage": "Essentiellement terrestre, à proximité immédiate de l'eau",
+    "dimorphismeSexuel": "Peu marqué."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres (paludarium, pour un petit groupe)",
+    "dimensionsBacMin": "Paludarium avec environ 75% de partie terrestre et 25% de partie aquatique peu profonde — N'EST PAS un animal d'aquarium : un crabe vampire maintenu en bac entièrement immergé finit par se noyer",
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Nocturne et territorial ; l'agressivité vise surtout les autres espèces de Geosesarma, et un petit groupe avec plus de femelles que de mâles est possible",
+    "tailleGroupe": "Prévoir large et de nombreuses cachettes pour limiter les conflits ; ne jamais mélanger avec d'autres espèces de Geosesarma (hybridation et conflits)",
+    "cohabitation": "Peut vivre en petit groupe avec plus de femelles que de mâles s'il y a beaucoup d'espace et de cachettes, jamais avec de grands prédateurs aquatiques ni d'autres espèces de crabes."
+  },
+  "amenagement": "Paludarium avec forte hygrométrie, mousses et plantes de berge, racines et roches pour grimper et se cacher, petite zone d'eau peu profonde. Proscrire tout traitement à base de cuivre (très toxique pour l'espèce).",
+  "alimentation": "Carnivore à tendance opportuniste. Petits insectes (grillons, drosophiles), larves diverses, compléments pour crustacés.",
+  "reproduction": "Femelle incubant les œufs sous l'abdomen, cycle de reproduction d'environ 6 mois, une cinquantaine de juvéniles par ponte avec un cannibalisme limité — comme chez les autres Geosesarma, les larves se développent entièrement dans l'œuf, sans phase aquatique.",
+  "sources": {
+    "photo": {
+      "auteur": "AverageWalrus",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Geosesarma_dennerle.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/crustacea/crabe-vampire-geosesarma-dennerle"
+      },
+      {
+        "nomSite": "Wikipédia (genre Geosesarma)",
+        "lien": "https://fr.wikipedia.org/wiki/Geosesarma"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Geosesarma)",
+        "lien": "https://en.wikipedia.org/wiki/Geosesarma"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Geosesarma_dennerle"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crabe-vampire-2.jpg",
+      "legende": "Geosesarma dennerle",
+      "auteur": "Kev22",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Geosesarma_dennerle_01.jpg"
+    },
+    "droite": {
+      "image": "images/crabe-vampire-3.jpg",
+      "legende": "Geosesarma dennerle",
+      "auteur": "Kev22",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Geosesarma_dennerle_02.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

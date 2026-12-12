@@ -1,0 +1,125 @@
+{
+  "nom": "Jack Dempsey",
+  "nomScientifique": "Rocio octofasciata",
+  "famille": "Cichlidae",
+  "genre": "Rocio",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/jack-dempsey.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses flancs bleu-vert piquetés de points turquoise et son front bombé lui valent le nom d'un célèbre boxeur américain des années 1920. Dans les rivières lentes et les canaux du versant atlantique de l'Amérique centrale, il fouille le fond à la recherche d'invertébrés. Spectaculaire mais territorial et gourmand, il est réservé aux aquariophiles qui disposent d'un grand bac de 240 litres au moins.",
+  "filtres": [
+    "Couple",
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Amérique centrale — versant atlantique du Mexique (Veracruz), Belize, Guatemala et Honduras (populations introduites aux États-Unis, en Australie, en Thaïlande, etc.)",
+    "biotope": "Cours inférieurs et lents des rivières côtières, canaux, fossés, lacs et étangs ; espèce plutôt généraliste."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 20 à 25 cm",
+    "esperanceDeVie": "Plus de 10 ans en aquarium d'après Wikipédia",
+    "zoneDeNage": "Fond et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est plus grand, avec des nageoires dorsale et anale plus longues et pointues et des taches plus marquées ; la femelle est un peu plus petite et plus terne."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 240 litres pour un couple",
+    "dimensionsBacMin": "Bac d'au moins 120 × 45 cm pour un couple adulte",
+    "temperature": "20 - 30 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Agressif et territorial, surtout à la ponte ; les compagnons doivent être trop gros pour être pris pour des proies.",
+    "tailleGroupe": "Un couple ; en groupe seulement dans un très grand bac.",
+    "cohabitation": "Avec de grands poissons robustes (autres cichlidés d'Amérique centrale, grands characidés, gros loricariidés) ; jamais avec de petits poissons."
+  },
+  "amenagement": "Fond sableux, quelques roches plates, racines et lumière tamisée ; plantes fixées ou flottantes uniquement (l'espèce creuse). Eau de très bonne qualité : ne jamais l'introduire dans un bac mal rodé.",
+  "alimentation": "Omnivore à tendance carnée : granulés coulants, daphnies, larves de moustique, vers de vase et crevettes, avec des aliments végétaux variés.",
+  "reproduction": "Pond sur un support plat (roche) ; les deux parents gardent la ponte (plusieurs centaines d'œufs) puis les alevins.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "User:Zhyla (?)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cichlasoma_octofasciata.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Jack_Dempsey_%28fish%29"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Schwarzgeb%C3%A4nderter_Buntbarsch"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Rocio_octofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Rocio_octofasciata"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Jack_Dempsey_%28vis%29"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Rocio_octofasciata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2369703"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/230310"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4T8T2"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/rocio-octofasciata/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Rocio-octofasciata.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=956728"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/jack-dempsey-2.jpg",
+      "legende": "Rocio octofasciata",
+      "auteur": "Doronenko",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cichlasoma_octofasciata3.jpg"
+    },
+    "droite": {
+      "image": "images/jack-dempsey-3.jpg",
+      "legende": "Rocio octofasciata",
+      "auteur": "mramorn",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA._%D0%90%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC.3_-_panoramio.jpg"
+    }
+  }
+}

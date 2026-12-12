@@ -1,0 +1,129 @@
+{
+  "nom": "Calopsitte élégante",
+  "nomScientifique": "Nymphicus hollandicus",
+  "accroche": "Huppe mobile, joues orange vif et plumage gris, jaune ou blanc selon la mutation : la Calopsitte élégante (ou Perruche calopsitte) est le plus petit des cacatoès. Dans l'intérieur australien, elle voyage en bandes nomades en suivant l'eau et les graines, sur des distances considérables. Douce, sifflante et très attachante, elle convient aux débutants prêts à lui consacrer du temps, de l'espace et au moins une compagnie quotidienne.",
+  "filtres": [
+    "Grégaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Cacatuidae",
+  "genre": "Nymphicus",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Calopsitte élégante",
+  "image": "images/calopsitte-elegante.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Australie (presque tout l'intérieur du continent, hors zones côtières humides)",
+    "biotope": "Plaines herbeuses arides et semi-arides, savanes, zones de cultures et bords de cours d'eau, où elle suit les pluies en bandes nomades."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 33 cm (jusqu'à 35 cm), dont environ la moitié pour la queue",
+    "poids": "80 à 100 g (environ 80 g en moyenne)",
+    "esperanceDeVie": "10 à 14 ans à l'état sauvage ; 15 à 20 ans en captivité avec de bons soins (estimation d'éleveurs)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Chez la forme sauvage, le mâle a la face jaune et les joues orange vif, la femelle une face grise, des joues plus pâles et des barres jaunes sous la queue. Les mutations (lutino, perle, albinos) rendent le sexage visuel difficile ; un test ADN est alors recommandé."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 80 × 50 × 70 cm pour un oiseau, plus grande pour un couple ; volière préférable, avec du vol libre quotidien dans une pièce sécurisée.",
+    "temperature": "18 - 26 °C ; craint les courants d'air, l'humidité et les variations brutales de température.",
+    "eclairage": "Lumière naturelle abondante ou éclairage plein spectre avec UV ; 10 à 12 heures de jour et nuit calme et sombre.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé tous les jours ; les calopsittes produisent beaucoup de poussière : bien aérer.",
+    "equipement": "Perchoirs de diamètres variés, cordes, branches à ronger, jouets à déchiqueter, bain ou brumisation."
+  },
+  "comportement": {
+    "sociabilite": "Sociable et affectueuse : en milieu naturel elle vit en bandes ; en captivité elle s'attache à son propriétaire ou à un congénère. Le mâle siffle et chante ; la huppe traduit l'humeur (dressée = alerte, couchée = peur ou agacement).",
+    "tailleGroupe": "Au moins deux oiseaux de préférence ; un oiseau seul demande plusieurs heures de présence par jour.",
+    "cohabitation": "Possible avec des oiseaux de gabarit et de tempérament proches dans une grande volière ; éviter les espèces plus grosses ou agressives."
+  },
+  "amenagement": "Grande cage ou volière avec perchoirs à différentes hauteurs, jouets renouvelés, bain régulier et sorties surveillées. Éviter les poêles antiadhésives, les bougies parfumées et les aérosols, toxiques pour les voies respiratoires des oiseaux.",
+  "alimentation": "Granivore : mélange pour calopsittes (millet, alpiste, avoine, tournesol en petite quantité) complété par des granulés, des légumes et quelques fruits frais ; une alimentation uniquement à base de graines mène à l'obésité et à des carences. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits.",
+  "reproduction": "Maturité sexuelle vers 13 mois chez le mâle et 18 mois chez la femelle selon certaines sources ; la femelle pond 4 à 7 œufs, un tous les deux jours, couvés 17 à 23 jours (environ 20 jours) par les deux parents. Les jeunes quittent le nid vers 5 semaines.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; elle fait partie des rares perroquets non inscrits aux annexes de la CITES (exception à l'inscription de l'ordre des Psittaciformes).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "brebybun",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cockatiel_%40brebybun_-_2016.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Calopsitte_%C3%A9l%C3%A9gante"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cockatiel"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Nymphensittich"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Nymphicus_hollandicus"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Nymphicus_hollandicus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2479977"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/116993"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177497"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/cockat"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/calopsitte.elegante.html"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/cockatiel-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/calopsitte-elegante-2.jpg",
+      "legende": "Deux calopsittes",
+      "auteur": "Geoff McKay from Palmerston North, New Zealand",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cockatiel_Pair_(51389536616).jpg"
+    },
+    "droite": {
+      "image": "images/calopsitte-elegante-3.jpg",
+      "legende": "Calopsitte perlée",
+      "auteur": "SimonaR",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Calopsitte_perl%C3%A9e.jpg"
+    }
+  }
+}

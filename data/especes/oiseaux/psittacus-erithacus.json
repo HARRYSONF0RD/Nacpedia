@@ -1,0 +1,139 @@
+{
+  "nom": "Perroquet gris du Gabon",
+  "nomScientifique": "Psittacus erithacus",
+  "accroche": "Gris cendré, avec une queue rouge vif et un regard intelligent, le Perroquet gris du Gabon (ou jaco) est célèbre pour ses capacités d'imitation, de compréhension et de mémoire. Originaire des forêts d'Afrique centrale, il vit en grandes bandes et se rassemble à l'aube sur les arbres et les clairières ; sa capture massive a rendu l'espèce en danger d'extinction. Superbe mais exigeant, très sensible au stress et vivant plusieurs décennies, il demande un propriétaire expérimenté, du temps, de la place et de la patience.",
+  "filtres": [
+    "Couple",
+    "Omnivore",
+    "Diurne"
+  ],
+  "famille": "Psittacidae",
+  "genre": "Psittacus",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Perroquet gris du Gabon",
+  "image": "images/perroquet-gris-du-gabon.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Afrique équatoriale (Angola, Cameroun, Congo, Gabon, Côte d'Ivoire, Ghana, Kenya, Ouganda)",
+    "biotope": "Forêts tropicales primaires et secondaires, mangroves, lisières, clairières et palmeraies ; il dort en grandes bandes sur des arbres communautaires."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 33 cm (envergure 46 à 52 cm)",
+    "poids": "Environ 400 à 526 g",
+    "esperanceDeVie": "40 à 60 ans en captivité ; environ 23 ans en moyenne à l'état sauvage",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Pas de différence visible ; un test ADN est nécessaire. Les jeunes se reconnaissent à l'iris gris foncé, qui devient jaune pâle vers un an."
+  },
+  "parametresHabitat": {
+    "logement": "Grande cage ou, mieux, volière d'intérieur : au moins 1 m de long, 70 cm de large et 1,5 m de haut pour un oiseau, avec de nombreuses heures de vol libre. Barreaux solides, serrures sécurisées (l'espèce peut ouvrir de nombreux loquets).",
+    "temperature": "18 - 26 °C ; sensible aux courants d'air et aux variations brutales de température.",
+    "eclairage": "Lumière naturelle abondante ou éclairage plein spectre avec UV ; 10 à 12 heures de jour et nuit sombre et calme (jusqu'à 12 heures).",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé tous les jours.",
+    "equipement": "Perchoirs naturels de diamètres variés, jouets à ronger et à démonter, jeux d'intelligence (distributeurs de nourriture), bain ou brumisation."
+  },
+  "comportement": {
+    "sociabilite": "Très sociable et intelligent, mais sensible : le stress, l'ennui ou l'isolement provoquent facilement l'arrachage des plumes ou des cris. À l'état sauvage il vit en grandes bandes qui se rassemblent pour dormir.",
+    "tailleGroupe": "Un oiseau avec un propriétaire très présent, ou un couple dans une grande volière ; il ne supporte pas l'isolement prolongé.",
+    "cohabitation": "Plutôt avec des congénères ; éviter les petites espèces (risque de blessures)."
+  },
+  "amenagement": "Volière ou grande cage avec des perchoirs naturels à différentes hauteurs, plusieurs coins de repos et des jouets à démonter renouvelés chaque semaine. Prévoir un temps de vol libre quotidien dans une pièce sécurisée (fenêtres, câbles, plantes toxiques, aérosols et poêles antiadhésives à proscrire).",
+  "alimentation": "Omnivore : base de granulés de qualité, complétée par des légumes, des fruits frais, des noix en petites quantités et des graines germées ; les graines seules sont à éviter (carences en calcium et en vitamines, très fréquentes chez l'espèce). Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits.",
+  "reproduction": "Maturité sexuelle entre 3 et 5 ans ; la femelle pond 2 à 5 œufs, couvés environ 29 à 33 jours. Les jeunes pèsent 12 à 14 g à l'éclosion et quittent le nid vers 12 semaines. En captivité, seuls des élevages très compétents réussissent ; la reproduction en cage de particulier n'est pas recommandée.",
+  "acces": "beta",
+  "statutLegal": "Espèce inscrite à l'annexe I de la CITES depuis 2017 et classée en danger d'extinction par l'UICN : commerce international interdit, détention d'oiseaux nés en captivité soumise à documents d'origine et identification individuelle.",
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "Union européenne (27 États membres)",
+        "interdit": [
+          "commerce sans certificat",
+          "achat, vente et cession sans document"
+        ],
+        "precision": "Espèce inscrite à l'annexe I de la CITES depuis 2017 (annexe A du règlement (CE) n° 338/97) : la détention d'un oiseau né en captivité n'est possible que s'il est accompagné des documents d'origine (certificat intracommunautaire, identification individuelle par bague fermée ou transpondeur). Le commerce d'oiseaux prélevés dans la nature est interdit.",
+        "source": {
+          "nom": "Perroquet jaco — Wikipédia (FR), statut CITES",
+          "lien": "https://fr.wikipedia.org/wiki/Perroquet_jaco"
+        }
+      }
+    ],
+    "capture": "Capture dans la nature interdite. Ne se procurer que des oiseaux nés en élevage, bagués, accompagnés de leurs documents ; l'espèce est classée en danger d'extinction par l'UICN.",
+    "ailleurs": "Pays non cités : aucune autre interdiction relevée dans nos vérifications, mais la CITES s'applique à toutes les parties à la convention.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (CE) n° 338/97 relatif à la protection des espèces de faune et de flore sauvages par le contrôle de leur commerce",
+        "lien": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, CITES et protections citées. D'autres règles nationales, régionales ou locales peuvent exister (certificat, capacité, déclaration) : vérifier auprès des autorités avant d'acheter, de transporter ou de vendre."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "bobistraveling",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:African_Grey_Parrot_Sylvan_Heights_Waterfowl_Park.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Perroquet_jaco"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Grey_parrot"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Graupapagei"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Psittacus_erithacus"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Psittacus_erithacus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2480181"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/19269"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177608"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Psittacus_erithacus/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/grepar"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/perroquet.jaco.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/perroquet-gris-du-gabon-2.jpg",
+      "legende": "Portrait",
+      "auteur": "Charles Patrick Ewing",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:African_Grey_Parrot_-_27365716724.jpg"
+    },
+    "droite": {
+      "image": "images/perroquet-gris-du-gabon-3.jpg",
+      "legende": "Perroquet gris du Gabon",
+      "auteur": "Paul Balfe",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:African_Grey_Parrot_-_Flickr_-_PaulBalfe.jpg"
+    }
+  }
+}

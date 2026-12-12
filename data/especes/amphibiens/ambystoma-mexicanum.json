@@ -1,0 +1,135 @@
+{
+  "nom": "Axolotl",
+  "nomScientifique": "Ambystoma mexicanum",
+  "famille": "Ambystomatidae",
+  "genre": "Ambystoma",
+  "milieu": "Amphibiens",
+  "climat": "Terrarium tempéré",
+  "regne": "Amphibiens",
+  "type": "Salamandre",
+  "image": "images/axolotl.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Des branchies externes en panaches, un sourire permanent et une capacité de régénération hors du commun : l'Axolotl est une salamandre qui reste larvaire toute sa vie, un phénomène appelé néoténie. Originaire des lacs de la vallée de Mexico, il a presque disparu à l'état sauvage alors que des milliers de sujets vivent en élevage dans le monde. Fragile mais fascinant, il convient aux débutants prêts à maintenir une eau fraîche, propre et stable.",
+  "filtres": [
+    "Solitaire",
+    "Carnivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Mexique (lacs de la vallée de Mexico, aujourd'hui limité à Xochimilco)",
+    "biotope": "Lacs et canaux d'eau douce fraîche, riches en végétation ; l'animal reste dans l'eau toute sa vie."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 20 cm en moyenne, parfois plus de 30 cm",
+    "esperanceDeVie": "Environ 10 à 15 ans en élevage (5 à 6 ans en laboratoire)",
+    "activite": "Nocturne et crépusculaire",
+    "dimorphismeSexuel": "Le mâle adulte a un cloaque plus renflé ; la femelle est plus ronde à l'approche de la ponte."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Aquarium de grande taille, sans partie terrestre : l'animal reste dans l'eau",
+    "temperature": "Température de l'air proche de celle de la pièce, sans chauffage",
+    "hygrometrie": "Sans objet : animal strictement aquatique",
+    "uvb": "Non nécessaire",
+    "substrat": "Substrat fin et lisse (sable fin) ou fond nu ; éviter les graviers fins ou petits que l'animal pourrait avaler."
+  },
+  "parametresEau": {
+    "partAquatique": "Intégralement aquatique",
+    "temperature": "Eau fraîche, plutôt basse (de l'ordre de 14 à 20 °C) ; à éviter au-dessus de 22 °C",
+    "pH": "Eau douce neutre à légèrement alcaline (valeur indicative)",
+    "qualite": "Eau déchlorée, filtrée avec un courant faible et très propre ; ne supporte ni l'ammoniaque ni les nitrites."
+  },
+  "comportement": {
+    "sociabilite": "Calme et solitaire ; les contacts sont limités à l'accouplement.",
+    "tailleGroupe": "Un animal par aquarium ou groupe de même taille dans un grand volume ; les plus gros mangent les plus petits.",
+    "cohabitation": "Ne pas mélanger avec des poissons, qui mordent les branchies, ni avec d'autres espèces qui pourraient les blesser."
+  },
+  "amenagement": "Grand aquarium avec cachettes (tuyaux, grottes lisses, plantes), courant faible, fond sûr et éclairage doux : l'espèce n'aime pas la lumière vive.",
+  "alimentation": "Carnivore : aliments carnés adaptés (vers, petits crustacés, granulés pour axolotl). Des aliments variés sont à proposer ; ne pas surnourrir.",
+  "reproduction": "Reproduction sans particularité : la femelle pond de nombreux œufs fixés sur des plantes après l'accouplement ; les œufs éclosent dans l'eau. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture n'est à prévoir dans la nature ; se procurer des sujets nés en élevage, avec leur justificatif d'origine.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des animaux nés en captivité et d'origine légale prouvée : Espèce inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97) et ne figure pas sur la liste des espèces exotiques envahissantes préoccupantes pour l'Union. Se procurer un justificatif d'acquisition ; la vente et la détention peuvent exiger des documents.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (CE) n° 338/97 (contrôle du commerce des espèces sauvages)",
+        "lien": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+      },
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et CITES (statut à confirmer sur Species+ avant tout achat, transport ou vente). D'autres règles nationales, régionales ou locales peuvent exister (déclaration, certificat, capacité) : vérifier auprès des autorités."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Ruben Undheim from Trondheim, Norway",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_(6337857516).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Axolotl"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Axolotl"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Axolotl"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Ambystoma_mexicanum"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Ambystoma_mexicanum"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Axolotl"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ambystoma_mexicanum"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2431950"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/26777"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=586244"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Ambystoma_mexicanum/"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/axolotl-2.jpg",
+      "legende": "Axolotl leucique",
+      "auteur": "Fernando Losada Rodríguez",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum.005_-_Aquarium_Finisterrae.jpg"
+    },
+    "droite": {
+      "image": "images/axolotl-3.jpg",
+      "legende": "Axolotl de couleur sauvage",
+      "auteur": "Fernando Losada Rodríguez",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum.101_-_Aquarium_Finisterrae.jpg"
+    }
+  }
+}

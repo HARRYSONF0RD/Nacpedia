@@ -1,0 +1,109 @@
+{
+  "nom": "Vivipare des marais",
+  "nomScientifique": "Viviparus contectus",
+  "famille": "Viviparidae",
+  "genre": "Viviparus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/viviparus-contectus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Grande coquille arrondie, brun verdâtre, opercule qui ferme l'ouverture : la vivipare des marais est un escargot de rivières lentes et de canaux non pollués, à eau dure et riche en plantes. Originaire d'Europe et de Sibérie occidentale, elle est menacée dans plusieurs pays. Elle se garde en bac d'eau fraîche avec des plantes, à condition de respecter sa fragilité.",
+  "filtres": [
+    "Fond",
+    "Détritivore",
+    "Herbivore / Algivore"
+  ],
+  "origine": {
+    "region": "Europe et Sibérie occidentale — rivières lentes et canaux",
+    "biotope": "Rivières lentes et canaux non pollués, à eau dure et abondantes plantes aquatiques."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 4 cm de haut",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond et plantes",
+    "dimorphismeSexuel": "Sexes séparés, sans dimorphisme marqué."
+  },
+  "parametresEau": {
+    "volumeMinimum": "40 Litres",
+    "dimensionsBacMin": "Aucune exigence particulière",
+    "temperature": "5 - 22 °C",
+    "pH": "7.0 - 8.5",
+    "gh": "8 - 20 °dGH",
+    "kh": "5 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible",
+    "tailleGroupe": "Quelques individus",
+    "cohabitation": "Compatible avec des poissons d'eau fraîche paisibles ; très sensible à la pollution."
+  },
+  "amenagement": "Eau propre, dure et bien oxygénée, plantes, sable ; pas de chauffage.",
+  "alimentation": "Détritivore et brouteur : biofilm, algues, détritus ; légumes blanchis en complément.",
+  "reproduction": "Vivipare : la femelle donne naissance à des jeunes déjà formés ; espèce menacée dans plusieurs pays.",
+  "sources": {
+    "photo": {
+      "auteur": "Millet, 1813",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.157008_-_Viviparus_contectus_(Millet,_1813)_-_Viviparidae_-_Mollusc_shell.jpeg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Paludine_commune"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Viviparus_contectus"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=154006"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5725684"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/5BNDW"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/151304"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Spitze_Sumpfdeckelschnecke"
+      },
+      {
+        "nomSite": "Wikipédia (en néerlandais)",
+        "lien": "https://nl.wikipedia.org/wiki/Spitse_moerasslak"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/viviparus-contectus-2.jpg",
+      "legende": "Viviparus contectus",
+      "auteur": "Millet, 1813",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.157011_-_Viviparus_contectus_(Millet,_1813)_-_Viviparidae_-_Mollusc_shell.jpeg"
+    },
+    "droite": {
+      "image": "images/viviparus-contectus-3.jpg",
+      "legende": "Spécimens de collection",
+      "auteur": "Millet, 1813",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.157012_-_Viviparus_contectus_(Millet,_1813)_-_Viviparidae_-_Mollusc_shell.jpeg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

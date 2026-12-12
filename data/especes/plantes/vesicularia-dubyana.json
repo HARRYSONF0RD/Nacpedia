@@ -1,0 +1,109 @@
+{
+  "nom": "Mousse de Singapour",
+  "nomScientifique": "Vesicularia dubyana",
+  "famille": "Hypnaceae",
+  "genre": "Vesicularia",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-mousse-singapour.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "La mousse de Singapour est une mousse touffue aux branches irrégulières, qui s'accroche sur le bois, la pierre ou les troncs. Originaire d'Asie, elle a été l'une des premières mousses introduites chez les aquariophiles, dès 1933. Tolérante à des températures fraîches et à une eau parfois légèrement saumâtre, elle sert de tapis, de cachette et de lieu de ponte.",
+  "filtres": [
+    "Sur support",
+    "Lumière faible",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie tropicale — largement répandue en Asie du Sud-Est",
+    "biotope": "Sols humides, roches et troncs d'arbres des zones humides, souvent près de l'eau."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 15 cm de long selon la taille",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Sur support, tapis ou cachette",
+    "modeDeCroissance": "Tiges irrégulièrement ramifiées formant des touffes denses"
+  },
+  "parametresEau": {
+    "temperature": "15 - 30 °C",
+    "pH": "5.5 - 8.0",
+    "gh": "2 - 18 °dGH",
+    "kh": "1 - 12 °dKH",
+    "lumiere": "Faible à modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis.",
+    "fixation": "À fixer sur bois/roche avec du fil ou de la colle",
+    "taille": "Tailler régulièrement pour éviter l'accumulation de débris et d'algues."
+  },
+  "compatibilite": "Idéale avec les crevettes, les alevins et les poissons de petite taille (pondoir naturel).",
+  "fertilisation": "Pas de besoins particuliers ; peu d'engrais liquide.",
+  "multiplication": "Division des touffes, fragments de tige qui s'enracinent facilement.",
+  "sources": {
+    "photo": {
+      "auteur": "Xedoo",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Musgo-de-java-xedoo.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Taxiphyllum_barbieri"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Vesicularia_dubyana"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Vesicularia_dubyana"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/VJRKQ"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5283653"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/371248"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Vesicularia)",
+        "lien": "https://en.wikipedia.org/wiki/Vesicularia"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Vesicularia_dubyana"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-mousse-singapour-2.jpg",
+      "legende": "Vesicularia dubyana",
+      "auteur": "Harchenko963",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%85.jpg"
+    },
+    "droite": {
+      "image": "images/plante-mousse-singapour-3.jpg",
+      "legende": "Vesicularia dubyana",
+      "auteur": "Harchenko963",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%85(%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D1%81%D1%82%D0%B5%D0%B1%D0%BB%D1%8F).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

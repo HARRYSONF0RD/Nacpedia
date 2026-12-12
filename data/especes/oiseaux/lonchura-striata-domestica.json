@@ -1,0 +1,109 @@
+{
+  "nom": "Moineau du Japon",
+  "nomScientifique": "Lonchura striata domestica",
+  "accroche": "Brun, blanc, crème ou panaché, le Moineau du Japon (ou Capucin domino) est un petit oiseau rond au regard doux qui n'existe qu'en captivité : il descend du Capucin à croupion blanc (Lonchura striata) d'Asie du Sud et d'Asie du Sud-Est, domestiqué en Chine puis au Japon. Sa réputation de « nourrice » vient de sa facilité à couver et élever les petits d'autres espèces, notamment les Diamants de Gould. Calme, sociable et très peu exigeant, il convient parfaitement aux débutants.",
+  "filtres": [
+    "Grégaire",
+    "Granivore",
+    "Diurne"
+  ],
+  "famille": "Estrildidae",
+  "genre": "Lonchura",
+  "milieu": "Oiseaux de cage et de volière",
+  "regne": "Oiseaux",
+  "type": "Moineau du Japon",
+  "image": "images/moineau-du-japon.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Forme domestique élevée en captivité depuis plusieurs siècles ; ancêtre sauvage : Lonchura striata, d'Asie du Sud et du Sud-Est",
+    "biotope": "L'ancêtre sauvage fréquente les prairies, les cultures et les lisières ; la forme domestique vit en cage ou en volière, à des températures douces."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 12 cm",
+    "poids": "15 à 20 g",
+    "esperanceDeVie": "Environ 8 ans",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Aucune différence visible ; le mâle chante (chant discret, en deux notes), la femelle émet un cri plus sec. Le sexage fiable repose sur le chant ou sur un test ADN."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 60 cm de long pour un couple, plus grande pour un groupe ; volière appréciée, avec plusieurs nichoirs.",
+    "temperature": "18 - 25 °C ; craint le froid humide et les courants d'air.",
+    "eclairage": "Lumière naturelle ou éclairage plein spectre, 10 à 12 heures de jour.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé régulièrement.",
+    "equipement": "Perchoirs de diamètres variés, baignoire peu profonde, nichoirs fermés, matériaux de nid (foin, fibres de coco), os de seiche."
+  },
+  "comportement": {
+    "sociabilite": "Très sociable et pacifique : vit en couple ou en petit groupe et dort serré les uns contre les autres. Dans une volière peuplée, il a tendance à s'entasser dans un seul nid et peut gêner la couvaison ou abîmer les œufs.",
+    "tailleGroupe": "Au moins un couple ; un petit groupe dans une volière avec plusieurs nichoirs bien répartis.",
+    "cohabitation": "Cohabite bien avec d'autres estrildidés calmes (diamants mandarins, de Gould) ; il peut couver et nourrir les poussins d'autres espèces (rôle de nourrice)."
+  },
+  "amenagement": "Prévoir un nichoir par couple (entrée de 3 cm environ), des perchoirs variés et des zones calmes. Éviter de surpeupler la volière : les moineaux du Japon dorment et pondent volontiers dans le même nid.",
+  "alimentation": "Granivore : mélange de graines pour exotiques (millet, alpiste, avoine décortiquée), graines germées, légumes verts et fruits en petite quantité ; pâtée aux œufs pendant l'élevage des jeunes. Eau propre à volonté, os de seiche et grit. Éviter l'avocat, le chocolat, la caféine, l'alcool et les aliments gras ou salés.",
+  "reproduction": "La femelle pond en moyenne 5 œufs (de 1 à 8) ; l'incubation commence au 3e œuf et dure 12 à 13 jours selon la source française (jusqu'à 16 jours dans d'autres sources), assurée par les deux parents. Les jeunes sont nourris au nid pendant environ 3 semaines puis deviennent indépendants quelques semaines plus tard.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Johann Alexi",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lonchura_striata_-_Japanisches_M%C3%B6vchen_-_Schwarz_Braun_2_-_Deutscher_Kanarien-_und_Vogelz%C3%BCchterbund_(DKB)_-_Vogelbund_-_Johann_Alexi.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Moineau_du_Japon"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Society_finch"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Japanisches_M%C3%B6vchen"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Lonchura_domestica"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Lonchura_striata_domestica"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/415502"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/finch-care-sheet"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/moineau-du-japon-2.jpg",
+      "legende": "Variété brune et blanche (panachée)",
+      "auteur": "Johann Alexi",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Lonchura_striata_-_Japanisches_M%C3%B6vchen_-_Dunkelbraun_Gescheckt_2_Deutscher_Kanarien-_und_Vogelz%C3%BCchterbund_(DKB)_-_Vogelbund_-_Johann_Alexi.jpg"
+    },
+    "droite": {
+      "image": "images/moineau-du-japon-3.jpg",
+      "legende": "Moineau du Japon brun et crème",
+      "auteur": "Anil Kumar",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Society_Finch.jpg"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "nom": "Tokay",
+  "nomScientifique": "Gekko gecko",
+  "famille": "Gekkonidae",
+  "genre": "Gekko",
+  "milieu": "Reptiles",
+  "climat": "Terrarium tropical",
+  "regne": "Reptiles",
+  "type": "Gecko",
+  "image": "images/tokay.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "acces": "beta",
+  "accroche": "Gris-bleu parsemé de taches orange vif, une mâchoire puissante et un cri sonore qui lui a donné son nom, « to-kay » : le Tokay est l'un des plus grands geckos du monde. Dans les forêts, les plantations et les habitations d'Asie du Sud-Est, il chasse la nuit et se fixe au moindre support grâce à ses lamelles adhésives. Spectaculaire mais mordeur et agressif, il convient aux amateurs expérimentés qui n'attendent pas d'un reptile qu'il se laisse manipuler.",
+  "filtres": [
+    "Territorial",
+    "Insectivore",
+    "Nocturne"
+  ],
+  "origine": {
+    "region": "Asie du Sud et du Sud-Est (de l'Inde à l'Indonésie) ; populations introduites ailleurs",
+    "biotope": "Forêts tropicales, arbres, falaises et habitations humaines ; l'animal passe la journée caché dans une fissure ou un creux d'arbre et sort chasser la nuit."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 25 à 35 cm queue comprise, parfois jusqu'à 40 cm",
+    "esperanceDeVie": "Environ 10 à 25 ans en captivité d'après les sources",
+    "activite": "Nocturne",
+    "dimorphismeSexuel": "Le mâle porte une tête plus massive et une rangée de pores préanaux visibles ; la femelle est plus fine."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium spacieux et haut, avec de nombreux supports verticaux",
+    "temperatureJourChaud": "Point chaud modéré d'environ 30 à 33 °C",
+    "temperatureJourFroid": "Zone plus fraîche d'environ 24 à 27 °C",
+    "temperatureNuit": "Baisse nocturne douce (environ 22 à 25 °C)",
+    "hygrometrie": "Modérée à élevée, avec des pulvérisations régulières",
+    "uvb": "Faible à modéré (éclairage UVB facultatif)",
+    "substrat": "Substrat humide et propre (fibres de coco, terreau) ; écorces et plantes pour grimper."
+  },
+  "comportement": {
+    "sociabilite": "Agressif et territorial : il mord volontiers et ne supporte pas la manipulation.",
+    "tailleGroupe": "Un seul animal par terrarium ; ne jamais loger deux mâles ensemble.",
+    "cohabitation": "La cohabitation est déconseillée, même entre mâle et femelle en dehors de l'accouplement."
+  },
+  "amenagement": "Terrarium tropical avec fonds en liège ou en écorce, de nombreux troncs et plusieurs cachettes en hauteur. La température des deux zones (chaude et fraîche) doit rester stable et maîtrisée.",
+  "alimentation": "Insectivore : insectes de taille adaptée, parfois de petits vertébrés en nature. Des suppléments alimentaires (calcium, vitamines) sont à apporter lorsque cela est nécessaire. Toujours disposer d'eau fraîche.",
+  "reproduction": "Ovipare. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence. Les œufs sont collés sur un support.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture n'est à prévoir dans la nature ; se procurer des sujets nés en élevage, avec leur justificatif d'origine.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des animaux nés en captivité et d'origine légale prouvée : Espèce inscrite à l'annexe II de la CITES (liste étendue en 2019) (annexe B du règlement (CE) n° 338/97) et ne figure pas sur la liste des espèces exotiques envahissantes préoccupantes pour l'Union. Se procurer un justificatif d'acquisition ; la vente et la détention peuvent exiger des documents.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (CE) n° 338/97 (contrôle du commerce des espèces sauvages)",
+        "lien": "https://eur-lex.europa.eu/eli/reg/1997/338/oj"
+      },
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et CITES (statut à confirmer sur Species+ avant tout achat, transport ou vente). D'autres règles nationales, régionales ou locales peuvent exister (déclaration, certificat, capacité) : vérifier auprès des autorités."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "LensOfTheNorth",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:1_month_old_Tokay_gecko.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Gekko_gecko"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Tokay_gecko"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Tokeh"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Gekko_gecko"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Gekko_gecko"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Tokeh"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Gekko_gecko"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2447367"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/34615"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=174050"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Gekko_gecko/"
+      },
+      {
+        "nomSite": "The Reptile Database",
+        "lien": "https://reptile-database.reptarium.cz/species?genus=Gekko&species=gecko"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tokay-2.jpg",
+      "legende": "Tokay, portrait",
+      "auteur": "FaisalZuhri",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gekko_gecko,_Karang_Ranjang,_Taman_Nasional_Ujung_Kulon,_04082014.jpg"
+    },
+    "droite": {
+      "image": "images/tokay-3.jpg",
+      "legende": "Tokay, bouche ouverte (comportement de défense)",
+      "auteur": "MH Herpetology",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Tokay_gecko_(Gekko_gecko)_(cropped).jpg"
+    }
+  }
+}

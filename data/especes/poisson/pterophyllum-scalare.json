@@ -1,0 +1,97 @@
+{
+  "nom": "Scalaire",
+  "nomScientifique": "Pterophyllum scalare",
+  "accroche": "Avec son corps aplati en losange et ses nageoires qui s'élancent comme des voiles, le Scalaire est l'un des cichlidés les plus reconnaissables de l'aquariophilie. Dans les zones inondées de l'Amazonie, sa forme aplatie lui permet de se faufiler entre les racines verticales immergées, à l'abri de la végétation dense. Plus grand et plus territorial qu'il n'y paraît une fois adulte, c'est un poisson pour aquariophiles prêts à lui offrir un bac haut et généreux.",
+  "filtres": [
+    "Territorial",
+    "Couple",
+    "Grégaire",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Pterophyllum",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/scalaire.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Bassin amazonien (Pérou, Colombie, Brésil) et fleuves côtiers des Guyanes (Oyapock, Essequibo)",
+    "biotope": "Rivières lentes et zones inondées (varzea), eaux calmes et souvent ombragées, bordées de racines immergées et de végétation dense."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "12 à 15 cm de long pour environ 20 cm de haut (nageoires comprises)",
+    "esperanceDeVie": "10 ans en moyenne, jusqu'à 15 ans",
+    "zoneDeNage": "Pleine eau, affectionne les zones à végétation verticale (racines, plantes hautes)",
+    "dimorphismeSexuel": "Très difficile à différencier hors période de reproduction ; le tube génital du mâle est pointu, celui de la femelle est arrondi."
+  },
+  "parametresEau": {
+    "volumeMinimum": "300 Litres",
+    "dimensionsBacMin": "Hauteur d'eau minimale de 50 cm indispensable en raison de sa morphologie haute",
+    "temperature": "24 - 30 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 12 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire au stade juvénile, devient territorial en couple à l'âge adulte",
+    "tailleGroupe": "Groupe de 5 à 6 juvéniles pour favoriser la formation naturelle de couples, puis maintien par couple",
+    "cohabitation": "Bon compagnon pour les grands characidés et poissons de fond calmes (Corydoras, Loricariidés). Risque de prédation sur les très petits poissons (Néons juvéniles, micro-crevettes)."
+  },
+  "amenagement": "Plantes à feuilles larges et racines verticales imitant son biotope naturel, bac haut indispensable.",
+  "alimentation": "Omnivore à forte tendance carnivore. Préfère les nourritures congelées et vivantes (vers de vase, artémias, krill) ainsi que des granulés adaptés aux Cichlidés.",
+  "reproduction": "Pondeur sur support dur (feuille large, racine, vitre). Couple généralement stable qui garde et ventile les œufs puis les alevins. Comportement territorial très marqué durant le frai.",
+  "sources": {
+    "photo": {
+      "auteur": "Karelj",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pterophyllum_scalare_1.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/pterophyllum-scalare"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/pterophyllum-scalare"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Scalaire_(poisson)"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Pterophyllum-scalare.html"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-poisson-123-pterophyllum-scalare.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/scalaire-marbre.jpg",
+      "legende": "Variété marbrée",
+      "auteur": "Fish-Hed",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Marble_Angelfish.jpg"
+    },
+    "droite": {
+      "image": "images/scalaire-koi.jpg",
+      "legende": "Variété koï",
+      "auteur": "TrapperFrank",
+      "licence": "CC BY 2.5",
+      "lien": "https://commons.wikimedia.org/wiki/File:Koi_Skalar.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

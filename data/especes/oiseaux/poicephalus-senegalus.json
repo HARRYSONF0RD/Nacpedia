@@ -1,0 +1,125 @@
+{
+  "nom": "Perroquet youyou",
+  "nomScientifique": "Poicephalus senegalus",
+  "accroche": "Tête grise, gilet jaune à orange et dos vert vif : le Perroquet youyou (ou perroquet du Sénégal) est un petit perroquet africain au regard attentif et au tempérament joueur. Dans les savanes d'Afrique de l'Ouest, il vit en couples ou en petites bandes et se nourrit de graines, de fruits et parfois des cultures, ce qui en fait un ravageur local. Intelligent mais sensible, il convient à un propriétaire déjà expérimenté et disponible.",
+  "filtres": [
+    "Couple",
+    "Omnivore",
+    "Diurne"
+  ],
+  "famille": "Psittacidae",
+  "genre": "Poicephalus",
+  "milieu": "Perruches et perroquets",
+  "regne": "Oiseaux",
+  "type": "Perroquet youyou",
+  "image": "images/perroquet-youyou.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Afrique de l'Ouest (du Sénégal et de la Gambie jusqu'au Cameroun et au Tchad)",
+    "biotope": "Savanes arborées, forêts claires, mangroves et cultures ; il vit en couples ou en petites bandes de 10 à 20 individus."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 23 cm (20 à 26 cm)",
+    "poids": "Environ 120 à 170 g",
+    "esperanceDeVie": "25 à 30 ans à l'état sauvage ; jusqu'à 50 ans en captivité",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Pas de différence visible ; un test ADN est nécessaire pour déterminer le sexe. Selon la sous-espèce, le gilet est jaune (nominale) ou rouge-orangé (versteri)."
+  },
+  "parametresHabitat": {
+    "logement": "Cage d'au moins 80 × 60 × 100 cm pour un oiseau ; volière à privilégier avec du vol libre quotidien.",
+    "temperature": "18 - 28 °C ; craint les courants d'air et le froid prolongé.",
+    "eclairage": "Lumière naturelle ou éclairage plein spectre avec UV ; 10 à 12 heures de jour et nuit calme et sombre.",
+    "substrat": "Fond lavable (papier, litière pour oiseaux), changé tous les jours.",
+    "equipement": "Perchoirs de diamètres variés, cordes, jouets à ronger et à démonter, hutte pour dormir, bain ou brumisation."
+  },
+  "comportement": {
+    "sociabilite": "Gai et joueur, plus calme que d'autres perroquets mais capable de bruit ; il s'attache fortement à une personne et peut devenir jaloux de l'entourage. À l'état sauvage il vit en couples ou en petites bandes.",
+    "tailleGroupe": "Un oiseau avec un propriétaire présent, ou un couple en volière ; l'ennui entraîne cris ou arrachage des plumes.",
+    "cohabitation": "Déconseillée avec les petites espèces ; possible avec d'autres perroquets de taille proche dans une grande volière."
+  },
+  "amenagement": "Volière ou grande cage avec jouets renouvelés régulièrement (bois, papier, cordes), perchoirs naturels et coin de repos à l'abri des regards. Prévoir du vol libre quotidien dans une pièce sécurisée.",
+  "alimentation": "Omnivore : base de granulés de qualité, complétée par des graines (en faible quantité), des légumes, des fruits frais, des noix et des herbes. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits.",
+  "reproduction": "La femelle pond généralement 1 à 4 œufs (2 à 4 en moyenne), couvés 25 à 28 jours par elle seule ; les jeunes quittent le nid vers 9 semaines environ. Le nichoir est un nichoir en bois de 30 × 30 × 45 cm environ.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe (sauf formes domestiques) : aucune capture n'est à prévoir dans la nature ; se procurer des oiseaux nés en élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne pour des oiseaux nés en captivité : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union, mais inscrite à l'annexe II de la CITES (annexe B du règlement (CE) n° 338/97, les perroquets étant inscrits en bloc depuis 1981). Se procurer des oiseaux bagués ou identifiés, accompagnés d'un justificatif d'origine.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Bigmacthealmanac",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Parrot_in_conservatory.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Perroquet_youyou"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Senegal_parrot"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Senegalpapagei"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Poicephalus_senegalus"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Poicephalus_senegalus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2479964"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/19052"
+      },
+      {
+        "nomSite": "ITIS (Integrated Taxonomic Information System)",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=177618"
+      },
+      {
+        "nomSite": "Animal Diversity Web (Université du Michigan)",
+        "lien": "https://animaldiversity.org/accounts/Poicephalus_senegalus/"
+      },
+      {
+        "nomSite": "eBird (Cornell Lab of Ornithology)",
+        "lien": "https://ebird.org/species/senpar"
+      },
+      {
+        "nomSite": "Oiseaux.net",
+        "lien": "https://www.oiseaux.net/oiseaux/perroquet.youyou.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/perroquet-youyou-2.jpg",
+      "legende": "Perroquet youyou",
+      "auteur": "Linita Kappetijn",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Poicephalus_senegalus,_Butterfly_World,_Klapmuts.jpg"
+    },
+    "droite": {
+      "image": "images/perroquet-youyou-3.jpg",
+      "legende": "Portrait",
+      "auteur": "H. Zell",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Poicephalus_senegalus_-_Vogelburg_Weilrod_01.jpg"
+    }
+  }
+}

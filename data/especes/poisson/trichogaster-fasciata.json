@@ -1,0 +1,112 @@
+{
+  "nom": "Gourami rayé",
+  "nomScientifique": "Trichogaster fasciata",
+  "famille": "Osphronemidae",
+  "genre": "Trichogaster",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/gourami-raye.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Dix à douze bandes verticales bleutées sur un corps brun-vert, une nageoire anale bleu turquoise bordée de rouge chez le mâle : le Gourami rayé est le plus grand des gouramis du genre Trichogaster. Il vit dans les eaux lentes et envahies de plantes du sous-continent indien, rizières et canaux compris, et respire l'air libre grâce à son labyrinthe. Paisible et robuste, il convient à un bac de communauté calme, bien planté et couvert.",
+  "filtres": [
+    "Couple",
+    "Surface",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud — Pakistan, Inde, Népal, Bangladesh et Myanmar (population largement disséminée par l'homme, notamment par la riziculture)",
+    "biotope": "Eaux lentes, souvent couvertes de végétation de surface : plaines inondables, deltas, canaux calmes et rizières."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 10 cm (SL) ; 12 à 12,5 cm de longueur totale selon FishBase et Wikipédia (DE)",
+    "esperanceDeVie": "Non précisée par les sources consultées",
+    "zoneDeNage": "Surface et mi-hauteur",
+    "dimorphismeSexuel": "Le mâle est bien plus coloré, avec des nageoires dorsale et anale pointues et une anale turquoise bordée de rouge ; la femelle est plus terne, aux nageoires arrondies."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 70 litres pour un couple",
+    "dimensionsBacMin": "Bac d'au moins 75 × 30 cm",
+    "temperature": "21 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, mais un peu agressif à la ponte ; les mâles se battent entre eux dans un petit bac.",
+    "tailleGroupe": "Un couple, ou un mâle avec plusieurs femelles dans un grand bac.",
+    "cohabitation": "Avec des espèces tranquilles qui ne lui ressemblent pas trop : rasboras, danios, barbus, loches, petits silures bagridés. À éviter avec le gourami à grosses lèvres (Trichogaster labiosa), avec lequel il peut s'hybrider."
+  },
+  "amenagement": "Bac calme et très planté avec beaucoup de plantes flottantes pour l'ombre, racines et branches, fond sombre si possible ; peu de courant ; couvercle car il respire l'air de surface.",
+  "alimentation": "Omnivore peu difficile : paillettes et granulés de qualité, complétés régulièrement d'aliments vivants ou surgelés pour de belles couleurs.",
+  "reproduction": "Construit un nid de bulles sous les plantes flottantes ; bac de ponte séparé peu profond (15 à 20 cm), très bien couvert car les alevins ont besoin d'air chaud et humide pour développer leur labyrinthe ; 500 à 1000 œufs ; le mâle garde le nid (retirer la femelle) ; éclosion en 24 à 36 heures ; alevins nageant librement au bout de 3 jours environ.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Sandipan Das",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichogaster_fasciata_179813241.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Trichogaster_fasciata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Trichogaster_fasciata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gestreifter_Fadenfisch"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Trichogaster_fasciata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Trichogaster_fasciata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5788257"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/114372"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/trichogaster-fasciata/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Trichogaster-fasciata.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-raye-2.jpg",
+      "legende": "Trichogaster fasciata",
+      "auteur": "Rejoice Gassah",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Trichogaster_fasciata_68167544.jpg"
+    },
+    "droite": {
+      "image": "images/gourami-raye-3.jpg",
+      "legende": "Trichogaster fasciata",
+      "auteur": "Bloch, Marcus Elieser; Hennig, J. F.; Schneider, Johann Gottlob",
+      "licence": "Public domain",
+      "lien": "https://commons.wikimedia.org/wiki/File:M.E._Blochii_..._Systema_ichthyologiae_iconibus_CX_illustratum_(Plate_36)_(6005475165).jpg"
+    }
+  }
+}

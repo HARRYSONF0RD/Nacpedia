@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Wiki Reptiles</title>
+    <link rel="preload" href="polices/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="polices/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script src="transition.js"></script>
+    <link rel="stylesheet" href="style.css?v=verif4">
+    <link rel="stylesheet" href="habillage-wiki.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#3f5f4a">
+    <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
+    <link rel="apple-touch-icon" href="pwa/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Nacpedia">
+    <script src="pwa.js" defer></script>
+</head>
+<body data-theme="terrariophilie">
+    <a class="skip-link" href="#poissons-container">Aller aux fiches</a>
+    <!-- Vue 1 : Liste principale -->
+    <div id="vue-liste">
+        <header class="site-header">
+            <a href="index.html" class="retour-portail">← Portail</a>
+            <p class="eyebrow">Encyclopédie terrariophile · reptiles</p>
+            <h1>Wiki Reptiles</h1>
+            <p class="subtitle">Geckos, lézards, caméléons… — terrarium, conditions générales de maintenance, alimentation et plus.</p>
+        </header>
+        <div id="barre-outils">
+            <button type="button" id="btn-filtres" class="btn-filtres" aria-expanded="false" aria-controls="panneau-filtres"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg> Filtres <span class="compteur-filtres"></span></button>
+            <div id="barre-recherche-wrapper">
+                <svg class="ico-recherche" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" id="barre-recherche" aria-label="Rechercher une espèce" placeholder="Rechercher une espèce (tolère les fautes de frappe)..." autocomplete="off">
+            </div>
+        </div>
+        <div id="panneau-filtres" class="panneau-filtres" hidden></div>
+        <div id="filtre-actif-ligne" style="display:none;">
+            <span id="filtre-actif-texte"></span>
+            <button type="button" id="filtre-actif-reset">Réinitialiser</button>
+        </div>
+        <p id="recherche-info"></p>
+        <div id="poissons-container"></div>
+    </div>
+
+    <!-- Vue 2 : Page détaillée (cachée au départ) -->
+    <div id="vue-detail" style="display: none;">
+        <button id="btn-retour">← Retour à la liste</button>
+        <div id="poisson-detail-content"></div>
+    </div>
+
+    <script>
+        window.SOURCES_DONNEES = ['donnees/terrarium.json'];
+    </script>
+    <script src="app.js?v=verif4" defer></script>
+    <script src="beta.js" defer></script>
+</body>
+</html>

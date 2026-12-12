@@ -1,0 +1,98 @@
+{
+  "nom": "Oscar",
+  "nomScientifique": "Astronotus ocellatus",
+  "accroche": "Avec son regard vif et sa façon de suivre du regard la personne qui le nourrit, l'Oscar est souvent considéré comme le cichlidé le plus intelligent et le plus attachant de l'aquariophilie. Dans les grandes rivières d'Amazonie et d'Orénoque, il peut dépasser les 35 cm et vivre plus de 15 ans, réaménageant sans cesse son territoire en déplaçant pierres et plantes. Fascinant mais extrêmement imposant à l'âge adulte, il est réservé à de très grands bacs et aux aquariophiles expérimentés.",
+  "filtres": [
+    "Solitaire",
+    "Territorial",
+    "Couple",
+    "Pleine eau",
+    "Fond",
+    "Carnivore"
+  ],
+  "famille": "Cichlidae",
+  "genre": "Astronotus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/oscar.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Bassins de l'Amazone, de l'Orénoque et de l'Oyapock (Amérique du Sud)",
+    "biotope": "Eaux calmes et profondes, zones de remous le long des berges, fond de végétation et de bois."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "25 à 35 cm en aquarium, jusqu'à 45 cm",
+    "esperanceDeVie": "10 à 20 ans",
+    "zoneDeNage": "Pleine eau et fond",
+    "dimorphismeSexuel": "Très difficile à différencier, aucun critère fiable hors sondage vétérinaire."
+  },
+  "parametresEau": {
+    "volumeMinimum": "500 Litres (pour un individu adulte)",
+    "dimensionsBacMin": "Très grand volume indispensable, décor robuste",
+    "temperature": "23 - 27 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Territorial et intelligent, reconnaît son propriétaire",
+    "tailleGroupe": "Maintien en solitaire ou en couple dans un très grand volume",
+    "cohabitation": "Réservé à un bac spécifique avec d'autres grands cichlidés robustes. Incompatible avec les petits poissons (prédation quasi systématique) et les plantes (déterrées)."
+  },
+  "amenagement": "Décor robuste et bien fixé (l'Oscar réaménage régulièrement son bac), filtration puissante, peu de plantes sauf très résistantes et lestées.",
+  "alimentation": "Omnivore à forte tendance carnivore. Granulés pour grands cichlidés, proies vivantes ou congelées. Éviter le tout-poisson « feeder » pour des raisons sanitaires.",
+  "reproduction": "Pondeur sur support dur. Couple monogame très protecteur envers le frai et les alevins.",
+  "sources": {
+    "photo": {
+      "auteur": "Clément Bardot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Oscar_fish_(Astronotus_ocellatus).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/astronotus-ocellatus"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/astronotus-ocellatus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Oscar_(poisson)"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Astronotus-ocellatus.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Oscar_(fish)"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/oscar-rouge.jpg",
+      "legende": "Variété rouge",
+      "auteur": "Mazapura",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Astronotus_ocellatus_RED_OSCAR_2.jpg"
+    },
+    "droite": {
+      "image": "images/oscar-albinos.jpg",
+      "legende": "Variété albinos",
+      "auteur": "Citron",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Astronotus_ocellatus_albinos.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

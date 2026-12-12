@@ -1,0 +1,113 @@
+{
+  "nom": "Cétoine à bordure",
+  "nomScientifique": "Pachnoda marginata",
+  "famille": "Scarabaeidae",
+  "genre": "Pachnoda",
+  "milieu": "Invertébrés",
+  "climat": "Terrarium tropical",
+  "regne": "Invertébrés",
+  "type": "Coléoptère",
+  "image": "images/cetoine-a-bordure.jpg",
+  "niveauDifficulte": "Débutant",
+  "acces": "beta",
+  "accroche": "Jaune et noire, avec des bandes sombres sur le thorax et les élytres : la Cétoine à bordure est un coléoptère africain très coloré. Dans les savanes d'Afrique de l'Ouest et du Sud, l'adulte se nourrit de fruits mûrs et de nectar tandis que la larve se développe dans la matière végétale en décomposition. Facile à élever et inoffensive, elle convient aux débutants et à l'observation en terrarium.",
+  "filtres": [
+    "Grégaire",
+    "Omnivore",
+    "Diurne"
+  ],
+  "origine": {
+    "region": "Afrique tropicale (de l'Afrique de l'Ouest à l'Afrique de l'Est)",
+    "biotope": "Savanes arborées et zones herbeuses ; l'adulte butine les fruits et les fleurs, la larve vit dans le substrat en décomposition."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 20 à 30 mm pour l'adulte ; la larve peut atteindre environ 60 mm",
+    "esperanceDeVie": "Adulte vivant quelques mois ; la larve se développe en plusieurs mois",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Faible : la femelle est un peu plus ronde ; le mâle a le ventre légèrement aplati. Le sexage demande de regarder de près."
+  },
+  "parametresTerrarium": {
+    "dimensionsTerrariumMin": "Terrarium de taille moyenne avec une couche épaisse de substrat",
+    "temperature": "Température chaude et stable, de l'ordre de 23 à 30 °C",
+    "hygrometrie": "Modérée avec substrat légèrement humide",
+    "lumiere": "Lumière naturelle",
+    "substrat": "Mélange de terre, de feuilles et de bois décomposé pour les larves."
+  },
+  "comportement": {
+    "sociabilite": "Paisible et sociable ; vit en petits groupes.",
+    "tailleGroupe": "Peut être gardée en petite colonie.",
+    "cohabitation": "Compatible avec d'autres coléoptères paisibles ; éviter les prédateurs."
+  },
+  "amenagement": "Terrarium avec épais substrat de terre et de feuilles, branches ou écorces pour grimper et zones plus humides. Une aération suffisante évite les moisissures.",
+  "alimentation": "Adulte : fruits mûrs (banane, mangue, melon), gelées sucrées ; larve : matière végétale en décomposition et compost. De l'eau est apportée par humidification du substrat.",
+  "reproduction": "Holométabole : œuf, larve, nymphe puis adulte. La reproduction n'a lieu que si un mâle et une femelle sont mis en présence ; la femelle pond dans le sol humide.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des insectes issus d'élevage.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union ; aucune interdiction de détention relevée dans nos vérifications (statut CITES à confirmer sur Species+ avant tout achat, transport ou vente).",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Rudolphous",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Artis_-_Pachnoda_marginata_20180519_142717.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Pachnoda_marginata"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Pachnoda_marginata"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Kongo-Rosenk%C3%A4fer"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Pachnoda_marginata"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Pachnoda_marginata"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pachnoda_marginata"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/1081779"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/120600"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cetoine-a-bordure-2.jpg",
+      "legende": "Cétoine à bordure",
+      "auteur": "Ltshears",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:TaxicabBeetle_PachnodaPeregrina.jpg"
+    },
+    "droite": {
+      "image": "images/cetoine-a-bordure-3.jpg",
+      "legende": "Cétoine à bordure sur une fleur",
+      "auteur": "Nhobgood Nick Hobgood",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pachnoda_marginata_peregrina_(Congo_chafer).jpg"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "nom": "Arc-en-ciel rouge",
+  "nomScientifique": "Glossolepis incisus",
+  "famille": "Melanotaeniidae",
+  "genre": "Glossolepis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/arc-en-ciel-rouge.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Le mâle adulte du poisson arc-en-ciel rouge arbore un corps haut et cramoisi, couleur qu'il ne développe pas du tout chez la femelle. Dans le lac Sentani et les eaux voisines de Nouvelle-Guinée occidentale, il vit en bancs. Paisible mais très vif, il se plaît dans un bac long, planté et bien oxygéné, en groupe d'au moins six à huit individus.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Océanie — Nouvelle-Guinée (lac Sentani et eaux voisines)",
+    "biotope": "Le lac Sentani et les eaux environnantes."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 15 cm (environ 12 cm en général)",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Pleine eau",
+    "dimorphismeSexuel": "Seuls les mâles développent la couleur rouge et un dos plus haut en grandissant ; à plus basse température, tous les mâles peuvent devenir rouges, alors qu'en eau plus chaude seuls les dominants le font."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 110 litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 30 × 30 cm",
+    "temperature": "24 - 29 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "10 - 20 °dGH",
+    "kh": "Non précisé"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible mais peut gêner les petits poissons lents par ses mouvements rapides ; timide si le groupe est trop petit.",
+    "tailleGroupe": "Banc d'au moins 6 à 8 individus.",
+    "cohabitation": "Avec d'autres poissons arc-en-ciel de taille comparable, des characidés, des danios, des barbus et des Corydoras."
+  },
+  "amenagement": "Bac planté avec de grands espaces de nage et un courant doux.",
+  "alimentation": "Omnivore peu difficile : aliments secs de qualité, complétés régulièrement par des aliments vivants ou surgelés pour la couleur.",
+  "reproduction": "Pondeur de type dispersion d'œufs : plantes à feuilles fines, mousses ou mops de ponte ; éclosion en 7 jours environ ; reproduction assez facile en bac séparé.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Chrumps",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Glossolepis_incisus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Glossolepis_incisus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Red_rainbowfish"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Lachsroter_Regenbogenfisch"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Glossolepis_incisus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Glossolepis_incisus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Glossolepis_incisus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5214486"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/101498"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=630732"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3GDQ8"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/glossolepis-incisus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Glossolepis-incisus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1018277"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/arc-en-ciel-rouge-2.jpg",
+      "legende": "Glossolepis incisus",
+      "auteur": "Hectonichus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Melanotaeniidae_-_Glossolepis_incisus.JPG"
+    },
+    "droite": {
+      "image": "images/arc-en-ciel-rouge-3.jpg",
+      "legende": "Glossolepis incisus",
+      "auteur": "Emőke Dénes",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hal_-_Glossolepis_incisus_-_1.jpg"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "nom": "Vallisnérie spiralée",
+  "nomScientifique": "Vallisneria spiralis",
+  "famille": "Hydrocharitaceae",
+  "genre": "Vallisneria",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-vallisneria-spiralis.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses longs rubans souples, vert clair à rougeâtres, ondulent dans le courant comme de l'herbe sous l'eau. La vallisnérie spiralée vit dans les eaux douces tropicales et subtropicales du monde entier, et progresse même vers le nord de l'Europe avec le réchauffement. Son nom vient de la tige spiralée qui ramène le fruit vers le fond après la pollinisation ; en aquarium elle forme vite un rideau dense à l'arrière.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière modérée",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Régions tropicales et subtropicales du monde, sud de l'Europe, Asie, Afrique du Nord",
+    "biotope": "Eaux calmes ou à faible courant, lacs, étangs et rivières, où elle forme des herbiers."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "30 à 100 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Arrière-plan, bords et côtés",
+    "modeDeCroissance": "Rubans linéaires émis depuis un rhizome, se multiplient par stolons"
+  },
+  "parametresEau": {
+    "temperature": "15 - 30 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 18 °dGH",
+    "kh": "4 - 12 °dKH",
+    "lumiere": "Modérée à forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ; ne pas enterrer le collet.",
+    "fixation": "Libre dans le substrat",
+    "taille": "Couper les feuilles trop longues en surface ou éclaircir les touffes ; supprimer les rubans jaunis."
+  },
+  "compatibilite": "Parfaite avec les poissons vivipares, cichlidés et poissons de fond ; certains poissons herbivores la grignotent.",
+  "fertilisation": "Aime l'eau dure et riche ; engrais racinaire et fer.",
+  "multiplication": "Stolons produisant de nouvelles plantes ; séparer les jeunes plants enracinés.",
+  "sources": {
+    "photo": {
+      "auteur": "Lamiot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vallisn%C3%A9rie_Vallisneria_spiralis_Brant%C3%B4me-Dronne_2014_2.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/vallisneria-spiralis"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Vallisneria_spiralis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Vallisneria_spiralis"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Vallisneria_spiralis"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7FDNP"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2865526"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=38952"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/355819"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-vallisneria-spiralis-2.jpg",
+      "legende": "Vallisneria spiralis",
+      "auteur": "Lamiot",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vallisn%C3%A9rie_Vallisneria_spiralis_Brant%C3%B4me-Dronne_2014_4.JPG"
+    },
+    "droite": {
+      "image": "images/plante-vallisneria-spiralis-3.jpg",
+      "legende": "Vallisneria spiralis",
+      "auteur": "White, Mike",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vallisneria_spiralis_L._(AM_AK337227).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "nom": "Barbus de Sumatra",
+  "nomScientifique": "Puntigrus tetrazona",
+  "accroche": "Rayé de bandes noires sur fond orangé comme un petit tigre aquatique, le Barbus de Sumatra est aussi réputé pour son tempérament vif et joueur — parfois un peu trop pour les poissons aux nageoires longues. Dans les rivières à courant modéré de Sumatra, il vit en bancs dynamiques qui patrouillent sans relâche à la recherche de nourriture. Maintenu en groupe suffisant, son énergie se dirige vers ses congénères plutôt que vers ses colocataires de bac.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Puntigrus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/barbus-sumatra.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud-Est — Sumatra (Indonésie), Bornéo selon certaines sources",
+    "biotope": "Rivières et ruisseaux à courant modéré, eaux claires à troubles, fond sableux ou riche en humus, végétation en berges."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 7 cm",
+    "esperanceDeVie": "5 à 7 ans",
+    "zoneDeNage": "Mi-hauteur, très actif et vif",
+    "dimorphismeSexuel": "Femelle plus grande et ventrue ; museau du mâle souvent teinté d'un rouge plus vif."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "100 x 40 x 40 cm, bac long pour exprimer sa nature dynamique",
+    "temperature": "22 - 26 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 19 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et vif, réputé mordeur de nageoires si maintenu en groupe insuffisant",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus indispensable pour diluer son agressivité intraspécifique naturelle ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Attention : peut mordiller les nageoires des poissons lents aux voiles amples (Scalaires, Combattants, Guppys) si le banc est trop petit. Compatible avec Danios, Corydoras et autres poissons actifs maintenus en groupe suffisant."
+  },
+  "amenagement": "Zone de nage dégagée bordée de végétation, bon courant, décor varié pour diluer la hiérarchie du groupe.",
+  "alimentation": "Omnivore peu exigeant. Paillettes, granulés, compléments vivants ou congelés (vers de vase, artémias).",
+  "reproduction": "Pondeur disperseur sans soin parental, parmi la végétation fine. Les adultes doivent être retirés après la ponte pour éviter qu'ils ne mangent leurs propres œufs.",
+  "sources": {
+    "photo": {
+      "auteur": "Ingvar-fed",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Puntius_tetrazona_(Tiger_Barb)_05May2010.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/puntigrus-tetrazona"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/puntigrus-tetrazona"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Puntigrus_tetrazona"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Puntigrus-tetrazona.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Tiger_barb"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/barbus-sumatra-vert.jpg",
+      "legende": "Variété verte",
+      "auteur": "Debivort",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Green_tiger_barb.jpg"
+    },
+    "droite": {
+      "image": "images/barbus-sumatra-banc.jpg",
+      "legende": "Forme sauvage",
+      "auteur": "SuperJew",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Sumatra_Barbs.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

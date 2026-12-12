@@ -1,0 +1,91 @@
+{
+  "nom": "Chaîne gazon naine",
+  "nomScientifique": "Eleocharis parvula",
+  "famille": "Cyperaceae",
+  "genre": "Eleocharis",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes de premier plan",
+  "image": "images/plante-eleocharis-parvula-3.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Plus courte et plus fine que sa grande cousine la Chaîne gazon, la Chaîne gazon naine ne dépasse souvent pas 5 cm et forme une pelouse miniature du plus bel effet au premier plan. Présente de façon dispersée en Europe, dans les Amériques et en Asie, souvent dans des marais côtiers saumâtres, elle colonise un bac planté en émettant des stolons juste sous la surface du substrat, un peu comme un vrai gazon qui s'étend par ses racines. Increvable et peu exigeante, elle n'a même pas besoin de CO2 pour former un tapis net et régulier.",
+  "filtres": [
+    "Premier plan",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Europe, Amériques et Asie, de façon dispersée (Amérique du Nord, Cuba, Venezuela, Brésil, Japon, Java, Vietnam…)",
+    "biotope": "Marais et vasières côtiers, souvent saumâtres ou salés ; s'adapte à l'eau douce en aquarium."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 10 cm après deux mois",
+    "vitesseCroissance": "Modérée à rapide",
+    "positionBac": "Premier plan",
+    "modeDeCroissance": "Tiges fines et courtes en touffe dense, se propage par stolons proches de la plante mère"
+  },
+  "parametresEau": {
+    "temperature": "18 - 28 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 10 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou gravier fin, petites touffes plantées à 2-3 cm d'écart",
+    "fixation": "Libre dans le substrat",
+    "taille": "Tonte régulière pour maintenir un tapis court et uniforme"
+  },
+  "compatibilite": "Excellent choix pour un bac low-tech débutant. Compatible avec la quasi-totalité des poissons et crevettes d'eau douce.",
+  "fertilisation": "Besoins faibles à modérés, le CO2 favorise une croissance plus dense mais n'est pas indispensable.",
+  "multiplication": "Division des touffes ; stolons courts formant rapidement une mosaïque compacte autour de la plante mère.",
+  "sources": {
+    "photo": {
+      "auteur": "andrey zharkikh",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:2015.08.22_11.07.01_IMG_0255_-_Flickr_-_andrey_zharkikh.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Tropica",
+        "lien": "https://tropica.com/en/plants/plantdetails/4572/4572"
+      },
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/eleocharis-parvulus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, pas de fiche FR dédiée)",
+        "lien": "https://en.wikipedia.org/wiki/Eleocharis_parvula"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zwerg-Sumpfsimse"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-eleocharis-parvula.jpg",
+      "legende": "Eleocharis parvula",
+      "auteur": "Robert H. Mohlenbrock, USDA NRCS",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Eleocharis_parvula_NRCS-1.jpg"
+    },
+    "droite": {
+      "image": "images/plante-eleocharis-parvula-2.jpg",
+      "legende": "Eleocharis parvula",
+      "auteur": "Robert H. Mohlenbrock, USDA NRCS",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Eleocharis_parvula_NRCS-2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce indigène en Europe : prélèvement dans la nature autorisé, sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

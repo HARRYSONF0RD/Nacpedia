@@ -1,0 +1,109 @@
+{
+  "nom": "Fougère d'eau",
+  "nomScientifique": "Ceratopteris thalictroides",
+  "famille": "Pteridaceae",
+  "genre": "Ceratopteris",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-ceratopteris.jpg",
+  "niveauDifficulte": "Débutant",
+  "accroche": "Ses frondes finement découpées, d'un vert tendre, rappellent des bois de cerf, d'où son nom philippin de « fougère-corne ». La fougère d'eau est répandue dans les régions tropicales et subtropicales du monde entier, plantée ou flottante. Rapide et peu exigeante, elle produit des plantules sur ses feuilles et peut être un excellent refuge pour les alevins.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Flottante",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Régions tropicales et subtropicales du monde entier",
+    "biotope": "Marais, rizières et eaux douces calmes ; fougère amphibie qui pousse enracinée ou flottante."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 40 cm",
+    "vitesseCroissance": "Rapide",
+    "positionBac": "Plan intermédiaire ou flottante",
+    "modeDeCroissance": "Frondes découpées en rosette, plantules sur les feuilles"
+  },
+  "parametresEau": {
+    "temperature": "20 - 30 °C",
+    "pH": "5.5 - 7.5",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 10 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Substrat nutritif ou flottante sans racine enterrée.",
+    "fixation": "Libre dans le substrat ou flottante en surface",
+    "taille": "Éclaircir les rosettes denses ; retirer les frondes abîmées."
+  },
+  "compatibilite": "Très bonne en bac communautaire ; certains herbivores la mangent.",
+  "fertilisation": "Besoins faibles à modérés ; engrais liquide possible.",
+  "multiplication": "Plantules qui se forment sur les frondes, séparées et replantées.",
+  "sources": {
+    "photo": {
+      "auteur": "Alians PL",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Alians_PL,WaterFern-CeratopterisThalictroides,IMG_0055,31-01-2020.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/plants/ceratopteris-thalictroides"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Ceratopteris_thalictroides"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Ceratopteris_thalictroides"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Ceratopteris_thalictroides"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/SPM5"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2651586"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=17958"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/160357"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-ceratopteris-2.jpg",
+      "legende": "Ceratopteris thalictroides",
+      "auteur": "chiuluan",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratopteris_thalictroides_59722694.jpg"
+    },
+    "droite": {
+      "image": "images/plante-ceratopteris-3.jpg",
+      "legende": "Ceratopteris thalictroides",
+      "auteur": "chiuluan",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Ceratopteris_thalictroides_91776591.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

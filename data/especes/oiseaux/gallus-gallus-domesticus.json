@@ -1,0 +1,117 @@
+{
+  "nom": "Poule naine",
+  "nomScientifique": "Gallus gallus domesticus",
+  "accroche": "Petite poule au plumage soyeux, bouclé, huppé, barbu ou barré selon la race, la poule naine (ou bantam) est un oiseau d'ornement et de compagnie depuis des siècles. Toutes descendent de la Poule bankiva (Gallus gallus), un gallinacé d'Asie du Sud-Est ; les premiers sujets de petite taille venaient de Bantam (Banten), à Java, d'où leur nom anglais. Docile, peu encombrante et facile à élever, elle convient aux débutants disposant d'un petit jardin et de voisins patients vis-à-vis du coq.",
+  "filtres": [
+    "Grégaire",
+    "Omnivore",
+    "Diurne"
+  ],
+  "famille": "Phasianidae",
+  "genre": "Gallus",
+  "milieu": "Autres oiseaux",
+  "regne": "Oiseaux",
+  "type": "Poule naine",
+  "image": "images/poule-naine.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Forme domestique élevée dans le monde entier ; ancêtre sauvage : Poule bankiva (Gallus gallus), d'Asie du Sud et du Sud-Est",
+    "biotope": "L'ancêtre sauvage vit dans les forêts claires, les lisières et les bambouseraies ; la forme domestique est élevée en basse-cour, dans un poulailler avec un parcours extérieur."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Variable selon la race, nettement plus petite qu'une poule de grande race",
+    "poids": "500 à 600 g pour les plus petites races (Sérama, Bantam) jusqu'à environ 1,8 kg pour les plus grosses (nains malais)",
+    "esperanceDeVie": "Environ 5 à 8 ans (estimation d'éleveurs ; variable selon la race et les soins)",
+    "activite": "Diurne",
+    "dimorphismeSexuel": "Le coq est plus grand, avec une crête, des barbillons et des plumes de queue plus développés ; la poule a un plumage souvent plus discret. Chez certaines races (Soie, Pékin) la différence est plus subtile."
+  },
+  "parametresHabitat": {
+    "logement": "Poulailler de 0,2 à 0,3 m² par poule naine (au moins 2 à 3 poules), avec perchoirs et pondoirs ; un parcours extérieur grillagé (maille de 2 cm) et couvert pour se protéger des prédateurs.",
+    "temperature": "Supporte le froid sec (jusqu'à 0 °C et en dessous) et la chaleur modérée ; optimum 18 - 24 °C ; abri contre le vent, l'humidité et les prédateurs.",
+    "eclairage": "Lumière du jour ; en hiver, un éclairage de 14 à 16 heures de lumière artificielle peut maintenir la ponte.",
+    "substrat": "Litière de copeaux ou de paille sèche, changée régulièrement ; bain de poussière dans un coin du parcours.",
+    "equipement": "Perchoir à 40-60 cm du sol, un pondoir pour trois à quatre poules, mangeoire et abreuvoir surélevés, bac à sable ou cendre pour les bains de poussière."
+  },
+  "comportement": {
+    "sociabilite": "Sociable et hiérarchisée : les poules établissent un ordre de picorage au sein du groupe. Le coq protège le groupe et chante ; il peut être gênant en zone résidentielle.",
+    "tailleGroupe": "Au moins trois poules (cinq à six idéalement) ; un coq n'est pas nécessaire pour la ponte.",
+    "cohabitation": "Possible avec des poules de race compatible ; mettre en quarantaine tout nouvel arrivant pendant au moins 10 jours."
+  },
+  "amenagement": "Poulailler sec, aéré, avec perchoirs, pondoirs garnis de paille et parcours extérieur sécurisé (grillage enterré de 15 cm et haut de 1,80 m environ). Un jardin sans prédateurs (renards, rapaces, chiens) est essentiel.",
+  "alimentation": "Omnivore : aliment complet pour poules pondeuses (granulés ou miettes), complété par des grains (blé, maïs concassé), de la verdure, des insectes, des restes de légumes et des coquilles d'huître. Aliment « démarrage » pour les poussins, « croissance » de 6 à 16 semaines, puis « pondeuse » après 16 semaines. Toxiques : avocat, chocolat, oignon cru, restes très salés ou moisis.",
+  "reproduction": "La ponte démarre vers 18 à 24 semaines ; les races naines d'origine pondent environ 25 à 40 œufs par an, les réductions de grandes races jusqu'à 180. Les œufs sont couvés environ 21 jours ; certaines races (Soie, Pékin) sont de très bonnes couveuses. Les poussins sont nidifuges.",
+  "acces": "beta",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce domestique : aucune capture dans la nature (oiseaux d'élevage uniquement).",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce domestique. Des règles locales (urbanisme, bruit du coq, nombre d'animaux) et des obligations sanitaires (recensement des volailles, mise à l'abri en période d'influenza aviaire) peuvent s'appliquer : se renseigner auprès de la mairie et des services vétérinaires.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Amélie Tsaag Valren",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Coq_Sebright_-_jardin_botanique_de_Tours.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Poule_naine"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Bantam_%28poultry%29"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Zwerghuhn"
+      },
+      {
+        "nomSite": "PetMD",
+        "lien": "https://www.petmd.com/bird/chicken-care-sheet"
+      },
+      {
+        "nomSite": "Wikipédia (FR) — Poule bankiva (ancêtre)",
+        "lien": "https://fr.wikipedia.org/wiki/Poule_bankiva"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Krielkip"
+      },
+      {
+        "nomSite": "Wikispecies (Gallus gallus)",
+        "lien": "https://species.wikimedia.org/wiki/Gallus_gallus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/9457155"
+      },
+      {
+        "nomSite": "iNaturalist (Gallus gallus)",
+        "lien": "https://www.inaturalist.org/taxa/882"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/poule-naine-2.jpg",
+      "legende": "Poule Soie naine",
+      "auteur": "Benjamint444",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Silky_bantam.jpg"
+    },
+    "droite": {
+      "image": "images/poule-naine-3.jpg",
+      "legende": "Coq nain du Tournaisis",
+      "auteur": "Lentys",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:CoqNaineduTournaisis.jpg"
+    }
+  }
+}

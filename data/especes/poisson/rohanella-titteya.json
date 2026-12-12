@@ -1,0 +1,96 @@
+{
+  "nom": "Barbus cerise",
+  "nomScientifique": "Rohanella titteya (anciennement Puntius titteya)",
+  "accroche": "Comme son nom l'indique, le mâle Barbus cerise s'embrase d'un rouge profond, surtout lorsqu'il parade devant les femelles. Endémique des forêts ombragées du Sri Lanka, il vit caché dans la végétation dense de petits cours d'eau acides où la pénombre met en valeur sa couleur vive. Discret, paisible et peu exigeant, c'est un excellent petit poisson de banc pour un bac planté débutant.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Rohanella",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/barbus-cerise.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Endémique du Sri Lanka ; espèce classée Vulnérable par l'UICN (2019), les poissons vendus étant presque tous d'élevage",
+    "biotope": "Petits cours d'eau ombragés de forêt, eaux douces et acides, courant faible, végétation dense."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "3 à 5 cm",
+    "esperanceDeVie": "4 à 6 ans",
+    "zoneDeNage": "Mi-hauteur et basses couches",
+    "dimorphismeSexuel": "Mâle rouge cerise vif surtout en parade ; femelle plus terne, orangée."
+  },
+  "parametresEau": {
+    "volumeMinimum": "80 Litres",
+    "dimensionsBacMin": "80 x 30 x 30 cm",
+    "temperature": "22 - 27 °C",
+    "pH": "6.0 - 7.0",
+    "gh": "2 - 15 °dGH",
+    "kh": "1 - 8 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire, paisible et discret",
+    "tailleGroupe": "Banc d'au moins 8 à 10 individus ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Excellent poisson de communauté paisible, compatible avec Rasboras, Corydoras et characidés calmes."
+  },
+  "amenagement": "Végétation dense, éclairage tamisé, zones ombragées.",
+  "alimentation": "Omnivore peu exigeant. Paillettes, granulés fins, compléments congelés.",
+  "reproduction": "Pondeur disperseur parmi la végétation fine, parents non protecteurs.",
+  "sources": {
+    "photo": {
+      "auteur": "Sannse",
+      "licence": "GFDL / CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Male_Cherry_Barb_700.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/puntius-titteya"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/puntius-titteya"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Puntius_titteya"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Puntius-titteya.html"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Cherry_barb"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/barbus-cerise-femelle.jpg",
+      "legende": "Femelle",
+      "auteur": "Sannse",
+      "licence": "GFDL / CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Female_Cherry_Barb_500.jpg"
+    },
+    "droite": {
+      "image": "images/barbus-cerise-couple.jpg",
+      "legende": "Femelle (haut) et mâle (bas)",
+      "auteur": "Akino yuugure",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherry-barb_female_and_male.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

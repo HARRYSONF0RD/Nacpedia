@@ -1,0 +1,108 @@
+{
+  "nom": "Rasbora de Brigitte",
+  "nomScientifique": "Boraras brigittae",
+  "accroche": "Rouge orangé avec une fine bande noire sur le flanc, le rasbora de Brigitte est l'un des plus petits poissons d'aquarium (2 à 3 cm) et l'un des plus colorés. Il vit dans les ruisseaux et mares d'eau noire des forêts marécageuses de tourbe du sud-ouest de Bornéo, des eaux très douces et acides, riches en tanins. Timide et paisible, il demande un bac mûr et stable, planté et calme, avec un banc nombreux.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Carnivore"
+  ],
+  "famille": "Danionidae",
+  "genre": "Boraras",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/rasbora-brigittae.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Asie du Sud-Est — sud-ouest de Bornéo (Kalimantan, Indonésie) ; localité type : Banjarmasin",
+    "biotope": "Ruisseaux et mares d'eau noire des forêts marécageuses de tourbe : eaux très douces, très acides et teintées de tanins."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Pleine eau, au milieu et en haut du bac",
+    "dimorphismeSexuel": "Mâle plus petit et plus coloré, aux couleurs plus intenses ; femelle plus ronde et plus claire."
+  },
+  "parametresEau": {
+    "volumeMinimum": "30 Litres",
+    "dimensionsBacMin": "Bac d'au moins 45 × 30 cm de base, mûr et planté",
+    "temperature": "22 - 28 °C",
+    "pH": "4.5 - 7.0",
+    "gh": "1 - 8 °dGH",
+    "kh": "0 - 4 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Timide et très paisible, grégaire",
+    "tailleGroupe": "Banc d'au moins 10 individus",
+    "cohabitation": "Avec des espèces minuscules et calmes (Boraras, petits tétras, crevettes). Éviter les poissons vifs ou grands qui le stresseraient."
+  },
+  "amenagement": "Bac mûr et très planté, mousses et plantes flottantes, racines et feuilles mortes pour teinter l'eau ; éclairage doux ; filtration douce.",
+  "alimentation": "Micro-prédateur : petits vers, insectes, zooplancton ; en bac, nauplii d'artémias, daphnies, cyclops et micro-granulés.",
+  "reproduction": "Pond dans les plantes fines ou les mousses, en eau douce et très acide ; œufs et alevins sont mangés par les adultes, d'où l'intérêt d'un bac dense ou d'un bac séparé. Les alevins, très petits, demandent des infusoires.",
+  "sources": {
+    "photo": {
+      "auteur": "JoKrimmel",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Borasasb_(cropped).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/boraras-brigittae"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/boraras-brigittae/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Boraras_brigittae"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Boraras_brigittae"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Boraras-brigittae.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Boraras_brigittae"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1524293"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2366587"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/rasbora-brigittae-2.jpg",
+      "legende": "Boraras brigittae",
+      "auteur": "Fantomeno 14",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Boraras-brigittae-3191524164.jpg"
+    },
+    "droite": {
+      "image": "images/rasbora-brigittae-3.jpg",
+      "legende": "Boraras brigittae",
+      "auteur": "Atulbhats",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Boraras_brigittae.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

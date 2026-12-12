@@ -1,0 +1,104 @@
+{
+  "nom": "Néritine zébrée",
+  "nomScientifique": "Vittina natalensis (anciennement Neritina natalensis)",
+  "accroche": "Sa coquille globuleuse est zébrée de traits, de zigzags ou de points sur un fond clair à sombre : c'est la célèbre « néritine zébrée » ou tigre, championne du nettoyage des algues. Dans la nature, elle vit sur la plaine côtière d'Afrique de l'Est (Kenya, Mozambique, Tanzanie, Afrique du Sud) et retourne en eau saumâtre pour se reproduire. En aquarium elle ne se reproduit pas, ce qui évite les invasions, mais ses œufs blancs durs parsèment le décor.",
+  "filtres": [
+    "Fond",
+    "Herbivore / Algivore"
+  ],
+  "famille": "Neritidae",
+  "genre": "Vittina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Mollusques",
+  "groupe": "Escargots",
+  "acces": "beta",
+  "image": "images/neritina-natalensis.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Afrique de l'Est — plaine côtière (Kenya, Mozambique, Somalie, Afrique du Sud, Tanzanie)",
+    "biotope": "Cours d'eau côtiers et zones d'eau douce à saumâtre ; les adultes vivent en eau douce, mais la reproduction se fait en eau saumâtre."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 2,5 cm",
+    "esperanceDeVie": "1 à 2 ans environ",
+    "zoneDeNage": "Fond, parois, décor",
+    "dimorphismeSexuel": "Sexes séparés, peu visibles de l'extérieur ; les femelles pondent de petits œufs blancs durs sur les surfaces dures."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac de 20 L minimum, couvercle bien fermé (elle escalade)",
+    "temperature": "22 - 28 °C",
+    "pH": "7.5 - 8.5",
+    "gh": "8 - 15 °dGH",
+    "kh": "6 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, solitaire ou en petit groupe",
+    "tailleGroupe": "1 individu par 20 à 30 L environ",
+    "cohabitation": "Compatible avec les poissons et les crevettes paisibles. À éviter avec les poissons mangeurs d'escargots (botias, certains cichlidés)."
+  },
+  "amenagement": "Sol et décor lisses (pierres, racines) pour brouter les algues ; eau minérale (calcium) pour la coquille ; couvercle indispensable.",
+  "alimentation": "Algivore : algues et biofilm sur les surfaces ; compléter avec des légumes blanchis (courgette, épinard) ou des galettes d'algues si le bac manque d'algues.",
+  "reproduction": "Ne se reproduit pas en eau douce : les larves ne survivent qu'en eau saumâtre. Les œufs blancs durs, collés sur le décor, n'éclosent pas en aquarium d'eau douce et sont à retirer au grattoir.",
+  "sources": {
+    "photo": {
+      "auteur": "Kacper Aleksander",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Vittina_natalensis.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Vittina_natalensis"
+      },
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=818788"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/5784041"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/7SBVJ"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand)",
+        "lien": "https://de.wikipedia.org/wiki/Neritina_natalensis"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Neritina)",
+        "lien": "https://en.wikipedia.org/wiki/Neritina"
+      },
+      {
+        "nomSite": "Wikipédia (en espagnol)",
+        "lien": "https://es.wikipedia.org/wiki/Neritina_natalensis"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/neritina-natalensis-2.jpg",
+      "legende": "Vittina natalensis",
+      "auteur": "TakisA1",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg"
+    },
+    "droite": {
+      "image": "images/neritina-natalensis-3.jpg",
+      "legende": "Vittina natalensis",
+      "auteur": "Evan Baldonado",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Zebra_Nerite_Snail_(Neritina_natalensis_sp._zebra).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "nom": "Bouvière",
+  "nomScientifique": "Rhodeus amarus",
+  "famille": "Cyprinidae",
+  "genre": "Rhodeus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/bouviere.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "La bouvière pond ses œufs à l'intérieur de moules d'eau douce vivantes, qui jouent le rôle de nourrice : une alliance étonnante entre un petit poisson et son hôte. Elle vit dans les cours d'eau lents et les étangs d'Europe, du bassin du Rhône à celui de la Neva, dans des eaux au fond sableux ou vaseux. Elle est protégée dans plusieurs pays ; en bac, elle ne se reproduit que si une moule vivante est présente.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Europe — du bassin du Rhône à celui de la Neva (Russie)",
+    "biotope": "Rivières lentes, canaux et étangs au fond sableux ou vaseux, parmi les plantes, où vivent des moules d'eau douce."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "6 à 10 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Pleine eau et fond",
+    "dimorphismeSexuel": "En période de reproduction, le mâle prend des couleurs vives (reflets irisés, ventre rose) et la femelle développe un long oviscapte."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac d'au moins 80 × 35 cm de base, fond de sable",
+    "temperature": "10 - 22 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 18 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible, grégaire",
+    "tailleGroupe": "Groupe d'au moins 6 individus",
+    "cohabitation": "Avec des poissons d'eau fraîche paisibles ; sa reproduction dépend de la présence de moules vivantes (anodontes ou mulettes) qui doivent elles-mêmes être maintenues correctement."
+  },
+  "amenagement": "Eau fraîche et bien oxygénée, plantes, sable fin ; la reproduction suppose des moules vivantes : ne pas prélever en nature.",
+  "alimentation": "Omnivore à forte composante végétale : algues, petits invertébrés, flocons et granulés fins.",
+  "reproduction": "La femelle dépose ses œufs dans le siphon d'une moule d'eau douce par un long oviscapte ; les alevins quittent la moule après quelques semaines. Espèce protégée dans plusieurs pays européens : ne pas la prélever.",
+  "sources": {
+    "photo": {
+      "auteur": "Viridiflavus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rhodeus_amarus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/rhodeus-amarus"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Rhodeus_amarus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/European_bitterling"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Rhodeus-amarus.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Rhodeus_amarus"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=154331"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2360842"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/6X6ZT"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/bouviere-2.jpg",
+      "legende": "Rhodeus amarus",
+      "auteur": "Viridiflavus",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:RhodeusAmarusBitterlingMale1.JPG"
+    },
+    "droite": {
+      "image": "images/bouviere-3.jpg",
+      "legende": "Rhodeus amarus",
+      "auteur": "Michael Wurm",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bitterlingsm%C3%A4nnchen.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [
+      {
+        "pays": "France",
+        "interdit": [
+          "capture",
+          "transport",
+          "vente",
+          "achat"
+        ],
+        "precision": "Espèce protégée (arrêté du 8 décembre 1988 fixant la liste des poissons protégés).",
+        "source": {
+          "nom": "Bouvière (Wikipédia)",
+          "lien": "https://fr.wikipedia.org/wiki/Bouvi%C3%A8re"
+        }
+      },
+      {
+        "pays": "Union européenne",
+        "interdit": [
+          "destruction de l'habitat"
+        ],
+        "precision": "Annexe II de la directive Habitats : sites Natura 2000 désignés pour l'espèce.",
+        "source": {
+          "nom": "Directive Habitats 92/43/CEE",
+          "lien": "https://eur-lex.europa.eu/eli/dir/1992/43/oj"
+        }
+      }
+    ],
+    "capture": "Prélèvement dans la nature interdit dans les pays cités ci-dessus ; autorisé ailleurs sous réserve des règles locales (permis de pêche, accord du propriétaire, réserves naturelles).",
+    "ailleurs": "Légale à détenir dans les pays non cités ci-dessus (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

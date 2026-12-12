@@ -1,0 +1,104 @@
+{
+  "nom": "Hygrophila pinnatifida",
+  "nomScientifique": "Hygrophila pinnatifida",
+  "famille": "Acanthaceae",
+  "genre": "Hygrophila",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-hygrophila-pinnatifida.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses grandes feuilles découpées en lobes plumeux, souvent brun rouge à vert olive, s'insèrent sur un rhizome rampant et peuvent se fixer sur des racines ou des pierres. Originaire d'Inde et d'Asie du Sud, l'hygrophila pinnatifida est une plante aquarium de plan intermédiaire, à la croissance lente mais régulière. Elle supporte une eau tendre à moyennement dure.",
+  "filtres": [
+    "Plan intermédiaire",
+    "Lumière modérée",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Inde et Asie du Sud — cours d'eau et zones humides",
+    "biotope": "Ruisseaux et zones humides, plante amphibie sur roches et racines."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 40 cm",
+    "vitesseCroissance": "Lente",
+    "positionBac": "Plan intermédiaire",
+    "modeDeCroissance": "Rhizome rampant, feuilles plumeuses lobées brun rouge à vert olive"
+  },
+  "parametresEau": {
+    "temperature": "22 - 28 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "2 - 12 °dGH",
+    "kh": "1 - 8 °dKH",
+    "lumiere": "Modérée",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Aucun substrat requis ; peut être fixée sur racines ou pierres.",
+    "fixation": "Fixée sur racine ou pierre",
+    "taille": "Retirer les feuilles abîmées ; ne pas enterrer le rhizome."
+  },
+  "compatibilite": "Poissons d'eau fraîche paisibles.",
+  "fertilisation": "Engrais liquide léger.",
+  "multiplication": "Division du rhizome.",
+  "sources": {
+    "photo": {
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_pinnatifida_kz01.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Hygrophila_pinnatifida"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/8276892"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3NBRV"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/193619"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand, genre Hygrophila)",
+        "lien": "https://de.wikipedia.org/wiki/Hygrophila"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Hygrophila)",
+        "lien": "https://en.wikipedia.org/wiki/Hygrophila"
+      },
+      {
+        "nomSite": "Wikipédia (genre Hygrophila)",
+        "lien": "https://fr.wikipedia.org/wiki/Hygrophila"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-hygrophila-pinnatifida-2.jpg",
+      "legende": "Hygrophila pinnatifida",
+      "auteur": "Krzysztof Ziarnek, Kenraiz",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_pinnatifida_kz05.jpg"
+    },
+    "droite": {
+      "image": "images/plante-hygrophila-pinnatifida-3.jpg",
+      "legende": "Hygrophila pinnatifida",
+      "auteur": "Yercaud-elango",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Hygrophila_pinnatifida-2-veda_aquarium-bengaluru-India.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

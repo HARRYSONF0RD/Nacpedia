@@ -1,0 +1,108 @@
+{
+  "nom": "Nénuphar bleu",
+  "nomScientifique": "Nymphaea nouchali",
+  "famille": "Nymphaeaceae",
+  "genre": "Nymphaea",
+  "milieu": "Eau douce",
+  "regne": "Plantes",
+  "type": "Plantes à tige",
+  "acces": "beta",
+  "image": "images/plante-nymphaea-nouchali.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses fleurs étoilées, bleu pâle à mauve, s'ouvrent au-dessus de grandes feuilles rondes flottantes : le nénuphar bleu est la fleur nationale du Sri Lanka et du Bangladesh. Originaire d'Asie du Sud et d'Australie, il pousse dans les eaux calmes et chaudes. Il demande de la chaleur et beaucoup de lumière, mieux adapté au bassin ou à un grand bac chauffé.",
+  "filtres": [
+    "Arrière-plan",
+    "Lumière forte",
+    "Sans CO2"
+  ],
+  "origine": {
+    "region": "Asie du Sud, Asie du Sud-Est et Australie — étangs et lacs d'eau chaude",
+    "biotope": "Étangs, lacs et marais d'eau douce chaude, parmi les nénuphars."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Feuilles de 15 à 25 cm, fleurs de 10 à 15 cm",
+    "vitesseCroissance": "Modérée",
+    "positionBac": "Arrière-plan (plante de bassin)",
+    "modeDeCroissance": "Rhizome tubéreux, feuilles flottantes arrondies"
+  },
+  "parametresEau": {
+    "temperature": "20 - 30 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "3 - 15 °dGH",
+    "kh": "2 - 10 °dKH",
+    "lumiere": "Forte",
+    "co2": "Non nécessaire"
+  },
+  "entretienEtPlantation": {
+    "substrat": "Terreau riche, pot de 20 à 40 cm de profondeur.",
+    "fixation": "Planté en pot profond",
+    "taille": "Retirer les feuilles fanées ; abriter du gel."
+  },
+  "compatibilite": "Poissons de bassin ; leur ombre est appréciée.",
+  "fertilisation": "Engrais racinaire en pastilles.",
+  "multiplication": "Division du rhizome ; graines.",
+  "sources": {
+    "photo": {
+      "auteur": "Bernard DUPONT",
+      "licence": "CC BY-SA 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Bee_on_Day_Waterlily_(Nymphaea_nouchali)_(52793467605).jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "MolluscaBase",
+        "lien": "https://www.molluscabase.org/aphia.php?p=taxdetails&id=1600203"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7326947"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/486DD"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1237198"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/321501"
+      },
+      {
+        "nomSite": "Wikipédia (en allemand, genre Nymphaea)",
+        "lien": "https://de.wikipedia.org/wiki/Nymphaea"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais, genre Nymphaea)",
+        "lien": "https://en.wikipedia.org/wiki/Nymphaea"
+      },
+      {
+        "nomSite": "Wikipédia (genre Nymphaea)",
+        "lien": "https://fr.wikipedia.org/wiki/Nymphaea"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/plante-nymphaea-nouchali-2.jpg",
+      "legende": "Nymphaea nouchali",
+      "auteur": "Amal Balasooriya",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Blue_Water_Lily_(Nymphaea_Nouchali).jpg"
+    },
+    "droite": {
+      "image": "images/plante-nymphaea-nouchali-3.jpg",
+      "legende": "Nymphaea nouchali",
+      "auteur": "Flora Tang",
+      "licence": "CC BY 2.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Nymphaea_nouchali_(2).jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

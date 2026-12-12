@@ -1,0 +1,133 @@
+{
+  "nom": "Julidochromis ornatus",
+  "nomScientifique": "Julidochromis ornatus",
+  "famille": "Cichlidae",
+  "genre": "Julidochromis",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/julidochromis-ornatus.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses rayures sombres sur un corps jaune doré lui valent le nom de « Julie dorée ». Dans les zones rocheuses du lac Tanganyika, entre le rivage et la pleine eau, il se faufile dans les failles pour chasser et pondre. Petit et vif, il se maintient en couple dans un bac rocheux, à l'écart des autres Julidochromis.",
+  "filtres": [
+    "Couple",
+    "Territorial",
+    "Fond",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Est — lac Tanganyika (surtout au nord ; une forme au sud, près de Mpulungu)",
+    "biotope": "Zones rocheuses de la zone intermédiaire entre le rivage et la pleine eau, avec de nombreuses failles et cavités."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Environ 8 cm (SL) ; 4 à 10 cm selon Wikipédia",
+    "esperanceDeVie": "Non précisée par les sources consultées ; plusieurs années en aquarium",
+    "zoneDeNage": "Fond et rochers",
+    "dimorphismeSexuel": "La papille génitale du mâle est plus allongée et pointue ; la femelle adulte est plus grande que le mâle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "Environ 70 litres pour un couple",
+    "dimensionsBacMin": "Bac d'au moins 75 × 30 × 30 cm pour un couple",
+    "temperature": "23 - 27 °C",
+    "pH": "7.5 - 9.0",
+    "gh": "10 - 25 °dGH",
+    "kh": "Non précisé (eau dure alcaline stable)"
+  },
+  "comportement": {
+    "sociabilite": "Territorial, agressif envers ses congénères ; le couple reste uni toute sa vie.",
+    "tailleGroupe": "Un couple, ou un groupe de jeunes pour former un couple avant de retirer les autres.",
+    "cohabitation": "Avec d'autres petits à moyens cichlidés du Tanganyika qui occupent d'autres zones (Neolamprologus coquilliers, Cyprichromis) ; ne pas mélanger avec d'autres Julidochromis (hybridation)."
+  },
+  "amenagement": "Bac Tanganyika avec de nombreux tas de pierres formant des grottes, sable fin et peu de plantes.",
+  "alimentation": "Omnivore : surtout aliments vivants et surgelés, aliments secs plus rarement, avec des végétaux (spiruline, épinards blanchis).",
+  "reproduction": "Pondeur en grotte : la femelle pond une centaine d'œufs au plus sur les parois ; les deux parents gardent la ponte. La formation du couple peut prendre un an ou plus ; l'achat d'un mâle et d'une femelle adultes n'assure pas un couple.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "sources": {
+    "photo": {
+      "auteur": "Gerardeen92",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Juvenille_Golden_Julie.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia (FR)",
+        "lien": "https://fr.wikipedia.org/wiki/Julidochromis_ornatus"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Golden_julie"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Gelber_Schlankcichlide"
+      },
+      {
+        "nomSite": "Wikipédia (IT)",
+        "lien": "https://it.wikipedia.org/wiki/Julidochromis_ornatus"
+      },
+      {
+        "nomSite": "Wikipédia (ES)",
+        "lien": "https://es.wikipedia.org/wiki/Julidochromis_ornatus"
+      },
+      {
+        "nomSite": "Wikipédia (NL)",
+        "lien": "https://nl.wikipedia.org/wiki/Julidochromis_ornatus"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Julidochromis_ornatus"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2372483"
+      },
+      {
+        "nomSite": "iNaturalist",
+        "lien": "https://www.inaturalist.org/taxa/103638"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169952"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3QS6V"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/julidochromis-ornatus/"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Julidochromis-ornatus.html"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019143"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/julidochromis-ornatus-2.jpg",
+      "legende": "Julidochromis ornatus",
+      "auteur": "FakirNL",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Julidochromis_ornatus_in_Ouwehands_Dierenpark.jpg"
+    },
+    "droite": {
+      "image": "images/julidochromis-ornatus-3.jpg",
+      "legende": "Julidochromis ornatus",
+      "auteur": "Guérin Nicolas (messages)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Julidochromis_regani_(Wroclaw_zoo)-2.JPG"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "nom": "Barbus rosé",
+  "nomScientifique": "Pethia conchonius",
+  "accroche": "Le mâle prend en période de frai une teinte rosée à rouge bordeaux avec une tache noire près de la queue, tandis que la femelle reste argentée à jaunâtre. Originaire des lacs, ruisseaux et petites rivières à courant assez fort du nord de l'Inde, du Népal et du Bangladesh, il supporte des eaux plus fraîches que la plupart des poissons d'aquarium. Vif, sociable et très robuste, c'est un barbus idéal pour un premier bac communautaire spacieux.",
+  "filtres": [
+    "Banc",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Cyprinidae",
+  "genre": "Pethia",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/barbus-rose.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie du Sud — nord de l'Inde, Népal, Bangladesh, Pakistan (introduit dans de nombreux pays)",
+    "biotope": "Lacs, étangs, ruisseaux et petites rivières à courant assez soutenu, des plaines aux contreforts de l'Himalaya ; eaux subtropicales plus fraîches que celles des espèces tropicales."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "8 à 10 cm (jusqu'à 15 cm signalés)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Milieu et bas du bac",
+    "dimorphismeSexuel": "Mâle plus coloré, rosé à rouge en période de ponte, avec des nageoires bordées de noir ; femelle plus ronde, jaune argenté, sans noir dans les nageoires."
+  },
+  "parametresEau": {
+    "volumeMinimum": "100 Litres",
+    "dimensionsBacMin": "Bac d'au moins 100 × 30 cm de base",
+    "temperature": "16 - 24 °C",
+    "pH": "6.0 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Vif et paisible, grégaire",
+    "tailleGroupe": "Banc d'au moins 6 individus, de préférence plus",
+    "cohabitation": "Compatible avec d'autres poissons vifs et robustes de taille voisine. À éviter avec des espèces à longues nageoires voilées (il peut les mordiller)."
+  },
+  "amenagement": "Bac long avec plantes robustes et zone de nage libre, courant modéré, substrat de sable ou gravier fin ; bien oxygéné.",
+  "alimentation": "Omnivore : paillettes, granulés, aliments vivants ou surgelés (artémias, vers de vase, daphnies), végétaux (spiruline, légumes).",
+  "reproduction": "Ponte dispersée dans les plantes à fines feuilles ; le mâle poursuit la femelle, la ponte a lieu surtout le matin. Les œufs éclosent en environ 24 à 48 h, les parents mangent œufs et alevins et sont à retirer.",
+  "sources": {
+    "photo": {
+      "auteur": "Kkonstan",
+      "licence": "CC BY 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Rosy_Barbs.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/pethia-conchonius"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/pethia-conchonius/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pethia_conchonius"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Rosy_barb"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Pethia-conchonius.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pethia_conchonius"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991302"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/7572096"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/barbus-rose-2.jpg",
+      "legende": "Pethia conchonius",
+      "auteur": "Usien",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pethia_conchonius_Prachtbarbe.JPG"
+    },
+    "droite": {
+      "image": "images/barbus-rose-3.jpg",
+      "legende": "Pethia conchonius",
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Puntius_conchonius.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

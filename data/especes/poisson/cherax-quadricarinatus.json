@@ -1,0 +1,92 @@
+{
+  "nom": "Écrevisse bleue d'Australie (Redclaw)",
+  "nomScientifique": "Cherax quadricarinatus",
+  "accroche": "Reconnaissable à la tache rouge vif qui orne le bord de ses pinces une fois adulte — d'où son nom de Redclaw — cette écrevisse australienne est aussi plus tolérante que la plupart des écrevisses envers ses congénères. Elle vit dans les cours d'eau permanents et les billabongs tropicaux du nord de l'Australie et de Papouasie-Nouvelle-Guinée. Imposante à l'âge adulte et plutôt sociable pour son groupe, elle convainc par sa robustesse autant que par sa belle couleur bleutée.",
+  "filtres": [
+    "Fond",
+    "Détritivore",
+    "Omnivore"
+  ],
+  "famille": "Parastacidae",
+  "genre": "Cherax",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Écrevisses",
+  "image": "images/ecrevisse-redclaw.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+    "region": "Nord de l'Australie (Queensland, Territoire du Nord) et Papouasie-Nouvelle-Guinée",
+    "biotope": "Cours d'eau permanents, billabongs et lacs tropicaux."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Jusqu'à 30 cm (exceptionnel en bac, généralement 15-20 cm)",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Fond",
+    "dimorphismeSexuel": "Mâle adulte reconnaissable à une tache rouge caractéristique sur le bord externe de ses pinces, absente chez la femelle."
+  },
+  "parametresEau": {
+    "volumeMinimum": "200 Litres",
+    "dimensionsBacMin": "Bac long avec nombreuses cachettes",
+    "temperature": "22 - 28 °C",
+    "pH": "7.0 - 8.0",
+    "gh": "8 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Peu agressive pour une écrevisse, peut être maintenue en groupe avec suffisamment d'espace et de cachettes",
+    "tailleGroupe": "Groupe possible si le volume est généreux (1 individu pour 100 L supplémentaires environ)",
+    "cohabitation": "Une des rares écrevisses tolérant la vie en groupe. Reste opportuniste envers les petits poissons qu'elle pourrait attraper au repos. Ne jamais la relâcher : elle est devenue invasive dans plusieurs pays (Afrique du Sud, Mexique, Jamaïque, Indonésie, Singapour…)."
+  },
+  "amenagement": "Nombreuses cachettes pour diluer la hiérarchie, décor robuste, substrat meuble.",
+  "alimentation": "Détritivore omnivore peu exigeante. Granulés spécifiques, légumes, compléments occasionnels.",
+  "reproduction": "Pondeuse, de quelques dizaines à plusieurs centaines d'œufs olive par ponte selon la taille de la femelle (30 à 800 selon les sources), fécondation par spermatophore, incubation d'environ 6 semaines sous l'abdomen de la femelle. Maturité sexuelle atteinte entre 6 mois et 2 ans selon les sources.",
+  "sources": {
+    "photo": {
+      "auteur": "Miss Fish",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_quadricarinatus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Cherax_quadricarinatus"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Cherax_quadricarinatus"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Cherax_quadricarinatus"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-4297-cherax-quadricarinatus.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/ecrevisse-redclaw-2.jpg",
+      "legende": "Cherax quadricarinatus",
+      "auteur": "5snake5",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_quadricarinatus_im_Aquarium.jpg"
+    },
+    "droite": {
+      "image": "images/ecrevisse-redclaw-3.jpg",
+      "legende": "Juvénile",
+      "auteur": "Miss Fish",
+      "licence": "CC BY-SA 3.0 / GFDL",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cherax_quadricarinatus_juvenile.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

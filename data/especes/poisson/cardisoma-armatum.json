@@ -1,0 +1,109 @@
+{
+  "nom": "Crabe terrestre africain",
+  "nomScientifique": "Cardisoma armatum",
+  "accroche": "Violet à brun, avec des pattes rouges et des pinces claires, ce grand crabe d'Afrique de l'Ouest vit sur les hauts de plage et dans les zones marécageuses où il creuse de profondes galeries. En captivité il reste souvent plus petit que les 20 cm de largeur qu'il peut atteindre dans la nature, mais il demeure agressif et cannibale : on le garde seul, dans un terrarium ou un paludarium très spacieux. Réservé aux amateurs de crabes terrestres expérimentés.",
+  "filtres": [
+    "Terrestre",
+    "Carnivore",
+    "Omnivore"
+  ],
+  "famille": "Gecarcinidae",
+  "genre": "Cardisoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crabes",
+  "acces": "beta",
+  "image": "images/cardisoma.jpg",
+  "niveauDifficulte": "Expert",
+  "origine": {
+    "region": "Afrique de l'Ouest — côtes du Sénégal à l'Angola (Côte d'Ivoire, Nigeria), îles du Cap-Vert",
+    "biotope": "Hauts de plage et zones marécageuses meubles, parfois les deltas en remontant à l'intérieur des terres ; il creuse des terriers dans un sol sableux à marécageux et sort surtout la nuit."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "Carapace jusqu'à 20 cm (rarement en captivité)",
+    "esperanceDeVie": "Environ 12 ans",
+    "zoneDeNage": "Terrestre : berge, terrier, point d'eau",
+    "dimorphismeSexuel": "Mâle à abdomen étroit et pinces plus fortes ; femelle à abdomen plus large."
+  },
+  "parametresEau": {
+    "volumeMinimum": "150 Litres (terrarium)",
+    "dimensionsBacMin": "Terrarium d'au moins 100 × 50 cm avec 20 cm de sol meuble pour creuser",
+    "temperature": "24 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "Eau douce à légèrement dure",
+    "kh": "Eau douce à légèrement dure"
+  },
+  "comportement": {
+    "sociabilite": "Agressif, cannibale",
+    "tailleGroupe": "Solitaire (un individu par bac)",
+    "cohabitation": "Aucune cohabitation : il tue ses congénères, les petits reptiles et les poissons à sa portée."
+  },
+  "amenagement": "Sol épais de sable et terreau pour creuser, bassin peu profond d'eau douce, cachettes (liège, racines), chaleur et humidité élevées ; couvercle bien fermé.",
+  "alimentation": "Omnivore opportuniste : fruits, légumes, feuilles, charogne (poisson, crevettes), insectes.",
+  "reproduction": "Les adultes vivent à terre, mais les femelles doivent retourner à la mer pour libérer leurs œufs ; les larves microscopiques se transforment en jeunes crabes qui doivent regagner la terre. La reproduction n'est donc pas obtenue en captivité.",
+  "sources": {
+    "photo": {
+      "auteur": "Maciek Stanikowski",
+      "licence": "Domaine public",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cardisoma_armatus.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/crustacea/cardisoma-armatum"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Cardisoma_armatum"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Cardisoma_armatum"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Cardisoma_armatum"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1478169"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/4382786"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/68ZB9"
+      },
+      {
+        "nomSite": "ITIS",
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1212004"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/cardisoma-2.jpg",
+      "legende": "Cardisoma armatum",
+      "auteur": "VSchagow",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Harlekinkrabbe_(Cardisoma_armatum)_2006.jpg"
+    },
+    "droite": {
+      "image": "images/cardisoma-3.jpg",
+      "legende": "Cardisoma armatum",
+      "auteur": "Maciek17 at Polish Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Cardisoma_armatus-front.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "nom": "Crevette Red Cherry",
+  "nomScientifique": "Neocaridina davidi",
+  "accroche": "Rouge vif comme une petite cerise ambulante, la Crevette Red Cherry est la star incontestée du nano-aquarium planté, où elle passe ses journées à brouter sans relâche le moindre film d'algues. Sa forme sauvage, bien plus terne, vit dans les cours d'eau d'Asie de l'Est ; c'est la sélection aquariophile qui a fixé cette couleur rouge éclatante que l'on connaît aujourd'hui. Increvable et très facile à reproduire, c'est la crevette idéale pour découvrir l'élevage de crustacés d'eau douce.",
+  "filtres": [
+    "Grégaire",
+    "Fond",
+    "Omnivore",
+    "Détritivore"
+  ],
+  "famille": "Atyidae",
+  "genre": "Neocaridina",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Crustacé",
+  "groupe": "Crevettes",
+  "image": "images/crevette-red-cherry-2.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Asie — Chine, Taïwan, Corée (forme sauvage grise à brune, sélectionnée en rouge vif pour l'aquariophilie)",
+    "biotope": "Cours d'eau et fossés calmes, densément végétalisés, du sud-est de la Sibérie au Vietnam."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "2 à 3 cm (jusqu'à 4 cm pour les femelles)",
+    "esperanceDeVie": "1 à 2 ans",
+    "zoneDeNage": "Fond et végétation",
+    "dimorphismeSexuel": "Femelle plus grande, au corps plus rond et à la couleur souvent plus intense, notamment lorsqu'elle porte ses œufs sous l'abdomen."
+  },
+  "parametresEau": {
+    "volumeMinimum": "20 Litres",
+    "dimensionsBacMin": "Bac densément planté avec de nombreuses cachettes (mousses, racines)",
+    "temperature": "20 - 28 °C (tolère des eaux beaucoup plus fraîches, mais une exposition prolongée au-dessus de 31 °C peut être fatale)",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Très paisible, grégaire, vit en colonie",
+    "tailleGroupe": "Groupe d'au moins 10 individus pour une colonie stable et un bon taux de reproduction",
+    "cohabitation": "Excellente avec les poissons calmes et non prédateurs. À éviter avec tout poisson assez grand pour la considérer comme une proie (Betta parfois tolérant, mais jamais garanti)."
+  },
+  "amenagement": "Végétation dense (mousses de Java notamment), feuilles de Catappa ou d'aulne pour le biofilm, cachettes nombreuses.",
+  "alimentation": "Omnivore détritivore. Biofilm et algues naturellement présents, complétés par des granulés spécifiques crevettes et des légumes blanchis.",
+  "reproduction": "Développement direct sans phase larvaire marine : la femelle incube ses œufs sous l'abdomen plusieurs semaines puis libère des juvéniles miniatures totalement autonomes. Se reproduit très facilement en eau douce, parfois jusqu'à l'envahissement du bac. Ne jamais la relâcher dans la nature : des populations introduites se sont établies au Japon, aux États-Unis et en Europe.",
+  "sources": {
+    "photo": {
+      "auteur": "Corydoras-adolfoi (Nicklas Iversen)",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Red_Cherry_Shrimp_2.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/crustacea/neocaridina-davidi"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Neocaridina_davidi"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Neocaridina_davidi"
+      },
+      {
+        "nomSite": "Wikipédia (DE)",
+        "lien": "https://de.wikipedia.org/wiki/Neocaridina_davidi"
+      },
+      {
+        "nomSite": "Aquaportail",
+        "lien": "https://www.aquaportail.com/fiche-invertebre-88-neocaridina-davidi-var-red-cherry.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/crevette-red-cherry.jpg",
+      "legende": "Neocaridina davidi",
+      "auteur": "Uccio D'Agostino",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neocaridina_davidi_var._Red_Cherry.jpg"
+    },
+    "droite": {
+      "image": "images/crevette-red-cherry-3.jpg",
+      "legende": "Neocaridina davidi",
+      "auteur": "Uccio D'Agostino",
+      "licence": "CC BY 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Neocaridina_davidi_var._Red_Cherry_2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

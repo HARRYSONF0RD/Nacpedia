@@ -1,0 +1,96 @@
+{
+  "nom": "Tetra noir",
+  "nomScientifique": "Gymnocorymbus ternetzi",
+  "accroche": "Avec ses nageoires noir charbon qui contrastent sur un corps gris argenté, le Tetra noir doit son nom à une robe surtout intense chez les jeunes, qui pâlit avec l'âge. Originaire des rivières calmes d'Amérique du Sud, c'est une espèce robuste et peu exigeante qui s'est largement répandue dans le monde entier grâce à sa facilité d'élevage. Actif et increvable, il peut toutefois pincer les nageoires de ses voisins si son banc est trop restreint.",
+  "filtres": [
+    "Banc",
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "famille": "Characidae",
+  "genre": "Gymnocorymbus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "image": "images/tetra-noir.jpg",
+  "niveauDifficulte": "Débutant",
+  "origine": {
+    "region": "Amérique du Sud — bassin du fleuve Paraguay (Brésil, Paraguay, Argentine, Bolivie)",
+    "biotope": "Rivières calmes et affluents végétalisés."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "5 à 7 cm",
+    "esperanceDeVie": "3 à 5 ans",
+    "zoneDeNage": "Mi-hauteur",
+    "dimorphismeSexuel": "Femelle plus ronde et plus grande ; mâle plus svelte, nageoire anale parfois plus développée."
+  },
+  "parametresEau": {
+    "volumeMinimum": "120 Litres",
+    "dimensionsBacMin": "100 x 40 x 30 cm",
+    "temperature": "20 - 27 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 20 °dGH",
+    "kh": "2 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Grégaire et robuste, peut se montrer turbulent ou mordeur de nageoires si le groupe est trop réduit",
+    "tailleGroupe": "Banc d'au moins 10 individus pour diluer son comportement parfois chapardeur ; un individu isolé ou maintenu en groupe trop restreint dépérira par stress chronique, même si le volume du bac est par ailleurs respecté",
+    "cohabitation": "Bon poisson de communauté actif. Éviter les poissons à longues nageoires si le groupe est trop petit (risque de pinçage)."
+  },
+  "amenagement": "Végétation dense avec espaces de nage dégagés, décor varié.",
+  "alimentation": "Omnivore peu exigeant. Paillettes, granulés, compléments congelés ou vivants.",
+  "reproduction": "Pondeur disperseur parmi la végétation fine, parents non protecteurs, très prolifique.",
+  "sources": {
+    "photo": {
+      "auteur": "Serentier",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gymnocorymbus_ternetzi.JPG"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/gymnocorymbus-ternetzi"
+      },
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://seriouslyfish.com/species/gymnocorymbus-ternetzi"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Gymnocorymbus_ternetzi"
+      },
+      {
+        "nomSite": "Wikipédia (EN)",
+        "lien": "https://en.wikipedia.org/wiki/Black_skirt_tetra"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Gymnocorymbus-ternetzi.html"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/tetra-noir-voile.jpg",
+      "legende": "Variété voile (long-fin)",
+      "auteur": "Marrabbio2",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gymnocorymbus_ternetzi_var._velitail.jpg"
+    },
+    "droite": {
+      "image": "images/tetra-noir-rose.jpg",
+      "legende": "Variété rose (GloFish)",
+      "auteur": "Angel Ramos",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Gymnocorymbus_ternetzi_rosa.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

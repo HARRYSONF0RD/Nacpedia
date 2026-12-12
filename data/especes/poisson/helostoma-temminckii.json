@@ -1,0 +1,108 @@
+{
+  "nom": "Gourami embrasseur",
+  "nomScientifique": "Helostoma temminckii",
+  "famille": "Helostomatidae",
+  "genre": "Helostoma",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/gourami-embrasseur.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Ses lèvres épaisses et striées semblent s'embrasser : il s'agit en fait d'un duel de dominance ou d'un grattage d'algues. Le gourami embrasseur vient d'Asie du Sud-Est (Thaïlande, Indonésie, Malaisie) et peut atteindre 30 cm ; élevé aussi comme poisson de consommation, il est apprécié en aquarium pour son comportement. Il demande un grand bac et mange les plantes.",
+  "filtres": [
+    "Grégaire",
+    "Pleine eau",
+    "Omnivore"
+  ],
+  "origine": {
+    "region": "Asie du Sud-Est — Asie continentale, Grandes îles de la Sonde et îles voisines",
+    "biotope": "Eaux calmes ou lentes, rivières et plans d'eau, parfois zones inondées ; il broute les algues."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "15 à 30 cm",
+    "esperanceDeVie": "7 à 15 ans",
+    "zoneDeNage": "Milieu et surface (respire l'air)",
+    "dimorphismeSexuel": "Peu marqué ; femelle plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "300 Litres",
+    "dimensionsBacMin": "Bac d'au moins 120 × 50 cm de base",
+    "temperature": "24 - 28 °C",
+    "pH": "6.5 - 8.0",
+    "gh": "5 - 20 °dGH",
+    "kh": "3 - 12 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Paisible mais les « baisers » entre mâles sont des tests de force",
+    "tailleGroupe": "Quelques individus dans un très grand bac",
+    "cohabitation": "Avec de grands poissons paisibles ; il dévore les plantes tendres."
+  },
+  "amenagement": "Grand bac avec plantes robustes, espace libre, accès à l'air en surface ; couvercle.",
+  "alimentation": "Omnivore : algues, légumes, spiruline, granulés et proies vivantes ou surgelées.",
+  "reproduction": "Pond en surface ; les œufs flottants ne sont pas gardés ; reproduction rarement obtenue par l'amateur.",
+  "sources": {
+    "photo": {
+      "auteur": "Amada44",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Helostoma_temminckii_-_0450.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "Fishipedia",
+        "lien": "https://www.fishipedia.fr/fr/poissons/helostoma-temminckii"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Helostoma_temminkii"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Kissing_gourami"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Helostoma-temminckii.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Helostoma_temminkii"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1460145"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2392012"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/3KJ3D"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/gourami-embrasseur-2.jpg",
+      "legende": "Helostoma temminckii",
+      "auteur": "5snake5",
+      "licence": "CC BY-SA 4.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Helostoma_temminkii_02.jpg"
+    },
+    "droite": {
+      "image": "images/gourami-embrasseur-3.jpg",
+      "legende": "Variété rose",
+      "auteur": "Shizhao",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Helostoma_temminckii.JPG"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}

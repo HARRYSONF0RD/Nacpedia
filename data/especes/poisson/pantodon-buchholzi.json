@@ -1,0 +1,107 @@
+{
+  "nom": "Poisson-papillon africain",
+  "nomScientifique": "Pantodon buchholzi",
+  "famille": "Pantodontidae",
+  "genre": "Pantodon",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "acces": "beta",
+  "image": "images/pantodon.jpg",
+  "niveauDifficulte": "Intermédiaire",
+  "accroche": "Immobile sous la surface, ses grandes nageoires pectorales étalées comme des ailes, il ressemble à une feuille morte et se projette hors de l'eau pour attraper les insectes. Le poisson-papillon africain est le seul représentant de sa famille et vit dans les eaux calmes de l'Afrique de l'Ouest et du Centre. Il avale tout ce qui entre dans sa bouche et demande un couvercle parfaitement ajusté.",
+  "filtres": [
+    "Surface",
+    "Carnivore"
+  ],
+  "origine": {
+    "region": "Afrique de l'Ouest et centrale — bassins du Niger et du Congo (Bénin, Nigeria, Cameroun, Gabon, Congo…)",
+    "biotope": "Eaux calmes ou stagnantes, couvertes de végétation flottante, où il guette les insectes à la surface."
+  },
+  "caracteristiques": {
+    "tailleAdulte": "10 à 13 cm",
+    "esperanceDeVie": "5 à 8 ans",
+    "zoneDeNage": "Surface",
+    "dimorphismeSexuel": "Mâle à anale concave ; femelle plus ronde."
+  },
+  "parametresEau": {
+    "volumeMinimum": "150 Litres",
+    "dimensionsBacMin": "Bac d'au moins 90 × 40 cm de base, couvert",
+    "temperature": "23 - 30 °C",
+    "pH": "6.0 - 7.5",
+    "gh": "5 - 15 °dGH",
+    "kh": "3 - 10 °dKH"
+  },
+  "comportement": {
+    "sociabilite": "Peu actif, prédateur de surface",
+    "tailleGroupe": "Un individu ou un petit groupe dans un grand bac",
+    "cohabitation": "Avec des poissons de fond ou de pleine eau trop grands pour être avalés ; il mange tout ce qu'il peut engloutir."
+  },
+  "amenagement": "Plantes flottantes dense, peu de courant, bac long et couvert ; il saute avec force.",
+  "alimentation": "Carnivore : insectes, grillons, vers, petits poissons ; il accepte des proies surgelées en surface.",
+  "reproduction": "Pondeur en surface qui forme des couples ; les œufs flottent et sont gardés par le mâle ; reproduction possible en bac mature.",
+  "sources": {
+    "photo": {
+      "auteur": "Toniher",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pantodon_buchholzi.jpg"
+    },
+    "informations": [
+      {
+        "nomSite": "SeriouslyFish",
+        "lien": "https://www.seriouslyfish.com/species/pantodon-buchholzi/"
+      },
+      {
+        "nomSite": "Wikipédia",
+        "lien": "https://fr.wikipedia.org/wiki/Pantodon_buchholzi"
+      },
+      {
+        "nomSite": "Wikipédia (en anglais)",
+        "lien": "https://en.wikipedia.org/wiki/Freshwater_butterflyfish"
+      },
+      {
+        "nomSite": "FishBase",
+        "lien": "https://www.fishbase.se/summary/Pantodon-buchholzi.html"
+      },
+      {
+        "nomSite": "Wikispecies",
+        "lien": "https://species.wikimedia.org/wiki/Pantodon_buchholzi"
+      },
+      {
+        "nomSite": "WoRMS",
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1019063"
+      },
+      {
+        "nomSite": "GBIF",
+        "lien": "https://www.gbif.org/species/2402307"
+      },
+      {
+        "nomSite": "Catalogue of Life",
+        "lien": "https://www.catalogueoflife.org/data/taxon/4CH3F"
+      }
+    ]
+  },
+  "photosSecondaires": {
+    "gauche": {
+      "image": "images/pantodon-2.jpg",
+      "legende": "Pantodon buchholzi",
+      "auteur": "Vassil",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pantodon_buchholzi_K%C3%B6ln_Zoo_31122014_1.jpg"
+    },
+    "droite": {
+      "image": "images/pantodon-3.jpg",
+      "legende": "Pantodon buchholzi",
+      "auteur": "Vassil",
+      "licence": "CC0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Pantodon_buchholzi_K%C3%B6ln_Zoo_31122014_2.jpg"
+    }
+  },
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture à prévoir dans la nature (se procurer des sujets d'élevage ou de culture).",
+    "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
+    "sourcesGenerales": [],
+    "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  }
+}
