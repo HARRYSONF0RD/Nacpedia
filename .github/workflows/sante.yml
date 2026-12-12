@@ -46,7 +46,8 @@ jobs:
           fi
       - name: Enregistrer l'état
         if: always()
-        run: bash outils/etat_travail.sh enregistrer "CERBÈRE : santé du $(date -u +%Y-%m-%dT%H:%MZ)"
+        run: |
+          bash outils/etat_travail.sh enregistrer "CERBÈRE, santé du $(date -u +%Y-%m-%dT%H:%MZ)"
       - name: Prévenir le propriétaire si besoin
         if: steps.cerbere.outcome == 'failure' || steps.mnemosyne.outcome == 'failure'
         run: |
