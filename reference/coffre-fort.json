@@ -1,7 +1,7 @@
 {
  "scelle": "2026-12-13",
  "fichiers": {
-  ".github/workflows/affichage.yml": "3f92a5a5ea663b3c74e990e7466080b261adbca0fcccbd1a44f900d9a11674f8",
+  ".github/workflows/affichage.yml": "5923f5acd4f3d63cd9ce774911ced984964bd96c2d27e47c741ac4b14387e5c3",
   ".github/workflows/coffre-fort.yml": "0b54a17e2e26b491485fc03e1b01ccee49d490444fb32f1c26f8a0c876f6ce46",
   ".github/workflows/filtre.yml": "8a337b2761e7a38d09bb846bd3432f50c0eb72b5447304f25563e2cabf26f8bc",
   ".github/workflows/miroir-gitlab.yml": "bb2464142660104b51bac13ef41b6bae748ee763a0dbeb7c1b13d5b181d8dffe",
