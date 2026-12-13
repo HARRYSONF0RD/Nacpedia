@@ -6,14 +6,15 @@
  "fiches_par_semaine": 4,
  "exceptions_semaine": {
   "2026-W50": {
-   "en_plus": 7,
+   "en_plus": 8,
    "raison": "Décisions du fondateur du 2026-12-13 : deux essais de plus après les corrections de la chaîne (quotas d'API largement suffisants ; « si la chaîne ne fonctionne même pas, cette limite est inutile »).",
    "decisions_supplementaires": [
     "Décision du fondateur du 2026-12-13 (fin d'après-midi) : dernier essai de la semaine avec Badis badis après la règle des sources pondérée, la renotation des sources et les faits FishBase par script.",
     "Décision du fondateur du 2026-12-13 (soir) : « si la chaîne ne marche pas, une limite ne sert à rien » : essai immédiat de Badis badis, la fiche qui a le plus de chances de passer, après la contre-expertise champ par champ et le renfort de CADMOS.",
     "Décision du fondateur du 2026-12-13 (nuit) : « tu as autant d'essais que tu veux, trouve un moyen de faire fonctionner cette chaîne » : 5e et dernier essai de la semaine avec Badis badis après la réparation des champs démentis, la difficulté FishiPedia par script et la preuve GBIF posée en dernier.",
     "Décision du fondateur du 2026-12-13 (soir) : « lance comme je t'ai dit » : 6e essai immédiat de Badis badis après la vérification de la difficulté par script et l'admission d'Aquarist Atlas et de guidarium.com.",
-    "Phase de débogage (fondateur, 2026-12-13) : 7e essai de Badis badis après la réparation des preuves insuffisantes (accroche)."
+    "Phase de débogage (fondateur, 2026-12-13) : 7e essai de Badis badis après la réparation des preuves insuffisantes (accroche).",
+    "Phase de débogage (fondateur, 2026-12-13) : 8e essai de Badis badis après l'ajout par script des faits FishBase (rang A) aux appuis de l'alimentation et de l'origine."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   }

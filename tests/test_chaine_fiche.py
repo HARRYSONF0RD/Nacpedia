@@ -303,3 +303,13 @@ class TestPreuveFaibleReparable(unittest.TestCase):
         self.assertTrue(ch.reparer(fiche, "poisson", ctl, [], []))
         self.assertNotIn("accroche", fiche["preuves"])
         self.assertTrue(fiche["accroche"].startswith("Badis badis appartient"))
+
+
+class TestCompleterAppuis(unittest.TestCase):
+    def test_alimentation_et_origine_seulement(self):
+        F = [{"id": "FB1", "champ": "parametresEau", "valeur": "dans la nature (relevé FishBase) : pH 6 - 8", "url": "https://www.fishbase.se/x", "par_script": True},
+             {"id": "FB2", "champ": "alimentation", "valeur": "régime alimentaire : Feeds on worms", "url": "https://www.fishbase.se/x", "par_script": True},
+             {"id": "FB3", "champ": "origine", "valeur": "répartition d'origine : Asia", "url": "https://www.fishbase.se/x", "par_script": True}]
+        A = [{"champ": "alimentation", "faits": ["F2"]}, {"champ": "origine", "faits": ["F3"]}, {"champ": "parametresEau.pH", "faits": ["F4"]}]
+        ch.completer_appuis(A, F)
+        self.assertEqual([a["faits"] for a in A], [["F2", "FB2"], ["F3", "FB3"], ["F4"]])

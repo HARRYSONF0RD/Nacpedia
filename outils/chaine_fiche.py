@@ -267,6 +267,40 @@ def faits_atlas(api):
     return sortie
 
 
+# Champ exact que prouve chaque fait lu par script (2026-12-13) : CADMOS oubliait de citer FishBase (rang A) pour
+# l'alimentation ou l'origine, qui étaient alors retirées faute de rang A.
+def cible_fait(f):
+    v = (f.get("valeur") or "").lower()
+    if f["champ"] == "parametresEau":
+        return ("parametresEau.pH" if " ph " in f" {v} " or "ph " in v else "parametresEau.gh" if "dureté" in v
+                else "parametresEau.temperature" if "température" in v else "parametresEau.volumeMinimum" if "volume" in v else None)
+    if f["champ"] == "caracteristiques":
+        return "caracteristiques.tailleAdulte" if "taille" in v else "caracteristiques.dimorphismeSexuel" if "dimorphisme" in v else None
+    if f["champ"] == "origine":
+        return "origine.region"
+    return f["champ"] if f["champ"] in ("alimentation", "reproduction", "niveauDifficulte") else None
+
+
+# Seulement l'alimentation (rang A exigé) et l'origine : un relevé « dans la nature » ajouté aux paramètres d'eau ferait
+# démentir une valeur d'aquarium (le meilleur rang l'emporte).
+COMPLETES_PAR_SCRIPT = ("alimentation", "origine.region")
+
+
+def completer_appuis(appuis, faits):
+    """Ajoute aux appuis de CADMOS les faits lus par script qui prouvent exactement ce champ (ou un sous-champ de la
+    section citée). ALÉTHEIA vérifie ensuite que la valeur écrite correspond. Renvoie les ajouts."""
+    notes = []
+    for a in appuis:
+        for f in faits:
+            c = cible_fait(f) if f.get("par_script") else None
+            if c not in COMPLETES_PAR_SCRIPT:
+                continue
+            if c and f["id"] not in a["faits"] and (c == a["champ"] or c.startswith(a["champ"] + ".")):
+                a["faits"].append(f["id"])
+                notes.append(f"{a['champ']} : {f['id']} ({web.hote_de(f['url'])})")
+    return notes
+
+
 def difficulte_par_script(fiche, appuis, faits):
     """CADMOS n'a pas écrit de difficulté valide : elle est reprise du fait lu par script (meilleur rang d'abord)."""
     if fiche.get("niveauDifficulte") in validateur.SCH["niveauDifficulte"]:
@@ -558,6 +592,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
         # 5 ter. Renfort de CADMOS : les nombres écrits doivent venir des faits cités (script)
         rapport["etapes"]["CADMOS"]["difficulte"] = difficulte_par_script(fiche, red["sortie"]["appuis"], ex["acceptes"])
+        rapport["etapes"]["CADMOS"]["faits_script"] = completer_appuis(red["sortie"]["appuis"], ex["acceptes"])
         rapport["etapes"]["CADMOS"]["nombres"] = verifier_nombres(fiche, red["sortie"]["appuis"], ex["acceptes"])
         retires = [a["champ"] for a in red["sortie"]["appuis"] if not a["faits"]]
         red["sortie"]["appuis"] = [a for a in red["sortie"]["appuis"] if a["faits"]]
