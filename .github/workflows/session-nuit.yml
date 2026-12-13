@@ -56,6 +56,12 @@ jobs:
         run: |
           if [ "$(date -u +%u)" != "7" ] && [ "${{ inputs.jour }}" != "dimanche" ]; then echo "Pas dimanche"; exit 0; fi
           python outils/envoi_com.py
+      - name: HERMÈS vérifie que les pages sont lisibles par les robots d'indexation (le dimanche, sans IA)
+        if: always()
+        continue-on-error: true
+        run: |
+          if [ "$(date -u +%u)" != "7" ] && [ "${{ inputs.jour }}" != "dimanche" ]; then exit 0; fi
+          python -m pip install -q "pillow>=12" && python scripts/construire.py >/dev/null && python outils/indexation.py --rapport etat/indexation.json
       - name: Enregistrer l'état
         if: always()
         run: bash outils/etat_travail.sh enregistrer "Session de nuit du $(date -u +%Y-%m-%d)"

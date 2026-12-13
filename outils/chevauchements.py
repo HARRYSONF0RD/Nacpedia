@@ -23,27 +23,35 @@ PAGES = ["index.html", "wiki-eau-douce.html", "wiki-terrariophilie.html", "wiki-
          "journal.html", "fonctionnement.html"]
 TOLERANCE = 2  # pixels : deux éléments qui se touchent seulement ne sont pas un chevauchement
 
-MESURE = """(tol) => {
+MESURE = """([tol, bout]) => {
   const cliquable = 'a[href],button,input:not([type=hidden]),select,textarea,[role=button],[onclick],summary';
   const visible = e => { const s = getComputedStyle(e), r = e.getBoundingClientRect();
     return s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05 && r.width > 4 && r.height > 4
       && r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth; };
+  const fixe = e => { for (let x = e; x && x !== document.body; x = x.parentElement) {
+    const p = getComputedStyle(x).position; if (p === 'fixed' || p === 'sticky') return x; } return null; };
   const nom = e => (e.id ? '#' + e.id : e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\\s+/)[0] : ''))
-    + (e.textContent ? ' « ' + e.textContent.trim().slice(0, 25) + ' »' : '');
+    + (e.textContent ? ' « ' + e.textContent.trim().replace(/\\s+/g, ' ').slice(0, 25) + ' »' : '');
   const inter = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > tol && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > tol;
   const els = [...document.querySelectorAll(cliquable)].filter(visible);
   const pb = [];
   for (let i = 0; i < els.length; i++) for (let j = i + 1; j < els.length; j++) {
     const a = els[i], b = els[j];
     if (a.contains(b) || b.contains(a)) continue;
+    const fa = fixe(a), fb = fixe(b);
+    if (!!fa !== !!fb) continue;  // un fixe sur du contenu : traité plus bas (le contenu peut défiler)
+    if (fa && fa === fb && getComputedStyle(fa).position === 'sticky') continue;
     if (inter(a.getBoundingClientRect(), b.getBoundingClientRect())) pb.push(['recouvrement', nom(a), nom(b)]);
   }
+  // Élément fixe sur du contenu : gênant seulement si le défilement ne peut pas l'en dégager, c.-à-d. en haut de page
+  // pour un élément fixé dans la moitié haute, en bas de page pour un élément fixé dans la moitié basse.
   for (const f of document.querySelectorAll('body *')) {
-    const s = getComputedStyle(f);
-    if (!['fixed', 'sticky'].includes(s.position) || !visible(f)) continue;
-    for (const e of els) if (!f.contains(e) && !e.contains(f) && inter(f.getBoundingClientRect(), e.getBoundingClientRect())) {
-      // masqué seulement si l'élément fixe est vraiment au-dessus au centre de la zone commune
-      const r = e.getBoundingClientRect(), q = f.getBoundingClientRect();
+    if (getComputedStyle(f).position !== 'fixed' || !visible(f) || fixe(f.parentElement || document.body)) continue;
+    const q = f.getBoundingClientRect(), enHaut = (q.top + q.bottom) / 2 < innerHeight / 2;
+    if (enHaut !== (bout === 'haut')) continue;
+    for (const e of els) {
+      if (fixe(e) || f.contains(e) || e.contains(f) || !inter(q, e.getBoundingClientRect())) continue;
+      const r = e.getBoundingClientRect();
       const x = (Math.max(r.left, q.left) + Math.min(r.right, q.right)) / 2, y = (Math.max(r.top, q.top) + Math.min(r.bottom, q.bottom)) / 2;
       const dessus = document.elementFromPoint(x, y);
       if (dessus && f.contains(dessus) && !e.contains(dessus)) pb.push(['masqué par un élément fixe', nom(f), nom(e)]);
@@ -78,12 +86,12 @@ def controler(racine="public", pages=PAGES):
                     continue
                 page.goto(base + nom, wait_until="networkidle")
                 page.wait_for_timeout(1500)  # fin des animations d'arrivée
-                for haut in (0, 1):  # en haut de page, puis au milieu
-                    if haut:
-                        page.evaluate("scrollTo(0, document.body.scrollHeight / 2)")
-                        page.wait_for_timeout(400)
-                    for genre, a, b in page.evaluate(MESURE, TOLERANCE):
-                        problemes.append({"page": nom, "ecran": ecran, "position": "milieu" if haut else "haut",
+                for bout in ("haut", "bas"):  # tout en haut, puis tout en bas de la page
+                    if bout == "bas":
+                        page.evaluate("scrollTo(0, document.documentElement.scrollHeight)")
+                        page.wait_for_timeout(600)
+                    for genre, a, b in page.evaluate(MESURE, [TOLERANCE, bout]):
+                        problemes.append({"page": nom, "ecran": ecran, "position": bout,
                                           "probleme": genre, "element": a, "autre": b})
             ctx.close()
         nav.close()

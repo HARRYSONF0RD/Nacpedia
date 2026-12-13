@@ -144,6 +144,29 @@
      "le": "2026-12-13"
     }
    }
+  },
+  {
+   "domaine": "aquariumglaser.de",
+   "objet": "admission",
+   "organisme": "Aquarium Glaser GmbH (articles signés Frank Schäfer)",
+   "raison": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Importateur allemand dont les fiches sont signées par un ichtyologue nommé, avec références taxonomiques ; mentions légales complètes. Objectif du fondateur : au moins 6 organismes sérieux par domaine (règle I03 : 3 organismes indépendants par champ).",
+   "exemples": [
+    "https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/caridina_black_tiger_yellow_eyes__en/",
+    "https://aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/caridina-multidentata-orange-and-snow",
+    "https://www.aquariumglaser.de/en/fish-archives/neocaridina_sp_fire_cherry_en"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (1049 caractères) : https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/caridina_black_tiger_yellow_eyes__en/",
+    "exemple lisible (1069 caractères) : https://aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/caridina-multidentata-orange-and-snow",
+    "exemple lisible (530 caractères) : https://www.aquariumglaser.de/en/fish-archives/neocaridina_sp_fire_cherry_en",
+    "site archivé depuis 27 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
   }
  ]
 }

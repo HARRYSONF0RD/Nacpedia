@@ -5,9 +5,9 @@ name: Contrôler l'affichage
 on:
   push:
     branches: [main]
-    paths: ["site/**", "scripts/construire.py", "outils/chevauchements.py"]
+    paths: ["site/**", "scripts/**", "outils/chevauchements.py", "outils/indexation.py"]
   pull_request:
-    paths: ["site/**", "scripts/construire.py", "outils/chevauchements.py"]
+    paths: ["site/**", "scripts/**", "outils/chevauchements.py", "outils/indexation.py"]
   workflow_dispatch:
 
 permissions:
@@ -24,9 +24,12 @@ jobs:
           python-version: "3.13"
       - run: python -m pip install "pillow>=12" "playwright==1.49.1" && python -m playwright install --with-deps chromium
       - run: python scripts/construire.py
+      - run: python outils/indexation.py --rapport etat/indexation.json
       - run: python outils/chevauchements.py --rapport etat/chevauchements.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: rapport-affichage
-          path: etat/chevauchements.json
+          path: |
+            etat/chevauchements.json
+            etat/indexation.json

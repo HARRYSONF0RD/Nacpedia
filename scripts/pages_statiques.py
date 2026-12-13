@@ -328,6 +328,57 @@ def sitemap(public, fiches_pages):
     return len(urls)
 
 
+def fonctionnement_texte(public):
+    """L'organigramme de fonctionnement.html est dessiné par le JavaScript : les robots d'indexation ne voyaient que
+    l'introduction (2026-12-13). On écrit dans la page une version texte de chaque agent, tirée des mêmes données."""
+    page = public / "fonctionnement.html"
+    if not page.exists():
+        return 0
+    h = page.read_text(encoding="utf-8")
+    agents = []
+    for bloc in re.findall(r"\{id:'[^\n]*?\}", h):
+        champs = dict(re.findall(r"(\w+):'((?:[^'\\]|\\.)*)'", bloc))
+        if champs.get("nom") and champs.get("role"):
+            agents.append({k: v.replace("\\'", "'") for k, v in champs.items()})
+    if not agents or "</main>" not in h:
+        return 0
+    items = "".join(f"<li><strong>{html.escape(a['nom'])}</strong> — {html.escape(a.get('fn', ''))} : {html.escape(a['role'])}"
+                    + (f" <em>{html.escape(a['mythe'])}</em>" if a.get("mythe") else "") + "</li>" for a in agents)
+    bloc = ('<section class="agents-texte" aria-labelledby="t-agents-texte"><h2 id="t-agents-texte">Les agents, en texte</h2>'
+            f'<details><summary>Voir le rôle de chacun des {len(agents)} sièges</summary><ul>{items}</ul></details></section>\n')
+    page.write_text(h.replace("</main>", bloc + "</main>", 1), encoding="utf-8", newline="\n")
+    return len(agents)
+
+
+STYLE_LIENS = ('<style>.liens-texte{max-width:960px;margin:32px auto 90px;padding:0 18px 0 70px;font-size:.9rem;color:var(--doux,#555)}'
+               '.liens-texte summary{cursor:pointer}.liens-texte ul{columns:2 220px;padding-left:18px}</style>')
+
+
+def liens_texte(public, par_wiki):
+    """Portail et wikis : leurs listes sont dessinées par le JavaScript. Pour les robots d'indexation (et les visiteurs
+    sans JavaScript), on ajoute en bas de page une liste de liens en texte vers chaque fiche (2026-12-13)."""
+    def inserer(nom, bloc):
+        page = public / nom
+        if page.exists() and "</body>" in (h := page.read_text(encoding="utf-8")):
+            page.write_text(h.replace("</body>", STYLE_LIENS + bloc + "</body>", 1), encoding="utf-8", newline="\n")
+    for (wiki, nom_wiki), liste in par_wiki.items():
+        items = "".join(f'<li><a href="fiches/{s}.html">{html.escape(nom_court(f))}</a></li>'
+                        for s, f in sorted(liste, key=lambda x: nom_court(x[1]).lower()))
+        inserer(wiki, f'<section class="liens-texte"><details><summary>Toutes les fiches du {html.escape(nom_wiki)} en liste '
+                      f'({len(liste)})</summary><ul>{items}</ul></details></section>')
+    wikis = sorted({(w, n, len(l)) for (w, n), l in par_wiki.items()})
+    items = "".join(f'<li><a href="{w}">{html.escape(n)}</a> : {k} fiches</li>' for w, n, k in wikis)
+    inserer("index.html", '<section class="liens-texte"><details><summary>Plan du site</summary><p>Nacpedia est une '
+            'encyclopédie gratuite des nouveaux animaux de compagnie et des plantes d\'aquarium et de terrarium : chaque '
+            'fiche cite ses sources et sa légalité.</p><ul>' + items + '<li><a href="fiches/index.html">Toutes les fiches</a>'
+            '</li><li><a href="fonctionnement.html">Comment fonctionne Nacpedia</a></li><li><a href="journal.html">'
+            'Journal des mises à jour</a></li></ul></details></section>')
+
+
+def robots(public):
+    (public / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {ADRESSE}sitemap.xml\n", encoding="utf-8", newline="\n")
+
+
 def construire(public, fiches_par_fichier, versions_publiques):
     """fiches_par_fichier : {fichier: [fiches avec adresses de photos versionnées]}."""
     dossier = public / "fiches"
@@ -346,5 +397,8 @@ def construire(public, fiches_par_fichier, versions_publiques):
     charte_chemin = public / "journal-charte.json"
     charte = json.loads(charte_chemin.read_text(encoding="utf-8")) if charte_chemin.exists() else []
     journal(public, versions_publiques, charte)
+    fonctionnement_texte(public)
+    liens_texte(public, par_wiki)
+    robots(public)
     n = sitemap(public, toutes)
     return len(toutes), n

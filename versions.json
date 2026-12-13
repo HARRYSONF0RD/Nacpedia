@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.13.2",
+    "date": "2026-12-13",
+    "items": [
+      { "pour": "public", "texte": "Meilleure lecture par les moteurs de recherche : la page « Comment fonctionne Nacpedia » contient le rôle de chaque agent en texte, le portail et les wikis ont une liste de liens vers toutes les fiches, et le nom « Nacpedia » est déclaré aux moteurs." },
+      { "pour": "public", "texte": "Nouveau contrôle automatique sans IA : chaque page doit avoir un titre, une description et assez de texte lisible par les robots d'indexation ; HERMÈS en rend compte chaque dimanche." }
+    ]
+  },
+  {
     "version": "1.13.1",
     "date": "2026-12-13",
     "items": [
