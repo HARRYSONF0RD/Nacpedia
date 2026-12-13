@@ -157,6 +157,8 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     # script avec les seuls champs vérifiés) ; la chaîne décide, le Validateur repasse ensuite (2026-12-13).
     preuves_faibles = [m.group(1) for e in ecarts if e.code == "I03" and e.gravite in ("critique", "erreur")
                        for m in [re.match(r"preuves\.([\w.]+)", e.message)] if m]
+    preuves_faibles += [m.group(1) for e in ecarts if e.code == "I04"
+                        for m in [re.match(r"preuves : aucune entrée pour « (\w+) »", e.message)] if m and m.group(1) == "alimentation"]
     alertes = regles_gardien(fiche, fichier)
     raisons += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in alertes]
     # --- Agents ensuite (un contrôleur qui ne peut pas répondre bloque : pas de réponse = pas d'accord) ---

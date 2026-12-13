@@ -350,6 +350,32 @@ def accroche_par_script(fiche):
     return " ".join(p[:3])
 
 
+# Traduction mot à mot des régimes FishBase (« Feeds on worms, crustaceans and insects »). Un mot absent de la table :
+# le texte anglais est gardé entre guillemets, jamais deviné.
+_REGIME = {"worms": "vers", "crustaceans": "crustacés", "insects": "insectes", "insect larvae": "larves d'insectes",
+           "zooplankton": "zooplancton", "phytoplankton": "phytoplancton", "algae": "algues", "detritus": "détritus",
+           "small fishes": "petits poissons", "fishes": "poissons", "fish": "poissons", "plants": "plantes",
+           "plant matter": "végétaux", "small invertebrates": "petits invertébrés", "invertebrates": "invertébrés",
+           "benthic invertebrates": "invertébrés du fond", "aquatic insects": "insectes aquatiques",
+           "terrestrial insects": "insectes terrestres", "mollusks": "mollusques", "snails": "escargots", "and": "et"}
+
+
+def alimentation_par_script(faits):
+    """Fait de rang A sur le régime (FishBase) → (texte français, url), ou None."""
+    f = next((f for f in faits if f.get("par_script") and f["champ"] == "alimentation" and f.get("rang") == "A"), None)
+    if not f:
+        return None
+    m = re.search(r"[Ff]eeds? on (.+)", f["extrait"])
+    if not m:
+        return None
+    morceaux = [x.strip() for x in re.split(r",\s*|\s+and\s+", m.group(1).strip().rstrip(".")) if x.strip()]
+    fr = [_REGIME.get(x.lower()) for x in morceaux]
+    if all(fr):
+        texte = ", ".join(fr[:-1]) + (" et " if len(fr) > 1 else "") + fr[-1]
+        return f"Dans la nature, se nourrit de {texte} (FishBase).", f["url"]
+    return f"Dans la nature (FishBase) : « {f['extrait']} ».", f["url"]
+
+
 def reparer(fiche, fichier, ctl, appuis, faits):
     """Réparer plutôt qu'abandonner (2026-12-13) : un champ démenti par ALÉTHEIA (et sa contre-expertise) n'est pas
     publié : il devient « Non précisé » (comme affaiblir), la taille reprend le relevé FishBase (rang A), l'accroche est
@@ -380,6 +406,9 @@ def reparer(fiche, fichier, ctl, appuis, faits):
                     preuves.pop(f"{section}.{s}", None)
             if not sous:
                 preuves.pop(section, None)
+        elif c == "alimentation" and alimentation_par_script(faits):
+            fiche[c], url = alimentation_par_script(faits)
+            preuves[c] = ["__fb__", url]
         elif c in textes:
             fiche[c] = controleurs.NON_PRECISE
             preuves.pop(c, None)
@@ -480,6 +509,10 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         igph.greffer("chaîne des fiches", f"{etat} : {nom}", {"etape": etape, "raisons": raisons[:5]}, racine=racine)
         dossier = Path(racine) / BROUILLONS
         dossier.mkdir(parents=True, exist_ok=True)
+        if etat == "abandon":  # journal des erreurs, lu par outils/anticipation.py avant chaque essai
+            with (Path(racine) / "etat" / "erreurs-chaine.jsonl").open("a", encoding="utf-8", newline="\n") as j:
+                j.write(json.dumps({"date": date.today().isoformat(), "espece": nom, "etape": etape, "raisons": raisons},
+                                   ensure_ascii=False) + "\n")
         (dossier / f"{validateur.slug(nom)}.json").write_text(json.dumps(rapport, indent=1, ensure_ascii=False) + "\n",
                                                                encoding="utf-8", newline="\n")
         return rapport
@@ -602,6 +635,9 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
         rapport["etapes"]["manques"] = manques
         # 6. Contrôleurs (veto)
+        # Faits et appuis gardés dans le brouillon : outils/anticipation.py rejoue la réparation sans IA
+        rapport["etapes"]["faits"] = ex["acceptes"]
+        rapport["etapes"]["appuis"] = appuis
         ctl = controleurs.controler(fiche, fichier, ex["acceptes"], appuis, red["famille"], **k)
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
         if ctl["bloque"]:
