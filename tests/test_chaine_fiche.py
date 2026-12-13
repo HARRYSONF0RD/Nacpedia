@@ -27,6 +27,7 @@ REPONSES = {
                   + [{"url": "https://blog-inconnu.example/neon", "pourquoi": "blog"}]},
     "evaluateur": {"evaluations": [{"id": "s3", "rang": "rejet", "raison": "blog sans auteur identifié"}]},
     "extracteur": {"faits": FAITS},
+    "traducteur": {"verifs": [{"id": f"F{i}", "fidele": True, "raison": "fidèle"} for i in range(1, 7)]},
     "redacteur": {"fiche": {"nomScientifique": "Paracheirodon innesi", "accroche": "Petit poisson de banc.",
                             "parametresEau": {"temperature": "20-26 °C"}, "taille": "4 cm"},
                   "appuis": [{"champ": "parametresEau.temperature", "faits": ["F1", "F2", "F3"]},
@@ -38,7 +39,7 @@ REPONSES = {
                     "choix": {"principale": "p1", "gauche": "p2", "droite": "p3"},
                     "legendes": {"p1": "Paracheirodon innesi", "p2": "Groupe", "p3": "Adulte"}},
 }
-FAMILLES = {"chercheur": "openai", "redacteur": "openai"}
+FAMILLES = {"chercheur": "openai", "redacteur": "openai", "traducteur": "meta"}
 
 
 def faux_demander(appels):
@@ -84,7 +85,7 @@ class TestChaine(unittest.TestCase):
             r, appels = self.lancer(d, valider="ok")
             self.assertEqual(r["etat"], "brouillon", r["raisons"])
             n = r["etapes"]["pages"]["lues"].__len__()  # ARIANE : une requête par page lue
-            self.assertEqual(appels, ["chercheur", "evaluateur"] + ["extracteur"] * n + ["redacteur", "verificateur", "detecteur", "gardien", "photographe"])
+            self.assertEqual(appels, ["chercheur", "evaluateur"] + ["extracteur"] * n + ["traducteur", "redacteur", "verificateur", "detecteur", "gardien", "photographe"])
             self.assertEqual(r["fiche"]["redigePar"], "conseil-ia")
             self.assertEqual(len(r["fiche"]["sources"]["informations"]), 3)
             self.assertEqual(len(r["photos"]), 3)

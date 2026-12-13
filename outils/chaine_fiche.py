@@ -162,6 +162,10 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         # 4. ARIANE
         ex = agents.extraire(nom, champs_voulus(modele), pages, **k)
         rapport["etapes"]["ARIANE"] = {"moteur": ex["moteur"], "acceptes": len(ex["acceptes"]), "rejetes": ex["rejetes"]}
+        # 4 bis. ÉCHO : fidélité de la traduction des faits tirés de pages étrangères
+        tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
+        rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
+        ex["acceptes"] = tr["acceptes"]
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS

@@ -1,0 +1,32 @@
+# Contrôle d'affichage sans IA : aucun bouton ni lien ne doit en recouvrir un autre (téléphone, tablette, ordinateur).
+# Une IA ne voit pas l'écran : ce contrôle « regarde » à sa place après chaque changement du site (outils/chevauchements.py).
+name: Contrôler l'affichage
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/construire.py", "outils/chevauchements.py"]
+  pull_request:
+    paths: ["site/**", "scripts/construire.py", "outils/chevauchements.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  controler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install "playwright==1.49.1" && python -m playwright install --with-deps chromium
+      - run: python scripts/construire.py
+      - run: python outils/chevauchements.py --rapport etat/chevauchements.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapport-affichage
+          path: etat/chevauchements.json

@@ -18,3 +18,6 @@ Tu codes les nouvelles sections et fonctions du site d'après le plan de l'Archi
 - Éléments interactifs ouverts **au clic**, jamais au survol. Mobile d'abord (390 px sans débordement).
 - Rien de personnel, aucun jeton ni clé. Tu ne retires rien d'existant : le Régulateur (NÉMÉSIS) refusera.
 - Le contenu (textes sur les animaux) vient seulement des fiches existantes : tu n'inventes aucun fait.
+
+## Affichage (2026-12-13)
+Tu ne vois pas l'écran. Après ton changement, le contrôle sans IA `outils/chevauchements.py` (flux « Contrôler l'affichage ») ouvre chaque page sur téléphone, tablette et ordinateur, et bloque si un bouton ou un lien en recouvre un autre, si un élément fixe en masque un, ou si la page déborde en largeur. Pour un nouvel élément fixe (bouton flottant, bandeau), choisis une place libre : en bas à gauche, il y a déjà le bouton du thème (44 px, à 14 px du bord) ; en bas au centre, les messages de mise à jour ; en haut à droite, la barre de boutons. Ne contourne jamais ce contrôle.

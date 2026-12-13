@@ -10,6 +10,7 @@ Les scripts de ce fichier (sans IA) encadrent chaque agent : numérotation des f
 (redigePar, miseAJour), appuis qui citent des faits inexistants = refus.
 """
 import json
+from urllib.parse import urlparse
 import re
 import sys
 from datetime import date
@@ -48,6 +49,14 @@ EXTRACTEUR = Agent("extracteur", "ARIANE", {
         "properties": {"champ": TEXTE, "valeur": TEXTE, "extrait": {"type": "string", "minLength": 20, "maxLength": 300},
                        "source": TEXTE}}},
         "pieges": {"type": "array", "items": {"type": "string"}}}}, max_jetons=8192)
+
+TRADUCTEUR = Agent("traducteur", "ÉCHO", {
+    "type": "object", "required": ["verifs"], "additionalProperties": False,
+    "properties": {"verifs": {"type": "array", "maxItems": 80, "items": {
+        "type": "object", "required": ["id", "fidele", "raison"],
+        "properties": {"id": {"type": "string", "pattern": r"^F\d+$"}, "fidele": {"type": "boolean"},
+                       "valeur_fr": {"type": ["string", "null"]}, "raison": {"type": "string", "maxLength": 300}}}}}},
+    critique=True, max_jetons=4096)
 
 REDACTEUR = Agent("redacteur", "CADMOS", {
     "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
@@ -132,6 +141,42 @@ def extraire(espece, champs, pages, **k):
             acceptes.append({"id": f"F{len(acceptes) + 1}", **f, "url": next(p["url"] for p in pages if p["id"] == f["source"])})
     r.update({"acceptes": acceptes, "rejetes": rejetes})
     return r
+
+
+def page_francaise(url):
+    """Page en français d'après son adresse (fr.wikipedia.org, *.fr) ; les autres passent par ÉCHO."""
+    hote = urlparse(url or "").hostname or ""
+    return hote.startswith("fr.") or hote.endswith(".fr")
+
+
+def traduire(faits, famille_extracteur=None, **k):
+    """ÉCHO (ajoutée le 2026-12-13) : pour chaque fait tiré d'une page étrangère, la valeur en français dit-elle
+    exactement ce que dit l'extrait d'origine ? Contrôle croisé : jamais la famille de modèle d'ARIANE.
+    Fidèle = gardé ; infidèle mais corrigé (nombres présents dans l'extrait, vérifié par script) = valeur remplacée ;
+    sinon le fait est rejeté. Renvoie {"acceptes", "rejetes", "corriges", "moteur"}."""
+    etrangers = [f for f in faits if not page_francaise(f.get("url"))]
+    if not etrangers:
+        return {"acceptes": faits, "rejetes": [], "corriges": 0, "moteur": None}
+    r = TRADUCTEUR.lancer({"faits": [{"id": f["id"], "champ": f["champ"], "valeur": f["valeur"], "extrait": f["extrait"]}
+                                     for f in etrangers]},
+                          exclure_familles=[famille_extracteur] if famille_extracteur else [], **k)
+    avis = {v["id"]: v for v in r["sortie"]["verifs"]}
+    acceptes, rejetes, corriges = [], [], 0
+    for f in faits:
+        if page_francaise(f.get("url")):
+            acceptes.append(f)
+            continue
+        v = avis.get(f["id"])
+        if v is None:
+            rejetes.append({**f, "motif": "traduction non vérifiée par ÉCHO"})
+        elif v["fidele"]:
+            acceptes.append(f)
+        elif v.get("valeur_fr") and nombres_presents(v["valeur_fr"], f["extrait"]):
+            acceptes.append({**f, "valeur": v["valeur_fr"], "traduction_corrigee": f["valeur"]})
+            corriges += 1
+        else:
+            rejetes.append({**f, "motif": f"traduction infidèle : {v['raison'][:150]}"})
+    return {"acceptes": acceptes, "rejetes": rejetes, "corriges": corriges, "moteur": r["moteur"]}
 
 
 def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):

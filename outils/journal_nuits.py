@@ -30,7 +30,7 @@ ACTIONS_MAX = 30
 # Nom de l'agent → (fonction lisible, groupe de l'organigramme). Un agent absent de la liste va dans « Autres ».
 FICHES_AGENTS = {
     "ARGOS": ("Chercheur-Veilleur", "Chercher"), "THÉMIS": ("Évaluatrice des sources", "Chercher"),
-    "ARIANE": ("Extractrice de faits", "Chercher"), "CADMOS": ("Rédacteur", "Écrire"),
+    "ARIANE": ("Extractrice de faits", "Chercher"), "CADMOS": ("Rédacteur", "Écrire"), "ÉCHO": ("Traductrice-vérificatrice", "Écrire"),
     "HÉLIOS": ("Photographe", "Écrire"), "ALÉTHEIA": ("Vérificatrice", "Contrôler"),
     "LYNCÉE": ("Détecteur", "Contrôler"), "ASCLÉPIOS": ("Gardien", "Contrôler"),
     "IRIS": ("Publieuse", "Publier"), "HADES": ("Gardien de ce qui est mort", "Conseil GAIA"),

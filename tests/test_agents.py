@@ -171,3 +171,36 @@ class TestChaine(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestEcho(unittest.TestCase):
+    """ÉCHO : fidélité des traductions des faits tirés de pages étrangères (2026-12-13)."""
+    FAITS = [{"id": "F1", "champ": "taille", "valeur": "4 cm", "extrait": "Adults reach up to 4 cm in length", "url": "https://en.wikipedia.org/wiki/X"},
+             {"id": "F2", "champ": "temperature", "valeur": "22 °C", "extrait": "Keep between 20 and 26 °C in groups", "url": "https://www.fishbase.se/x"},
+             {"id": "F3", "champ": "comportement", "valeur": "agressif", "extrait": "A peaceful shoaling species overall", "url": "https://de.wikipedia.org/x"},
+             {"id": "F4", "champ": "taille", "valeur": "4 cm", "extrait": "Il mesure jusqu'à 4 cm de longueur", "url": "https://fr.wikipedia.org/x"}]
+
+    def test_tri_des_faits(self):
+        envoyes = []
+        reponse = {"verifs": [{"id": "F1", "fidele": False, "valeur_fr": "jusqu'à 4 cm", "raison": "« up to » perdu"},
+                              {"id": "F2", "fidele": False, "valeur_fr": "20-26 °C", "raison": "plage réduite à tort"},
+                              {"id": "F3", "fidele": False, "valeur_fr": None, "raison": "contresens : paisible"}]}
+        def faux(messages, **k):
+            self.assertIn("google", k.get("exclure_familles", ()))
+            envoyes.append(messages[-1]["content"])
+            return {"texte": json.dumps(reponse), "moteur": "faux", "famille": "mistral", "jetons": 1}
+        with tempfile.TemporaryDirectory() as d:
+            r = agents.traduire(self.FAITS, "google", demander=faux, racine=d)
+        self.assertNotIn("\"F4\"", envoyes[-1])  # la page française n'est pas envoyée
+        self.assertEqual([f["id"] for f in r["acceptes"]], ["F1", "F2", "F4"])
+        self.assertEqual(r["acceptes"][0]["valeur"], "jusqu'à 4 cm")
+        self.assertEqual(r["corriges"], 2)
+        self.assertEqual([f["id"] for f in r["rejetes"]], ["F3"])
+
+    def test_pages_francaises_seules(self):
+        r = agents.traduire([self.FAITS[3]], "google", demander=lambda *a, **k: self.fail("ÉCHO appelée pour rien"))
+        self.assertEqual(r["acceptes"], [self.FAITS[3]])
+        self.assertIsNone(r["moteur"])
+
+    def test_nombre_invente_refuse(self):
+        self.assertFalse(agents.nombres_presents("10-12 °C", "Keep between 20 and 26 °C in groups"))

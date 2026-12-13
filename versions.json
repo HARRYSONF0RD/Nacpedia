@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.0",
+    "date": "2026-12-13",
+    "items": [
+      { "pour": "public", "texte": "Nouvelle IA : ÉCHO, traductrice-vérificatrice. Elle contrôle que chaque fait tiré d'une source étrangère est traduit fidèlement en français (nuances, unités, faux amis) avant la rédaction ; elle corrige ou rejette." },
+      { "pour": "public", "texte": "Sur téléphone, le bouton du thème ne passe plus par-dessus l'animation de transition, et le message de mise à jour ne peut plus le recouvrir." },
+      { "pour": "public", "texte": "Nouveau contrôle automatique sans IA : à chaque changement du site, chaque page est ouverte sur téléphone, tablette et ordinateur, et un bouton qui en recouvre un autre bloque la modification." },
+      { "pour": "public", "texte": "« Qui a fait quoi » : la dernière rangée de cartes est centrée." }
+    ]
+  },
+  {
     "version": "1.12.1",
     "date": "2026-12-13",
     "items": [

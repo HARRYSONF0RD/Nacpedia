@@ -180,7 +180,7 @@
     const couche = document.createElement('div');
     couche.setAttribute('aria-hidden', 'true');
     couche.className = 'nac-transition';
-    couche.style.cssText = 'position:fixed;inset:0;z-index:1000;overflow:hidden;pointer-events:auto;';
+    couche.style.cssText = 'position:fixed;inset:0;z-index:9500;overflow:hidden;pointer-events:auto;';
     const fond = document.createElement('div');
     fond.style.cssText = `position:absolute;${FORMES[def.axe]}background:${def.fond};will-change:transform,opacity;`
       + (reduit() ? `opacity:${fondOpaque ? 1 : 0};` : `transform:${fondOpaque ? 'translate3d(0,0,0)' : fondTransforms(def).depart};`);
