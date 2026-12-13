@@ -34,10 +34,11 @@ class TestSession(unittest.TestCase):
             preparer(d)
             r = session.nuit(demander=lambda m, **k: appels.append(1), racine=d, maintenant=LUNDI)
             self.assertEqual(r["jour"], "lundi")
-            self.assertEqual(r["requetes"], 0)
-            self.assertIn("pas encore de statistiques", r["taches"][-1]["resultat"])
+            constat = [t for t in r["taches"] if t["tache"] == "Constat de CLIO"][0]
+            self.assertIn("pas encore de statistiques", constat["resultat"])
             self.assertTrue((Path(d) / session.SESSION).exists())
-        self.assertEqual(appels, [])
+        # Le lundi, seules les idées des agents consomment (au plus pheme.IDEES_PAR_NUIT requêtes) ; le constat, rien.
+        self.assertLessEqual(len(appels), __import__("pheme").IDEES_PAR_NUIT)
 
     def test_stop(self):
         with tempfile.TemporaryDirectory() as d:

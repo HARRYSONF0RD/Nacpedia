@@ -12,7 +12,7 @@
   ".github/workflows/stats.yml": "57d06f1ca61f6032236d7e343c1ef942c7ec147a3b5ec92d219127c9350bef58",
   ".github/workflows/test-moteurs.yml": "faecdb737496e3f4ef5321bca4c68893e8d5e8a5f2ecee3d6080278ac0d4be24",
   ".github/workflows/test-outils-web.yml": "9627629d8ed17642292861d321181a24af374f157e4d89b59e6fcae1b64547f6",
-  ".github/workflows/vote-sources.yml": "a1373177bcdc0323bc7c74f93e1e28d80c2d61f22680ce445a4fe9649af99630",
+  ".github/workflows/vote-sources.yml": "10db22bd890a397b65dfc706bbac60a36b8239d9e643b811a39b9ceea4945f45",
   "LICENSE": "6eb29144742d84ed098380dae808d6486d1c1b1d6343eeacce55674f0b44d882",
   "PLAN.md": "a4f6234fef4182783dc552aa3184fcda9267870cf1042984333c2f4729237751",
   "config/amendements.json": "d0fa1aeb69084560307f33e893f1d6e071400860f3a864bd8c925c62ed6eb853",
@@ -124,7 +124,7 @@
   "tests/test_rapport.py": "41c457ab2d952ef24a4e57ecdb70e7dc9a8cbf7119f09efc853b1ed89a5478e7",
   "tests/test_retour.py": "e00762baa704aefcee46f0e74334db4e87ba97f0b77b8dcb6928a8033c7f6237",
   "tests/test_seance.py": "62020635f20852eda0e8f85d1f291a68ea5592ef8c7de223e0d1516c6b617158",
-  "tests/test_session.py": "ef3153774327202f15f523668ec9c2a5694136dd0883b19d69d381fb6b818718",
+  "tests/test_session.py": "c04e4130f750c83fb67a23dd6b04c0e930c51d711fad9a149839aa25ee641e08",
   "tests/test_stats.py": "f74f48d6713a8de8c075929c036be7691cf9530baf26e9720a5c4e0025c0c880",
   "tests/test_validateur.py": "d328b3c05f250ad74a2b3bb0fbd1829a52137e0f90479eb89c6f7ee3ce5221bc"
  }
