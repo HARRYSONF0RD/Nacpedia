@@ -12,6 +12,6 @@
   {"nom": "Badis badis", "fichier": "poisson"},
   {"nom": "Pseudomugil gertrudae", "fichier": "poisson"},
   {"nom": "Nannostomus eques", "fichier": "poisson"},
-  {"nom": "Hemigrammus bleheri", "fichier": "poisson"}
+  {"nom": "Hemigrammus bleheri", "fichier": "poisson"}, {"nom": "Microdevario kubotai", "fichier": "poisson"}
  ]
 }
