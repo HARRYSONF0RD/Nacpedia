@@ -92,18 +92,11 @@
    "date": "2026-12-13",
    "manques": [
     {
-     "champ": "origine.biotope",
-     "organismes": [
-      "Wikimedia"
-     ],
-     "motif": "appui insuffisant : Wikimedia (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
      "champ": "amenagement",
      "organismes": [
-      "fishipedia.fr"
+      "seriouslyfish.com"
      ],
-     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
     }
    ]
   }
