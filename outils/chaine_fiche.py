@@ -181,6 +181,7 @@ _FB = [
     ("caracteristiques", re.compile(r"Max length\s*:\s*(\d+(?:\.\d+)?)\s*cm\s*(SL|TL)?"),
      lambda m: f"taille maximale {m[1]} cm" + (" (longueur standard, sans la queue)" if m[2] == "SL" else
                                                 " (longueur totale)" if m[2] == "TL" else "")),
+    ("alimentation", re.compile(r"((?:Adults\s+)?[Ff]eeds? on [^.\n(]{3,200})"), lambda m: f"régime alimentaire : {m[1].strip()}"),
     ("origine", re.compile(r"(?:Tropical|Subtropical|Temperate)[^\n]*\n\s*((?:Asia|Africa|South America|North America|"
                            r"Central America|Europe|Oceania|Eurasia)[^\n]{3,300}?)\s*(?:\n|$)"),
      lambda m: f"répartition d'origine : {m[1].strip()}"),
@@ -196,7 +197,7 @@ def faits_fishbase(pages):
         for champ, motif, valeur in _FB:
             m = motif.search(p["texte"])
             if m:
-                extrait = (m[1] if champ == "origine" else m[0]).strip()  # la répartition seule, sans la ligne du climat
+                extrait = (m[1] if champ in ("origine", "alimentation") else m[0]).strip()  # la répartition seule, sans la ligne du climat
                 faits.append({"id": f"FB{len(faits) + 1}", "champ": champ, "valeur": valeur(m), "extrait": extrait,
                               "url": p["url"], "rang": web.rang_source(p["url"]) or "A", "par_script": True})
     return faits

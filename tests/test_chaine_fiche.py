@@ -172,7 +172,7 @@ class TestFaitsFishBase(unittest.TestCase):
     """Faits FishBase lus par script (rang A, sans IA, 2026-12-13)."""
     TEXTE = ("Environment\n\t\tFreshwater;  pelagic; pH range: 5.0 - 7.0; dH range: 1 - 2. Tropical; 20°C - 26°C (Ref. 1672)\t\t\n"
              "\t\t\n\t\t\tSouth America:  Blackwater or clearwater stream tributaries of the Solimões River.\n"
-             "Size\nMax length : 2.5 cm SL male/unsexed; (Ref. 137577)")
+             "Size\nMax length : 2.5 cm SL male/unsexed; (Ref. 137577)\nBiology\nFeeds on worms, crustaceans and insects (Ref. 1672).")
 
     def test_extraction(self):
         f = ch.faits_fishbase([{"url": "https://www.fishbase.se/summary/X.html", "texte": self.TEXTE},
@@ -182,4 +182,5 @@ class TestFaitsFishBase(unittest.TestCase):
         self.assertIn("taille maximale 2.5 cm (longueur standard, sans la queue)", valeurs)
         self.assertTrue(any(v.startswith("répartition d'origine : South America") for v in valeurs))
         self.assertTrue(all(x["extrait"] in self.TEXTE and x["rang"] == "A" for x in f), "extrait mot pour mot")
-        self.assertEqual(len(f), 5, "seules les pages FishBase sont lues par ce script")
+        self.assertIn("régime alimentaire : Feeds on worms, crustaceans and insects", valeurs)
+        self.assertEqual(len(f), 6, "seules les pages FishBase sont lues par ce script")
