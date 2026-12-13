@@ -205,9 +205,11 @@ def voter(domaine, votant, oui, raison, veto=False, objet="admission"):
 # Chaque votant reçoit la demande, les constats du contrôle par script et le début des 3 pages d'exemple.
 # Un agent indisponible ne vote pas (la demande reste au vote jusqu'à la session suivante).
 
-AGENTS_VOTANTS = {"HADES": ("hades", "HADES"), "Évaluateur": ("evaluateur", "THÉMIS"),
-                  "Vérificateur": ("verificateur", "ALÉTHEIA"), "Gardien": ("gardien", "ASCLÉPIOS"),
-                  "Avocat du diable": ("avocat", "MOMOS")}
+# Ordre : HADES (veto) puis l'Avocat du diable d'abord, car la décision tombe dès le 4e oui (1er vote réel du 2026-12-13 :
+# l'Avocat, dernier, n'avait pas pu voter).
+AGENTS_VOTANTS = {"HADES": ("hades", "HADES"), "Avocat du diable": ("avocat", "MOMOS"),
+                  "Évaluateur": ("evaluateur", "THÉMIS"), "Vérificateur": ("verificateur", "ALÉTHEIA"),
+                  "Gardien": ("gardien", "ASCLÉPIOS")}
 SCHEMA_VOTE = {"type": "object", "required": ["oui", "raison"], "additionalProperties": False,
                "properties": {"oui": {"type": "boolean"}, "veto": {"type": "boolean"},
                               "raison": {"type": "string", "minLength": 15, "maxLength": 400}}}
