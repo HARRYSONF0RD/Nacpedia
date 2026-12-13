@@ -17,7 +17,7 @@
   "PLAN.md": "8ec78d3a752c8fcfba4ccab44c1d5007e3faf3a788bc2b7fe3e53f54557595d2",
   "config/miroirs.json": "9c6c237be6cf6bb8bf75929b0001b47824497f73d529c4e10c1fabf452b1d6b2",
   "config/moteurs.json": "6c627940d12d64340c1526f4401c9e4dc36638f64ffaeb26e8b37cba90762a75",
-  "config/session.json": "31fea2eff7ee14b4b37b4fa271bed0d9ad561a3ee5328e8765907159e07b7c77",
+  "config/session.json": "da6e8b2647d21a6ac527eedb291b135c87ac608f94031544bf8b712ffa6ee73c",
   "config/web.json": "495803a624bb602abed6326e452e5ab0dcb652956ca5771aa92f1af7b24c881e",
   "data/liste-blanche.json": "43698a453f850bc777e526012cffa754700df6549aa8089baf64c45c298c6cf8",
   "data/liste-noire.json": "2909e4aa667bea2b976cbc6f0523375764c7f0593666748f429ee33203f25075",
@@ -48,7 +48,7 @@
   "outils/retour.py": "03087e5a6be8cc5adc1b1e159718307703a856db8f58a76ce4c648321d2c0d7c",
   "outils/retour_arriere.py": "a1c0fbd978d39bd589d76865a76eddbbcedeb97b767e0185217aba6308d09254",
   "outils/seance.py": "093952f23da3a8c00678d9cd4f0c2380ce953a2741c44ea0f61bc01071330361",
-  "outils/session.py": "674557afec7b4d658b5dd3cb66368c98346190df39196bfefa018e9cbccef355",
+  "outils/session.py": "22dfe4409511ba09ecd6e1698e3a9fcb9c996bde36a7699d1f5f23d07a0a7eda",
   "outils/sources.py": "9ac89c11672496e5029389de0e647e652f04d0e3ab04701c731729dbe4519f19",
   "outils/stats.py": "b808322f151865982f759562a32199b10688876721bb218bf924d9d7b663900a",
   "outils/testeur.mjs": "d64c2fa1322c0ef9998a83581ab8c9f81c5c899f49037a813f0f64e90c51fd23",
@@ -118,7 +118,7 @@
   "tests/test_rapport.py": "41c457ab2d952ef24a4e57ecdb70e7dc9a8cbf7119f09efc853b1ed89a5478e7",
   "tests/test_retour.py": "e00762baa704aefcee46f0e74334db4e87ba97f0b77b8dcb6928a8033c7f6237",
   "tests/test_seance.py": "62020635f20852eda0e8f85d1f291a68ea5592ef8c7de223e0d1516c6b617158",
-  "tests/test_session.py": "304bc435af5315c084c5757649bf0d87384a00a62845dbe1bfcc7bc1b2b7e183",
+  "tests/test_session.py": "ead48facc8bc7802404990eb33ecfe3928a21a55c99ee886250598c68748332d",
   "tests/test_stats.py": "f74f48d6713a8de8c075929c036be7691cf9530baf26e9720a5c4e0025c0c880",
   "tests/test_validateur.py": "d328b3c05f250ad74a2b3bb0fbd1829a52137e0f90479eb89c6f7ee3ce5221bc"
  }

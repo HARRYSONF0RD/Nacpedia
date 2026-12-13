@@ -125,7 +125,11 @@ def _fiche_suivante(ctx):
 def t_fiche(ctx):
     semaine = date.fromisoformat(ctx["date"][:10]).isocalendar()[:2]
     fait = [x for x in (_lire(ctx["racine"], f"{DOSSIER}/fiches.json", []) or []) if tuple(x["semaine"]) == tuple(semaine)]
-    if len(fait) >= ctx["config"]["fiches_par_semaine"]:
+    # Exception décidée par le fondateur pour une semaine précise (config/session.json, « exceptions_semaine ») :
+    # au plus 1 fiche de plus, écrite avec sa raison ; le plafond lui-même ne change pas.
+    exc = (ctx["config"].get("exceptions_semaine") or {}).get(f"{semaine[0]}-W{semaine[1]:02d}") or {}
+    plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), 1)
+    if len(fait) >= plafond:
         return f"rien à faire : {len(fait)} fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
     f = _fiche_suivante(ctx)
     if not f:
