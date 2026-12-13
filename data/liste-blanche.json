@@ -1170,6 +1170,16 @@
      "Gardien": "B"
     }
    }
+  },
+  {
+   "domaine": "guidarium.com",
+   "nom": "Guidarium",
+   "rang": "B",
+   "theme": null,
+   "note": "Proposée par le fondateur (assistant) le 2026-12-13 : la fiche Badis badis manque d'une 2e source pour le volume, le dimorphisme, l'espérance de vie, la sociabilité et l'aménagement ; site lisible par nos robots, avec des fiches d'entretien structurées.",
+   "admis": "2026-12-13",
+   "origine": "vote",
+   "essai_jusqu_au": "2027-03-14"
   }
  ]
 }

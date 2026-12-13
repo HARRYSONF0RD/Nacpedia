@@ -2202,7 +2202,7 @@
     "exemple lisible (8452 caractères) : https://guidarium.com/fishes/neon-tetra",
     "site archivé depuis 4 ans"
    ],
-   "statut": "au vote",
+   "statut": "admise",
    "votes": {
     "HADES": {
      "oui": true,
@@ -2249,6 +2249,18 @@
       "famille": "google",
       "imposee": "openai",
       "repli": true
+     }
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site guidarium.com semble sérieux et utile pour les fiches, car il propose des informations précises sur les poissons et leurs besoins en matière d'aquariophilie. L'organisme Guidarium est identifié et responsable, et le site est stable et sérieux.",
+     "le": "2026-12-13",
+     "rang": "B",
+     "moteur": {
+      "famille": "meta",
+      "imposee": "meta",
+      "repli": false
      }
     }
    }
