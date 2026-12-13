@@ -91,10 +91,13 @@ ADRESSES = {
           "https://de.wikipedia.org/wiki/{Genre_espece}",
           "https://animaldiversity.org/accounts/{Genre_espece}/"],
     "poisson": ["https://www.fishbase.se/summary/{Genre-espece}.html", "https://www.seriouslyfish.com/species/{genre-espece}/",
-                "https://www.fishipedia.fr/poissons/{genre-espece}"],
-    "terrarium": ["https://reptile-database.reptarium.cz/species?genus={Genre}&species={espece}", "https://reptifiles.com/{genre-espece}-care/"],
-    "amphibiens": ["https://amphibiaweb.org/cgi/amphib_query?where-genus={Genre}&where-species={espece}"],
-    "plantes": ["https://powo.science.kew.org/results?q={Genre}%20{espece}"],
+                "https://www.fishipedia.fr/fr/poissons/{genre-espece}"],
+    "terrarium": ["https://reptile-database.reptarium.cz/species?genus={Genre}&species={espece}", "https://reptifiles.com/{genre-espece}-care/",
+                  "https://plants.ces.ncsu.edu/plants/{genre-espece}/", "https://carnivorousplants.org/grow/guides/{Genre}"],
+    "amphibiens": ["https://amphibiaweb.org/cgi/amphib_query?where-genus={Genre}&where-species={espece}",
+                   "https://www.caudata.org/cc/species/{Genre}/{G}_{espece}.shtml"],
+    "plantes": ["https://powo.science.kew.org/results?q={Genre}%20{espece}",
+                "https://plant-directory.ifas.ufl.edu/plant-directory/{genre-espece}"],
 }
 
 
@@ -104,7 +107,7 @@ def adresses_directes(nom, fichier):
         return []
     g, e = mots[0].capitalize(), mots[1].lower()
     valeurs = {"{Genre_espece}": f"{g}_{e}", "{Genre-espece}": f"{g}-{e}", "{genre-espece}": f"{g.lower()}-{e}",
-               "{Genre}": g, "{espece}": e}
+               "{Genre}": g, "{espece}": e, "{G}": g[0]}
     sortie = []
     for modele in ADRESSES.get(fichier, []) + ADRESSES["*"]:
         for cle, v in valeurs.items():
