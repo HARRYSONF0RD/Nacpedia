@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12T21:58:17+00:00",
+ "date": "2026-12-13T07:45:08+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Nannostomus eques : abandon (controleurs)"
+   "resultat": "rien à faire : 4 fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 8,
- "jetons": 29623,
+ "requetes": 0,
+ "jetons": 0,
  "budget": 40,
- "minutes": 4.0
+ "minutes": 0.0
 }
