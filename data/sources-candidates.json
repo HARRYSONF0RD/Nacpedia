@@ -2384,7 +2384,32 @@
     "âge non exigé : Décision du fondateur du 2026-12-13 : atlas compilé depuis des sources scientifiques citées (FishBase, Catalog of Fishes, UICN), avec conditions de réutilisation publiées et une API ouverte aux IA par le site lui-même ; son jeune âge peut être ignoré."
    ],
    "statut": "au vote",
-   "votes": {}
+   "votes": {
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'Évaluatrice, j'accorde ce vote car le site présente un organisme identifié et s'appuie sur des références scientifiques solides, répondant aux exigences de fiabilité pour Nacpedia.",
+     "le": "2026-12-13",
+     "rang": "B",
+     "moteur": {
+      "famille": "google",
+      "imposee": "google",
+      "repli": false
+     }
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site aquaristatlas.com semble sérieux et utile pour les fiches, car il compile des informations scientifiques citées et propose des conditions de réutilisation publiées. Les passages fournis montrent une attention aux conseils sûrs pour l'animal, comme la nécessité de tankmates calmes pour les neon tetras et la prévention de la Neon Tetra Disease.",
+     "le": "2026-12-13",
+     "rang": "B",
+     "moteur": {
+      "famille": "meta",
+      "imposee": "meta",
+      "repli": false
+     }
+    }
+   }
   }
  ]
 }
