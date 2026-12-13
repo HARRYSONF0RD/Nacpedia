@@ -20,7 +20,7 @@ from pathlib import Path
 
 ECRANS = {"telephone": (390, 844), "tablette": (768, 1024), "ordinateur": (1366, 768)}
 PAGES = ["index.html", "wiki-eau-douce.html", "wiki-terrariophilie.html", "wiki-mammiferes.html", "wiki-oiseaux.html",
-         "journal.html", "fonctionnement.html"]
+         "journal.html", "fonctionnement.html", "bilan-nuit.html"]
 TOLERANCE = 2  # pixels : deux éléments qui se touchent seulement ne sont pas un chevauchement
 
 MESURE = """([tol, bout]) => {

@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.14.0",
+    "date": "2026-12-13",
+    "items": [
+      { "pour": "public", "texte": "Nouvelle page « Bilan de la nuit » : ce que les agents IA ont fait la nuit dernière ou sur la semaine, sous forme de cartes reliées par des flèches (qui a fait quoi, dans quel ordre, et à qui il a transmis son travail), avec en dessous la table du conseil : un clic sur un siège montre ce que cet agent a fait." },
+      { "pour": "public", "texte": "Le journal des nuits est maintenant mis à jour après chaque session, et plus seulement le dimanche." },
+      { "pour": "public", "texte": "Sur téléphone, le bouton jour/nuit disparaît pendant l'animation de changement de page et pendant le diaporama « Comment ça marche »." }
+    ]
+  },
+  {
     "version": "1.13.2",
     "date": "2026-12-13",
     "items": [

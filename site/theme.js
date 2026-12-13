@@ -49,7 +49,8 @@
       '#nac-bouton-theme:focus-visible{outline:3px solid #7fae92;outline-offset:2px}' +
       'html[data-theme-choisi=sombre] #nac-bouton-theme{background:rgba(29,26,22,.92);color:#efe9dd}' +
       '@media (prefers-color-scheme: dark){html[data-theme-choisi=systeme] #nac-bouton-theme{background:rgba(29,26,22,.92);color:#efe9dd}}' +
-      '@media print{#nac-bouton-theme{display:none}}';
+      '@media print{#nac-bouton-theme{display:none}}' +
+      '#nac-bouton-theme{transition:opacity .25s ease}html:has(.nac-transition) #nac-bouton-theme,html:has(.dia-fond:not([hidden])) #nac-bouton-theme{opacity:0;visibility:hidden;pointer-events:none;transition:none}';
     document.head.appendChild(s);
     var b = document.createElement('button');
     b.id = 'nac-bouton-theme'; b.type = 'button';

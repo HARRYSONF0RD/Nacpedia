@@ -36,5 +36,38 @@ class TestActionsParAgent(unittest.TestCase):
         self.assertIn("Encyclopédie sérieuse.", a["HADES"]["actions"][0]["texte"])
 
 
+class TestFlux(unittest.TestCase):
+    """Bilan de la nuit : séances dans l'ordre, tâches successives d'un agent réunies, issue finale de la fiche, votes."""
+    def test_seances(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = Path(d)
+            (r / "etat").mkdir()
+            (r / "data").mkdir()
+            ag = [("2026-12-12T22:00:10+00:00", "ARGOS", "chercheur", True), ("2026-12-12T22:00:20+00:00", "ARIANE", "extracteur", True),
+                  ("2026-12-12T22:00:30+00:00", "ARIANE", "extracteur", False), ("2026-12-12T22:00:40+00:00", "CADMOS", "redacteur", True)]
+            (r / "etat" / "agents.jsonl").write_text("\n".join(json.dumps(
+                {"date": a, "agent": b, "fonction": c, "reussi": e, "moteur": "groq"}) for a, b, c, e in ag), encoding="utf-8")
+            gr = [("session", "début de la nuit (jeudi, reel)", "2026-12-12T22:00:00+00:00"),
+                  ("chaîne des fiches", "départ : Badis badis", "2026-12-12T22:00:01+00:00"),
+                  ("chaîne des fiches", "abandon : Badis badis", "2026-12-12T22:00:50+00:00"),
+                  ("session", "fin de la nuit", "2026-12-12T22:01:00+00:00")]
+            (r / "etat" / "greffier.jsonl").write_text("\n".join(json.dumps(
+                {"acteur": a, "action": b, "date": c, "details": {"etape": "controleurs"} if "abandon" in b else {}}) for a, b, c in gr),
+                encoding="utf-8")
+            (r / "data" / "sources-candidates.json").write_text(json.dumps({"demandes": [
+                {"domaine": "x.org", "statut": "admise", "le": "2026-12-13",
+                 "votes": {"HADES": {"oui": True, "le": "2026-12-13"}, "Avocat du diable": {"oui": False, "le": "2026-12-13"}}}]}),
+                encoding="utf-8")
+            f = j.flux(r)["seances"]
+        self.assertEqual([s["titre"] for s in f], ["Session de nuit", "Vote des sources"])
+        nuit = f[0]
+        self.assertEqual([(e["agent"], e["n"], e["reussies"]) for e in nuit["etapes"]], [("ARGOS", 1, 1), ("ARIANE", 2, 1), ("CADMOS", 1, 1)])
+        self.assertEqual(nuit["fiches"], [{"espece": "Badis badis", "issue": "abandon (étape : controleurs)"}])
+        self.assertEqual(nuit["etapes"][1]["transmet"], "les faits relevés")
+        vote = {e["agent"]: e["fait"] for e in f[1]["etapes"]}
+        self.assertIn("1 oui", vote["HADES"])
+        self.assertIn("1 non", vote["MOMOS"])
+
+
 if __name__ == "__main__":
     unittest.main()

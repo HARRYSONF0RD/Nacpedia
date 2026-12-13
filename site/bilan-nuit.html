@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#3f5f4a">
+<script src="transition.js"></script>
+<title>Bilan de la nuit — Nacpedia</title>
+<meta name="description" content="Ce que les agents IA de Nacpedia ont fait la nuit dernière et cette semaine : qui a travaillé, dans quel ordre, et à qui chacun a transmis son travail. Écrit par un programme sans IA.">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="conseil.css">
+<style>
+@font-face{font-family:Newsreader;src:url(polices/newsreader-latin.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:Inter;src:url(polices/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--fond:#f4efe6;--fond2:#fbf8f2;--carte:#fbf8f2;--filet:#d6cdbb;--texte:#1d1a15;--doux:#5e564a;--or:#8a5a12;--vert:#3f5f4a;--ombre:rgba(60,45,20,.16);}
+@media (prefers-color-scheme:dark){:root{--fond:#151310;--fond2:#1d1a16;--carte:#1d1a16;--filet:#3a352c;--texte:#efe9dd;--doux:#b5ab9a;--or:#d9b26a;--vert:#7fae92;--ombre:rgba(0,0,0,.45);}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+a{color:var(--vert)}
+.nav-haut{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:14px 16px 0;font-size:.9rem}
+.nav-haut a{color:var(--doux);text-decoration:none;border:1px solid var(--filet);border-radius:999px;padding:6px 14px}
+.nav-droite{display:flex;gap:8px;flex-wrap:wrap}
+.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--vert);background:var(--fond2)}
+header{text-align:center;padding:34px 18px 4px}
+.sur{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--or);margin:0 0 8px}
+h1{font:600 clamp(1.9rem,4vw,2.6rem)/1.1 Newsreader,Georgia,serif;margin:0}
+.intro{max-width:720px;margin:12px auto 0;color:var(--doux)}
+main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
+.titre{font:600 1.45rem Newsreader,Georgia,serif;margin:38px 0 6px;text-align:center}
+.sous{margin:0 auto 14px;max-width:720px;text-align:center;color:var(--doux);font-size:.9rem}
+.vide{color:var(--doux);font-style:italic;text-align:center}
+
+.choix{display:flex;justify-content:center;gap:0;margin:22px auto 0;border:1px solid var(--filet);border-radius:999px;width:max-content;padding:3px;background:var(--fond2)}
+.choix button{font:600 .9rem Inter,system-ui,sans-serif;color:var(--doux);background:none;border:0;border-radius:999px;padding:8px 18px;cursor:pointer;transition:background .25s ease,color .25s ease}
+.choix button[aria-pressed=true]{background:var(--vert);color:#fff}
+.choix button:focus-visible{outline:2px solid var(--vert);outline-offset:2px}
+
+.seance{background:var(--fond2);border:1px solid var(--filet);border-radius:18px;padding:16px 16px 18px;margin:18px 0 0}
+.seance h3{margin:0;font:600 1.15rem Newsreader,Georgia,serif;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.seance h3 time{font:400 .85rem Inter,system-ui,sans-serif;color:var(--doux)}
+.issues{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
+.issues li{font-size:.78rem;border:1px solid var(--filet);border-radius:999px;padding:2px 10px;color:var(--doux);background:var(--carte)}
+.issues li.ok{border-color:var(--vert);color:var(--vert)}
+.issues li.ko{border-color:#c0614a;color:#c0614a}
+.flux{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:10px 0;margin:16px 0 0;padding:0;list-style:none}
+.flux>li{display:flex;align-items:center}
+.flux.parallele{gap:12px}
+.carte{width:190px;min-height:100%;background:var(--carte);border:1px solid var(--filet);border-top:3px solid var(--c,var(--vert));border-radius:14px;padding:10px 12px;box-shadow:0 2px 10px var(--ombre);text-align:center;cursor:pointer;font:inherit;color:inherit}
+.carte:focus-visible{outline:2px solid var(--texte);outline-offset:2px}
+.carte .num{display:block;font-size:.7rem;color:var(--doux);letter-spacing:.06em;text-transform:uppercase}
+.carte b{display:block;font:600 1.05rem Newsreader,Georgia,serif;margin-top:2px}
+.carte .role{display:block;font-size:.74rem;color:var(--doux)}
+.carte .fait{display:block;font-size:.84rem;margin-top:6px}
+.carte .chiffre{display:block;font-size:.74rem;color:var(--doux);margin-top:6px;border-top:1px dashed var(--filet);padding-top:5px}
+.carte.echec{border-top-color:#c0614a}
+.fleche{display:flex;flex-direction:column;align-items:center;justify-content:center;width:86px;padding:0 4px;color:var(--doux);font-size:.68rem;text-align:center;line-height:1.2}
+.fleche svg{width:58px;height:16px;color:var(--vert);flex:0 0 auto}
+@media (max-width:700px){
+  .flux{flex-direction:column;align-items:center;gap:0}
+  .flux>li{flex-direction:column}
+  .carte{width:min(320px,86vw)}
+  .fleche{width:auto;flex-direction:row;gap:6px;padding:6px 0}
+  .fleche svg{width:16px;height:30px;transform:none}
+  .fleche .droite{display:none}
+}
+@media (min-width:701px){.fleche .bas{display:none}}
+@media (prefers-reduced-motion:no-preference){
+  .flux>li{animation:apparait .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 70ms)}
+  @keyframes apparait{from{opacity:0;transform:translateY(10px) scale(.97)}}
+}
+.repos .emb{filter:grayscale(.8);opacity:.45}
+.siege.travaille .emb::before{content:"";position:absolute;right:-2px;top:-2px;width:14px;height:14px;border-radius:50%;background:var(--E);box-shadow:0 0 0 2px var(--fond)}
+.fiche .liens ul{margin:4px 0 0;padding-left:18px}
+.fiche .liens li{margin:3px 0}
+.fiche{max-height:min(60vh,520px);overflow:auto}
+</style>
+<script src="theme.js"></script>
+</head>
+<body data-page-prete>
+<nav class="nav-haut" aria-label="Navigation">
+  <a href="./">← Retour à Nacpedia</a>
+  <span class="nav-droite"><a href="journal.html">Journal</a><a href="fonctionnement.html">Comment fonctionne ce site</a>
+    <a id="signaler-bug" href="https://github.com/HARRYSONF0RD/Nacpedia/issues/new" target="_blank" rel="noopener">Signaler / proposer une idée</a></span>
+</nav>
+<header>
+  <p class="sur">Nacpedia · transparence</p>
+  <h1>Bilan de la nuit</h1>
+  <p class="intro">Chaque nuit, les agents IA de Nacpedia travaillent les uns après les autres : l'un cherche des pages, le suivant en relève les faits, un autre rédige, d'autres contrôlent. Cette page montre qui a fait quoi, dans quel ordre, et à qui chacun a transmis son travail, échecs compris. Elle est écrite par un programme sans IA à partir des journaux des agents, et mise à jour après chaque session.</p>
+</header>
+<main>
+  <div class="choix" role="group" aria-label="Période">
+    <button type="button" id="p-nuit" aria-pressed="true">Dernière nuit</button>
+    <button type="button" id="p-semaine" aria-pressed="false">Cette semaine</button>
+  </div>
+  <p class="sous" id="periode-texte"></p>
+  <div id="flux" aria-live="polite"><p class="vide">Chargement…</p></div>
+
+  <h2 class="titre" id="t-table">La table du conseil</h2>
+  <p class="sous">Cliquez sur un siège pour voir ce que cet agent a fait sur la période choisie. Une pastille verte marque ceux qui ont travaillé ; les sièges grisés n'ont rien fait sur cette période.</p>
+  <div class="salles" id="salles"></div>
+</main>
+
+<aside class="fiche cachee" id="fiche" aria-live="polite">
+  <button class="fermer" id="fermer" type="button" aria-label="Fermer">×</button>
+  <div class="emb" id="f-emb" style="--c:var(--or)"></div>
+  <div>
+    <h3 id="f-nom"></h3>
+    <p class="meta" id="f-meta"></p>
+    <p id="f-role"></p>
+    <div class="liens" id="f-liens"></div>
+  </div>
+</aside>
+
+<script src="conseil.js"></script>
+<script>
+const echap = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const COULEUR = {'Décider':'var(--senat)', 'Chercher':'var(--gouv)', 'Écrire':'var(--gouv)', 'Contrôler':'var(--cour)',
+                 'Publier':'var(--admin)', 'Conseil GAIA':'var(--gaia)', 'Communiquer':'var(--senat)'};
+const jourFr = d => { const x = new Date(String(d).slice(0, 10) + 'T12:00:00'); return isNaN(x) ? echap(d) : x.toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'}); };
+const heure = d => String(d).length > 10 ? new Date(d).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : '';
+const FLECHE = `<svg class="droite" viewBox="0 0 58 16" aria-hidden="true"><path d="M2 8h50M45 2l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+             + `<svg class="bas" viewBox="0 0 16 30" aria-hidden="true"><path d="M8 2v24M2 20l6 7 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+async function lire(url) { const r = await fetch(url, {cache:'no-cache'}); if (!r.ok) throw new Error(r.status); return r.json(); }
+
+let FLUX = {seances: []}, ACTIONS = {agents: []}, periode = 'nuit';
+const issueClasse = t => /admise|publi/.test(t) ? 'ok' : (/abandon|refus/.test(t) ? 'ko' : '');
+
+// Séances de la période : « dernière nuit » = le dernier jour où quelque chose s'est passé ; « semaine » = les 7 derniers jours.
+function seancesPeriode() {
+  const s = FLUX.seances || [];
+  if (!s.length) return [];
+  if (periode === 'nuit') { const dernier = s[s.length - 1].jour; return s.filter(x => x.jour === dernier); }
+  return s;
+}
+function carte(e, i) {
+  const reussi = e.reussies >= e.n;
+  return `<button type="button" class="carte${reussi ? '' : ' echec'}" data-agent="${echap(e.agent)}" style="--c:${COULEUR[e.groupe] || 'var(--vert)'}">
+    <span class="num">${i + 1}${e.debut && String(e.debut).length > 10 && heure(e.debut) ? ' · ' + heure(e.debut) : ''}</span><b>${echap(e.agent)}</b><span class="role">${echap(e.role)}</span>
+    <span class="fait">${echap(e.fait)}</span>
+    <span class="chiffre">${e.n} tâche${e.n > 1 ? 's' : ''} · ${e.reussies} réussie${e.reussies > 1 ? 's' : ''}${e.moteurs && e.moteurs.length ? ' · ' + echap(e.moteurs.join(', ')) : ''}</span></button>`;
+}
+// Vote : chacun vote de son côté (pas de flèche) ; travail : chaque agent transmet au suivant.
+function rangee(etapes, parallele) {
+  let k = 0;
+  return (parallele ? '<p class="sous">Chaque votant a donné son avis de son côté ; la source est admise avec 4 oui sur 5 et aucun veto.</p>' : '') + '<ol class="flux' + (parallele ? ' parallele' : '') + '">' + etapes.map((e, i) => `<li style="--i:${k++}">${carte(e, i)}</li>`
+    + (!parallele && i < etapes.length - 1 ? `<li style="--i:${k++}" aria-hidden="true"><span class="fleche">${FLECHE}<span>transmet ${echap(e.transmet)}${e.liens ? ' (' + e.liens + ' fois)' : ''}</span></span></li>` : '')).join('') + '</ol>';
+}
+// Semaine : une carte par agent, dans l'ordre de première apparition ; les flèches comptent les passages de l'un à l'autre.
+function cumul(seances) {
+  const par = {}, ordre = [];
+  for (const s of seances.filter(x => x.titre !== 'Vote des sources')) for (const e of s.etapes) {
+    if (!par[e.agent]) { par[e.agent] = {...e, n: 0, reussies: 0, moteurs: [], debut: ''}; ordre.push(e.agent); }
+    const c = par[e.agent]; c.n += e.n; c.reussies += e.reussies;
+    for (const m of e.moteurs || []) if (!c.moteurs.includes(m)) c.moteurs.push(m);
+  }
+  return ordre.map(a => par[a]);
+}
+function afficher() {
+  const el = document.getElementById('flux');
+  const seances = seancesPeriode();
+  const txt = document.getElementById('periode-texte');
+  if (!seances.length) { el.innerHTML = '<p class="vide">Aucune session n\'a encore été enregistrée.</p>'; txt.textContent = ''; marquer([]); return; }
+  if (periode === 'nuit') {
+    txt.textContent = `${jourFr(seances[0].jour)} : ${seances.length} séance${seances.length > 1 ? 's' : ''}, dans l'ordre où elles ont eu lieu.`;
+    el.innerHTML = seances.map(s => `<section class="seance"><h3>${echap(s.titre)} <time>${s.titre !== 'Vote des sources' && heure(s.debut) ? 'à ' + heure(s.debut) : jourFr(s.jour)}</time></h3>`
+      + (s.fiches.length ? `<ul class="issues">${s.fiches.slice(0, 30).map(f => `<li class="${issueClasse(f.issue)}">${echap(f.espece)} : ${echap(f.issue)}</li>`).join('')}</ul>` : '')
+      + rangee(s.etapes, s.titre === 'Vote des sources') + '</section>').join('');
+  } else {
+    const travail = seances.filter(s => s.titre !== 'Vote des sources');
+    const jours = [...new Set(seances.map(s => s.jour))];
+    txt.textContent = `Du ${jourFr(jours[0])} au ${jourFr(jours[jours.length - 1])} : ${travail.length} séance${travail.length > 1 ? 's' : ''} de travail. Chaque agent apparaît une fois, avec le total de ses tâches.`;
+    const fiches = travail.flatMap(s => s.fiches);
+    const votes = seances.filter(s => s.titre === 'Vote des sources');
+    el.innerHTML = `<section class="seance"><h3>Le travail de la semaine</h3>`
+      + (fiches.length ? `<ul class="issues">${fiches.map(f => `<li class="${issueClasse(f.issue)}">${echap(f.espece)} : ${echap(f.issue)}</li>`).join('')}</ul>` : '')
+      + rangee(cumul(travail)) + '</section>'
+      + votes.map(s => `<section class="seance"><h3>Vote des sources <time>${jourFr(s.jour)}</time></h3><ul class="issues">${s.fiches.map(f => `<li class="${issueClasse(f.issue)}">${echap(f.espece)} : ${echap(f.issue)}</li>`).join('')}</ul>${rangee(s.etapes, true)}</section>`).join('');
+  }
+  el.querySelectorAll('.carte').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); const n = b.dataset.agent; const id = Object.keys(tous).find(k => tous[k].nom === n); if (id) ouvrir(id); }));
+  marquer(seances);
+}
+
+// Table du conseil : sièges actifs sur la période, panneau au clic.
+let tous = {}, ouvert = null;
+function etapesDe(nom, seances) { return seances.flatMap(s => s.etapes.filter(e => e.agent === nom).map(e => ({...e, seance: s}))); }
+function marquer(seances) {
+  const actifs = new Set(seances.flatMap(s => s.etapes.map(e => e.agent)));
+  document.querySelectorAll('.siege').forEach(b => {
+    const g = tous[b.dataset.id]; const oui = g && actifs.has(g.nom);
+    b.classList.toggle('travaille', oui); b.classList.toggle('repos', !oui);
+  });
+  if (ouvert) ouvrir(ouvert, true);
+}
+function ouvrir(id, rafraichir) {
+  const g = tous[id]; if (!g) return;
+  if (!rafraichir && ouvert === id) { fermer(); return; }
+  ouvert = id;
+  const seances = seancesPeriode();
+  const etapes = etapesDe(g.nom, seances);
+  const f = document.getElementById('f-emb'); f.style.setProperty('--c', g.salle.c); f.innerHTML = emb(g.ic);
+  document.getElementById('f-nom').textContent = g.nom;
+  document.getElementById('f-meta').textContent = `${g.fn ? g.fn + ' · ' : ''}${g.salle.nom} · ${periode === 'nuit' ? 'dernière nuit' : 'cette semaine'}`;
+  const n = etapes.reduce((a, e) => a + e.n, 0), r = etapes.reduce((a, e) => a + e.reussies, 0);
+  document.getElementById('f-role').textContent = etapes.length ? `${n} tâche${n > 1 ? 's' : ''}, dont ${r} réussie${r > 1 ? 's' : ''}.` : (periode === 'nuit' ? 'N\'a pas travaillé la nuit dernière.' : 'N\'a pas travaillé cette semaine.');
+  const lignes = etapes.map(e => `<li><strong>${echap(e.seance.titre)}${heure(e.debut) ? ' (' + jourFr(e.seance.jour) + ', ' + heure(e.debut) + ')' : ' (' + jourFr(e.seance.jour) + ')'}</strong> : ${echap(e.fait)}${e.seance.fiches.length && e.seance.titre !== 'Vote des sources' ? ' — ' + e.seance.fiches.map(x => echap(x.espece)).join(', ') : ''}.</li>`);
+  const jours = new Set(seances.map(s => s.jour));
+  const fiche = (ACTIONS.agents || []).find(a => a.nom === g.nom);
+  const extra = fiche ? fiche.actions.filter(a => jours.has(String(a.date).slice(0, 10)) && a.type !== 'vote').slice(0, 6).map(a => `<li>${echap(a.texte)}</li>`) : [];
+  const votes = fiche ? fiche.actions.filter(a => jours.has(String(a.date).slice(0, 10)) && a.type === 'vote') : [];
+  document.getElementById('f-liens').innerHTML = (lignes.length ? `<ul>${lignes.join('')}</ul>` : '')
+    + (extra.length ? `<strong>Fiches refusées :</strong><ul>${extra.join('')}</ul>` : '')
+    + (votes.length ? `<details><summary>Ses ${votes.length} vote${votes.length > 1 ? 's' : ''} et leurs raisons</summary><ul>${votes.map(a => `<li>${echap(a.texte)}</li>`).join('')}</ul></details>` : '')
+    + (g.role ? `<p class="meta" style="margin-top:8px">Son rôle : ${echap(g.role)}</p>` : '');
+  document.querySelectorAll('.siege').forEach(b => b.classList.toggle('actif', b.dataset.id === id));
+  document.getElementById('fiche').classList.remove('cachee');
+}
+function fermer() {
+  ouvert = null;
+  document.getElementById('fiche').classList.add('cachee');
+  document.querySelectorAll('.siege.actif').forEach(b => b.classList.remove('actif'));
+}
+tous = dessinerConseil(document.getElementById('salles'), null, id => ouvrir(id), s => {
+  const sec = document.querySelector(`[data-salle="${s.id}"]`); sec.closest('.salle').scrollIntoView({behavior:'smooth', block:'center'});
+});
+document.getElementById('fermer').addEventListener('click', e => { e.stopPropagation(); fermer(); });
+document.getElementById('fiche').addEventListener('click', e => e.stopPropagation());
+document.addEventListener('click', () => { if (ouvert) fermer(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') fermer(); });
+
+for (const [id, p] of [['p-nuit', 'nuit'], ['p-semaine', 'semaine']]) {
+  document.getElementById(id).addEventListener('click', e => {
+    e.stopPropagation();
+    if (periode === p) return;
+    periode = p;
+    document.querySelectorAll('.choix button').forEach(b => b.setAttribute('aria-pressed', String(b.id === id)));
+    afficher();
+  });
+}
+Promise.all([lire('journal-flux.json').catch(() => ({seances: []})), lire('journal-actions.json').catch(() => ({agents: []}))])
+  .then(([f, a]) => { FLUX = f; ACTIONS = a; afficher(); });
+</script>
+<script>
+{ const a = document.getElementById('signaler-bug');
+  const corps = `Page : ${location.href}\n\nDécrivez le problème :\n`;
+  a.href += '?title=' + encodeURIComponent('Bug : ' + document.title) + '&body=' + encodeURIComponent(corps); }
+</script>
+</body>
+</html>

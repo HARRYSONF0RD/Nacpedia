@@ -34,7 +34,7 @@ WIKIS = {
     "oiseaux": ("wiki-oiseaux.html", "Wiki Oiseaux", "oiseaux"),
 }
 PAGES_SITE = ["index.html", "wiki-eau-douce.html", "wiki-reptiles.html", "wiki-invertebres.html", "wiki-amphibiens.html",
-              "wiki-mammiferes.html", "wiki-oiseaux.html", "fonctionnement.html", "journal.html", "fiches/index.html"]
+              "wiki-mammiferes.html", "wiki-oiseaux.html", "fonctionnement.html", "journal.html", "bilan-nuit.html", "fiches/index.html"]
 
 e = lambda t: html.escape(str(t if t is not None else ""), quote=True)  # noqa: E731
 
@@ -335,8 +335,10 @@ def fonctionnement_texte(public):
     if not page.exists():
         return 0
     h = page.read_text(encoding="utf-8")
+    donnees = public / "conseil.js"  # les sièges sont dans conseil.js depuis le 2026-12-13 (partagé avec bilan-nuit.html)
+    source = donnees.read_text(encoding="utf-8") if donnees.exists() else h
     agents = []
-    for bloc in re.findall(r"\{id:'[^\n]*?\}", h):
+    for bloc in re.findall(r"\{id:'[^\n]*?\}", source):
         champs = dict(re.findall(r"(\w+):'((?:[^'\\]|\\.)*)'", bloc))
         if champs.get("nom") and champs.get("role"):
             agents.append({k: v.replace("\\'", "'") for k, v in champs.items()})
@@ -371,7 +373,7 @@ def liens_texte(public, par_wiki):
     inserer("index.html", '<section class="liens-texte"><details><summary>Plan du site</summary><p>Nacpedia est une '
             'encyclopédie gratuite des nouveaux animaux de compagnie et des plantes d\'aquarium et de terrarium : chaque '
             'fiche cite ses sources et sa légalité.</p><ul>' + items + '<li><a href="fiches/index.html">Toutes les fiches</a>'
-            '</li><li><a href="fonctionnement.html">Comment fonctionne Nacpedia</a></li><li><a href="journal.html">'
+            '</li><li><a href="fonctionnement.html">Comment fonctionne Nacpedia</a></li><li><a href="bilan-nuit.html">Bilan de la nuit des IA</a></li><li><a href="journal.html">'
             'Journal des mises à jour</a></li></ul></details></section>')
 
 

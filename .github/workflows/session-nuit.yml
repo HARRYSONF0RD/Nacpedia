@@ -1,7 +1,8 @@
 # Session de nuit du gouvernement d'IA (outils/session.py), vers 3 h 17 heure de Paris (2 h 17 UTC en hiver).
 # Réglages (budget de requêtes, mode à blanc, GAIA, chaîne du code) : config/session.json, fichier du Coffre-fort.
 # L'état (quotas, brouillons, comptes rendus) est rangé sur la branche « travail », jamais sur main.
-# Le dimanche, le journal public des nuits (site/journal-nuits.json) est mis à jour sur main et le site republié.
+# Après chaque session, le journal public des nuits et le Bilan de la nuit (site/journal-*.json) sont mis à jour sur main
+# et le site republié (décision du fondateur du 2026-12-13 ; avant : le dimanche seulement).
 name: Session de nuit
 
 # Planning réenregistré le 2026-12-13 (aucune tâche programmée ne s'était déclenchée).
@@ -65,17 +66,17 @@ jobs:
       - name: Enregistrer l'état
         if: always()
         run: bash outils/etat_travail.sh enregistrer "Session de nuit du $(date -u +%Y-%m-%d)"
-      - name: Journal public des nuits (le dimanche)
+      - name: Journal public des nuits et Bilan de la nuit (après chaque session)
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "$(date -u +%u)" != "7" ] && [ "${{ inputs.jour }}" != "dimanche" ]; then echo "Pas dimanche : journal publié dimanche"; exit 0; fi
           python outils/journal_nuits.py
-          git add site/journal-nuits.json site/journal-actions.json README.md
+          git add site/journal-nuits.json site/journal-actions.json site/journal-flux.json README.md
           if git diff --cached --quiet; then echo "Journal inchangé"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Journal public des nuits ($(date -u +%Y-%m-%d))"
+          git pull -q --rebase origin main || true
           git push -q origin HEAD:main
           # Un envoi fait avec le jeton du flux ne relance pas les autres flux : on relance la publication à la main.
           gh workflow run pages.yml --ref main

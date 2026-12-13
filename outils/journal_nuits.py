@@ -23,6 +23,7 @@ RACINE = Path(__file__).resolve().parent.parent
 HISTORIQUE = "etat/sessions.jsonl"
 SORTIE = "site/journal-nuits.json"
 SORTIE_ACTIONS = "site/journal-actions.json"
+SORTIE_FLUX = "site/journal-flux.json"
 AGENTS = "etat/agents.jsonl"
 CANDIDATS = "data/sources-candidates.json"
 BROUILLONS = "etat/brouillons"
@@ -159,12 +160,121 @@ def actions_par_agent(racine=RACINE):
     return {"mis_a_jour": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "agents": sortie}
 
 
+# « Bilan de la nuit » (site/bilan-nuit.html, demande du fondateur du 2026-12-13) : qui a fait quoi, dans l'ordre, et à qui
+# il a transmis son travail. Une séance = les tâches entre « début de la nuit » et « fin de la nuit » du Greffier ;
+# les tâches successives d'un même agent sont réunies en une carte. Les votes des sources forment leur propre séance.
+FAIT = {
+    "chercheur": ("a cherché des pages sur l'espèce", "les pages trouvées"),
+    "evaluateur": ("a jugé la fiabilité des pages", "les pages retenues"),
+    "extracteur": ("a relevé les faits dans les pages", "les faits relevés"),
+    "traducteur": ("a vérifié la traduction des faits", "les faits vérifiés"),
+    "redacteur": ("a rédigé le brouillon de la fiche", "le brouillon"),
+    "verificateur": ("a vérifié chaque champ contre ses sources", "son avis"),
+    "detecteur": ("a cherché les erreurs et les incohérences", "son avis"),
+    "gardien": ("a contrôlé la sécurité des conseils de santé", "son avis"),
+    "photographe": ("a cherché des photos sous licence libre", "les photos"),
+    "publieur": ("a publié la fiche", "la fiche publiée"),
+    "com": ("a préparé le README et la note de version", "le texte"),
+}
+FLUX_JOURS = 7
+
+
+def _etape(nom, fonction, date, reussi, moteur):
+    fait, transmet = FAIT.get(fonction, ("a fait une tâche", "son travail"))
+    role, groupe = FICHES_AGENTS.get(nom, (fonction or "", "Autres"))
+    return {"agent": nom, "role": role, "groupe": groupe, "fait": fait, "transmet": transmet, "n": 1,
+            "reussies": 1 if reussi else 0, "moteurs": [moteur] if moteur else [], "debut": date, "fin": date}
+
+
+def flux(racine=RACINE):
+    racine = Path(racine)
+    greffier = sorted(_jsonl(racine / "etat" / "greffier.jsonl"), key=lambda g: str(g.get("date", "")))
+    taches = sorted(_jsonl(racine / AGENTS), key=lambda a: str(a.get("date", "")))
+    seances = []
+    courante = None
+    for g in greffier:
+        action, date = str(g.get("action", "")), str(g.get("date", ""))
+        if g.get("acteur") == "session" and action.startswith("début de la nuit"):
+            courante = {"titre": "Session de nuit", "debut": date, "fin": "", "jour": date[:10], "fiches": [], "etapes": []}
+            seances.append(courante)
+        elif courante and g.get("acteur") == "session" and action.startswith("fin de la nuit"):
+            courante["fin"] = date
+            courante = None
+        elif courante and g.get("acteur") == "chaîne des fiches" and " : " in action:
+            quoi, espece = action.split(" : ", 1)
+            etape = (g.get("details") or {}).get("etape")
+            deja = next((f for f in courante["fiches"] if f["espece"] == espece), None)
+            if quoi in ("abandon", "brouillon", "publiée", "publiee"):
+                issue = quoi + (f" (étape : {etape})" if etape else "")
+                if deja:
+                    deja["issue"] = issue
+                else:
+                    courante["fiches"].append({"espece": espece, "issue": issue})
+            elif quoi == "départ" and not deja:
+                courante["fiches"].append({"espece": espece, "issue": "en cours"})
+    hors = {}
+    for a in taches:
+        d = str(a.get("date", ""))
+        cible = next((s for s in seances if s["debut"] <= d and (not s["fin"] or d <= s["fin"])), None)
+        if cible is None:
+            cle = d[:10]
+            if cle not in hors:
+                hors[cle] = {"titre": "Hors session", "debut": d, "fin": d, "jour": d[:10], "fiches": [], "etapes": []}
+                seances.append(hors[cle])
+            cible = hors[cle]
+            cible["fin"] = d
+        nom = a.get("agent") or "?"
+        if cible["etapes"] and cible["etapes"][-1]["agent"] == nom:
+            e = cible["etapes"][-1]
+            e["n"] += 1
+            e["reussies"] += 1 if a.get("reussi") else 0
+            e["fin"] = d
+            if a.get("moteur") and a["moteur"] not in e["moteurs"]:
+                e["moteurs"].append(a["moteur"])
+        else:
+            cible["etapes"].append(_etape(nom, a.get("fonction"), d, a.get("reussi"), a.get("moteur")))
+    try:
+        demandes = json.loads((racine / CANDIDATS).read_text(encoding="utf-8")).get("demandes", [])
+    except (OSError, ValueError):
+        demandes = []
+    votes = {}
+    for dem in demandes:
+        for votant, v in (dem.get("votes") or {}).items():
+            jour = str(v.get("le") or dem.get("le") or "")[:10]
+            s = votes.setdefault(jour, {"titre": "Vote des sources", "debut": jour + "T12:00:00", "fin": jour, "jour": jour,
+                                        "fiches": [], "etapes": [], "_par": {}})
+            nom = VOTANT_VERS_AGENT.get(votant, votant)
+            if nom not in s["_par"]:
+                role, groupe = FICHES_AGENTS.get(nom, (votant, "Autres"))
+                s["_par"][nom] = {"agent": nom, "role": role, "groupe": groupe, "fait": "", "transmet": "son vote",
+                                  "n": 0, "reussies": 0, "moteurs": [], "debut": jour, "fin": jour, "oui": 0, "non": 0, "veto": 0}
+                s["etapes"].append(s["_par"][nom])
+            e = s["_par"][nom]
+            e["n"] += 1
+            e["reussies"] += 1
+            e["veto" if v.get("veto") else ("oui" if v.get("oui") else "non")] += 1
+    for s in votes.values():
+        for e in s.pop("_par").values():
+            e["fait"] = f"a voté sur {e['n']} source(s) : {e['oui']} oui, {e['non']} non, {e['veto']} veto"
+        s["fiches"] = [{"espece": d.get("domaine"), "issue": d.get("statut")} for d in demandes
+                       if str(d.get("le", ""))[:10] == s["jour"]]
+        seances.append(s)
+    seances = [s for s in seances if s["etapes"]]
+    seances.sort(key=lambda s: s["debut"])
+    for s in seances:
+        s["etapes"] = [{k: v for k, v in e.items() if k not in ("oui", "non", "veto")} for e in s["etapes"]]
+    jours = sorted({s["jour"] for s in seances})[-FLUX_JOURS:]
+    return {"mis_a_jour": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            "seances": [s for s in seances if s["jour"] in jours]}
+
+
 def ecrire(racine=RACINE):
     j = construire(racine)
     sortie = Path(racine) / SORTIE
     sortie.write_text(json.dumps(j, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     a = actions_par_agent(racine)
     (Path(racine) / SORTIE_ACTIONS).write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (Path(racine) / SORTIE_FLUX).write_text(json.dumps(flux(racine), ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     return j
 
 
