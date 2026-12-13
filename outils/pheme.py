@@ -18,6 +18,7 @@ Garde-fous par script (PHÉMÉ ne peut pas les contourner) :
 
   python outils/pheme.py etat      boîte de la semaine (idées, mises de côté, refus)
 """
+import hashlib
 import json
 import re
 import sys
@@ -258,3 +259,78 @@ def main(argv):
 
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1:]))
+
+
+# --- Récolte des idées des agents (décision du fondateur du 2026-12-13) ---------------------------------------
+# Chaque agent propose UNE idée par semaine depuis son rôle : mesure de débogage, amélioration, ou amendement d'un
+# réglage chiffré (outils/amendements.py). Au plus IDEES_PAR_NUIT agents par nuit (budget), ceux qui n'ont pas encore
+# déposé cette semaine, dans un ordre qui tourne chaque semaine pour que personne ne soit toujours oublié.
+IDEES_PAR_NUIT = 8
+FONCTIONS = {
+    "Président": ("president", "ZEUS"), "Analyste": ("analyste", "CLIO"), "Stratège": ("stratege", "MÉTIS"),
+    "Avocat du diable": ("avocat", "MOMOS"), "Chargé de com": ("com", "HERMÈS"), "Gardien bien-être": ("gardien", "ASCLÉPIOS"),
+    "Idéateur Contenu": ("ideateur-contenu", "CALLIOPE"), "Idéateur Formats": ("ideateur-formats", "THALIE"),
+    "Idéateur Tendances": ("ideateur-tendances", "URANIE"), "Planificateur": ("planificateur", "CHRONOS"),
+    "Chercheur-Veilleur": ("chercheur", "ARGOS"), "Évaluateur": ("evaluateur", "THÉMIS"), "Extracteur": ("extracteur", "ARIANE"),
+    "Rédacteur": ("redacteur", "CADMOS"), "Photographe": ("photographe", "HÉLIOS"), "Architecte": ("architecte", "DÉDALE"),
+    "Développeur": ("developpeur", "PROMÉTHÉE"), "Designer": ("designer", "APHRODITE"), "Animateur": ("animateur", "TERPSICHORE"),
+    "Optimiseur": ("optimiseur", "HÉRACLÈS"), "Vérificateur": ("verificateur", "ALÉTHEIA"), "Détecteur": ("detecteur", "LYNCÉE"),
+    "Régulateur": ("regulateur", "NÉMÉSIS"),
+}
+SCHEMA_IDEE_AGENT = {"type": "object", "required": ["titre", "type", "but"], "additionalProperties": False, "properties": {
+    "titre": {"type": "string", "minLength": 3, "maxLength": 120},
+    "type": {"enum": list(TYPES) + ["amendement"]},
+    "but": {"type": "string", "minLength": 10, "maxLength": TEXTE_MAX},
+    "amendement": {"type": "object", "required": ["reglage", "valeur"], "additionalProperties": False,
+                   "properties": {"reglage": {"type": "string"}, "valeur": {"type": "number"}}}}}
+CONSIGNE_IDEE = """IDÉE DE LA SEMAINE. Propose UNE idée, depuis ton rôle, à partir de ce que tu reçois (compte rendu des dernières
+nuits, réglages actuels) : une mesure de débogage (une panne, un refus, un blocage vus dans le compte rendu), une
+amélioration du site ou des fiches, ou un AMENDEMENT d'un réglage chiffré (`type` « amendement » + champ `amendement`
+avec `reglage` et `valeur`). Un amendement n'est recevable que dans les bornes données (`reglages`) : baisser (plus
+prudent) est libre jusqu'à la borne ; monter est limité à 10 % par amendement et 20 % au total depuis l'origine.
+Exemple utile : si le compte rendu montre des quotas d'IA épuisés ou des erreurs 429, proposer de BAISSER le budget de
+requêtes ou le nombre de fiches. Ne propose jamais de changer une règle, un contrôle ou un vote : c'est refusé d'office.
+`but` : ce qui ne va pas (avec le fait observé) et ce que ton idée change, en deux à quatre phrases."""
+
+
+def recolter(demander=None, racine=RACINE, jour=None, maximum=IDEES_PAR_NUIT):
+    """Fait proposer leur idée de la semaine aux agents qui ne l'ont pas encore fait. Renvoie {auteur: état}."""
+    import amendements
+    b = lire(racine, jour)
+    deja = {i["auteur"] for i in b["idees"] + b["pour_humain"]} | {r["auteur"] for r in b["refus"]}
+    roles = [r for r in ROLES if r not in deja and r in FONCTIONS]
+    decalage = int(hashlib.sha256(b["semaine"].encode()).hexdigest(), 16) % max(len(ROLES), 1)
+    roles.sort(key=lambda r: (ROLES.index(r) - decalage) % len(ROLES))
+    const = amendements.constitution(racine)
+    reglages = {n: {"actuelle": amendements.valeur_actuelle(n, racine, const), "origine": r["origine"], "sens": r.get("sens"),
+                    "plus_prudent": r["sens_strict"], "borne_prudente": r["limite_stricte"],
+                    "plus_souple_max": f"{r['par_amendement']:.0%} par amendement, {r['total']:.0%} au total depuis l'origine"}
+                for n, r in const["reglages"].items()}
+    try:
+        cr = json.loads((Path(racine) / "etat" / "derniere-session.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        cr = {}
+    entree = {"compte_rendu_derniere_nuit": json.dumps(cr, ensure_ascii=False)[:4000], "reglages": reglages}
+    issues = {}
+    for role in roles[:maximum]:
+        fonction, nom = FONCTIONS[role]
+        try:
+            v = _lancer_idee(fonction, nom, entree, demander, racine)
+        except ErreurAgent as e:
+            issues[role] = f"pas d'idée ({str(e)[:80]})"
+            continue
+        if v.get("type") == "amendement" and not isinstance(v.get("amendement"), dict):
+            v["type"] = "amelioration"
+        issues[role] = deposer(role, v, racine=racine, jour=jour)["etat"]
+    return issues
+
+
+def _lancer_idee(fonction, nom, entree, demander, racine):
+    """Consigne du rôle (prompts/<fonction>.md) + consigne de l'idée de la semaine."""
+    role = RACINE / "prompts" / f"{fonction}.md"
+    texte = role.read_text(encoding="utf-8") if role.exists() else ""
+    a = Agent(fonction, nom, SCHEMA_IDEE_AGENT, consigne=f"{texte}\n\n--- Tâche de cette nuit ---\n{CONSIGNE_IDEE}")
+    k = {"racine": racine}
+    if demander:
+        k["demander"] = demander
+    return a.lancer(entree, **k)["sortie"]

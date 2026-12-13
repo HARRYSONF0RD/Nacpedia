@@ -94,6 +94,15 @@ def t_constat(ctx):
     return "constat de CLIO écrit" if c else f"constat refusé : {'; '.join(refus[:3])}"
 
 
+def t_idees(ctx):
+    """Idée de la semaine des agents (débogage, amélioration, amendement) : quelques agents par nuit, lundi et mardi."""
+    import pheme
+    r = pheme.recolter(demander=ctx["demander"], racine=ctx["racine"])
+    if not r:
+        return "tous les agents ont déjà proposé leur idée cette semaine"
+    return "; ".join(f"{a} : {e}" for a, e in r.items())
+
+
 def t_pheme(ctx):
     import pheme
     d = pheme.dossier(racine=ctx["racine"], k={"demander": ctx["demander"]})
@@ -231,8 +240,8 @@ def t_retour(ctx):
 def taches_du_jour(jour, cfg, aujourd_hui):
     """Le tableau du plan, version rodage (une fiche par nuit, au plus fiches_par_semaine)."""
     t = {
-        "lundi": [("Constat de CLIO", t_constat)],
-        "mardi": [("Boîte à idées de PHÉMÉ", t_pheme)],
+        "lundi": [("Constat de CLIO", t_constat), ("Idées des agents (dont amendements)", t_idees)],
+        "mardi": [("Idées des agents (dont amendements)", t_idees), ("Boîte à idées de PHÉMÉ", t_pheme)],
         "mercredi": [("Chaîne d'une fiche", t_fiche), ("Publication en bêta (IRIS)", t_publier)],
         "jeudi": [("Chaîne d'une fiche", t_fiche), ("Publication en bêta (IRIS)", t_publier)],
         "vendredi": [("Chaîne du code", t_code)],

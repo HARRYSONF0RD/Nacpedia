@@ -171,3 +171,38 @@ class TestSeanceAvecPheme(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Recolte(unittest.TestCase):
+    """Idée de la semaine des agents, dont amendements (décision du fondateur du 2026-12-13)."""
+    def _racine(self):
+        import shutil
+        d = Path(tempfile.mkdtemp())
+        (d / "config").mkdir()
+        shutil.copy(Path(__file__).resolve().parent.parent / "config" / "amendements.json", d / "config" / "amendements.json")
+        (d / "config" / "session.json").write_text(json.dumps({"budget_requetes": 40, "minutes_max": 90, "fiches_par_semaine": 4}), encoding="utf-8")
+        return d
+
+    def test_amendement_et_plafond_par_nuit(self):
+        def demander(messages, **k):
+            if "ZEUS" in messages[0]["content"]:
+                sortie = {"titre": "Baisser le budget", "type": "amendement", "amendement": {"reglage": "budget_requetes", "valeur": 30},
+                          "but": "Les quotas de Gemini ont baissé : erreurs 429 chaque nuit. Baisser le budget évite le blocage."}
+            else:
+                sortie = {"titre": "Mieux journaliser", "type": "correction", "but": "Noter la cause exacte de chaque abandon de fiche."}
+            return {"texte": json.dumps(sortie), "moteur": "faux", "famille": "meta", "jetons": 1}
+        d = self._racine()
+        r = pheme.recolter(demander=demander, racine=d, jour=JOUR, maximum=30)
+        self.assertEqual(len(r), len(pheme.FONCTIONS))
+        self.assertEqual(r["Président"], "reçue")
+        import amendements
+        dem = json.loads((d / "data" / "amendements.json").read_text(encoding="utf-8"))["demandes"]
+        self.assertEqual((dem[0]["reglage"], dem[0]["valeur"], dem[0]["auteur"]), ("budget_requetes", 30, "ZEUS"))
+        self.assertEqual(pheme.recolter(demander=demander, racine=d, jour=JOUR), {}, "une idée par agent et par semaine")
+        self.assertNotIn("amendement", [i["type"] for i in pheme.dossier(racine=d, jour=JOUR, k={"demander": faux(lambda e: [])})["idees"]])
+
+    def test_maximum_par_nuit(self):
+        def demander(messages, **k):
+            return {"texte": json.dumps({"titre": "Idée", "type": "correction", "but": "Corriger un petit défaut observé."}),
+                    "moteur": "faux", "famille": "meta", "jetons": 1}
+        self.assertEqual(len(pheme.recolter(demander=demander, racine=self._racine(), jour=JOUR)), pheme.IDEES_PAR_NUIT)
