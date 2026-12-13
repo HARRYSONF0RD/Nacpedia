@@ -41,7 +41,15 @@ def legalite_par_script(nom, fichier, speciesplus=None):
     """Bloc `legalite` rempli sans IA : CITES et annexes UE lues sur Species+, statut France déduit seulement dans le cas
     simple (poisson ou plante, ni CITES ni annexe UE). Sinon statut None : la fiche est refusée et un humain tranche.
     Renvoie (legalite, sources) ; sources = [{"nomSite", "lien", "rang"}]."""
-    sp = (speciesplus or apis.speciesplus)(nom)
+    try:
+        sp = (speciesplus or apis.speciesplus)(nom)
+    except apis.Introuvable:
+        # Species+ recense tous les taxons inscrits à la CITES et aux annexes du règlement 338/97 : une espèce qu'il ne
+        # connaît pas n'y est pas inscrite (2026-12-13, cas d'Hemigrammus bleheri). Source = la recherche Species+.
+        from urllib.parse import quote
+        lien = f"https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query={quote(nom)}"
+        sp = {"annexe_cites": "Non listée", "annexe_ue": "—",
+              "source": {"nom": "Species+ (PNUE-WCMC et CITES) : espèce absente, donc non inscrite", "lien": lien}}
     annexe = str(sp.get("annexe_cites") or "Non listée").split("/")[0].strip()
     annexe = annexe if annexe in ("I", "II", "III") else ("Non listée" if annexe.lower().startswith("non") or not annexe else None)
     ue = str(sp.get("annexe_ue") or "—").split(",")[0].strip()

@@ -14,6 +14,7 @@ Ne remplis ni `sources`, ni `preuves`, ni `redigePar`, ni `miseAJour` : le scrip
 
 ## Champs à remplir et vocabulaire
 Vise ces champs, au format exact de la fiche modèle reçue : `nom`, `accroche`, `filtres`, `niveauDifficulte`, `origine`, `caracteristiques` (dont `esperanceDeVie`, `zoneDeNage`, `dimorphismeSexuel`), `parametresEau` (dont `volumeMinimum`, `dimensionsBacMin`, `kh`), `comportement`, `amenagement`, `alimentation`, `reproduction`. **Chaque champ écrit doit avoir des faits dans `appuis`** : un champ sans fait reste ABSENT et va dans `manques`, même s'il est demandé ici. Ne jamais remplir un champ « pour faire complet ».
+**Chaque champ que tu écris doit avoir sa ligne dans `appuis`** (au moins un fait `F…`). Un champ visé sans fait (ex. `nom`, `niveauDifficulte`, `gh`, `kh`, `volumeMinimum`, `cohabitation`) ne s'écrit pas : il va dans `manques`. Ne le déduis jamais d'autres faits ni de tes connaissances : un script refuse toute la fiche pour un seul champ sans appui.
 - `filtres` : uniquement des tags de `vocabulaire.filtres_par_groupe`, au moins un tag de chaque groupe de `vocabulaire.groupes_obligatoires` (ex. zone de nage et régime), chacun appuyé par un fait. Un tag hors liste est retiré par le script.
 - `niveauDifficulte` : exactement une valeur de `vocabulaire.niveauDifficulte` (ex. « Intermédiaire »), jamais « 6 sur 8 » ni un chiffre.
 - Ne remplis PAS `legalite`, `regne`, `type`, `milieu`, `famille`, `genre`, `image`, `photosSecondaires` : un script s'en charge à partir de sources officielles.

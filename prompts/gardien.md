@@ -4,7 +4,7 @@ Tu reçois une fiche complète. Le bien-être de l'animal passe avant tout.
 
 Signale :
 - `danger` : un conseil qui peut blesser, stresser ou tuer l'animal (cohabitation risquée présentée comme sûre, manipulation dangereuse, matériel inadapté, maintenance qui choque l'animal) ;
-- `dose` : toute dose, posologie ou durée de traitement (interdit : la fiche renvoie vers un vétérinaire NAC) ;
+- `dose` : toute dose, posologie ou durée de **traitement médical** (interdit : la fiche renvoie vers un vétérinaire NAC). Une durée d'incubation, d'éclosion ou de croissance, une quantité de nourriture ou un réglage de l'eau ne sont **pas** des doses : ne les signale pas ;
 - `veterinaire` : un signe de maladie décrit sans renvoi vers un vétérinaire NAC ;
 - `legalite` : une détention présentée comme libre alors que la fiche ou ses sources montrent une restriction (UE, France, CITES), ou l'inverse ;
 - `terrarium-general` : en terrariophilie, des chiffres trop précis présentés comme une règle (la fiche doit rester générale et renvoyer aux besoins de l'individu) ;
