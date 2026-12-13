@@ -167,6 +167,397 @@
    ],
    "statut": "au vote",
    "votes": {}
+  },
+  {
+   "domaine": "tfhmagazine.com",
+   "objet": "admission",
+   "organisme": "TFH Magazine (Tropical Fish Hobbyist, éditeur depuis 1952)",
+   "raison": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce, 3. Plantes d'aquarium. Magazine d'aquariophilie historique, articles signés par auteurs nommés (dont scientifiques). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://tfhmagazine.com/articles/aquatic-plants/cryptocoryne-wendtii",
+    "https://www.tfhmagazine.com/articles/freshwater/freshwater-crustaceans-part-one-shrimps-full-article",
+    "https://tfhmagazine.com/articles/freshwater/fantastic-freshwater-inverts"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (3539 caractères) : https://tfhmagazine.com/articles/aquatic-plants/cryptocoryne-wendtii",
+    "exemple lisible (14347 caractères) : https://www.tfhmagazine.com/articles/freshwater/freshwater-crustaceans-part-one-shrimps-full-article",
+    "exemple lisible (20000 caractères) : https://tfhmagazine.com/articles/freshwater/fantastic-freshwater-inverts",
+    "site archivé depuis 25 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "practicalfishkeeping.co.uk",
+   "objet": "admission",
+   "organisme": "Practical Fishkeeping (magazine, Warners Group Publications)",
+   "raison": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Magazine britannique de référence depuis 1966, articles signés par des auteurs nommés. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://www.practicalfishkeeping.co.uk/features/daisys-ricefish-a-little-fish-that-brings-a-lot-of-colour/",
+    "https://www.practicalfishkeeping.co.uk/features/tiny-and-temperate-the-reed-tetra/",
+    "https://www.practicalfishkeeping.co.uk/features/focus-on-commonly-kept-corydoras/"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (12898 caractères) : https://www.practicalfishkeeping.co.uk/features/daisys-ricefish-a-little-fish-that-brings-a-lot-of-colour/",
+    "exemple lisible (9429 caractères) : https://www.practicalfishkeeping.co.uk/features/tiny-and-temperate-the-reed-tetra/",
+    "exemple lisible (16936 caractères) : https://www.practicalfishkeeping.co.uk/features/focus-on-commonly-kept-corydoras/",
+    "site archivé depuis 25 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "nas.er.usgs.gov",
+   "objet": "admission",
+   "organisme": "U.S. Geological Survey (Nonindigenous Aquatic Species)",
+   "raison": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Service géologique fédéral américain ; fiches par espèce (biologie, écologie, introductions par l'aquariophilie) avec bibliographie. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=217",
+    "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=1037",
+    "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2633"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (20000 caractères) : https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=217",
+    "exemple lisible (6124 caractères) : https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=1037",
+    "exemple lisible (9746 caractères) : https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2633",
+    "site archivé depuis 27 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "flowgrow.de",
+   "objet": "admission",
+   "organisme": "Flowgrow (base de plantes aquatiques, Allemagne)",
+   "raison": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Base de données de plantes aquatiques maintenue depuis 2006 avec mentions légales ; paramètres de culture par espèce (point faible : contributions communautaires relues). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://www.flowgrow.de/db/aquaticplants/anubias-barteri-var-nana",
+    "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-tropica",
+    "https://www.flowgrow.de/db/aquaticplants/rotala-indica"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (2356 caractères) : https://www.flowgrow.de/db/aquaticplants/anubias-barteri-var-nana",
+    "exemple lisible (1353 caractères) : https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-tropica",
+    "exemple lisible (2486 caractères) : https://www.flowgrow.de/db/aquaticplants/rotala-indica",
+    "site archivé depuis 20 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "tropica.com",
+   "objet": "admission",
+   "organisme": "Tropica Aquarium Plants (Danemark)",
+   "raison": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Producteur historique de plantes d'aquarium, fiches de culture par espèce (lumière, CO2, croissance) ; pages courtes (700-1000 car.). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://tropica.com/collections/aquarium-plants/products/anubias-barteri-nana-101",
+    "https://tropica.com/collections/aquarium-plants/products/ammannia-crassicaulis",
+    "https://tropica.com/collections/aquarium-plants/products/aponogeton-boivinianus"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (863 caractères) : https://tropica.com/collections/aquarium-plants/products/anubias-barteri-nana-101",
+    "exemple lisible (682 caractères) : https://tropica.com/collections/aquarium-plants/products/ammannia-crassicaulis",
+    "exemple lisible (961 caractères) : https://tropica.com/collections/aquarium-plants/products/aponogeton-boivinianus",
+    "site archivé depuis 28 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "nparks.gov.sg",
+   "objet": "admission",
+   "organisme": "National Parks Board (gouvernement de Singapour), Flora & Fauna Web",
+   "raison": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium, 7. Plantes de terrarium. Organisme public ; fiches botaniques par espèce (description, écologie, culture). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5757",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5756",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1459"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (3297 caractères) : https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5757",
+    "exemple lisible (3310 caractères) : https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5756",
+    "exemple lisible (9453 caractères) : https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1459",
+    "site archivé depuis 28 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "plant-directory.ifas.ufl.edu",
+   "objet": "admission",
+   "organisme": "University of Florida IFAS (Center for Aquatic and Invasive Plants)",
+   "raison": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Université publique ; fiches par espèce de plantes aquatiques (biologie, statut invasif). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://plant-directory.ifas.ufl.edu/plant-directory/hygrophila-polysperma",
+    "https://plant-directory.ifas.ufl.edu/plant-directory/egeria-densa",
+    "https://plant-directory.ifas.ufl.edu/plant-directory/cabomba-caroliniana"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (1828 caractères) : https://plant-directory.ifas.ufl.edu/plant-directory/hygrophila-polysperma",
+    "exemple lisible (2480 caractères) : https://plant-directory.ifas.ufl.edu/plant-directory/egeria-densa",
+    "exemple lisible (1430 caractères) : https://plant-directory.ifas.ufl.edu/plant-directory/cabomba-caroliniana",
+    "site archivé depuis 2 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "aquaplant.tamu.edu",
+   "objet": "admission",
+   "organisme": "Texas A&M AgriLife Extension (AquaPlant)",
+   "raison": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Service de vulgarisation universitaire ; fiches de biologie des plantes aquatiques (surtout plantes de plein air / invasives). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://aquaplant.tamu.edu/?p=2751",
+    "https://aquaplant.tamu.edu/plant-identification/alphabetical-index/egeria/",
+    "https://aquaplant.tamu.edu/plant-identification/alphabetical-index/water-wisteria/"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (1873 caractères) : https://aquaplant.tamu.edu/?p=2751",
+    "exemple lisible (1479 caractères) : https://aquaplant.tamu.edu/plant-identification/alphabetical-index/egeria/",
+    "exemple lisible (1193 caractères) : https://aquaplant.tamu.edu/plant-identification/alphabetical-index/water-wisteria/",
+    "site archivé depuis 24 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "reptilesmagazine.com",
+   "objet": "admission",
+   "organisme": "Reptiles Magazine (EG Media, équipe nommée « meet the team »)",
+   "raison": "Source d'entretien et de biologie pour : 4. Reptiles de terrarium, 5. Amphibiens de terrarium. Magazine de terrariophilie depuis 1993, fiches d'entretien par espèce rédigées par des auteurs nommés. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://reptilesmagazine.com/listings/frog-amphibian-species/red-eyed-treefrog/",
+    "https://reptilesmagazine.com/listings/lizard-species/leopard-gecko/",
+    "https://reptilesmagazine.com/listings/snake-species/corn-snake/"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (2144 caractères) : https://reptilesmagazine.com/listings/frog-amphibian-species/red-eyed-treefrog/",
+    "exemple lisible (1446 caractères) : https://reptilesmagazine.com/listings/lizard-species/leopard-gecko/",
+    "exemple lisible (1238 caractères) : https://reptilesmagazine.com/listings/snake-species/corn-snake/",
+    "site archivé depuis 28 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "australian.museum",
+   "objet": "admission",
+   "organisme": "Australian Museum",
+   "raison": "Source d'entretien et de biologie pour : 4. Reptiles de terrarium, 5. Amphibiens de terrarium, 6. Invertébrés terrestres de terrarium, 9. Oiseaux de compagnie. Musée national australien (fondé en 1827), pages rédigées par ses scientifiques. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://australian.museum/learn/animals/frogs/green-tree-frog/",
+    "https://australian.museum/learn/animals/insects/care-of-stick-insects/",
+    "https://australian.museum/learn/animals/spiders/australian-tarantulas/"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "organisme nommé sur l'accueil",
+    "exemple lisible (1934 caractères) : https://australian.museum/learn/animals/frogs/green-tree-frog/",
+    "exemple lisible (17262 caractères) : https://australian.museum/learn/animals/insects/care-of-stick-insects/",
+    "exemple lisible (7912 caractères) : https://australian.museum/learn/animals/spiders/australian-tarantulas/",
+    "site archivé depuis 20 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "caudata.org",
+   "objet": "admission",
+   "organisme": "Caudata.org / Caudata Culture",
+   "raison": "Source d'entretien et de biologie pour : 5. Amphibiens de terrarium. Site de référence sur les urodèles depuis 1999 ; fiches d'espèce signées avec biologie, statut UICN et paramètres d'élevage (le site héberge aussi un forum, à ne pas citer). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://www.caudata.org/cc/species/Ambystoma/A_mexicanum.shtml",
+    "https://caudata.org/cc/species/Cynops/C_orientalis.shtml",
+    "https://caudata.org/cc/species/Cynops/C_cyanurus.shtml"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (11149 caractères) : https://www.caudata.org/cc/species/Ambystoma/A_mexicanum.shtml",
+    "exemple lisible (7600 caractères) : https://caudata.org/cc/species/Cynops/C_orientalis.shtml",
+    "exemple lisible (10255 caractères) : https://caudata.org/cc/species/Cynops/C_cyanurus.shtml",
+    "site archivé depuis 25 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "keepinginsects.com",
+   "objet": "admission",
+   "organisme": "Keeping Insects (autrice nommée, page « about me »)",
+   "raison": "Source d'entretien et de biologie pour : 6. Invertébrés terrestres de terrarium. Site d'élevage tenu depuis 2010 par une éleveuse nommée ; fiches d'élevage détaillées par espèce. Limite : site personnel, sans bibliographie. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://keepinginsects.com/praying-mantis/species/orchid-mantis/",
+    "https://keepinginsects.com/stick-insect/species/giant-prickly-stick-insect/",
+    "https://keepinginsects.com/praying-mantis/species/chinese-mantis/"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (6018 caractères) : https://keepinginsects.com/praying-mantis/species/orchid-mantis/",
+    "exemple lisible (5525 caractères) : https://keepinginsects.com/stick-insect/species/giant-prickly-stick-insect/",
+    "exemple lisible (4350 caractères) : https://keepinginsects.com/praying-mantis/species/chinese-mantis/",
+    "site archivé depuis 15 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "uky.edu",
+   "objet": "admission",
+   "organisme": "University of Kentucky, Department of Entomology (CritterFiles)",
+   "raison": "Source d'entretien et de biologie pour : 6. Invertébrés terrestres de terrarium. Département universitaire ; fiches d'élevage d'invertébrés de compagnie et fiches par groupe (mantes, cloportes, scorpions). Limite : par groupe plutôt que par espèce. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://www.uky.edu/Ag/CritterFiles/casefile/bugconnection/petbugs/exotic/exotic.htm",
+    "https://www.uky.edu/Ag/CritterFiles/casefile/insects/mantids/mantids.htm",
+    "https://www.uky.edu/Ag/CritterFiles/casefile/relatives/sowbugs/sowbug.htm"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (12624 caractères) : https://www.uky.edu/Ag/CritterFiles/casefile/bugconnection/petbugs/exotic/exotic.htm",
+    "exemple lisible (8684 caractères) : https://www.uky.edu/Ag/CritterFiles/casefile/insects/mantids/mantids.htm",
+    "exemple lisible (5639 caractères) : https://www.uky.edu/Ag/CritterFiles/casefile/relatives/sowbugs/sowbug.htm",
+    "site archivé depuis 29 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "carnivorousplants.org",
+   "objet": "admission",
+   "organisme": "International Carnivorous Plant Society (ICPS)",
+   "raison": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Société savante internationale (éditrice du Carnivorous Plant Newsletter) ; guides de culture détaillés par genre. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://carnivorousplants.org/grow/guides/Dionaea",
+    "https://carnivorousplants.org/grow/guides/Nepenthes",
+    "https://carnivorousplants.org/grow/guides/Sarracenia"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (11124 caractères) : https://carnivorousplants.org/grow/guides/Dionaea",
+    "exemple lisible (7202 caractères) : https://carnivorousplants.org/grow/guides/Nepenthes",
+    "exemple lisible (10098 caractères) : https://carnivorousplants.org/grow/guides/Sarracenia",
+    "site archivé depuis 28 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "plants.ces.ncsu.edu",
+   "objet": "admission",
+   "organisme": "NC State University Extension (Plant Toolbox)",
+   "raison": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Service universitaire ; fiches par espèce avec exigences de culture. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://plants.ces.ncsu.edu/plants/sarracenia/",
+    "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+    "https://plants.ces.ncsu.edu/plants/tillandsia-ionantha/"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (8603 caractères) : https://plants.ces.ncsu.edu/plants/sarracenia/",
+    "exemple lisible (5436 caractères) : https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+    "exemple lisible (5128 caractères) : https://plants.ces.ncsu.edu/plants/tillandsia-ionantha/",
+    "site archivé depuis 13 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "gardeningsolutions.ifas.ufl.edu",
+   "objet": "admission",
+   "organisme": "University of Florida IFAS Extension (même organisme que plant-directory.ifas.ufl.edu)",
+   "raison": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Université publique ; fiches de culture (broméliacées, Tillandsia, Hoya…). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/air-plants/",
+    "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/bromeliads/",
+    "https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/hoya/"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (4005 caractères) : https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/air-plants/",
+    "exemple lisible (6935 caractères) : https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/bromeliads/",
+    "exemple lisible (2530 caractères) : https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/hoya/",
+    "site archivé depuis 18 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "orchidspecies.com",
+   "objet": "admission",
+   "organisme": "Internet Orchid Species Photo Encyclopedia (Jay Pfahl)",
+   "raison": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Encyclopédie des orchidées botaniques en ligne depuis 1998, auteur nommé, bibliographie ; habitat et culture par espèce. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "exemples": [
+    "https://www.orchidspecies.com/phalequestris.htm",
+    "https://www.orchidspecies.com/barkskinneri.htm",
+    "https://www.orchidspecies.com/brachysceptrum.htm"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (7739 caractères) : https://www.orchidspecies.com/phalequestris.htm",
+    "exemple lisible (3038 caractères) : https://www.orchidspecies.com/barkskinneri.htm",
+    "exemple lisible (541 caractères) : https://www.orchidspecies.com/brachysceptrum.htm",
+    "site archivé depuis 27 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
   }
  ]
 }
