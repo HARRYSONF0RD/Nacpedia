@@ -79,6 +79,7 @@ def _api(nom):
 # lisibles (les pages de GBIF, iNaturalist et UICN refusent les robots). Une page absente est simplement écartée.
 ADRESSES = {
     "*": ["https://fr.wikipedia.org/wiki/{Genre_espece}", "https://en.wikipedia.org/wiki/{Genre_espece}",
+          "https://de.wikipedia.org/wiki/{Genre_espece}",
           "https://animaldiversity.org/accounts/{Genre_espece}/"],
     "poisson": ["https://www.fishbase.se/summary/{Genre-espece}.html", "https://www.seriouslyfish.com/species/{genre-espece}/"],
     "terrarium": ["https://reptile-database.reptarium.cz/species?genus={Genre}&species={espece}", "https://reptifiles.com/{genre-espece}-care/"],

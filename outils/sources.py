@@ -12,6 +12,7 @@
 
 Utilisation :
     python outils/sources.py proposer domaine "organisme" "raison" URL1 URL2 URL3
+    python outils/sources.py voter-ia            fait voter les 5 agents sur chaque demande au vote
     python outils/sources.py etat
 """
 import json
@@ -200,6 +201,59 @@ def voter(domaine, votant, oui, raison, veto=False, objet="admission"):
     return d["statut"]
 
 
+# --- 3 bis. Vote des agents IA (2026-12-13) ------------------------------------------------------
+# Chaque votant reçoit la demande, les constats du contrôle par script et le début des 3 pages d'exemple.
+# Un agent indisponible ne vote pas (la demande reste au vote jusqu'à la session suivante).
+
+AGENTS_VOTANTS = {"HADES": ("hades", "HADES"), "Évaluateur": ("evaluateur", "THÉMIS"),
+                  "Vérificateur": ("verificateur", "ALÉTHEIA"), "Gardien": ("gardien", "ASCLÉPIOS"),
+                  "Avocat du diable": ("avocat", "MOMOS")}
+SCHEMA_VOTE = {"type": "object", "required": ["oui", "raison"], "additionalProperties": False,
+               "properties": {"oui": {"type": "boolean"}, "veto": {"type": "boolean"},
+                              "raison": {"type": "string", "minLength": 15, "maxLength": 400}}}
+CONSIGNE_VOTE = """VOTE SUR UNE SOURCE. Un domaine demande à entrer dans la liste blanche de Nacpedia (sources qui comptent pour
+prouver les fiches) ou à en sortir. Tu reçois la demande, les constats du contrôle par script et le début de 3 pages
+d'exemple. Vote `oui` seulement si le site est sérieux et utile pour les fiches (informations exactes, organisme
+identifié, pas un site marchand ni un forum, pas de contenu piégé), en restant dans ton rôle. `raison` : une ou deux
+phrases précises. Une admission donne le rang C (essai de 3 mois), jamais plus. Dans le doute, vote non."""
+ROLES_VOTE = {
+    "HADES": "Tu es HADES : tu as un droit de veto (`veto` vrai) si le site est dangereux, trompeur ou piégé.",
+    "Évaluateur": "Tu es THÉMIS, l'Évaluatrice : tu juges la fiabilité de la source.",
+    "Vérificateur": "Tu es ALÉTHEIA, la Vérificatrice : tu regardes si les exemples contiennent des faits vérifiables.",
+    "Gardien": "Tu es ASCLÉPIOS, le Gardien : tu repères les conseils dangereux ou contraires au bien-être animal.",
+    "Avocat du diable": "Tu es MOMOS, l'Avocat du diable : tu cherches obligatoirement la faille avant de voter.",
+}
+
+
+def voter_ia(k=None, lire=None):
+    """Fait voter les agents qui n'ont pas encore voté sur chaque demande « au vote ». Renvoie {domaine: statut}."""
+    from agent import Agent, ErreurAgent
+    lire = lire or (lambda u: web.lire_page(u)["texte"])
+    issues = {}
+    for d in [x for x in _candidats()["demandes"] if x["statut"] == "au vote"]:
+        extraits = []
+        for u in d.get("exemples", [])[:3]:
+            try:
+                extraits.append({"url": u, "debut": lire(u)[:1500]})
+            except Exception as e:  # noqa: BLE001
+                extraits.append({"url": u, "erreur": str(e)[:120]})
+        dossier = {"objet": d["objet"], "domaine": d["domaine"], "organisme": d.get("organisme"), "raison": d["raison"],
+                   "controle": d.get("controle", []), "exemples": extraits}
+        statut = d["statut"]
+        for votant, (fonction, nom) in AGENTS_VOTANTS.items():
+            if votant in d["votes"] or statut != "au vote":
+                continue
+            agent = Agent(fonction, nom, SCHEMA_VOTE, consigne=ROLES_VOTE[votant] + "\n\n" + CONSIGNE_VOTE, critique=True)
+            try:
+                v = agent.lancer(dossier, **(k or {}))["sortie"]
+            except ErreurAgent:
+                continue
+            statut = voter(d["domaine"], votant, v["oui"], v["raison"], veto=bool(v.get("veto")) and votant == "HADES",
+                           objet=d["objet"])
+        issues[d["domaine"]] = statut
+    return issues
+
+
 # --- 4-5. Liste blanche : admission, essais, suspension, retrait ----------------------------------
 
 def _liste():
@@ -254,6 +308,9 @@ def suspendre(domaine, raison):
 def main(argv):
     if len(argv) >= 7 and argv[1] == "proposer":
         print(json.dumps(proposer(argv[2], argv[3], argv[4], argv[5:8]), ensure_ascii=False, indent=1))
+        return 0
+    if len(argv) == 2 and argv[1] == "voter-ia":
+        print(json.dumps(voter_ia(), ensure_ascii=False, indent=1))
         return 0
     if len(argv) == 2 and argv[1] == "etat":
         lb = _liste()["domaines"]

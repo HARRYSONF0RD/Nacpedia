@@ -1,0 +1,51 @@
+{
+ "_lisez_moi": "Demandes d'admission ou de retrait de sources (outils/sources.py).",
+ "demandes": [
+  {
+   "domaine": "en.wikipedia.org",
+   "objet": "admission",
+   "organisme": "Wikimedia Foundation",
+   "raison": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
+   "exemples": [
+    "https://en.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "https://en.wikipedia.org/wiki/Nannostomus_eques",
+    "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "organisme nommé sur l'accueil",
+    "exemple lisible (5408 caractères) : https://en.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "exemple lisible (1975 caractères) : https://en.wikipedia.org/wiki/Nannostomus_eques",
+    "exemple lisible (3214 caractères) : https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "site archivé depuis 24 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "de.wikipedia.org",
+   "objet": "admission",
+   "organisme": "Wikimedia Foundation",
+   "raison": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
+   "exemples": [
+    "https://de.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "https://de.wikipedia.org/wiki/Nannostomus_eques",
+    "https://de.wikipedia.org/wiki/Pseudomugil_gertrudae"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "organisme nommé sur l'accueil",
+    "exemple lisible (20000 caractères) : https://de.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "exemple lisible (4740 caractères) : https://de.wikipedia.org/wiki/Nannostomus_eques",
+    "exemple lisible (3938 caractères) : https://de.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "site archivé depuis 24 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  }
+ ]
+}

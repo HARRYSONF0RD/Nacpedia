@@ -74,7 +74,7 @@ def _vote_admis(message, racine):
             except (OSError, ValueError):
                 return False
             for d in cand.get("demandes", []) if isinstance(cand, dict) else []:
-                if d.get("domaine") == domaine and d.get("statut") in ("admis", "retiré", "retire", "suspendu"):
+                if d.get("domaine") == domaine and d.get("statut") in ("admis", "admise", "retiré", "retirée", "retire", "suspendu"):
                     return True
     return False
 

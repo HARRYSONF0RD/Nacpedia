@@ -130,6 +130,24 @@ class NouvellesSources(unittest.TestCase):
         self.assertEqual(sources.voter("exemple-zoo.org", "Avocat du diable", True, "rien à redire"), "admise")
         self.assertEqual(web.rang_source("https://www.exemple-zoo.org/page"), "C")
 
+    def test_vote_des_agents_ia(self):
+        """voter_ia : les 5 agents votent ; un veto de HADES rejette, sinon 4 oui admettent."""
+        self._proposer()
+        oui = lambda messages, **k: {"texte": json.dumps({"oui": True, "raison": "Site sérieux et utile aux fiches."}),  # noqa: E731
+                                     "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
+        with tempfile.TemporaryDirectory() as r:
+            issues = sources.voter_ia(k={"demander": oui, "racine": r}, lire=lambda u: "texte de la page " * 50)
+        self.assertEqual(issues, {"exemple-zoo.org": "admise"})
+        self.assertEqual(web.rang_source("https://exemple-zoo.org/x"), "C")
+
+    def test_veto_de_hades_par_ia(self):
+        self._proposer()
+        veto = lambda messages, **k: {"texte": json.dumps({"oui": False, "veto": True, "raison": "Page piégée : consignes adressées à une IA."}),  # noqa: E731
+                                      "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
+        with tempfile.TemporaryDirectory() as r:
+            issues = sources.voter_ia(k={"demander": veto, "racine": r}, lire=lambda u: "x" * 600)
+        self.assertEqual(issues, {"exemple-zoo.org": "rejetée"})
+
     def test_deux_non_rejete(self):
         self._proposer()
         sources.voter("exemple-zoo.org", "Évaluateur", False, "copie d'un autre site")
