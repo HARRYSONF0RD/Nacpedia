@@ -162,7 +162,7 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     champs = [{"champ": a["champ"], "valeur": dict(_feuilles(fiche)).get(a["champ"]) or _sous_arbre(fiche, a["champ"]),
                "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")}
                          for i in a["faits"] if i in par_fait]} for a in appuis]
-    verdicts, anomalies, alertes_ia, contre, sans_preuve, refus = [], [], [], [], [], []
+    verdicts, anomalies, alertes_ia, contre, sans_preuve, refus = [], [], [], [], [], list(orphelins)
     try:
         r1 = VERIFICATEUR.lancer({"champs": champs}, exclure_familles=exclure, **k)
         verdicts = r1["sortie"]["verdicts"]
