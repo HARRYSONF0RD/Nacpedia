@@ -166,11 +166,11 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 9,
-   "reussies": 9,
+   "taches": 10,
+   "reussies": 10,
    "moteurs": [
-    "groq",
     "gemini",
+    "groq",
     "gemini-31-lite"
    ],
    "derniere": "2026-12-13",
@@ -180,12 +180,13 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 38,
-   "reussies": 36,
+   "taches": 46,
+   "reussies": 44,
    "moteurs": [
     "gemini",
     "workers-ai",
-    "groq"
+    "groq",
+    "gemini-31-lite"
    ],
    "derniere": "2026-12-13",
    "actions": [
@@ -363,12 +364,13 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 7,
-   "reussies": 7,
+   "taches": 8,
+   "reussies": 8,
    "moteurs": [
     "gemini",
     "groq",
-    "workers-ai"
+    "workers-ai",
+    "gemini-31-lite"
    ],
    "derniere": "2026-12-13",
    "actions": []
@@ -377,8 +379,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 5,
-   "reussies": 5,
+   "taches": 6,
+   "reussies": 6,
    "moteurs": [
     "workers-ai"
    ],
@@ -389,8 +391,8 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 19,
-   "reussies": 16,
+   "taches": 21,
+   "reussies": 18,
    "moteurs": [
     "groq",
     "workers-ai"
@@ -553,8 +555,8 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 7,
-   "reussies": 7,
+   "taches": 8,
+   "reussies": 8,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -712,14 +714,19 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 7,
-   "reussies": 7,
+   "taches": 8,
+   "reussies": 8,
    "moteurs": [
     "workers-ai",
     "groq"
    ],
    "derniere": "2026-12-13",
    "actions": [
+    {
+     "date": "2026-12-13",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
+    },
     {
      "date": "2026-12-13",
      "type": "refus",
