@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.13.1",
+    "date": "2026-12-13",
+    "items": [
+      { "pour": "public", "texte": "Le bandeau « Nouvelle version disponible » n'apparaît plus que si le numéro de version change ; une simple mise à jour de contenu s'installe en silence." },
+      { "pour": "public", "texte": "Fiches rédigées par les IA : les versions de Wikipédia (FR, EN, DE) comptent pour une seule source ; un champ qui n'a pas 3 sources indépendantes est affiché « Non précisé par les sources consultées » et proposé au conseil des idées pour être complété." },
+      { "pour": "public", "texte": "Contrôle des fiches plus juste : un champ contesté est réexaminé par une IA d'une autre famille, et une alerte doit citer le passage exact de la fiche." }
+    ]
+  },
+  {
     "version": "1.13.0",
     "date": "2026-12-13",
     "items": [
