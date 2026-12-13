@@ -79,5 +79,14 @@
   "nom": "Badis badis",
   "etat": "abandon",
   "etape": "controleurs"
+ },
+ {
+  "semaine": [
+   2026,
+   50
+  ],
+  "nom": "Badis badis",
+  "etat": "abandon",
+  "etape": "controleurs"
  }
 ]

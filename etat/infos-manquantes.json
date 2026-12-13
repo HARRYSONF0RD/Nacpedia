@@ -106,20 +106,6 @@
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
     },
     {
-     "champ": "caracteristiques.dimorphismeSexuel",
-     "organismes": [
-      "Wikimedia"
-     ],
-     "motif": "appui insuffisant : Wikimedia (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "parametresEau.volumeMinimum",
-     "organismes": [
-      "fishipedia.fr"
-     ],
-     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
      "champ": "comportement.sociabilite",
      "organismes": [
       "seriouslyfish.com"
@@ -139,6 +125,20 @@
       "seriouslyfish.com"
      ],
      "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "caracteristiques.dimorphismeSexuel",
+     "organismes": [
+      "Wikimedia"
+     ],
+     "motif": "appui insuffisant : Wikimedia (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "parametresEau.volumeMinimum",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
     }
    ]
   }
