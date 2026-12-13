@@ -96,6 +96,29 @@
      "le": "2026-12-13"
     }
    }
+  },
+  {
+   "domaine": "fishipedia.fr",
+   "objet": "admission",
+   "organisme": "Fishipedia SAS (Montpellier ; directeur de publication nommé dans les mentions légales)",
+   "raison": "Encyclopédie française d'aquariophilie aux données d'entretien structurées (température, pH, GH, volume, comportement), relues par une équipe et des contributeurs spécialistes ; ses valeurs concordent avec FishBase et Seriously Fish. Point faible : pas de bibliographie par fiche. Nécessaire pour réunir 3 sources indépendantes par champ d'entretien (règle I03).",
+   "exemples": [
+    "https://www.fishipedia.fr/poissons/hemigrammus-bleheri",
+    "https://www.fishipedia.fr/poissons/paracheirodon-innesi",
+    "https://www.fishipedia.fr/poissons/dario-dario"
+   ],
+   "propose_par": "Fondateur (2026-12-13)",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "page « à propos » ou « mentions légales » présente",
+    "exemple lisible (15498 caractères) : https://www.fishipedia.fr/poissons/hemigrammus-bleheri",
+    "exemple lisible (17023 caractères) : https://www.fishipedia.fr/poissons/paracheirodon-innesi",
+    "exemple lisible (3522 caractères) : https://www.fishipedia.fr/poissons/dario-dario",
+    "site archivé depuis 13 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
   }
  ]
 }
