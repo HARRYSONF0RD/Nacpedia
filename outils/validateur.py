@@ -313,6 +313,10 @@ def regles_ia(fiche, fichier, liens=False):
             e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : source(s) inconnue(s) {inconnus}"))
         connus = [par_id[i] for i in ids if i in par_id]
         ok, _, meilleur = web.appui([(rang, d) for _, rang, d in connus])
+        # Niveau de difficulté (fondateur, 2026-12-13) : il varie de toute façon selon les sources ; une seule source
+        # de rang B suffit s'il n'y en a pas d'autre, jamais une source de rang C seule.
+        if chemin == "niveauDifficulte" and any(r in ("A", "B") for r in meilleur.values()):
+            ok = True
         if not ok:
             e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : appui insuffisant ({web.decrire_appui(meilleur)}) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)"))
         if any(chemin == p or chemin.startswith(p + ".") for p in prefixes) and not any(r == "A" for _, r, _ in connus):

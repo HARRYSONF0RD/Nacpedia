@@ -98,6 +98,13 @@ class FicheIA(unittest.TestCase):
     def test_fait_avec_une_seule_source(self):
         self.piege(lambda f: f["preuves"].update({"reproduction": ["src-sf"]}), "I03")
 
+    def test_difficulte_une_source_b(self):
+        """Fondateur, 2026-12-13 : une seule source B suffit pour la difficulté, pas une C, et pas pour un autre champ."""
+        f = fiche_ia_correcte()
+        f["preuves"]["niveauDifficulte"] = ["src-sf"]
+        self.assertNotIn("I03", codes(v.valider(f, "poisson")))
+        self.piege(lambda f: f["preuves"].update({"reproduction": ["src-sf"]}), "I03")
+
     def test_preuve_vers_source_inconnue(self):
         self.piege(lambda f: f["preuves"].update({"reproduction": ["src-sf", "src-wpfr", "src-inventee"]}), "I03")
 

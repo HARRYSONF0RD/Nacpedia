@@ -174,10 +174,10 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
 # structurées (pH, dureté, température, taille maximale, répartition d'origine). Chaque fait garde son extrait mot pour
 # mot, comme ceux d'ARIANE ; CADMOS les reçoit avec les autres et les contrôleurs les vérifient de la même façon.
 _FB = [
-    ("parametresEau", re.compile(r"pH range:\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)"), lambda m: f"pH {m[1]} - {m[2]}"),
-    ("parametresEau", re.compile(r"dH range:\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)"), lambda m: f"dureté (dH) {m[1]} - {m[2]}"),
+    ("parametresEau", re.compile(r"pH range:\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)"), lambda m: f"dans la nature (relevé FishBase) : pH {m[1]} - {m[2]}"),
+    ("parametresEau", re.compile(r"dH range:\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)"), lambda m: f"dans la nature (relevé FishBase) : dureté (dH) {m[1]} - {m[2]}"),
     ("parametresEau", re.compile(r"(\d+(?:\.\d+)?)\s*[^\d\s;]{0,2}C\s*-\s*(\d+(?:\.\d+)?)\s*[^\d\s;]{0,2}C"),
-     lambda m: f"température {m[1]} - {m[2]} °C"),
+     lambda m: f"dans la nature (relevé FishBase) : température {m[1]} - {m[2]} °C"),
     ("caracteristiques", re.compile(r"Max length\s*:\s*(\d+(?:\.\d+)?)\s*cm\s*(SL|TL)?"),
      lambda m: f"taille maximale {m[1]} cm" + (" (longueur standard, sans la queue)" if m[2] == "SL" else
                                                 " (longueur totale)" if m[2] == "TL" else "")),
@@ -201,6 +201,67 @@ def faits_fishbase(pages):
                 faits.append({"id": f"FB{len(faits) + 1}", "champ": champ, "valeur": valeur(m), "extrait": extrait,
                               "url": p["url"], "rang": web.rang_source(p["url"]) or "A", "par_script": True})
     return faits
+
+
+_NB = re.compile(r"\d+(?:[.,]\d+)?")
+
+
+def _nombres(t):
+    return {n.replace(",", ".") for n in _NB.findall(str(t or ""))}
+
+
+def verifier_nombres(fiche, appuis, faits):
+    """Renfort de CADMOS (décision du fondateur du 2026-12-13), par script : chaque nombre d'un champ écrit doit
+    figurer dans un fait qu'il cite. Un nombre trouvé dans un autre fait du même sujet : ce fait est ajouté aux appuis.
+    Un nombre qu'aucun fait ne donne : le champ devient « Non précisé » (jamais de chiffre inventé). Renvoie les corrections."""
+    par_id = {f["id"]: f for f in faits}
+    notes = []
+    for a in appuis:
+        chemin = a["champ"]
+        if chemin.split(".")[0] in controleurs.CHAMPS_SANS_PREUVE or chemin in ("niveauDifficulte", "filtres"):
+            continue
+        valeur = validateur._valeur(fiche, chemin)
+        if not isinstance(valeur, str) or valeur == controleurs.NON_PRECISE:
+            continue
+        cites = lambda: " ".join(f"{par_id[i].get('valeur')} {par_id[i].get('extrait')}" for i in a["faits"] if i in par_id)
+        manquants = _nombres(valeur) - _nombres(cites())
+        for n in sorted(manquants):
+            autre = next((f for f in faits if f["champ"] == chemin.split(".")[0] and f["id"] not in a["faits"]
+                          and n in _nombres(f"{f.get('valeur')} {f.get('extrait')}")), None)
+            if autre:
+                a["faits"].append(autre["id"])
+                notes.append(f"{chemin} : fait {autre['id']} ajouté (nombre {n})")
+        if _nombres(valeur) - _nombres(cites()):
+            section, _, sous = chemin.partition(".")
+            if sous and isinstance(fiche.get(section), dict):
+                fiche[section][sous] = controleurs.NON_PRECISE
+            elif not sous:
+                fiche[section] = controleurs.NON_PRECISE
+            a["faits"] = []
+            notes.append(f"{chemin} : nombre sans fait à l'appui → « Non précisé »")
+    return notes
+
+
+def reconstruire_preuves(fiche, appuis, faits, retires=()):
+    """Après le renfort de CADMOS : preuves (et sources) recalculées pour les champs dont les appuis ont changé."""
+    par_id = {f["id"]: f for f in faits}
+    infos = fiche.setdefault("sources", {}).setdefault("informations", [])
+    id_par_url = {x.get("lien"): x["id"] for x in infos}
+    preuves = fiche.setdefault("preuves", {})
+    for a in appuis:
+        ids = set()
+        for i in a["faits"]:
+            url = (par_id.get(i) or {}).get("url")
+            if not url:
+                continue
+            if url not in id_par_url:
+                id_par_url[url] = f"src-{len(infos) + 1}"
+                infos.append({"id": id_par_url[url], "nomSite": web.hote_de(url), "lien": url, "rang": web.rang_source(url) or "C"})
+            ids.add(id_par_url[url])
+        if ids:
+            preuves[a["champ"]] = sorted(ids)
+    for c in retires:
+        preuves.pop(c, None)
 
 
 def champs_voulus(modele):
@@ -273,7 +334,21 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             if modele.get(c) and not fiche.get(c):
                 fiche[c] = modele[c]
         g = ((api or {}).get("gbif") or {}).get("classification") or {}
-        fiche.setdefault("nomScientifique", nom)
+        fiche["nomScientifique"] = nom
+        # Nom scientifique prouvé par la source la plus fiable et la plus à jour : la base taxonomique GBIF (rang A,
+        # mise à jour en continu depuis le Catalogue of Life) ; jamais par une page de Wikipédia (fondateur, 2026-12-13).
+        gb = (api or {}).get("gbif") or {}
+        fiche.setdefault("preuves", {}).pop("nomScientifique", None)
+        if gb.get("cle_gbif") and gb.get("nom_valide") == nom:
+            infos_n = fiche.setdefault("sources", {}).setdefault("informations", [])
+            lien_n = f"https://api.gbif.org/v1/species/{gb['cle_gbif']}"
+            sid_n = next((x["id"] for x in infos_n if x.get("lien") == lien_n), None)
+            if not sid_n:
+                sid_n = f"src-{len(infos_n) + 1}"
+                infos_n.append({"id": sid_n, "nomSite": "api.gbif.org", "lien": lien_n, "rang": "A"})
+            fiche["preuves"]["nomScientifique"] = [sid_n]
+        elif gb.get("nom_valide") and gb.get("nom_valide") != nom:
+            rapport["etapes"]["nom_valide_gbif"] = f"GBIF donne « {gb['nom_valide']} » pour « {nom} » (synonyme ?)"
         if g.get("family") and not fiche.get("famille"):
             fiche["famille"] = g["family"]
         if not fiche.get("genre"):
@@ -322,6 +397,11 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             rapport["etapes"]["legalite"] = {"erreur": str(e)[:200]}
         rapport["fiche"] = fiche
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
+        # 5 ter. Renfort de CADMOS : les nombres écrits doivent venir des faits cités (script)
+        rapport["etapes"]["CADMOS"]["nombres"] = verifier_nombres(fiche, red["sortie"]["appuis"], ex["acceptes"])
+        retires = [a["champ"] for a in red["sortie"]["appuis"] if not a["faits"]]
+        red["sortie"]["appuis"] = [a for a in red["sortie"]["appuis"] if a["faits"]]
+        reconstruire_preuves(fiche, red["sortie"]["appuis"], ex["acceptes"], retires)
         # 5 bis. Champs sans appui suffisant (1 A, 2 B ou 3 C) : « Non précisé », noté pour le conseil des idées
         appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
         rapport["etapes"]["manques"] = manques

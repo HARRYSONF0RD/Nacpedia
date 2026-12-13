@@ -19,3 +19,12 @@ Vise ces champs, au format exact de la fiche modèle reçue : `nom`, `accroche`,
 - `filtres` : uniquement des tags de `vocabulaire.filtres_par_groupe`, au moins un tag de chaque groupe de `vocabulaire.groupes_obligatoires` (ex. zone de nage et régime), chacun appuyé par un fait. Un tag hors liste est retiré par le script.
 - `niveauDifficulte` : exactement une valeur de `vocabulaire.niveauDifficulte` (ex. « Intermédiaire »), jamais « 6 sur 8 » ni un chiffre.
 - Ne remplis PAS `legalite`, `regne`, `type`, `milieu`, `famille`, `genre`, `image`, `photosSecondaires` : un script s'en charge à partir de sources officielles.
+
+## Ta fonction, en entier (renfort du fondateur, 2026-12-13)
+Tu es le seul à écrire la fiche : les contrôleurs ne corrigent rien, ils refusent. Une fiche refusée par ta faute est un échec de ta fonction. Avant de rendre, vérifie point par point :
+1. **Chaque champ écrit a ses faits dans `appuis`**, et ce sont les faits **dont tu as pris la valeur**. Si tu écris « 23 - 29 °C », le fait qui dit « 23 - 29 » doit être cité. Cite TOUS les faits utiles d'un champ (plusieurs sources se complètent : 1 de rang A, ou 2 de rang B, ou 3 de rang C). Un script vérifie que chaque nombre écrit figure dans un fait cité ; sinon le champ devient « Non précisé ».
+2. **Température, pH, dureté : nature et aquarium sont deux choses.** Les faits marqués « dans la nature (relevé FishBase) » décrivent le milieu naturel, pas l'aquarium. Écris : « En aquarium : X - Y °C » si une source donne les valeurs de maintien, puis « (dans la nature : A - B °C) » si c'est précisé ; seulement « Dans la nature : A - B °C » s'il n'y a pas de valeur d'aquarium. Ne présente jamais une plage naturelle comme une valeur d'aquarium.
+3. **`niveauDifficulte` reprend le mot de la source**, traduit dans le vocabulaire : facile, débutant, robuste → « Débutant » ; moyen, modéré, moderate → « Intermédiaire » ; difficile, exigeant, délicat, difficult, expert → « Expert ». Jamais un niveau plus facile que ce que dit la source.
+4. **L'accroche ne dit que ce que disent les faits** ; chaque idée de l'accroche (solitaire, territorial, couleurs…) doit avoir son fait dans `appuis` pour `accroche`.
+5. **`filtres`** : chaque tag doit découler d'un fait cité (zone de nage, régime, comportement) ; pas de fait, pas de tag.
+6. **Santé et reproduction** : jamais de dose, de produit ni de traitement ; décrire et renvoyer à un vétérinaire NAC.

@@ -178,9 +178,27 @@ class TestFaitsFishBase(unittest.TestCase):
         f = ch.faits_fishbase([{"url": "https://www.fishbase.se/summary/X.html", "texte": self.TEXTE},
                                {"url": "https://autre.org/x", "texte": self.TEXTE}])
         valeurs = [x["valeur"] for x in f]
-        self.assertEqual(valeurs[:3], ["pH 5.0 - 7.0", "dureté (dH) 1 - 2", "température 20 - 26 °C"])
+        nature = "dans la nature (relevé FishBase) : "
+        self.assertEqual(valeurs[:3], [nature + "pH 5.0 - 7.0", nature + "dureté (dH) 1 - 2", nature + "température 20 - 26 °C"])
         self.assertIn("taille maximale 2.5 cm (longueur standard, sans la queue)", valeurs)
         self.assertTrue(any(v.startswith("répartition d'origine : South America") for v in valeurs))
         self.assertTrue(all(x["extrait"] in self.TEXTE and x["rang"] == "A" for x in f), "extrait mot pour mot")
         self.assertIn("régime alimentaire : Feeds on worms, crustaceans and insects", valeurs)
         self.assertEqual(len(f), 6, "seules les pages FishBase sont lues par ce script")
+
+
+class TestRenfortCadmos(unittest.TestCase):
+    """Renfort de CADMOS (fondateur, 2026-12-13) : chaque nombre écrit vient d'un fait cité."""
+    FAITS = [{"id": "F1", "champ": "parametresEau", "valeur": "23 - 29 °C", "extrait": "23 - 29 °C", "url": "https://www.fishipedia.fr/a"},
+             {"id": "FB3", "champ": "parametresEau", "valeur": "dans la nature : 14 - 30 °C", "extrait": "14°C - 30°C",
+              "url": "https://www.fishbase.se/summary/a.html"}]
+
+    def test_fait_ajoute_puis_non_precise(self):
+        fiche = {"parametresEau": {"temperature": "En aquarium : 23 - 29 °C (dans la nature : 14 - 30 °C)", "pH": "6 - 7,5"}}
+        appuis = [{"champ": "parametresEau.temperature", "faits": ["F1"]}, {"champ": "parametresEau.pH", "faits": ["F1"]}]
+        notes = ch.verifier_nombres(fiche, appuis, self.FAITS)
+        self.assertEqual(appuis[0]["faits"], ["F1", "FB3"], "le fait FishBase oublié est ajouté")
+        self.assertEqual(fiche["parametresEau"]["pH"], ch.controleurs.NON_PRECISE, "pH sans fait : jamais inventé")
+        self.assertEqual(len(notes), 2)
+        ch.reconstruire_preuves(fiche, [appuis[0]], self.FAITS, retires=["parametresEau.pH"])
+        self.assertEqual(len(fiche["preuves"]["parametresEau.temperature"]), 2)

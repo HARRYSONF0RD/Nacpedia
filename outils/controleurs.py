@@ -79,6 +79,10 @@ def _feuilles(v, chemin=""):
 NON_PRECISE = "Non précisé par les sources consultées."
 
 
+DOSE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:mg|ml|µl|g/l|mg/l|ml/l|gouttes?|drops?|cc|ui|%)\b", re.I)
+NOMBRE = re.compile(r"\d+(?:[.,]\d+)?")
+
+
 def champs_orphelins(fiche, appuis):
     """Champs écrits qui ne sont couverts par aucun appui (ni par un appui sur un champ parent)."""
     couverts = {a["champ"] for a in appuis}
@@ -141,19 +145,23 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
         contestes = {v["champ"]: v for v in verdicts if v["verdict"] != "confirmée"}
         # Contre-expertise (2026-12-13) : un champ contesté est réexaminé seul par un vérificateur d'une autre famille
         # de modèle ; il n'est refusé que si les deux avis concordent. Second avis indisponible = le premier s'applique.
-        if contestes:
-            try:
-                r2 = VERIFICATEUR.lancer({"champs": [c for c in champs if c["champ"] in contestes]},
-                                         exclure_familles=exclure + ([r1["famille"]] if r1.get("famille") else []), **k)
-                contre = r2["sortie"]["verdicts"]
-                avis2 = {v["champ"]: v for v in contre}
-                for c, v in contestes.items():
-                    v2 = avis2.get(c)
-                    if v2 is None or v2["verdict"] != "confirmée":
-                        raisons.append(f"ALÉTHEIA : {c} {v['verdict']} — {v['raison']}"
-                                       + (f" (confirmé par la contre-expertise : {v2['raison'][:150]})" if v2 else " (contre-expertise muette)"))
-            except ErreurAgent:
-                raisons += [f"ALÉTHEIA : {c} {v['verdict']} — {v['raison']} (contre-expertise indisponible)" for c, v in contestes.items()]
+        # Contre-expertise champ par champ (2026-12-13) : de petites demandes passent sous les limites de jetons par
+        # minute (Groq) ; autre famille que CADMOS et que le premier vérificateur, sinon au moins autre que CADMOS.
+        for c, v in contestes.items():
+            un = [x for x in champs if x["champ"] == c]
+            v2, avis = None, "indisponible"
+            for exclues in (exclure + ([r1["famille"]] if r1.get("famille") else []), exclure):
+                try:
+                    r2 = VERIFICATEUR.lancer({"champs": un}, exclure_familles=exclues, **k)
+                    v2 = next((x for x in r2["sortie"]["verdicts"] if x["champ"] == c), None)
+                    contre += r2["sortie"]["verdicts"]
+                    avis = "muette" if v2 is None else r2.get("famille")
+                    break
+                except ErreurAgent:
+                    continue
+            if v2 is None or v2["verdict"] != "confirmée":
+                raisons.append(f"ALÉTHEIA : {c} {v['verdict']} — {v['raison']}"
+                               + (f" (confirmé par la contre-expertise : {v2['raison'][:150]})" if v2 else f" (contre-expertise {avis})"))
     except ErreurAgent as e:
         raisons.append(f"ALÉTHEIA indisponible : {e}")
     # LYNCÉE et ASCLÉPIOS : une alerte bloquante doit citer le passage exact de la fiche (vérifié par script) ;
@@ -161,7 +169,20 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     texte_fiche = web.normaliser(json.dumps(fiche, ensure_ascii=False))
     def prouvee(a):
         cit = web.normaliser(a.get("citation") or "")
-        return len(cit) >= 3 and cit in texte_fiche
+        if not (len(cit) >= 3 and cit in texte_fiche):
+            return False
+        # ASCLÉPIOS « dose » : il faut une vraie dose dans le passage cité (nombre + unité), sinon fausse alerte.
+        if a.get("type") == "dose" and not DOSE.search(a.get("citation") or ""):
+            return False
+        # LYNCÉE « valeur invraisemblable » : si les nombres du champ figurent dans les extraits de ses sources, une
+        # source le dit : ce n'est pas une invention (le désaccord entre sources se règle par le rang, pas ici).
+        if a.get("type") == "valeur":
+            nombres = set(NOMBRE.findall(str(dict(_feuilles(fiche)).get(a.get("champ")) or "")))
+            extraits = " ".join(str(par_fait[i].get("extrait")) for ap in appuis if ap["champ"] == a.get("champ")
+                                for i in ap["faits"] if i in par_fait)
+            if nombres and all(n in extraits for n in nombres):
+                return False
+        return True
     try:
         anomalies = DETECTEUR.lancer({"fichier": fichier, "fiche": fiche}, exclure_familles=exclure, **k)["sortie"]["anomalies"]
         for a in _bloquantes(anomalies):
