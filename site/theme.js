@@ -6,7 +6,7 @@
   // Mobile : pas de rectangle bleu au toucher (surlignage par défaut des navigateurs) ; le contour clavier
   // (:focus-visible) reste. Mis ici car ce script est chargé sur toutes les pages.
   var tactile = document.createElement('style');
-  tactile.textContent = '*{-webkit-tap-highlight-color:transparent}@media (max-width:600px){#app-maj,#app-msg{bottom:72px!important;max-width:calc(100% - 32px)}}';
+  tactile.textContent = '*{-webkit-tap-highlight-color:transparent}';
   document.head.appendChild(tactile);
   var CLE = 'nac-theme', ORDRE = ['systeme', 'clair', 'sombre'];
   var NOMS = { systeme: 'Thème : comme l’appareil', clair: 'Thème : clair', sombre: 'Thème : sombre' };
@@ -43,12 +43,17 @@
   function bouton() {
     if (document.getElementById('nac-bouton-theme')) return;
     var s = document.createElement('style');
-    s.textContent = '#nac-bouton-theme{position:fixed;left:14px;bottom:14px;z-index:9000;width:44px;height:44px;border-radius:50%;' +
+    // En haut avec les autres boutons, jamais fixé en bas : sur téléphone, un bouton fixé en bas bougeait quand la barre
+    // du navigateur apparaît ou disparaît au défilement (demande du fondateur du 2026-12-13).
+    s.textContent = '#nac-bouton-theme{position:absolute;left:14px;top:14px;z-index:40;width:40px;height:40px;border-radius:50%;flex:0 0 auto;' +
       'border:1px solid rgba(127,127,127,.45);background:rgba(250,246,238,.92);color:#2b2620;cursor:pointer;display:grid;place-items:center;' +
       'box-shadow:0 2px 10px rgba(0,0,0,.18);padding:0}#nac-bouton-theme svg{width:22px;height:22px}' +
       '#nac-bouton-theme:focus-visible{outline:3px solid #7fae92;outline-offset:2px}' +
       'html[data-theme-choisi=sombre] #nac-bouton-theme{background:rgba(29,26,22,.92);color:#efe9dd}' +
       '@media (prefers-color-scheme: dark){html[data-theme-choisi=systeme] #nac-bouton-theme{background:rgba(29,26,22,.92);color:#efe9dd}}' +
+      '#beta-barre #nac-bouton-theme,.nav-droite #nac-bouton-theme{position:static;box-shadow:none;padding:0!important}' +
+      '#beta-barre #nac-bouton-theme{width:auto;height:auto;align-self:stretch;aspect-ratio:1}.nav-droite #nac-bouton-theme{width:34px;height:34px}' +
+      '#beta-barre #nac-bouton-theme svg,.nav-droite #nac-bouton-theme svg{width:18px;height:18px}' +
       '@media print{#nac-bouton-theme{display:none}}' +
       '#nac-bouton-theme{transition:opacity .25s ease}html:has(.nac-transition) #nac-bouton-theme,html:has(.dia-fond:not([hidden])) #nac-bouton-theme{opacity:0;visibility:hidden;pointer-events:none;transition:none}';
     document.head.appendChild(s);
@@ -59,7 +64,8 @@
       try { localStorage.setItem(CLE, suivant); } catch (e) { /* stockage refusé : le choix vaut pour cette page */ }
       appliquer(suivant);
     });
-    document.body.appendChild(b);
+    var barre = document.getElementById('beta-barre') || document.querySelector('.nav-droite');
+    if (barre) barre.insertBefore(b, barre.firstChild); else document.body.appendChild(b);
   }
   // Le plus tôt possible (évite un flash), puis quand toutes les feuilles sont là.
   appliquer(lire());

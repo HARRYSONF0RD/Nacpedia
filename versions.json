@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.14.1",
+    "date": "2026-12-13",
+    "items": [
+      { "pour": "public", "texte": "Le bouton jour/nuit est maintenant en haut, avec les autres boutons : il ne bouge plus quand on fait défiler la page sur téléphone." }
+    ]
+  },
+  {
     "version": "1.14.0",
     "date": "2026-12-13",
     "items": [
