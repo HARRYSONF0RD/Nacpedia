@@ -1,4 +1,83 @@
 {
- "mis_a_jour": "2026-12-12",
- "nuits": []
+ "mis_a_jour": "2026-12-13",
+ "nuits": [
+  {
+   "date": "2026-12-13",
+   "jour": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 0,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : rien à faire : 4 fiche(s) déjà tentée(s) cette semaine (plafond de rodage)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "jour": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 8,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Nannostomus eques : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "jour": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 4,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Pseudomugil gertrudae : abandon (agent)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "jour": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 0,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : rien à faire : 2 fiche(s) déjà tentée(s) cette semaine (plafond de rodage)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "jour": "mercredi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 9,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "jour": "mercredi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 1,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Dario dario : abandon (sources)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  }
+ ]
 }
