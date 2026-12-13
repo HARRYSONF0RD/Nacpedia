@@ -1,5 +1,27 @@
 [
   {
+    "version": "1.15.0",
+    "date": "2026-12-13",
+    "items": [
+      {
+        "pour": "public",
+        "texte": "Menus déroulants, panneaux de filtres, questions dépliables et fenêtres s'ouvrent et se ferment maintenant avec une petite animation propre à l'élément, sans faire bouger le reste de la page."
+      },
+      {
+        "pour": "public",
+        "texte": "Le bouton jour/nuit reste visible pendant les transitions entre les pages."
+      },
+      {
+        "pour": "public",
+        "texte": "Nouvelle séance chaque samedi : les IA vérifient que le site ne se contredit pas (entre fiches, dans une fiche, ou entre les explications du site et les règles) ; chaque contradiction est prouvée par une citation avant d'être corrigée."
+      },
+      {
+        "pour": "public",
+        "texte": "La page « Comment ça marche » explique la nouvelle règle des sources : 1 source très fiable, ou 2 sérieuses, ou 3 correctes."
+      }
+    ]
+  },
+  {
     "version": "1.14.2",
     "date": "2026-12-13",
     "items": [

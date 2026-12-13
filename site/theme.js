@@ -5,6 +5,14 @@
 (function () {
   // Mobile : pas de rectangle bleu au toucher (surlignage par défaut des navigateurs) ; le contour clavier
   // (:focus-visible) reste. Mis ici car ce script est chargé sur toutes les pages.
+  // Transitions localisées des menus déroulants, panneaux et fenêtres (site/deroulants.js), sur toutes les pages.
+  var cur = document.currentScript;
+  if (cur && cur.src) {
+    var d = document.createElement('script');
+    d.src = cur.src.replace(/theme\.js(\?.*)?$/, 'deroulants.js');
+    d.defer = true;
+    document.head.appendChild(d);
+  }
   var tactile = document.createElement('style');
   tactile.textContent = '*{-webkit-tap-highlight-color:transparent}';
   document.head.appendChild(tactile);
@@ -57,7 +65,9 @@
       '#nac-bouton-theme svg{display:block;margin:0}' +
       '#beta-barre #nac-bouton-theme svg,.nav-droite #nac-bouton-theme svg{width:18px;height:18px}' +
       '@media print{#nac-bouton-theme{display:none}}' +
-      '#nac-bouton-theme{transition:opacity .25s ease}html:has(.nac-transition) #nac-bouton-theme,html:has(.dia-fond:not([hidden])) #nac-bouton-theme{opacity:0;visibility:hidden;pointer-events:none;transition:none}';
+      // Bouton en haut avec les autres (v1.14.1) : il reste visible pendant les transitions (décision du fondateur
+      // du 2026-12-13) ; seul le diaporama plein écran le masque.
+      'html:has(.dia-fond:not([hidden])) #nac-bouton-theme{visibility:hidden}';
     document.head.appendChild(s);
     var b = document.createElement('button');
     b.id = 'nac-bouton-theme'; b.type = 'button';

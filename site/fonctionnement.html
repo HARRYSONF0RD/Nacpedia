@@ -127,7 +127,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
     <p>Le rôle des IA ressemble à celui d'un documentaliste : <strong>trouver ces pages, comparer ce qu'elles disent, ne garder que ce qui concorde</strong>, puis le présenter dans une fiche claire. La forme vient des IA ; le savoir vient des humains.</p>
     <ol class="etapes">
       <li><b>Chercher au bon endroit</b>Seuls comptent les sites d'une liste de sites reconnus établie au lancement du projet (81 au départ). Fermes de contenu, forums anonymes et sites de vente sont exclus.</li>
-      <li><b>Recouper</b>Un fait n'est retenu que si <strong>au moins 3 sources indépendantes</strong> le confirment. Pour la santé, l'alimentation et la réglementation, il faut en plus une source scientifique ou officielle.</li>
+      <li><b>Recouper</b>Un fait n'est retenu que s'il est confirmé par des sources indépendantes qui se complètent : <strong>1 source très fiable (rang A), ou 2 sérieuses (rang B), ou 3 correctes (rang C)</strong>. Si elles ne sont pas d'accord, la plus fiable l'emporte. Pour la santé, l'alimentation et la réglementation, il faut en plus une source scientifique ou officielle.</li>
       <li><b>Prouver</b>Chaque fait garde un court extrait <strong>copié mot pour mot</strong> de sa source. Un programme sans IA vérifie que cet extrait figure réellement sur la page : extrait introuvable, fait rejeté.</li>
       <li><b>Faire relire</b>La fiche est relue par une <strong>autre IA, d'une autre famille</strong> que celle qui l'a écrite, qui compare chaque phrase à l'extrait d'origine. Puis des scripts sans IA vérifient le format, les chiffres et les photos.</li>
     </ol>
@@ -138,7 +138,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
     <h2 id="t-doutes">Vous avez des doutes ? Vous avez raison d'en avoir.</h2>
     <div class="grille-doutes">
       <div>
-        <details><summary>« Une IA, ça invente des choses. »</summary><p>C'est vrai, et c'est exactement pour ça qu'ici une IA n'a pas le droit d'être la source. Un fait sans 3 sources est rejeté, un extrait qui ne figure pas mot pour mot sur la page d'origine est rejeté, et la relecture est faite par un autre modèle d'IA, pour qu'une même erreur ne passe pas deux fois.</p></details>
+        <details><summary>« Une IA, ça invente des choses. »</summary><p>C'est vrai, et c'est exactement pour ça qu'ici une IA n'a pas le droit d'être la source. Un fait sans assez de sources fiables est rejeté, un extrait qui ne figure pas mot pour mot sur la page d'origine est rejeté, et la relecture est faite par un autre modèle d'IA, pour qu'une même erreur ne passe pas deux fois.</p></details>
         <details><summary>« Qui contrôle les IA ? »</summary><p>Des programmes sans IA, qui ne peuvent ni être convaincus ni être modifiés par les IA : ils bloquent toute publication au moindre défaut. Au-dessus, 12 règles d'or qu'aucune IA ne peut changer. Tout est public : chaque version, chaque changement de règle, le taux d'erreur mesuré. Et vous, avec le bouton « Signaler ».</p></details>
         <details><summary>« Pourquoi ne pas faire écrire des humains ? »</summary><p>Nacpedia est gratuit, sans publicité et sans budget. Tenir à jour des centaines de fiches demanderait une équipe à plein temps. Les IA font le travail long et répétitif (lire, comparer, mettre en forme, revérifier chaque semaine) ; le savoir, lui, reste celui des scientifiques, vétérinaires et spécialistes qui ont écrit les sources.</p></details>
       </div>
@@ -175,7 +175,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
     </div>
   </section>
   <ol class="const-regles" id="const-regles" hidden>
-    <li><b>Sources</b> : toute information s'appuie sur au moins 3 sources publiques, fiables et indépendantes, citées sur la page. Santé, alimentation et réglementation : au moins une source scientifique ou officielle.</li>
+    <li><b>Sources</b> : toute information s'appuie sur des sources publiques, fiables et indépendantes, citées sur la page : 1 de rang A, ou 2 de rang B, ou 3 de rang C (rang noté par le vote des IA). Santé, alimentation et réglementation : au moins une source scientifique ou officielle.</li>
     <li><b>Zéro invention</b> : aucun chiffre, aucune étude, aucun témoignage, aucune photo inventés. Pas d'image générée par IA présentée comme une vraie photo.</li>
     <li><b>Pas de piège à clics</b> : le titre annonce exactement le contenu de la page.</li>
     <li><b>Bien-être animal</b> : jamais de conseil qui peut mettre un animal en danger. Toute question de santé renvoie vers un vétérinaire NAC.</li>

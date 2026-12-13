@@ -467,3 +467,7 @@ Rang A = scientifique ou officiel (obligatoire pour santé, alimentation, régle
 **Zoos et institutions** — eaza.net (A) · aza.org (A) · zsl.org (A) · nationalzoo.si.edu (A) · animals.sandiegozoo.org (B) · amphibianark.org (B)
 
 **Bien-être et associations spécialisées** — rspca.org.uk (B) · pdsa.org.uk (B) · bluecross.org.uk (B) · rabbitwelfare.co.uk (B) · rabbit.org (B) · parrots.org (B) · thebhs.org (B) · lashf.org (B) · phasmid-study-group.org (B) · amentsoc.org (B) · fondation-droit-animal.org (B) · reptifiles.com (B) · seriouslyfish.com (B)
+
+### Session de cohérence des propos (ajout du 2026-12-13, demande du fondateur)
+- Chaque samedi (après le conseil), `outils/coherence.py` : un script repère les contradictions possibles (fiches d'un même genre aux fourchettes de température ou de pH disjointes ; texte « débutant/facile » contre niveau élevé ; pages du site contre `regles/regles-or.md`) ; LYNCÉE en examine au plus 6 par nuit, citations revérifiées par script ; les contradictions confirmées vont au registre `etat/coherence.json` et deviennent l'idée de correction de LYNCÉE chez PHÉMÉ. Réexamen d'un même cas après 8 semaines.
+- **Transitions localisées** (règle de design) : `site/deroulants.js`, chargé par `theme.js` sur toutes les pages, anime tout `<details>`, tout panneau `hidden` piloté par `aria-controls`, les listes dépliées du portail et les fenêtres.

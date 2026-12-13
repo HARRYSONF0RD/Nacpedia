@@ -103,6 +103,19 @@ def t_idees(ctx):
     return "; ".join(f"{a} : {e}" for a, e in r.items())
 
 
+def t_coherence(ctx):
+    """Session de cohérence des propos (décision du fondateur du 2026-12-13) : contradictions entre fiches, dans une
+    fiche, ou entre les pages du site et les règles ; examinées par LYNCÉE, confirmées par citation."""
+    import coherence
+    cas = coherence.candidats(ctx["racine"])
+    if not cas:
+        return "aucune contradiction possible repérée par le script"
+    b = coherence.examiner(cas, demander=ctx["demander"], racine=ctx["racine"])
+    idee = coherence.deposer_idee(b, racine=ctx["racine"])
+    return (f"{len(cas)} cas repérés, {b['examines']} examinés par LYNCÉE, {len(b['confirmes'])} contradiction(s) "
+            f"confirmée(s), {b['ecartes']} écartée(s)" + (f" ; idée de correction : {idee}" if idee else ""))
+
+
 def t_pheme(ctx):
     import pheme
     d = pheme.dossier(racine=ctx["racine"], k={"demander": ctx["demander"]})
@@ -245,7 +258,7 @@ def taches_du_jour(jour, cfg, aujourd_hui):
         "mercredi": [("Chaîne d'une fiche", t_fiche), ("Publication en bêta (IRIS)", t_publier)],
         "jeudi": [("Chaîne d'une fiche", t_fiche), ("Publication en bêta (IRIS)", t_publier)],
         "vendredi": [("Chaîne du code", t_code)],
-        "samedi": [("Conseil de décision", t_conseil)],
+        "samedi": [("Conseil de décision", t_conseil), ("Cohérence des propos (LYNCÉE)", t_coherence)],
         "dimanche": [("Publication en bêta (IRIS)", t_publier), ("Communication (brouillons)", t_com)],
     }[jour]
     t = [("Agents suspendus (diagnostic de HADES, examen de retour)", t_retour)] + t
