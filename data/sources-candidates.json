@@ -2383,7 +2383,7 @@
     "exemple lisible (1956 caractères) : https://www.aquaristatlas.com/oddballs/dario-dario/",
     "âge non exigé : Décision du fondateur du 2026-12-13 : atlas compilé depuis des sources scientifiques citées (FishBase, Catalog of Fishes, UICN), avec conditions de réutilisation publiées et une API ouverte aux IA par le site lui-même ; son jeune âge peut être ignoré."
    ],
-   "statut": "au vote",
+   "statut": "admise",
    "votes": {
     "Évaluateur": {
      "oui": true,
@@ -2406,6 +2406,41 @@
      "moteur": {
       "famille": "meta",
       "imposee": "meta",
+      "repli": false
+     }
+    },
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site propose des données taxonomiques issues de sources scientifiques reconnues, sans contenu commercial ni forum, et ne présente aucun danger pour les animaux ou les lecteurs.",
+     "le": "2026-12-13",
+     "rang": "B",
+     "moteur": {
+      "famille": "openai",
+      "imposee": "openai",
+      "repli": false
+     }
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site aquaristatlas.com semble sérieux et utile pour les fiches, car il propose un atlas d'aquariophilie compilé depuis des sources scientifiques citées. Les exemples de pages fournies montrent une organisation claire et une présentation de la taxonomie et de la nomenclature des espèces.",
+     "le": "2026-12-13",
+     "rang": "B",
+     "moteur": {
+      "famille": "meta",
+      "imposee": "meta",
+      "repli": false
+     }
+    },
+    "Vérificateur": {
+     "oui": false,
+     "veto": false,
+     "raison": "Les extraits montrent des données contradictoires (température 14‑30 °C vs 68‑79 °F, pH 6‑8 vs 5) et aucune preuve d’auteur identifié, ce qui rend la source peu fiable pour les fiches Nacpedia.",
+     "le": "2026-12-13",
+     "moteur": {
+      "famille": "openai",
+      "imposee": "openai",
       "repli": false
      }
     }

@@ -1180,6 +1180,16 @@
    "admis": "2026-12-13",
    "origine": "vote",
    "essai_jusqu_au": "2027-03-14"
+  },
+  {
+   "domaine": "aquaristatlas.com",
+   "nom": "Aquarist Atlas",
+   "rang": "B",
+   "theme": null,
+   "note": "Proposée par le fondateur le 2026-12-13 : atlas d'aquariophilie compilé depuis des sources scientifiques citées (FishBase, Catalog of Fishes, UICN), conditions de réutilisation publiées, API JSON ouverte aux IA par le site lui-même ; donne le dimorphisme, la reproduction et l'alimentation qui manquent à nos fiches.",
+   "admis": "2026-12-13",
+   "origine": "vote",
+   "essai_jusqu_au": "2027-03-14"
   }
  ]
 }
