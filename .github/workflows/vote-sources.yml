@@ -52,5 +52,6 @@ jobs:
           lignes=$(python -c "import json;d=json.load(open('vote.json',encoding='utf-8'));print(''.join(f'\nCoffre-fort: vote-source {k}' for k,v in d.items() if v in ('admise','retirée','notée')))")
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Vote des sources ($(date -u +%Y-%m-%d))" -m "$(cat vote.json)${lignes}"
-          git push -q origin HEAD:main
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main || { sleep 20; git pull -q --rebase origin main && git push -q origin HEAD:main; }
           gh workflow run pages.yml --ref main

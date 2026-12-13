@@ -12,7 +12,7 @@
   ".github/workflows/stats.yml": "57d06f1ca61f6032236d7e343c1ef942c7ec147a3b5ec92d219127c9350bef58",
   ".github/workflows/test-moteurs.yml": "faecdb737496e3f4ef5321bca4c68893e8d5e8a5f2ecee3d6080278ac0d4be24",
   ".github/workflows/test-outils-web.yml": "9627629d8ed17642292861d321181a24af374f157e4d89b59e6fcae1b64547f6",
-  ".github/workflows/vote-sources.yml": "1209a606ce98c2c93234fa747ad5fe20119c8804a213e7080c420588ea4b7e95",
+  ".github/workflows/vote-sources.yml": "56e20126ce05876b6e267f051dabed62f97edd9dc2fd07e9a4c02b431aa9087a",
   "LICENSE": "6eb29144742d84ed098380dae808d6486d1c1b1d6343eeacce55674f0b44d882",
   "PLAN.md": "a43788bc6f15c8a90d383ae5053c97ca2f8700e027c1e758e884f800fcc57f6c",
   "config/miroirs.json": "9c6c237be6cf6bb8bf75929b0001b47824497f73d529c4e10c1fabf452b1d6b2",
