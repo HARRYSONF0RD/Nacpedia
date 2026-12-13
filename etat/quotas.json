@@ -1,32 +1,63 @@
 {
- "jour": "2026-12-12",
+ "jour": "2026-12-13",
  "services": {
   "groq": {
-   "requetes": 19,
-   "jetons": 48815,
-   "minute": [
-    1797112880.0258226,
-    1797112885.0259407,
-    1797112897.6236134,
-    1797112902.6237204,
-    1797112907.6238244,
-    1797112937.664038
-   ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
-   "echecs_429": 0,
-   "semaine": {}
+   "semaine": {
+    "2026-12-12": 19
+   }
   },
   "workers-ai": {
-   "requetes": 10,
-   "jetons": 40905,
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "semaine": {
+    "2026-12-12": 10
+   }
+  },
+  "gemini": {
+   "requetes": 2,
+   "jetons": 0,
    "minute": [
-    1797112885.06407
+    1797155060.3820498,
+    1797155068.9535902
    ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "echecs_429": 0,
-   "semaine": {}
+   "semaine": {},
+   "jetons_minute": [
+    [
+     1797155060.38205,
+     5093
+    ],
+    [
+     1797155068.9535906,
+     5093
+    ]
+   ]
+  },
+  "gemini-31-lite": {
+   "requetes": 2,
+   "jetons": 6896,
+   "minute": [
+    1797155062.1596112,
+    1797155070.7311556
+   ],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [
+    [
+     1797155062.1596115,
+     3532
+    ],
+    [
+     1797155070.7311559,
+     3364
+    ]
+   ]
   }
  }
 }

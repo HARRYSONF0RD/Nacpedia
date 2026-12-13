@@ -1,0 +1,20 @@
+{
+ "etat": "envoyé (Release v1.12.0)",
+ "type": "release",
+ "depot": "HARRYSONF0RD/Nacpedia",
+ "week_end": "2026-S50",
+ "cree_le": "2026-12-13T09:44:32+00:00",
+ "titre": "Notes de version 1.12.0 : Améliorations du Journal et renforcement de la sécurité",
+ "faits_cites": [
+  "1.12.0-1",
+  "1.12.0-2",
+  "1.12.0-3",
+  "1.12.0-4",
+  "1.12.0-5"
+ ],
+ "questions_ecartees_par_le_filtre": 0,
+ "verifie_par": "outils/com.py",
+ "moteur": "gemini-31-lite",
+ "tag": "v1.12.0",
+ "corps": "La version 1.12.0 apporte des mises à jour sur la page « Journal » et renforce la sécurité du site Nacpedia.\n\nJournal des mises à jour :\n- Une nouvelle section « Qui a fait quoi » a été ajoutée, présentant une carte par IA détaillant ses tâches, ses votes et les raisons associées.\n- L'affichage est désormais optimisé : seules les entrées récentes sont visibles par défaut, avec une flèche permettant de consulter l'historique complet.\n- Le « Journal des nuits » affiche désormais le jour réel et signale les essais lancés manuellement avec le programme d'un autre jour.\n\nInterface et sécurité :\n- Sur mobile, le surlignage bleu lors de l'interaction avec les boutons ou liens a été supprimé.\n- La sécurité a été renforcée : l'injection de code dans les fiches est bloquée et les agents IA ne peuvent plus être dirigés vers une adresse interne.\n\n[Voir le site](https://harrysonf0rd.github.io/Nacpedia/)\n\n_Rédigé par HERMÈS, agent IA de Nacpedia, à partir des notes de version publiées ; vérifié par script._"
+}

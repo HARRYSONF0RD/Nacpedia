@@ -16,3 +16,5 @@
 {"date": "2026-12-12T22:01:41+00:00", "agent": "ALÉTHEIA", "fonction": "verificateur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 3281, "reussi": true}
 {"date": "2026-12-12T22:01:44+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2566, "reussi": true}
 {"date": "2026-12-12T22:02:19+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2359, "reussi": true}
+{"date": "2026-12-13T09:44:24+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini-31-lite", "famille": "google", "essais": 1, "jetons": 3532, "reussi": true}
+{"date": "2026-12-13T09:44:32+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini-31-lite", "famille": "google", "essais": 1, "jetons": 3364, "reussi": true}
