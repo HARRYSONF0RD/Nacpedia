@@ -23,15 +23,19 @@ RESEAU = os.environ.get("NACPEDIA_TESTS_RESEAU") == "1"
 class Listes(unittest.TestCase):
     def test_liste_blanche_complete(self):
         lb = json.loads(web.LISTE_BLANCHE.read_text(encoding="utf-8"))["domaines"]
-        self.assertEqual(len(lb), 81)
-        self.assertTrue(all(d["rang"] in ("A", "B") for d in lb))
-        self.assertEqual(len({d["domaine"] for d in lb}), 81, "domaine en double")
+        # 81 domaines de l'annexe A (rang A ou B) + ceux admis ensuite par vote (rang C pendant l'essai, origine « vote »).
+        annexe = [d for d in lb if d.get("origine") != "vote"]
+        votes = [d for d in lb if d.get("origine") == "vote"]
+        self.assertEqual(len(annexe), 81)
+        self.assertTrue(all(d["rang"] in ("A", "B") for d in annexe))
+        self.assertTrue(all(d["rang"] in ("B", "C") for d in votes), "un vote ne donne jamais le rang A")
+        self.assertEqual(len({d["domaine"] for d in lb}), len(lb), "domaine en double")
 
     def test_rangs(self):
         self.assertEqual(web.rang_source("https://www.gbif.org/species/5221283"), "A")
         self.assertEqual(web.rang_source("https://api.gbif.org/v1/species/1"), "A")
         self.assertEqual(web.rang_source("https://fr.wikipedia.org/wiki/Gecko"), "B")
-        self.assertIsNone(web.rang_source("https://en.wikipedia.org/wiki/Gecko"), "seul fr.wikipedia.org est admis")
+        self.assertIsNone(web.rang_source("https://es.wikipedia.org/wiki/Gecko"), "chaque langue de Wikipédia est admise séparément")
         self.assertIsNone(web.rang_source("https://gbif.org.exemple.com/"), "faux domaine qui imite gbif.org")
         self.assertIsNone(web.rang_source("https://aquasabi.de/"))
 
