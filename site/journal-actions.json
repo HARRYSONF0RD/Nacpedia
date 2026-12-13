@@ -175,6 +175,18 @@
      "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : Le site est une version linguistique majeure et reconnue de Wikipédia, parfaitement fiable et utile pour documenter les fiches d'espèces avec des informations scientifiques rigoureuses."
     }
    ]
+  },
+  {
+   "nom": "HERMÈS",
+   "role": "Chargé de communication",
+   "groupe": "Communiquer",
+   "taches": 2,
+   "reussies": 2,
+   "moteurs": [
+    "gemini-31-lite"
+   ],
+   "derniere": "2026-12-13",
+   "actions": []
   }
  ]
 }

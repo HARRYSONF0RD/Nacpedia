@@ -4,6 +4,20 @@
   {
    "date": "2026-12-13",
    "jour": "dimanche",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 2,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier",
+    "Communication (brouillons) : README préparé par HERMÈS ; note de version (Release) préparé par HERMÈS (envoi sur GitHub par outils/envoi_com.py, après revérification)"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "jour": "dimanche",
    "programme": "jeudi",
    "essai": false,
    "etat": "terminée",
