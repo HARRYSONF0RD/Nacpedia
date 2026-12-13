@@ -5,25 +5,27 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 4,
-   "reussies": 4,
+   "taches": 5,
+   "reussies": 5,
    "moteurs": [
-    "groq"
+    "groq",
+    "gemini"
    ],
-   "derniere": "2026-12-12",
+   "derniere": "2026-12-13",
    "actions": []
   },
   {
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 3,
-   "reussies": 2,
+   "taches": 9,
+   "reussies": 8,
    "moteurs": [
+    "gemini",
     "workers-ai",
     "groq"
    ],
-   "derniere": "2026-12-12",
+   "derniere": "2026-12-13",
    "actions": [
     {
      "date": "2026-12-12",
@@ -59,26 +61,39 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
     "groq",
+    "workers-ai",
+    "gemini"
+   ],
+   "derniere": "2026-12-13",
+   "actions": []
+  },
+  {
+   "nom": "ÉCHO",
+   "role": "Traductrice-vérificatrice",
+   "groupe": "Écrire",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
     "workers-ai"
    ],
-   "derniere": "2026-12-12",
+   "derniere": "2026-12-13",
    "actions": []
   },
   {
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
     "workers-ai",
     "groq"
    ],
-   "derniere": "2026-12-12",
+   "derniere": "2026-12-13",
    "actions": [
     {
      "date": "2026-12-13",
@@ -89,6 +104,11 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : La version allemande de Wikipédia partage la même rigueur et le même organisme que fr.wikipedia.org. Les pages fournies montrent des informations zoologiques sérieuses et utiles pour notre encyclopédie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "refus",
+     "texte": "A refusé la fiche « Hemigrammus bleheri » : 13 point(s) à corriger."
     },
     {
      "date": "2026-12-12",
@@ -106,13 +126,13 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
     "workers-ai",
     "groq"
    ],
-   "derniere": "2026-12-12",
+   "derniere": "2026-12-13",
    "actions": [
     {
      "date": "2026-12-13",
@@ -125,6 +145,11 @@
      "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : Le domaine de.wikipedia.org est une version linguistique fiable et reconnue de Wikipédia, similaire à celle déjà admise, offrant des informations rigoureuses et vérifiables sur les espèces aquatiques."
     },
     {
+     "date": "2026-12-13",
+     "type": "refus",
+     "texte": "A refusé la fiche « Hemigrammus bleheri » : 1 point(s) à corriger."
+    },
+    {
      "date": "2026-12-12",
      "type": "refus",
      "texte": "A refusé la fiche « Badis badis » : 3 point(s) à corriger."
@@ -135,14 +160,19 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
     "workers-ai",
     "groq"
    ],
-   "derniere": "2026-12-12",
+   "derniere": "2026-12-13",
    "actions": [
+    {
+     "date": "2026-12-13",
+     "type": "refus",
+     "texte": "A refusé la fiche « Hemigrammus bleheri » : 24 point(s) à corriger."
+    },
     {
      "date": "2026-12-12",
      "type": "refus",

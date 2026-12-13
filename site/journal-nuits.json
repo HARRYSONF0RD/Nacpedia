@@ -4,6 +4,20 @@
   {
    "date": "2026-12-13",
    "jour": "dimanche",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 13,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Hemigrammus bleheri : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "jour": "dimanche",
    "programme": null,
    "essai": false,
    "etat": "terminée",
