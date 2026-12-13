@@ -749,6 +749,16 @@
    "admis": "2026-12-13",
    "origine": "vote",
    "essai_jusqu_au": "2027-03-14"
+  },
+  {
+   "domaine": "fishipedia.fr",
+   "nom": "Fishipedia SAS (Montpellier ; directeur de publication nommé dans les mentions légales)",
+   "rang": "C",
+   "theme": null,
+   "note": "Encyclopédie française d'aquariophilie aux données d'entretien structurées (température, pH, GH, volume, comportement), relues par une équipe et des contributeurs spécialistes ; ses valeurs concordent avec FishBase et Seriously Fish. Point faible : pas de bibliographie par fiche. Nécessaire pour réunir 3 sources indépendantes par champ d'entretien (règle I03).",
+   "admis": "2026-12-13",
+   "origine": "vote",
+   "essai_jusqu_au": "2027-03-14"
   }
  ]
 }

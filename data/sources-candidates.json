@@ -117,8 +117,33 @@
     "exemple lisible (3522 caractères) : https://www.fishipedia.fr/poissons/dario-dario",
     "site archivé depuis 13 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une encyclopédie reconnue en aquariophilie avec un organisme identifiable et des fiches structurées utiles pour Nacpedia malgré l'absence de bibliographie.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Malgré l'absence de bibliographie et des erreurs de timeout sur deux exemples, Fishipedia présente des mentions légales claires, des données structurées de qualité et une cohérence reconnue en aquariophilie, justifiant le rang C pour l'essai.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site présente des structures d'entretien détaillées et un organisme clairement identifié avec mentions légales, ce qui en fait une source utile pour l'aquariophilie malgré l'absence de bibliographie.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Fishipedia est une encyclopédie d'aquariophilie sérieuse et structurée, dotée de mentions légales claires et d'un contenu utile pour vérifier les paramètres de maintenance des espèces.",
+     "le": "2026-12-13"
+    }
+   }
   }
  ]
 }

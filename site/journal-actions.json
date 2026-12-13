@@ -2,6 +2,22 @@
  "mis_a_jour": "2026-12-13",
  "agents": [
   {
+   "nom": "MOMOS",
+   "role": "Avocat du diable",
+   "groupe": "Décider",
+   "taches": 0,
+   "reussies": 0,
+   "moteurs": [],
+   "derniere": "",
+   "actions": [
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source fishipedia.fr (issue : admise). Raison : Malgré l'absence de bibliographie et des erreurs de timeout sur deux exemples, Fishipedia présente des mentions légales claires, des données structurées de qualité et une cohérence reconnue en aquariophilie, justifiant le rang C pour l'essai."
+    }
+   ]
+  },
+  {
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
@@ -54,6 +70,11 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : Le domaine de.wikipedia.org est une source encyclopédique reconnue et fiable, provenant du même organisme que fr.wikipedia.org. Les pages fournies démontrent une grande rigueur scientifique pour l'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source fishipedia.fr (issue : admise). Raison : Le site présente des structures d'entretien détaillées et un organisme clairement identifié avec mentions légales, ce qui en fait une source utile pour l'aquariophilie malgré l'absence de bibliographie."
     }
    ]
   },
@@ -104,6 +125,11 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : La version allemande de Wikipédia partage la même rigueur et le même organisme que fr.wikipedia.org. Les pages fournies montrent des informations zoologiques sérieuses et utiles pour notre encyclopédie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source fishipedia.fr (issue : admise). Raison : Fishipedia est une encyclopédie d'aquariophilie sérieuse et structurée, dotée de mentions légales claires et d'un contenu utile pour vérifier les paramètres de maintenance des espèces."
     },
     {
      "date": "2026-12-13",
@@ -203,6 +229,11 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : Le site est une version linguistique majeure et reconnue de Wikipédia, parfaitement fiable et utile pour documenter les fiches d'espèces avec des informations scientifiques rigoureuses."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source fishipedia.fr (issue : admise). Raison : Le site est une encyclopédie reconnue en aquariophilie avec un organisme identifiable et des fiches structurées utiles pour Nacpedia malgré l'absence de bibliographie."
     }
    ]
   },
