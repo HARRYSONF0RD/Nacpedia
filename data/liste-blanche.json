@@ -729,6 +729,26 @@
    "note": null,
    "admis": "2026-12-12",
    "origine": "annexe A du plan"
+  },
+  {
+   "domaine": "en.wikipedia.org",
+   "nom": "Wikimedia Foundation",
+   "rang": "C",
+   "theme": null,
+   "note": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
+   "admis": "2026-12-13",
+   "origine": "vote",
+   "essai_jusqu_au": "2027-03-14"
+  },
+  {
+   "domaine": "de.wikipedia.org",
+   "nom": "Wikimedia Foundation",
+   "rang": "C",
+   "theme": null,
+   "note": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
+   "admis": "2026-12-13",
+   "origine": "vote",
+   "essai_jusqu_au": "2027-03-14"
   }
  ]
 }

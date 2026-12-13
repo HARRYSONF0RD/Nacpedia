@@ -21,8 +21,33 @@
     "exemple lisible (3214 caractères) : https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
     "site archivé depuis 24 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une encyclopédie reconnue, sérieuse et riche en informations ichthyologiques précises, ce qui correspond au rang C en période d'essai.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une encyclopédie reconnue, rigoureuse et utile pour la vérification des sources, avec un organisme clairement identifié. Il est admis pour une période d'essai de 3 mois (rang C).",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le domaine est une version linguistique reconnue d'un projet encyclopédique sérieux, offrant des informations factuelles et vérifiables pertinentes pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "La version anglophone de Wikipédia partage la même fiabilité et le même organisme (Wikimedia Foundation) que la version francophone déjà admise, fournissant des données taxonomiques rigoureuses pour l'aquariophilie. Un rang C est accordé pour une période d'essai de 3 mois.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "de.wikipedia.org",
@@ -44,8 +69,33 @@
     "exemple lisible (3938 caractères) : https://de.wikipedia.org/wiki/Pseudomugil_gertrudae",
     "site archivé depuis 24 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une version linguistique majeure et reconnue de Wikipédia, parfaitement fiable et utile pour documenter les fiches d'espèces avec des informations scientifiques rigoureuses.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le domaine de.wikipedia.org est une source encyclopédique reconnue et fiable, provenant du même organisme que fr.wikipedia.org. Les pages fournies démontrent une grande rigueur scientifique pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "La version allemande de Wikipédia partage la même rigueur et le même organisme que fr.wikipedia.org. Les pages fournies montrent des informations zoologiques sérieuses et utiles pour notre encyclopédie.",
+     "le": "2026-12-13"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le domaine de.wikipedia.org est une version linguistique fiable et reconnue de Wikipédia, similaire à celle déjà admise, offrant des informations rigoureuses et vérifiables sur les espèces aquatiques.",
+     "le": "2026-12-13"
+    }
+   }
   }
  ]
 }
