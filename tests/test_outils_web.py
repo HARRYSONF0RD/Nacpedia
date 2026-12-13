@@ -131,7 +131,9 @@ class NouvellesSources(unittest.TestCase):
         self._proposer()
         for v in ("Évaluateur", "Vérificateur", "Gardien"):
             self.assertEqual(sources.voter("exemple-zoo.org", v, True, "fiable"), "au vote")
-        self.assertEqual(sources.voter("exemple-zoo.org", "Avocat du diable", True, "rien à redire"), "admise")
+        self.assertEqual(sources.voter("exemple-zoo.org", "Avocat du diable", True, "rien à redire"), "au vote",
+                         "admission seulement quand les 5 ont voté (veto constitutionnel possible jusqu'au bout)")
+        self.assertEqual(sources.voter("exemple-zoo.org", "HADES", False, "réservé"), "admise")
         self.assertEqual(web.rang_source("https://www.exemple-zoo.org/page"), "C")
 
     def test_vote_des_agents_ia(self):
@@ -172,9 +174,39 @@ class NouvellesSources(unittest.TestCase):
         with self.assertRaises(ValueError):
             sources.voter("exemple-zoo.org", "Gardien", False, "veto", veto=True)
 
+    def _vote_ia(self, avocat, page):
+        """4 oui + l'Avocat du diable (MOMOS) qui répond `avocat`."""
+        self._proposer()
+        def demander(messages, **k):
+            texte = json.dumps(avocat if "MOMOS" in json.dumps(messages, ensure_ascii=False) else
+                               {"oui": True, "raison": "Site sérieux et utile aux fiches."})
+            return {"texte": texte, "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
+        with tempfile.TemporaryDirectory() as r:
+            return sources.voter_ia(k={"demander": demander, "racine": r}, lire=lambda u: page)
+
+    def test_veto_constitutionnel_confirme(self):
+        """Site marchand prouvé par script : le non de MOMOS devient un veto, malgré 4 oui."""
+        page = "Anubias barteri, plante robuste. Prix : 7,99 € Ajouter au panier. En stock. " * 20
+        issues = self._vote_ia({"oui": False, "raison": "Site qui vend ses propres plantes.", "regle": "site_marchand",
+                                "preuve": "Ajouter au panier"}, page)
+        self.assertEqual(issues, {"exemple-zoo.org": "rejetée"})
+        v = [x for x in sources._candidats()["demandes"] if x["domaine"] == "exemple-zoo.org"][0]["votes"]["Avocat du diable"]
+        self.assertTrue(v["veto"])
+        self.assertIn("site marchand", v["constitution"]["regle"])
+
+    def test_veto_constitutionnel_invente(self):
+        """Preuve absente des pages (cas réel : « robots.txt bloque » inventé) : simple non, la source est admise."""
+        page = "Anubias barteri, plante robuste de culture facile, fiche botanique détaillée. " * 20
+        issues = self._vote_ia({"oui": False, "raison": "Le site semble commercial.", "regle": "site_marchand",
+                                "preuve": "boutique en ligne"}, page)
+        self.assertEqual(issues, {"exemple-zoo.org": "admise"})
+        v = [x for x in sources._candidats()["demandes"] if x["domaine"] == "exemple-zoo.org"][0]["votes"]["Avocat du diable"]
+        self.assertFalse(v["veto"])
+        self.assertIn("refusé par script", v["raison"])
+
     def test_essai_puis_rang_b_et_suspension(self):
         self._proposer()
-        for v in ("Évaluateur", "Vérificateur", "Gardien", "Avocat du diable"):
+        for v in ("Évaluateur", "Vérificateur", "Gardien", "Avocat du diable", "HADES"):
             sources.voter("exemple-zoo.org", v, True, "ok")
         self.assertEqual(sources.fin_des_essais(date.today() + timedelta(days=30)), [])
         self.assertEqual(sources.fin_des_essais(date.today() + timedelta(days=92)), ["exemple-zoo.org"])
