@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.11.2",
+    "date": "2026-12-13",
+    "items": [
+      { "pour": "public", "texte": "Le bouton « Historique » devient « Journal » : un seul endroit pour toutes les mises à jour, la page Journal des mises à jour (avec sa transition)." },
+      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : vocabulaire de HADES clarifié. « Archiver » = retirer du site et ranger dans les archives ; rien n'est jamais supprimé." }
+    ]
+  },
+  {
     "version": "1.11.1",
     "date": "2026-12-12",
     "items": [

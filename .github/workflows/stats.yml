@@ -2,6 +2,7 @@
 # Résultat dans etat/stats/ (branche travail).
 name: Stats de la semaine
 
+# Planning réenregistré le 2026-12-13 (aucune tâche programmée ne s'était déclenchée).
 on:
   schedule:
     - cron: "41 1 * * 1"

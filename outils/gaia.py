@@ -18,7 +18,7 @@ Séance mensuelle (premier mardi du mois), seance_mensuelle(contexte) :
   5. HADES peut demander le Protocole HADES : seulement si le Juge des preuves (igph.juger_declenchement) l'accepte sur
      la mesure de revérification du script, avec plaidoyer citant cette mesure, avis favorable de GAIA, vote unanime
      des 23 agents (sauf HADES) et pas de protocole dans les 6 derniers mois (igph.ouvrir_protocole).
-Pendant le protocole, session_protocole() (2 sessions au plus, Chronomètre de l'IGPH) : retirer / refaire /
+Pendant le protocole, session_protocole() (2 sessions au plus, Chronomètre de l'IGPH) : archiver / refaire /
 proposer une réécriture de consigne (Coffre-fort : transmise au fondateur), chaque affirmation vérifiée par ALÉTHEIA
 (arrêt si > 10 % démenties) ; bilan_protocole() compare l'état du site avant/après (restauration si pire).
 Tout passe par le Greffier, écrit AVANT chaque action. STOP actif = rien ne se fait.
@@ -127,7 +127,7 @@ SCHEMA_HADES = {"type": "object", "required": ["propositions", "protocole"], "ad
 SCHEMA_SESSION = {"type": "object", "required": ["actions"], "additionalProperties": False, "properties": {
     "actions": {"type": "array", "maxItems": 20, "items": {
         "type": "object", "required": ["type", "cible", "raison", "preuves", "affirmation"], "properties": {
-            "type": {"enum": ["retirer", "refaire", "reecrire_consigne"]}, "cible": _texte(1, 300), "raison": _texte(15, 400),
+            "type": {"enum": ["archiver", "refaire", "reecrire_consigne"]}, "cible": _texte(1, 300), "raison": _texte(15, 400),
             "preuves": {"type": "array", "items": {"type": "integer"}}, "affirmation": _texte(10, 400),
             "nouvelle_consigne": {"type": "string", "maxLength": 6000}}}}}}
 
@@ -145,7 +145,7 @@ ROLES_ACCORD = {
     "avocat": "Tu es MOMOS, l'Avocat du diable : tu cherches la faille de la proposition avant de l'accepter.",
 }
 CONSIGNE_VOTE_PROTOCOLE = """VOTE SUR LE PROTOCOLE HADES. HADES demande deux sessions de plein pouvoir pour remettre le site en
-état (retraits, fiches à refaire, consignes fautives signalées). Tu reçois son plaidoyer et la mesure du script (fiches
+état (archivages, fiches à refaire, consignes fautives signalées). Tu reçois son plaidoyer et la mesure du script (fiches
 revérifiées, échecs, violations des règles d'or) avec l'avis du Juge des preuves. Le vote doit être unanime.
 Réponds `accord` vrai seulement si la mesure prouve une dérive grave que le fonctionnement normal ne corrige pas ;
 `raison` explique ton vote depuis ton rôle. Le protocole est l'exception : dans le doute, vote non."""
@@ -410,7 +410,7 @@ def traiter_proposition(p, mesures, bilans, jour, k, a_blanc=False, racine=RACIN
         _greffer("IGPH", "archivage refusé", {"cible": cible, "motif": "pas d'unanimité", "refus": refusants}, preuves, a_blanc, racine)
         return {**refus(f"accord non unanime (refus : {', '.join(refusants)})"), "accords": accords}
     if not a_blanc:
-        ok, motif = igph.juger_suppression({"preuves": preuves, "archivage_unanime": True}, racine)
+        ok, motif = igph.juger_archivage({"preuves": preuves, "archivage_unanime": True}, racine)
         if not ok:
             return {**refus("Juge des preuves : " + motif), "accords": accords}
     g = _greffer("HADES", "archivage approuvé", {"cible": cible, "raison": p.get("raison"), "fonction": fonction}, preuves, a_blanc, racine)
@@ -627,13 +627,13 @@ def _executer_action(a, verdict, jour, a_blanc, racine):
         return {**sortie, "motif": motif}
     if not a["preuves"] or not all(preuve_valide(n, cible, a_blanc, racine) for n in a["preuves"]):
         return {**sortie, "motif": "pas de preuve : il faut citer une mesure du Greffier portant sur cette cible"}
-    if a["type"] == "retirer" and not a_blanc:
-        ok, motif = igph.juger_suppression({"preuves": a["preuves"]}, racine)
+    if a["type"] == "archiver" and not a_blanc:
+        ok, motif = igph.juger_archivage({"preuves": a["preuves"]}, racine)
         if not ok:
             return {**sortie, "motif": "Juge des preuves : " + motif}
     g = _greffer("HADES", f"protocole : {a['type']}", {"cible": cible, "raison": a["raison"]}, a["preuves"], a_blanc, racine)
     if not a_blanc:
-        if a["type"] == "retirer":
+        if a["type"] == "archiver":
             _ajouter_archivage(racine, {"cible": cible, "mois": jour.isoformat()[:7], "le": jour.isoformat(), "origine": "protocole",
                                         "raison": a["raison"], "preuves": a["preuves"], "greffe": g["n"]})
         else:

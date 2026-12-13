@@ -2,6 +2,7 @@
 # et affiché dans le résumé de ce flux GitHub.
 name: Rapport de la semaine
 
+# Planning réenregistré le 2026-12-13 (aucune tâche programmée ne s'était déclenchée).
 on:
   schedule:
     - cron: "23 19 * * 0"

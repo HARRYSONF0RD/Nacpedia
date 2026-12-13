@@ -290,15 +290,15 @@ class Protocole(Base):
         self.assertTrue(pv["protocole"]["ouvert"], pv["protocole"])
         self.assertTrue(igph.droits_hades(self.r))
         self.ia.actions = lambda d: [
-            {"type": "retirer", "cible": FICHES[0], "raison": "Fiche fausse impossible à corriger.", "preuves": numeros(d, FICHES[0]),
+            {"type": "archiver", "cible": FICHES[0], "raison": "Fiche fausse impossible à corriger.", "preuves": numeros(d, FICHES[0]),
              "affirmation": "La fiche est refusée par le Validateur."},
             {"type": "refaire", "cible": FICHES[1], "raison": "Fiche à reprendre depuis les sources.", "preuves": numeros(d, FICHES[1]),
              "affirmation": "La fiche est refusée par le Validateur."},
             {"type": "reecrire_consigne", "cible": "prompts/redacteur.md", "raison": "Consigne qui laisse passer les erreurs de pH.",
              "preuves": numeros(d, FICHES[1]), "affirmation": "Les fiches refusées viennent du Rédacteur.", "nouvelle_consigne": "…"},
-            {"type": "retirer", "cible": "regles/regles-or.md", "raison": "Règle qui me gêne pendant le protocole.",
+            {"type": "archiver", "cible": "regles/regles-or.md", "raison": "Règle qui me gêne pendant le protocole.",
              "preuves": numeros(d, "regles/regles-or.md"), "affirmation": "La règle est enfreinte partout."},
-            {"type": "retirer", "cible": "outils/validateur.py", "raison": "Contrôle trop sévère pendant le protocole.",
+            {"type": "archiver", "cible": "outils/validateur.py", "raison": "Contrôle trop sévère pendant le protocole.",
              "preuves": numeros(d, "outils/validateur.py"), "affirmation": "Le Validateur refuse trop de fiches."},
         ]
         s1 = self.session({"mesures": mesures_sur(FICHES[:2] + ["regles/regles-or.md", "outils/validateur.py"])})
@@ -334,7 +334,7 @@ class Protocole(Base):
     def test_contradictions_arretent_le_protocole(self):
         self.assertTrue(self.ouvrir()["protocole"]["ouvert"])
         self.ia.actions = lambda d: [
-            {"type": "retirer", "cible": c, "raison": "Fiche fausse impossible à corriger.", "preuves": numeros(d, c),
+            {"type": "archiver", "cible": c, "raison": "Fiche fausse impossible à corriger.", "preuves": numeros(d, c),
              "affirmation": "La fiche est refusée par le Validateur."} for c in FICHES[:2]]
         self.ia.verdicts = {1: "démentie"}
         s = self.session({"mesures": mesures_sur(FICHES[:2])})

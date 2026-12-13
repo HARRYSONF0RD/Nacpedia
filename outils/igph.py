@@ -5,7 +5,9 @@ Six fonctions, qu'aucune IA ne peut convaincre ni modifier :
   et annulé ; une empreinte scellée par un humain détecte toute modification locale.
 - Greffier : journal en chaîne (chaque ligne contient l'empreinte de la précédente), écrit AVANT chaque action ;
   une ligne modifiée ou supprimée casse la chaîne.
-- Juge des preuves : pas de preuve mesurée, pas de déclenchement ni de suppression.
+- Juge des preuves : pas de preuve mesurée, pas de déclenchement ni d'archivage.
+Vocabulaire (unique) : « archiver » = retirer du site et ranger dans la branche d'archives, contenu conservé ;
+rien n'est jamais supprimé ni détruit, par personne, même pendant le protocole.
 - Chronomètre : le protocole dure 2 sessions au plus, puis s'éteint ; pas de relance avant 6 mois.
 - Détecteur de contradictions : arrêt si plus de 10 % des affirmations de HADES sont démenties.
 - Bilan : si le site est en plus mauvais état après le protocole, restauration de l'état d'avant.
@@ -346,8 +348,8 @@ def detecter_contradictions(affirmations):
     return taux > SEUIL_CONTRADICTIONS, taux
 
 
-def juger_suppression(action, racine=RACINE):
-    """Pas de preuve, pas de suppression : l'action doit citer au moins une entrée du Greffier de type mesure,
+def juger_archivage(action, racine=RACINE):
+    """Pas de preuve, pas d'archivage : l'action doit citer au moins une entrée du Greffier de type mesure,
     et le protocole doit être ouvert (ou être un archivage ordinaire approuvé à l'unanimité)."""
     numeros = {e["n"]: e for e in lire_journal(racine)}
     preuves = [numeros.get(p) for p in action.get("preuves", [])]

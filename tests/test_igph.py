@@ -145,13 +145,13 @@ class Protocole(Base):
         aff.append({"id": 10, "verdict": "démentie"})
         self.assertTrue(igph.detecter_contradictions(aff)[0])
 
-    def test_pas_de_preuve_pas_de_suppression(self):
+    def test_pas_de_preuve_pas_d_archivage(self):
         self.assertTrue(self.ouvrir()[0])
-        self.assertFalse(igph.juger_suppression({"preuves": []}, self.r)[0])
+        self.assertFalse(igph.juger_archivage({"preuves": []}, self.r)[0])
         m = igph.greffer("Vérificateur", "mesure revérification", {"echecs": 3}, racine=self.r)
         autre = igph.greffer("HADES", "plaidoyer", racine=self.r)
-        self.assertFalse(igph.juger_suppression({"preuves": [autre["n"]]}, self.r)[0], "une entrée qui n'est pas une mesure")
-        self.assertTrue(igph.juger_suppression({"preuves": [m["n"]]}, self.r)[0])
+        self.assertFalse(igph.juger_archivage({"preuves": [autre["n"]]}, self.r)[0], "une entrée qui n'est pas une mesure")
+        self.assertTrue(igph.juger_archivage({"preuves": [m["n"]]}, self.r)[0])
 
     def test_bilan(self):
         avant = {"refusees": 0, "ecarts": 100, "defauts_testeur": 0, "fiches": 350}

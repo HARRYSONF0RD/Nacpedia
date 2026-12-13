@@ -4,6 +4,7 @@
 # Secret : GITLAB_DEPLOY_KEY (clé de déploiement SSH du seul projet, sans expiration) ; GITLAB_TOKEN en secours.
 name: Copie sur GitLab
 
+# Planning réenregistré le 2026-12-13 (aucune tâche programmée ne s'était déclenchée).
 on:
   push:
     branches: [main]

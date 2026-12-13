@@ -340,7 +340,9 @@ Second conseil, mensuel (premier mardi du mois, à la place des Idéateurs), qui
 | ELEUTHIA | Nouvelles sections et grands projets (ex. eau salée, plantes de terrarium) | Idéateur Contenu (audit) |
 | HADES | Propose d'archiver ce qui est mort ; Protocole HADES en cas de dérive prouvée | Agent propre |
 
-33 rôles, 25 agents à coder. Chaque fonction remet un bilan ; GAIA en tire 3 recommandations (non contraignantes). HADES : archivage seulement avec l'accord unanime de GAIA, du Régulateur, de la fonction du domaine et de l'Avocat du diable ; 5 archivages max par mois ; rien n'est détruit. Le Conseil GAIA suit les règles d'or et ne peut pas les modifier. **[Fusion]** « Archiver » une fiche = la retirer du site et la ranger dans la branche d'archives, contenu conservé.
+33 rôles, 25 agents à coder. Chaque fonction remet un bilan ; GAIA en tire 3 recommandations (non contraignantes). HADES : archivage seulement avec l'accord unanime de GAIA, du Régulateur, de la fonction du domaine et de l'Avocat du diable ; 5 archivages max par mois ; rien n'est détruit. Le Conseil GAIA suit les règles d'or et ne peut pas les modifier.
+
+**Vocabulaire unique (règle, 2026-12-13)** : « **archiver** » = retirer du site et ranger dans la branche d'archives, contenu conservé et restaurable. C'est la seule action de retrait qui existe, pour HADES comme pour tous les agents, dans le fonctionnement normal comme pendant le protocole. « Supprimer » ou « détruire » : **jamais**, par personne. Le code emploie les mêmes mots (`archiver`, `juger_archivage`).
 
 ### Retour autonome d'un agent suspendu (ajout du 2026-12-12, demande du fondateur)
 Une suspension (1 à 31 jours) ne se lève qu'après un **examen de retour** corrigé par script (`outils/retour.py`, cas d'épreuve piégés dans `reference/examens.json`). Pendant la suspension, **HADES cherche la cause** (famille de modèle fautive, consigne floue, données piégées) et propose une correction : famille à éviter et/ou **complément** de consigne (ajout seulement, 800 caractères, refusé s'il desserre un contrôle), adoptée seulement si l'examen est réussi avec elle. Échec : 2e essai sur une autre famille de modèle, puis prolongation de 7 jours, puis l'agent reste suspendu et un humain est prévenu. Pendant la suspension, le travail de l'agent attend (un contrôle absent bloque).
@@ -349,12 +351,12 @@ Une suspension (1 à 31 jours) ne se lève qu'après un **examen de retour** cor
 1. **Preuves mesurées** par les scripts (ex. ≥ 20 % des fiches échouent à une revérification complète, ou règles d'or enfreintes dans le contenu publié).
 2. **Plaidoyer** écrit avec preuves.
 3. **Vote unanime** de tous les agents en service sauf HADES.
-4. **Deux sessions de plein pouvoir** : retrait de ce qui est inutile/bugué/faux, réécriture des consignes fautives, ordres de refaire des fiches (qui repassent par tous les contrôles).
+4. **Deux sessions de plein pouvoir** : archivage de ce qui est inutile/bugué/faux (sans quota mensuel ni vote d'accord, mais chaque archivage doit citer une mesure), propositions de réécriture des consignes fautives (transmises au fondateur, car les consignes sont au Coffre-fort), ordres de refaire des fiches (qui repassent par tous les contrôles).
 5. **Fin automatique** après deux sessions ; relance impossible avant 6 mois.
 
 Pendant le protocole : rien n'est détruit (branche GitHub d'archives), règles d'or intouchables, site toujours en ligne, tout est expliqué dans le rapport, interrupteur `STOP` actif.
 
-**IGPH — Inspection générale du protocole HADES** (scripts sans IA ; ancien nom « police des polices », renommée le 2026-12-12) : Juge des preuves (pas de preuve, pas de suppression), Coffre-fort (fichiers protégés : règles d'or, consigne de HADES, règles du vote, texte du protocole, scripts de l'IGPH), Greffier (journal écrit avant chaque action), Détecteur de contradictions (arrêt si > 10 % d'affirmations démenties), Chronomètre (fin des droits après 2 sessions), Bilan (restauration si le site est en plus mauvais état). Une consigne réécrite est testée sur un exemple avant adoption. **[Fusion]** `regles/regles-nacpedia.md` est ajouté aux fichiers protégés du Coffre-fort.
+**IGPH — Inspection générale du protocole HADES** (scripts sans IA ; ancien nom « police des polices », renommée le 2026-12-12) : Juge des preuves (pas de preuve, pas d'archivage), Coffre-fort (fichiers protégés : règles d'or, consigne de HADES, règles du vote, texte du protocole, scripts de l'IGPH), Greffier (journal écrit avant chaque action), Détecteur de contradictions (arrêt si > 10 % d'affirmations démenties), Chronomètre (fin des droits après 2 sessions), Bilan (restauration si le site est en plus mauvais état). Une consigne réécrite est testée sur un exemple avant adoption. **[Fusion]** `regles/regles-nacpedia.md` est ajouté aux fichiers protégés du Coffre-fort.
 
 ## 7. Organigramme et droits (séparation des pouvoirs)
 
@@ -363,7 +365,7 @@ Version visuelle : [`site/fonctionnement.html`](site/fonctionnement.html) (page 
 L = législatif (propose et vote), E = exécutif (fait le travail), J = judiciaire (contrôle, peut interrompre). **Aucune IA ne détient les trois**, sauf HADES pendant son protocole, sous le contrôle de l'IGPH.
 
 - **Règles d'or** : s'imposent à toutes les IA.
-- **GAIA** (J) : peut suspendre n'importe quel agent ; ne vote pas, ne rédige pas. Conseil GAIA (J) : signale à GAIA. HADES (E).
+- **GAIA** (J) : peut suspendre n'importe quel agent ; ne vote pas, ne rédige pas. Conseil GAIA (J) : signale à GAIA. HADES (E en temps normal ; L·E·J seulement pendant les 2 sessions du protocole, sous le contrôle de l'IGPH, puis retour automatique à E).
 - **Président** (L·E) : met fin au débat, départage, valide le planning, lance le plan, peut renvoyer une fiche ou une section en bêta.
 - Décider : Analyste (L), 3 Idéateurs (L), Stratège (L), Planificateur (E, contrôlé par le Président), Avocat du diable (L·J).
 - Construire le site : Architecte / Designer / Animateur (E·J, ne votent pas), Développeur (E, contrôlé par l'Architecte et le Régulateur).

@@ -1,4 +1,4 @@
-// Barre en haut à droite : Installer / Mettre à jour / Historique (logique dans pwa.js), Signaler (ouvre un ticket GitHub) et Charte.
+// Barre en haut à droite : Installer / Mettre à jour / Journal (ouvre journal.html ; logique dans pwa.js), Signaler (ouvre un ticket GitHub) et Charte.
 // Chargé sur le portail et les wikis (styles : #beta-barre dans style.css). Aucun serveur : site statique.
 (function () {
   const barre = document.createElement('div');
@@ -92,7 +92,7 @@
   const EN_APP = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   const BOUTON_APP = (EN_APP ? '' : `<button type="button" id="beta-app" aria-label="Installer l'application" title="Installer l'application">${IC.download}<span class="libelle">Installer</span></button>`)
     + `<button type="button" id="beta-maj" aria-label="Mettre à jour le site" title="Chercher une nouvelle version et voir les nouveautés">${IC.refresh}<span class="libelle">Mettre à jour</span></button>`
-    + `<button type="button" id="beta-histo" aria-label="Historique des mises à jour" title="Historique des mises à jour">${IC.histo}<span class="libelle">Historique</span></button>`;
+    + `<button type="button" id="beta-histo" aria-label="Journal des mises à jour" title="Journal des mises à jour (versions, charte, travail des nuits)">${IC.histo}<span class="libelle">Journal</span></button>`;
   const BOUTON_SIGNALER = `<button type="button" id="beta-signaler" aria-label="Signaler un problème ou proposer une idée" title="Signaler un problème ou proposer une idée">${IC.flag}<span class="libelle">Signaler</span></button>`;
   const brancherSignal = () => { const b = document.getElementById('beta-signaler'); if (b) b.onclick = signaler; };
 

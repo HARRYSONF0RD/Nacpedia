@@ -4,6 +4,7 @@
 # Le dimanche, le journal public des nuits (site/journal-nuits.json) est mis à jour sur main et le site republié.
 name: Session de nuit
 
+# Planning réenregistré le 2026-12-13 (aucune tâche programmée ne s'était déclenchée).
 on:
   schedule:
     - cron: "17 2 * * *"

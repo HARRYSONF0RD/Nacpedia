@@ -2,6 +2,7 @@
 # L'état (etat/sante.json, greffier) est rangé sur la branche « travail ». Un échec de ce flux = courriel au propriétaire.
 name: Santé du site
 
+# Planning réenregistré le 2026-12-13 (aucune tâche programmée ne s'était déclenchée).
 on:
   schedule:
     - cron: "17 */6 * * *"

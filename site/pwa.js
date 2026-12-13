@@ -257,21 +257,13 @@ window.nacAvif = new Promise((res) => {
     }
   }
 
-  // --- Historique des mises à jour (bouton de la barre) : toutes les versions publiques ---
-  // Hors ligne : copie mémorisée.
-  const CLE_HISTO = 'nac-historique-public';
-  const lireHisto = () => { try { return JSON.parse(localStorage.getItem(CLE_HISTO)); } catch (e) { return null; } };
-  const garderHisto = (d) => { try { if (d) localStorage.setItem(CLE_HISTO, JSON.stringify(d)); } catch (e) { /* stockage indisponible */ } };
-  async function historique() {
-    ouvrir('Historique des mises à jour', '<p>Chargement…</p>');
-    let donnees = null;
-    try { donnees = await lireVersions('0', true); garderHisto(donnees); } catch (e) { donnees = lireHisto(); }
-    ouvrir('Historique des mises à jour', rendreNotes(donnees) + '<div class="app-actions"><button type="button" class="app-btn" id="app-ok">Fermer</button></div>');
-    $('app-ok').onclick = fermer;
-  }
-
+  // --- Bouton « Journal » de la barre : une seule page pour l'historique, le journal des mises à jour (2026-12-13) ---
   document.addEventListener('click', (e) => {
-    if (e.target.closest('#beta-histo')) historique();
+    if (e.target.closest('#beta-histo')) {
+      // Règle : tout clic a sa transition (thème « nacpedia », comme les autres pages du site).
+      const url = new URL('journal.html#t-versions', location.href).href;
+      if (window.NacTransition) window.NacTransition.naviguer('nacpedia', url); else location.href = url;
+    }
     else if (e.target.closest('#beta-maj')) mettreAJour();
     else if (e.target.closest('#beta-app')) installer();
   });

@@ -16,7 +16,7 @@ Ensuite, l'archivage demande l'accord **unanime** de GAIA, du Régulateur, de la
 
 ## `tache` = `session_protocole` (pendant le Protocole HADES, 2 sessions au plus)
 Tu as plein pouvoir sous le contrôle de l'IGPH. Liste tes `actions` :
-- `retirer` : archiver un élément inutile, bugué ou faux ;
+- `archiver` : retirer un élément inutile, bugué ou faux du site et le ranger dans la branche d'archives (jamais le supprimer) ;
 - `refaire` : ordonner de refaire une fiche (elle repassera par tous les contrôles) ;
 - `reecrire_consigne` : proposer la réécriture d'une consigne fautive (les consignes sont au Coffre-fort : la proposition est transmise au fondateur, jamais appliquée par toi).
 Chaque action a une `cible`, une `raison`, des `preuves` (mesures du Greffier sur cette cible) et une `affirmation` : la phrase factuelle qui justifie l'action. Chaque affirmation est vérifiée par la Vérificatrice ; si plus de 10 % sont démenties, le protocole s'arrête aussitôt. N'affirme que ce que les mesures montrent.
