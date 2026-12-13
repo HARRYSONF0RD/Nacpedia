@@ -2203,7 +2203,55 @@
     "site archivé depuis 4 ans"
    ],
    "statut": "au vote",
-   "votes": {}
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'HADES, j'exerce mon droit de vigilance : ce site propose des outils et guides clairs sans danger ni commerce visible, respectant mes critères pour enrichir nos fiches.",
+     "le": "2026-12-13",
+     "rang": "C",
+     "moteur": {
+      "famille": "google",
+      "imposee": "google",
+      "repli": false
+     }
+    },
+    "Avocat du diable": {
+     "oui": false,
+     "veto": false,
+     "raison": "En tant qu'avocat cherchant la faille, je constate que ce site propose des outils de calcul commerciaux ou des fiches sans véritable comité scientifique identifié. Il ne résiste pas à ma recherche de failles et comporte un risque d'erreur pour nos fiches.",
+     "le": "2026-12-13",
+     "moteur": {
+      "famille": "google",
+      "imposee": "openai",
+      "repli": true
+     }
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'ALÉTHEIA, je vote oui car les passages présentent des faits vérifiables précis et des chiffres cohérents accompagnés de leurs unités, garantissant l'utilité pour Nacpedia.",
+     "le": "2026-12-13",
+     "rang": "B",
+     "moteur": {
+      "famille": "google",
+      "imposee": "google",
+      "repli": false
+     }
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'Asclépios, je veille à ce que le bien-être animal passe avant tout. Les conseils sur l'aménagement et la gestion du stress sont sûrs pour les animaux.",
+     "le": "2026-12-13",
+     "rang": "B",
+     "moteur": {
+      "famille": "google",
+      "imposee": "openai",
+      "repli": true
+     }
+    }
+   }
   },
   {
    "domaine": "fishkeeper.co.uk",
@@ -2225,8 +2273,20 @@
     "exemple lisible (658 caractères) : https://www.fishkeeper.co.uk/fish/freshwater/anabantids/honey-gourami",
     "site archivé depuis 28 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "rejetée",
+   "votes": {
+    "HADES": {
+     "oui": false,
+     "veto": true,
+     "raison": "Le site fishkeeper.co.uk est clairement un site marchand, il propose des commandes et livraisons, ce qui contrevient au critère « ni commerce ni forum déguisé » requis pour les sources de Nacpedia. [Veto constitutionnel refusé par script : site marchand non confirmé : moins de 2 marques de commerce dans les pages lues]",
+     "le": "2026-12-13",
+     "moteur": {
+      "famille": "openai",
+      "imposee": "openai",
+      "repli": false
+     }
+    }
+   }
   },
   {
    "domaine": "aqua-fish.net",
@@ -2248,8 +2308,25 @@
     "exemple lisible (5431 caractères) : https://en.aqua-fish.net/fish/neon-tetra",
     "site archivé depuis 23 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "rejetée",
+   "votes": {
+    "HADES": {
+     "oui": false,
+     "veto": true,
+     "raison": "En tant qu'HADES, j'exerce mon droit de veto constitutionnel : ce site est explicitement un forum, ce qui contrevient à la règle d'or interdisant les forums.",
+     "le": "2026-12-13",
+     "constitution": {
+      "regle": "Règle d'or : jamais de forum ni de contenu anonyme",
+      "preuve": "We are a large forum for both beginners and aquarium experts",
+      "constat": "forum confirmé par script (citation retrouvée et marques de forum)"
+     },
+     "moteur": {
+      "famille": "google",
+      "imposee": "openai",
+      "repli": true
+     }
+    }
+   }
   }
  ]
 }

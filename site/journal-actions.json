@@ -693,6 +693,11 @@
     },
     {
      "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source guidarium.com, rang B (issue : au vote). Raison : En tant qu'Asclépios, je veille à ce que le bien-être animal passe avant tout. Les conseils sur l'aménagement et la gestion du stress sont sûrs pour les animaux."
+    },
+    {
+     "date": "2026-12-13",
      "type": "refus",
      "texte": "A refusé la fiche « Hemigrammus bleheri » : 1 point(s) à corriger."
     }
