@@ -2181,6 +2181,75 @@
     }
    },
    "rang_apres": "B"
+  },
+  {
+   "domaine": "guidarium.com",
+   "objet": "admission",
+   "organisme": "Guidarium",
+   "raison": "Proposée par le fondateur (assistant) le 2026-12-13 : la fiche Badis badis manque d'une 2e source pour le volume, le dimorphisme, l'espérance de vie, la sociabilité et l'aménagement ; site lisible par nos robots, avec des fiches d'entretien structurées.",
+   "exemples": [
+    "https://guidarium.com/fishes/badis-chameleon-fish",
+    "https://guidarium.com/fishes/scarlet-badis",
+    "https://guidarium.com/fishes/neon-tetra"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "organisme nommé sur l'accueil",
+    "exemple lisible (9926 caractères) : https://guidarium.com/fishes/badis-chameleon-fish",
+    "exemple lisible (9176 caractères) : https://guidarium.com/fishes/scarlet-badis",
+    "exemple lisible (8452 caractères) : https://guidarium.com/fishes/neon-tetra",
+    "site archivé depuis 4 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "fishkeeper.co.uk",
+   "objet": "admission",
+   "organisme": "Maidenhead Aquatics",
+   "raison": "Proposée par le fondateur (assistant) le 2026-12-13 : la fiche Badis badis manque d'une 2e source pour le volume, le dimorphisme, l'espérance de vie, la sociabilité et l'aménagement ; site lisible par nos robots, avec des fiches d'entretien structurées.",
+   "exemples": [
+    "https://www.fishkeeper.co.uk/fish/freshwater/anabantids/black-tiger-badis",
+    "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/scarlet-badis",
+    "https://www.fishkeeper.co.uk/fish/freshwater/anabantids/honey-gourami"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "organisme nommé sur l'accueil",
+    "exemple lisible (3819 caractères) : https://www.fishkeeper.co.uk/fish/freshwater/anabantids/black-tiger-badis",
+    "exemple lisible (3880 caractères) : https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/scarlet-badis",
+    "exemple lisible (658 caractères) : https://www.fishkeeper.co.uk/fish/freshwater/anabantids/honey-gourami",
+    "site archivé depuis 28 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "aqua-fish.net",
+   "objet": "admission",
+   "organisme": "Aqua-Fish.net",
+   "raison": "Proposée par le fondateur (assistant) le 2026-12-13 : la fiche Badis badis manque d'une 2e source pour le volume, le dimorphisme, l'espérance de vie, la sociabilité et l'aménagement ; site lisible par nos robots, avec des fiches d'entretien structurées.",
+   "exemples": [
+    "https://en.aqua-fish.net/fish/badis",
+    "https://en.aqua-fish.net/fish/burmese-badis",
+    "https://en.aqua-fish.net/fish/neon-tetra"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "organisme nommé sur l'accueil",
+    "exemple lisible (4240 caractères) : https://en.aqua-fish.net/fish/badis",
+    "exemple lisible (4983 caractères) : https://en.aqua-fish.net/fish/burmese-badis",
+    "exemple lisible (5431 caractères) : https://en.aqua-fish.net/fish/neon-tetra",
+    "site archivé depuis 23 ans"
+   ],
+   "statut": "au vote",
+   "votes": {}
   }
  ]
 }
