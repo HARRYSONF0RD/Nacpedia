@@ -153,6 +153,10 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     # par IRIS avant publication.
     raisons += [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in ecarts
                 if e.gravite in ("critique", "erreur") and not _ecart_photo(e)]
+    # Preuve insuffisante (I03) : le champ concerné est réparable comme un champ démenti (retiré, ou accroche refaite par
+    # script avec les seuls champs vérifiés) ; la chaîne décide, le Validateur repasse ensuite (2026-12-13).
+    preuves_faibles = [m.group(1) for e in ecarts if e.code == "I03" and e.gravite in ("critique", "erreur")
+                       for m in [re.match(r"preuves\.([\w.]+)", e.message)] if m]
     alertes = regles_gardien(fiche, fichier)
     raisons += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in alertes]
     # --- Agents ensuite (un contrôleur qui ne peut pas répondre bloque : pas de réponse = pas d'accord) ---
@@ -162,7 +166,7 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     champs = [{"champ": a["champ"], "valeur": dict(_feuilles(fiche)).get(a["champ"]) or _sous_arbre(fiche, a["champ"]),
                "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")}
                          for i in a["faits"] if i in par_fait]} for a in appuis]
-    verdicts, anomalies, alertes_ia, contre, sans_preuve, refus = [], [], [], [], [], list(orphelins)
+    verdicts, anomalies, alertes_ia, contre, sans_preuve, refus = [], [], [], [], [], list(orphelins) + preuves_faibles
     try:
         r1 = VERIFICATEUR.lancer({"champs": champs}, exclure_familles=exclure, **k)
         verdicts = r1["sortie"]["verdicts"]

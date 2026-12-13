@@ -293,3 +293,13 @@ class TestAquaristAtlas(unittest.TestCase):
             f = ch.faits_atlas(self.API)
         self.assertEqual([x["champ"] for x in f], ["caracteristiques", "reproduction", "reproduction", "alimentation"])
         self.assertFalse(any("7.1" in x["valeur"] for x in f))  # taille recopiée de FishBase : jamais comptée
+
+
+class TestPreuveFaibleReparable(unittest.TestCase):
+    def test_accroche_preuve_faible_et_dementie(self):
+        fiche = {"nom": "Badis badis", "nomScientifique": "Badis badis", "famille": "Badidae", "niveauDifficulte": "Expert",
+                 "accroche": "Surnommé poisson caméléon. Deux. Trois.", "preuves": {"accroche": ["src-1"]}}
+        ctl = {"raisons": ["I03 preuves.accroche", "ALÉTHEIA accroche"], "refus": ["accroche", "accroche"]}
+        self.assertTrue(ch.reparer(fiche, "poisson", ctl, [], []))
+        self.assertNotIn("accroche", fiche["preuves"])
+        self.assertTrue(fiche["accroche"].startswith("Badis badis appartient"))

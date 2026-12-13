@@ -302,7 +302,8 @@ def accroche_par_script(fiche):
     """Accroche de secours, faite uniquement de champs déjà vérifiés (aucune affirmation nouvelle)."""
     def ok(v):
         return isinstance(v, str) and v.strip() and v != controleurs.NON_PRECISE
-    p = [f"{fiche.get('nom')} ({fiche.get('nomScientifique')}) appartient à la famille des {fiche.get('famille')}."
+    nom = fiche.get("nom") if fiche.get("nom") == fiche.get("nomScientifique") else f"{fiche.get('nom')} ({fiche.get('nomScientifique')})"
+    p = [f"{nom} appartient à la famille des {fiche.get('famille')}."
          if fiche.get("famille") else f"{fiche.get('nom')} a pour nom scientifique {fiche.get('nomScientifique')}."]
     region = ((fiche.get("origine") or {}).get("region")) if isinstance(fiche.get("origine"), dict) else None
     if ok(region):
@@ -323,6 +324,7 @@ def reparer(fiche, fichier, ctl, appuis, faits):
     réparable. Renvoie la liste des réparations, ou None si la fiche ne peut pas être réparée."""
     if not ctl.get("refus") or len(ctl["refus"]) != len(ctl["raisons"]):
         return None
+    ctl = {**ctl, "refus": list(dict.fromkeys(ctl["refus"]))}  # un champ refusé deux fois (preuve + démenti) : une réparation
     sch = validateur.SCH["fichiers"].get(fichier) or {}
     sections = sch.get("sections") or {}
     textes = set(sch.get("textes") or [])
@@ -361,6 +363,7 @@ def reparer(fiche, fichier, ctl, appuis, faits):
             preuves[k] = [sid]
     if a_refaire:
         fiche["accroche"] = accroche_par_script(fiche)
+        preuves.pop("accroche", None)  # faite des seuls champs vérifiés : pas de preuve propre
         notes.append("accroche refaite par script avec les champs vérifiés")
     return notes
 
