@@ -4,6 +4,34 @@
   {
    "date": "2026-12-13",
    "jour": "dimanche",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 0,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier",
+    "Communication (brouillons) : README : limite atteinte : 1 readme déjà préparé(s) ce week-end (2026-S50), maximum 1 ; note de version (Release) : limite atteinte : 1 release déjà préparé(s) ce week-end (2026-S50), maximum 1 (envoi sur GitHub par outils/envoi_com.py, après revérification)"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "jour": "dimanche",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 18,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (controleurs) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "jour": "dimanche",
    "programme": "jeudi",
    "essai": false,
    "etat": "terminée",

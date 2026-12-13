@@ -166,8 +166,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 6,
-   "reussies": 6,
+   "taches": 7,
+   "reussies": 7,
    "moteurs": [
     "groq",
     "gemini"
@@ -179,8 +179,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 15,
-   "reussies": 14,
+   "taches": 23,
+   "reussies": 22,
    "moteurs": [
     "gemini",
     "workers-ai",
@@ -362,8 +362,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 4,
-   "reussies": 4,
+   "taches": 5,
+   "reussies": 5,
    "moteurs": [
     "gemini",
     "groq",
@@ -376,8 +376,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
     "workers-ai"
    ],
@@ -388,8 +388,8 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 5,
-   "reussies": 4,
+   "taches": 7,
+   "reussies": 5,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -552,8 +552,8 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 4,
-   "reussies": 4,
+   "taches": 5,
+   "reussies": 5,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -693,12 +693,12 @@
     {
      "date": "2026-12-13",
      "type": "refus",
-     "texte": "A refusé la fiche « Hemigrammus bleheri » : 1 point(s) à corriger."
+     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 3 point(s) à corriger."
+     "texte": "A refusé la fiche « Hemigrammus bleheri » : 1 point(s) à corriger."
     }
    ]
   },
@@ -706,8 +706,8 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 4,
-   "reussies": 4,
+   "taches": 5,
+   "reussies": 5,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -717,17 +717,17 @@
     {
      "date": "2026-12-13",
      "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 3 point(s) à corriger."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "refus",
      "texte": "A refusé la fiche « Hemigrammus bleheri » : 24 point(s) à corriger."
     },
     {
      "date": "2026-12-13",
      "type": "refus",
      "texte": "A refusé la fiche « Microdevario kubotai » : 3 point(s) à corriger."
-    },
-    {
-     "date": "2026-12-12",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 45 point(s) à corriger."
     },
     {
      "date": "2026-12-12",

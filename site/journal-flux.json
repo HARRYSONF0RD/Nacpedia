@@ -443,6 +443,118 @@
    ]
   },
   {
+   "titre": "Session de nuit",
+   "debut": "2026-12-13T11:54:42+00:00",
+   "fin": "2026-12-13T11:56:41+00:00",
+   "jour": "2026-12-13",
+   "fiches": [
+    {
+     "espece": "Microdevario kubotai",
+     "issue": "abandon (étape : controleurs)"
+    }
+   ],
+   "etapes": [
+    {
+     "agent": "ARGOS",
+     "role": "Chercheur-Veilleur",
+     "groupe": "Chercher",
+     "fait": "a cherché des pages sur l'espèce",
+     "transmet": "les pages trouvées",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-13T11:54:48+00:00",
+     "fin": "2026-12-13T11:54:48+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 6,
+     "reussies": 6,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-13T11:55:16+00:00",
+     "fin": "2026-12-13T11:55:57+00:00"
+    },
+    {
+     "agent": "ÉCHO",
+     "role": "Traductrice-vérificatrice",
+     "groupe": "Écrire",
+     "fait": "a vérifié la traduction des faits",
+     "transmet": "les faits vérifiés",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T11:56:16+00:00",
+     "fin": "2026-12-13T11:56:16+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-13T11:56:19+00:00",
+     "fin": "2026-12-13T11:56:19+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 2,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T11:56:30+00:00",
+     "fin": "2026-12-13T11:56:33+00:00"
+    },
+    {
+     "agent": "LYNCÉE",
+     "role": "Détecteur",
+     "groupe": "Contrôler",
+     "fait": "a cherché les erreurs et les incohérences",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T11:56:40+00:00",
+     "fin": "2026-12-13T11:56:40+00:00"
+    },
+    {
+     "agent": "ASCLÉPIOS",
+     "role": "Gardien",
+     "groupe": "Contrôler",
+     "fait": "a contrôlé la sécurité des conseils de santé",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T11:56:41+00:00",
+     "fin": "2026-12-13T11:56:41+00:00"
+    }
+   ]
+  },
+  {
    "titre": "Vote des sources",
    "debut": "2026-12-13T12:00:00",
    "fin": "2026-12-13",
@@ -531,6 +643,90 @@
     {
      "espece": "orchidspecies.com",
      "issue": "admise"
+    },
+    {
+     "espece": "en.wikipedia.org",
+     "issue": "notée"
+    },
+    {
+     "espece": "de.wikipedia.org",
+     "issue": "notée"
+    },
+    {
+     "espece": "fishipedia.fr",
+     "issue": "notée"
+    },
+    {
+     "espece": "aquariumglaser.de",
+     "issue": "notée"
+    },
+    {
+     "espece": "tfhmagazine.com",
+     "issue": "notée"
+    },
+    {
+     "espece": "practicalfishkeeping.co.uk",
+     "issue": "notée"
+    },
+    {
+     "espece": "nas.er.usgs.gov",
+     "issue": "notée"
+    },
+    {
+     "espece": "flowgrow.de",
+     "issue": "notée"
+    },
+    {
+     "espece": "tropica.com",
+     "issue": "notée"
+    },
+    {
+     "espece": "nparks.gov.sg",
+     "issue": "notée"
+    },
+    {
+     "espece": "plant-directory.ifas.ufl.edu",
+     "issue": "notée"
+    },
+    {
+     "espece": "aquaplant.tamu.edu",
+     "issue": "notée"
+    },
+    {
+     "espece": "reptilesmagazine.com",
+     "issue": "notée"
+    },
+    {
+     "espece": "australian.museum",
+     "issue": "notée"
+    },
+    {
+     "espece": "caudata.org",
+     "issue": "notée"
+    },
+    {
+     "espece": "keepinginsects.com",
+     "issue": "notée"
+    },
+    {
+     "espece": "uky.edu",
+     "issue": "notée"
+    },
+    {
+     "espece": "carnivorousplants.org",
+     "issue": "notée"
+    },
+    {
+     "espece": "plants.ces.ncsu.edu",
+     "issue": "notée"
+    },
+    {
+     "espece": "gardeningsolutions.ifas.ufl.edu",
+     "issue": "notée"
+    },
+    {
+     "espece": "orchidspecies.com",
+     "issue": "notée"
     }
    ],
    "etapes": [
@@ -538,10 +734,10 @@
      "agent": "HADES",
      "role": "Gardien de ce qui est mort",
      "groupe": "Conseil GAIA",
-     "fait": "a voté sur 21 source(s) : 21 oui, 0 non, 0 veto",
+     "fait": "a voté sur 42 source(s) : 42 oui, 0 non, 0 veto",
      "transmet": "son vote",
-     "n": 21,
-     "reussies": 21,
+     "n": 42,
+     "reussies": 42,
      "moteurs": [],
      "debut": "2026-12-13",
      "fin": "2026-12-13"
@@ -550,10 +746,10 @@
      "agent": "THÉMIS",
      "role": "Évaluatrice des sources",
      "groupe": "Chercher",
-     "fait": "a voté sur 21 source(s) : 21 oui, 0 non, 0 veto",
+     "fait": "a voté sur 42 source(s) : 42 oui, 0 non, 0 veto",
      "transmet": "son vote",
-     "n": 21,
-     "reussies": 21,
+     "n": 42,
+     "reussies": 42,
      "moteurs": [],
      "debut": "2026-12-13",
      "fin": "2026-12-13"
@@ -562,10 +758,10 @@
      "agent": "ALÉTHEIA",
      "role": "Vérificatrice",
      "groupe": "Contrôler",
-     "fait": "a voté sur 21 source(s) : 21 oui, 0 non, 0 veto",
+     "fait": "a voté sur 42 source(s) : 42 oui, 0 non, 0 veto",
      "transmet": "son vote",
-     "n": 21,
-     "reussies": 21,
+     "n": 42,
+     "reussies": 42,
      "moteurs": [],
      "debut": "2026-12-13",
      "fin": "2026-12-13"
@@ -574,10 +770,10 @@
      "agent": "ASCLÉPIOS",
      "role": "Gardien",
      "groupe": "Contrôler",
-     "fait": "a voté sur 5 source(s) : 5 oui, 0 non, 0 veto",
+     "fait": "a voté sur 26 source(s) : 26 oui, 0 non, 0 veto",
      "transmet": "son vote",
-     "n": 5,
-     "reussies": 5,
+     "n": 26,
+     "reussies": 26,
      "moteurs": [],
      "debut": "2026-12-13",
      "fin": "2026-12-13"
@@ -586,13 +782,125 @@
      "agent": "MOMOS",
      "role": "Avocat du diable",
      "groupe": "Décider",
-     "fait": "a voté sur 19 source(s) : 16 oui, 3 non, 0 veto",
+     "fait": "a voté sur 40 source(s) : 37 oui, 3 non, 0 veto",
      "transmet": "son vote",
-     "n": 19,
-     "reussies": 19,
+     "n": 40,
+     "reussies": 40,
      "moteurs": [],
      "debut": "2026-12-13",
      "fin": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-13T15:50:26+00:00",
+   "fin": "2026-12-13T15:53:06+00:00",
+   "jour": "2026-12-13",
+   "fiches": [
+    {
+     "espece": "Badis badis",
+     "issue": "abandon (étape : controleurs)"
+    }
+   ],
+   "etapes": [
+    {
+     "agent": "ARGOS",
+     "role": "Chercheur-Veilleur",
+     "groupe": "Chercher",
+     "fait": "a cherché des pages sur l'espèce",
+     "transmet": "les pages trouvées",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-13T15:50:33+00:00",
+     "fin": "2026-12-13T15:50:33+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 8,
+     "reussies": 8,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-13T15:50:47+00:00",
+     "fin": "2026-12-13T15:52:04+00:00"
+    },
+    {
+     "agent": "ÉCHO",
+     "role": "Traductrice-vérificatrice",
+     "groupe": "Écrire",
+     "fait": "a vérifié la traduction des faits",
+     "transmet": "les faits vérifiés",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T15:52:21+00:00",
+     "fin": "2026-12-13T15:52:21+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-13T15:52:24+00:00",
+     "fin": "2026-12-13T15:52:24+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 2,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T15:52:48+00:00",
+     "fin": "2026-12-13T15:52:48+00:00"
+    },
+    {
+     "agent": "LYNCÉE",
+     "role": "Détecteur",
+     "groupe": "Contrôler",
+     "fait": "a cherché les erreurs et les incohérences",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T15:52:54+00:00",
+     "fin": "2026-12-13T15:52:54+00:00"
+    },
+    {
+     "agent": "ASCLÉPIOS",
+     "role": "Gardien",
+     "groupe": "Contrôler",
+     "fait": "a contrôlé la sécurité des conseils de santé",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-13T15:53:06+00:00",
+     "fin": "2026-12-13T15:53:06+00:00"
     }
    ]
   }
