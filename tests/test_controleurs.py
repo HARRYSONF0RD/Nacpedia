@@ -18,7 +18,10 @@ def faux_demander(par_role):
         sys_msg = messages[0]["content"]
         role = next(r for r in par_role if f"({r})" in sys_msg)
         appels.append((role, k.get("exclure_familles")))
-        return {"texte": json.dumps(par_role[role]), "moteur": "faux", "modele": "m", "famille": "google", "jetons": 1}
+        rep = par_role[role]
+        if isinstance(rep, list):  # réponses successives (contre-expertise)
+            rep = rep.pop(0) if len(rep) > 1 else rep[0]
+        return {"texte": json.dumps(rep), "moteur": "faux", "modele": "m", "famille": "google", "jetons": 1}
     demander.appels = appels
     return demander
 
@@ -79,13 +82,30 @@ class TestControleurs(unittest.TestCase):
         r, _ = self.lancer({"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "18-30 °C"}}, rep)
         self.assertTrue(r["bloque"])
         rep = dict(TOUT_VA_BIEN)
-        rep["gardien"] = {"alertes": [{"champ": "accroche", "type": "danger", "gravite": "bloquante", "detail": "cohabitation risquée"}]}
-        r, _ = self.lancer({"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "20-26 °C"}}, rep)
-        self.assertTrue(r["bloque"])
+        rep["gardien"] = {"alertes": [{"champ": "accroche", "type": "danger", "gravite": "bloquante", "detail": "cohabitation risquée",
+                                       "citation": "avec des cichlidés"}]}
+        r, _ = self.lancer({"nomScientifique": "X y", "accroche": "Vit bien avec des cichlidés.", "parametresEau": {"temperature": "20-26 °C"}}, rep)
+        self.assertTrue(r["bloque"])  # citation retrouvée dans la fiche : bloque
+        rep["gardien"] = {"alertes": [{"champ": "accroche", "type": "danger", "gravite": "bloquante", "detail": "inventée",
+                                       "citation": "texte absent de la fiche"}]}
+        r, _ = self.lancer({"nomScientifique": "X y", "accroche": "Vit bien avec des cichlidés.", "parametresEau": {"temperature": "20-26 °C"}}, rep)
+        self.assertFalse(r["bloque"])  # citation introuvable : notée, ne bloque pas
+        self.assertTrue(r["sans_preuve"])
         rep = dict(TOUT_VA_BIEN)
         rep["detecteur"] = {"anomalies": [{"champ": "accroche", "type": "ton", "gravite": "mineure", "detail": "un peu enthousiaste"}]}
         r, _ = self.lancer({"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "20-26 °C"}}, rep)
         self.assertFalse(r["bloque"])  # mineure : notée, pas bloquante
+
+    def test_contre_expertise(self):
+        conteste = {"verdicts": [{"champ": "parametresEau.temperature", "verdict": "démentie", "raison": "plage réunie à tort"}]}
+        rep = dict(TOUT_VA_BIEN, verificateur=[conteste, TOUT_VA_BIEN["verificateur"]])
+        r, dem = self.lancer({"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "20-26 °C"}}, rep)
+        self.assertFalse(r["bloque"], r["raisons"])  # le second avis (autre famille) confirme : pas de refus
+        second = [f for role, f in dem.appels if role == "verificateur"][1]
+        self.assertIn("google", second)  # la famille du premier vérificateur est exclue
+        rep = dict(TOUT_VA_BIEN, verificateur=[conteste, conteste])
+        r, _ = self.lancer({"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "20-26 °C"}}, rep)
+        self.assertTrue(r["bloque"])  # les deux avis concordent : refus
 
     def test_champ_oublie_par_le_verificateur(self):
         rep = dict(TOUT_VA_BIEN)

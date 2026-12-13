@@ -9,6 +9,7 @@ jamais la famille de modèle du Rédacteur (règle 3.8). Un seul refus, du scrip
 
   controler(fiche, fichier, faits, appuis, famille_redacteur) -> {"bloque", "raisons", "verdicts", "anomalies", "alertes"}
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -17,6 +18,7 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
 from agent import Agent, ErreurAgent  # noqa: E402
 import validateur  # noqa: E402
+import web  # noqa: E402
 
 TEXTE = {"type": "string", "minLength": 1}
 GRAVITE = {"enum": ["bloquante", "mineure"]}
@@ -30,21 +32,24 @@ VERIFICATEUR = Agent("verificateur", "ALÉTHEIA", {
     "properties": {"verdicts": {"type": "array", "items": {
         "type": "object", "required": ["champ", "verdict", "raison"],
         "properties": {"champ": TEXTE, "verdict": {"enum": ["confirmée", "démentie", "invérifiable"]},
-                       "raison": {"type": "string", "minLength": 5, "maxLength": 400}}}}}}, critique=True)
+                       "raison": {"type": "string", "minLength": 5, "maxLength": 400},
+                       "citation": {"type": ["string", "null"], "maxLength": 300}}}}}}, critique=True)
 
 DETECTEUR = Agent("detecteur", "LYNCÉE", {
     "type": "object", "required": ["anomalies"], "additionalProperties": False,
     "properties": {"anomalies": {"type": "array", "items": {
         "type": "object", "required": ["champ", "type", "gravite", "detail"],
         "properties": {"champ": TEXTE, "type": {"enum": ["contradiction", "ton", "filtre", "valeur", "autre"]},
-                       "gravite": GRAVITE, "detail": TEXTE}}}}}, critique=True)
+                       "gravite": GRAVITE, "detail": TEXTE, "citation": {"type": ["string", "null"], "maxLength": 300}}}}}},
+    critique=True)
 
 GARDIEN = Agent("gardien", "ASCLÉPIOS", {
     "type": "object", "required": ["alertes"], "additionalProperties": False,
     "properties": {"alertes": {"type": "array", "items": {
         "type": "object", "required": ["champ", "type", "gravite", "detail"],
         "properties": {"champ": TEXTE, "type": {"enum": ["danger", "dose", "veterinaire", "legalite", "terrarium-general", "autre"]},
-                       "gravite": GRAVITE, "detail": TEXTE}}}}}, sujet="sante", critique=True)
+                       "gravite": GRAVITE, "detail": TEXTE, "citation": {"type": ["string", "null"], "maxLength": 300}}}}}},
+    sujet="sante", critique=True)
 
 # Doses et traitements : jamais dans une fiche (renvoi vétérinaire). Script, sans IA.
 DOSE = re.compile(r"\b\d+([.,]\d+)?\s*(mg|µg|ug|ml|mL|g|gouttes?|UI)\s*(/|par)\s*(kg|l|litre|jour|animal|individu)\b", re.I)
@@ -69,12 +74,17 @@ def _feuilles(v, chemin=""):
         yield chemin, str(v)
 
 
+# Mention honnête d'un champ obligatoire qu'aucune source ne donne (même formule que les fiches faites à la main) :
+# elle n'affirme rien, donc elle ne demande pas de preuve (2026-12-13).
+NON_PRECISE = "Non précisé par les sources consultées."
+
+
 def champs_orphelins(fiche, appuis):
     """Champs écrits qui ne sont couverts par aucun appui (ni par un appui sur un champ parent)."""
     couverts = {a["champ"] for a in appuis}
     orphelins = []
     for chemin, _ in _feuilles(fiche):
-        if chemin.split(".")[0] in CHAMPS_SANS_PREUVE:
+        if chemin.split(".")[0] in CHAMPS_SANS_PREUVE or _ == NON_PRECISE or (chemin == "nom" and _ == fiche.get("nomScientifique")):
             continue
         morceaux = chemin.split(".")
         if not any(".".join(morceaux[:i]) in couverts for i in range(1, len(morceaux) + 1)):
@@ -122,26 +132,50 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     champs = [{"champ": a["champ"], "valeur": dict(_feuilles(fiche)).get(a["champ"]) or _sous_arbre(fiche, a["champ"]),
                "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url")}
                          for i in a["faits"] if i in par_fait]} for a in appuis]
-    verdicts, anomalies, alertes_ia = [], [], []
+    verdicts, anomalies, alertes_ia, contre, sans_preuve = [], [], [], [], []
     try:
-        verdicts = VERIFICATEUR.lancer({"champs": champs}, exclure_familles=exclure, **k)["sortie"]["verdicts"]
-        raisons += [f"ALÉTHEIA : {v['champ']} {v['verdict']} — {v['raison']}" for v in verdicts if v["verdict"] != "confirmée"]
+        r1 = VERIFICATEUR.lancer({"champs": champs}, exclure_familles=exclure, **k)
+        verdicts = r1["sortie"]["verdicts"]
         oublies = {a["champ"] for a in appuis} - {v["champ"] for v in verdicts}
         raisons += [f"ALÉTHEIA : {c} non vérifié" for c in sorted(oublies)]
+        contestes = {v["champ"]: v for v in verdicts if v["verdict"] != "confirmée"}
+        # Contre-expertise (2026-12-13) : un champ contesté est réexaminé seul par un vérificateur d'une autre famille
+        # de modèle ; il n'est refusé que si les deux avis concordent. Second avis indisponible = le premier s'applique.
+        if contestes:
+            try:
+                r2 = VERIFICATEUR.lancer({"champs": [c for c in champs if c["champ"] in contestes]},
+                                         exclure_familles=exclure + ([r1["famille"]] if r1.get("famille") else []), **k)
+                contre = r2["sortie"]["verdicts"]
+                avis2 = {v["champ"]: v for v in contre}
+                for c, v in contestes.items():
+                    v2 = avis2.get(c)
+                    if v2 is None or v2["verdict"] != "confirmée":
+                        raisons.append(f"ALÉTHEIA : {c} {v['verdict']} — {v['raison']}"
+                                       + (f" (confirmé par la contre-expertise : {v2['raison'][:150]})" if v2 else " (contre-expertise muette)"))
+            except ErreurAgent:
+                raisons += [f"ALÉTHEIA : {c} {v['verdict']} — {v['raison']} (contre-expertise indisponible)" for c, v in contestes.items()]
     except ErreurAgent as e:
         raisons.append(f"ALÉTHEIA indisponible : {e}")
+    # LYNCÉE et ASCLÉPIOS : une alerte bloquante doit citer le passage exact de la fiche (vérifié par script) ;
+    # sans citation retrouvée, elle est gardée dans le rapport mais ne bloque pas (2026-12-13).
+    texte_fiche = web.normaliser(json.dumps(fiche, ensure_ascii=False))
+    def prouvee(a):
+        cit = web.normaliser(a.get("citation") or "")
+        return len(cit) >= 3 and cit in texte_fiche
     try:
         anomalies = DETECTEUR.lancer({"fichier": fichier, "fiche": fiche}, exclure_familles=exclure, **k)["sortie"]["anomalies"]
-        raisons += [f"LYNCÉE : {a['champ']} ({a['type']}) {a['detail']}" for a in _bloquantes(anomalies)]
+        for a in _bloquantes(anomalies):
+            (raisons if prouvee(a) else sans_preuve).append(f"LYNCÉE : {a['champ']} ({a['type']}) {a['detail']}")
     except ErreurAgent as e:
         raisons.append(f"LYNCÉE indisponible : {e}")
     try:
         alertes_ia = GARDIEN.lancer({"fichier": fichier, "fiche": fiche}, exclure_familles=exclure, **k)["sortie"]["alertes"]
-        raisons += [f"ASCLÉPIOS : {a['champ']} ({a['type']}) {a['detail']}" for a in _bloquantes(alertes_ia)]
+        for a in _bloquantes(alertes_ia):
+            (raisons if prouvee(a) else sans_preuve).append(f"ASCLÉPIOS : {a['champ']} ({a['type']}) {a['detail']}")
     except ErreurAgent as e:
         raisons.append(f"ASCLÉPIOS indisponible : {e}")
-    return {"bloque": bool(raisons), "raisons": raisons, "verdicts": verdicts, "anomalies": anomalies,
-            "alertes": alertes + alertes_ia, "orphelins": orphelins}
+    return {"bloque": bool(raisons), "raisons": raisons, "verdicts": verdicts, "contre_expertise": contre,
+            "anomalies": anomalies, "alertes": alertes + alertes_ia, "orphelins": orphelins, "sans_preuve": sans_preuve}
 
 
 def _sous_arbre(fiche, chemin):

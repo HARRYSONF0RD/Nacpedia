@@ -85,6 +85,29 @@ def entree_liste_blanche(url):
     return max(entrees, key=lambda d: len(d["domaine"]), default=None)
 
 
+# Indépendance des sources (règle I03, 2026-12-13) : on compte des ORGANISMES, pas des adresses. Les versions
+# linguistiques de Wikipédia, Wikidata et Commons = Wikimedia ; les miroirs d'une même base = un seul organisme.
+ORGANISMES = {"wikipedia.org": "Wikimedia", "wikidata.org": "Wikimedia", "wikimedia.org": "Wikimedia",
+              "wikiversity.org": "Wikimedia", "wikispecies.org": "Wikimedia",
+              "fishbase.se": "FishBase", "fishbase.de": "FishBase", "fishbase.org": "FishBase", "fishbase.us": "FishBase",
+              "merckvetmanual.com": "Merck & Co.", "msdvetmanual.com": "Merck & Co.",
+              "nih.gov": "NIH (NCBI)", "mnhn.fr": "MNHN", "speciesfile.org": "Species File"}
+_SECOND_NIVEAU = {"co", "ac", "gov", "gouv", "org", "com", "net", "edu"}
+
+
+def organisme(url_ou_domaine):
+    """Organisme responsable d'une adresse : champ « organisme » de la liste blanche s'il existe, sinon le regroupement
+    ci-dessus, sinon le domaine enregistrable (fr.wikipedia.org -> Wikimedia ; www.rspca.org.uk -> rspca.org.uk)."""
+    hote = hote_de(url_ou_domaine) if "/" in (url_ou_domaine or "") else (url_ou_domaine or "").lower().removeprefix("www.")
+    entree = entree_liste_blanche("https://" + hote + "/") if hote else None
+    if entree and entree.get("organisme"):
+        return entree["organisme"]
+    morceaux = hote.split(".")
+    n = 3 if len(morceaux) >= 3 and len(morceaux[-1]) == 2 and morceaux[-2] in _SECOND_NIVEAU else 2
+    base = ".".join(morceaux[-n:])
+    return ORGANISMES.get(base, base)
+
+
 def rang_source(url):
     """Rang A / B / C si le domaine est dans la liste blanche et n'est pas suspendu, sinon None."""
     d = entree_liste_blanche(url)

@@ -11,3 +11,5 @@ Cherche :
 
 `bloquante` = une erreur qui pourrait nuire à l'animal ou tromper le lecteur ; `mineure` = à améliorer.
 Ne signale que ce que tu peux montrer dans la fiche ; une fiche sans anomalie = `anomalies` vide.
+
+Pour chaque alerte ou anomalie `bloquante`, recopie dans `citation` le passage **exact** de la fiche qui pose problème (quelques mots, caractère pour caractère). Un script le cherche dans la fiche : une alerte bloquante sans citation retrouvée ne bloque pas.

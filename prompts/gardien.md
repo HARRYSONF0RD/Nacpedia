@@ -11,3 +11,5 @@ Signale :
 - `autre` : tout ce qui mettrait l'animal ou le lecteur en danger.
 
 `bloquante` = risque réel pour l'animal ou le lecteur ; `mineure` = à améliorer. Dans le doute sur un risque pour l'animal, choisis `bloquante`.
+
+Pour chaque alerte ou anomalie `bloquante`, recopie dans `citation` le passage **exact** de la fiche qui pose problème (quelques mots, caractère pour caractère). Un script le cherche dans la fiche : une alerte bloquante sans citation retrouvée ne bloque pas.

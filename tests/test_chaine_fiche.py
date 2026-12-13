@@ -126,3 +126,27 @@ class TestLegaliteParScript(unittest.TestCase):
                                                   lambda n: {"annexe_cites": "II", "annexe_ue": "B", "source": self.SRC})
         self.assertIsNone(leg["france"]["statut"])
         self.assertEqual((leg["cites"]["annexe"], leg["cites"]["annexeUE"]), ("II", "B"))
+
+
+class TestChampsSansSources(unittest.TestCase):
+    """Décision du fondateur (2026-12-13) : champ sans 3 organismes → « Non précisé », noté puis proposé au conseil."""
+    def test_affaiblir_et_idee(self):
+        fiche = {"nomScientifique": "X y", "parametresEau": {"temperature": "20-26 °C", "pH": "6-7"},
+                 "sources": {"informations": [
+                     {"id": "src-1", "lien": "https://www.fishbase.se/a"}, {"id": "src-2", "lien": "https://www.seriouslyfish.com/a"},
+                     {"id": "src-3", "lien": "https://www.fishipedia.fr/a"}, {"id": "src-4", "lien": "https://fr.wikipedia.org/a"},
+                     {"id": "src-5", "lien": "https://en.wikipedia.org/a"}]},
+                 "preuves": {"parametresEau.temperature": ["src-1", "src-2", "src-3"],
+                             "parametresEau.pH": ["src-1", "src-4", "src-5"]}}  # Wikipédia FR + EN = 1 organisme
+        appuis = [{"champ": "parametresEau.temperature", "faits": ["F1"]}, {"champ": "parametresEau.pH", "faits": ["F2"]}]
+        with tempfile.TemporaryDirectory() as d:
+            gardes, manques = ch.affaiblir(fiche, "poisson", appuis, racine=d)
+            self.assertEqual(fiche["parametresEau"]["temperature"], "20-26 °C")
+            self.assertEqual(fiche["parametresEau"]["pH"], ch.controleurs.NON_PRECISE)
+            self.assertNotIn("parametresEau.pH", fiche["preuves"])
+            self.assertEqual([a["champ"] for a in gardes], ["parametresEau.temperature"])
+            self.assertEqual(manques[0]["organismes"], ["FishBase", "Wikimedia"])
+            import session
+            etat = session.deposer_manques(d)
+            self.assertEqual(etat, "reçue")
+            self.assertEqual(session.deposer_manques(d).split(" ")[0], "refusée")  # une idée par agent et par semaine

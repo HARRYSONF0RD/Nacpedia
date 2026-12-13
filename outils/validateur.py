@@ -283,18 +283,18 @@ def regles_ia(fiche, fichier, liens=False):
         entree = web.entree_liste_blanche(lien)
         rang_reel = web.rang_source(lien)
         if rang_reel in ("A", "B"):
-            domaines_ok.add(entree["domaine"])
+            domaines_ok.add(web.organisme(entree["domaine"]))
         sid, rang = (s or {}).get("id"), (s or {}).get("rang")
         if not (isinstance(sid, str) and ID_SOURCE.match(sid)):
             e.append(Ecart("I02", "erreur", "ia", f"source sans identifiant src-… : {lien}"))
         elif sid in par_id:
             e.append(Ecart("I02", "erreur", "ia", f"identifiant de source en double : {sid}"))
         else:
-            par_id[sid] = (lien, rang_reel, entree["domaine"] if entree else web.hote_de(lien))
+            par_id[sid] = (lien, rang_reel, web.organisme(entree["domaine"] if entree else lien))
         if rang != rang_reel and not (rang == "C" and rang_reel is None):
             e.append(Ecart("I02", "erreur", "ia", f"rang déclaré {rang!r} ≠ rang de la liste blanche {rang_reel!r} : {lien}"))
     if len(domaines_ok) < 3:
-        e.append(Ecart("I01", "erreur", "ia", f"{len(domaines_ok)} domaine(s) de la liste blanche (rang A/B), minimum 3 indépendants"))
+        e.append(Ecart("I01", "erreur", "ia", f"{len(domaines_ok)} organisme(s) de la liste blanche (rang A/B), minimum 3 indépendants (les versions de Wikipédia comptent pour un)"))
 
     # Preuves : chaque entrée -> ≥ 3 sources existantes, de ≥ 3 domaines ; rang A pour santé/alimentation/réglementation
     preuves = fiche.get("preuves")
@@ -314,7 +314,7 @@ def regles_ia(fiche, fichier, liens=False):
         connus = [par_id[i] for i in ids if i in par_id]
         doms = {d for _, rang, d in connus if rang in ("A", "B", "C")}
         if len(doms) < 3:
-            e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : {len(doms)} source(s) indépendante(s) de la liste blanche, minimum 3"))
+            e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : {len(doms)} organisme(s) indépendant(s) de la liste blanche, minimum 3 ({', '.join(sorted(doms))})"))
         if any(chemin == p or chemin.startswith(p + ".") for p in prefixes) and not any(r == "A" for _, r, _ in connus):
             e.append(Ecart("I04", "erreur", "ia", f"preuves.{chemin} : aucune source de rang A (santé, alimentation, réglementation)"))
     for oblig in ("alimentation", "legalite"):

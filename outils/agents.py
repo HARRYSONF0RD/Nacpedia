@@ -114,7 +114,7 @@ def extraire(espece, champs, pages, **k):
     for p in pages:
         try:
             rp = EXTRACTEUR.lancer({"espece": espece, "champs_voulus": champs,
-                                    "pages": [{"id": p["id"], "url": p["url"], "texte": p["texte"][:12000]}]}, **k)
+                                    "pages": [{"id": p["id"], "url": p["url"], "texte": p["texte"][:24000]}]}, **k)
         except ErreurAgent as e:
             erreurs.append(f"{p['id']} : {str(e)[:150]}")
             continue

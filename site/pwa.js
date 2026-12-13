@@ -158,9 +158,18 @@ window.nacAvif = new Promise((res) => {
   document.body.appendChild(bandeau);
   bandeau.querySelector('.voir').onclick = () => { bandeau.classList.remove('visible'); mettreAJour(); };
 
-  const annoncer = () => {
-    const code = reg && reg.waiting && navigator.serviceWorker.controller;
-    if (!code) return;
+  // Le bandeau n'apparaît que si le NUMÉRO de version change (versions.json). Un déploiement de contenu seul (journal
+  // des nuits, nouvelles données) garde le même numéro : la nouvelle coque s'installe en silence, sans recharger la page
+  // (2026-12-13 : le bandeau revenait à chaque publication des robots avec la même version).
+  const annoncer = async () => {
+    const attente = reg && reg.waiting;
+    const actuel = navigator.serviceWorker.controller;
+    if (!attente || !actuel) return;
+    const [neuf, ancien] = await Promise.all([infoSw(attente), infoSw(actuel)]);
+    if (neuf.num !== '0' && neuf.num === ancien.num) {
+      attente.postMessage({ type: 'SKIP_WAITING' });  // même version : bascule discrète, aucune annonce
+      return;
+    }
     bandeau.querySelector('span').textContent = 'Une nouvelle version du site est disponible.';
     bandeau.classList.add('visible');
   };

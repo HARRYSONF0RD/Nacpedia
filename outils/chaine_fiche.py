@@ -11,6 +11,7 @@ Chaque étape est notée par le Greffier. STOP actif = rien ne démarre.
   python outils/chaine_fiche.py "Nom scientifique" <fichier> [--modele <chemin d'une fiche existante>]
 """
 import json
+from datetime import date
 import sys
 from pathlib import Path
 
@@ -29,7 +30,7 @@ from agent import ErreurAgent  # noqa: E402
 BROUILLONS = "etat/brouillons"
 FAITS_MIN = 6           # moins de faits prouvés = pas de rédaction
 SOURCES_MAX = 10
-TEXTE_PAGE_MAX = 6000   # caractères par page envoyés à ARIANE (Gemini Flash Lite : 250 000 jetons/min ; un moteur trop
+TEXTE_PAGE_MAX = 24000  # (6000 jusqu'au 2026-12-13 : coupait les sections d'entretien) caractères par page envoyés à ARIANE (Gemini Flash Lite : 250 000 jetons/min ; un moteur trop
                         # petit pour la requête, comme Groq à 8 000 jetons/min, est sauté par l'Aiguilleur)
 ARRETE_2018 = {"nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
                "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"}
@@ -117,6 +118,53 @@ def _lire(url):
     return p["texte"]
 
 
+def affaiblir(fiche, fichier, appuis, racine=RACINE):
+    """Décision du fondateur du 2026-12-13 : un champ d'entretien qui n'a pas ses 3 organismes indépendants de la liste
+    blanche (ou pas de source de rang A quand elle est exigée) n'est pas publié tel quel : sa valeur est remplacée par
+    « Non précisé par les sources consultées. », sa preuve retirée, et le manque est noté dans etat/infos-manquantes.json.
+    Ce registre est transmis au conseil des idées : les IA devront trouver de nouveaux sites sérieux pour compléter.
+    Seuls les sous-champs des sections et les textes d'entretien sont concernés ; accroche, filtres, difficulté et
+    légalité restent soumis aux règles normales. Renvoie (appuis gardés, manques)."""
+    sch = validateur.SCH["fichiers"].get(fichier) or {}
+    remplacables = {f"{s}.{x}" for s, sous in (sch.get("sections") or {}).items() for x in sous} | set(sch.get("textes") or [])
+    prefixes_a = validateur.SCH["sujetsRangA"]["prefixes"]
+    par_id = {}
+    for s in (fiche.get("sources") or {}).get("informations") or []:
+        rang = web.rang_source(s.get("lien") or "")
+        if rang in ("A", "B", "C"):
+            par_id[s.get("id")] = (rang, web.organisme(s.get("lien") or ""))
+    preuves = fiche.get("preuves") or {}
+    manques = []
+    for chemin in list(preuves):
+        if chemin not in remplacables:
+            continue
+        connus = [par_id[i] for i in preuves[chemin] if i in par_id]
+        orgs = sorted({o for _, o in connus})
+        manque_a = any(chemin == p or chemin.startswith(p + ".") for p in prefixes_a) and not any(r == "A" for r, _ in connus)
+        if len(orgs) >= 3 and not manque_a:
+            continue
+        section, _, sous = chemin.partition(".")
+        if sous:
+            fiche.setdefault(section, {})[sous] = controleurs.NON_PRECISE
+        else:
+            fiche[section] = controleurs.NON_PRECISE
+        del preuves[chemin]
+        manques.append({"champ": chemin, "organismes": orgs,
+                        "motif": "pas de source de rang A" if len(orgs) >= 3 else f"{len(orgs)} organisme(s) sur 3"})
+    if manques:
+        chemin_reg = Path(racine) / "etat" / "infos-manquantes.json"
+        try:
+            reg = json.loads(chemin_reg.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            reg = {"_lisez_moi": "Informations non publiées faute de 3 sources indépendantes (décision du fondateur du "
+                                 "2026-12-13). Transmis au conseil des idées : trouver de nouveaux sites sérieux.", "fiches": {}}
+        reg["fiches"][fiche.get("nomScientifique") or "?"] = {"fichier": fichier, "date": date.today().isoformat(), "manques": manques}
+        chemin_reg.parent.mkdir(parents=True, exist_ok=True)
+        chemin_reg.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
+    retires = {m["champ"] for m in manques}
+    return [a for a in appuis if a["champ"] not in retires], manques
+
+
 def champs_voulus(modele):
     return sorted({c.split(".")[0] for c, _ in controleurs._feuilles(modele)} - controleurs.CHAMPS_SANS_PREUVE)
 
@@ -191,6 +239,19 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             fiche["famille"] = g["family"]
         if not fiche.get("genre"):
             fiche["genre"] = g.get("genus") or nom.split()[0]
+        if not validateur._texte(fiche.get("nom")):
+            fiche["nom"] = fiche["nomScientifique"]  # pas de nom commun sourcé : le nom scientifique, sans rien inventer
+        # Champs obligatoires qu'aucune source ne donne : mention honnête par script, jamais une valeur devinée.
+        sch = validateur.SCH["fichiers"].get(fichier) or {}
+        for section, sous in (sch.get("sections") or {}).items():
+            if isinstance(fiche.get(section), dict) or section not in fiche:
+                bloc = fiche.setdefault(section, {})
+                for s in sous:
+                    if not validateur._texte(bloc.get(s)):
+                        bloc[s] = controleurs.NON_PRECISE
+        for c in sch.get("textes") or []:
+            if not validateur._texte(fiche.get(c)):
+                fiche[c] = controleurs.NON_PRECISE
         # Légalité : par script, depuis Species+ / Légifrance / EUR-Lex (jamais rédigée par l'IA).
         try:
             leg, srcs = legalite_par_script(nom, fichier, o.get("speciesplus"))
@@ -205,8 +266,11 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             rapport["etapes"]["legalite"] = {"erreur": str(e)[:200]}
         rapport["fiche"] = fiche
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
+        # 5 bis. Champs sans 3 organismes : « Non précisé », noté pour le conseil des idées
+        appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
+        rapport["etapes"]["manques"] = manques
         # 6. Contrôleurs (veto)
-        ctl = controleurs.controler(fiche, fichier, ex["acceptes"], red["sortie"]["appuis"], red["famille"], **k)
+        ctl = controleurs.controler(fiche, fichier, ex["acceptes"], appuis, red["famille"], **k)
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
         if ctl["bloque"]:
             return fin("abandon", "controleurs", ctl["raisons"])

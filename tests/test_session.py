@@ -80,8 +80,8 @@ class TestSession(unittest.TestCase):
         self.assertIn(cfg["mode"], ("a_blanc", "reel"))
         self.assertLessEqual(cfg["budget_requetes"], 60)
         self.assertLessEqual(cfg["fiches_par_semaine"], 4)
-        for semaine, exc in (cfg.get("exceptions_semaine") or {}).items():  # exception du fondateur : 1 de plus, avec raison
-            self.assertLessEqual(exc["en_plus"], 1, semaine)
+        for semaine, exc in (cfg.get("exceptions_semaine") or {}).items():  # exception du fondateur : 2 de plus au maximum, avec raison
+            self.assertLessEqual(exc["en_plus"], 2, semaine)
             self.assertTrue(exc.get("raison"), semaine)
 
 

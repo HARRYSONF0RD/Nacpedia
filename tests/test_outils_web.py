@@ -219,3 +219,17 @@ class SurInternet(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestOrganisme(unittest.TestCase):
+    """Règle I03 (2026-12-13) : l'indépendance se compte par organisme, pas par adresse."""
+    def test_wikipedia_un_seul_organisme(self):
+        import web
+        self.assertEqual({web.organisme(u) for u in ("https://fr.wikipedia.org/a", "https://en.wikipedia.org/a",
+                                                    "https://de.wikipedia.org/a", "https://commons.wikimedia.org/a")}, {"Wikimedia"})
+
+    def test_organismes_distincts(self):
+        import web
+        self.assertEqual(len({web.organisme(u) for u in ("https://www.fishbase.se/a", "https://www.seriouslyfish.com/a",
+                                                         "https://www.fishipedia.fr/a", "https://fr.wikipedia.org/a")}), 4)
+        self.assertEqual(web.organisme("https://www.rspca.org.uk/x"), "rspca.org.uk")

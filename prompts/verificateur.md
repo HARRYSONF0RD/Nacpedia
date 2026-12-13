@@ -10,3 +10,5 @@ Pour chaque champ, donne un `verdict` :
 Compare à l'extrait original, jamais à ce que tu crois savoir. La `raison` cite le morceau d'extrait ou le nombre en cause.
 Un seul mot ajouté sans appui (« idéal », « facile », « toujours ») suffit pour `invérifiable`. Dans le doute, ne confirme pas.
 Donne un verdict pour chaque champ reçu, sans en oublier.
+
+Pour un verdict `démentie` ou `invérifiable`, recopie dans `citation` le passage exact de l'extrait (ou de la valeur) qui justifie ton avis. Un champ contesté est réexaminé par un second vérificateur d'une autre famille de modèle : il n'est refusé que si vous concordez.

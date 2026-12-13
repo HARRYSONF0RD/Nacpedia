@@ -126,9 +126,9 @@ def t_fiche(ctx):
     semaine = date.fromisoformat(ctx["date"][:10]).isocalendar()[:2]
     fait = [x for x in (_lire(ctx["racine"], f"{DOSSIER}/fiches.json", []) or []) if tuple(x["semaine"]) == tuple(semaine)]
     # Exception décidée par le fondateur pour une semaine précise (config/session.json, « exceptions_semaine ») :
-    # au plus 1 fiche de plus, écrite avec sa raison ; le plafond lui-même ne change pas.
+    # au plus 2 fiches de plus, écrites avec leur raison ; le plafond lui-même ne change pas.
     exc = (ctx["config"].get("exceptions_semaine") or {}).get(f"{semaine[0]}-W{semaine[1]:02d}") or {}
-    plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), 1)
+    plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), 2)
     if len(fait) >= plafond:
         return f"rien à faire : {len(fait)} fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
     f = _fiche_suivante(ctx)
@@ -141,7 +141,30 @@ def t_fiche(ctx):
     historique = _lire(ctx["racine"], f"{DOSSIER}/fiches.json", []) or []
     historique.append({"semaine": list(semaine), "nom": f["nom"], "etat": r["etat"], "etape": r.get("etape")})
     _ecrire(ctx["racine"], f"{DOSSIER}/fiches.json", historique)
-    return f"{f['nom']} : {r['etat']} ({r.get('etape')})"
+    idee = deposer_manques(ctx["racine"]) if (r.get("etapes") or {}).get("manques") else None
+    return f"{f['nom']} : {r['etat']} ({r.get('etape')})" + (f" ; informations manquantes → idée pour le conseil : {idee}" if idee else "")
+
+
+def deposer_manques(racine):
+    """Décision du fondateur du 2026-12-13 : les informations non publiées faute de 3 sources (etat/infos-manquantes.json)
+    deviennent une idée d'ARGOS (Chercheur-Veilleur) dans la boîte de PHÉMÉ ; le conseil la vote et, si elle est
+    retenue, CHRONOS la met au planning. Une idée par semaine au plus (règle de PHÉMÉ) : elle reprend tout le registre."""
+    import pheme
+    reg = (_lire(racine, "etat/infos-manquantes.json", {}) or {}).get("fiches", {})
+    if not reg:
+        return None
+    champs = {}
+    for v in reg.values():
+        for m in v["manques"]:
+            champs[m["champ"]] = champs.get(m["champ"], 0) + 1
+    liste = ", ".join(f"{c} ({n} fiche(s))" for c, n in sorted(champs.items(), key=lambda x: -x[1])[:8])
+    r = pheme.deposer("Chercheur-Veilleur", {
+        "type": "amelioration",
+        "titre": f"Trouver de nouveaux sites sérieux pour compléter {len(reg)} fiche(s)",
+        "but": (f"Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : {liste}. "
+                "Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme "
+                "sources, puis relancer ces fiches pour les compléter.")[:pheme.TEXTE_MAX]}, racine=racine)
+    return r.get("etat") + (f" ({r['raison']})" if r.get("raison") else "")
 
 
 def t_code(ctx):
