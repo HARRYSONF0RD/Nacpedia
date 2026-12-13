@@ -99,13 +99,6 @@
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
     },
     {
-     "champ": "caracteristiques.zoneDeNage",
-     "organismes": [
-      "fishipedia.fr"
-     ],
-     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
      "champ": "comportement.sociabilite",
      "organismes": [
       "seriouslyfish.com"
@@ -134,11 +127,33 @@
      "motif": "appui insuffisant : Wikimedia (B) (il faut 1 A, 2 B ou 3 C)"
     },
     {
+     "champ": "origine.region",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "caracteristiques.zoneDeNage",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
      "champ": "parametresEau.volumeMinimum",
      "organismes": [
       "fishipedia.fr"
      ],
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "alimentation",
+     "organismes": [
+      "aquaristatlas.com",
+      "fishipedia.fr"
+     ],
+     "motif": "pas de source de rang A"
     }
    ]
   }
