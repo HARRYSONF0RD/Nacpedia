@@ -733,212 +733,443 @@
   {
    "domaine": "en.wikipedia.org",
    "nom": "Wikimedia Foundation",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "de.wikipedia.org",
    "nom": "Wikimedia Foundation",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "fishipedia.fr",
    "nom": "Fishipedia SAS (Montpellier ; directeur de publication nommé dans les mentions légales)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Encyclopédie française d'aquariophilie aux données d'entretien structurées (température, pH, GH, volume, comportement), relues par une équipe et des contributeurs spécialistes ; ses valeurs concordent avec FishBase et Seriously Fish. Point faible : pas de bibliographie par fiche. Nécessaire pour réunir 3 sources indépendantes par champ d'entretien (règle I03).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "aquariumglaser.de",
    "nom": "Aquarium Glaser GmbH (articles signés Frank Schäfer)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Importateur allemand dont les fiches sont signées par un ichtyologue nommé, avec références taxonomiques ; mentions légales complètes. Objectif du fondateur : au moins 6 organismes sérieux par domaine (règle I03 : 3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "tfhmagazine.com",
    "nom": "TFH Magazine (Tropical Fish Hobbyist, éditeur depuis 1952)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce, 3. Plantes d'aquarium. Magazine d'aquariophilie historique, articles signés par auteurs nommés (dont scientifiques). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "A",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "practicalfishkeeping.co.uk",
    "nom": "Practical Fishkeeping (magazine, Warners Group Publications)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Magazine britannique de référence depuis 1966, articles signés par des auteurs nommés. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "nas.er.usgs.gov",
    "nom": "U.S. Geological Survey (Nonindigenous Aquatic Species)",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Service géologique fédéral américain ; fiches par espèce (biologie, écologie, introductions par l'aquariophilie) avec bibliographie. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "flowgrow.de",
    "nom": "Flowgrow (base de plantes aquatiques, Allemagne)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Base de données de plantes aquatiques maintenue depuis 2006 avec mentions légales ; paramètres de culture par espèce (point faible : contributions communautaires relues). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "tropica.com",
    "nom": "Tropica Aquarium Plants (Danemark)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Producteur historique de plantes d'aquarium, fiches de culture par espèce (lumière, CO2, croissance) ; pages courtes (700-1000 car.). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "nparks.gov.sg",
    "nom": "National Parks Board (gouvernement de Singapour), Flora & Fauna Web",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium, 7. Plantes de terrarium. Organisme public ; fiches botaniques par espèce (description, écologie, culture). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "plant-directory.ifas.ufl.edu",
    "nom": "University of Florida IFAS (Center for Aquatic and Invasive Plants)",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Université publique ; fiches par espèce de plantes aquatiques (biologie, statut invasif). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "aquaplant.tamu.edu",
    "nom": "Texas A&M AgriLife Extension (AquaPlant)",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Service de vulgarisation universitaire ; fiches de biologie des plantes aquatiques (surtout plantes de plein air / invasives). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "reptilesmagazine.com",
    "nom": "Reptiles Magazine (EG Media, équipe nommée « meet the team »)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 4. Reptiles de terrarium, 5. Amphibiens de terrarium. Magazine de terrariophilie depuis 1993, fiches d'entretien par espèce rédigées par des auteurs nommés. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "australian.museum",
    "nom": "Australian Museum",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 4. Reptiles de terrarium, 5. Amphibiens de terrarium, 6. Invertébrés terrestres de terrarium, 9. Oiseaux de compagnie. Musée national australien (fondé en 1827), pages rédigées par ses scientifiques. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "caudata.org",
    "nom": "Caudata.org / Caudata Culture",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 5. Amphibiens de terrarium. Site de référence sur les urodèles depuis 1999 ; fiches d'espèce signées avec biologie, statut UICN et paramètres d'élevage (le site héberge aussi un forum, à ne pas citer). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "keepinginsects.com",
    "nom": "Keeping Insects (autrice nommée, page « about me »)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 6. Invertébrés terrestres de terrarium. Site d'élevage tenu depuis 2010 par une éleveuse nommée ; fiches d'élevage détaillées par espèce. Limite : site personnel, sans bibliographie. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   },
   {
    "domaine": "uky.edu",
    "nom": "University of Kentucky, Department of Entomology (CritterFiles)",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 6. Invertébrés terrestres de terrarium. Département universitaire ; fiches d'élevage d'invertébrés de compagnie et fiches par groupe (mantes, cloportes, scorpions). Limite : par groupe plutôt que par espèce. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "carnivorousplants.org",
    "nom": "International Carnivorous Plant Society (ICPS)",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Société savante internationale (éditrice du Carnivorous Plant Newsletter) ; guides de culture détaillés par genre. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "plants.ces.ncsu.edu",
    "nom": "NC State University Extension (Plant Toolbox)",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Service universitaire ; fiches par espèce avec exigences de culture. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "gardeningsolutions.ifas.ufl.edu",
    "nom": "University of Florida IFAS Extension (même organisme que plant-directory.ifas.ufl.edu)",
-   "rang": "C",
+   "rang": "A",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Université publique ; fiches de culture (broméliacées, Tillandsia, Hoya…). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "A",
+     "Avocat du diable": "A",
+     "Évaluateur": "A",
+     "Vérificateur": "A",
+     "Gardien": "A"
+    }
+   }
   },
   {
    "domaine": "orchidspecies.com",
    "nom": "Internet Orchid Species Photo Encyclopedia (Jay Pfahl)",
-   "rang": "C",
+   "rang": "B",
    "theme": null,
    "note": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Encyclopédie des orchidées botaniques en ligne depuis 1998, auteur nommé, bibliographie ; habitat et culture par espèce. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
    "admis": "2026-12-13",
    "origine": "vote",
-   "essai_jusqu_au": "2027-03-14"
+   "essai_jusqu_au": "2027-03-14",
+   "note_par_vote": {
+    "le": "2026-12-13",
+    "avant": "C",
+    "notes": {
+     "HADES": "B",
+     "Avocat du diable": "B",
+     "Évaluateur": "B",
+     "Vérificateur": "B",
+     "Gardien": "B"
+    }
+   }
   }
  ]
 }

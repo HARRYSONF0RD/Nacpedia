@@ -104,6 +104,61 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Vote OUI pour admettre la source orchidspecies.com (issue : admise). Raison : En tant qu'avocat du diable, je cherche la faille : bien que le site soit en anglais et d'aspect rudimentaire, il s'agit d'une référence botanique stable depuis 27 ans, indispensable pour les plantes de terrarium. Accordons le rang C à titre d'essai."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source en.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Malgré un statut collaboratif, Wikipédia propose des fiches richement documentées avec des taxinomies précises et des références académiques vérifiables, justifiant le maintien en rang B."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source de.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Bien que Wikipédia soit une encyclopédie collaborative ouverte nécessitant de la prudence sur les modifications, la version allemande présente ici des descriptions d'espèces et des taxonomies rigoureuses et référencées, justifiant pleinement son maintien au rang B."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source fishipedia.fr : rang B (issue : notée, rang retenu B). Raison : Fishipedia présente des fiches structurées et cohérentes avec FishBase, avec des mentions légales claires, mais pèche par l'absence de bibliographie détaillée par fiche."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source aquariumglaser.de : rang B (issue : notée, rang retenu B). Raison : Les fiches fournies sont rédigées et photographiées par un auteur identifié (Frank Schäfer), comportent des informations biologiques précises, des données taxonomiques et des conditions de maintenance cohérentes, ce qui justifie le maintien de ce site spécialisé."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tfhmagazine.com : rang A (issue : notée, rang retenu B). Raison : TFH Magazine est une source historique de référence depuis 1952, proposant des articles rédigés par des auteurs identifiés et des spécialistes reconnus du domaine aquariophile."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source practicalfishkeeping.co.uk : rang B (issue : notée, rang retenu B). Raison : Le magazine Practical Fishkeeping propose des articles rédigés par des auteurs reconnus et identifiés, offrant un contenu spécialisé sérieux et cohérent pour l'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source nas.er.usgs.gov : rang A (issue : notée, rang retenu A). Raison : Ce site institutionnel fédéral américain (USGS) fournit des données biogéographiques rigoureuses, des fiches morphologiques et écologiques détaillées appuyées par des références scientifiques."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des données botaniques très détaillées, rigoureuses et documentées sur les plantes aquatiques, malgré une part de contributions communautaires."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica est un producteur historique reconnu qui fournit des fiches techniques précises sur les plantes d'aquarium, avec des exigences claires en lumière et CO2."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source nparks.gov.sg : rang A (issue : notée, rang retenu A). Raison : Le site provient d'un organisme gouvernemental officiel (National Parks Board de Singapour) fournissant des fiches botaniques détaillées et rigoureuses sur la flore."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source plant-directory.ifas.ufl.edu : rang A (issue : notée, rang retenu A). Raison : Ce site de l'Université de Floride (IFAS) fournit des fiches botaniques et écologiques précises sur les plantes aquatiques, rédigées par un organisme universitaire officiel. La fiabilité est totale pour documenter la biologie et le statut invasif."
     }
    ]
   },
@@ -111,8 +166,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 5,
-   "reussies": 5,
+   "taches": 6,
+   "reussies": 6,
    "moteurs": [
     "groq",
     "gemini"
@@ -124,8 +179,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 9,
-   "reussies": 8,
+   "taches": 15,
+   "reussies": 14,
    "moteurs": [
     "gemini",
     "workers-ai",
@@ -255,6 +310,51 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Vote OUI pour admettre la source orchidspecies.com (issue : admise). Raison : Source botanique ancienne et reconnue, indispensable pour documenter rigoureusement la flore des terrariums pour NAC. Attribution claire, pas de contenu marchand."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source en.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Bien que collaborative, Wikipédia fournit des informations générales détaillées et vérifiables avec des références, ce qui correspond au rang B."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source de.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Encyclopédie collaborative de référence de la Wikimedia Foundation, fournissant des informations taxinomiques et zoologiques détaillées et recoupées pour les espèces aquatiques."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source fishipedia.fr : rang B (issue : notée, rang retenu B). Raison : Site spécialisé sérieux doté d'une structure claire et de mentions légales identifiées, fournissant des fiches d'espèces cohérentes et documentées en aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source aquariumglaser.de : rang B (issue : notée, rang retenu B). Raison : Aquarium Glaser est un site spécialisé de référence tenu par un importateur sérieux, avec des articles et fiches documentés par des auteurs identifiés comme Frank Schäfer, fournissant des informations taxinomiques et biologiques cohérentes."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tfhmagazine.com : rang B (issue : notée, rang retenu B). Raison : TFH Magazine est un éditeur historique reconnu depuis 1952 proposant des articles rédigés par des auteurs identifiés et experts, offrant des informations fiables et précises."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source practicalfishkeeping.co.uk : rang B (issue : notée, rang retenu B). Raison : Practical Fishkeeping est un magazine britannique de référence reconnu pour la qualité de ses articles spécialisés rédigés par des auteurs identifiés et experts."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source nas.er.usgs.gov : rang A (issue : notée, rang retenu A). Raison : Organisme scientifique officiel américain (USGS) fournissant des rapports rigoureux, des données biogéographiques et des références bibliographiques validées."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques détaillées et documentées sur les plantes d'aquarium avec des informations scientifiques et des paramètres de culture précis."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica est un producteur historique reconnu qui fournit des fiches de culture et des caractéristiques botaniques précises et cohérentes pour les plantes d'aquarium."
     }
    ]
   },
@@ -262,12 +362,12 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 4,
+   "reussies": 4,
    "moteurs": [
+    "gemini",
     "groq",
-    "workers-ai",
-    "gemini"
+    "workers-ai"
    ],
    "derniere": "2026-12-13",
    "actions": []
@@ -276,8 +376,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "workers-ai"
    ],
@@ -288,8 +388,8 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 5,
+   "reussies": 4,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -403,18 +503,48 @@
     },
     {
      "date": "2026-12-13",
-     "type": "refus",
-     "texte": "A refusé la fiche « Hemigrammus bleheri » : 13 point(s) à corriger."
+     "type": "vote",
+     "texte": "Note la source en.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Wikipedia en anglais fournit des fiches encyclopédiques détaillées sur les espèces d'aquariophilie avec taxonomie et références bibliographiques vérifiables."
     },
     {
-     "date": "2026-12-12",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 2 point(s) à corriger."
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source de.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Wikipedia est une encyclopédie collaborative générale fiable pour les fiches d'espèces grâce à la rigueur de ses contributeurs et la présence de références scientifiques."
     },
     {
-     "date": "2026-12-12",
-     "type": "refus",
-     "texte": "A refusé la fiche « Nannostomus eques » : 21 point(s) à corriger."
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source fishipedia.fr : rang B (issue : notée, rang retenu B). Raison : Fishipedia présente des fiches d'espèces rigoureuses et structurées, recoupant des données scientifiques reconnues comme FishBase, avec un encadrement éditorial clair."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source aquariumglaser.de : rang B (issue : notée, rang retenu B). Raison : Aquarium Glaser GmbH propose des articles et fiches descriptives rédigés par un auteur identifié (Frank Schäfer) avec des informations taxonomiques et biologiques précises sur les espèces d'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tfhmagazine.com : rang B (issue : notée, rang retenu B). Raison : TFH Magazine publie depuis 1952 des articles rigoureux rédigés par des auteurs reconnus et scientifiques, avec un contenu scientifique et technique très fiable pour l'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source practicalfishkeeping.co.uk : rang B (issue : notée, rang retenu B). Raison : Magazine spécialisé reconnu avec des articles rédigés par des auteurs identifiés et experts, offrant des informations fiables et cohérentes pour l'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source nas.er.usgs.gov : rang A (issue : notée, rang retenu A). Raison : Ce site appartient au gouvernement fédéral des États-Unis (U.S. Geological Survey) et fournit des fiches biogéographiques et biologiques rigoureuses appuyées par des références scientifiques."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques détaillées sur les plantes d'aquarium avec des informations morphologiques et de maintenance précises, soutenues par une longue existence depuis 2006."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica Aquarium Plants est un producteur historique reconnu qui fournit des fiches botaniques détaillées et cohérentes pour les plantes d'aquarium, avec des informations précises sur la culture."
     }
    ]
   },
@@ -422,8 +552,8 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 4,
+   "reussies": 4,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -457,6 +587,111 @@
     },
     {
      "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source en.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Encyclopédie collaborative de référence générale, bien documentée pour les fiches d'espèces aquariophiles, justifiant un rang B."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source de.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Encyclopédie collaborative de référence offrant des informations taxonomiques et biologiques détaillées sur les espèces aquatiques."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source fishipedia.fr : rang B (issue : notée, rang retenu B). Raison : Site spécialisé sérieux avec des fiches structurées et des données cohérentes avec les références scientifiques, malgré l'absence de bibliographie détaillée par fiche."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source aquariumglaser.de : rang B (issue : notée, rang retenu B). Raison : Le site aquariumglaser.de fournit des fiches détaillées rédigées par un spécialiste identifié (Frank Schäfer), incluant des données taxonomiques et biologiques précises sur les espèces d'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tfhmagazine.com : rang B (issue : notée, rang retenu B). Raison : TFH Magazine propose des articles spécialisés rédigés par des auteurs reconnus et des experts en aquariophilie, avec des informations précises et cohérentes."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source practicalfishkeeping.co.uk : rang B (issue : notée, rang retenu B). Raison : Practical Fishkeeping est un magazine spécialisé reconnu de longue date, proposant des articles rédigés par des auteurs identifiés et experts, offrant des informations cohérentes et de grande qualité pour l'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source nas.er.usgs.gov : rang A (issue : notée, rang retenu A). Raison : Il s'agit du service officiel américain USGS, une source scientifique gouvernementale de premier plan fournissant des données biogéographiques et taxonomiques rigoureuses et référencées."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques précises sur les plantes aquatiques avec des données de maintenance rigoureuses et des descriptions taxonomiques détaillées, bien que complétées par la communauté."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica est un producteur historique reconnu qui fournit des fiches techniques précises sur les plantes d'aquarium, avec des indications claires sur la culture et les besoins."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source nparks.gov.sg : rang A (issue : notée, rang retenu A). Raison : Site officiel gouvernemental (National Parks Board de Singapour) proposant des fiches botaniques rigoureuses et documentées, idéal pour l'aquariophilie et les terrariums."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source plant-directory.ifas.ufl.edu : rang A (issue : notée, rang retenu A). Raison : Cette source universitaire officielle (University of Florida IFAS) fournit des informations scientifiques rigoureuses sur la biologie, l'écologie et le statut invasif des plantes aquatiques."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source aquaplant.tamu.edu : rang A (issue : notée, rang retenu A). Raison : Site universitaire officiel (Texas A&M AgriLife Extension) proposant des descriptions botaniques rigoureuses et des références scientifiques solides sur les plantes aquatiques."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source reptilesmagazine.com : rang B (issue : notée, rang retenu B). Raison : Reptiles Magazine est un média spécialisé reconnu de longue date, proposant des fiches d'élevage détaillées rédigées par des auteurs identifiés et cohérentes avec les données de terrariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source australian.museum : rang A (issue : notée, rang retenu A). Raison : L'Australian Museum est un organisme officiel et scientifique reconnu, fournissant des données documentées et rigoureuses sur la biologie et l'identification des espèces animales."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source caudata.org : rang B (issue : notée, rang retenu B). Raison : Caudata.org propose des fiches d'espèces très détaillées et rigoureuses sur les urodèles, rédigées par des spécialistes et incluant la biologie, le statut UICN et les paramètres d'élevage."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source keepinginsects.com : rang B (issue : notée, rang retenu B). Raison : Le site est spécialisé, tenu par une éleveuse identifiée depuis 2010, et propose des fiches d'élevage détaillées et cohérentes, malgré l'absence de bibliographie académique."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source uky.edu : rang A (issue : notée, rang retenu A). Raison : Ce domaine appartient à un département universitaire américain (University of Kentucky, Department of Entomology), proposant des fiches documentées sur les invertébrés et arthropodes."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source carnivorousplants.org : rang A (issue : notée, rang retenu A). Raison : L'International Carnivorous Plant Society est une organisation scientifique et internationale de référence, éditrice d'une publication officielle et fournissant des guides de culture spécialisés."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source plants.ces.ncsu.edu : rang A (issue : notée, rang retenu A). Raison : Cette source est issue de la NC State University Extension, fournissant des descriptions botaniques détaillées, rigoureuses et scientifiquement fondées."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source gardeningsolutions.ifas.ufl.edu : rang A (issue : notée, rang retenu A). Raison : Source académique officielle issue de l'University of Florida IFAS Extension, fournissant des informations fiables et scientifiques sur les plantes."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source orchidspecies.com : rang B (issue : notée, rang retenu B). Raison : Ce site encyclopédique répertorie de manière détaillée les espèces d'orchidées avec leurs synonymes, leur habitat naturel et des références bibliographiques solides."
+    },
+    {
+     "date": "2026-12-13",
      "type": "refus",
      "texte": "A refusé la fiche « Hemigrammus bleheri » : 1 point(s) à corriger."
     },
@@ -471,8 +706,8 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 4,
+   "reussies": 4,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -483,6 +718,11 @@
      "date": "2026-12-13",
      "type": "refus",
      "texte": "A refusé la fiche « Hemigrammus bleheri » : 24 point(s) à corriger."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "refus",
+     "texte": "A refusé la fiche « Microdevario kubotai » : 3 point(s) à corriger."
     },
     {
      "date": "2026-12-12",
@@ -609,6 +849,51 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Vote OUI pour admettre la source orchidspecies.com (issue : admise). Raison : Cette source ancienne et reconnue fournit des informations botaniques précises et documentées sur les orchidées, utiles pour les plantes de terrarium."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source en.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Wikipedia propose des articles détaillés sur les espèces d'aquariophilie avec des classifications scientifiques et des références bibliographiques rigoureuses."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source de.wikipedia.org : rang B (issue : notée, rang retenu B). Raison : Encyclopédie collaborative généraliste de référence (Wikipédia en allemand), fournissant des informations vérifiées et des taxonomies détaillées pour de nombreuses espèces d'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source fishipedia.fr : rang B (issue : notée, rang retenu B). Raison : Site spécialisé sérieux avec des fiches détaillées, structurées et cohérentes avec les données de référence en aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source aquariumglaser.de : rang B (issue : notée, rang retenu B). Raison : Aquarium Glaser propose des fiches techniques d'excellente qualité, rédigées et signées par des spécialistes identifiés comme Frank Schäfer, avec des informations taxonomiques précises et un sérieux reconnu dans le milieu aquariophile."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tfhmagazine.com : rang B (issue : notée, rang retenu B). Raison : TFH Magazine est un éditeur spécialisé historique depuis 1952 proposant des articles rédigés par des experts reconnus (comme Chris Lukhaup), avec des informations précises et rigoureuses sur la biologie et la maintenance en aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source practicalfishkeeping.co.uk : rang B (issue : notée, rang retenu B). Raison : Practical Fishkeeping est un magazine spécialisé britannique reconnu, proposant des articles rédigés par des experts identifiés et offrant des informations cohérentes en aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source nas.er.usgs.gov : rang A (issue : notée, rang retenu A). Raison : Ce site géré par un organisme gouvernemental fédéral scientifique (U.S. Geological Survey) fournit des données biogéographiques et biologiques rigoureuses appuyées par des références bibliographiques."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow est une base de données allemande spécialisée dans les plantes aquatiques de référence, active depuis 2006, proposant des descriptions botaniques détaillées et des exigences de culture cohérentes."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica est un producteur historique reconnu de plantes d'aquarium, fournissant des fiches techniques précises et cohérentes sur les besoins de culture."
     }
    ]
   },

@@ -1042,8 +1042,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Wikipedia propose des articles détaillés sur les espèces d'aquariophilie avec des classifications scientifiques et des références bibliographiques rigoureuses.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Malgré un statut collaboratif, Wikipédia propose des fiches richement documentées avec des taxinomies précises et des références académiques vérifiables, justifiant le maintien en rang B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Bien que collaborative, Wikipédia fournit des informations générales détaillées et vérifiables avec des références, ce qui correspond au rang B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Wikipedia en anglais fournit des fiches encyclopédiques détaillées sur les espèces d'aquariophilie avec taxonomie et références bibliographiques vérifiables.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Encyclopédie collaborative de référence générale, bien documentée pour les fiches d'espèces aquariophiles, justifiant un rang B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "de.wikipedia.org",
@@ -1060,8 +1097,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Encyclopédie collaborative généraliste de référence (Wikipédia en allemand), fournissant des informations vérifiées et des taxonomies détaillées pour de nombreuses espèces d'aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Bien que Wikipédia soit une encyclopédie collaborative ouverte nécessitant de la prudence sur les modifications, la version allemande présente ici des descriptions d'espèces et des taxonomies rigoureuses et référencées, justifiant pleinement son maintien au rang B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Encyclopédie collaborative de référence de la Wikimedia Foundation, fournissant des informations taxinomiques et zoologiques détaillées et recoupées pour les espèces aquatiques.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Wikipedia est une encyclopédie collaborative générale fiable pour les fiches d'espèces grâce à la rigueur de ses contributeurs et la présence de références scientifiques.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Encyclopédie collaborative de référence offrant des informations taxonomiques et biologiques détaillées sur les espèces aquatiques.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "fishipedia.fr",
@@ -1078,8 +1152,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site spécialisé sérieux avec des fiches détaillées, structurées et cohérentes avec les données de référence en aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Fishipedia présente des fiches structurées et cohérentes avec FishBase, avec des mentions légales claires, mais pèche par l'absence de bibliographie détaillée par fiche.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site spécialisé sérieux doté d'une structure claire et de mentions légales identifiées, fournissant des fiches d'espèces cohérentes et documentées en aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Fishipedia présente des fiches d'espèces rigoureuses et structurées, recoupant des données scientifiques reconnues comme FishBase, avec un encadrement éditorial clair.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site spécialisé sérieux avec des fiches structurées et des données cohérentes avec les références scientifiques, malgré l'absence de bibliographie détaillée par fiche.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "aquariumglaser.de",
@@ -1096,8 +1207,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Aquarium Glaser propose des fiches techniques d'excellente qualité, rédigées et signées par des spécialistes identifiés comme Frank Schäfer, avec des informations taxonomiques précises et un sérieux reconnu dans le milieu aquariophile.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Les fiches fournies sont rédigées et photographiées par un auteur identifié (Frank Schäfer), comportent des informations biologiques précises, des données taxonomiques et des conditions de maintenance cohérentes, ce qui justifie le maintien de ce site spécialisé.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Aquarium Glaser est un site spécialisé de référence tenu par un importateur sérieux, avec des articles et fiches documentés par des auteurs identifiés comme Frank Schäfer, fournissant des informations taxinomiques et biologiques cohérentes.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Aquarium Glaser GmbH propose des articles et fiches descriptives rédigés par un auteur identifié (Frank Schäfer) avec des informations taxonomiques et biologiques précises sur les espèces d'aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site aquariumglaser.de fournit des fiches détaillées rédigées par un spécialiste identifié (Frank Schäfer), incluant des données taxonomiques et biologiques précises sur les espèces d'aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "tfhmagazine.com",
@@ -1114,8 +1262,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "TFH Magazine est un éditeur spécialisé historique depuis 1952 proposant des articles rédigés par des experts reconnus (comme Chris Lukhaup), avec des informations précises et rigoureuses sur la biologie et la maintenance en aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "TFH Magazine est une source historique de référence depuis 1952, proposant des articles rédigés par des auteurs identifiés et des spécialistes reconnus du domaine aquariophile.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "TFH Magazine est un éditeur historique reconnu depuis 1952 proposant des articles rédigés par des auteurs identifiés et experts, offrant des informations fiables et précises.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "TFH Magazine publie depuis 1952 des articles rigoureux rédigés par des auteurs reconnus et scientifiques, avec un contenu scientifique et technique très fiable pour l'aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "TFH Magazine propose des articles spécialisés rédigés par des auteurs reconnus et des experts en aquariophilie, avec des informations précises et cohérentes.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "practicalfishkeeping.co.uk",
@@ -1132,8 +1317,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Practical Fishkeeping est un magazine spécialisé britannique reconnu, proposant des articles rédigés par des experts identifiés et offrant des informations cohérentes en aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le magazine Practical Fishkeeping propose des articles rédigés par des auteurs reconnus et identifiés, offrant un contenu spécialisé sérieux et cohérent pour l'aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Practical Fishkeeping est un magazine britannique de référence reconnu pour la qualité de ses articles spécialisés rédigés par des auteurs identifiés et experts.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Magazine spécialisé reconnu avec des articles rédigés par des auteurs identifiés et experts, offrant des informations fiables et cohérentes pour l'aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Practical Fishkeeping est un magazine spécialisé reconnu de longue date, proposant des articles rédigés par des auteurs identifiés et experts, offrant des informations cohérentes et de grande qualité pour l'aquariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "nas.er.usgs.gov",
@@ -1150,8 +1372,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site géré par un organisme gouvernemental fédéral scientifique (U.S. Geological Survey) fournit des données biogéographiques et biologiques rigoureuses appuyées par des références bibliographiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site institutionnel fédéral américain (USGS) fournit des données biogéographiques rigoureuses, des fiches morphologiques et écologiques détaillées appuyées par des références scientifiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Organisme scientifique officiel américain (USGS) fournissant des rapports rigoureux, des données biogéographiques et des références bibliographiques validées.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site appartient au gouvernement fédéral des États-Unis (U.S. Geological Survey) et fournit des fiches biogéographiques et biologiques rigoureuses appuyées par des références scientifiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Il s'agit du service officiel américain USGS, une source scientifique gouvernementale de premier plan fournissant des données biogéographiques et taxonomiques rigoureuses et référencées.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "flowgrow.de",
@@ -1168,8 +1427,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow est une base de données allemande spécialisée dans les plantes aquatiques de référence, active depuis 2006, proposant des descriptions botaniques détaillées et des exigences de culture cohérentes.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow fournit des données botaniques très détaillées, rigoureuses et documentées sur les plantes aquatiques, malgré une part de contributions communautaires.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow fournit des fiches botaniques détaillées et documentées sur les plantes d'aquarium avec des informations scientifiques et des paramètres de culture précis.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow fournit des fiches botaniques détaillées sur les plantes d'aquarium avec des informations morphologiques et de maintenance précises, soutenues par une longue existence depuis 2006.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow fournit des fiches botaniques précises sur les plantes aquatiques avec des données de maintenance rigoureuses et des descriptions taxonomiques détaillées, bien que complétées par la communauté.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "tropica.com",
@@ -1186,8 +1482,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique reconnu de plantes d'aquarium, fournissant des fiches techniques précises et cohérentes sur les besoins de culture.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique reconnu qui fournit des fiches techniques précises sur les plantes d'aquarium, avec des exigences claires en lumière et CO2.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique reconnu qui fournit des fiches de culture et des caractéristiques botaniques précises et cohérentes pour les plantes d'aquarium.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica Aquarium Plants est un producteur historique reconnu qui fournit des fiches botaniques détaillées et cohérentes pour les plantes d'aquarium, avec des informations précises sur la culture.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique reconnu qui fournit des fiches techniques précises sur les plantes d'aquarium, avec des indications claires sur la culture et les besoins.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "nparks.gov.sg",
@@ -1204,8 +1537,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site officiel gouvernemental fournit des données botaniques précises et documentées pour chaque espèce, avec des critères de culture et d'écologie très fiables.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site provient d'un organisme gouvernemental officiel (National Parks Board de Singapour) fournissant des fiches botaniques détaillées et rigoureuses sur la flore.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le National Parks Board de Singapour est un organisme gouvernemental officiel et scientifique fournissant des fiches botaniques détaillées et rigoureuses sur la flore.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site nparks.gov.sg est un organisme gouvernemental officiel (National Parks Board de Singapour) fournissant des fiches botaniques détaillées et rigoureuses sur la flore, ce qui correspond au rang A.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site officiel gouvernemental (National Parks Board de Singapour) proposant des fiches botaniques rigoureuses et documentées, idéal pour l'aquariophilie et les terrariums.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "plant-directory.ifas.ufl.edu",
@@ -1222,8 +1592,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source académique officielle de l'Université de Floride (IFAS) fournissant des données rigoureuses et documentées sur la biologie et le statut des plantes aquatiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site de l'Université de Floride (IFAS) fournit des fiches botaniques et écologiques précises sur les plantes aquatiques, rédigées par un organisme universitaire officiel. La fiabilité est totale pour documenter la biologie et le statut invasif.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cet organisme universitaire officiel fournit des données biologiques et écologiques rigoureuses sur les plantes aquatiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce domaine appartient à une université publique reconnue (University of Florida IFAS) fournissant des fiches botaniques précises et documentées sur les plantes aquatiques et invasives.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source universitaire officielle (University of Florida IFAS) fournit des informations scientifiques rigoureuses sur la biologie, l'écologie et le statut invasif des plantes aquatiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "aquaplant.tamu.edu",
@@ -1240,8 +1647,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est géré par Texas A&M AgriLife Extension et fournit des descriptions botaniques rigoureuses ainsi que des références scientifiques officielles (comme USDA PLANTS).",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est édité par le Texas A&M AgriLife Extension, un organisme universitaire officiel et reconnu, s'appuyant sur des bases de données scientifiques de référence comme l'USDA.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source universitaire (Texas A&M AgriLife Extension) fournit des descriptions botaniques détaillées, des critères de distinction et des références scientifiques rigoureuses pour chaque plante.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site universitaire (Texas A&M AgriLife Extension) fournit des descriptions botaniques rigoureuses et des références scientifiques vérifiables pour les plantes aquatiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site universitaire officiel (Texas A&M AgriLife Extension) proposant des descriptions botaniques rigoureuses et des références scientifiques solides sur les plantes aquatiques.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "reptilesmagazine.com",
@@ -1258,8 +1702,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Reptiles Magazine est une publication spécialisée de référence depuis 1993, proposant des fiches d'élevage et des articles documentés rédigés par des auteurs identifiés, ce qui justifie son classement en rang B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Reptiles Magazine est un site spécialisé de longue date avec des auteurs identifiés et des fiches d'élevage cohérentes, justifiant le rang B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Reptiles Magazine est un magazine spécialisé reconnu de longue date, proposant des fiches d'élevage détaillées rédigées par des auteurs identifiés et cohérentes avec les données de terrariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Reptiles Magazine est une publication spécialisée de longue date proposant des fiches d'élevage détaillées, rédigées par des auteurs identifiés et cohérentes avec les données scientifiques.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Reptiles Magazine est un média spécialisé reconnu de longue date, proposant des fiches d'élevage détaillées rédigées par des auteurs identifiés et cohérentes avec les données de terrariophilie.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "australian.museum",
@@ -1276,8 +1757,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'Australian Museum est une institution scientifique officielle reconnue, fournissant des fiches taxonomiques et biologiques rigoureuses rédigées par des chercheurs.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'Australian Museum est une institution scientifique officielle reconnue, fournissant des données rigoureuses validées par ses chercheurs pour la faune australienne.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'Australian Museum est un organisme officiel et scientifique de premier plan, dont les pages sont rédigées par des chercheurs et basées sur des collections rigoureusement référencées.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le Australian Museum est une institution scientifique majeure publiant des données zoologiques rigoureuses et documentées par des experts, ce qui justifie pleinement un rang A.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'Australian Museum est un organisme officiel et scientifique reconnu, fournissant des données documentées et rigoureuses sur la biologie et l'identification des espèces animales.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "caudata.org",
@@ -1294,8 +1812,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Caudata.org propose des fiches d'espèces rigoureuses sur les urodèles avec des données biologiques précises, le statut UICN et des informations sur la maintenance.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Caudata Culture propose des fiches d'espèces rigoureuses sur les urodèles avec biologie, statut UICN et paramètres d'élevage, justifiant le rang B malgré la présence d'un forum associé.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Caudata Culture est un site de référence historique pour la biologie et l'élevage des urodèles, proposant des fiches d'espèces détaillées et rigoureuses.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site Caudata.org propose des fiches d'espèces rigoureuses sur les urodèles (comme l'axolotl et Cynops orientalis), incluant taxonomie, statuts UICN et biologie, ce qui correspond aux critères de fiabilité B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Caudata.org propose des fiches d'espèces très détaillées et rigoureuses sur les urodèles, rédigées par des spécialistes et incluant la biologie, le statut UICN et les paramètres d'élevage.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "keepinginsects.com",
@@ -1312,8 +1867,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site spécialisé tenu par une éleveuse identifiée depuis 2010, fournissant des fiches d'élevage détaillées et cohérentes pour les invertébrés terrariophiles malgré l'absence de bibliographie formelle.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site keepinginsects.com est tenu par une éleveuse nommée avec une expérience de longue date et propose des fiches d'élevage détaillées, justifiant le rang B malgré l'absence de bibliographie académique.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est tenu par une éleveuse identifiée depuis 2010 et propose des fiches d'élevage détaillées sur les insectes, cohérentes et sérieuses malgré l'absence de bibliographie académique.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site keepinginsects.com est tenu par une éleveuse nommée et propose des fiches d'élevage détaillées sur les invertébrés terrestres, bien qu'il s'agisse d'un site personnel sans bibliographie formelle, ce qui correspond au rang B.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est spécialisé, tenu par une éleveuse identifiée depuis 2010, et propose des fiches d'élevage détaillées et cohérentes, malgré l'absence de bibliographie académique.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   },
   {
    "domaine": "uky.edu",
@@ -1330,8 +1922,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Il s'agit d'une source universitaire officielle (University of Kentucky, Department of Entomology), offrant des données scientifiques et techniques rigoureuses et revues par des entomologistes pour les invertébrés.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai vérifié les sources : il s'agit d'un département universitaire officiel (University of Kentucky), fournissant des données rigoureuses sur les arthropodes et invertébrés.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source académique issue du département d'entomologie d'une université, offrant des données rigoureuses et référencées sur les arthropodes et NAC.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce domaine académique (University of Kentucky) propose des fiches rigoureuses sur les invertébrés et arthropodes, rédigées par des entomologistes universitaires identifiés.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce domaine appartient à un département universitaire américain (University of Kentucky, Department of Entomology), proposant des fiches documentées sur les invertébrés et arthropodes.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "carnivorousplants.org",
@@ -1348,8 +1977,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source issue d'une société savante internationale reconnue (ICPS), fournissant des guides de culture spécialisés et rigoureux pour les plantes carnivores en terrarium.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source officielle de l'International Carnivorous Plant Society, organisation scientifique de référence internationale pour ces plantes.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'International Carnivorous Plant Society est une société savante internationale reconnue, éditrice de publications de référence et fournissant des guides de culture extrêmement détaillés.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "La source est l'International Carnivorous Plant Society (ICPS), une société savante internationale de référence pour les plantes carnivores, justifiant le rang A.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'International Carnivorous Plant Society est une organisation scientifique et internationale de référence, éditrice d'une publication officielle et fournissant des guides de culture spécialisés.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "plants.ces.ncsu.edu",
@@ -1366,8 +2032,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source académique officielle de vulgarisation botanique (North Carolina State University Extension) fournissant des fiches détaillées, rigoureuses et scientifiquement vérifiées sur les plantes.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Issu de la North Carolina State University Extension, ce site propose des fiches botaniques rigoureuses, détaillées et scientifiquement documentées, idéales pour l'étude des plantes de terrarium.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source universitaire (NC State University) fournit des fiches botaniques très détaillées, rigoureuses et scientifiquement documentées pour diverses plantes, ce qui correspond au rang A.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source est éditée par un service universitaire officiel (NC State University Extension), fournissant des données botaniques et culturales détaillées, rigoureuses et référencées.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source est issue de la NC State University Extension, fournissant des descriptions botaniques détaillées, rigoureuses et scientifiquement fondées.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "gardeningsolutions.ifas.ufl.edu",
@@ -1384,8 +2087,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Provenance universitaire officielle (University of Florida IFAS Extension), fournissant des données rigoureuses et référencées pour l'horticulture et les plantes de terrarium.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site est issu d'une extension universitaire officielle (University of Florida IFAS), fournissant des données horticoles et botaniques rigoureuses et vérifiées.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source provient de l'Université de Floride (IFAS Extension), un organisme universitaire officiel garantissant des informations scientifiques et agronomiques rigoureuses et vérifiées.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce domaine appartient à l'Université de Floride (IFAS Extension), un organisme académique officiel fournissant des informations rigoureuses et vérifiées sur les plantes et l'horticulture.",
+     "le": "2026-12-13",
+     "rang": "A"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source académique officielle issue de l'University of Florida IFAS Extension, fournissant des informations fiables et scientifiques sur les plantes.",
+     "le": "2026-12-13",
+     "rang": "A"
+    }
+   },
+   "rang_apres": "A"
   },
   {
    "domaine": "orchidspecies.com",
@@ -1402,8 +2142,45 @@
    ],
    "propose_par": "fondateur",
    "le": "2026-12-13",
-   "statut": "au vote",
-   "votes": {}
+   "statut": "notée",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site encyclopédique de référence sur les orchidées, rédigé par un auteur identifié avec des sources botaniques solides, fournit des informations taxonomiques et culturales précises.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Malgré l'absence de révision récente sur certaines sections anciennes, l'encyclopédie de Jay Pfahl fournit des descriptions botaniques détaillées, des synonymes et des références taxonomiques solides.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Encyclopédie en ligne reconnue d'auteur identifié (Jay Pfahl) fournissant des descriptions botaniques rigoureuses, des synonymes et des références bibliographiques (Kew, Tropicos, IPNI), ce qui en fait une source spécialisée fiable de rang B pour les plantes de terrarium.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site présente des descriptions botaniques détaillées, avec synonymes et références bibliographiques reconnues (comme Kew, Tropicos et IPNI), ce qui en fait une référence spécialisée fiable.",
+     "le": "2026-12-13",
+     "rang": "B"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site encyclopédique répertorie de manière détaillée les espèces d'orchidées avec leurs synonymes, leur habitat naturel et des références bibliographiques solides.",
+     "le": "2026-12-13",
+     "rang": "B"
+    }
+   },
+   "rang_apres": "B"
   }
  ]
 }
