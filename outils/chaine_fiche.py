@@ -76,7 +76,7 @@ def legalite_par_script(nom, fichier, speciesplus=None):
 
 def _api(nom):
     donnees = {}
-    for cle in ("gbif", "inaturalist", "wikidata", "uicn"):
+    for cle in ("gbif", "inaturalist", "wikidata", "uicn", "aquaristatlas"):
         try:
             donnees[cle] = apis.CLIENTS[cle](nom)
         except Exception as e:  # noqa: BLE001 — une API muette n'arrête pas la chaîne
@@ -239,6 +239,32 @@ def faits_fishipedia(pages):
                 faits.append({"id": f"FP{len(faits) + 1}", "champ": champ, "valeur": valeur(m), "extrait": m[0].strip(),
                               "url": p["url"], "rang": web.rang_source(p["url"]) or "B", "par_script": True})
     return faits
+
+
+def faits_atlas(api):
+    """Faits AA1, AA2… de l'API d'Aquarist Atlas (2026-12-13), seulement si le site est admis par vote (liste blanche).
+    Seules ses données propres sont prises (dimorphisme, reproduction, alimentation) : sa taille et ses paramètres d'eau
+    sont recopiés de FishBase et compteraient deux fois la même source."""
+    d = (api or {}).get("aquaristatlas") or {}
+    url, f = d.get("url") or "", d.get("facts") or {}
+    rang = web.rang_source(url) if url else None
+    if rang not in ("A", "B", "C"):
+        return []
+    sortie = []
+    def ajouter(champ, valeur, extrait):
+        if isinstance(extrait, str) and len(extrait.strip()) >= 5:
+            sortie.append({"id": f"AA{len(sortie) + 1}", "champ": champ, "valeur": valeur, "extrait": extrait.strip(),
+                           "url": url, "rang": rang, "par_script": True})
+    dim = f.get("dimorphism") or {}
+    if dim.get("present") and dim.get("note"):
+        ajouter("caracteristiques", f"dimorphisme sexuel : {dim['note']}", dim["note"])
+    rep_ = f.get("breeding") or {}
+    for cle in ("mode", "parentalCare"):
+        if rep_.get(cle):
+            ajouter("reproduction", f"reproduction : {rep_[cle]}", rep_[cle])
+    if f.get("diet"):
+        ajouter("alimentation", f"régime alimentaire : {f['diet']}", f["diet"])
+    return sortie
 
 
 def difficulte_par_script(fiche, appuis, faits):
@@ -460,7 +486,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
         rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
         # Rang de la source de chaque fait : en cas de désaccord, la source du meilleur rang l'emporte (fondateur, 2026-12-13)
-        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages) + faits_fishipedia(pages)
+        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages) + faits_fishipedia(pages) + faits_atlas(api)
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS

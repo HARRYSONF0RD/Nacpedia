@@ -260,8 +260,16 @@ def uicn(nom):
 
 # --- Ligne de commande ----------------------------------------------------------------------------
 
+def aquaristatlas(nom):
+    """Aquarist Atlas : API JSON statique, gratuite, sans clé, ouverte aux IA par le site lui-même (robots.txt : « don't
+    scrape the HTML — there's a static JSON facts API » ; condition : citer « Aquarist Atlas » avec le lien de la page).
+    Ajouté le 2026-12-13. Renvoie la fiche JSON de l'espèce (facts, url)."""
+    slug = "-".join((nom or "").lower().split()[:2])
+    return _json(f"https://www.aquaristatlas.com/api/v1/species/{slug}.json")
+
+
 CLIENTS = {"gbif": gbif, "inaturalist": inaturalist, "wikipedia": wikipedia, "wikidata": wikidata,
-           "speciesplus": speciesplus, "uicn": uicn}
+           "speciesplus": speciesplus, "uicn": uicn, "aquaristatlas": aquaristatlas}
 
 
 def main(argv):

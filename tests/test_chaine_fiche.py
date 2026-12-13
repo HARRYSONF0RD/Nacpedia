@@ -279,3 +279,17 @@ class TestDifficulteScript(unittest.TestCase):
         ap = [{"champ": "niveauDifficulte", "faits": ["F1"]}]
         self.assertTrue(c.difficulte_verifiee({"niveauDifficulte": "Expert"}, ap, pf))
         self.assertFalse(c.difficulte_verifiee({"niveauDifficulte": "Débutant"}, ap, pf))
+
+
+class TestAquaristAtlas(unittest.TestCase):
+    API = {"aquaristatlas": {"url": "https://www.aquaristatlas.com/oddballs/badis-badis/", "facts": {
+        "size": {"maxLengthCm": 7.1}, "dimorphism": {"present": True, "note": "Males are more strongly coloured."},
+        "breeding": {"mode": "Cave spawner", "parentalCare": "Male guards the eggs"}, "diet": "Worms, crustaceans and insects"}}}
+
+    def test_seulement_si_admis(self):
+        with mock.patch.object(ch.web, "rang_source", return_value=None):
+            self.assertEqual(ch.faits_atlas(self.API), [])
+        with mock.patch.object(ch.web, "rang_source", return_value="B"):
+            f = ch.faits_atlas(self.API)
+        self.assertEqual([x["champ"] for x in f], ["caracteristiques", "reproduction", "reproduction", "alimentation"])
+        self.assertFalse(any("7.1" in x["valeur"] for x in f))  # taille recopiée de FishBase : jamais comptée

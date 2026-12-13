@@ -2339,6 +2339,29 @@
      }
     }
    }
+  },
+  {
+   "domaine": "aquaristatlas.com",
+   "objet": "admission",
+   "organisme": "Aquarist Atlas",
+   "raison": "Proposée par le fondateur le 2026-12-13 : atlas d'aquariophilie compilé depuis des sources scientifiques (FishBase, Catalog of Fishes, UICN), qui ouvre lui-même une API JSON gratuite aux IA ; donne le dimorphisme, la reproduction et l'alimentation qui manquent à nos fiches.",
+   "exemples": [
+    "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "https://www.aquaristatlas.com/tetras/paracheirodon-innesi/",
+    "https://www.aquaristatlas.com/oddballs/dario-dario/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "controle": [
+    "accueil joignable en HTTPS",
+    "organisme nommé sur l'accueil",
+    "exemple lisible (3115 caractères) : https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "exemple lisible (11803 caractères) : https://www.aquaristatlas.com/tetras/paracheirodon-innesi/",
+    "exemple lisible (1956 caractères) : https://www.aquaristatlas.com/oddballs/dario-dario/",
+    "REFUS : âge du site invérifiable (Wayback Machine)"
+   ],
+   "statut": "refusée au contrôle",
+   "votes": {}
   }
  ]
 }
