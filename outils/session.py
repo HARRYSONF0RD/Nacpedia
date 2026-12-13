@@ -169,8 +169,11 @@ def t_conseil(ctx):
 def t_com(ctx):
     import com
     faits = com.faits_publies(racine=ctx["racine"], stats=_lire(ctx["racine"], "etat/stats/derniere.json"))
-    b, refus = com.preparer("readme", faits, racine=ctx["racine"], demander=ctx["demander"])
-    return "brouillon du README préparé par HERMÈS" if b else f"HERMÈS : {'; '.join(refus[:3])}"
+    sortie = []
+    for type_, nom in (("readme", "README"), ("release", "note de version (Release)")):
+        b, refus = com.preparer(type_, faits, racine=ctx["racine"], demander=ctx["demander"])
+        sortie.append(f"{nom} préparé par HERMÈS" if b else f"{nom} : {'; '.join(refus[:2])}")
+    return " ; ".join(sortie) + " (envoi sur GitHub par outils/envoi_com.py, après revérification)"
 
 
 def t_publier(ctx):

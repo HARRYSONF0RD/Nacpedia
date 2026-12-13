@@ -37,6 +37,9 @@ CHAMPS_SITE = ["nom", "nomScientifique", "regne", "type", "image", "famille", "g
 NOMBRE = re.compile(r"(?<![\w.,])(\d+(?:[.,]\d+)?)(?!\w)")
 DATE_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID_SOURCE = re.compile(r"^src-[a-z0-9-]+$")
+# Sécurité (audit du 2026-12-13) : le site insère le texte des fiches dans la page (innerHTML). Une fiche écrite par l'IA
+# à partir d'une page web piégée ne doit jamais contenir de balise, de lien javascript: ni d'attribut d'événement.
+CODE_INJECTE = re.compile(r"<\s*[a-zA-Z/!?]|javascript\s*:|data\s*:\s*text/html|\bon[a-z]+\s*=|&#|&lt;|`", re.I)
 
 
 def _charger(chemin):
@@ -121,11 +124,25 @@ def _sources(fiche):
 
 # --- Règles « base » (format actuel) --------------------------------------------------------------
 
+def _chaines(v, chemin=""):
+    if isinstance(v, dict):
+        for k, x in v.items():
+            yield from _chaines(x, f"{chemin}.{k}" if chemin else str(k))
+    elif isinstance(v, list):
+        for x in v:
+            yield from _chaines(x, chemin)
+    elif isinstance(v, str):
+        yield chemin, v
+
+
 def regles_base(fiche, fichier):
     e = []
     sch = SCH["fichiers"].get(fichier)
     if sch is None:
         return [Ecart("B00", "critique", "base", f"fichier de données inconnu : {fichier}")]
+    for chemin, texte in _chaines(fiche):
+        if CODE_INJECTE.search(texte):
+            e.append(Ecart("B16", "critique", "base", f"code ou balise HTML interdit dans {chemin} (sécurité)"))
 
     for c in CHAMPS_SITE:
         if not _texte(fiche.get(c)):

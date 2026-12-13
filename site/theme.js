@@ -3,6 +3,11 @@
    il change seulement la condition de ces blocs (toujours vraie en Sombre, jamais en Clair, d'origine en Système).
    Un bouton rond en bas à gauche fait défiler les trois choix, au clic (jamais au survol). */
 (function () {
+  // Mobile : pas de rectangle bleu au toucher (surlignage par défaut des navigateurs) ; le contour clavier
+  // (:focus-visible) reste. Mis ici car ce script est chargé sur toutes les pages.
+  var tactile = document.createElement('style');
+  tactile.textContent = '*{-webkit-tap-highlight-color:transparent}';
+  document.head.appendChild(tactile);
   var CLE = 'nac-theme', ORDRE = ['systeme', 'clair', 'sombre'];
   var NOMS = { systeme: 'Thème : comme l’appareil', clair: 'Thème : clair', sombre: 'Thème : sombre' };
   var ICONES = {

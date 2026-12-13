@@ -34,6 +34,23 @@ h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--texte
 .version ul{margin:8px 0 0;padding-left:20px;color:var(--doux);font-size:.93rem}
 .version .avant{margin:8px 0 0;font-size:.9rem;color:var(--doux)}
 .vide{color:var(--doux);font-style:italic}
+/* « Qui a fait quoi » : une carte par IA, rangées par groupe comme l'organigramme */
+.groupe-ia{font:600 1rem Inter,system-ui,sans-serif;color:var(--or);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px}
+.grille-ia{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-items:start}
+.carte-ia{background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:12px 14px;box-shadow:0 2px 10px var(--ombre)}
+.carte-ia h4{margin:0;font:600 1.05rem Newsreader,Georgia,serif}
+.carte-ia .role{margin:0;color:var(--doux);font-size:.85rem}
+.carte-ia .resume{margin:6px 0 0;font-size:.85rem;color:var(--doux)}
+.deroule{display:block;margin:4px 0 14px;font:inherit;font-size:.88rem;color:var(--vert);background:none;border:1px solid var(--filet);border-radius:999px;padding:5px 14px;cursor:pointer}
+.deroule:hover,.deroule:focus-visible{border-color:var(--vert);background:var(--fond2)}
+.carte-ia .deroule{margin:8px 0 0;padding:4px 12px;font-size:.85rem}
+article[hidden],li[hidden]{display:none}
+.carte-ia button{margin-top:8px;font:inherit;font-size:.85rem;color:var(--vert);background:none;border:1px solid var(--filet);border-radius:999px;padding:4px 12px;cursor:pointer}
+.carte-ia button:hover,.carte-ia button:focus-visible{border-color:var(--vert);background:var(--fond2)}
+.carte-ia ul{margin:8px 0 0;padding-left:18px;font-size:.86rem;color:var(--doux)}
+.carte-ia ul[hidden]{display:none}
+.carte-ia li{margin:4px 0}
+.carte-ia .vote{font-weight:600;color:var(--texte)}
 </style>
 <script src="theme.js"></script>
 </head>
@@ -53,6 +70,10 @@ h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--texte
   <p class="avant">Chaque nuit, les agents IA travaillent puis notent ce qu'ils ont fait. Ce résumé est écrit par un programme sans IA à partir de leurs comptes rendus, échecs compris. Il est mis en ligne chaque dimanche.</p>
   <div id="nuits" aria-labelledby="t-nuits"><p class="vide">Chargement…</p></div>
 
+  <h2 id="t-ia">Qui a fait quoi : chaque IA</h2>
+  <p class="avant">Une carte par agent, rangée comme dans l'organigramme : ses tâches, le moteur d'IA utilisé, ses votes avec leurs raisons et les fiches qu'il a refusées. Écrit par un programme sans IA à partir des journaux des agents.</p>
+  <div id="ia" aria-labelledby="t-ia"><p class="vide">Chargement…</p></div>
+
   <h2 id="t-charte">Historique de la charte</h2>
   <div id="charte" aria-labelledby="t-charte"><p class="vide">Chargement…</p></div>
 
@@ -63,23 +84,56 @@ h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--texte
 const echap = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const dateFr = d => { const x = new Date(d + 'T12:00:00'); return isNaN(x) ? echap(d) : x.toLocaleDateString('fr-FR', {day:'numeric', month:'long', year:'numeric'}); };
 async function lire(url) { const r = await fetch(url, {cache:'no-cache'}); if (!r.ok) throw new Error(r.status); return r.json(); }
+// Seul le plus récent est affiché ; une flèche déroule tout l'historique (au clic, demande du fondateur du 2026-12-13).
+function replier(el, n) {
+  const elems = [...el.children].filter(x => x.tagName === 'ARTICLE' || x.tagName === 'LI');
+  if (elems.length <= n) return;
+  const caches = elems.slice(n); caches.forEach(x => { x.hidden = true; });
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'deroule'; b.setAttribute('aria-expanded', 'false');
+  const texte = () => b.getAttribute('aria-expanded') === 'true' ? '▴ Réduire' : `▾ Voir tout l'historique (${caches.length} de plus)`;
+  b.textContent = texte();
+  b.addEventListener('click', () => {
+    const ouvrir = b.getAttribute('aria-expanded') !== 'true';
+    b.setAttribute('aria-expanded', String(ouvrir)); caches.forEach(x => { x.hidden = !ouvrir; }); b.textContent = texte();
+  });
+  (el.tagName === 'UL' ? el.parentNode : el).appendChild(b);
+}
 
 lire('donnees/versions.json').then(v => {
   const el = document.getElementById('versions');
   const rel = v.releases || [];
   el.innerHTML = rel.length ? rel.map(r => `<article class="version"><h3>Version ${echap(r.version)} <time datetime="${echap(r.date)}">${dateFr(r.date)}</time></h3><ul>${(r.items || []).map(i => `<li>${echap(i)}</li>`).join('')}</ul></article>`).join('')
     : '<p class="vide">Aucune version publiée pour l\'instant.</p>';
+  replier(el, 3);
 }).catch(() => { document.getElementById('versions').innerHTML = '<p class="vide">Le journal n\'a pas pu être chargé (connexion ?).</p>'; });
 
 // journal-nuits.json : {mis_a_jour, nuits: [{date, jour, essai, etat, requetes, budget, lignes}]} (la plus récente en premier)
 lire('journal-nuits.json').then(j => {
   const el = document.getElementById('nuits');
   const n = j.nuits || [];
-  el.innerHTML = n.length ? n.map(x => `<article class="version"><h3>${echap(x.jour || '')} <time datetime="${echap(x.date)}">${dateFr(x.date)}</time>${x.essai ? ' <span class="avant">· nuit d\'essai, rien n\'est publié</span>' : ''}</h3>
+  el.innerHTML = n.length ? n.map(x => `<article class="version"><h3>${echap(x.jour || '')} <time datetime="${echap(x.date)}">${dateFr(x.date)}</time>${x.essai ? ' <span class="avant">· nuit d\'essai, rien n\'est publié</span>' : ''}${x.programme ? ` <span class="avant">· lancée à la main avec le programme du ${echap(x.programme)}</span>` : ''}</h3>
     <ul>${(x.lignes || []).map(l => `<li>${echap(l)}</li>`).join('')}</ul>
     <p class="avant">Requêtes d'IA utilisées : ${echap(x.requetes || 0)}${x.budget ? ' sur ' + echap(x.budget) + ' permises cette nuit' : ''}.</p></article>`).join('')
     : '<p class="vide">Le gouvernement n\'a pas encore travaillé : la première nuit d\'essai arrive bientôt.</p>';
+  replier(el, 3);
 }).catch(() => { document.getElementById('nuits').innerHTML = '<p class="vide">Le journal des nuits n\'a pas pu être chargé.</p>'; });
+
+// journal-actions.json : {mis_a_jour, agents: [{nom, role, groupe, taches, reussies, moteurs, derniere, actions: [{date, type, texte}]}]}
+lire('journal-actions.json').then(j => {
+  const el = document.getElementById('ia');
+  const agents = j.agents || [];
+  if (!agents.length) { el.innerHTML = '<p class="vide">Aucune action d\'agent pour l\'instant.</p>'; return; }
+  const groupes = [];
+  for (const a of agents) { let g = groupes.find(x => x.nom === a.groupe); if (!g) groupes.push(g = {nom: a.groupe, agents: []}); g.agents.push(a); }
+  el.innerHTML = groupes.map(g => `<h3 class="groupe-ia">${echap(g.nom)}</h3><div class="grille-ia">${g.agents.map((a, i) => {
+    const resume = a.taches ? `${a.taches} tâche(s), ${a.reussies} réussie(s)${a.moteurs.length ? ' · moteur : ' + a.moteurs.map(echap).join(', ') : ''}` : 'Pas encore de tâche enregistrée';
+    const liste = a.actions.map(x => `<li><time datetime="${echap(x.date)}">${x.date ? dateFr(x.date) : ''}</time> — ${x.type === 'vote' ? echap(x.texte).replace(/^Vote (OUI|NON|VETO)/, '<span class="vote">Vote $1</span>') : echap(x.texte)}</li>`).join('');
+    return `<article class="carte-ia"><h4>${echap(a.nom)}</h4><p class="role">${echap(a.role)}</p><p class="resume">${resume}</p>`
+      + (a.actions.length ? `<ul class="actions-ia">${liste}</ul>` : '')
+      + '</article>';
+  }).join('')}</div>`).join('') + `<p class="avant">Mis à jour le ${dateFr(j.mis_a_jour)}.</p>`;
+  el.querySelectorAll('.actions-ia').forEach(ul => replier(ul, 2));  // 2 dernières actions, le reste à la flèche
+}).catch(() => { document.getElementById('ia').innerHTML = '<p class="vide">Les actions des agents n\'ont pas pu être chargées.</p>'; });
 
 // journal-charte.json : [{version, date, regle, avant, apres, vote, raison}] (le plus récent en premier)
 lire('journal-charte.json').then(liste => {
@@ -88,6 +142,7 @@ lire('journal-charte.json').then(liste => {
     <p class="avant"><strong>Avant :</strong> ${echap(c.avant)}</p><p class="avant"><strong>Après :</strong> ${echap(c.apres)}</p>
     <p class="avant"><strong>Vote :</strong> ${echap(c.vote)} · <strong>Raison :</strong> ${echap(c.raison)}</p></article>`).join('')
     : '<p class="vide">Aucune modification de la charte depuis la mise en place du gouvernement autonome. Les 12 règles d\'or, elles, ne changent jamais.</p>';
+  replier(el, 3);
 }).catch(() => { document.getElementById('charte').innerHTML = '<p class="vide">L\'historique de la charte n\'a pas pu être chargé.</p>'; });
 </script>
 <script>

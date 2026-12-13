@@ -21,8 +21,10 @@ Utilisation :
 """
 import hashlib
 import html
+import ipaddress
 import json
 import re
+import socket
 import sys
 import time
 import unicodedata
@@ -97,6 +99,34 @@ def en_liste_noire(url):
     return None
 
 
+def verifier_hote_public(hote):
+    """Sécurité (audit du 2026-12-13) : une page piégée ne doit pas envoyer les agents vers une adresse interne
+    (localhost, réseau local, 169.254.169.254 de la machine GitHub, box de l'utilisateur quand le PC sert de secours).
+    Toutes les adresses IP du nom doivent être publiques. Nom introuvable : la requête échouera d'elle-même."""
+    hote = (hote or "").strip("[]").lower()
+    if hote in ("localhost",) or hote.endswith((".localhost", ".local", ".internal", ".lan", ".home")):
+        raise RefusWeb(f"adresse interne refusée : {hote}")
+    try:
+        ips = {i[4][0] for i in socket.getaddrinfo(hote, None)}
+    except (socket.gaierror, UnicodeError, ValueError):
+        return
+    for ip in ips:
+        a = ipaddress.ip_address(ip.split("%")[0])
+        if not a.is_global or a.is_multicast:
+            raise RefusWeb(f"adresse interne refusée : {hote} ({ip})")
+
+
+class _Redirections(urllib.request.HTTPRedirectHandler):
+    """Chaque redirection est revérifiée (liste noire, adresse interne, type de fichier) avant d'être suivie."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        verifier_adresse(urllib.parse.urljoin(req.full_url, newurl))
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_OUVREUR = urllib.request.build_opener(_Redirections)
+
+
 def verifier_adresse(url):
     """Refuse ce qui ne doit jamais être téléchargé. Renvoie l'adresse nettoyée."""
     url = (url or "").strip()
@@ -110,6 +140,7 @@ def verifier_adresse(url):
         raise RefusWeb(f"domaine en liste noire ({categorie}) : {hote_de(url)}")
     if EXTENSIONS_INTERDITES.search(parts.path):
         raise RefusWeb(f"fichier non textuel ou exécutable refusé : {parts.path}")
+    verifier_hote_public(parts.hostname)
     return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path or "/", parts.query, ""))
 
 
@@ -128,10 +159,11 @@ def attendre_site(hote):
 
 def requete(url, en_tetes=None, max_octets=MAX_OCTETS):
     """GET identifié NacpediaBot, limité en taille. Renvoie (code, adresse finale, en-têtes, octets)."""
+    verifier_hote_public(urllib.parse.urlsplit(url).hostname)
     attendre_site(hote_de(url))
     req = urllib.request.Request(url, headers={"User-Agent": AGENT, **(en_tetes or {})})
     try:
-        with urllib.request.urlopen(req, timeout=DELAI_RESEAU) as r:
+        with _OUVREUR.open(req, timeout=DELAI_RESEAU) as r:
             corps = r.read(max_octets + 1)
             if len(corps) > max_octets:
                 raise RefusWeb(f"réponse trop lourde (> {max_octets // (1024 * 1024)} Mo)")

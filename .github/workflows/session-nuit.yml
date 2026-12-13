@@ -50,6 +50,12 @@ jobs:
           JOUR: ${{ inputs.jour }}
         run: |
           if [ -n "$JOUR" ]; then python outils/session.py nuit --jour "$JOUR"; else python outils/session.py nuit; fi
+      - name: Envoi de la communication de HERMÈS (le dimanche ; README et Release revérifiés par script)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%u)" != "7" ] && [ "${{ inputs.jour }}" != "dimanche" ]; then echo "Pas dimanche"; exit 0; fi
+          python outils/envoi_com.py
       - name: Enregistrer l'état
         if: always()
         run: bash outils/etat_travail.sh enregistrer "Session de nuit du $(date -u +%Y-%m-%d)"
@@ -60,7 +66,7 @@ jobs:
         run: |
           if [ "$(date -u +%u)" != "7" ] && [ "${{ inputs.jour }}" != "dimanche" ]; then echo "Pas dimanche : journal publié dimanche"; exit 0; fi
           python outils/journal_nuits.py
-          git add site/journal-nuits.json
+          git add site/journal-nuits.json site/journal-actions.json README.md
           if git diff --cached --quiet; then echo "Journal inchangé"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Journal public des nuits ($(date -u +%Y-%m-%d))"

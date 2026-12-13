@@ -18,7 +18,7 @@ const PHOTO = /^(photos|vignettes)\//;
 // sans cela seules les pages déjà visitées s'ouvriraient hors connexion.
 // Liste à tenir à jour si une page / un script / une feuille de style est ajouté.
 const COQUE_COMPLETE = ['./', 'theme.js', 'index.html', 'wiki-eau-douce.html', 'wiki-reptiles.html',
-  'wiki-amphibiens.html', 'wiki-invertebres.html', 'wiki-mammiferes.html', 'wiki-oiseaux.html', 'fonctionnement.html', 'journal.html', 'journal-charte.json', 'app.js', 'beta.js', 'portail.js', 'transition.js', 'pwa.js', 'diaporama.js', 'diaporama.css',
+  'wiki-amphibiens.html', 'wiki-invertebres.html', 'wiki-mammiferes.html', 'wiki-oiseaux.html', 'fonctionnement.html', 'journal.html', 'journal-charte.json', 'journal-actions.json', 'app.js', 'beta.js', 'portail.js', 'transition.js', 'pwa.js', 'diaporama.js', 'diaporama.css',
   'style.css', 'style-portail.css', 'portail.css', 'habillage-wiki.css', 'manifest.webmanifest', 'pwa/apple-touch-icon.png', 'pwa/favicon-32.png',
   'pwa/icon-192.png', 'pwa/icon-512.png', 'polices/inter-latin.woff2', 'polices/inter-latin-ext.woff2', 'polices/newsreader-latin.woff2',
   'polices/newsreader-latin-ext.woff2', 'images/Apistogramma-cacatuoides-couple.jpg', 'images/terrario-portail.jpg', 'images/portail-mammiferes.jpg',

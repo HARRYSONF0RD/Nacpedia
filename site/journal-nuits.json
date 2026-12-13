@@ -3,7 +3,8 @@
  "nuits": [
   {
    "date": "2026-12-13",
-   "jour": "jeudi",
+   "jour": "dimanche",
+   "programme": "jeudi",
    "essai": false,
    "etat": "terminée",
    "requetes": 0,
@@ -16,7 +17,8 @@
   },
   {
    "date": "2026-12-12",
-   "jour": "jeudi",
+   "jour": "samedi",
+   "programme": "jeudi",
    "essai": false,
    "etat": "terminée",
    "requetes": 8,
@@ -29,7 +31,8 @@
   },
   {
    "date": "2026-12-12",
-   "jour": "jeudi",
+   "jour": "samedi",
+   "programme": "jeudi",
    "essai": false,
    "etat": "terminée",
    "requetes": 4,
@@ -42,7 +45,8 @@
   },
   {
    "date": "2026-12-12",
-   "jour": "jeudi",
+   "jour": "samedi",
+   "programme": "jeudi",
    "essai": false,
    "etat": "terminée",
    "requetes": 0,
@@ -55,7 +59,8 @@
   },
   {
    "date": "2026-12-12",
-   "jour": "mercredi",
+   "jour": "samedi",
+   "programme": "mercredi",
    "essai": false,
    "etat": "terminée",
    "requetes": 9,
@@ -68,7 +73,8 @@
   },
   {
    "date": "2026-12-12",
-   "jour": "mercredi",
+   "jour": "samedi",
+   "programme": "mercredi",
    "essai": false,
    "etat": "terminée",
    "requetes": 1,

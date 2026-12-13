@@ -182,3 +182,16 @@ class Audit(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSecuriteInjection(unittest.TestCase):
+    """Audit du 2026-12-13 : aucune balise ni code dans le texte d'une fiche (le site l'insère avec innerHTML)."""
+
+    def test_code_refuse(self):
+        import validateur as v
+        for texte in ('<img src=x onerror=alert(1)>', 'voir javascript:alert(1)', 'a" onclick="x()', '&#60;script&#62;'):
+            self.assertIn("B16", [e.code for e in v.valider({"nom": texte}, "poisson")], texte)
+
+    def test_texte_normal_accepte(self):
+        import validateur as v
+        self.assertNotIn("B16", [e.code for e in v.valider({"nom": "Néon cardinal (< 5 cm ? non : 4–5 cm)"}, "poisson")])

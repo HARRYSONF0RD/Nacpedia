@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.12.0",
+    "date": "2026-12-13",
+    "items": [
+      { "pour": "public", "texte": "Page « Journal » : nouvelle section « Qui a fait quoi », une carte par IA rangée comme l'organigramme, avec ses tâches, ses votes et leurs raisons." },
+      { "pour": "public", "texte": "Page « Journal » : seules les entrées récentes sont affichées ; une flèche déroule tout l'historique." },
+      { "pour": "public", "texte": "Journal des nuits : le vrai jour est affiché ; un essai lancé à la main avec le programme d'un autre jour est signalé." },
+      { "pour": "public", "texte": "Mobile : plus de surlignage bleu quand on touche un bouton ou un lien." },
+      { "pour": "public", "texte": "Sécurité renforcée : aucun code ne peut entrer dans une fiche, et les agents IA ne peuvent plus être envoyés vers une adresse interne." }
+    ]
+  },
+  {
     "version": "1.11.2",
     "date": "2026-12-13",
     "items": [

@@ -38,11 +38,15 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: python outils/sources.py voter-ia | tee vote.json
+      - name: Journal « Qui a fait quoi » (votes et raisons de chaque agent)
+        run: |
+          bash outils/etat_travail.sh charger
+          python outils/journal_nuits.py
       - name: Publier le résultat
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add data/sources-candidates.json data/liste-blanche.json
+          git add data/sources-candidates.json data/liste-blanche.json site/journal-actions.json site/journal-nuits.json
           if git diff --cached --quiet; then echo "Aucun vote nouveau"; exit 0; fi
           lignes=$(python -c "import json;d=json.load(open('vote.json',encoding='utf-8'));print(''.join(f'\nCoffre-fort: vote-source {k}' for k,v in d.items() if v in ('admise','retirée')))")
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \

@@ -1,0 +1,180 @@
+{
+ "mis_a_jour": "2026-12-13",
+ "agents": [
+  {
+   "nom": "ARGOS",
+   "role": "Chercheur-Veilleur",
+   "groupe": "Chercher",
+   "taches": 4,
+   "reussies": 4,
+   "moteurs": [
+    "groq"
+   ],
+   "derniere": "2026-12-12",
+   "actions": []
+  },
+  {
+   "nom": "ARIANE",
+   "role": "Extractrice de faits",
+   "groupe": "Chercher",
+   "taches": 3,
+   "reussies": 2,
+   "moteurs": [
+    "workers-ai",
+    "groq"
+   ],
+   "derniere": "2026-12-12",
+   "actions": [
+    {
+     "date": "2026-12-12",
+     "type": "refus",
+     "texte": "A refusé la fiche « Pseudomugil gertrudae » : 1 point(s) à corriger."
+    }
+   ]
+  },
+  {
+   "nom": "THÉMIS",
+   "role": "Évaluatrice des sources",
+   "groupe": "Chercher",
+   "taches": 3,
+   "reussies": 3,
+   "moteurs": [
+    "workers-ai"
+   ],
+   "derniere": "2026-12-12",
+   "actions": [
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source en.wikipedia.org (issue : admise). Raison : Le site est une encyclopédie reconnue, rigoureuse et utile pour la vérification des sources, avec un organisme clairement identifié. Il est admis pour une période d'essai de 3 mois (rang C)."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : Le domaine de.wikipedia.org est une source encyclopédique reconnue et fiable, provenant du même organisme que fr.wikipedia.org. Les pages fournies démontrent une grande rigueur scientifique pour l'aquariophilie."
+    }
+   ]
+  },
+  {
+   "nom": "CADMOS",
+   "role": "Rédacteur",
+   "groupe": "Écrire",
+   "taches": 2,
+   "reussies": 2,
+   "moteurs": [
+    "groq",
+    "workers-ai"
+   ],
+   "derniere": "2026-12-12",
+   "actions": []
+  },
+  {
+   "nom": "ALÉTHEIA",
+   "role": "Vérificatrice",
+   "groupe": "Contrôler",
+   "taches": 2,
+   "reussies": 2,
+   "moteurs": [
+    "workers-ai",
+    "groq"
+   ],
+   "derniere": "2026-12-12",
+   "actions": [
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source en.wikipedia.org (issue : admise). Raison : Le domaine est une version linguistique reconnue d'un projet encyclopédique sérieux, offrant des informations factuelles et vérifiables pertinentes pour l'aquariophilie."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : La version allemande de Wikipédia partage la même rigueur et le même organisme que fr.wikipedia.org. Les pages fournies montrent des informations zoologiques sérieuses et utiles pour notre encyclopédie."
+    },
+    {
+     "date": "2026-12-12",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 2 point(s) à corriger."
+    },
+    {
+     "date": "2026-12-12",
+     "type": "refus",
+     "texte": "A refusé la fiche « Nannostomus eques » : 21 point(s) à corriger."
+    }
+   ]
+  },
+  {
+   "nom": "ASCLÉPIOS",
+   "role": "Gardien",
+   "groupe": "Contrôler",
+   "taches": 2,
+   "reussies": 2,
+   "moteurs": [
+    "workers-ai",
+    "groq"
+   ],
+   "derniere": "2026-12-12",
+   "actions": [
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source en.wikipedia.org (issue : admise). Raison : La version anglophone de Wikipédia partage la même fiabilité et le même organisme (Wikimedia Foundation) que la version francophone déjà admise, fournissant des données taxonomiques rigoureuses pour l'aquariophilie. Un rang C est accordé pour une période d'essai de 3 mois."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : Le domaine de.wikipedia.org est une version linguistique fiable et reconnue de Wikipédia, similaire à celle déjà admise, offrant des informations rigoureuses et vérifiables sur les espèces aquatiques."
+    },
+    {
+     "date": "2026-12-12",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 3 point(s) à corriger."
+    }
+   ]
+  },
+  {
+   "nom": "LYNCÉE",
+   "role": "Détecteur",
+   "groupe": "Contrôler",
+   "taches": 2,
+   "reussies": 2,
+   "moteurs": [
+    "workers-ai",
+    "groq"
+   ],
+   "derniere": "2026-12-12",
+   "actions": [
+    {
+     "date": "2026-12-12",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 45 point(s) à corriger."
+    },
+    {
+     "date": "2026-12-12",
+     "type": "refus",
+     "texte": "A refusé la fiche « Nannostomus eques » : 23 point(s) à corriger."
+    }
+   ]
+  },
+  {
+   "nom": "HADES",
+   "role": "Gardien de ce qui est mort",
+   "groupe": "Conseil GAIA",
+   "taches": 0,
+   "reussies": 0,
+   "moteurs": [],
+   "derniere": "",
+   "actions": [
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source en.wikipedia.org (issue : admise). Raison : Le site est une encyclopédie reconnue, sérieuse et riche en informations ichthyologiques précises, ce qui correspond au rang C en période d'essai."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Vote OUI pour admettre la source de.wikipedia.org (issue : admise). Raison : Le site est une version linguistique majeure et reconnue de Wikipédia, parfaitement fiable et utile pour documenter les fiches d'espèces avec des informations scientifiques rigoureuses."
+    }
+   ]
+  }
+ ]
+}
