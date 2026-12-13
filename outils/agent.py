@@ -106,6 +106,21 @@ def extraire_json(texte):
 
 # --- L'agent ---------------------------------------------------------------------------------------
 
+# Compétences (décision du fondateur du 2026-12-13) : règles de métier communes, ajoutées à la consigne de chaque
+# fonction concernée (prompts/competences/<nom>.md). Le visuel : anti-chevauchement, symétrie, sérieux, transitions.
+COMPETENCES = {f: ("visuel",) for f in ("designer", "animateur", "developpeur", "architecte", "regulateur", "optimiseur")}
+
+
+def competences(fonction):
+    textes = []
+    for nom in COMPETENCES.get(fonction, ()):
+        f = PROMPTS / "competences" / f"{nom}.md"
+        if not f.exists():
+            raise ErreurAgent(f"compétence absente : prompts/competences/{nom}.md")
+        textes.append(f.read_text(encoding="utf-8"))
+    return "\n\n".join(textes)
+
+
 class Agent:
     def __init__(self, fonction, nom, schema, consigne=None, sujet=None, critique=False, max_jetons=2048, temperature=0.2):
         self.fonction, self.nom, self.schema = fonction, nom, schema
@@ -113,6 +128,11 @@ class Agent:
         self._consigne = consigne
 
     def consigne(self):
+        texte = self._consigne_role()
+        comp = competences(self.fonction)
+        return texte + "\n\n" + comp if comp else texte
+
+    def _consigne_role(self):
         if self._consigne is not None:
             return self._consigne
         f = PROMPTS / f"{self.fonction}.md"
