@@ -1,5 +1,5 @@
 {
-  "_lisez_moi": "Ordre des moteurs d'IA de l'Aiguilleur (outils/moteur.py). Changer de moteur = modifier ce fichier, jamais les agents. Conditions d'utilisation vérifiées le 2026-12-12. Quotas officiels à null = inconnus : prudence par défaut (1 requête / 5 s, 300 / jour) jusqu'à ce qu'ils soient notés avec la date et le lien.",
+  "_lisez_moi": "Gemini Flash Lite en premier (décision du fondateur, 2026-12-13 : quotas les plus larges ; Groq n'a que 8 000 jetons/min). Ordre des moteurs d'IA de l'Aiguilleur (outils/moteur.py). Changer de moteur = modifier ce fichier, jamais les agents. Conditions d'utilisation vérifiées le 2026-12-12. Quotas officiels à null = inconnus : prudence par défaut (1 requête / 5 s, 300 / jour) jusqu'à ce qu'ils soient notés avec la date et le lien.",
   "marges": {
     "par_minute": 0.5,
     "par_jour": 0.7,
@@ -12,6 +12,17 @@
   },
   "moteurs": [
     {
+      "nom": "gemini", "famille": "google", "vision": true,
+      "actif": true,
+      "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+      "cle_env": "GEMINI_API_KEY",
+      "modele": "gemini-3.5-flash-lite",
+      "taille_b": 100,
+      "sujets_interdits": [],
+      "quota": {"par_minute": 15, "par_jour": 1000, "jetons_par_minute": 250000, "verifie_le": null, "provisoire": "2026-12-13 : fourchettes du fondateur (2 à 15 requêtes/min, 32 000 à 1 000 000 jetons/min, 50 à 1 500 requêtes/jour selon le modèle ; Flash Lite = le plus généreux) ; valeurs exactes du compte à relever dans AI Studio (page Rate limit), la doc publique ne les donne plus", "source": "https://aistudio.google.com/rate-limit"},
+      "conditions": "Vérifiées le 2026-12-12 : contenu public seulement (l'offre gratuite peut servir à l'entraînement), jamais d'ancrage Search/Maps, jamais depuis le navigateur des visiteurs."
+    },
+    {
       "nom": "groq", "famille": "openai",
       "actif": true,
       "url": "https://api.groq.com/openai/v1/chat/completions",
@@ -19,7 +30,7 @@
       "modele": "openai/gpt-oss-120b",
       "taille_b": 120,
       "sujets_interdits": [],
-      "quota": {"par_minute": null, "par_jour": 1000, "jetons_par_minute": 8000, "verifie_le": "2026-12-12", "source": "entêtes x-ratelimit renvoyés par l'API (test du 2026-12-12)"},
+      "quota": {"par_minute": 30, "par_jour": 1000, "jetons_par_minute": 8000, "jetons_par_jour": 200000, "verifie_le": "2026-12-13", "source": "https://console.groq.com/docs/rate-limits (gpt-oss-120b : 30/min, 1 000/jour, 8 000 jetons/min, 200 000 jetons/jour) + entêtes x-ratelimit du 2026-12-12"},
       "conditions": "Vérifiées le 2026-12-12 : usage automatisé autorisé, pas d'entraînement sur nos données."
     },
     {
@@ -30,19 +41,8 @@
       "modele": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
       "taille_b": 70,
       "sujets_interdits": [],
-      "quota": {"par_minute": null, "par_jour": null, "verifie_le": null, "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/"},
+      "quota": {"par_minute": 300, "par_jour": null, "verifie_le": "2026-12-13", "neurones_par_jour": 10000, "note": "10 000 neurones/jour gratuits (remise à 0 h UTC) ; llama-3.3-70b-fp8-fast = 26 668 neurones par million de jetons envoyés, 204 805 par million reçus : environ 375 000 jetons envoyés OU 49 000 reçus par jour", "source": "https://developers.cloudflare.com/workers-ai/platform/limits/ + /pricing/ (modifiées le 2026-12-11)"},
       "conditions": "Vérifiées le 2026-12-12 : 10 000 neurones/jour gratuits, s'arrête sans facturer, pas d'entraînement."
-    },
-    {
-      "nom": "gemini", "famille": "google", "vision": true,
-      "actif": true,
-      "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
-      "cle_env": "GEMINI_API_KEY",
-      "modele": "gemini-3.5-flash-lite",
-      "taille_b": 100,
-      "sujets_interdits": [],
-      "quota": {"par_minute": null, "par_jour": null, "verifie_le": null, "source": "https://ai.google.dev/gemini-api/docs/rate-limits"},
-      "conditions": "Vérifiées le 2026-12-12 : contenu public seulement (l'offre gratuite peut servir à l'entraînement), jamais d'ancrage Search/Maps, jamais depuis le navigateur des visiteurs."
     },
     {
       "nom": "mistral", "famille": "mistral",

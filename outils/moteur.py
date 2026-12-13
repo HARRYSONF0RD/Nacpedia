@@ -8,6 +8,10 @@ Règles appliquées :
 - marges : 50 % du quota par minute, 70 % du quota par jour,
   50 % du quota cumulé sur 7 jours (pour ne jamais tout consommer) ;
 - quota inconnu : 1 requête toutes les 5 s, 300 par jour au plus ;
+- jetons par minute (quota "jetons_par_minute") : estimation de chaque requête
+  (texte envoyé / 3 + réponse maximale) ; on attend que la minute glissante ait
+  de la place (marge "par_minute"), et un moteur dont la limite est plus petite
+  que la requête est sauté (sinon 429 assuré) ;
 - erreur 429 : attentes 30 s / 2 min / 10 min, puis pause 24 h et plafond
   abaissé à 70 % de la limite constatée ;
 - sujets interdits par moteur (Mistral : santé, maladies, légalité) ;
@@ -81,7 +85,7 @@ def sauver_quotas(q):
 def etat(q, nom):
     s = q["services"].setdefault(nom, {})
     for k, v in (("requetes", 0), ("jetons", 0), ("minute", []), ("pause_jusqu_a", 0),
-                 ("plafond_appris", None), ("echecs_429", 0), ("semaine", {})):
+                 ("plafond_appris", None), ("echecs_429", 0), ("semaine", {}), ("jetons_minute", [])):
         s.setdefault(k, v)
     return s
 
@@ -102,7 +106,18 @@ def plafonds(moteur, marges, s):
     return pm, pj, delai
 
 
-def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=False):
+def estimer_jetons(messages, max_jetons):
+    """Jetons d'une requête, estimés large : ~3 caractères par jeton (français, JSON) + réponse maximale."""
+    return len(json.dumps(messages, ensure_ascii=False)) // 3 + max_jetons
+
+
+def plafond_jetons(moteur, marges):
+    """Jetons par minute permis après marge (None = pas de limite connue)."""
+    tpm = moteur.get("quota", {}).get("jetons_par_minute")
+    return max(1, int(tpm * marges["par_minute"])) if tpm else None
+
+
+def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=False, estimation=0):
     """Renvoie None si utilisable, sinon la raison (en français)."""
     if not moteur.get("actif", True):
         return "désactivé"
@@ -119,6 +134,9 @@ def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=F
         return f"clé {cle} absente"
     if s["pause_jusqu_a"] > time.time():
         return "en pause après des erreurs 429"
+    pt = plafond_jetons(moteur, marges)
+    if pt and estimation > pt:
+        return f"requête trop longue pour ce moteur (~{estimation} jetons, {pt} par minute permis)"
     _, pj, _ = plafonds(moteur, marges, s)
     if pj is not None and s["requetes"] >= pj:
         return "quota du jour atteint (marge)"
@@ -130,7 +148,7 @@ def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=F
     return None
 
 
-def attendre_debit(moteur, marges, s):
+def attendre_debit(moteur, marges, s, estimation=0):
     pm, _, delai = plafonds(moteur, marges, s)
     maintenant = time.time()
     s["minute"] = [t for t in s["minute"] if t > maintenant - 60]
@@ -138,6 +156,14 @@ def attendre_debit(moteur, marges, s):
         time.sleep(delai - (maintenant - s["minute"][-1]))
     if pm is not None and len(s["minute"]) >= pm:
         time.sleep(max(0, 60 - (time.time() - s["minute"][0])))
+    pt = plafond_jetons(moteur, marges)
+    if pt:  # minute glissante des jetons : attendre que les plus anciennes requêtes sortent de la fenêtre
+        while True:
+            maintenant = time.time()
+            s["jetons_minute"] = [[t, n] for t, n in s["jetons_minute"] if t > maintenant - 60]
+            if not s["jetons_minute"] or sum(n for _, n in s["jetons_minute"]) + estimation <= pt:
+                break
+            time.sleep(max(0.5, 60 - (maintenant - s["jetons_minute"][0][0])))
 
 
 def url_de(moteur):
@@ -213,16 +239,18 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     en_ligne = [m for m in moteurs if not m.get("dernier_recours")]
     recours = [m for m in moteurs if m.get("dernier_recours")]
     raisons = {}
+    estimation = estimer_jetons(messages, max_jetons)
     for moteur in en_ligne + recours:
         nom = moteur["nom"]
         s = etat(q, nom)
-        raison = disponible(moteur, marges, s, sujet, critique, exclure_familles, vision)
+        raison = disponible(moteur, marges, s, sujet, critique, exclure_familles, vision, estimation)
         if raison:
             raisons[nom] = raison
             continue
         for essai, attente in enumerate(marges["attentes_429_s"] + [None]):
-            attendre_debit(moteur, marges, s)
+            attendre_debit(moteur, marges, s, estimation)
             s["minute"].append(time.time())
+            s["jetons_minute"].append([time.time(), estimation])
             s["requetes"] += 1
             sauver_quotas(q)
             try:
@@ -242,6 +270,8 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                 sauver_quotas(q)
                 break
             s["jetons"] += jetons
+            if jetons:  # jetons réels à la place de l'estimation
+                s["jetons_minute"][-1][1] = jetons
             s["echecs_429"] = 0
             sauver_quotas(q)
             return {"texte": texte, "moteur": nom, "modele": moteur["modele"], "famille": moteur.get("famille"), "jetons": jetons}

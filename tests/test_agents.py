@@ -79,6 +79,29 @@ class TestAgent(unittest.TestCase):
             self.a.lancer({}, demander=faux(moteur.AucunMoteur("rien")), racine=self.d.name)
 
 
+class TestJetonsParMinute(unittest.TestCase):
+    """Aiguilleur : limite de jetons par minute (2026-12-13, Groq n'en accepte que 8 000)."""
+    M = {"nom": "x", "actif": True, "quota": {"par_minute": 30, "jetons_par_minute": 8000}}
+    MARGES = {"par_minute": 0.5, "par_jour": 0.7, "inconnu_max_jour": 300, "inconnu_delai_s": 5}
+
+    def s(self):
+        return {"pause_jusqu_a": 0, "requetes": 0, "semaine": {}, "minute": [], "plafond_appris": None, "jetons_minute": []}
+
+    def test_requete_trop_longue_sautee(self):
+        self.assertIn("trop longue", moteur.disponible(self.M, self.MARGES, self.s(), None, False, estimation=5000))
+        self.assertIsNone(moteur.disponible(self.M, self.MARGES, self.s(), None, False, estimation=3000))
+
+    def test_estimation(self):
+        msgs = [{"role": "user", "content": "a" * 3000}]
+        self.assertGreater(moteur.estimer_jetons(msgs, 1024), 2000)
+
+    def test_attente_minute_glissante(self):
+        s = self.s()
+        s["jetons_minute"] = [[0, 3500]]  # vieille requête : hors de la fenêtre, pas d'attente
+        moteur.attendre_debit(self.M, self.MARGES, s, 3000)
+        self.assertEqual(s["jetons_minute"], [])
+
+
 class TestControleCroise(unittest.TestCase):
     def test_aiguilleur_exclut_la_famille(self):
         m = {"nom": "x", "famille": "openai", "actif": True}
