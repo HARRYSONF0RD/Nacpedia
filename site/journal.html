@@ -34,20 +34,29 @@ h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--texte
 .version ul{margin:8px 0 0;padding-left:20px;color:var(--doux);font-size:.93rem}
 .version .avant{margin:8px 0 0;font-size:.9rem;color:var(--doux)}
 .vide{color:var(--doux);font-style:italic}
-/* « Qui a fait quoi » : une carte par IA, rangées par groupe comme l'organigramme */
-.groupe-ia{font:600 1rem Inter,system-ui,sans-serif;color:var(--or);letter-spacing:.06em;text-transform:uppercase;margin:18px 0 8px}
-.grille-ia{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-items:start}
-.carte-ia{background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:12px 14px;box-shadow:0 2px 10px var(--ombre)}
-.carte-ia h4{margin:0;font:600 1.05rem Newsreader,Georgia,serif}
-.carte-ia .role{margin:0;color:var(--doux);font-size:.85rem}
-.carte-ia .resume{margin:6px 0 0;font-size:.85rem;color:var(--doux)}
+/* « Qui a fait quoi » : grille symétrique de 3 colonnes, cartes de même structure et de même hauteur */
+.grille-ia{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:stretch}
+@media (max-width:760px){.grille-ia{grid-template-columns:1fr}}
+.carte-ia{display:flex;flex-direction:column;background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:14px;box-shadow:0 2px 10px var(--ombre);text-align:center}
+.carte-ia .groupe-ia{margin:0 0 6px;font:600 .72rem Inter,system-ui,sans-serif;color:var(--or);letter-spacing:.08em;text-transform:uppercase}
+.carte-ia h4{margin:0;font:600 1.15rem Newsreader,Georgia,serif}
+.carte-ia .role{margin:2px 0 10px;color:var(--doux);font-size:.85rem;min-height:2.4em}
+.chiffres-ia{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--filet);border-bottom:1px solid var(--filet);padding:8px 0;margin:0}
+.chiffres-ia div{display:flex;flex-direction:column;gap:2px}
+.chiffres-ia div+div{border-left:1px solid var(--filet)}
+.chiffres-ia dt{order:2;font-size:.72rem;color:var(--doux);text-transform:uppercase;letter-spacing:.05em}
+.chiffres-ia dd{order:1;margin:0;font-weight:600;font-size:.95rem;overflow-wrap:anywhere}
+.carte-ia ul{flex:1;margin:10px 0 0;padding:0;list-style:none;font-size:.85rem;color:var(--doux);text-align:left}
+.carte-ia li{padding:6px 0;border-bottom:1px dashed var(--filet)}
+.carte-ia li:last-of-type{border-bottom:0}
+.carte-ia li .txt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.carte-ia li.plein .txt{display:block}
+.carte-ia li time{display:block;font-size:.75rem;color:var(--doux);opacity:.8}
+.carte-ia .sans-action{flex:1;margin:10px 0 0;font-size:.85rem;color:var(--doux);font-style:italic}
 .deroule{display:block;margin:4px 0 14px;font:inherit;font-size:.88rem;color:var(--vert);background:none;border:1px solid var(--filet);border-radius:999px;padding:5px 14px;cursor:pointer}
 .deroule:hover,.deroule:focus-visible{border-color:var(--vert);background:var(--fond2)}
-.carte-ia .deroule{margin:8px 0 0;padding:4px 12px;font-size:.85rem}
+.carte-ia .deroule{margin:10px auto 0;padding:4px 12px;font-size:.85rem}
 article[hidden],li[hidden]{display:none}
-.carte-ia button{margin-top:8px;font:inherit;font-size:.85rem;color:var(--vert);background:none;border:1px solid var(--filet);border-radius:999px;padding:4px 12px;cursor:pointer}
-.carte-ia button:hover,.carte-ia button:focus-visible{border-color:var(--vert);background:var(--fond2)}
-.carte-ia ul{margin:8px 0 0;padding-left:18px;font-size:.86rem;color:var(--doux)}
 .carte-ia ul[hidden]{display:none}
 .carte-ia li{margin:4px 0}
 .carte-ia .vote{font-weight:600;color:var(--texte)}
@@ -123,16 +132,19 @@ lire('journal-actions.json').then(j => {
   const el = document.getElementById('ia');
   const agents = j.agents || [];
   if (!agents.length) { el.innerHTML = '<p class="vide">Aucune action d\'agent pour l\'instant.</p>'; return; }
-  const groupes = [];
-  for (const a of agents) { let g = groupes.find(x => x.nom === a.groupe); if (!g) groupes.push(g = {nom: a.groupe, agents: []}); g.agents.push(a); }
-  el.innerHTML = groupes.map(g => `<h3 class="groupe-ia">${echap(g.nom)}</h3><div class="grille-ia">${g.agents.map((a, i) => {
-    const resume = a.taches ? `${a.taches} tâche(s), ${a.reussies} réussie(s)${a.moteurs.length ? ' · moteur : ' + a.moteurs.map(echap).join(', ') : ''}` : 'Pas encore de tâche enregistrée';
-    const liste = a.actions.map(x => `<li><time datetime="${echap(x.date)}">${x.date ? dateFr(x.date) : ''}</time> — ${x.type === 'vote' ? echap(x.texte).replace(/^Vote (OUI|NON|VETO)/, '<span class="vote">Vote $1</span>') : echap(x.texte)}</li>`).join('');
-    return `<article class="carte-ia"><h4>${echap(a.nom)}</h4><p class="role">${echap(a.role)}</p><p class="resume">${resume}</p>`
-      + (a.actions.length ? `<ul class="actions-ia">${liste}</ul>` : '')
+  // Rangées de 3 : les groupes de 3 agents d'abord (Chercher, Contrôler), puis les agents seuls ensemble
+  const taille = {}; agents.forEach(a => taille[a.groupe] = (taille[a.groupe] || 0) + 1);
+  const ordre = agents.map((a, i) => [a, i]).sort((x, y) => (taille[y[0].groupe] >= 3) - (taille[x[0].groupe] >= 3) || x[1] - y[1]).map(x => x[0]);
+  el.innerHTML = `<div class="grille-ia">${ordre.map(a => {
+    const chiffres = [['Tâches', a.taches || 0], ['Réussies', a.reussies || 0], ['Moteur', a.moteurs.length ? a.moteurs.map(echap).join(', ') : '—']]
+      .map(([n, v]) => `<div><dt>${n}</dt><dd>${v}</dd></div>`).join('');
+    const liste = a.actions.map(x => `<li><time datetime="${echap(x.date)}">${x.date ? dateFr(x.date) : ''}</time><span class="txt" title="Cliquer pour lire en entier">${x.type === 'vote' ? echap(x.texte).replace(/^Vote (OUI|NON|VETO)/, '<span class="vote">Vote $1</span>') : echap(x.texte)}</span></li>`).join('');
+    return `<article class="carte-ia"><p class="groupe-ia">${echap(a.groupe)}</p><h4>${echap(a.nom)}</h4><p class="role">${echap(a.role)}</p><dl class="chiffres-ia">${chiffres}</dl>`
+      + (a.actions.length ? `<ul class="actions-ia">${liste}</ul>` : '<p class="sans-action">Aucune action notée pour l\'instant.</p>')
       + '</article>';
-  }).join('')}</div>`).join('') + `<p class="avant">Mis à jour le ${dateFr(j.mis_a_jour)}.</p>`;
-  el.querySelectorAll('.actions-ia').forEach(ul => replier(ul, 2));  // 2 dernières actions, le reste à la flèche
+  }).join('')}</div><p class="avant">Mis à jour le ${dateFr(j.mis_a_jour)}.</p>`;
+  el.querySelectorAll('.actions-ia').forEach(ul => replier(ul, 2));
+  el.addEventListener('click', e => { const s = e.target.closest('.txt'); if (s) s.parentElement.classList.toggle('plein'); });  // 2 dernières actions, le reste à la flèche
 }).catch(() => { document.getElementById('ia').innerHTML = '<p class="vide">Les actions des agents n\'ont pas pu être chargées.</p>'; });
 
 // journal-charte.json : [{version, date, regle, avant, apres, vote, raison}] (le plus récent en premier)
