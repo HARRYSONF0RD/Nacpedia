@@ -127,7 +127,7 @@
   "tests/test_rapport.py": "41c457ab2d952ef24a4e57ecdb70e7dc9a8cbf7119f09efc853b1ed89a5478e7",
   "tests/test_retour.py": "e00762baa704aefcee46f0e74334db4e87ba97f0b77b8dcb6928a8033c7f6237",
   "tests/test_seance.py": "62020635f20852eda0e8f85d1f291a68ea5592ef8c7de223e0d1516c6b617158",
-  "tests/test_session.py": "c04e4130f750c83fb67a23dd6b04c0e930c51d711fad9a149839aa25ee641e08",
+  "tests/test_session.py": "243fc7cce1bb7b5f00d758fdfbaace8d2339477c7a8a57879fdb4a0403a8dc61",
   "tests/test_stats.py": "f74f48d6713a8de8c075929c036be7691cf9530baf26e9720a5c4e0025c0c880",
   "tests/test_validateur.py": "d328b3c05f250ad74a2b3bb0fbd1829a52137e0f90479eb89c6f7ee3ce5221bc",
   "tests/test_votants.py": "0050cf64cbeba8dd05b54faa3e6e4133e133dcef064da1d0ddfbaedfb111fcb2"
