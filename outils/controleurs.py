@@ -21,7 +21,9 @@ import validateur  # noqa: E402
 TEXTE = {"type": "string", "minLength": 1}
 GRAVITE = {"enum": ["bloquante", "mineure"]}
 CHAMPS_SANS_PREUVE = {"nomScientifique", "nomCommun", "accroche", "id", "sources", "preuves", "redigePar", "miseAJour",
-                      "photos", "photo", "alt", "filtres", "acces", "regne", "categorie", "famille", "genre"}
+                      "photos", "photo", "alt", "filtres", "acces", "regne", "categorie", "famille", "genre",
+                      # remplis par script, jamais par l'IA : structure du fichier, légalité (Species+, Légifrance)
+                      "type", "milieu", "legalite", "image", "photosSecondaires"}
 
 VERIFICATEUR = Agent("verificateur", "ALÉTHEIA", {
     "type": "object", "required": ["verdicts"], "additionalProperties": False,
@@ -92,6 +94,10 @@ def regles_gardien(fiche, fichier):
     return alertes
 
 
+def _ecart_photo(e):
+    return e.code in ("B13", "B14", "B15") or (e.code in ("B01", "B02") and e.message.rstrip().endswith((": image", ": photosSecondaires")))
+
+
 def _bloquantes(liste):
     return [x for x in liste if x.get("gravite") == "bloquante"]
 
@@ -105,9 +111,10 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     orphelins = champs_orphelins(fiche, appuis)
     raisons += [f"ALÉTHEIA (script) : champ sans fait à l'appui : {c}" for c in orphelins]
     ecarts = validateur.valider(fiche, fichier, strict=True)
-    # Les photos (B13-B15) sont choisies APRÈS les contrôleurs par HÉLIOS et revalidées par IRIS avant publication.
+    # Les photos (image, photosSecondaires, B13-B15) sont choisies APRÈS les contrôleurs par HÉLIOS et revalidées
+    # par IRIS avant publication.
     raisons += [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in ecarts
-                if e.gravite in ("critique", "erreur") and e.code not in ("B13", "B14", "B15")]
+                if e.gravite in ("critique", "erreur") and not _ecart_photo(e)]
     alertes = regles_gardien(fiche, fichier)
     raisons += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in alertes]
     # --- Agents ensuite (un contrôleur qui ne peut pas répondre bloque : pas de réponse = pas d'accord) ---

@@ -9,6 +9,7 @@ Les scripts de ce fichier (sans IA) encadrent chaque agent : numérotation des f
 (règle 3.7), contrôle croisé (3.8 : THÉMIS n'utilise pas la famille de modèle d'ARGOS), champs imposés par script
 (redigePar, miseAJour), appuis qui citent des faits inexistants = refus.
 """
+import json
 import re
 import sys
 from datetime import date
@@ -68,7 +69,15 @@ def nombres_presents(valeur, extrait):
 
 
 # Champs que l'agent n'a jamais le droit d'écrire : décidés par script ou par le conseil.
-INTERDITS_AU_REDACTEUR = ("acces", "redigePar", "miseAJour", "sources", "preuves", "id")
+INTERDITS_AU_REDACTEUR = ("acces", "redigePar", "miseAJour", "sources", "preuves", "id", "legalite")
+
+
+def vocabulaire(regne):
+    """Valeurs permises (reference/schema-fiches.json) données à CADMOS, puis imposées par script."""
+    sch = json.loads((Path(__file__).resolve().parent.parent / "reference" / "schema-fiches.json").read_text(encoding="utf-8"))
+    groupes = {g: v["tags"] for g, v in sch["filtres"].items() if isinstance(v, dict) and ("*" in v["regnes"] or regne in v["regnes"])}
+    return {"niveauDifficulte": sch["niveauDifficulte"], "filtres_par_groupe": groupes,
+            "groupes_obligatoires": sch["filtresObligatoires"].get(regne, [])}
 
 
 def chercher(entree, **k):
@@ -110,7 +119,8 @@ def extraire(espece, champs, pages, **k):
 def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
     """faits = faits acceptés d'extraire(). modele_fiche = une fiche existante du même règne (format à suivre).
     Les appuis qui citent un fait inexistant font échouer la rédaction (ErreurAgent)."""
-    r = REDACTEUR.lancer({"espece": espece, "faits": faits, "format_a_suivre": modele_fiche}, **k)
+    voc = vocabulaire(modele_fiche.get("regne"))
+    r = REDACTEUR.lancer({"espece": espece, "faits": faits, "format_a_suivre": modele_fiche, "vocabulaire": voc}, **k)
     connus = {f["id"] for f in faits}
     inconnus = sorted({i for a in r["sortie"]["appuis"] for i in a["faits"] if i not in connus})
     if inconnus:
@@ -118,6 +128,15 @@ def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
     fiche = r["sortie"]["fiche"]
     for cle in INTERDITS_AU_REDACTEUR:
         fiche.pop(cle, None)
+    # Vocabulaire fermé imposé par script : un tag ou un niveau hors liste est retiré (et noté), jamais corrigé au hasard.
+    permis = {t for tags in voc["filtres_par_groupe"].values() for t in tags}
+    hors = [t for t in fiche.get("filtres") or [] if t not in permis]
+    if isinstance(fiche.get("filtres"), list):
+        fiche["filtres"] = [t for t in dict.fromkeys(fiche["filtres"]) if t in permis]
+    if "niveauDifficulte" in fiche and fiche["niveauDifficulte"] not in voc["niveauDifficulte"]:
+        hors.append(f"niveauDifficulte={fiche.pop('niveauDifficulte')}")
+    if hors:
+        r["sortie"].setdefault("manques", []).extend(f"hors vocabulaire : {h}" for h in hors)
     # Sources et preuves construites par script à partir des faits cités (l'agent ne peut pas en inventer).
     par_fait = {f["id"]: f for f in faits}
     sources, ids_par_url = [], {}

@@ -26,6 +26,7 @@ Utilisation :
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -199,6 +200,8 @@ def appeler(moteur, messages, max_jetons, temperature, delai_max=120):
         texte = rep["choices"][0]["message"]["content"]
     except (KeyError, IndexError, TypeError):
         raise ErreurMoteur("réponse illisible : " + json.dumps(rep)[:300])
+    # Certains modèles (Gemma) écrivent leur réflexion avant la réponse : elle est retirée.
+    texte = re.sub(r"<(thought|think)>.*?</\1>", "", texte or "", flags=re.S).strip()
     jetons = (rep.get("usage") or {}).get("total_tokens", 0)
     return texte, jetons, limites
 

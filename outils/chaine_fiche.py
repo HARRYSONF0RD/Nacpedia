@@ -29,7 +29,39 @@ from agent import ErreurAgent  # noqa: E402
 BROUILLONS = "etat/brouillons"
 FAITS_MIN = 6           # moins de faits prouvés = pas de rédaction
 SOURCES_MAX = 10
-TEXTE_PAGE_MAX = 1800   # caractères par page envoyés à ARIANE (limite de 8 000 jetons par minute chez Groq)
+TEXTE_PAGE_MAX = 6000   # caractères par page envoyés à ARIANE (Gemini Flash Lite : 250 000 jetons/min ; un moteur trop
+                        # petit pour la requête, comme Groq à 8 000 jetons/min, est sauté par l'Aiguilleur)
+ARRETE_2018 = {"nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
+               "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"}
+REGLEMENT_338 = {"nom": "EUR-Lex — règlement (CE) n° 338/97 (commerce des espèces de faune et de flore sauvages)",
+                 "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338"}
+
+
+def legalite_par_script(nom, fichier, speciesplus=None):
+    """Bloc `legalite` rempli sans IA : CITES et annexes UE lues sur Species+, statut France déduit seulement dans le cas
+    simple (poisson ou plante, ni CITES ni annexe UE). Sinon statut None : la fiche est refusée et un humain tranche.
+    Renvoie (legalite, sources) ; sources = [{"nomSite", "lien", "rang"}]."""
+    sp = (speciesplus or apis.speciesplus)(nom)
+    annexe = str(sp.get("annexe_cites") or "Non listée").split("/")[0].strip()
+    annexe = annexe if annexe in ("I", "II", "III") else ("Non listée" if annexe.lower().startswith("non") or not annexe else None)
+    ue = str(sp.get("annexe_ue") or "—").split(",")[0].strip()
+    ue = ue if ue in ("A", "B", "C", "D") else "—"
+    simple = annexe == "Non listée" and ue == "—" and fichier in ("poisson", "plantes")
+    leg = {
+        "restrictions": [],
+        "france": {"statut": "Libre" if simple else None, "source": ARRETE_2018},
+        "cites": {"annexe": annexe, "annexeUE": ue, "source": sp["source"]},
+        "ailleurs": ("Légale à notre connaissance : espèce non inscrite à la CITES ni aux annexes du règlement (CE) 338/97."
+                     if simple else "À vérifier : espèce inscrite à la CITES ou aux annexes UE."),
+        "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
+        "avertissement": ("Vérification automatique limitée à la CITES, aux annexes du règlement (CE) 338/97 (Species+) et à "
+                          "l'arrêté français du 8 octobre 2018. La liste UE des espèces exotiques envahissantes (règlement "
+                          "1143/2014) et les règles locales ne sont pas vérifiées ici."),
+    }
+    sources = [{"nomSite": "speciesplus.net", "lien": sp["source"]["lien"], "rang": "A"},
+               {"nomSite": "legifrance.gouv.fr", "lien": ARRETE_2018["lien"], "rang": "A"},
+               {"nomSite": "eur-lex.europa.eu", "lien": REGLEMENT_338["lien"], "rang": "A"}]
+    return leg, sources
 
 
 def _api(nom):
@@ -145,6 +177,18 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             fiche["famille"] = g["family"]
         if not fiche.get("genre"):
             fiche["genre"] = g.get("genus") or nom.split()[0]
+        # Légalité : par script, depuis Species+ / Légifrance / EUR-Lex (jamais rédigée par l'IA).
+        try:
+            leg, srcs = legalite_par_script(nom, fichier, o.get("speciesplus"))
+            fiche["legalite"] = leg
+            infos = fiche.setdefault("sources", {}).setdefault("informations", [])
+            ids = []
+            for s in srcs:
+                ids.append(f"src-{len(infos) + 1}")
+                infos.append({"id": ids[-1], **s})
+            fiche.setdefault("preuves", {})["legalite"] = ids
+        except Exception as e:  # noqa: BLE001 — sans Species+, la légalité reste vide et le Validateur refuse
+            rapport["etapes"]["legalite"] = {"erreur": str(e)[:200]}
         rapport["fiche"] = fiche
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
         # 6. Contrôleurs (veto)

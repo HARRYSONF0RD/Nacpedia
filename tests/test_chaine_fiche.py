@@ -107,3 +107,20 @@ class TestChaine(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestLegaliteParScript(unittest.TestCase):
+    """Légalité remplie sans IA (2026-12-13) : CITES/UE par Species+, France seulement dans le cas simple."""
+    SRC = {"nom": "Species+", "lien": "https://speciesplus.net/species#/taxon_concepts/1/legal"}
+
+    def test_poisson_non_liste(self):
+        leg, srcs = ch.legalite_par_script("Nannostomus eques", "poisson",
+                                                     lambda n: {"annexe_cites": "Non listée", "annexe_ue": "—", "source": self.SRC})
+        self.assertEqual((leg["france"]["statut"], leg["cites"]["annexe"], leg["cites"]["annexeUE"]), ("Libre", "Non listée", "—"))
+        self.assertEqual(len({s["nomSite"] for s in srcs}), 3)
+
+    def test_espece_cites_laissee_a_un_humain(self):
+        leg, _ = ch.legalite_par_script("X y", "terrarium",
+                                                  lambda n: {"annexe_cites": "II", "annexe_ue": "B", "source": self.SRC})
+        self.assertIsNone(leg["france"]["statut"])
+        self.assertEqual((leg["cites"]["annexe"], leg["cites"]["annexeUE"]), ("II", "B"))
