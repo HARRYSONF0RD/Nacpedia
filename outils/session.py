@@ -151,7 +151,10 @@ def t_fiche(ctx):
     # au plus 2 fiches de plus, écrites avec leur raison ; le plafond lui-même ne change pas.
     exc = (ctx["config"].get("exceptions_semaine") or {}).get(f"{semaine[0]}-W{semaine[1]:02d}") or {}
     # Au-delà de 2 essais de plus : une décision écrite du fondateur par essai (« decisions_supplementaires »), 5 au plus.
-    permis = min(2 + len([d for d in exc.get("decisions_supplementaires") or [] if str(d).strip()]), 5)
+    # Phase de débogage déclarée par écrit par le fondateur (« phase_deboguage ») : plus de maximum de 5 (2026-12-13).
+    permis = 2 + len([d for d in exc.get("decisions_supplementaires") or [] if str(d).strip()])
+    if not str(exc.get("phase_deboguage") or "").strip():
+        permis = min(permis, 5)
     plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), permis)
     if len(fait) >= plafond:
         return f"rien à faire : {len(fait)} fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"

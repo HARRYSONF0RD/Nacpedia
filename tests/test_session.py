@@ -84,7 +84,8 @@ class TestSession(unittest.TestCase):
         for semaine, exc in (cfg.get("exceptions_semaine") or {}).items():  # exception du fondateur : 2 de plus au maximum, avec raison
             # au-delà de 2 : une décision écrite du fondateur par essai supplémentaire, 5 au plus (2026-12-13)
             decisions = [d for d in exc.get("decisions_supplementaires") or [] if str(d).strip()]
-            self.assertLessEqual(exc["en_plus"], min(2 + len(decisions), 5), semaine)
+            maxi = 2 + len(decisions) if str(exc.get("phase_deboguage") or "").strip() else min(2 + len(decisions), 5)
+            self.assertLessEqual(exc["en_plus"], maxi, semaine)
             self.assertTrue(exc.get("raison"), semaine)
 
 
