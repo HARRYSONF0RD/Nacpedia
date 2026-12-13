@@ -166,8 +166,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 10,
-   "reussies": 10,
+   "taches": 11,
+   "reussies": 11,
    "moteurs": [
     "gemini",
     "groq",
@@ -180,8 +180,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 46,
-   "reussies": 44,
+   "taches": 54,
+   "reussies": 52,
    "moteurs": [
     "gemini",
     "workers-ai",
@@ -364,8 +364,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 8,
-   "reussies": 8,
+   "taches": 9,
+   "reussies": 9,
    "moteurs": [
     "gemini",
     "groq",
@@ -379,8 +379,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 6,
-   "reussies": 6,
+   "taches": 7,
+   "reussies": 7,
    "moteurs": [
     "workers-ai"
    ],
@@ -391,8 +391,8 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 21,
-   "reussies": 18,
+   "taches": 28,
+   "reussies": 24,
    "moteurs": [
     "groq",
     "workers-ai"
@@ -555,8 +555,8 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 8,
-   "reussies": 8,
+   "taches": 9,
+   "reussies": 9,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -714,8 +714,8 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 8,
-   "reussies": 8,
+   "taches": 9,
+   "reussies": 9,
    "moteurs": [
     "workers-ai",
     "groq"
