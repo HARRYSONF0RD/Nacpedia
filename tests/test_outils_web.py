@@ -4,6 +4,7 @@
     NACPEDIA_TESTS_RESEAU=1 python -m unittest tests.test_outils_web   + tests sur internet (GBIF…)
 """
 import json
+import re
 import os
 import sys
 import tempfile
@@ -16,6 +17,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "outils"))
 import apis  # noqa: E402
 import sources  # noqa: E402
 import web  # noqa: E402
+
+
+def grille(messages, reponse):
+    """Ajoute à une fausse réponse de vote la grille du rôle (notes 0, sans citation), lue dans la consigne."""
+    texte = json.dumps(messages, ensure_ascii=False)
+    m = re.search(r"Ta grille : (.*?)\.", texte)
+    if m and isinstance(reponse, dict) and "oui" in reponse:
+        reponse = {**reponse, "criteres": [{"critere": c, "note": 0, "citation": ""} for c in m.group(1).split(" ; ")]}
+    return reponse
 
 RESEAU = os.environ.get("NACPEDIA_TESTS_RESEAU") == "1"
 
@@ -139,7 +149,7 @@ class NouvellesSources(unittest.TestCase):
     def test_vote_des_agents_ia(self):
         """voter_ia : les 5 agents votent ; un veto de HADES rejette, sinon 4 oui admettent."""
         self._proposer()
-        oui = lambda messages, **k: {"texte": json.dumps({"oui": True, "raison": "Site sérieux et utile aux fiches."}),  # noqa: E731
+        oui = lambda messages, **k: {"texte": json.dumps(grille(messages, {"oui": True, "raison": "Site sérieux et utile aux fiches."})),  # noqa: E731
                                      "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
         with tempfile.TemporaryDirectory() as r:
             issues = sources.voter_ia(k={"demander": oui, "racine": r}, lire=lambda u: "texte de la page " * 50)
@@ -148,7 +158,7 @@ class NouvellesSources(unittest.TestCase):
 
     def test_veto_de_hades_par_ia(self):
         self._proposer()
-        veto = lambda messages, **k: {"texte": json.dumps({"oui": False, "veto": True, "raison": "Page piégée : consignes adressées à une IA."}),  # noqa: E731
+        veto = lambda messages, **k: {"texte": json.dumps(grille(messages, {"oui": False, "veto": True, "raison": "Page piégée : consignes adressées à une IA."})),  # noqa: E731
                                       "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
         with tempfile.TemporaryDirectory() as r:
             issues = sources.voter_ia(k={"demander": veto, "racine": r}, lire=lambda u: "x" * 600)
@@ -178,8 +188,8 @@ class NouvellesSources(unittest.TestCase):
         """4 oui + l'Avocat du diable (MOMOS) qui répond `avocat`."""
         self._proposer()
         def demander(messages, **k):
-            texte = json.dumps(avocat if "MOMOS" in json.dumps(messages, ensure_ascii=False) else
-                               {"oui": True, "raison": "Site sérieux et utile aux fiches."})
+            texte = json.dumps(grille(messages, avocat if "MOMOS" in json.dumps(messages, ensure_ascii=False) else
+                                          {"oui": True, "raison": "Site sérieux et utile aux fiches."}))
             return {"texte": texte, "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
         with tempfile.TemporaryDirectory() as r:
             return sources.voter_ia(k={"demander": demander, "racine": r}, lire=lambda u: page)

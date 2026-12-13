@@ -121,6 +121,42 @@ def competences(fonction):
     return "\n\n".join(textes)
 
 
+# Diversité des moteurs dans les votes (décision du fondateur du 2026-12-13) : des votants de même importance ne
+# doivent pas être le même modèle déguisé. Chaque votant reçoit une famille imposée, à tour de rôle (parts égales ;
+# le décalage change d'un vote à l'autre) ; si cette famille est épuisée (quotas), repli sur une autre, noté.
+FAMILLES_VOTE = ("google", "openai", "meta")
+
+
+def familles_vote(n, cle=""):
+    import hashlib
+    d = int(hashlib.sha256(str(cle).encode("utf-8")).hexdigest(), 16) % len(FAMILLES_VOTE)
+    return [FAMILLES_VOTE[(i + d) % len(FAMILLES_VOTE)] for i in range(n)]
+
+
+def _toutes_familles():
+    try:
+        return {m.get("famille") for m in json.loads((RACINE / "config" / "moteurs.json").read_text(encoding="utf-8"))["moteurs"]}
+    except (OSError, ValueError, KeyError):
+        return set(FAMILLES_VOTE)
+
+
+def lancer_en_famille(agent, entree, famille, **k):
+    """Lance l'agent sur un moteur de la famille imposée ; si elle n'est pas disponible, repli (r["repli"] = True)."""
+    autres = tuple(f for f in _toutes_familles() | set(FAMILLES_VOTE) if f and f != famille)
+    exclues = tuple(k.pop("exclure_familles", ()) or ())
+    try:
+        r = agent.lancer(entree, exclure_familles=exclues + autres, **k)
+        return {**r, "famille_imposee": famille, "repli": False}
+    except ErreurAgent:
+        r = agent.lancer(entree, exclure_familles=exclues, **k)
+        return {**r, "famille_imposee": famille, "repli": True}
+
+
+IDENTITE_VOTE = ("\n\nTON IDENTITÉ DE VOTANT : tu juges UNIQUEMENT depuis ton rôle et tes propres critères ci-dessus, "
+                 "comme si tu étais seul. Ne cherche pas l'avis « moyen » ni ce que voteraient les autres ; un désaccord "
+                 "argumenté vaut mieux qu'un accord de façade. Cite dans ta raison le critère de ton rôle qui a décidé ton vote.")
+
+
 class Agent:
     def __init__(self, fonction, nom, schema, consigne=None, sujet=None, critique=False, max_jetons=2048, temperature=0.2):
         self.fonction, self.nom, self.schema = fonction, nom, schema

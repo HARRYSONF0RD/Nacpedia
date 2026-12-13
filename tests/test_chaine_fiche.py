@@ -153,7 +153,7 @@ class TestChampsSansSources(unittest.TestCase):
                      {"id": "src-3", "lien": "https://www.fishipedia.fr/a"}, {"id": "src-4", "lien": "https://fr.wikipedia.org/a"},
                      {"id": "src-5", "lien": "https://en.wikipedia.org/a"}]},
                  "preuves": {"parametresEau.temperature": ["src-1", "src-2", "src-3"],
-                             "parametresEau.pH": ["src-3", "src-4", "src-5"]}}  # Wikipédia FR + EN = 1 organisme (B) + Fishipedia (C) = 5/6
+                             "parametresEau.pH": ["src-4", "src-5"]}}  # Wikipédia FR + EN = 1 seul organisme de rang B = 1/2
         appuis = [{"champ": "parametresEau.temperature", "faits": ["F1"]}, {"champ": "parametresEau.pH", "faits": ["F2"]}]
         with tempfile.TemporaryDirectory() as d:
             gardes, manques = ch.affaiblir(fiche, "poisson", appuis, racine=d)
@@ -161,7 +161,7 @@ class TestChampsSansSources(unittest.TestCase):
             self.assertEqual(fiche["parametresEau"]["pH"], ch.controleurs.NON_PRECISE)
             self.assertNotIn("parametresEau.pH", fiche["preuves"])
             self.assertEqual([a["champ"] for a in gardes], ["parametresEau.temperature"])
-            self.assertEqual(manques[0]["organismes"], ["Wikimedia", "fishipedia.fr"])
+            self.assertEqual(manques[0]["organismes"], ["Wikimedia"])
             import session
             etat = session.deposer_manques(d)
             self.assertEqual(etat, "reçue")

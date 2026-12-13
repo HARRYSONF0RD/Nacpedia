@@ -206,6 +206,8 @@ def fin_essais(jour=None, racine=RACINE, mesure=None):
                 cfg[r["cle"]] = dem["avant"]
                 _ecrire(chemin, cfg)
             dem["statut"] = "annulé après essai"
+            import votants
+            votants.issue(f"amendement {dem['id']}", f"annulé après essai : erreurs {dem.get('erreurs_avant')} -> {apres}", racine=racine)
             issues[dem["id"]] = "retour"
         else:
             dem["statut"] = "confirmé"
@@ -258,14 +260,20 @@ def voter_ia(k=None, racine=RACINE):
                    "origine_du_fondateur": r["origine"], "raison": dem["raison"], "auteur": dem["auteur"]}
         statut = "au vote"
         tous = {**{n: f for n, f in const["votants"].items() if n != dem["auteur"]}, **const["veto"]}
+        from agent import familles_vote, lancer_en_famille, IDENTITE_VOTE
+        import votants
+        familles = dict(zip(tous, familles_vote(len(tous), dem["id"])))
         for nom, fonction in tous.items():
             if nom in dem["votes"] or statut != "au vote":
                 continue
             role = "Tu es HADES : tu as un droit de veto (`veto` vrai) si le changement est dangereux." if nom in const["veto"] else f"Tu es {nom}."
             try:
-                v = Agent(fonction, nom, SCHEMA, consigne=role + "\n\n" + CONSIGNE, critique=True).lancer(dossier, **(k or {}))["sortie"]
+                v = lancer_en_famille(Agent(fonction, nom, SCHEMA, consigne=role + "\n\n" + CONSIGNE + IDENTITE_VOTE, critique=True),
+                                      {**dossier, "ta_memoire": votants.memoire(fonction, racine)}, familles[nom], **(k or {}))["sortie"]
             except ErreurAgent:
                 continue
+            votants.se_souvenir(fonction, f"amendement {dem['id']}", f"{'oui' if v['oui'] else 'non'} : {dem['reglage']} {dem['avant']} -> {dem['valeur']}",
+                                v["raison"], racine=racine)
             statut = voter(dem["id"], nom, v["oui"], v["raison"], veto=bool(v.get("veto")) and nom in const["veto"], racine=racine)
         issues[dem["id"]] = statut
     return issues

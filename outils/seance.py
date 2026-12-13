@@ -9,6 +9,7 @@ Les idées déposées dans la boîte de PHÉMÉ (agents et visiteurs, outils/phe
 pré-vote ; un auteur ne note ni ne vote jamais sa propre idée (outils/conseil.py).
 Le planning (CHRONOS) et le plan technique (DÉDALE) viennent après, sur les seules idées retenues.
 """
+import json
 import sys
 from pathlib import Path
 
@@ -92,11 +93,14 @@ def seance(contexte, k=None, racine=RACINE):
         return {**pv, "etat": "annulée", "raison": "trop peu d'idées"}
     # 2. Pré-vote croisé
     prevotes = []
+    from agent import familles_vote, lancer_en_famille, IDENTITE_VOTE
+    fam_pre = dict(zip(IDEATEURS, familles_vote(len(IDEATEURS), "prevote")))
     for role, (fonction, nom) in IDEATEURS.items():
         autres = [{"id": i["id"], "titre": i["titre"], "type": i["type"], "but": i["but"]} for i in pv["idees"]
                   if role not in conseil.auteurs_de(i)]
         try:
-            r = _agent(fonction, nom, SCHEMA_PREVOTE, consigne=CONSIGNE_PREVOTE).lancer({"idees": autres}, **k)
+            r = lancer_en_famille(_agent(fonction, nom, SCHEMA_PREVOTE, consigne=CONSIGNE_PREVOTE + IDENTITE_VOTE),
+                                  {"idees": autres}, fam_pre[role], **k)
             prevotes += [{"votant": role, "idee": n["idee"], "note": n["note"]} for n in r["sortie"]["notes"]]
         except ErreurAgent as e:
             pv.setdefault("absents", []).append(f"{nom} (pré-vote) : {e}")
@@ -111,14 +115,23 @@ def seance(contexte, k=None, racine=RACINE):
     # 4. Votes
     votes = {i["id"]: [] for i in au_vote}
     dossier = [{**i, "objection": pv["objections"].get(i["id"])} for i in au_vote]
+    fam_vote = dict(zip(VOTANTS, familles_vote(len(VOTANTS), "vote")))
     for role, (fonction, nom) in VOTANTS.items():
         # Un auteur ne reçoit même pas ses propres idées à noter (et son vote serait ignoré par le calcul).
         a_noter = [i for i in dossier if role not in conseil.auteurs_de(i)]
         if not a_noter:
             continue
         try:
-            r = _agent(fonction, nom, SCHEMA_VOTES, consigne=_consigne_role(fonction, CONSIGNE_VOTE.format(role=role))).lancer(
-                {"stats": contexte.get("stats"), "idees": a_noter}, **k)
+            import votants
+            # Chacun sa fonction : les chiffres de fréquentation vont à ceux dont c'est le métier (Analyste, Stratège).
+            entree = {"idees": a_noter, "ta_memoire": votants.memoire(fonction, racine)}
+            if role in ("Analyste", "Stratège"):
+                entree["stats"] = contexte.get("stats")
+            r = lancer_en_famille(_agent(fonction, nom, SCHEMA_VOTES, consigne=_consigne_role(fonction, CONSIGNE_VOTE.format(role=role)) + IDENTITE_VOTE),
+                                  entree, fam_vote[role], **k)
+            for v in r["sortie"]["votes"][:5]:
+                votants.se_souvenir(fonction, f"idée {v['idee']}", "règles d'or respectées" if v.get("regles_or") else "règles d'or en cause",
+                                    json.dumps(v.get("notes"), ensure_ascii=False), racine=racine)
         except ErreurAgent as e:
             pv.setdefault("absents", []).append(f"{nom} (vote) : {e}")
             continue

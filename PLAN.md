@@ -471,3 +471,9 @@ Rang A = scientifique ou officiel (obligatoire pour santé, alimentation, régle
 ### Session de cohérence des propos (ajout du 2026-12-13, demande du fondateur)
 - Chaque samedi (après le conseil), `outils/coherence.py` : un script repère les contradictions possibles (fiches d'un même genre aux fourchettes de température ou de pH disjointes ; texte « débutant/facile » contre niveau élevé ; pages du site contre `regles/regles-or.md`) ; LYNCÉE en examine au plus 6 par nuit, citations revérifiées par script ; les contradictions confirmées vont au registre `etat/coherence.json` et deviennent l'idée de correction de LYNCÉE chez PHÉMÉ. Réexamen d'un même cas après 8 semaines.
 - **Transitions localisées** (règle de design) : `site/deroulants.js`, chargé par `theme.js` sur toutes les pages, anime tout `<details>`, tout panneau `hidden` piloté par `aria-controls`, les listes dépliées du portail et les fenêtres.
+
+### Identité des votants (ajout du 2026-12-13, demande du fondateur)
+- **Chacun sa fonction** : dossier propre au rôle, construit par script (`sources.dossier_role` : commerce/piège pour HADES, organisme et références pour l'Évaluateur, chiffres pour le Vérificateur, santé pour le Gardien, vue d'ensemble + constats pour l'Avocat ; au conseil, les statistiques seulement à l'Analyste et au Stratège).
+- **Grille du rôle** (`outils/votants.py`) : critères notés 0 à 3 avec citation de son dossier ; le votant décide lui-même oui ou non ; une citation introuvable annule le vote (revote à la séance suivante).
+- **Mémoire limitée** : 20 souvenirs gardés, 8 envoyés, 1 500 caractères au plus ; ce que sont devenus ses votes (source suspendue, amendement annulé) y est noté.
+- **Moteurs** : familles imposées à tour de rôle (google, openai, meta) avec repli noté (`agent.lancer_en_famille`), jamais une dépendance.

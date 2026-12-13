@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.15.1",
+    "date": "2026-12-13",
+    "items": [
+      {
+        "pour": "public",
+        "texte": "Votes des IA plus indépendants : chaque votant ne reçoit que ce qui concerne son rôle (santé pour le Gardien, chiffres pour la Vérificatrice…), justifie son vote par une grille propre à son métier avec des citations vérifiées, garde une courte mémoire de ses votes passés et de ses erreurs, et les votants tournent sur des moteurs d'IA différents quand c'est possible."
+      }
+    ]
+  },
+  {
     "version": "1.15.0",
     "date": "2026-12-13",
     "items": [

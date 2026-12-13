@@ -290,12 +290,13 @@ def voter(domaine, votant, oui, raison, veto=False, objet="admission", constitut
 AGENTS_VOTANTS = {"HADES": ("hades", "HADES"), "Avocat du diable": ("avocat", "MOMOS"),
                   "Évaluateur": ("evaluateur", "THÉMIS"), "Vérificateur": ("verificateur", "ALÉTHEIA"),
                   "Gardien": ("gardien", "ASCLÉPIOS")}
-SCHEMA_VOTE = {"type": "object", "required": ["oui", "raison"], "additionalProperties": False,
+SCHEMA_VOTE = {"type": "object", "required": ["oui", "raison", "criteres"], "additionalProperties": False,
                "properties": {"oui": {"type": "boolean"}, "veto": {"type": "boolean"},
                               "raison": {"type": "string", "minLength": 15, "maxLength": 400},
                               "rang": {"type": "string", "enum": ["A", "B", "C"]},
                               "regle": {"type": "string", "enum": list(REGLES_OR_SOURCES)},
-                              "preuve": {"type": "string", "maxLength": 200}}}
+                              "preuve": {"type": "string", "maxLength": 200},
+                              "criteres": {"type": "array"}}}
 CONSIGNE_VOTE = """VOTE SUR UNE SOURCE. Un domaine demande à entrer dans la liste blanche de Nacpedia (sources qui comptent pour
 prouver les fiches) ou à en sortir. Tu reçois la demande, les constats du contrôle par script et le début de 3 pages
 d'exemple. Vote `oui` seulement si le site est sérieux et utile pour les fiches (informations exactes, organisme
@@ -328,6 +329,58 @@ Juge sur les pages reçues et la note d'admission, jamais sur ce que tu crois sa
 (Un retrait éventuel se demande à part : ici, seulement le rang.)"""
 
 
+# --- Identité des votants (décision du fondateur du 2026-12-13) : chacun sa fonction, son dossier, sa grille ---
+GRILLES = {
+    "HADES": ("sans danger pour les animaux ni les lecteurs", "sans tromperie ni contenu piégé", "ni commerce ni forum déguisé"),
+    "Évaluateur": ("organisme identifié et responsable", "références ou relecture", "sérieux et stabilité du site"),
+    "Vérificateur": ("faits vérifiables et précis", "chiffres avec leurs unités", "cohérence entre les pages"),
+    "Gardien": ("conseils sûrs pour l'animal", "renvoi au vétérinaire quand il le faut", "aucune pratique nuisible"),
+    "Avocat du diable": ("résiste à la recherche de failles", "sans risque d'erreur pour nos fiches", "rien d'essentiel ne manque"),
+}
+_PHRASE = re.compile(r"[^.!?\n]{20,300}[.!?\n]")
+_MOTIFS_ROLE = {
+    "HADES": re.compile(MARQUES_COMMERCE.pattern + "|" + MARQUES_FORUM.pattern
+                        + r"|\bignore\b|\bprompt\b|instructions?\b|\bIA\b|\bAI\b|cliquez|click here", re.I),
+    "Évaluateur": re.compile(r"[àa] propos|about|auteur|author|r[ée]f[ée]rences?|bibliograph|©|copyright|fond[ée]|since|"
+                             r"depuis|universit|museum|mus[ée]e|soci[ée]t[ée]|association|minist|gouvern|\bRef\.", re.I),
+    "Vérificateur": re.compile(r"\d+(?:[.,]\d+)?\s*(?:°\s?[CF]|cm|mm|m\b|pH|gH|kH|dH|l\b|litres?|liters?|gallons?|%|g\b|ans|years)", re.I),
+    "Gardien": re.compile(r"sant[ée]|maladie|traitement|dose|m[ée]dic|v[ée]t[ée]rin|bien-[êe]tre|stress|parasite|blessure|"
+                          r"health|disease|treat|medicat|\bvet|welfare|injur|toxic|toxique", re.I),
+}
+
+
+def dossier_role(votant, d, extraits, textes):
+    """Ce que CE votant reçoit : seulement ce qui concerne sa fonction (tiré des pages par script, sans IA)."""
+    commun = {"objet": d["objet"], "domaine": d["domaine"], "organisme": d.get("organisme"), "raison": d["raison"]}
+    if d["objet"] == "notation":
+        commun.update(note_d_admission=d.get("note_actuelle"), theme=d.get("theme"))
+    if votant == "Avocat du diable":  # vue d'ensemble pour chercher la faille, avec les constats du script
+        return {**commun, "controle": d.get("controle", []),
+                "debuts_de_pages": [{"url": e["url"], "debut": e.get("debut", "")[:700], **({"erreur": e["erreur"]} if "erreur" in e else {})}
+                                    for e in extraits]}
+    motif = _MOTIFS_ROLE[votant]
+    passages = []
+    for t in textes:
+        for m in _PHRASE.finditer(t):
+            if motif.search(m.group(0)) and len(passages) < 25:
+                passages.append(" ".join(m.group(0).split()))
+    base = {**commun, "passages_pour_ton_role": passages or ["(aucun passage de ce type dans les pages lues)"]}
+    if votant == "Évaluateur":
+        base["controle"] = d.get("controle", [])
+    if votant == "HADES":
+        base["debut_accueil"] = (textes[0] if textes else "")[:800]
+    return base
+
+
+def _noter_moteur(domaine, objet, votant, info):
+    """Trace de la famille de moteur de chaque vote (transparence de la diversité imposée)."""
+    donnees = _candidats()
+    for d in donnees["demandes"]:
+        if d["domaine"] == domaine and d["objet"] == objet and votant in d.get("votes", {}):
+            d["votes"][votant]["moteur"] = info
+    _ecrire(CANDIDATS, donnees)
+
+
 def voter_ia(k=None, lire=None):
     """Fait voter les agents qui n'ont pas encore voté sur chaque demande « au vote ». Renvoie {domaine: statut}."""
     from agent import Agent, ErreurAgent
@@ -347,17 +400,36 @@ def voter_ia(k=None, lire=None):
         if d["objet"] == "notation":
             dossier.update(note_d_admission=d.get("note_actuelle"), theme=d.get("theme"))
         statut = d["statut"]
+        import votants
+        from agent import familles_vote, lancer_en_famille, IDENTITE_VOTE
+        familles = dict(zip(AGENTS_VOTANTS, familles_vote(len(AGENTS_VOTANTS), d["domaine"] + d["objet"])))
         for votant, (fonction, nom) in AGENTS_VOTANTS.items():
             if votant in d["votes"] or statut != "au vote":
                 continue
             consigne = CONSIGNE_NOTATION if d["objet"] == "notation" else CONSIGNE_VOTE
-            agent = Agent(fonction, nom, SCHEMA_VOTE, consigne=ROLES_VOTE[votant] + "\n\n" + consigne, critique=True)
+            schema = {**SCHEMA_VOTE, "properties": {**SCHEMA_VOTE["properties"], "criteres": votants.schema_grille(GRILLES[votant])}}
+            consigne_role = (ROLES_VOTE[votant] + "\n\n" + consigne + IDENTITE_VOTE + votants.CONSIGNE_GRILLE
+                             + "\nTa grille : " + " ; ".join(GRILLES[votant]) + ".")
+            agent = Agent(fonction, nom, schema, consigne=consigne_role, critique=True)
+            dossier_v = {**dossier_role(votant, d, extraits, textes), "ta_memoire": votants.memoire(fonction, (k or {}).get("racine", RACINE))}
             try:
-                v = agent.lancer(dossier, **(k or {}))["sortie"]
+                rep = lancer_en_famille(agent, dossier_v, familles[votant], **(k or {}))
+                v = rep["sortie"]
             except ErreurAgent:
                 continue
+            ok, introuvables = votants.citations_valides(v.get("criteres"), json.dumps(dossier_v, ensure_ascii=False))
+            if not ok:  # vote appuyé sur des citations inventées : non enregistré, le votant revotera
+                import igph
+                igph.greffer("vote des sources", "vote non enregistré : citation introuvable",
+                             {"votant": votant, "domaine": d["domaine"], "citations": introuvables[:3]})
+                continue
+            sujet = f"source {d['domaine']}"
+            votants.se_souvenir(fonction, sujet, ("oui" if v["oui"] else "non") + (f", rang {v['rang']}" if v.get("rang") else "")
+                                + f" ({d['objet']})", v["raison"], racine=(k or {}).get("racine", RACINE))
+            moteur_vote = {"famille": rep.get("famille"), "imposee": rep["famille_imposee"], "repli": rep["repli"]}
             if d["objet"] == "notation":
                 statut = voter(d["domaine"], votant, True, v["raison"], objet="notation", rang=v.get("rang") or "C")
+                _noter_moteur(d["domaine"], d["objet"], votant, moteur_vote)
                 continue
             constitution, raison = None, v["raison"]
             if v.get("regle") and not v["oui"] and d["objet"] == "admission":
@@ -369,6 +441,7 @@ def voter_ia(k=None, lire=None):
             statut = voter(d["domaine"], votant, v["oui"], raison,
                            veto=bool(constitution) or (bool(v.get("veto")) and votant == "HADES"),
                            objet=d["objet"], constitution=constitution, rang=v.get("rang") or "C")
+            _noter_moteur(d["domaine"], d["objet"], votant, moteur_vote)
         issues[d["domaine"]] = statut
     return issues
 
@@ -391,6 +464,8 @@ def _admettre(demande):
 
 
 def _retirer(demande):
+    import votants
+    votants.issue(f"source {demande['domaine']}", "source retirée de la liste blanche par vote")
     lb = _liste()
     lb["domaines"] = [d for d in lb["domaines"] if d["domaine"] != demande["domaine"]]
     _ecrire(web.LISTE_BLANCHE, lb)
@@ -423,6 +498,8 @@ def fin_des_essais(jour=None):
 
 def suspendre(domaine, raison):
     """Domaine pris en défaut : il ne compte plus comme source, aussitôt, en attendant le vote de retrait."""
+    import votants
+    votants.issue(f"source {domaine}", f"source suspendue : {raison}")
     lb = _liste()
     for d in lb["domaines"]:
         if d["domaine"] == domaine:
