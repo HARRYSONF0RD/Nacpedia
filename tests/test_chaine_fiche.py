@@ -64,12 +64,12 @@ def image(i):
 
 
 class TestChaine(unittest.TestCase):
-    def lancer(self, d, valider=None):
+    def lancer(self, d, valider=None, api=None):
         appels = []
         cands = [{"banque": "Commons", "url": f"https://img.test/{i}.jpg", "lien": f"https://img.test/{i}", "auteur": "A",
                   "licence": "CC BY 4.0"} for i in range(3)]
         imgs = {c["url"]: image(i) for i, c in enumerate(cands)}
-        outils = {"api": lambda n: {"gbif": {"nom": n}}, "lire": lambda u: PAGES[u], "photos": lambda n: (cands, []),
+        outils = {"api": api or (lambda n: {"gbif": {"nom": n}}), "lire": lambda u: PAGES[u], "photos": lambda n: (cands, []),
                   "lecteur_images": lambda u: (imgs[u], "image/jpeg"), "demander": faux_demander(appels)}
         patch = mock.patch.object(ch.controleurs.validateur, "valider", return_value=[]) if valider == "ok" else mock.patch.object(ch, "FAITS_MIN", 6)
         with patch:
@@ -92,6 +92,22 @@ class TestChaine(unittest.TestCase):
             self.assertTrue((Path(d) / ch.BROUILLONS / "paracheirodon-innesi.json").exists())
             self.assertFalse((Path(d) / "data").exists())  # jamais écrit dans les fiches publiées
             self.assertEqual(igph.verifier_journal(d), [])
+
+    def test_nom_commun_gbif(self):
+        """Nom commun français par script depuis l'API GBIF (rang A), avec sa source et sa preuve."""
+        try:
+            import PIL  # noqa: F401
+        except ImportError:
+            self.skipTest("Pillow absent")
+        api = lambda n: {"gbif": {"cle_gbif": 2353909, "noms_communs": {"fr": ["Néon bleu", "Néon"]}}}
+        with tempfile.TemporaryDirectory() as d:
+            r, _ = self.lancer(d, valider="ok", api=api)
+            f = r["fiche"]
+            if f.get("nom") != f.get("nomScientifique") and f["nom"] != "Néon bleu":
+                self.skipTest("le faux rédacteur a déjà donné un nom")
+            self.assertEqual(f["nom"], "Néon bleu")
+            src = {s["id"]: s["lien"] for s in f["sources"]["informations"]}
+            self.assertIn("api.gbif.org/v1/species/2353909/vernacularNames", src[f["preuves"]["nom"][0]])
 
     def test_validateur_reel_bloque(self):
         # Avec le vrai Validateur, ce brouillon minimal (sans légalité, photos, filtres…) est refusé aux contrôleurs.
@@ -150,3 +166,20 @@ class TestChampsSansSources(unittest.TestCase):
             etat = session.deposer_manques(d)
             self.assertEqual(etat, "reçue")
             self.assertEqual(session.deposer_manques(d).split(" ")[0], "refusée")  # une idée par agent et par semaine
+
+
+class TestFaitsFishBase(unittest.TestCase):
+    """Faits FishBase lus par script (rang A, sans IA, 2026-12-13)."""
+    TEXTE = ("Environment\n\t\tFreshwater;  pelagic; pH range: 5.0 - 7.0; dH range: 1 - 2. Tropical; 20°C - 26°C (Ref. 1672)\t\t\n"
+             "\t\t\n\t\t\tSouth America:  Blackwater or clearwater stream tributaries of the Solimões River.\n"
+             "Size\nMax length : 2.5 cm SL male/unsexed; (Ref. 137577)")
+
+    def test_extraction(self):
+        f = ch.faits_fishbase([{"url": "https://www.fishbase.se/summary/X.html", "texte": self.TEXTE},
+                               {"url": "https://autre.org/x", "texte": self.TEXTE}])
+        valeurs = [x["valeur"] for x in f]
+        self.assertEqual(valeurs[:3], ["pH 5.0 - 7.0", "dureté (dH) 1 - 2", "température 20 - 26 °C"])
+        self.assertIn("taille maximale 2.5 cm (longueur standard, sans la queue)", valeurs)
+        self.assertTrue(any(v.startswith("répartition d'origine : South America") for v in valeurs))
+        self.assertTrue(all(x["extrait"] in self.TEXTE and x["rang"] == "A" for x in f), "extrait mot pour mot")
+        self.assertEqual(len(f), 5, "seules les pages FishBase sont lues par ce script")

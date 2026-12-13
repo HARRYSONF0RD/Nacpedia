@@ -11,6 +11,7 @@ Chaque étape est notée par le Greffier. STOP actif = rien ne démarre.
   python outils/chaine_fiche.py "Nom scientifique" <fichier> [--modele <chemin d'une fiche existante>]
 """
 import json
+import re
 from datetime import date
 import sys
 from pathlib import Path
@@ -169,6 +170,38 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
     return [a for a in appuis if a["champ"] not in retires], manques
 
 
+# Faits FishBase lus par script (sans IA, 2026-12-13) : la page « summary » de FishBase (rang A) donne des valeurs
+# structurées (pH, dureté, température, taille maximale, répartition d'origine). Chaque fait garde son extrait mot pour
+# mot, comme ceux d'ARIANE ; CADMOS les reçoit avec les autres et les contrôleurs les vérifient de la même façon.
+_FB = [
+    ("parametresEau", re.compile(r"pH range:\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)"), lambda m: f"pH {m[1]} - {m[2]}"),
+    ("parametresEau", re.compile(r"dH range:\s*(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)"), lambda m: f"dureté (dH) {m[1]} - {m[2]}"),
+    ("parametresEau", re.compile(r"(\d+(?:\.\d+)?)\s*[^\d\s;]{0,2}C\s*-\s*(\d+(?:\.\d+)?)\s*[^\d\s;]{0,2}C"),
+     lambda m: f"température {m[1]} - {m[2]} °C"),
+    ("caracteristiques", re.compile(r"Max length\s*:\s*(\d+(?:\.\d+)?)\s*cm\s*(SL|TL)?"),
+     lambda m: f"taille maximale {m[1]} cm" + (" (longueur standard, sans la queue)" if m[2] == "SL" else
+                                                " (longueur totale)" if m[2] == "TL" else "")),
+    ("origine", re.compile(r"(?:Tropical|Subtropical|Temperate)[^\n]*\n\s*((?:Asia|Africa|South America|North America|"
+                           r"Central America|Europe|Oceania|Eurasia)[^\n]{3,300}?)\s*(?:\n|$)"),
+     lambda m: f"répartition d'origine : {m[1].strip()}"),
+]
+
+
+def faits_fishbase(pages):
+    """Faits FB1, FB2… tirés par script des pages FishBase lues (rang A)."""
+    faits = []
+    for p in pages:
+        if "fishbase." not in (p.get("url") or ""):
+            continue
+        for champ, motif, valeur in _FB:
+            m = motif.search(p["texte"])
+            if m:
+                extrait = (m[1] if champ == "origine" else m[0]).strip()  # la répartition seule, sans la ligne du climat
+                faits.append({"id": f"FB{len(faits) + 1}", "champ": champ, "valeur": valeur(m), "extrait": extrait,
+                              "url": p["url"], "rang": web.rang_source(p["url"]) or "A", "par_script": True})
+    return faits
+
+
 def champs_voulus(modele):
     return sorted({c.split(".")[0] for c, _ in controleurs._feuilles(modele)} - controleurs.CHAMPS_SANS_PREUVE)
 
@@ -227,7 +260,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
         rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
         # Rang de la source de chaque fait : en cas de désaccord, la source du meilleur rang l'emporte (fondateur, 2026-12-13)
-        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]]
+        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages)
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS
@@ -244,6 +277,23 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             fiche["famille"] = g["family"]
         if not fiche.get("genre"):
             fiche["genre"] = g.get("genus") or nom.split()[0]
+        if not validateur._texte(fiche.get("nom")) or fiche.get("nom") == fiche.get("nomScientifique"):
+            # Nom commun français par script depuis l'API GBIF (rang A, sans IA, 2026-12-13) : ajouté comme un fait
+            # ordinaire (source, preuve, appui), que les contrôleurs vérifient comme les autres.
+            fr = ((((api or {}).get("gbif") or {}).get("noms_communs") or {}).get("fr") or [])
+            cle = ((api or {}).get("gbif") or {}).get("cle_gbif")
+            if fr and cle:
+                lien = f"https://api.gbif.org/v1/species/{cle}/vernacularNames"
+                fait = {"id": "G1", "champ": "nom", "valeur": fr[0], "extrait": f"vernacularName: {fr[0]} (language: fra)",
+                        "url": lien, "rang": "A"}
+                ex["acceptes"].append(fait)
+                infos = fiche.setdefault("sources", {}).setdefault("informations", [])
+                sid = f"src-{len(infos) + 1}"
+                infos.append({"id": sid, "nomSite": "api.gbif.org", "lien": lien, "rang": "A"})
+                fiche.setdefault("preuves", {})["nom"] = [sid]
+                red["sortie"]["appuis"] = [a for a in red["sortie"]["appuis"] if a.get("champ") != "nom"] + \
+                    [{"champ": "nom", "faits": ["G1"]}]
+                fiche["nom"] = fr[0]
         if not validateur._texte(fiche.get("nom")):
             fiche["nom"] = fiche["nomScientifique"]  # pas de nom commun sourcé : le nom scientifique, sans rien inventer
         # Champs obligatoires qu'aucune source ne donne : mention honnête par script, jamais une valeur devinée.
