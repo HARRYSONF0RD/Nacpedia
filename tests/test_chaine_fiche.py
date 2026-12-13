@@ -83,7 +83,8 @@ class TestChaine(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             r, appels = self.lancer(d, valider="ok")
             self.assertEqual(r["etat"], "brouillon", r["raisons"])
-            self.assertEqual(appels, ["chercheur", "evaluateur", "extracteur", "redacteur", "verificateur", "detecteur", "gardien", "photographe"])
+            n = r["etapes"]["pages"]["lues"].__len__()  # ARIANE : une requête par page lue
+            self.assertEqual(appels, ["chercheur", "evaluateur"] + ["extracteur"] * n + ["redacteur", "verificateur", "detecteur", "gardien", "photographe"])
             self.assertEqual(r["fiche"]["redigePar"], "conseil-ia")
             self.assertEqual(len(r["fiche"]["sources"]["informations"]), 3)
             self.assertEqual(len(r["photos"]), 3)

@@ -43,11 +43,11 @@ EVALUATEUR = Agent("evaluateur", "THÉMIS", {
 
 EXTRACTEUR = Agent("extracteur", "ARIANE", {
     "type": "object", "required": ["faits"], "additionalProperties": False,
-    "properties": {"faits": {"type": "array", "maxItems": 80, "items": {
+    "properties": {"faits": {"type": "array", "maxItems": 60, "items": {
         "type": "object", "required": ["champ", "valeur", "extrait", "source"],
         "properties": {"champ": TEXTE, "valeur": TEXTE, "extrait": {"type": "string", "minLength": 20, "maxLength": 300},
                        "source": TEXTE}}},
-        "pieges": {"type": "array", "items": {"type": "string"}}}}, max_jetons=4096)
+        "pieges": {"type": "array", "items": {"type": "string"}}}}, max_jetons=8192)
 
 REDACTEUR = Agent("redacteur", "CADMOS", {
     "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
@@ -99,8 +99,26 @@ def evaluer(sources, famille_chercheur=None, **k):
 def extraire(espece, champs, pages, **k):
     """pages = [{"id", "url", "texte"}] (texte téléchargé par outils/web.py). Renvoie le résultat de l'agent avec
     "acceptes" (faits numérotés F1, F2… dont l'extrait figure mot pour mot dans la page) et "rejetes" (avec motif)."""
-    r = EXTRACTEUR.lancer({"espece": espece, "champs_voulus": champs,
-                           "pages": [{"id": p["id"], "url": p["url"], "texte": p["texte"][:12000]} for p in pages]}, **k)
+    # Une page par requête (2026-12-13) : toutes les pages d'un coup coupaient la réponse (11 faits seulement).
+    # Une page qui échoue est notée et n'arrête pas les autres ; aucune page lue = échec.
+    r, faits, erreurs = None, [], []
+    for p in pages:
+        try:
+            rp = EXTRACTEUR.lancer({"espece": espece, "champs_voulus": champs,
+                                    "pages": [{"id": p["id"], "url": p["url"], "texte": p["texte"][:12000]}]}, **k)
+        except ErreurAgent as e:
+            erreurs.append(f"{p['id']} : {str(e)[:150]}")
+            continue
+        r = r or rp
+        # Une réponse ne peut citer que la page qu'on lui a envoyée ; un fait qui cite une autre page connue est ignoré
+        # (cette page a sa propre requête), un fait qui cite une page inexistante est rejeté (une seule fois).
+        ids = {q["id"] for q in pages}
+        for f in rp["sortie"]["faits"]:
+            if f.get("source") == p["id"] or (f.get("source") not in ids and f not in faits):
+                faits.append(f)
+    if r is None:
+        raise ErreurAgent("ARIANE : aucune page n'a pu être lue (" + " ; ".join(erreurs)[:400] + ")")
+    r = {**r, "sortie": {**r["sortie"], "faits": faits}, "erreurs_pages": erreurs}
     textes = {p["id"]: p["texte"] for p in pages}
     acceptes, rejetes = [], []
     for f in r["sortie"]["faits"]:
