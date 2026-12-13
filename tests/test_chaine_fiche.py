@@ -267,3 +267,15 @@ class TestReparation(unittest.TestCase):
         # Une raison autre qu'un refus d'ALÉTHEIA (LYNCÉE, Validateur…) : pas de réparation
         self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a", "LYNCÉE"], "refus": ["reproduction"]}, [], []))
         self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a"], "refus": ["niveauDifficulte"]}, [], []))
+
+
+class TestDifficulteScript(unittest.TestCase):
+    def test_correspondance_et_verification(self):
+        c = ch.controleurs
+        self.assertEqual(c.niveau_depuis_mot("Difficulté d'élevagefacile"), "Débutant")
+        self.assertEqual(c.niveau_depuis_mot("Difficulty level: moderate"), "Intermédiaire")
+        self.assertEqual(c.niveau_depuis_mot("Difficulté d'élevagedifficile"), "Expert")
+        pf = {"F1": {"valeur": "difficile", "extrait": "Difficulté d'élevagedifficile"}}
+        ap = [{"champ": "niveauDifficulte", "faits": ["F1"]}]
+        self.assertTrue(c.difficulte_verifiee({"niveauDifficulte": "Expert"}, ap, pf))
+        self.assertFalse(c.difficulte_verifiee({"niveauDifficulte": "Débutant"}, ap, pf))

@@ -83,6 +83,30 @@ DOSE = re.compile(r"\d+(?:[.,]\d+)?\s*(?:mg|ml|µl|g/l|mg/l|ml/l|gouttes?|drops?
 NOMBRE = re.compile(r"\d+(?:[.,]\d+)?")
 
 
+# Difficulté : mot de la source → vocabulaire imposé (jamais plus facile que ce que dit la source). Une difficulté
+# dont un fait cité donne le mot correspondant est vérifiée par script : ALÉTHEIA ne la juge plus (elle prenait la
+# traduction « difficile » → « Expert » pour une invention, essai Badis badis du 2026-12-13).
+MOTS_DIFFICULTE = [(re.compile(r"tr[eè]s difficile|expert|difficile|difficult|exigeant|d[ée]licat", re.I), "Expert"),
+                   (re.compile(r"moyen|mod[ée]r|interm[ée]diaire", re.I), "Intermédiaire"),
+                   (re.compile(r"facile|d[ée]butant|easy|robuste", re.I), "Débutant")]
+
+
+ETIQUETTES_DIFFICULTE = re.compile(r"difficult(?:y|[ée]s?)\b(?:\s+(?:d['’][ée]levage|de maintenance|level))?|niveau", re.I)
+
+
+def niveau_depuis_mot(mot):
+    """« Difficulté d'élevage : facile » → « Débutant » (l'étiquette « difficulté » est retirée avant la lecture)."""
+    texte = ETIQUETTES_DIFFICULTE.sub(" ", mot or "")
+    return next((n for motif, n in MOTS_DIFFICULTE if motif.search(texte)), None)
+
+
+def difficulte_verifiee(fiche, appuis, par_fait):
+    """Vrai si un fait cité pour niveauDifficulte donne, par la table de correspondance, la valeur écrite."""
+    v = fiche.get("niveauDifficulte")
+    return any(niveau_depuis_mot(f"{par_fait[i].get('valeur')} {par_fait[i].get('extrait')}".split("vocabulaire du site")[0]) == v
+               for a in appuis if a["champ"] == "niveauDifficulte" for i in a["faits"] if i in par_fait)
+
+
 def champs_orphelins(fiche, appuis):
     """Champs écrits qui ne sont couverts par aucun appui (ni par un appui sur un champ parent)."""
     couverts = {a["champ"] for a in appuis}
@@ -133,6 +157,8 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     raisons += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in alertes]
     # --- Agents ensuite (un contrôleur qui ne peut pas répondre bloque : pas de réponse = pas d'accord) ---
     par_fait = {f["id"]: f for f in faits}
+    if difficulte_verifiee(fiche, appuis, par_fait):
+        appuis = [a for a in appuis if a["champ"] != "niveauDifficulte"]  # vérifiée par script, pas par l'IA
     champs = [{"champ": a["champ"], "valeur": dict(_feuilles(fiche)).get(a["champ"]) or _sous_arbre(fiche, a["champ"]),
                "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")}
                          for i in a["faits"] if i in par_fait]} for a in appuis]

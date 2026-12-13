@@ -8,7 +8,7 @@ Pour chaque champ, donne un `verdict` :
 - `invérifiable` : les extraits ne parlent pas de ce que dit la valeur, ou une partie de la valeur ne s'appuie sur aucun extrait.
 
 **Désaccord entre sources** : la source du meilleur rang l'emporte. Une valeur fidèle à l'extrait de meilleur rang est `confirmée` même si une source de rang inférieur dit autre chose ; une valeur tirée d'une source de rang inférieur alors qu'une source de meilleur rang la contredit est `démentie`.
-**Vocabulaire imposé** : `niveauDifficulte` et `filtres` utilisent une liste fermée de valeurs. Un mot de même sens dans l'extrait suffit (ex. « modéré », « moderate » → « Intermédiaire » ; « milieu de l'eau », « midwater » → « Pleine eau ») : ne démens pas pour un simple changement de mot.
+**Vocabulaire imposé** : `niveauDifficulte` et `filtres` utilisent une liste fermée de valeurs. Un mot de même sens dans l'extrait suffit (ex. « facile », « débutant » → « Débutant » ; « modéré », « moderate », « moyen » → « Intermédiaire » ; « difficile », « difficult », « exigeant », « expert » → « Expert » ; « milieu de l'eau », « midwater » → « Pleine eau ») : ne démens pas pour un simple changement de mot.
 
 Compare à l'extrait original, jamais à ce que tu crois savoir. La `raison` cite le morceau d'extrait ou le nombre en cause.
 Un seul mot ajouté sans appui (« idéal », « facile », « toujours ») suffit pour `invérifiable`. Dans le doute, ne confirme pas.

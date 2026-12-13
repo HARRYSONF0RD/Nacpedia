@@ -156,18 +156,30 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
         del preuves[chemin]
         manques.append({"champ": chemin, "organismes": orgs,
                         "motif": "pas de source de rang A" if ok else f"appui insuffisant : {web.decrire_appui(meilleur)} (il faut 1 A, 2 B ou 3 C)"})
-    if manques:
-        chemin_reg = Path(racine) / "etat" / "infos-manquantes.json"
-        try:
-            reg = json.loads(chemin_reg.read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            reg = {"_lisez_moi": "Informations non publiées faute de 3 sources indépendantes (décision du fondateur du "
-                                 "2026-12-13). Transmis au conseil des idées : trouver de nouveaux sites sérieux.", "fiches": {}}
-        reg["fiches"][fiche.get("nomScientifique") or "?"] = {"fichier": fichier, "date": date.today().isoformat(), "manques": manques}
-        chemin_reg.parent.mkdir(parents=True, exist_ok=True)
-        chemin_reg.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
+    noter_manques(fiche, fichier, manques, racine)
     retires = {m["champ"] for m in manques}
     return [a for a in appuis if a["champ"] not in retires], manques
+
+
+def noter_manques(fiche, fichier, manques, racine=RACINE):
+    """Registre etat/infos-manquantes.json, transmis au conseil des idées (PHÉMÉ) : trouver de nouvelles sources
+    sérieuses pour compléter la fiche. Les manques d'une même espèce se cumulent (affaiblir puis réparer)."""
+    if not manques:
+        return
+    chemin_reg = Path(racine) / "etat" / "infos-manquantes.json"
+    try:
+        reg = json.loads(chemin_reg.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        reg = {"_lisez_moi": "Informations non publiées faute de sources suffisantes ou démenties par les contrôleurs "
+                             "(décisions du fondateur du 2026-12-13). Transmis au conseil des idées : trouver de nouveaux "
+                             "sites sérieux pour compléter ces fiches.", "fiches": {}}
+    nom = fiche.get("nomScientifique") or "?"
+    ancien = reg["fiches"].get(nom) or {}
+    garde = [m for m in ancien.get("manques", []) if ancien.get("date") == date.today().isoformat()
+             and m["champ"] not in {x["champ"] for x in manques}]
+    reg["fiches"][nom] = {"fichier": fichier, "date": date.today().isoformat(), "manques": garde + manques}
+    chemin_reg.parent.mkdir(parents=True, exist_ok=True)
+    chemin_reg.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 # Faits FishBase lus par script (sans IA, 2026-12-13) : la page « summary » de FishBase (rang A) donne des valeurs
@@ -203,14 +215,7 @@ def faits_fishbase(pages):
     return faits
 
 
-# Difficulté : mot de la source → vocabulaire imposé (jamais plus facile que ce que dit la source).
-_MOTS_DIFFICULTE = [(re.compile(r"tr[eè]s difficile|expert|difficile|difficult|exigeant|d[ée]licat", re.I), "Expert"),
-                    (re.compile(r"moyen|mod[ée]r|interm[ée]diaire|moderate", re.I), "Intermédiaire"),
-                    (re.compile(r"facile|d[ée]butant|easy|robuste", re.I), "Débutant")]
-
-
-def niveau_depuis_mot(mot):
-    return next((n for motif, n in _MOTS_DIFFICULTE if motif.search(mot or "")), None)
+niveau_depuis_mot = controleurs.niveau_depuis_mot
 
 
 # Faits FishiPedia lus par script (2026-12-13) : son bloc structuré donne la difficulté d'élevage et le volume minimum.
@@ -541,6 +546,10 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             if notes is None:
                 return fin("abandon", "controleurs", ctl["raisons"])
             rapport["etapes"]["reparations"] = {"refus": ctl["raisons"], "faites": notes}
+            retires_ctl = [{"champ": c, "organismes": [], "motif": "démenti par ALÉTHEIA et la contre-expertise : à compléter "
+                            "avec une source sérieuse qui le dit"} for c in ctl["refus"]]
+            noter_manques(fiche, fichier, retires_ctl, racine)
+            rapport["etapes"]["manques"] = manques + retires_ctl
             restes = [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in validateur.valider(fiche, fichier, strict=True)
                       if e.gravite in ("critique", "erreur") and not controleurs._ecart_photo(e)]
             restes += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in controleurs.regles_gardien(fiche, fichier)]
