@@ -120,6 +120,7 @@
   "tests/test_igph.py": "ee467d92674e5480c675bdcbcc91311fb98130b62d1510cddfa1ef4bc033ecee",
   "tests/test_iris.py": "fc247d69ffc9c1b7a5157bfd35170a021c18773afc09131468af19dac5d6374f",
   "tests/test_journal_actions.py": "15d2102acf709047cd75ecf8e494b7686ed034505669a1edae976cebd2a60443",
+  "tests/test_langue.py": "fdccacc04c315ae6d4a675433c0c660040575e92327034babcc6d14ea49d7c9b",
   "tests/test_outils_web.py": "54c5378bddc513d86492276c6adf5557488f916e372bfcbfdbcc2ee017b105d9",
   "tests/test_pheme.py": "2631561730d26cba49a285d26478241e41902e849418edd3648d6640a74c9f2d",
   "tests/test_photos.py": "c89f7a8907934b28fe408ef263268e270dbc6d329439510afd9f284a0b55a6e7",
