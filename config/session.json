@@ -4,14 +4,39 @@
  "budget_requetes": 40,
  "minutes_max": 90,
  "fiches_par_semaine": 4,
- "exceptions_semaine": {"2026-W50": {"en_plus": 2, "raison": "Décisions du fondateur du 2026-12-13 : deux essais de plus après les corrections de la chaîne (quotas d'API largement suffisants ; « si la chaîne ne fonctionne même pas, cette limite est inutile »)."}},
+ "exceptions_semaine": {
+  "2026-W50": {
+   "en_plus": 3,
+   "raison": "Décisions du fondateur du 2026-12-13 : deux essais de plus après les corrections de la chaîne (quotas d'API largement suffisants ; « si la chaîne ne fonctionne même pas, cette limite est inutile »).",
+   "troisieme_exception": "Décision du fondateur du 2026-12-13 (fin d'après-midi) : dernier essai de la semaine avec Badis badis après la règle des sources pondérée, la renotation des sources et les faits FishBase par script."
+  }
+ },
  "gaia": true,
  "chaine_code": true,
  "fiches_a_ecrire": [
-  {"nom": "Dario dario", "fichier": "poisson"},
-  {"nom": "Badis badis", "fichier": "poisson"},
-  {"nom": "Pseudomugil gertrudae", "fichier": "poisson"},
-  {"nom": "Nannostomus eques", "fichier": "poisson"},
-  {"nom": "Hemigrammus bleheri", "fichier": "poisson"}, {"nom": "Microdevario kubotai", "fichier": "poisson"}
+  {
+   "nom": "Dario dario",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Badis badis",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Pseudomugil gertrudae",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Nannostomus eques",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Hemigrammus bleheri",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Microdevario kubotai",
+   "fichier": "poisson"
+  }
  ]
 }
