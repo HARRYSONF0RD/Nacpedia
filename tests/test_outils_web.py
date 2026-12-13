@@ -306,3 +306,20 @@ class TestOrganisme(unittest.TestCase):
         self.assertEqual(len({web.organisme(u) for u in ("https://www.fishbase.se/a", "https://www.seriouslyfish.com/a",
                                                          "https://www.fishipedia.fr/a", "https://fr.wikipedia.org/a")}), 4)
         self.assertEqual(web.organisme("https://www.rspca.org.uk/x"), "rspca.org.uk")
+
+
+class ExceptionAge(unittest.TestCase):
+    """Âge minimal : seule une exception écrite du fondateur, nommée par site, l'écarte (2026-12-13)."""
+    def _controle(self, domaine):
+        page = {"texte": "x" * 600}
+        with mock.patch.object(sources.web, "requete", return_value=(200, f"https://{domaine}/", {}, b"Atlas mentions legales")), \
+                mock.patch.object(sources.web, "lire_page", return_value=page), \
+                mock.patch.object(sources.web, "entree_liste_blanche", return_value=None), \
+                mock.patch.object(sources, "_age_jours", return_value=None):
+            return sources.controler(domaine, "Atlas", [f"https://{domaine}/a", f"https://{domaine}/b", f"https://{domaine}/c"])
+
+    def test_exception_nommee(self):
+        self.assertTrue(self._controle("aquaristatlas.com")[0])
+        ok, constats = self._controle("site-neuf.example")
+        self.assertFalse(ok)
+        self.assertTrue(any("âge du site invérifiable" in c for c in constats))

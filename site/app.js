@@ -81,7 +81,38 @@ function rendreSources(fiche) {
   if (photos.length === 0 && informations.length === 0) return '';
   const items = photos.map(([titre, p]) => `<li><span class="tag-source">${titre}</span>${p.auteur}${p.licence ? `, licence ${p.licence}` : ''}${lienExterne(p.lien)}</li>`).join('')
     + informations.map(src => `<li><span class="tag-source">Info</span>${src.nomSite}${lienExterne(src.lien)}</li>`).join('');
-  return `<div class="sources-box"><h3>📚 Sources</h3><ul class="sources-list">${items}</ul></div>`;
+  return `<div class="sources-box"><h3>📚 Sources</h3><ul class="sources-list">${items}</ul></div>` + rendreCredits(informations);
+}
+
+// Crédits et licences (2026-12-13) : pour chaque site cité par la fiche, sa licence et la mention qu'il demande.
+// Les informations sont des faits reformulés par Nacpedia (les faits ne sont pas protégés) ; les textes des sites
+// cités restent à leurs auteurs. Clé = domaine (ou fin de domaine) de la source.
+const LICENCES_SOURCES = [
+  ['wikipedia.org', 'Wikipédia', 'textes sous licence CC BY-SA 4.0', 'Contributeurs de Wikipédia, article cité en lien'],
+  ['fishbase.', 'FishBase', 'licence CC BY-NC 4.0', 'Froese, R. et D. Pauly (éd.), FishBase, www.fishbase.org'],
+  ['api.gbif.org', 'GBIF', 'GBIF Backbone Taxonomy, licence CC BY 4.0', 'GBIF Secretariat, GBIF Backbone Taxonomy, doi.org/10.15468/39omei, consulté via GBIF.org'],
+  ['gbif.org', 'GBIF', 'licence CC BY 4.0 (taxonomie) ; jeux de données sous leur propre licence', 'GBIF.org'],
+  ['speciesplus.net', 'Species+', 'usage non commercial, avec citation', 'UNEP, The Species+ Website, compilé par UNEP-WCMC, Cambridge, www.speciesplus.net'],
+  ['legifrance.gouv.fr', 'Légifrance', 'Licence Ouverte (Etalab 2.0)', 'Légifrance, www.legifrance.gouv.fr'],
+  ['eur-lex.europa.eu', 'EUR-Lex', 'réutilisation autorisée avec mention de la source', '© Union européenne, eur-lex.europa.eu'],
+  ['wikidata.org', 'Wikidata', 'données sous licence CC0 (domaine public)', ''],
+  ['inaturalist.org', 'iNaturalist', 'observations sous licences choisies par leurs auteurs', 'iNaturalist, www.inaturalist.org'],
+  ['aquaristatlas.com', 'Aquarist Atlas', 'faits réutilisables avec citation et lien', 'Source : Aquarist Atlas, lien de la fiche citée'],
+];
+function rendreCredits(informations) {
+  const vus = new Map();
+  for (const src of informations) {
+    let hote = '';
+    try { hote = new URL(src.lien).hostname.replace(/^www\./, ''); } catch { continue; }
+    const connu = LICENCES_SOURCES.find(([d]) => d.endsWith('.') ? hote.includes(d) : (hote === d || hote.endsWith('.' + d)));
+    const cle = connu ? connu[1] : hote;
+    if (!vus.has(cle)) vus.set(cle, connu
+      ? `<li><span class="tag-source">${connu[1]}</span>${connu[2]}${connu[3] ? ` — ${connu[3]}` : ''}</li>`
+      : `<li><span class="tag-source">${hote}</span>tous droits réservés à son éditeur ; faits repris et reformulés, avec lien vers la page</li>`);
+  }
+  if (vus.size === 0) return '';
+  return `<div class="sources-box credits-box"><h3>⚖️ Crédits et licences</h3><ul class="sources-list">${[...vus.values()].join('')}`
+    + `<li><span class="tag-source">Nacpedia</span>informations reformulées à partir des sources ci-dessus ; les textes, données et photos restent la propriété de leurs auteurs, sous les licences indiquées.</li></ul></div>`;
 }
 
 // --- Contenu de la fiche détail selon le règne ---

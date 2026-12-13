@@ -33,6 +33,13 @@ VOTANTS = ("HADES", "Évaluateur", "Vérificateur", "Gardien", "Avocat du diable
 OUI_REQUIS = 4
 ESSAI_JOURS = 91
 AGE_MIN_JOURS = 2 * 365
+# Exceptions à l'âge minimal, une par site, sur décision écrite du fondateur (jamais par une IA). Le reste du contrôle
+# et le vote des IA s'appliquent normalement.
+EXCEPTIONS_AGE = {
+    "aquaristatlas.com": "Décision du fondateur du 2026-12-13 : atlas compilé depuis des sources scientifiques citées "
+                         "(FishBase, Catalog of Fishes, UICN), avec conditions de réutilisation publiées et une API "
+                         "ouverte aux IA par le site lui-même ; son jeune âge peut être ignoré.",
+}
 TEXTE_MIN = 500
 PAGE_IDENTITE = re.compile(r"mentions[ -]l[ée]gales|[àa][ -]propos|about|qui[ -]sommes|impressum|contact", re.I)
 
@@ -131,7 +138,9 @@ def controler(domaine, organisme, exemples):
         age = _age_jours(domaine)
     except (web.ErreurWeb, web.RefusWeb, ValueError):
         age = None
-    if age is None:
+    if domaine in EXCEPTIONS_AGE:
+        constats.append(f"âge non exigé : {EXCEPTIONS_AGE[domaine]}")
+    elif age is None:
         echec("âge du site invérifiable (Wayback Machine)")
     elif age < AGE_MIN_JOURS:
         echec(f"site trop récent ({age} jours d'archives, 730 exigés)")
