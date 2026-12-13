@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13T15:50:26+00:00",
- "jour": "jeudi",
+ "date": "2026-12-13T16:08:31+00:00",
+ "jour": "dimanche",
  "mode": "reel",
  "taches": [
   {
@@ -8,17 +8,17 @@
    "resultat": "aucun agent suspendu à examiner"
   },
   {
-   "tache": "Chaîne d'une fiche",
-   "resultat": "Badis badis : abandon (controleurs) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)"
-  },
-  {
    "tache": "Publication en bêta (IRIS)",
    "resultat": "aucun brouillon prêt à publier"
+  },
+  {
+   "tache": "Communication (brouillons)",
+   "resultat": "README : limite atteinte : 1 readme déjà préparé(s) ce week-end (2026-S50), maximum 1 ; note de version (Release) : limite atteinte : 1 release déjà préparé(s) ce week-end (2026-S50), maximum 1 (envoi sur GitHub par outils/envoi_com.py, après revérification)"
   }
  ],
  "etat": "terminée",
- "requetes": 18,
- "jetons": 67289,
+ "requetes": 0,
+ "jetons": 0,
  "budget": 40,
- "minutes": 2.7
+ "minutes": 0.0
 }
