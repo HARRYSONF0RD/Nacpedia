@@ -1,0 +1,459 @@
+{
+ "espece": "Badis badis",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "gemini",
+   "changements": []
+  },
+  "pages": {
+   "lues": [
+    "https://www.wikidata.org/wiki/Q882379",
+    "https://www.fishbase.se/summary/Badis-badis.html",
+    "https://www.seriouslyfish.com/species/badis-badis/",
+    "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "https://fr.wikipedia.org/wiki/Badis_badis",
+    "https://en.wikipedia.org/wiki/Badis_badis",
+    "https://de.wikipedia.org/wiki/Badis_badis",
+    "https://animaldiversity.org/accounts/Badis_badis/"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2389470",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2389470"
+    },
+    {
+     "url": "https://www.iucnredlist.org/search?query=Badis%20badis",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/search?query=Badis%20badis"
+    }
+   ]
+  },
+  "ARIANE": {
+   "moteur": "gemini",
+   "acceptes": 48,
+   "rejetes": [
+    {
+     "champ": "amenagement",
+     "valeur": "Aquarium avec une base mesurant 80 x 30 cm ou plus, substrat de sable ou de gravier, roches et galets, cachettes",
+     "extrait": "B. badis will thrive in a well-structured set-up with a sand or gravel substrate plus some water-worn rocks and pebbles to provide cover.",
+     "source": "p5",
+     "motif": "un nombre de la valeur ne figure pas dans l'extrait"
+    },
+    {
+     "champ": "reproduction",
+     "valeur": "Cave-spawners that form temporary pair bonds, 30-100 eggs typical",
+     "extrait": "Members of this genus are cave-spawners that form temporary pair bonds.",
+     "source": "p5",
+     "motif": "un nombre de la valeur ne figure pas dans l'extrait"
+    }
+   ]
+  },
+  "ÉCHO": {
+   "moteur": "workers-ai",
+   "corriges": 3,
+   "rejetes": [
+    {
+     "id": "F8",
+     "champ": "niveauDifficulte",
+     "valeur": "7 sur 8",
+     "extrait": "Difficulty7 of 8 measures",
+     "source": "p5",
+     "url": "https://www.seriouslyfish.com/species/badis-badis/",
+     "motif": "traduction infidèle : L'extrait ne contient pas d'information sur le niveau de difficulté."
+    }
+   ]
+  },
+  "CADMOS": {
+   "moteur": "gemini",
+   "manques": [
+    "parametresEau.kh",
+    "amenagement.volumeMinimum",
+    "comportement.cohabitation"
+   ]
+  },
+  "manques": [
+   {
+    "champ": "origine.biotope",
+    "organismes": [
+     "Wikimedia"
+    ],
+    "motif": "appui insuffisant : Wikimedia (B) (il faut 1 A, 2 B ou 3 C)"
+   },
+   {
+    "champ": "amenagement",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+   }
+  ],
+  "controleurs": {
+   "raisons": [
+    "LYNCÉE (Validateur) : I03 preuves.nomScientifique : appui insuffisant (Wikimedia (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)",
+    "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : appui insuffisant (fishipedia.fr (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)",
+    "ALÉTHEIA : accroche démentie — L'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis ne mentionne pas explicitement le mode de vie solitaire et le comportement territorial discret (contre-expertise indisponible)",
+    "ALÉTHEIA : niveauDifficulte démentie — La valeur \"Intermédiaire\" ne correspond pas exactement à l'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis qui mentionne \"difficile\" (contre-expertise indisponible)",
+    "ALÉTHEIA : caracteristiques.zoneDeNage invérifiable — Les extraits des sources https://www.fishipedia.fr/fr/poissons/badis-badis et https://de.wikipedia.org/wiki/Badis_badis ne mentionnent pas explicitement la zone de nage (contre-expertise indisponible)",
+    "ALÉTHEIA : parametresEau.temperature démentie — La valeur \"14°C - 30°C\" ne correspond pas exactement à l'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis qui mentionne \"23 - 29 °C\" (contre-expertise indisponible)",
+    "LYNCÉE : parametresEau.temperature (valeur) La température maximale indiquée (30°C) est invraisemblable pour un poisson d'eau douce comme le Badis badis, car elle dépasse la tolérance thermique de la plupart des poissons d'eau douce.",
+    "ASCLÉPIOS : reproduction (dose) La reproduction de l'espèce est décrite, mais il est important de consulter un vétérinaire NAC pour obtenir des conseils spécifiques sur la reproduction et les soins aux œufs et aux alevins."
+   ],
+   "verdicts": [
+    {
+     "champ": "nomScientifique",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Badis badis\" correspond exactement à l'extrait de la source https://www.wikidata.org/wiki/Q882379",
+     "citation": null
+    },
+    {
+     "champ": "accroche",
+     "verdict": "démentie",
+     "raison": "L'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis ne mentionne pas explicitement le mode de vie solitaire et le comportement territorial discret",
+     "citation": "Badis badis, plus communément appelé Badis, est un poisson vivant en eau douce originaire d'Asie."
+    },
+    {
+     "champ": "filtres",
+     "verdict": "confirmée",
+     "raison": "Les valeurs \"Solitaire\", \"Territorial\", \"Fond\" et \"Carnivore\" correspondent aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html et https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "citation": null
+    },
+    {
+     "champ": "niveauDifficulte",
+     "verdict": "démentie",
+     "raison": "La valeur \"Intermédiaire\" ne correspond pas exactement à l'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis qui mentionne \"difficile\"",
+     "citation": "Le Badis est une espèce dont la maintenance est plutôt reservée à des aquariophiles avertis."
+    },
+    {
+     "champ": "origine.region",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Asie (Inde, Bangladesh, Népal, Bhoutan, Pakistan)\" correspond aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html et https://en.wikipedia.org/wiki/Badis_badis",
+     "citation": null
+    },
+    {
+     "champ": "caracteristiques.tailleAdulte",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Jusqu'à environ 7.1 à 8 cm\" correspond aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html et https://en.wikipedia.org/wiki/Badis_badis",
+     "citation": null
+    },
+    {
+     "champ": "caracteristiques.zoneDeNage",
+     "verdict": "invérifiable",
+     "raison": "Les extraits des sources https://www.fishipedia.fr/fr/poissons/badis-badis et https://de.wikipedia.org/wiki/Badis_badis ne mentionnent pas explicitement la zone de nage",
+     "citation": "Le Badis est un poisson vivant en petit groupes qui réside naturellement à mi-profondeur et à proximité du fond."
+    },
+    {
+     "champ": "caracteristiques.dimorphismeSexuel",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Les mâles sont plus grands, plus colorés avec des nageoires bleues et un corps allongé ; les femelles sont plus petites, plus ternes, avec un corps plus court et plus rond\" correspond aux extraits des sources https://www.seriouslyfish.com/species/badis-badis/ et https://en.wikipedia.org/wiki/Badis_badis",
+     "citation": null
+    },
+    {
+     "champ": "parametresEau.temperature",
+     "verdict": "démentie",
+     "raison": "La valeur \"14°C - 30°C\" ne correspond pas exactement à l'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis qui mentionne \"23 - 29 °C\"",
+     "citation": "Le Badis est une espèce qui vit naturellement à une température comprise entre 23 °C et 29 °C."
+    },
+    {
+     "champ": "parametresEau.pH",
+     "verdict": "confirmée",
+     "raison": "La valeur \"6.0 - 8.0\" correspond aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html et https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "citation": null
+    },
+    {
+     "champ": "parametresEau.gh",
+     "verdict": "confirmée",
+     "raison": "La valeur \"5 - 19\" correspond aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html et https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "citation": null
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Territorial, d'un tempérament calme mais dont les mâles rivaux peuvent se montrer agressifs en espace restreint\" correspond aux extraits des sources https://www.seriouslyfish.com/species/badis-badis/ et https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "citation": null
+    },
+    {
+     "champ": "comportement.tailleGroupe",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Vit seul ou en petits groupes selon les sources, avec des mâles territoriaux\" correspond aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html et https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "citation": null
+    },
+    {
+     "champ": "alimentation",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Carnivore ou microprédateur se nourrissant de vers, de crustacés et d'insectes, ainsi que de petites proies vivantes ou congelées\" correspond aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html, https://www.seriouslyfish.com/species/badis-badis/ et https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "citation": null
+    },
+    {
+     "champ": "reproduction",
+     "verdict": "confirmée",
+     "raison": "La valeur \"Espèce ovipare qui pond sur substrat caché, produisant 30 à 100 œufs lors d'un accouplement avec étreinte, parfois gardés par les parents\" correspond aux extraits des sources https://www.fishbase.se/summary/Badis-badis.html, https://www.fishipedia.fr/fr/poissons/badis-badis et https://de.wikipedia.org/wiki/Badis_badis",
+     "citation": null
+    }
+   ],
+   "anomalies": [
+    {
+     "champ": "parametresEau.temperature",
+     "type": "valeur",
+     "gravite": "bloquante",
+     "detail": "La température maximale indiquée (30°C) est invraisemblable pour un poisson d'eau douce comme le Badis badis, car elle dépasse la tolérance thermique de la plupart des poissons d'eau douce.",
+     "citation": "14°C - 30°C"
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "type": "contradiction",
+     "gravite": "mineure",
+     "detail": "Le poisson est décrit comme territorial et calme mais avec des mâles rivaux agressifs, ce qui pourrait suggérer une certaine complexité dans son comportement social qui n'est pas entièrement clarifiée.",
+     "citation": "Territorial, d'un tempérament calme mais dont les mâles rivaux peuvent se montrer agressifs en espace restreint."
+    },
+    {
+     "champ": "caracteristiques.esperanceDeVie",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "L'espérance de vie n'est pas précisée, ce qui pourrait être utile pour les aquariophiles qui souhaitent s'engager dans l'élevage de cette espèce.",
+     "citation": "Non précisé par les sources consultées."
+    },
+    {
+     "champ": "parametresEau.volumeMinimum",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "Le volume minimum du bac pour le Badis badis n'est pas précisé, ce qui est important pour assurer un environnement adéquat pour le poisson.",
+     "citation": "Non précisé par les sources consultées."
+    }
+   ],
+   "alertes": [
+    {
+     "champ": "parametresEau",
+     "type": "terrarium-general",
+     "gravite": "mineure",
+     "detail": "Les paramètres d'eau sont donnés avec des plages de température, de pH et de gh, mais il est important de noter que ces valeurs peuvent varier en fonction des besoins spécifiques de l'individu et de son environnement.",
+     "citation": "temperature: 14°C - 30°C"
+    },
+    {
+     "champ": "reproduction",
+     "type": "dose",
+     "gravite": "bloquante",
+     "detail": "La reproduction de l'espèce est décrite, mais il est important de consulter un vétérinaire NAC pour obtenir des conseils spécifiques sur la reproduction et les soins aux œufs et aux alevins.",
+     "citation": "Espèce ovipare qui pond sur substrat caché, produisant 30 à 100 œufs lors d'un accouplement avec étreinte, parfois gardés par les parents."
+    },
+    {
+     "champ": "comportement",
+     "type": "danger",
+     "gravite": "mineure",
+     "detail": "Le comportement territorial et agressif des mâles rivaux en espace restreint est décrit, mais il est important de prendre des précautions pour éviter les conflits entre les individus.",
+     "citation": "Territorial, d'un tempérament calme mais dont les mâles rivaux peuvent se montrer agressifs en espace restreint."
+    }
+   ],
+   "orphelins": []
+  }
+ },
+ "fiche": {
+  "nomScientifique": "Badis badis",
+  "accroche": "Le Badis badis est un petit poisson d'eau douce originaire d'Asie, souvent appelé perche bleue en raison de ses teintes caractéristiques. Il se distingue par son mode de vie solitaire et son comportement territorial discret, demandant une attention particulière de la part de l'aquariophile. Le point de vigilance principal réside dans sa maintenance plus délicate qui nécessite un habitat bien aménagé et des paramètres d'eau rigoureusement suivis.",
+  "filtres": [
+   "Solitaire",
+   "Territorial",
+   "Fond",
+   "Carnivore"
+  ],
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+   "region": "Asie (Inde, Bangladesh, Népal, Bhoutan, Pakistan)",
+   "biotope": "Non précisé par les sources consultées."
+  },
+  "caracteristiques": {
+   "tailleAdulte": "Jusqu'à environ 7.1 à 8 cm",
+   "zoneDeNage": "À proximité du fond et à mi-profondeur",
+   "dimorphismeSexuel": "Les mâles sont plus grands, plus colorés avec des nageoires bleues et un corps allongé ; les femelles sont plus petites, plus ternes, avec un corps plus court et plus rond.",
+   "esperanceDeVie": "Non précisé par les sources consultées."
+  },
+  "parametresEau": {
+   "temperature": "14°C - 30°C",
+   "pH": "6.0 - 8.0",
+   "gh": "5 - 19",
+   "volumeMinimum": "Non précisé par les sources consultées.",
+   "dimensionsBacMin": "Non précisé par les sources consultées.",
+   "kh": "Non précisé par les sources consultées."
+  },
+  "comportement": {
+   "sociabilite": "Territorial, d'un tempérament calme mais dont les mâles rivaux peuvent se montrer agressifs en espace restreint.",
+   "tailleGroupe": "Vit seul ou en petits groupes selon les sources, avec des mâles territoriaux.",
+   "cohabitation": "Non précisé par les sources consultées."
+  },
+  "amenagement": "Non précisé par les sources consultées.",
+  "alimentation": "Carnivore ou microprédateur se nourrissant de vers, de crustacés et d'insectes, ainsi que de petites proies vivantes ou congelées.",
+  "reproduction": "Espèce ovipare qui pond sur substrat caché, produisant 30 à 100 œufs lors d'un accouplement avec étreinte, parfois gardés par les parents.",
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "www.wikidata.org",
+     "lien": "https://www.wikidata.org/wiki/Q882379",
+     "rang": "B"
+    },
+    {
+     "id": "src-2",
+     "nomSite": "www.fishipedia.fr",
+     "lien": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-3",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "de.wikipedia.org",
+     "lien": "https://de.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-5",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Badis-badis.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-6",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-7",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/badis-badis/",
+     "rang": "B"
+    },
+    {
+     "id": "src-8",
+     "nomSite": "speciesplus.net",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis",
+     "rang": "A"
+    },
+    {
+     "id": "src-9",
+     "nomSite": "legifrance.gouv.fr",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137",
+     "rang": "A"
+    },
+    {
+     "id": "src-10",
+     "nomSite": "eur-lex.europa.eu",
+     "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338",
+     "rang": "A"
+    }
+   ]
+  },
+  "preuves": {
+   "nomScientifique": [
+    "src-1"
+   ],
+   "accroche": [
+    "src-2",
+    "src-3",
+    "src-4"
+   ],
+   "filtres": [
+    "src-2",
+    "src-5"
+   ],
+   "niveauDifficulte": [
+    "src-2"
+   ],
+   "origine.region": [
+    "src-5",
+    "src-6"
+   ],
+   "caracteristiques.tailleAdulte": [
+    "src-5",
+    "src-6"
+   ],
+   "caracteristiques.zoneDeNage": [
+    "src-2",
+    "src-4"
+   ],
+   "caracteristiques.dimorphismeSexuel": [
+    "src-6",
+    "src-7"
+   ],
+   "parametresEau.temperature": [
+    "src-2",
+    "src-5"
+   ],
+   "parametresEau.pH": [
+    "src-2",
+    "src-5"
+   ],
+   "parametresEau.gh": [
+    "src-2",
+    "src-5"
+   ],
+   "comportement.sociabilite": [
+    "src-2",
+    "src-7"
+   ],
+   "comportement.tailleGroupe": [
+    "src-2",
+    "src-5"
+   ],
+   "alimentation": [
+    "src-2",
+    "src-5",
+    "src-7"
+   ],
+   "reproduction": [
+    "src-2",
+    "src-4",
+    "src-5"
+   ],
+   "legalite": [
+    "src-8",
+    "src-9",
+    "src-10"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-13",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "milieu": "Eau douce",
+  "famille": "Badidae",
+  "genre": "Badis",
+  "nom": "Badis badis",
+  "legalite": {
+   "restrictions": [],
+   "france": {
+    "statut": "Libre",
+    "source": {
+     "nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"
+    }
+   },
+   "cites": {
+    "annexe": "Non listée",
+    "annexeUE": "—",
+    "source": {
+     "nom": "Species+ (PNUE-WCMC et CITES) : espèce absente, donc non inscrite",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis"
+    }
+   },
+   "ailleurs": "Légale à notre connaissance : espèce non inscrite à la CITES ni aux annexes du règlement (CE) 338/97.",
+   "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
+   "avertissement": "Vérification automatique limitée à la CITES, aux annexes du règlement (CE) 338/97 (Species+) et à l'arrêté français du 8 octobre 2018. La liste UE des espèces exotiques envahissantes (règlement 1143/2014) et les règles locales ne sont pas vérifiées ici."
+  }
+ },
+ "etat": "abandon",
+ "etape": "controleurs",
+ "raisons": [
+  "LYNCÉE (Validateur) : I03 preuves.nomScientifique : appui insuffisant (Wikimedia (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)",
+  "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : appui insuffisant (fishipedia.fr (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)",
+  "ALÉTHEIA : accroche démentie — L'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis ne mentionne pas explicitement le mode de vie solitaire et le comportement territorial discret (contre-expertise indisponible)",
+  "ALÉTHEIA : niveauDifficulte démentie — La valeur \"Intermédiaire\" ne correspond pas exactement à l'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis qui mentionne \"difficile\" (contre-expertise indisponible)",
+  "ALÉTHEIA : caracteristiques.zoneDeNage invérifiable — Les extraits des sources https://www.fishipedia.fr/fr/poissons/badis-badis et https://de.wikipedia.org/wiki/Badis_badis ne mentionnent pas explicitement la zone de nage (contre-expertise indisponible)",
+  "ALÉTHEIA : parametresEau.temperature démentie — La valeur \"14°C - 30°C\" ne correspond pas exactement à l'extrait de la source https://www.fishipedia.fr/fr/poissons/badis-badis qui mentionne \"23 - 29 °C\" (contre-expertise indisponible)",
+  "LYNCÉE : parametresEau.temperature (valeur) La température maximale indiquée (30°C) est invraisemblable pour un poisson d'eau douce comme le Badis badis, car elle dépasse la tolérance thermique de la plupart des poissons d'eau douce.",
+  "ASCLÉPIOS : reproduction (dose) La reproduction de l'espèce est décrite, mais il est important de consulter un vétérinaire NAC pour obtenir des conseils spécifiques sur la reproduction et les soins aux œufs et aux alevins."
+ ]
+}

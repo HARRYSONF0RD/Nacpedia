@@ -11,5 +11,10 @@
   }
  ],
  "pour_humain": [],
- "refus": []
+ "refus": [
+  {
+   "auteur": "Chercheur-Veilleur",
+   "raison": "déjà 1 idée cette semaine"
+  }
+ ]
 }
