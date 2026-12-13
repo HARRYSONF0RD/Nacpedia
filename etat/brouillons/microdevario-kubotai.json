@@ -1,0 +1,375 @@
+{
+ "espece": "Microdevario kubotai",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "gemini",
+   "changements": []
+  },
+  "pages": {
+   "lues": [
+    "https://www.fishbase.se/summary/Microdevario-kubotai.html",
+    "https://www.seriouslyfish.com/species/microdevario-kubotai/",
+    "https://www.fishipedia.fr/fr/poissons/microdevario-kubotai",
+    "https://en.wikipedia.org/wiki/Microdevario_kubotai",
+    "https://de.wikipedia.org/wiki/Microdevario_kubotai",
+    "https://animaldiversity.org/accounts/Microdevario_kubotai/"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2363249",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2363249"
+    },
+    {
+     "url": "https://www.iucnredlist.org/search?query=Microdevario%20kubotai",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/search?query=Microdevario%20kubotai"
+    },
+    {
+     "url": "https://fr.wikipedia.org/wiki/Microdevario_kubotai",
+     "erreur": "HTTP 404 : https://fr.wikipedia.org/wiki/Microdevario_kubotai"
+    }
+   ]
+  },
+  "ARIANE": {
+   "moteur": "gemini",
+   "acceptes": 26,
+   "rejetes": []
+  },
+  "ÉCHO": {
+   "moteur": "workers-ai",
+   "corriges": 4,
+   "rejetes": []
+  },
+  "CADMOS": {
+   "moteur": "gemini",
+   "manques": [
+    "nom",
+    "caracteristiques.esperanceDeVie",
+    "parametresEau.volumeMinimum",
+    "parametresEau.dimensionsBacMin",
+    "parametresEau.kh"
+   ]
+  },
+  "manques": [
+   {
+    "champ": "origine.biotope",
+    "organismes": [
+     "Wikimedia"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "caracteristiques.tailleAdulte",
+    "organismes": [
+     "FishBase",
+     "Wikimedia"
+    ],
+    "motif": "2 organisme(s) sur 3"
+   },
+   {
+    "champ": "caracteristiques.zoneDeNage",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "caracteristiques.dimorphismeSexuel",
+    "organismes": [
+     "seriouslyfish.com"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "parametresEau.temperature",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "parametresEau.pH",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "parametresEau.gh",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "comportement.sociabilite",
+    "organismes": [
+     "fishipedia.fr",
+     "seriouslyfish.com"
+    ],
+    "motif": "2 organisme(s) sur 3"
+   },
+   {
+    "champ": "comportement.tailleGroupe",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "comportement.cohabitation",
+    "organismes": [
+     "seriouslyfish.com"
+    ],
+    "motif": "1 organisme(s) sur 3"
+   },
+   {
+    "champ": "alimentation",
+    "organismes": [
+     "fishipedia.fr",
+     "seriouslyfish.com"
+    ],
+    "motif": "2 organisme(s) sur 3"
+   }
+  ],
+  "controleurs": {
+   "raisons": [
+    "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : 2 organisme(s) indépendant(s) de la liste blanche, minimum 3 (fishipedia.fr, seriouslyfish.com)",
+    "LYNCÉE (Validateur) : I03 preuves.filtres : 1 organisme(s) indépendant(s) de la liste blanche, minimum 3 (fishipedia.fr)",
+    "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « alimentation »",
+    "ALÉTHEIA : niveauDifficulte démentie — La valeur \"Intermédiaire\" ne correspond pas exactement aux extraits qui mentionnent un niveau de difficulté \"modéré\" ou \"modéré\" sans donner d'équivalent à \"Intermédiaire\". (contre-expertise indisponible)",
+    "ALÉTHEIA : filtres démentie — La valeur \"Grégaire ; Pleine eau ; Carnivore\" contient \"Pleine eau\" qui n'est pas mentionnée dans les extraits fournis. (contre-expertise indisponible)",
+    "ALÉTHEIA : amenagement démentie — La valeur \"Bac d'au moins 60 x 30 cm, bien planté avec un substrat sombre, ou volume minimum de 35 litres pour 10 individus, avec un courant moyen\" contient \"ou volume minimum de 35 litres pour 10 individus\" qui est mentionné mais aussi \"avec un courant moyen\" qui n'est pas explicitement lié aux dimensions du bac dans les extraits. (contre-expertise indisponible)"
+   ],
+   "verdicts": [
+    {
+     "champ": "niveauDifficulte",
+     "verdict": "démentie",
+     "raison": "La valeur \"Intermédiaire\" ne correspond pas exactement aux extraits qui mentionnent un niveau de difficulté \"modéré\" ou \"modéré\" sans donner d'équivalent à \"Intermédiaire\".",
+     "citation": "Difficulty7 of 8 measures\nRated moderate because it needs a well-established tank and stable water."
+    },
+    {
+     "champ": "filtres",
+     "verdict": "démentie",
+     "raison": "La valeur \"Grégaire ; Pleine eau ; Carnivore\" contient \"Pleine eau\" qui n'est pas mentionnée dans les extraits fournis.",
+     "citation": "Le Rasbora émeraude est un poisson grégaire qui réside naturellement à mi-profondeur. C'est une espèce carnivore au tempérament plutôt vif."
+    },
+    {
+     "champ": "origine.region",
+     "verdict": "confirmée",
+     "raison": "Les extraits mentionnent \"Thaïlande\" et \"Myanmar\" comme régions d'origine, ce qui correspond à la valeur.",
+     "citation": null
+    },
+    {
+     "champ": "amenagement",
+     "verdict": "démentie",
+     "raison": "La valeur \"Bac d'au moins 60 x 30 cm, bien planté avec un substrat sombre, ou volume minimum de 35 litres pour 10 individus, avec un courant moyen\" contient \"ou volume minimum de 35 litres pour 10 individus\" qui est mentionné mais aussi \"avec un courant moyen\" qui n'est pas explicitement lié aux dimensions du bac dans les extraits.",
+     "citation": "An aquarium with base dimensions measuring at least 60 ∗ 30 cm24 ∗ 12 in is required.\nLooks particularly effective in a planted arrangement with a darker substrate"
+    },
+    {
+     "champ": "reproduction",
+     "verdict": "confirmée",
+     "raison": "Les extraits mentionnent que l'espèce est ovipare et disperse ses œufs au hasard parmi la végétation aquatique sans soin parental, ce qui correspond à la valeur.",
+     "citation": null
+    }
+   ],
+   "anomalies": [
+    {
+     "champ": "filtres",
+     "type": "filtre",
+     "gravite": "mineure",
+     "detail": "Le filtre \"Carnivore\" n'est pas justifié dans le texte",
+     "citation": "Carnivore"
+    },
+    {
+     "champ": "caracteristiques",
+     "type": "valeur",
+     "gravite": "mineure",
+     "detail": "Plusieurs caractéristiques du poisson ne sont pas précisées",
+     "citation": "Non précisé par les sources consultées."
+    },
+    {
+     "champ": "parametresEau",
+     "type": "valeur",
+     "gravite": "mineure",
+     "detail": "Les paramètres de l'eau ne sont pas précisés",
+     "citation": "Non précisé par les sources consultées."
+    },
+    {
+     "champ": "comportement",
+     "type": "valeur",
+     "gravite": "mineure",
+     "detail": "Le comportement du poisson n'est pas précisé",
+     "citation": "Non précisé par les sources consultées."
+    },
+    {
+     "champ": "alimentation",
+     "type": "valeur",
+     "gravite": "mineure",
+     "detail": "L'alimentation du poisson n'est pas précisée",
+     "citation": "Non précisé par les sources consultées."
+    }
+   ],
+   "alertes": [],
+   "orphelins": []
+  }
+ },
+ "fiche": {
+  "nomScientifique": "Microdevario kubotai",
+  "accroche": "Le Microdevario kubotai est un petit poisson d'eau douce originaire d'Asie, apprécié pour sa couleur translucide et sa bande dorée lumineuse. Il nécessite un aquarium bien établi avec des paramètres stables et une attention particulière à la qualité de l'eau. Son point de vigilance principal réside dans la stabilité de son environnement pour maintenir sa santé.",
+  "niveauDifficulte": "Intermédiaire",
+  "filtres": [
+   "Grégaire",
+   "Pleine eau",
+   "Carnivore"
+  ],
+  "origine": {
+   "region": "Thaïlande et Myanmar",
+   "biotope": "Non précisé par les sources consultées."
+  },
+  "caracteristiques": {
+   "tailleAdulte": "Non précisé par les sources consultées.",
+   "zoneDeNage": "Non précisé par les sources consultées.",
+   "dimorphismeSexuel": "Non précisé par les sources consultées.",
+   "esperanceDeVie": "Non précisé par les sources consultées."
+  },
+  "parametresEau": {
+   "temperature": "Non précisé par les sources consultées.",
+   "pH": "Non précisé par les sources consultées.",
+   "gh": "Non précisé par les sources consultées.",
+   "volumeMinimum": "Non précisé par les sources consultées.",
+   "dimensionsBacMin": "Non précisé par les sources consultées.",
+   "kh": "Non précisé par les sources consultées."
+  },
+  "comportement": {
+   "sociabilite": "Non précisé par les sources consultées.",
+   "tailleGroupe": "Non précisé par les sources consultées.",
+   "cohabitation": "Non précisé par les sources consultées."
+  },
+  "amenagement": "Bac d'au moins 60 x 30 cm, bien planté avec un substrat sombre, ou volume minimum de 35 litres pour 10 individus, avec un courant moyen",
+  "alimentation": "Non précisé par les sources consultées.",
+  "reproduction": "Espèce ovipare qui disperse ses œufs au hasard parmi la végétation aquatique sans soin parental",
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/microdevario-kubotai/",
+     "rang": "B"
+    },
+    {
+     "id": "src-2",
+     "nomSite": "www.fishipedia.fr",
+     "lien": "https://www.fishipedia.fr/fr/poissons/microdevario-kubotai",
+     "rang": "C"
+    },
+    {
+     "id": "src-3",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Microdevario-kubotai.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Microdevario_kubotai",
+     "rang": "C"
+    },
+    {
+     "id": "src-5",
+     "nomSite": "de.wikipedia.org",
+     "lien": "https://de.wikipedia.org/wiki/Microdevario_kubotai",
+     "rang": "C"
+    },
+    {
+     "id": "src-6",
+     "nomSite": "speciesplus.net",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Microdevario%20kubotai",
+     "rang": "A"
+    },
+    {
+     "id": "src-7",
+     "nomSite": "legifrance.gouv.fr",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137",
+     "rang": "A"
+    },
+    {
+     "id": "src-8",
+     "nomSite": "eur-lex.europa.eu",
+     "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338",
+     "rang": "A"
+    }
+   ]
+  },
+  "preuves": {
+   "niveauDifficulte": [
+    "src-1",
+    "src-2"
+   ],
+   "filtres": [
+    "src-2"
+   ],
+   "origine.region": [
+    "src-1",
+    "src-2",
+    "src-3",
+    "src-4",
+    "src-5"
+   ],
+   "amenagement": [
+    "src-1",
+    "src-2",
+    "src-5"
+   ],
+   "reproduction": [
+    "src-1",
+    "src-2",
+    "src-5"
+   ],
+   "legalite": [
+    "src-6",
+    "src-7",
+    "src-8"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-13",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "milieu": "Eau douce",
+  "famille": "Cyprinidae",
+  "genre": "Microdevario",
+  "nom": "Microdevario kubotai",
+  "legalite": {
+   "restrictions": [],
+   "france": {
+    "statut": "Libre",
+    "source": {
+     "nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"
+    }
+   },
+   "cites": {
+    "annexe": "Non listée",
+    "annexeUE": "—",
+    "source": {
+     "nom": "Species+ (PNUE-WCMC et CITES) : espèce absente, donc non inscrite",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Microdevario%20kubotai"
+    }
+   },
+   "ailleurs": "Légale à notre connaissance : espèce non inscrite à la CITES ni aux annexes du règlement (CE) 338/97.",
+   "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
+   "avertissement": "Vérification automatique limitée à la CITES, aux annexes du règlement (CE) 338/97 (Species+) et à l'arrêté français du 8 octobre 2018. La liste UE des espèces exotiques envahissantes (règlement 1143/2014) et les règles locales ne sont pas vérifiées ici."
+  }
+ },
+ "etat": "abandon",
+ "etape": "controleurs",
+ "raisons": [
+  "LYNCÉE (Validateur) : I03 preuves.niveauDifficulte : 2 organisme(s) indépendant(s) de la liste blanche, minimum 3 (fishipedia.fr, seriouslyfish.com)",
+  "LYNCÉE (Validateur) : I03 preuves.filtres : 1 organisme(s) indépendant(s) de la liste blanche, minimum 3 (fishipedia.fr)",
+  "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « alimentation »",
+  "ALÉTHEIA : niveauDifficulte démentie — La valeur \"Intermédiaire\" ne correspond pas exactement aux extraits qui mentionnent un niveau de difficulté \"modéré\" ou \"modéré\" sans donner d'équivalent à \"Intermédiaire\". (contre-expertise indisponible)",
+  "ALÉTHEIA : filtres démentie — La valeur \"Grégaire ; Pleine eau ; Carnivore\" contient \"Pleine eau\" qui n'est pas mentionnée dans les extraits fournis. (contre-expertise indisponible)",
+  "ALÉTHEIA : amenagement démentie — La valeur \"Bac d'au moins 60 x 30 cm, bien planté avec un substrat sombre, ou volume minimum de 35 litres pour 10 individus, avec un courant moyen\" contient \"ou volume minimum de 35 litres pour 10 individus\" qui est mentionné mais aussi \"avec un courant moyen\" qui n'est pas explicitement lié aux dimensions du bac dans les extraits. (contre-expertise indisponible)"
+ ]
+}

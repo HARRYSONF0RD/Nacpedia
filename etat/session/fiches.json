@@ -43,5 +43,14 @@
   "nom": "Hemigrammus bleheri",
   "etat": "abandon",
   "etape": "controleurs"
+ },
+ {
+  "semaine": [
+   2026,
+   50
+  ],
+  "nom": "Microdevario kubotai",
+  "etat": "abandon",
+  "etape": "controleurs"
  }
 ]

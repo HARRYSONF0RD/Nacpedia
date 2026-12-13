@@ -1,0 +1,91 @@
+{
+ "_lisez_moi": "Informations non publiées faute de 3 sources indépendantes (décision du fondateur du 2026-12-13). Transmis au conseil des idées : trouver de nouveaux sites sérieux.",
+ "fiches": {
+  "Microdevario kubotai": {
+   "fichier": "poisson",
+   "date": "2026-12-13",
+   "manques": [
+    {
+     "champ": "origine.biotope",
+     "organismes": [
+      "Wikimedia"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "caracteristiques.tailleAdulte",
+     "organismes": [
+      "FishBase",
+      "Wikimedia"
+     ],
+     "motif": "2 organisme(s) sur 3"
+    },
+    {
+     "champ": "caracteristiques.zoneDeNage",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "caracteristiques.dimorphismeSexuel",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "parametresEau.temperature",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "parametresEau.pH",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "parametresEau.gh",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "organismes": [
+      "fishipedia.fr",
+      "seriouslyfish.com"
+     ],
+     "motif": "2 organisme(s) sur 3"
+    },
+    {
+     "champ": "comportement.tailleGroupe",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "comportement.cohabitation",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "1 organisme(s) sur 3"
+    },
+    {
+     "champ": "alimentation",
+     "organismes": [
+      "fishipedia.fr",
+      "seriouslyfish.com"
+     ],
+     "motif": "2 organisme(s) sur 3"
+    }
+   ]
+  }
+ }
+}

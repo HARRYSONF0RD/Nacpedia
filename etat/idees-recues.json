@@ -1,0 +1,15 @@
+{
+ "semaine": "2026-S50",
+ "idees": [
+  {
+   "titre": "Trouver de nouveaux sites sérieux pour compléter 1 fiche(s)",
+   "but": "Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : origine.biotope (1 fiche(s)), caracteristiques.tailleAdulte (1 fiche(s)), caracteristiques.zoneDeNage (1 fiche(s)), caracteristiques.dimorphismeSexuel (1 fiche(s)), parametresEau.temperature (1 fiche(s)), parametresEau.pH (1 fiche(s)), parametresEau.gh (1 fiche(s)), comportement.sociabilite (1 fiche(s)). Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme sources, puis relancer ces fiches pour les compléter.",
+   "type": "amelioration",
+   "auteur": "Chercheur-Veilleur",
+   "origine": "agent",
+   "id": "pheme-2026-S50-1"
+  }
+ ],
+ "pour_humain": [],
+ "refus": []
+}
