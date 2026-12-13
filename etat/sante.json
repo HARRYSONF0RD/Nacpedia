@@ -1,14 +1,22 @@
 {
  "principale": "GitHub Pages",
- "date": "2026-12-12T20:01:44+00:00",
+ "date": "2026-12-13T13:24:47+00:00",
  "copies": {
   "GitHub Pages": {
    "ok": true,
    "erreurs": [],
-   "version": "1.10.4",
-   "commit": "9edc3ad0ec95a16259b0bb69298bf006b6c8fa1b",
+   "version": "1.14.2",
+   "commit": "fcef9f0506c79778e2017ef9b2f9ba2a181468f3",
    "fiches": 352,
-   "duree": 1.0
+   "duree": 0.3
+  },
+  "Cloudflare Pages": {
+   "ok": true,
+   "erreurs": [],
+   "version": "1.10.4",
+   "commit": "5f889c49c921a2a263d7b1c3b38bf3611636bc25",
+   "fiches": 352,
+   "duree": 1.1
   }
  },
  "apis": {
@@ -18,15 +26,28 @@
   "Wikidata": true
  },
  "echecs_consecutifs": {
-  "GitHub Pages": 0
+  "GitHub Pages": 0,
+  "Cloudflare Pages": 0
  },
- "dernier_sain": null,
+ "dernier_sain": {
+  "commit": "fcef9f0506c79778e2017ef9b2f9ba2a181468f3",
+  "version": "1.14.2",
+  "fiches": 352,
+  "date": "2026-12-13T13:24:47+00:00"
+ },
  "alerte_session": null,
  "historique": [
   {
    "date": "2026-12-12T20:01:44+00:00",
    "ok": {
     "GitHub Pages": true
+   }
+  },
+  {
+   "date": "2026-12-13T13:24:47+00:00",
+   "ok": {
+    "GitHub Pages": true,
+    "Cloudflare Pages": true
    }
   }
  ]
