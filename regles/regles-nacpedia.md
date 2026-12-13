@@ -91,3 +91,6 @@
 | Code du site | refonte = accord humain | toute modif de code = Testeur + validation humaine | **Autonome** (décision du fondateur, 2026-12-12) : chaîne de mise en ligne du code (tests, captures, relecture Architecte + Régulateur, essai 48 h, retour arrière automatique) ; les agents ne peuvent pas modifier leurs propres contrôles |
 | Statut bêta | décidé par le Suprême | — | **Décidé par le conseil** : nouvelles sections, outils et fiches santé/réglementation en bêta d'abord ; passage en public par vote + conditions scriptées (4 semaines sans signalement confirmé, 8 pour santé/réglementation), veto du Gardien et du Vérificateur |
 | Rédaction terrarium | rester général | plages valides | **Les deux** : plages valides pour les valeurs, et pas de précision non nécessaire |
+
+## Amendements (décision du fondateur du 2026-12-13)
+- Les règles écrites, les contrôles, les votes et le Coffre-fort ne sont **jamais** amendables. Seuls les réglages chiffrés listés dans `config/amendements.json` le sont, dans les bornes calculées par script par rapport à la constitution d'origine du fondateur (détail : PLAN.md, boîte à idées PHÉMÉ).

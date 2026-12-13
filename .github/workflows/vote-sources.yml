@@ -39,6 +39,15 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: python outils/sources.py voter-ia | tee vote.json
+      - name: Amendements (unanimité des IA législatives, bornes calculées par script) et fin des essais
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          python outils/amendements.py voter-ia | tee amendements.json
+          python outils/amendements.py fin-essais | tee essais.json
       - name: Journal « Qui a fait quoi » (votes et raisons de chaque agent)
         run: |
           bash outils/etat_travail.sh charger
@@ -48,8 +57,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add data/sources-candidates.json data/liste-blanche.json site/journal-actions.json site/journal-nuits.json
+          git add data/amendements.json config/session.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Aucun vote nouveau"; exit 0; fi
           lignes=$(python -c "import json;d=json.load(open('vote.json',encoding='utf-8'));print(''.join(f'\nCoffre-fort: vote-source {k}' for k,v in d.items() if v in ('admise','retirée','notée')))")
+          lignes="$lignes$(python -c "import json;a=json.load(open('amendements.json',encoding='utf-8'));e=json.load(open('essais.json',encoding='utf-8'));print(''.join(f'\nCoffre-fort: amendement {k}' for k,v in a.items() if v=='adopté')+''.join(f'\nCoffre-fort: amendement-retour {k}' for k,v in e.items() if v=='retour'))")"
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Vote des sources ($(date -u +%Y-%m-%d))" -m "$(cat vote.json)${lignes}"
           git pull -q --rebase origin main

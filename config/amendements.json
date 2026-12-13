@@ -1,0 +1,54 @@
+{
+ "_lisez_moi": "Constitution d'origine des réglages amendables (décision du fondateur du 2026-12-13). Fichier du Coffre-fort : seul le fondateur le modifie. Calculs par script sans IA (outils/amendements.py). Seuls les réglages chiffrés listés ici sont amendables ; les règles de principe (liste blanche, légalité, pas de site marchand, veto, Coffre-fort, règles écrites, contrôles) ne le sont jamais. Sens STRICT (« sens_strict » : baisse ou hausse) : libre, sans pourcentage, jusqu'à la borne « limite_stricte ». Sens SOUPLE : au plus « par_amendement » (10 %) de la valeur actuelle par amendement, et au plus « total » (20 %) d'écart cumulé par rapport à la VALEUR D'ORIGINE du fondateur (jamais dans le temps). Adoption : unanimité des IA du pouvoir législatif (l'auteur ne vote pas) et pas de veto de HADES. Essai de « essai_jours » jours : retour automatique à l'ancienne valeur si le Validateur compte plus de fiches en erreur qu'avant.",
+ "votants": {
+  "ZEUS": "president",
+  "CLIO": "analyste",
+  "MÉTIS": "stratege",
+  "MOMOS": "avocat",
+  "HERMÈS": "com",
+  "ASCLÉPIOS": "gardien",
+  "CALLIOPE": "ideateur-contenu",
+  "THALIE": "ideateur-formats",
+  "URANIE": "ideateur-tendances",
+  "PHÉMÉ": "pheme"
+ },
+ "veto": {
+  "HADES": "hades"
+ },
+ "reglages": {
+  "fiches_par_semaine": {
+   "fichier": "config/session.json",
+   "cle": "fiches_par_semaine",
+   "origine": 4,
+   "entier": true,
+   "sens_strict": "baisse",
+   "limite_stricte": 1,
+   "par_amendement": 0.1,
+   "total": 0.2,
+   "sens": "Nombre de fiches écrites par semaine (moins = plus prudent)"
+  },
+  "budget_requetes": {
+   "fichier": "config/session.json",
+   "cle": "budget_requetes",
+   "origine": 40,
+   "entier": true,
+   "sens_strict": "baisse",
+   "limite_stricte": 15,
+   "par_amendement": 0.1,
+   "total": 0.2,
+   "sens": "Requêtes d'IA au plus par nuit (moins = plus prudent)"
+  },
+  "minutes_max": {
+   "fichier": "config/session.json",
+   "cle": "minutes_max",
+   "origine": 90,
+   "entier": true,
+   "sens_strict": "baisse",
+   "limite_stricte": 30,
+   "par_amendement": 0.1,
+   "total": 0.2,
+   "sens": "Durée maximale d'une session de nuit en minutes (moins = plus prudent)"
+  }
+ },
+ "essai_jours": 14
+}

@@ -39,7 +39,7 @@ PROTEGES = [
     "outils/publieur.py", "outils/garde.py", "outils/retour_arriere.py", "outils/stats.py", "outils/etat_travail.sh", "outils/sources.py", "outils/moteur.py",
     "tests/*", "prompts/*", "outils/web.py", "outils/requirements.txt", "scripts/construire.py", "outils/agent.py", "outils/agents.py", "outils/controleurs.py", "outils/photos.py", "outils/photographe.py", "outils/chaine_fiche.py", "outils/rapport.py", "outils/conseil.py", "outils/seance.py", "outils/planning.py",
     "outils/decideurs.py", "outils/com.py", "outils/gaia.py", "outils/pheme.py", "outils/session.py", "outils/retour.py",
-    "outils/journal_nuits.py", "outils/chaine_code.py", "config/session.json", "outils/envoi_com.py", "outils/chevauchements.py", "outils/indexation.py",
+    "outils/journal_nuits.py", "outils/chaine_code.py", "config/session.json", "config/amendements.json", "outils/amendements.py", "outils/envoi_com.py", "outils/chevauchements.py", "outils/indexation.py",
 ]
 # Identités sous lesquelles les agents IA font leurs commits (GitHub Actions, sessions de nuit).
 AGENTS = ("github-actions[bot]", "nacpedia-bot", "41898282+github-actions[bot]@users.noreply.github.com")
@@ -84,6 +84,29 @@ def _contenu(ref, fichier, racine):
     return r.stdout if r.returncode == 0 else None
 
 
+def _amendement_valide(commit, fichier, message, racine):
+    """Troisième exception (amendements, décision du fondateur du 2026-12-13) : ligne « Coffre-fort: amendement <id> »
+    ou « Coffre-fort: amendement-retour <id> ». Le fichier ne change que le réglage voté, dans les bornes de la
+    constitution d'origine LUE AVANT le commit (config/amendements.json, elle-même protégée), recalculées par script."""
+    import amendements
+    for ligne in message.splitlines():
+        for prefixe, retour in (("Coffre-fort: amendement-retour ", True), ("Coffre-fort: amendement ", False)):
+            if ligne.startswith(prefixe):
+                id_dem = ligne[len(prefixe):].strip()
+                try:
+                    const = json.loads(_contenu(f"{commit}^", amendements.CONSTITUTION, racine) or b"{}")
+                    dem = json.loads(_contenu(commit, amendements.DEMANDES, racine) or b"{}")
+                    avant = json.loads(_contenu(f"{commit}^", fichier, racine) or b"{}")
+                    apres = json.loads(_contenu(commit, fichier, racine) or b"{}")
+                except ValueError:
+                    return False
+                fichiers = {r.get("fichier") for r in (const.get("reglages") or {}).values()}
+                if fichier in fichiers and amendements.amendement_valide(id_dem, avant, apres, dem, const, retour=retour):
+                    return True
+                break
+    return False
+
+
 def _retour_valide(commit, fichier, message, racine):
     """Seconde exception : un retour arrière de MNÉMOSYNE (ligne « Retour-arriere: <sha> ») peut toucher un fichier
     protégé seulement si (1) le commit remet TOUT le dépôt (hors .github, que le robot ne peut pas pousser) exactement
@@ -115,7 +138,7 @@ def verifier_commits(depuis, jusqua="HEAD", racine=RACINE):
             continue
         for f in (l.strip() for l in fichiers.splitlines()):
             if f and protege(f) and not (f == "data/liste-blanche.json" and _vote_admis(message, racine)) \
-                    and not _retour_valide(h, f, message, racine):
+                    and not _retour_valide(h, f, message, racine) and not _amendement_valide(h, f, message, racine):
                 violations.append((h, f))
     return violations
 
@@ -143,6 +166,24 @@ def sceller(racine=RACINE):
     return emp
 
 
+def _modif_votee(fichier, racine=RACINE):
+    """Écart au scellement accepté sans humain (système autonome, 2026-12-13) : la dernière modification du fichier
+    est un commit d'agent porteur d'une exception revérifiée ici (vote de source, amendement, retour arrière), et le
+    fichier sur le disque est exactement celui de ce commit."""
+    try:
+        sortie = _git(["log", "-1", "--format=%H%x1f%an%x1f%ae%x1f%B", "--", fichier], racine)
+    except RuntimeError:
+        return False
+    h, nom, courriel, message = (sortie.split("\x1f") + ["", "", "", ""])[:4]
+    if not h or not est_agent(nom, courriel):
+        return False
+    ok = (fichier == "data/liste-blanche.json" and _vote_admis(message, racine)) \
+        or _amendement_valide(h, fichier, message, racine) or _retour_valide(h, fichier, message, racine)
+    contenu = _contenu(h, fichier, racine)
+    return bool(ok) and contenu is not None and \
+        contenu.replace(b"\r\n", b"\n") == (Path(racine) / fichier).read_bytes().replace(b"\r\n", b"\n")
+
+
 def controler(racine=RACINE):
     """Écarts avec le scellement : [(fichier, 'modifié' | 'ajouté' | 'supprimé')]."""
     racine = Path(racine)
@@ -151,7 +192,7 @@ def controler(racine=RACINE):
     except (OSError, ValueError, KeyError):
         return [(EMPREINTES, "absent : lancer « python outils/igph.py coffre sceller » (humain)")]
     actuels = {f: _sha(racine / f) for f in fichiers_proteges(racine) if f != "STOP"}
-    ecarts = [(f, "modifié") for f in ref if f in actuels and actuels[f] != ref[f]]
+    ecarts = [(f, "modifié") for f in ref if f in actuels and actuels[f] != ref[f] and not _modif_votee(f, racine)]
     ecarts += [(f, "supprimé") for f in ref if f not in actuels]
     ecarts += [(f, "ajouté") for f in actuels if f not in ref]
     return ecarts

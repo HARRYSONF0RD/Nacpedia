@@ -111,6 +111,18 @@ def deposer(auteur, idee, racine=RACINE, jour=None):
     deja = [i for i in b["idees"] + b["pour_humain"] if i["auteur"] == auteur]
     if len(deja) >= MAX_PAR_AGENT:
         return _refus(b, auteur, f"déjà {MAX_PAR_AGENT} idée cette semaine", racine)
+    if isinstance(idee.get("amendement"), dict):
+        # Amendement d'un réglage chiffré (décision du fondateur du 2026-12-13) : calcul des bornes par script, vote à
+        # l'unanimité des IA législatives (outils/amendements.py). Compte comme l'idée de la semaine de l'auteur.
+        import amendements
+        a = idee["amendement"]
+        r = amendements.proposer(str(a.get("reglage")), a.get("valeur"), auteur, str(idee.get("but") or "")[:400], racine=racine)
+        if r["etat"] != "au vote":
+            return _refus(b, auteur, "amendement refusé par script : " + "; ".join(r["motifs"]), racine)
+        b["idees"].append({"titre": f"Amendement {a.get('reglage')} -> {a.get('valeur')}", "but": str(idee.get("but") or "")[:TEXTE_MAX],
+                           "type": "amendement", "auteur": auteur, "origine": "agent", "id": r["id"], "vote": "amendements.py"})
+        _ecrire(b, racine)
+        return {"etat": "reçue", "id": r["id"], "amendement": True}
     propre, erreurs = _nettoyer(idee)
     if erreurs:
         return _refus(b, auteur, "idée mal formée : " + ", ".join(erreurs), racine)
@@ -147,7 +159,8 @@ def deposer_visiteur(titre, corps, compte, compte_du_jour=1, racine=RACINE, jour
 def _ranger(b, idee, texte, racine):
     if touche_controles(texte):
         return _refus(b, idee["auteur"], "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles "
-                      "n'est jamais adoptée (le système est autonome, pas de recours humain)", racine)
+                      "n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement "
+                      "(champ « amendement » : réglage et valeur, bornes calculées par script)", racine)
     n = len(b["idees"]) + len(b["pour_humain"]) + 1
     idee["id"] = f"pheme-{b['semaine']}-{n}"
     b["idees"].append(idee)
@@ -192,7 +205,7 @@ def controler_groupes(groupes, idees):
 def dossier(racine=RACINE, k=None, jour=None):
     """Prépare les idées de la semaine pour la séance. Renvoie {"idees": [...], "pour_humain": [...], "regroupement": ...}."""
     b = lire(racine, jour)
-    idees = b["idees"]
+    idees = [i for i in b["idees"] if i.get("type") != "amendement"]  # les amendements ont leur propre vote
     if not idees or igph.stop_actif(racine):
         return {"idees": [], "pour_humain": b["pour_humain"], "refus": b["refus"], "regroupement": "aucun"}
     k = {"racine": racine, **(k or {})}
