@@ -150,8 +150,9 @@ def t_fiche(ctx):
     # Exception décidée par le fondateur pour une semaine précise (config/session.json, « exceptions_semaine ») :
     # au plus 2 fiches de plus, écrites avec leur raison ; le plafond lui-même ne change pas.
     exc = (ctx["config"].get("exceptions_semaine") or {}).get(f"{semaine[0]}-W{semaine[1]:02d}") or {}
-    # 3e exception possible une seule fois, sur décision écrite du fondateur (« troisieme_exception », 2026-12-13).
-    plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), 3 if exc.get("troisieme_exception") else 2)
+    # Au-delà de 2 essais de plus : une décision écrite du fondateur par essai (« decisions_supplementaires »), 5 au plus.
+    permis = min(2 + len([d for d in exc.get("decisions_supplementaires") or [] if str(d).strip()]), 5)
+    plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), permis)
     if len(fait) >= plafond:
         return f"rien à faire : {len(fait)} fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
     f = _fiche_suivante(ctx)

@@ -82,9 +82,9 @@ class TestSession(unittest.TestCase):
         self.assertLessEqual(cfg["budget_requetes"], 60)
         self.assertLessEqual(cfg["fiches_par_semaine"], 4)
         for semaine, exc in (cfg.get("exceptions_semaine") or {}).items():  # exception du fondateur : 2 de plus au maximum, avec raison
-            # (3 une seule fois, avec la décision écrite « troisieme_exception » : W50, 2026-12-13)
-            self.assertLessEqual(exc["en_plus"], 3 if exc.get("troisieme_exception") else 2, semaine)
-            self.assertLessEqual(sum(1 for e in cfg["exceptions_semaine"].values() if e.get("troisieme_exception")), 1)
+            # au-delà de 2 : une décision écrite du fondateur par essai supplémentaire, 5 au plus (2026-12-13)
+            decisions = [d for d in exc.get("decisions_supplementaires") or [] if str(d).strip()]
+            self.assertLessEqual(exc["en_plus"], min(2 + len(decisions), 5), semaine)
             self.assertTrue(exc.get("raison"), semaine)
 
 

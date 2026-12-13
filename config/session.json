@@ -6,9 +6,12 @@
  "fiches_par_semaine": 4,
  "exceptions_semaine": {
   "2026-W50": {
-   "en_plus": 3,
+   "en_plus": 4,
    "raison": "Décisions du fondateur du 2026-12-13 : deux essais de plus après les corrections de la chaîne (quotas d'API largement suffisants ; « si la chaîne ne fonctionne même pas, cette limite est inutile »).",
-   "troisieme_exception": "Décision du fondateur du 2026-12-13 (fin d'après-midi) : dernier essai de la semaine avec Badis badis après la règle des sources pondérée, la renotation des sources et les faits FishBase par script."
+   "decisions_supplementaires": [
+    "Décision du fondateur du 2026-12-13 (fin d'après-midi) : dernier essai de la semaine avec Badis badis après la règle des sources pondérée, la renotation des sources et les faits FishBase par script.",
+    "Décision du fondateur du 2026-12-13 (soir) : « si la chaîne ne marche pas, une limite ne sert à rien » : essai immédiat de Badis badis, la fiche qui a le plus de chances de passer, après la contre-expertise champ par champ et le renfort de CADMOS."
+   ]
   }
  },
  "gaia": true,
