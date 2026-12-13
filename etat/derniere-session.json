@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13T19:44:39+00:00",
+ "date": "2026-12-13T20:10:12+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Badis badis : abandon (controleurs) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)"
+   "resultat": "Badis badis : abandon (agent)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 23,
- "jetons": 94231,
+ "requetes": 11,
+ "jetons": 30348,
  "budget": 40,
- "minutes": 6.1
+ "minutes": 30.5
 }

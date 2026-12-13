@@ -130,3 +130,13 @@
 {"date": "2026-12-13T19:50:36+00:00", "agent": "ALÉTHEIA", "fonction": "verificateur", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2324, "reussi": true}
 {"date": "2026-12-13T19:50:37+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 2739, "reussi": true}
 {"date": "2026-12-13T19:50:45+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 3502, "reussi": true}
+{"date": "2026-12-13T20:10:30+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2718, "reussi": true}
+{"date": "2026-12-13T20:10:44+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1277, "reussi": true}
+{"date": "2026-12-13T20:11:24+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2391, "reussi": true}
+{"date": "2026-12-13T20:14:02+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3584, "reussi": true}
+{"date": "2026-12-13T20:14:32+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 2, "jetons": 10063, "reussi": true}
+{"date": "2026-12-13T20:14:39+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 4678, "reussi": true}
+{"date": "2026-12-13T20:27:24+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1691, "reussi": true}
+{"date": "2026-12-13T20:27:33+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1976, "reussi": true}
+{"date": "2026-12-13T20:28:10+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1970, "reussi": true}
+{"date": "2026-12-13T20:40:41+00:00", "agent": "ÉCHO", "fonction": "traducteur", "moteur": null, "famille": null, "essais": 1, "jetons": 0, "reussi": false, "erreur": "aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de modèle (google) que l'agent contrôlé (règle 3.8); groq = requête trop longue pour ce moteur (~7996 jetons, 4000 par minute permis); gemma = même famille de modèle (go"}
