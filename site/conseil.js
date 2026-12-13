@@ -99,7 +99,7 @@ const SALLES = [
    {id:'ideateur-contenu', nom:'CALLIOPE', fn:'Idéateur Contenu', mythe:'Calliope, première des Muses, inspire les grandes œuvres : ici, les nouvelles sections.', ic:'ampoule', p:'L', role:'Repère ce qui manque à Nacpedia : sections, articles, groupes d\'animaux.'},
    {id:'ideateur-formats', nom:'THALIE', fn:'Idéateur Formats', mythe:'Thalie, muse de la fantaisie : elle invente des façons nouvelles et vivantes de présenter.', ic:'formes', p:'L', role:'Invente de nouvelles façons de présenter : quiz, comparateurs, calculateurs, guides débutants.'},
    {id:'ideateur-tendances', nom:'URANIE', fn:'Idéateur Tendances', mythe:'Uranie, muse qui observe le ciel : elle regarde loin pour voir ce qui monte.', ic:'tendance', p:'L', role:'Suit ce qui intéresse les gens maintenant : espèces à la mode, saisons, questions fréquentes.'},
-   {id:'pheme', nom:'PHÉMÉ', fn:'Boîte à idées', mythe:'Phémé, la Renommée, recueille ce qui se dit et le fait entendre.', ic:'ampoule', p:'L', role:'Recueille chaque semaine une idée par agent (mesures de débogage, améliorations) et les idées des visiteurs passées par le Filtre ; regroupe les doublons sans toucher au texte d\'origine. Une idée qui desserre un contrôle va à un humain. Un auteur ne vote jamais pour sa propre idée.'},
+   {id:'pheme', nom:'PHÉMÉ', fn:'Boîte à idées', mythe:'Phémé, la Renommée, recueille ce qui se dit et le fait entendre.', ic:'ampoule', p:'L', role:'Recueille chaque semaine une idée par agent (mesures de débogage, améliorations) et les idées des visiteurs passées par le Filtre ; regroupe les doublons sans toucher au texte d\'origine. Une idée qui desserre un contrôle est refusée d\'office. Un auteur ne vote jamais pour sa propre idée.'},
   ]},
 ];
 const MACHINES = [

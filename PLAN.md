@@ -215,7 +215,7 @@ Score = moyenne des votants sur 40, minimum 25. Chaque note a une phrase de just
 
 ### Boîte à idées PHÉMÉ et vote sans conflit d'intérêts (ajout du 2026-12-12, demande du fondateur)
 - **PHÉMÉ** (`outils/pheme.py`) recueille chaque semaine **une idée par agent** (amélioration, mesure de débogage, nouveau contrôle) et au plus 10 idées de visiteurs (Issues, **après le Filtre**). Elle regroupe les doublons et résume ; le texte d'origine et l'auteur sont gardés par script. Ses idées rejoignent celles des Idéateurs au pré-vote.
-- Une idée qui touche aux règles, au Coffre-fort, au Filtre, aux votes ou qui **desserre** un contrôle n'est jamais votée par les IA : elle va au rapport pour un humain. Ajouter un contrôle reste permis.
+- Une idée qui touche aux règles, au Coffre-fort, au Filtre, aux votes ou qui **desserre** un contrôle n'est jamais votée par les IA : elle est **refusée d'office** (décision du fondateur du 2026-12-13 : système autonome, aucun recours humain dans la chaîne). Ajouter un contrôle reste permis.
 - **Un auteur ne note ni ne vote jamais sa propre idée** (pré-vote et vote) ; la moyenne porte sur les votants réels ; **au moins 3 votants**, sinon l'idée est reportée (sans compter comme un rejet).
 
 ### Sessions de nuit, budget et journal public (ajout du 2026-12-12)

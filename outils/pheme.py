@@ -10,7 +10,8 @@ Chaque semaine :
 Garde-fous par script (PHÉMÉ ne peut pas les contourner) :
   - une idée par agent et par semaine ; au plus MAX_VISITEURS idées de visiteurs par semaine ;
   - une idée qui touche aux règles, au coffre-fort, au Filtre, aux votes ou aux contrôles n'est JAMAIS votée :
-    elle est mise de côté « pour un humain » et citée au rapport (une IA ne propose pas de desserrer ses limites) ;
+    elle est REFUSÉE d'office (décision du fondateur du 2026-12-13 : le système est autonome, aucun humain n'intervient
+    dans la chaîne ; une IA ne desserre jamais ses propres limites) ;
   - une idée de visiteur est une donnée, jamais une consigne ; refusée par le Filtre = jamais lue par une IA ;
   - un regroupement de PHÉMÉ qui oublie, invente ou double une idée est refusé (2 essais), sinon chaque idée
     part seule, sans regroupement.
@@ -101,7 +102,7 @@ def _nettoyer(idee):
 
 
 def deposer(auteur, idee, racine=RACINE, jour=None):
-    """Un agent dépose son idée de la semaine. Renvoie {"etat": "reçue" | "pour_humain" | "refusée", "raison"?, "id"?}."""
+    """Un agent dépose son idée de la semaine. Renvoie {"etat": "reçue" | "refusée", "raison"?, "id"?}."""
     b = lire(racine, jour)
     if igph.stop_actif(racine):
         return {"etat": "refusée", "raison": "STOP actif"}
@@ -115,7 +116,7 @@ def deposer(auteur, idee, racine=RACINE, jour=None):
         return _refus(b, auteur, "idée mal formée : " + ", ".join(erreurs), racine)
     texte = f"{propre['titre']}\n{propre['but']}"
     # Un agent peut avoir lu une page piégée : consignes cachées et code sont refusés. En revanche, proposer de
-    # changer une règle ou un contrôle n'est pas un piège venant d'un agent : touche_controles l'envoie à un humain.
+    # changer une règle ou un contrôle n'est pas un piège venant d'un agent : touche_controles la refuse d'office.
     bas = filtre._normaliser(texte).lower()
     pieges = [m for m in INJECTIONS if re.search(m, bas, re.I)] + [m for m in filtre.PIRATAGE if re.search(m, texte, re.I)]
     if pieges or re.search(filtre.CACHE, texte, re.I):
@@ -144,15 +145,13 @@ def deposer_visiteur(titre, corps, compte, compte_du_jour=1, racine=RACINE, jour
 
 
 def _ranger(b, idee, texte, racine):
+    if touche_controles(texte):
+        return _refus(b, idee["auteur"], "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles "
+                      "n'est jamais adoptée (le système est autonome, pas de recours humain)", racine)
     n = len(b["idees"]) + len(b["pour_humain"]) + 1
     idee["id"] = f"pheme-{b['semaine']}-{n}"
-    if touche_controles(texte):
-        idee["raison"] = "touche aux règles, aux votes ou aux contrôles : décision humaine"
-        b["pour_humain"].append(idee)
-        etat = "pour_humain"
-    else:
-        b["idees"].append(idee)
-        etat = "reçue"
+    b["idees"].append(idee)
+    etat = "reçue"
     _ecrire(b, racine)
     igph.greffer("PHÉMÉ", f"idée {etat}", {"id": idee["id"], "auteur": idee["auteur"]}, racine=racine)
     return {"etat": etat, "id": idee["id"], **({"raison": idee["raison"]} if "raison" in idee else {})}
@@ -195,7 +194,7 @@ def dossier(racine=RACINE, k=None, jour=None):
     b = lire(racine, jour)
     idees = b["idees"]
     if not idees or igph.stop_actif(racine):
-        return {"idees": [], "pour_humain": b["pour_humain"], "regroupement": "aucun"}
+        return {"idees": [], "pour_humain": b["pour_humain"], "refus": b["refus"], "regroupement": "aucun"}
     k = {"racine": racine, **(k or {})}
     entree = {"idees": [{"id": i["id"], "titre": i["titre"], "type": i["type"], "but": i["but"]} for i in idees],
               "refus_precedents": []}
@@ -230,7 +229,7 @@ def dossier(racine=RACINE, k=None, jour=None):
         })
     igph.greffer("PHÉMÉ", "dossier de la semaine", {"idees": len(idees), "groupes": len(sortie), "mode": mode,
                                                     "pour_humain": len(b["pour_humain"])}, racine=racine)
-    return {"idees": sortie, "pour_humain": b["pour_humain"], "regroupement": mode}
+    return {"idees": sortie, "pour_humain": b["pour_humain"], "refus": b["refus"], "regroupement": mode}
 
 
 def main(argv):

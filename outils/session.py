@@ -98,7 +98,7 @@ def t_pheme(ctx):
     import pheme
     d = pheme.dossier(racine=ctx["racine"], k={"demander": ctx["demander"]})
     _ecrire(ctx["racine"], f"{DOSSIER}/pheme.json", {"date": ctx["date"], **d})
-    return f"PHÉMÉ : {len(d['idees'])} idée(s) pour le conseil, {len(d['pour_humain'])} pour un humain"
+    return f"PHÉMÉ : {len(d['idees'])} idée(s) pour le conseil, {len(d.get('refus', []))} refusée(s)"
 
 
 def t_gaia(ctx):

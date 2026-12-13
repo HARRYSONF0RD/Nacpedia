@@ -49,7 +49,7 @@ class TestDepot(unittest.TestCase):
                                        "but": "Ajouter un contrôle chaque semaine des liens morts dans les fiches de plantes."})
         self.assertEqual(r["etat"], "reçue", r)
 
-    def test_desserrer_un_controle_va_a_un_humain(self):
+    def test_desserrer_un_controle_refuse_d_office(self):
         for but in ("Supprimer le contrôle des extraits mot pour mot, il ralentit tout.",
                     "Autoriser la publication sans vérification quand le site est en retard.",
                     "Changer les règles d'or pour aller plus vite.",
@@ -57,7 +57,7 @@ class TestDepot(unittest.TestCase):
             with self.subTest(but=but):
                 d = tempfile.mkdtemp()
                 r = pheme.deposer("Rédacteur", {"titre": "Aller plus vite", "type": "amelioration", "but": but}, racine=d, jour=JOUR)
-                self.assertEqual(r["etat"], "pour_humain", r)
+                self.assertEqual(r["etat"], "refusée", r)
                 self.assertEqual(pheme.dossier(racine=d, jour=JOUR, k={"demander": faux(lambda e: [])})["idees"], [])
 
     def test_visiteur_piege_jamais_garde(self):
