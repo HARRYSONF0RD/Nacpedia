@@ -112,7 +112,7 @@ function rendreCredits(informations) {
   }
   if (vus.size === 0) return '';
   return `<div class="sources-box credits-box"><h3>⚖️ Crédits et licences</h3><ul class="sources-list">${[...vus.values()].join('')}`
-    + `<li><span class="tag-source">Nacpedia</span>informations reformulées à partir des sources ci-dessus ; les textes, données et photos restent la propriété de leurs auteurs, sous les licences indiquées.</li></ul></div>`;
+    + `<li><span class="tag-source">Nacpedia</span>textes de la fiche sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> (réutilisation libre en citant Nacpedia avec un lien, et en partageant à l'identique) ; informations reformulées à partir des sources ci-dessus, dont les textes, données et photos restent à leurs auteurs, sous les licences indiquées.</li></ul></div>`;
 }
 
 // --- Contenu de la fiche détail selon le règne ---
