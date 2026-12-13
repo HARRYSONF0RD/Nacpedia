@@ -1,0 +1,398 @@
+{
+ "espece": "Hemigrammus bleheri",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "gemini",
+   "changements": []
+  },
+  "pages": {
+   "lues": [
+    "https://www.fishbase.se/summary/Hemigrammus-bleheri.html",
+    "https://www.seriouslyfish.com/species/hemigrammus-bleheri/",
+    "https://fr.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "https://en.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "https://de.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "https://animaldiversity.org/accounts/Hemigrammus_bleheri/"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2354371",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2354371"
+    },
+    {
+     "url": "https://www.iucnredlist.org/search?query=Hemigrammus%20bleheri",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/search?query=Hemigrammus%20bleheri"
+    }
+   ]
+  },
+  "ARIANE": {
+   "moteur": "gemini",
+   "acceptes": 25,
+   "rejetes": [
+    {
+     "champ": "caracteristiques",
+     "valeur": "Blutroter Kopf, schwarzweiß gebänderter Schwanz, rote Iris, Länge 4,5 bis 5,5 cm",
+     "extrait": "Blehers Rotkopfsalmler hat eine charakteristische, signalfarbene Zeichnung mit einem blutroten Kopf und einem schwarzweiß gebänderten Schwanz. Auch die Iris besitzt eine rote Färbung.",
+     "source": "p7",
+     "motif": "un nombre de la valeur ne figure pas dans l'extrait"
+    }
+   ]
+  },
+  "ÉCHO": {
+   "moteur": "workers-ai",
+   "corriges": 10,
+   "rejetes": []
+  },
+  "legalite": {
+   "erreur": "Species+ ne connaît pas « Hemigrammus bleheri »"
+  },
+  "CADMOS": {
+   "moteur": "gemini",
+   "manques": [
+    "famille",
+    "genre",
+    "milieu",
+    "regne",
+    "type",
+    "parametresEau.volumeMinimum",
+    "parametresEau.gh",
+    "parametresEau.kh",
+    "comportement.cohabitation"
+   ]
+  },
+  "controleurs": {
+   "raisons": [
+    "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : niveauDifficulte",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : nom",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.gh",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.volumeMinimum",
+    "LYNCÉE (Validateur) : B02 champ obligatoire absent : legalite",
+    "LYNCÉE (Validateur) : B03 caracteristiques.esperanceDeVie absent ou vide",
+    "LYNCÉE (Validateur) : B03 caracteristiques.dimorphismeSexuel absent ou vide",
+    "LYNCÉE (Validateur) : I01 5 sources, minimum 6 pour une nouvelle fiche",
+    "LYNCÉE (Validateur) : I03 preuves.accroche : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.filtres : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.origine.biotope : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.caracteristiques.tailleAdulte : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.caracteristiques.zoneDeNage : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.parametresEau.dimensionsBacMin : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.parametresEau.temperature : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.parametresEau.pH : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.comportement.sociabilite : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.comportement.tailleGroupe : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.amenagement : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I03 preuves.alimentation : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I04 preuves.alimentation : aucune source de rang A (santé, alimentation, réglementation)",
+    "LYNCÉE (Validateur) : I03 preuves.reproduction : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+    "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « legalite »",
+    "LYNCÉE (Validateur) : I05 legalite.france.statut invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.cites.annexe invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.cites.annexeUE invalide : None",
+    "LYNCÉE (Validateur) : I05 legalite.france.source incomplète (nom + lien https)",
+    "LYNCÉE (Validateur) : I05 legalite.cites.source incomplète (nom + lien https)",
+    "ALÉTHEIA : accroche démentie — L'extrait de Seriouslyfish mentionne que les couleurs du poisson pâlissent si les conditions de maintenance ne sont pas adaptées, mais ne précise pas que c'est le principal point de vigilance.",
+    "ALÉTHEIA : filtres invérifiable — Les extraits fournis ne permettent pas de confirmer la valeur « Banc ; Pleine eau ; Omnivore » dans son ensemble, car ils ne traitent pas explicitement de tous ces aspects.",
+    "ALÉTHEIA : origine.region démentie — Les extraits mentionnent des régions différentes, notamment le bassin des rivières Negro et Meta, mais également des mentions du Venezuela et de l'Amazonas qui ne sont pas tous présents dans la valeur.",
+    "ALÉTHEIA : caracteristiques.zoneDeNage invérifiable — L'extrait fourni ne permet pas de confirmer explicitement la zone de nage comme étant « Pleine eau ».",
+    "ALÉTHEIA : parametresEau.pH démentie — Les extraits mentionnent des plages de pH différentes (5.0-6.0 et 5.5-7.0), ce qui ne correspond pas exactement à la valeur « 5.0 - 7.0 ».",
+    "ALÉTHEIA : comportement.sociabilite invérifiable — L'extrait en allemand mentionne un comportement « lebhafter und friedlicher », mais il manque des informations pour confirmer la valeur « Espèce paisible et très active » dans son ensemble.",
+    "ALÉTHEIA : amenagement démentie — Les extraits mentionnent des éléments d'aménagement tels que du sable de rivière, des branches de bois flotté et des zones de plantations denses, mais la valeur ajoute « avec une ambiance générale sombre » qui n'est pas explicitement mentionnée dans les extraits.",
+    "ASCLÉPIOS : reproduction (dose) La reproduction mentionne une durée d'éclosion des œufs sans renvoi vers un vétérinaire NAC pour des conseils spécifiques sur la reproduction de ce poisson"
+   ],
+   "verdicts": [
+    {
+     "champ": "nomScientifique",
+     "verdict": "confirmée",
+     "raison": "Les extraits de Seriouslyfish, Wikipedia et Fishbase mentionnent tous « Hemigrammus bleheri » comme nom scientifique."
+    },
+    {
+     "champ": "accroche",
+     "verdict": "démentie",
+     "raison": "L'extrait de Seriouslyfish mentionne que les couleurs du poisson pâlissent si les conditions de maintenance ne sont pas adaptées, mais ne précise pas que c'est le principal point de vigilance."
+    },
+    {
+     "champ": "filtres",
+     "verdict": "invérifiable",
+     "raison": "Les extraits fournis ne permettent pas de confirmer la valeur « Banc ; Pleine eau ; Omnivore » dans son ensemble, car ils ne traitent pas explicitement de tous ces aspects."
+    },
+    {
+     "champ": "origine.region",
+     "verdict": "démentie",
+     "raison": "Les extraits mentionnent des régions différentes, notamment le bassin des rivières Negro et Meta, mais également des mentions du Venezuela et de l'Amazonas qui ne sont pas tous présents dans la valeur."
+    },
+    {
+     "champ": "origine.biotope",
+     "verdict": "confirmée",
+     "raison": "L'extrait de Seriouslyfish mentionne explicitement « rivières d'eau noire » comme biotope du Hemigrammus bleheri."
+    },
+    {
+     "champ": "caracteristiques.tailleAdulte",
+     "verdict": "confirmée",
+     "raison": "Les extraits de Fishbase et Wikipedia mentionnent une longueur maximale de 3,6 cm SL pour les mâles/non sexés, ce qui correspond à la valeur."
+    },
+    {
+     "champ": "caracteristiques.zoneDeNage",
+     "verdict": "invérifiable",
+     "raison": "L'extrait fourni ne permet pas de confirmer explicitement la zone de nage comme étant « Pleine eau »."
+    },
+    {
+     "champ": "parametresEau.dimensionsBacMin",
+     "verdict": "confirmée",
+     "raison": "L'extrait de Seriouslyfish mentionne une longueur de bac minimum de 36 inches/90 cm pour maintenir l'espèce."
+    },
+    {
+     "champ": "parametresEau.temperature",
+     "verdict": "confirmée",
+     "raison": "Les extraits de Fishbase et Seriouslyfish mentionnent une température comprise entre 23°C et 26°C."
+    },
+    {
+     "champ": "parametresEau.pH",
+     "verdict": "démentie",
+     "raison": "Les extraits mentionnent des plages de pH différentes (5.0-6.0 et 5.5-7.0), ce qui ne correspond pas exactement à la valeur « 5.0 - 7.0 »."
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "verdict": "invérifiable",
+     "raison": "L'extrait en allemand mentionne un comportement « lebhafter und friedlicher », mais il manque des informations pour confirmer la valeur « Espèce paisible et très active » dans son ensemble."
+    },
+    {
+     "champ": "comportement.tailleGroupe",
+     "verdict": "confirmée",
+     "raison": "Les extraits de Seriouslyfish et Wikipedia mentionnent que l'espèce doit être maintenue en groupe de 10 ou plus."
+    },
+    {
+     "champ": "amenagement",
+     "verdict": "démentie",
+     "raison": "Les extraits mentionnent des éléments d'aménagement tels que du sable de rivière, des branches de bois flotté et des zones de plantations denses, mais la valeur ajoute « avec une ambiance générale sombre » qui n'est pas explicitement mentionnée dans les extraits."
+    },
+    {
+     "champ": "alimentation",
+     "verdict": "confirmée",
+     "raison": "L'extrait de Seriouslyfish mentionne que le poisson est omnivore et accepte divers types de nourriture, ce qui correspond à la valeur."
+    },
+    {
+     "champ": "reproduction",
+     "verdict": "confirmée",
+     "raison": "L'extrait de Seriouslyfish mentionne que les adultes mangent les œufs et doivent être retirés, et que les œufs éclosent en 24-36 heures, ce qui correspond à la valeur."
+    }
+   ],
+   "anomalies": [],
+   "alertes": [
+    {
+     "champ": "reproduction",
+     "type": "dose",
+     "gravite": "bloquante",
+     "detail": "La reproduction mentionne une durée d'éclosion des œufs sans renvoi vers un vétérinaire NAC pour des conseils spécifiques sur la reproduction de ce poisson"
+    },
+    {
+     "champ": "parametresEau",
+     "type": "terrarium-general",
+     "gravite": "mineure",
+     "detail": "Les paramètres d'eau sont donnés avec des valeurs précises, il serait préférable de les présenter de manière plus générale et de renvoyer aux besoins spécifiques de l'individu"
+    },
+    {
+     "champ": "comportement",
+     "type": "veterinaire",
+     "gravite": "mineure",
+     "detail": "Le comportement de l'animal est décrit sans mention de signes de maladie potentiels ou de conseils pour un suivi vétérinaire régulier"
+    },
+    {
+     "champ": "alimentation",
+     "type": "autre",
+     "gravite": "mineure",
+     "detail": "L'alimentation est décrite sans insister sur l'importance d'une alimentation variée et équilibrée pour le bien-être de l'animal"
+    }
+   ],
+   "orphelins": [
+    "comportement.cohabitation",
+    "niveauDifficulte",
+    "nom",
+    "parametresEau.gh",
+    "parametresEau.kh",
+    "parametresEau.volumeMinimum"
+   ]
+  }
+ },
+ "fiche": {
+  "nom": "Tétra nez rouge",
+  "nomScientifique": "Hemigrammus bleheri",
+  "famille": "Characidae",
+  "genre": "Hemigrammus",
+  "milieu": "Eau douce",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "accroche": "Le tétra nez rouge se distingue par sa tête rouge éclatante et sa queue rayée de noir et de blanc. Originaire des rivières d'eau noire d'Amérique du Sud, c'est un nageur actif au comportement grégaire marqué. Son principal point de vigilance réside dans la sensibilité de ses couleurs, qui palissent si les conditions de maintenance ne sont pas adaptées.",
+  "filtres": [
+   "Banc",
+   "Pleine eau",
+   "Omnivore"
+  ],
+  "niveauDifficulte": "Intermédiaire",
+  "origine": {
+   "region": "Amérique du Sud : bassins des rivières Negro et Meta au Brésil, en Colombie et au Venezuela",
+   "biotope": "Rivières d'eau noire"
+  },
+  "caracteristiques": {
+   "tailleAdulte": "Longueur maximale de 3,6 cm SL",
+   "zoneDeNage": "Pleine eau"
+  },
+  "parametresEau": {
+   "volumeMinimum": "Non précisé dans les sources",
+   "dimensionsBacMin": "Longueur de bac de 90 cm minimum",
+   "temperature": "23 °C - 26 °C",
+   "pH": "5.0 - 7.0",
+   "gh": "Non précisé",
+   "kh": "Non précisé"
+  },
+  "comportement": {
+   "sociabilite": "Espèce paisible et très active",
+   "tailleGroupe": "À maintenir en groupe de 10 ou plus",
+   "cohabitation": "Non précisé"
+  },
+  "amenagement": "Bac avec sable de rivière, branches de bois flotté et quelques zones de plantations denses offrant des cachettes, avec une ambiance générale sombre",
+  "alimentation": "Omnivore, accepte flocons, granulés ainsi que de petites nourritures vivantes et congelées adaptées à sa petite bouche",
+  "reproduction": "Les adultes mangent les œufs et doivent être retirés dès que possible après la ponte ; les œufs éclosent en 24 à 36 heures",
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/hemigrammus-bleheri/",
+     "rang": "B"
+    },
+    {
+     "id": "src-2",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Hemigrammus_bleheri",
+     "rang": "B"
+    },
+    {
+     "id": "src-3",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Hemigrammus_bleheri",
+     "rang": "C"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Hemigrammus-bleheri.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-5",
+     "nomSite": "de.wikipedia.org",
+     "lien": "https://de.wikipedia.org/wiki/Hemigrammus_bleheri",
+     "rang": "C"
+    }
+   ]
+  },
+  "preuves": {
+   "nomScientifique": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "accroche": [
+    "src-1",
+    "src-2"
+   ],
+   "filtres": [
+    "src-1",
+    "src-2"
+   ],
+   "origine.region": [
+    "src-1",
+    "src-2",
+    "src-3",
+    "src-4",
+    "src-5"
+   ],
+   "origine.biotope": [
+    "src-1"
+   ],
+   "caracteristiques.tailleAdulte": [
+    "src-3",
+    "src-4"
+   ],
+   "caracteristiques.zoneDeNage": [
+    "src-4"
+   ],
+   "parametresEau.dimensionsBacMin": [
+    "src-1"
+   ],
+   "parametresEau.temperature": [
+    "src-1",
+    "src-4"
+   ],
+   "parametresEau.pH": [
+    "src-1",
+    "src-4"
+   ],
+   "comportement.sociabilite": [
+    "src-5"
+   ],
+   "comportement.tailleGroupe": [
+    "src-1",
+    "src-2"
+   ],
+   "amenagement": [
+    "src-1",
+    "src-5"
+   ],
+   "alimentation": [
+    "src-1",
+    "src-3"
+   ],
+   "reproduction": [
+    "src-1"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-13"
+ },
+ "etat": "abandon",
+ "etape": "controleurs",
+ "raisons": [
+  "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : niveauDifficulte",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : nom",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.gh",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.volumeMinimum",
+  "LYNCÉE (Validateur) : B02 champ obligatoire absent : legalite",
+  "LYNCÉE (Validateur) : B03 caracteristiques.esperanceDeVie absent ou vide",
+  "LYNCÉE (Validateur) : B03 caracteristiques.dimorphismeSexuel absent ou vide",
+  "LYNCÉE (Validateur) : I01 5 sources, minimum 6 pour une nouvelle fiche",
+  "LYNCÉE (Validateur) : I03 preuves.accroche : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.filtres : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.origine.biotope : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.caracteristiques.tailleAdulte : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.caracteristiques.zoneDeNage : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.parametresEau.dimensionsBacMin : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.parametresEau.temperature : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.parametresEau.pH : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.comportement.sociabilite : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.comportement.tailleGroupe : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.amenagement : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I03 preuves.alimentation : 2 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I04 preuves.alimentation : aucune source de rang A (santé, alimentation, réglementation)",
+  "LYNCÉE (Validateur) : I03 preuves.reproduction : 1 source(s) indépendante(s) de la liste blanche, minimum 3",
+  "LYNCÉE (Validateur) : I04 preuves : aucune entrée pour « legalite »",
+  "LYNCÉE (Validateur) : I05 legalite.france.statut invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.cites.annexe invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.cites.annexeUE invalide : None",
+  "LYNCÉE (Validateur) : I05 legalite.france.source incomplète (nom + lien https)",
+  "LYNCÉE (Validateur) : I05 legalite.cites.source incomplète (nom + lien https)",
+  "ALÉTHEIA : accroche démentie — L'extrait de Seriouslyfish mentionne que les couleurs du poisson pâlissent si les conditions de maintenance ne sont pas adaptées, mais ne précise pas que c'est le principal point de vigilance.",
+  "ALÉTHEIA : filtres invérifiable — Les extraits fournis ne permettent pas de confirmer la valeur « Banc ; Pleine eau ; Omnivore » dans son ensemble, car ils ne traitent pas explicitement de tous ces aspects.",
+  "ALÉTHEIA : origine.region démentie — Les extraits mentionnent des régions différentes, notamment le bassin des rivières Negro et Meta, mais également des mentions du Venezuela et de l'Amazonas qui ne sont pas tous présents dans la valeur.",
+  "ALÉTHEIA : caracteristiques.zoneDeNage invérifiable — L'extrait fourni ne permet pas de confirmer explicitement la zone de nage comme étant « Pleine eau ».",
+  "ALÉTHEIA : parametresEau.pH démentie — Les extraits mentionnent des plages de pH différentes (5.0-6.0 et 5.5-7.0), ce qui ne correspond pas exactement à la valeur « 5.0 - 7.0 ».",
+  "ALÉTHEIA : comportement.sociabilite invérifiable — L'extrait en allemand mentionne un comportement « lebhafter und friedlicher », mais il manque des informations pour confirmer la valeur « Espèce paisible et très active » dans son ensemble.",
+  "ALÉTHEIA : amenagement démentie — Les extraits mentionnent des éléments d'aménagement tels que du sable de rivière, des branches de bois flotté et des zones de plantations denses, mais la valeur ajoute « avec une ambiance générale sombre » qui n'est pas explicitement mentionnée dans les extraits.",
+  "ASCLÉPIOS : reproduction (dose) La reproduction mentionne une durée d'éclosion des œufs sans renvoi vers un vétérinaire NAC pour des conseils spécifiques sur la reproduction de ce poisson"
+ ]
+}

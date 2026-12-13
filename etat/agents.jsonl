@@ -18,3 +18,15 @@
 {"date": "2026-12-12T22:02:19+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2359, "reussi": true}
 {"date": "2026-12-13T09:44:24+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini-31-lite", "famille": "google", "essais": 1, "jetons": 3532, "reussi": true}
 {"date": "2026-12-13T09:44:32+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini-31-lite", "famille": "google", "essais": 1, "jetons": 3364, "reussi": true}
+{"date": "2026-12-13T10:36:44+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1728, "reussi": true}
+{"date": "2026-12-13T10:36:59+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3019, "reussi": true}
+{"date": "2026-12-13T10:37:17+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 2, "jetons": 7141, "reussi": true}
+{"date": "2026-12-13T10:37:25+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1583, "reussi": true}
+{"date": "2026-12-13T10:37:33+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2859, "reussi": true}
+{"date": "2026-12-13T10:37:42+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2823, "reussi": true}
+{"date": "2026-12-13T10:37:49+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 842, "reussi": true}
+{"date": "2026-12-13T10:38:05+00:00", "agent": "ÉCHO", "fonction": "traducteur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 3885, "reussi": true}
+{"date": "2026-12-13T10:38:13+00:00", "agent": "CADMOS", "fonction": "redacteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 8135, "reussi": true}
+{"date": "2026-12-13T10:38:33+00:00", "agent": "ALÉTHEIA", "fonction": "verificateur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 5868, "reussi": true}
+{"date": "2026-12-13T10:38:34+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 1975, "reussi": true}
+{"date": "2026-12-13T10:38:38+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "workers-ai", "famille": "meta", "essais": 1, "jetons": 2277, "reussi": true}

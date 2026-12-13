@@ -34,5 +34,14 @@
   "nom": "Nannostomus eques",
   "etat": "abandon",
   "etape": "controleurs"
+ },
+ {
+  "semaine": [
+   2026,
+   50
+  ],
+  "nom": "Hemigrammus bleheri",
+  "etat": "abandon",
+  "etape": "controleurs"
  }
 ]

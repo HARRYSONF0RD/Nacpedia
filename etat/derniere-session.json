@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13T09:44:20+00:00",
- "jour": "dimanche",
+ "date": "2026-12-13T10:36:37+00:00",
+ "jour": "jeudi",
  "mode": "reel",
  "taches": [
   {
@@ -8,17 +8,17 @@
    "resultat": "aucun agent suspendu à examiner"
   },
   {
-   "tache": "Publication en bêta (IRIS)",
-   "resultat": "aucun brouillon prêt à publier"
+   "tache": "Chaîne d'une fiche",
+   "resultat": "Hemigrammus bleheri : abandon (controleurs)"
   },
   {
-   "tache": "Communication (brouillons)",
-   "resultat": "README préparé par HERMÈS ; note de version (Release) préparé par HERMÈS (envoi sur GitHub par outils/envoi_com.py, après revérification)"
+   "tache": "Publication en bêta (IRIS)",
+   "resultat": "aucun brouillon prêt à publier"
   }
  ],
  "etat": "terminée",
- "requetes": 2,
- "jetons": 6896,
+ "requetes": 13,
+ "jetons": 42135,
  "budget": 40,
- "minutes": 0.2
+ "minutes": 2.0
 }
