@@ -202,3 +202,68 @@ class TestRenfortCadmos(unittest.TestCase):
         self.assertEqual(len(notes), 2)
         ch.reconstruire_preuves(fiche, [appuis[0]], self.FAITS, retires=["parametresEau.pH"])
         self.assertEqual(len(fiche["preuves"]["parametresEau.temperature"]), 2)
+
+
+class TestReparation(unittest.TestCase):
+    """Fiche Badis badis du 2026-12-13 : difficulté FishiPedia, preuve GBIF, champs démentis retirés au lieu d'abandonner."""
+    PAGE_FP = {"url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+               "texte": "Caractéristiques -   Difficulté d'élevagedifficile -  Robustessetolérant - au moins 2 individus dans "
+                        "un aquarium de 50 litres minimum. Difficulté de maintenanceaccessible -"}
+
+    def test_faits_fishipedia(self):
+        f = ch.faits_fishipedia([self.PAGE_FP])
+        self.assertEqual([x["champ"] for x in f], ["niveauDifficulte", "parametresEau"])
+        self.assertIn("Expert", f[0]["valeur"])
+        self.assertEqual(ch.niveau_depuis_mot("facile"), "Débutant")
+        self.assertEqual(ch.niveau_depuis_mot("moyen"), "Intermédiaire")
+        self.assertIsNone(ch.niveau_depuis_mot("accessible"))
+
+    def test_difficulte_par_script(self):
+        faits = ch.faits_fishipedia([self.PAGE_FP])
+        fiche, appuis = {"niveauDifficulte": None}, []
+        self.assertTrue(ch.difficulte_par_script(fiche, appuis, faits))
+        self.assertEqual(fiche["niveauDifficulte"], "Expert")
+        self.assertEqual(appuis, [{"champ": "niveauDifficulte", "faits": ["FP1"]}])
+        fiche2 = {"niveauDifficulte": "Débutant"}
+        self.assertIsNone(ch.difficulte_par_script(fiche2, [], faits))
+        self.assertEqual(fiche2["niveauDifficulte"], "Débutant")
+
+    def test_preuve_gbif_jamais_ecrasee(self):
+        faits = [{"id": "F1", "champ": "nomScientifique", "url": "https://www.seriouslyfish.com/species/badis-badis/"}]
+        fiche = {}
+        ch.reconstruire_preuves(fiche, [{"champ": "nomScientifique", "faits": ["F1"]}], faits)
+        self.assertNotIn("nomScientifique", fiche.get("preuves", {}))
+        self.assertTrue(ch.poser_preuve_nom(fiche, {"cle_gbif": 2389470, "nom_valide": "Badis badis"}, "Badis badis"))
+        sid = fiche["preuves"]["nomScientifique"][0]
+        self.assertEqual(next(s for s in fiche["sources"]["informations"] if s["id"] == sid)["rang"], "A")
+
+    def _fiche(self):
+        return {"nom": "Badis", "nomScientifique": "Badis badis", "famille": "Badidae", "niveauDifficulte": "Expert",
+                "accroche": "Il refuse la nourriture séchée. Deux. Trois.",
+                "origine": {"region": "Inde", "biotope": "ruisseaux"},
+                "caracteristiques": {"tailleAdulte": "Jusqu'à 7.1 cm à 8 cm", "esperanceDeVie": "x", "zoneDeNage": "x", "dimorphismeSexuel": "y"},
+                "reproduction": "texte", "preuves": {"caracteristiques": ["src-1"], "reproduction": ["src-1"]}}
+
+    def test_reparer(self):
+        fiche = self._fiche()
+        faits = [{"id": "FB1", "champ": "caracteristiques", "valeur": "taille maximale 8.0 cm (longueur standard, sans la queue)",
+                  "url": "https://www.fishbase.se/summary/Badis-badis.html", "par_script": True}]
+        ctl = {"raisons": ["a", "b", "c"], "refus": ["accroche", "caracteristiques.tailleAdulte", "reproduction"]}
+        notes = ch.reparer(fiche, "poisson", ctl, [], faits)
+        self.assertTrue(notes)
+        self.assertEqual(fiche["caracteristiques"]["tailleAdulte"], "Jusqu'à 8.0 cm (longueur standard, sans la queue)")
+        self.assertEqual(fiche["caracteristiques"]["dimorphismeSexuel"], "y")
+        self.assertEqual(fiche["reproduction"], ch.controleurs.NON_PRECISE)
+        self.assertNotIn("reproduction", fiche["preuves"])
+        self.assertNotIn("refuse", fiche["accroche"])
+        self.assertIn("Badidae", fiche["accroche"])
+        self.assertEqual(fiche["accroche"].count(". "), 2)
+
+    def test_section_entiere_et_non_reparable(self):
+        fiche = self._fiche()
+        ch.reparer(fiche, "poisson", {"raisons": ["a"], "refus": ["caracteristiques"]}, [], [])
+        self.assertTrue(all(v == ch.controleurs.NON_PRECISE for v in fiche["caracteristiques"].values()))
+        self.assertNotIn("caracteristiques", fiche["preuves"])
+        # Une raison autre qu'un refus d'ALÉTHEIA (LYNCÉE, Validateur…) : pas de réparation
+        self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a", "LYNCÉE"], "refus": ["reproduction"]}, [], []))
+        self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a"], "refus": ["niveauDifficulte"]}, [], []))

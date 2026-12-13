@@ -136,12 +136,13 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     champs = [{"champ": a["champ"], "valeur": dict(_feuilles(fiche)).get(a["champ"]) or _sous_arbre(fiche, a["champ"]),
                "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")}
                          for i in a["faits"] if i in par_fait]} for a in appuis]
-    verdicts, anomalies, alertes_ia, contre, sans_preuve = [], [], [], [], []
+    verdicts, anomalies, alertes_ia, contre, sans_preuve, refus = [], [], [], [], [], []
     try:
         r1 = VERIFICATEUR.lancer({"champs": champs}, exclure_familles=exclure, **k)
         verdicts = r1["sortie"]["verdicts"]
         oublies = {a["champ"] for a in appuis} - {v["champ"] for v in verdicts}
         raisons += [f"ALÉTHEIA : {c} non vérifié" for c in sorted(oublies)]
+        refus += sorted(oublies)
         contestes = {v["champ"]: v for v in verdicts if v["verdict"] != "confirmée"}
         # Contre-expertise (2026-12-13) : un champ contesté est réexaminé seul par un vérificateur d'une autre famille
         # de modèle ; il n'est refusé que si les deux avis concordent. Second avis indisponible = le premier s'applique.
@@ -160,6 +161,7 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
                 except ErreurAgent:
                     continue
             if v2 is None or v2["verdict"] != "confirmée":
+                refus.append(c)
                 raisons.append(f"ALÉTHEIA : {c} {v['verdict']} — {v['raison']}"
                                + (f" (confirmé par la contre-expertise : {v2['raison'][:150]})" if v2 else f" (contre-expertise {avis})"))
     except ErreurAgent as e:
@@ -196,7 +198,8 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     except ErreurAgent as e:
         raisons.append(f"ASCLÉPIOS indisponible : {e}")
     return {"bloque": bool(raisons), "raisons": raisons, "verdicts": verdicts, "contre_expertise": contre,
-            "anomalies": anomalies, "alertes": alertes + alertes_ia, "orphelins": orphelins, "sans_preuve": sans_preuve}
+            "anomalies": anomalies, "alertes": alertes + alertes_ia, "orphelins": orphelins, "sans_preuve": sans_preuve,
+            "refus": refus}  # champs refusés par ALÉTHEIA : réparables par la chaîne (retirés, jamais publiés)
 
 
 def _sous_arbre(fiche, chemin):

@@ -203,6 +203,137 @@ def faits_fishbase(pages):
     return faits
 
 
+# Difficulté : mot de la source → vocabulaire imposé (jamais plus facile que ce que dit la source).
+_MOTS_DIFFICULTE = [(re.compile(r"tr[eè]s difficile|expert|difficile|difficult|exigeant|d[ée]licat", re.I), "Expert"),
+                    (re.compile(r"moyen|mod[ée]r|interm[ée]diaire|moderate", re.I), "Intermédiaire"),
+                    (re.compile(r"facile|d[ée]butant|easy|robuste", re.I), "Débutant")]
+
+
+def niveau_depuis_mot(mot):
+    return next((n for motif, n in _MOTS_DIFFICULTE if motif.search(mot or "")), None)
+
+
+# Faits FishiPedia lus par script (2026-12-13) : son bloc structuré donne la difficulté d'élevage et le volume minimum.
+# « Difficulté de maintenance » de FishiPedia concerne la reproduction : jamais utilisée pour la difficulté.
+_FP = [
+    ("niveauDifficulte", re.compile(r"Difficult[ée] d['’][ée]levage\s*[-:|]?\s*(tr[eè]s difficile|[a-zéèê]+)", re.I),
+     lambda m: f"difficulté d'élevage : {m[1]} (vocabulaire du site : {niveau_depuis_mot(m[1])})"),
+    ("parametresEau", re.compile(r"aquarium de (\d+) litres minimum"), lambda m: f"volume minimum : {m[1]} litres"),
+]
+
+
+def faits_fishipedia(pages):
+    """Faits FP1, FP2… tirés par script des pages FishiPedia lues."""
+    faits = []
+    for p in pages:
+        if "fishipedia." not in (p.get("url") or ""):
+            continue
+        for champ, motif, valeur in _FP:
+            m = motif.search(p["texte"])
+            if m and (champ != "niveauDifficulte" or niveau_depuis_mot(m[1])):
+                faits.append({"id": f"FP{len(faits) + 1}", "champ": champ, "valeur": valeur(m), "extrait": m[0].strip(),
+                              "url": p["url"], "rang": web.rang_source(p["url"]) or "B", "par_script": True})
+    return faits
+
+
+def difficulte_par_script(fiche, appuis, faits):
+    """CADMOS n'a pas écrit de difficulté valide : elle est reprise du fait lu par script (meilleur rang d'abord)."""
+    if fiche.get("niveauDifficulte") in validateur.SCH["niveauDifficulte"]:
+        return None
+    ordre = {"A": 0, "B": 1, "C": 2}
+    for f in sorted((f for f in faits if f["champ"] == "niveauDifficulte" and f.get("par_script")),
+                    key=lambda f: ordre.get(f.get("rang"), 3)):
+        niveau = niveau_depuis_mot(f["extrait"].split("levage")[-1])
+        if niveau:
+            fiche["niveauDifficulte"] = niveau
+            appuis[:] = [a for a in appuis if a.get("champ") != "niveauDifficulte"] + [{"champ": "niveauDifficulte", "faits": [f["id"]]}]
+            return f"niveauDifficulte : « {niveau} » d'après {f['id']} ({web.hote_de(f['url'])})"
+    return None
+
+
+def poser_preuve_nom(fiche, gb, nom):
+    """Nom scientifique prouvé par GBIF (rang A) ; posé en dernier pour qu'aucune preuve de CADMOS ne l'écrase."""
+    preuves = fiche.setdefault("preuves", {})
+    preuves.pop("nomScientifique", None)
+    if not (gb.get("cle_gbif") and gb.get("nom_valide") == nom):
+        return False
+    infos = fiche.setdefault("sources", {}).setdefault("informations", [])
+    lien = f"https://api.gbif.org/v1/species/{gb['cle_gbif']}"
+    sid = next((x["id"] for x in infos if x.get("lien") == lien), None)
+    if not sid:
+        sid = f"src-{len(infos) + 1}"
+        infos.append({"id": sid, "nomSite": "api.gbif.org", "lien": lien, "rang": "A"})
+    preuves["nomScientifique"] = [sid]
+    return True
+
+
+def accroche_par_script(fiche):
+    """Accroche de secours, faite uniquement de champs déjà vérifiés (aucune affirmation nouvelle)."""
+    def ok(v):
+        return isinstance(v, str) and v.strip() and v != controleurs.NON_PRECISE
+    p = [f"{fiche.get('nom')} ({fiche.get('nomScientifique')}) appartient à la famille des {fiche.get('famille')}."
+         if fiche.get("famille") else f"{fiche.get('nom')} a pour nom scientifique {fiche.get('nomScientifique')}."]
+    region = ((fiche.get("origine") or {}).get("region")) if isinstance(fiche.get("origine"), dict) else None
+    if ok(region):
+        p.append(f"Origine naturelle : {region.strip().rstrip('.')}.")
+    taille = (fiche.get("caracteristiques") or {}).get("tailleAdulte") if isinstance(fiche.get("caracteristiques"), dict) else None
+    if ok(taille):
+        p.append(f"Taille adulte : {taille.strip().rstrip('.')}.")
+    if fiche.get("niveauDifficulte"):
+        p.append(f"Niveau de maintenance : {fiche['niveauDifficulte']}.")
+    return " ".join(p[:3])
+
+
+def reparer(fiche, fichier, ctl, appuis, faits):
+    """Réparer plutôt qu'abandonner (2026-12-13) : un champ démenti par ALÉTHEIA (et sa contre-expertise) n'est pas
+    publié : il devient « Non précisé » (comme affaiblir), la taille reprend le relevé FishBase (rang A), l'accroche est
+    refaite par script avec les seuls champs vérifiés. Rien de nouveau n'est affirmé : la fiche ne fait que perdre de
+    l'information. Une autre raison de refus (Validateur, LYNCÉE, ASCLÉPIOS, contrôleur indisponible) n'est pas
+    réparable. Renvoie la liste des réparations, ou None si la fiche ne peut pas être réparée."""
+    if not ctl.get("refus") or len(ctl["refus"]) != len(ctl["raisons"]):
+        return None
+    sch = validateur.SCH["fichiers"].get(fichier) or {}
+    sections = sch.get("sections") or {}
+    textes = set(sch.get("textes") or [])
+    preuves = fiche.setdefault("preuves", {})
+    taille = next((f for f in faits if f.get("par_script") and f["champ"] == "caracteristiques" and "taille maximale" in f["valeur"]), None)
+    notes, a_refaire = [], False
+    for c in ctl["refus"]:
+        section, _, sous = c.partition(".")
+        if c == "accroche":
+            a_refaire = True
+            continue
+        if section in sections and isinstance(fiche.get(section), dict):
+            for s in ([sous] if sous else sections[section]):
+                if s == "tailleAdulte" and taille:
+                    fiche[section][s] = "Jusqu'à " + taille["valeur"].replace("taille maximale ", "")
+                    preuves[f"{section}.tailleAdulte"] = ["__fb__", taille["url"]]
+                else:
+                    fiche[section][s] = controleurs.NON_PRECISE
+                    preuves.pop(f"{section}.{s}", None)
+            if not sous:
+                preuves.pop(section, None)
+        elif c in textes:
+            fiche[c] = controleurs.NON_PRECISE
+            preuves.pop(c, None)
+        else:
+            return None
+        notes.append(f"{c} : démenti → retiré (« Non précisé »)" + (" ; taille reprise de FishBase" if taille and section == "caracteristiques" else ""))
+    # Preuve de la taille reprise de FishBase : source rang A ajoutée si besoin
+    for k, v in list(preuves.items()):
+        if isinstance(v, list) and v[:1] == ["__fb__"]:
+            infos = fiche.setdefault("sources", {}).setdefault("informations", [])
+            sid = next((x["id"] for x in infos if x.get("lien") == v[1]), None)
+            if not sid:
+                sid = f"src-{len(infos) + 1}"
+                infos.append({"id": sid, "nomSite": web.hote_de(v[1]), "lien": v[1], "rang": web.rang_source(v[1]) or "A"})
+            preuves[k] = [sid]
+    if a_refaire:
+        fiche["accroche"] = accroche_par_script(fiche)
+        notes.append("accroche refaite par script avec les champs vérifiés")
+    return notes
+
+
 _NB = re.compile(r"\d+(?:[.,]\d+)?")
 
 
@@ -249,6 +380,8 @@ def reconstruire_preuves(fiche, appuis, faits, retires=()):
     id_par_url = {x.get("lien"): x["id"] for x in infos}
     preuves = fiche.setdefault("preuves", {})
     for a in appuis:
+        if a["champ"].split(".")[0] in ("nomScientifique", "legalite"):
+            continue  # preuves posées par script (GBIF, Species+) : jamais remplacées par celles de CADMOS
         ids = set()
         for i in a["faits"]:
             url = (par_id.get(i) or {}).get("url")
@@ -322,7 +455,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
         rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
         # Rang de la source de chaque fait : en cas de désaccord, la source du meilleur rang l'emporte (fondateur, 2026-12-13)
-        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages)
+        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages) + faits_fishipedia(pages)
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS
@@ -338,16 +471,8 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         # Nom scientifique prouvé par la source la plus fiable et la plus à jour : la base taxonomique GBIF (rang A,
         # mise à jour en continu depuis le Catalogue of Life) ; jamais par une page de Wikipédia (fondateur, 2026-12-13).
         gb = (api or {}).get("gbif") or {}
-        fiche.setdefault("preuves", {}).pop("nomScientifique", None)
-        if gb.get("cle_gbif") and gb.get("nom_valide") == nom:
-            infos_n = fiche.setdefault("sources", {}).setdefault("informations", [])
-            lien_n = f"https://api.gbif.org/v1/species/{gb['cle_gbif']}"
-            sid_n = next((x["id"] for x in infos_n if x.get("lien") == lien_n), None)
-            if not sid_n:
-                sid_n = f"src-{len(infos_n) + 1}"
-                infos_n.append({"id": sid_n, "nomSite": "api.gbif.org", "lien": lien_n, "rang": "A"})
-            fiche["preuves"]["nomScientifique"] = [sid_n]
-        elif gb.get("nom_valide") and gb.get("nom_valide") != nom:
+        red["sortie"]["appuis"] = [a for a in red["sortie"]["appuis"] if a.get("champ") != "nomScientifique"]
+        if gb.get("nom_valide") and gb.get("nom_valide") != nom:
             rapport["etapes"]["nom_valide_gbif"] = f"GBIF donne « {gb['nom_valide']} » pour « {nom} » (synonyme ?)"
         if g.get("family") and not fiche.get("famille"):
             fiche["famille"] = g["family"]
@@ -398,10 +523,12 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["fiche"] = fiche
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
         # 5 ter. Renfort de CADMOS : les nombres écrits doivent venir des faits cités (script)
+        rapport["etapes"]["CADMOS"]["difficulte"] = difficulte_par_script(fiche, red["sortie"]["appuis"], ex["acceptes"])
         rapport["etapes"]["CADMOS"]["nombres"] = verifier_nombres(fiche, red["sortie"]["appuis"], ex["acceptes"])
         retires = [a["champ"] for a in red["sortie"]["appuis"] if not a["faits"]]
         red["sortie"]["appuis"] = [a for a in red["sortie"]["appuis"] if a["faits"]]
         reconstruire_preuves(fiche, red["sortie"]["appuis"], ex["acceptes"], retires)
+        rapport["etapes"]["nom_gbif"] = poser_preuve_nom(fiche, gb, nom)
         # 5 bis. Champs sans appui suffisant (1 A, 2 B ou 3 C) : « Non précisé », noté pour le conseil des idées
         appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
         rapport["etapes"]["manques"] = manques
@@ -409,7 +536,16 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         ctl = controleurs.controler(fiche, fichier, ex["acceptes"], appuis, red["famille"], **k)
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
         if ctl["bloque"]:
-            return fin("abandon", "controleurs", ctl["raisons"])
+            # Réparer plutôt qu'abandonner : les champs démentis sont retirés, puis la fiche repasse les scripts.
+            notes = reparer(fiche, fichier, ctl, appuis, ex["acceptes"])
+            if notes is None:
+                return fin("abandon", "controleurs", ctl["raisons"])
+            rapport["etapes"]["reparations"] = {"refus": ctl["raisons"], "faites": notes}
+            restes = [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in validateur.valider(fiche, fichier, strict=True)
+                      if e.gravite in ("critique", "erreur") and not controleurs._ecart_photo(e)]
+            restes += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in controleurs.regles_gardien(fiche, fichier)]
+            if restes:
+                return fin("abandon", "controleurs", ctl["raisons"] + ["après réparation : " + r for r in restes])
         # 7. HÉLIOS
         gardees, _ = o["photos"](nom)
         ph = photographe.choisir(nom, gardees, lecteur=o.get("lecteur_images") or photographe.telecharger, **k)
