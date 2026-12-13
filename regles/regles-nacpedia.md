@@ -71,7 +71,7 @@
 
 | Sujet | Règle Nacpedia (ancienne) | Plan IA autonome | Règle fusionnée retenue |
 |---|---|---|---|
-| Nombre de sources | 3 min., lots ≥ 6 | 3 indépendantes par fait, liste blanche | **≥ 6 sources par nouvelle fiche, dont ≥ 3 de la liste blanche (rang A/B) indépendantes ; chaque fait vérifiable porte ≥ 3 sources** |
+| Nombre de sources | 3 min., lots ≥ 6 | 3 indépendantes par fait, liste blanche | **≥ 6 sources par nouvelle fiche, dont ≥ 3 de la liste blanche (rang A/B) indépendantes ; chaque fait vérifiable porte un appui pondéré par le rang : 1 A, ou 2 B, ou 3 C (fondateur, 2026-12-13) ; désaccord = le meilleur rang l'emporte** |
 | Rang A | — | obligatoire pour santé, alimentation, réglementation | **Ajouté** : au moins 1 source de rang A sur ces trois sujets |
 | Sources préférées | Fishipedia, SeriouslyFish, Wikipédia, FishBase | liste blanche de 81 domaines | **Liste blanche seule pour compter** ; Fishipedia (mort/bloque les robots) et Exo Terra (fabricant) hors liste : candidats au vote, sinon rang C |
 | Sites marchands | tolérés (Aquasabi) | refusés | **Refusés** : les liens Aquasabi existants seront remplacés (audit progressif) |

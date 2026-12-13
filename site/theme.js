@@ -51,8 +51,10 @@
       '#nac-bouton-theme:focus-visible{outline:3px solid #7fae92;outline-offset:2px}' +
       'html[data-theme-choisi=sombre] #nac-bouton-theme{background:rgba(29,26,22,.92);color:#efe9dd}' +
       '@media (prefers-color-scheme: dark){html[data-theme-choisi=systeme] #nac-bouton-theme{background:rgba(29,26,22,.92);color:#efe9dd}}' +
-      '#beta-barre #nac-bouton-theme,.nav-droite #nac-bouton-theme{position:static;box-shadow:none;padding:0!important}' +
-      '#beta-barre #nac-bouton-theme{width:auto;height:auto;align-self:stretch;aspect-ratio:1}.nav-droite #nac-bouton-theme{width:34px;height:34px}' +
+      // Icône centrée : le style général des boutons de la barre (inline-flex sans centrage, min-width) ne doit pas s'appliquer.
+      '#beta-barre #nac-bouton-theme,.nav-droite #nac-bouton-theme{position:static;box-shadow:none;padding:0!important;display:grid;place-items:center;justify-content:center;min-width:0;gap:0;line-height:0}' +
+      '#beta-barre #nac-bouton-theme{width:40px;height:40px;min-height:40px;align-self:center}.nav-droite #nac-bouton-theme{width:34px;height:34px}' +
+      '#nac-bouton-theme svg{display:block;margin:0}' +
       '#beta-barre #nac-bouton-theme svg,.nav-droite #nac-bouton-theme svg{width:18px;height:18px}' +
       '@media print{#nac-bouton-theme{display:none}}' +
       '#nac-bouton-theme{transition:opacity .25s ease}html:has(.nac-transition) #nac-bouton-theme,html:has(.dia-fond:not([hidden])) #nac-bouton-theme{opacity:0;visibility:hidden;pointer-events:none;transition:none}';

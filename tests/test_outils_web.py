@@ -28,7 +28,7 @@ class Listes(unittest.TestCase):
         votes = [d for d in lb if d.get("origine") == "vote"]
         self.assertEqual(len(annexe), 81)
         self.assertTrue(all(d["rang"] in ("A", "B") for d in annexe))
-        self.assertTrue(all(d["rang"] in ("B", "C") for d in votes), "un vote ne donne jamais le rang A")
+        self.assertTrue(all(d["rang"] in ("A", "B", "C") for d in votes), "le vote donne un rang A, B ou C")
         self.assertEqual(len({d["domaine"] for d in lb}), len(lb), "domaine en double")
 
     def test_rangs(self):
@@ -204,15 +204,46 @@ class NouvellesSources(unittest.TestCase):
         self.assertFalse(v["veto"])
         self.assertIn("refusé par script", v["raison"])
 
-    def test_essai_puis_rang_b_et_suspension(self):
+    def test_essai_puis_suspension(self):
         self._proposer()
         for v in ("Évaluateur", "Vérificateur", "Gardien", "Avocat du diable", "HADES"):
             sources.voter("exemple-zoo.org", v, True, "ok")
         self.assertEqual(sources.fin_des_essais(date.today() + timedelta(days=30)), [])
+        self.assertEqual(web.rang_source("https://exemple-zoo.org/"), "C", "votes sans rang : le plus prudent")
         self.assertEqual(sources.fin_des_essais(date.today() + timedelta(days=92)), ["exemple-zoo.org"])
-        self.assertEqual(web.rang_source("https://exemple-zoo.org/"), "B")
+        self.assertEqual(web.rang_source("https://exemple-zoo.org/"), "C", "fin d'essai : le rang voté reste")
         sources.suspendre("exemple-zoo.org", "valeur fausse prouvée")
         self.assertIsNone(web.rang_source("https://exemple-zoo.org/"), "un domaine suspendu ne compte plus")
+
+    def test_rang_vote_median_prudent(self):
+        self._proposer()
+        for v, r in zip(("Évaluateur", "Vérificateur", "Gardien", "Avocat du diable", "HADES"), "AABBC"):
+            sources.voter("exemple-zoo.org", v, True, "ok", rang=r)
+        self.assertEqual(web.rang_source("https://exemple-zoo.org/"), "B")
+        self.assertEqual(sources.rang_retenu({"a": {"oui": True, "rang": "A"}, "b": {"oui": True, "rang": "B"}}), "B",
+                         "à égalité, le plus prudent")
+
+    def test_notation_d_une_source_admise(self):
+        self._proposer()
+        for v in ("Évaluateur", "Vérificateur", "Gardien", "Avocat du diable", "HADES"):
+            sources.voter("exemple-zoo.org", v, True, "ok", rang="C")
+        sources.demander_notation("exemple-zoo.org")
+        for v in ("Évaluateur", "Vérificateur", "Gardien", "Avocat du diable"):
+            self.assertEqual(sources.voter("exemple-zoo.org", v, True, "fiable", objet="notation", rang="A"), "au vote")
+        self.assertEqual(sources.voter("exemple-zoo.org", "HADES", True, "ok", objet="notation", rang="B"), "notée")
+        self.assertEqual(web.rang_source("https://exemple-zoo.org/"), "A")
+
+
+class AppuiPondere(unittest.TestCase):
+    """Règle I03 pondérée (fondateur, 2026-12-13) : 1 A, ou 2 B, ou 3 C ; un organisme compte une fois."""
+    def test_seuils(self):
+        self.assertTrue(web.appui([("A", "FishBase")])[0])
+        self.assertTrue(web.appui([("B", "x"), ("B", "y")])[0])
+        self.assertTrue(web.appui([("C", "x"), ("C", "y"), ("C", "z")])[0])
+        self.assertTrue(web.appui([("B", "x"), ("C", "y"), ("C", "z")])[0])
+        self.assertFalse(web.appui([("B", "x"), ("C", "y")])[0])
+        self.assertFalse(web.appui([("B", "Wikimedia"), ("C", "Wikimedia")])[0], "même organisme : compte une fois")
+        self.assertEqual(web.appui([("C", "Wikimedia"), ("B", "Wikimedia")])[2], {"Wikimedia": "B"})
 
 
 @unittest.skipUnless(RESEAU, "tests sur internet : NACPEDIA_TESTS_RESEAU=1")

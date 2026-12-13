@@ -296,7 +296,7 @@ def regles_ia(fiche, fichier, liens=False):
     if len(domaines_ok) < 3:
         e.append(Ecart("I01", "erreur", "ia", f"{len(domaines_ok)} organisme(s) de la liste blanche (rang A/B), minimum 3 indépendants (les versions de Wikipédia comptent pour un)"))
 
-    # Preuves : chaque entrée -> ≥ 3 sources existantes, de ≥ 3 domaines ; rang A pour santé/alimentation/réglementation
+    # Preuves : chaque entrée -> appui pondéré par le rang (A = 1, B = 1/2, C = 1/3, total ≥ 1, web.appui) ; rang A pour santé/alimentation/réglementation
     preuves = fiche.get("preuves")
     if not isinstance(preuves, dict) or not preuves:
         e.append(Ecart("I03", "erreur", "ia", "champ preuves absent ou vide"))
@@ -312,9 +312,9 @@ def regles_ia(fiche, fichier, liens=False):
         if inconnus:
             e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : source(s) inconnue(s) {inconnus}"))
         connus = [par_id[i] for i in ids if i in par_id]
-        doms = {d for _, rang, d in connus if rang in ("A", "B", "C")}
-        if len(doms) < 3:
-            e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : {len(doms)} organisme(s) indépendant(s) de la liste blanche, minimum 3 ({', '.join(sorted(doms))})"))
+        ok, _, meilleur = web.appui([(rang, d) for _, rang, d in connus])
+        if not ok:
+            e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : appui insuffisant ({web.decrire_appui(meilleur)}) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)"))
         if any(chemin == p or chemin.startswith(p + ".") for p in prefixes) and not any(r == "A" for _, r, _ in connus):
             e.append(Ecart("I04", "erreur", "ia", f"preuves.{chemin} : aucune source de rang A (santé, alimentation, réglementation)"))
     for oblig in ("alimentation", "legalite"):

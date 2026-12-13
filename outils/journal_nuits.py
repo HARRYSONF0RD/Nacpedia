@@ -125,13 +125,19 @@ def actions_par_agent(racine=RACINE):
     except (OSError, ValueError):
         demandes = []
     for d in demandes:
-        objet = "admettre" if d.get("objet") == "admission" else "retirer"
+        objet = {"admission": "admettre", "notation": "noter"}.get(d.get("objet"), "retirer")
         for votant, v in (d.get("votes") or {}).items():
             c = carte(VOTANT_VERS_AGENT.get(votant, votant))
             choix = "VETO" if v.get("veto") else ("OUI" if v.get("oui") else "NON")
+            if d.get("objet") == "notation":
+                texte = f"Note la source {d.get('domaine')} : rang {v.get('rang', '?')} (issue : {d.get('statut')}"
+                texte += f", rang retenu {d['rang_apres']}). " if d.get("rang_apres") else "). "
+            else:
+                texte = f"Vote {choix} pour {objet} la source {d.get('domaine')}"
+                texte += f", rang {v['rang']}" if v.get("rang") else ""
+                texte += f" (issue : {d.get('statut')}). "
             c["actions"].append({"date": v.get("le", ""), "type": "vote",
-                                 "texte": f"Vote {choix} pour {objet} la source {d.get('domaine')} (issue : {d.get('statut')}). "
-                                          f"Raison : {propre(v.get('raison', ''))}"})
+                                 "texte": texte + f"Raison : {propre(v.get('raison', ''))}"})
     # Date d'une fiche = dernière entrée du Greffier « abandon : <espèce> » ou « brouillon : <espèce> ».
     dates_fiches = {}
     for g in _jsonl(racine / "etat" / "greffier.jsonl"):

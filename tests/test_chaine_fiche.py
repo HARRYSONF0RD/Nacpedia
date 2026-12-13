@@ -129,7 +129,7 @@ class TestLegaliteParScript(unittest.TestCase):
 
 
 class TestChampsSansSources(unittest.TestCase):
-    """Décision du fondateur (2026-12-13) : champ sans 3 organismes → « Non précisé », noté puis proposé au conseil."""
+    """Décision du fondateur (2026-12-13) : champ sans appui suffisant (1 A, 2 B ou 3 C) → « Non précisé », noté puis proposé au conseil."""
     def test_affaiblir_et_idee(self):
         fiche = {"nomScientifique": "X y", "parametresEau": {"temperature": "20-26 °C", "pH": "6-7"},
                  "sources": {"informations": [
@@ -137,7 +137,7 @@ class TestChampsSansSources(unittest.TestCase):
                      {"id": "src-3", "lien": "https://www.fishipedia.fr/a"}, {"id": "src-4", "lien": "https://fr.wikipedia.org/a"},
                      {"id": "src-5", "lien": "https://en.wikipedia.org/a"}]},
                  "preuves": {"parametresEau.temperature": ["src-1", "src-2", "src-3"],
-                             "parametresEau.pH": ["src-1", "src-4", "src-5"]}}  # Wikipédia FR + EN = 1 organisme
+                             "parametresEau.pH": ["src-3", "src-4", "src-5"]}}  # Wikipédia FR + EN = 1 organisme (B) + Fishipedia (C) = 5/6
         appuis = [{"champ": "parametresEau.temperature", "faits": ["F1"]}, {"champ": "parametresEau.pH", "faits": ["F2"]}]
         with tempfile.TemporaryDirectory() as d:
             gardes, manques = ch.affaiblir(fiche, "poisson", appuis, racine=d)
@@ -145,7 +145,7 @@ class TestChampsSansSources(unittest.TestCase):
             self.assertEqual(fiche["parametresEau"]["pH"], ch.controleurs.NON_PRECISE)
             self.assertNotIn("parametresEau.pH", fiche["preuves"])
             self.assertEqual([a["champ"] for a in gardes], ["parametresEau.temperature"])
-            self.assertEqual(manques[0]["organismes"], ["FishBase", "Wikimedia"])
+            self.assertEqual(manques[0]["organismes"], ["Wikimedia", "fishipedia.fr"])
             import session
             etat = session.deposer_manques(d)
             self.assertEqual(etat, "reçue")

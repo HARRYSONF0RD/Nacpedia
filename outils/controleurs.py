@@ -130,7 +130,7 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     # --- Agents ensuite (un contrôleur qui ne peut pas répondre bloque : pas de réponse = pas d'accord) ---
     par_fait = {f["id"]: f for f in faits}
     champs = [{"champ": a["champ"], "valeur": dict(_feuilles(fiche)).get(a["champ"]) or _sous_arbre(fiche, a["champ"]),
-               "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url")}
+               "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")}
                          for i in a["faits"] if i in par_fait]} for a in appuis]
     verdicts, anomalies, alertes_ia, contre, sans_preuve = [], [], [], [], []
     try:

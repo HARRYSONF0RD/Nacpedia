@@ -122,8 +122,8 @@ def _lire(url):
 
 
 def affaiblir(fiche, fichier, appuis, racine=RACINE):
-    """Décision du fondateur du 2026-12-13 : un champ d'entretien qui n'a pas ses 3 organismes indépendants de la liste
-    blanche (ou pas de source de rang A quand elle est exigée) n'est pas publié tel quel : sa valeur est remplacée par
+    """Décision du fondateur du 2026-12-13 : un champ d'entretien sans appui suffisant (pondéré par le rang : 1 A, 2 B ou
+    3 C, web.appui) (ou pas de source de rang A quand elle est exigée) n'est pas publié tel quel : sa valeur est remplacée par
     « Non précisé par les sources consultées. », sa preuve retirée, et le manque est noté dans etat/infos-manquantes.json.
     Ce registre est transmis au conseil des idées : les IA devront trouver de nouveaux sites sérieux pour compléter.
     Seuls les sous-champs des sections et les textes d'entretien sont concernés ; accroche, filtres, difficulté et
@@ -142,9 +142,10 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
         if chemin not in remplacables:
             continue
         connus = [par_id[i] for i in preuves[chemin] if i in par_id]
-        orgs = sorted({o for _, o in connus})
+        ok, _, meilleur = web.appui(connus)
+        orgs = sorted(meilleur)
         manque_a = any(chemin == p or chemin.startswith(p + ".") for p in prefixes_a) and not any(r == "A" for r, _ in connus)
-        if len(orgs) >= 3 and not manque_a:
+        if ok and not manque_a:
             continue
         section, _, sous = chemin.partition(".")
         if sous:
@@ -153,7 +154,7 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
             fiche[section] = controleurs.NON_PRECISE
         del preuves[chemin]
         manques.append({"champ": chemin, "organismes": orgs,
-                        "motif": "pas de source de rang A" if len(orgs) >= 3 else f"{len(orgs)} organisme(s) sur 3"})
+                        "motif": "pas de source de rang A" if ok else f"appui insuffisant : {web.decrire_appui(meilleur)} (il faut 1 A, 2 B ou 3 C)"})
     if manques:
         chemin_reg = Path(racine) / "etat" / "infos-manquantes.json"
         try:
@@ -225,7 +226,8 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         # 4 bis. ÉCHO : fidélité de la traduction des faits tirés de pages étrangères
         tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
         rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
-        ex["acceptes"] = tr["acceptes"]
+        # Rang de la source de chaque fait : en cas de désaccord, la source du meilleur rang l'emporte (fondateur, 2026-12-13)
+        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]]
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS
@@ -269,7 +271,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             rapport["etapes"]["legalite"] = {"erreur": str(e)[:200]}
         rapport["fiche"] = fiche
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
-        # 5 bis. Champs sans 3 organismes : « Non précisé », noté pour le conseil des idées
+        # 5 bis. Champs sans appui suffisant (1 A, 2 B ou 3 C) : « Non précisé », noté pour le conseil des idées
         appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
         rapport["etapes"]["manques"] = manques
         # 6. Contrôleurs (veto)

@@ -318,7 +318,7 @@ Seuls les domaines de `data/liste-blanche.json` (81 au départ, annexe A) compte
 1. Demande du Chercheur-Veilleur : domaine, organisme, raison, 3 pages d'exemple.
 2. Contrôle par script : HTTPS, hors liste noire, organisme identifié, site actif depuis ≥ 2 ans.
 3. Vote : HADES (veto), Évaluateur, Vérificateur, Gardien, Avocat du diable ; admis avec 4 oui sur 5 sans veto.
-4. Essai 3 mois en rang C ; puis rang B. Rang A réservé aux organismes scientifiques et officiels.
+4. Chaque votant qui dit oui note la source A, B ou C ; rang retenu = médiane prudente des notes (décision du fondateur du 2026-12-13, remplace « rang C puis B »). Essai de 3 mois (suspension possible), le rang voté reste ensuite. Les sources déjà admises peuvent être renotées par le même vote (`sources.py noter`).
 5. Domaine pris en défaut : suspendu aussitôt, retrait définitif par le même vote.
 
 **[Fusion]** Sources déjà citées dans les fiches et absentes de la liste (Fishipedia, Exo Terra, Aquasabi…) : elles restent affichées jusqu'à l'audit de la fiche, mais ne comptent plus ; Aquasabi (site marchand) est remplacé à la première mise à jour de chaque fiche concernée.

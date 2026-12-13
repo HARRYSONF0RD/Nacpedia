@@ -5,7 +5,7 @@
 > Cela vaut aussi pour le Conseil GAIA et HADES (fichier surveillé par le Coffre-fort).
 > En cas de différence avec `regles-nacpedia.md`, **la règle la plus stricte s'applique**.
 
-1. **Sources** : toute information factuelle s'appuie sur au moins 3 sources publiques, fiables et indépendantes, citées sur la page. Santé, alimentation et réglementation : au moins une source de rang A (voir le barème des sources).
+1. **Sources** : toute information factuelle s'appuie sur des sources publiques, fiables et indépendantes, citées sur la page ; elles se complètent, et le nombre exigé dépend de leur rang : **1 source de rang A, ou 2 de rang B, ou 3 de rang C** (poids 1, ½, ⅓, total ≥ 1 ; un même organisme compte une fois ; décision du fondateur du 2026-12-13). Le rang de chaque source est noté par le vote des IA. En cas de désaccord entre sources, celle du meilleur rang l'emporte. Santé, alimentation et réglementation : au moins une source de rang A (voir le barème des sources).
 2. **Zéro invention** : aucun chiffre, aucune étude, aucun témoignage, aucune photo inventés. Pas d'image générée par IA présentée comme une vraie photo.
 3. **Pas de piège à clics** : le titre annonce exactement le contenu de la page.
 4. **Bien-être animal** : jamais de conseil qui peut mettre un animal en danger. Toute question de santé renvoie vers un vétérinaire NAC.

@@ -1026,6 +1026,384 @@
      "le": "2026-12-13"
     }
    }
+  },
+  {
+   "domaine": "en.wikipedia.org",
+   "objet": "notation",
+   "organisme": "Wikimedia Foundation",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://en.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "https://en.wikipedia.org/wiki/Nannostomus_eques",
+    "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "de.wikipedia.org",
+   "objet": "notation",
+   "organisme": "Wikimedia Foundation",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Encyclopédie de la Wikimedia Foundation (même organisme que fr.wikipedia.org, déjà admis en rang B) ; pages d'espèces d'aquarium détaillées et lisibles par la chaîne, nécessaires pour atteindre 3 sources indépendantes par champ (règle I03).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://de.wikipedia.org/wiki/Hemigrammus_bleheri",
+    "https://de.wikipedia.org/wiki/Nannostomus_eques",
+    "https://de.wikipedia.org/wiki/Pseudomugil_gertrudae"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "fishipedia.fr",
+   "objet": "notation",
+   "organisme": "Fishipedia SAS (Montpellier ; directeur de publication nommé dans les mentions légales)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Encyclopédie française d'aquariophilie aux données d'entretien structurées (température, pH, GH, volume, comportement), relues par une équipe et des contributeurs spécialistes ; ses valeurs concordent avec FishBase et Seriously Fish. Point faible : pas de bibliographie par fiche. Nécessaire pour réunir 3 sources indépendantes par champ d'entretien (règle I03).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.fishipedia.fr/poissons/hemigrammus-bleheri",
+    "https://www.fishipedia.fr/poissons/paracheirodon-innesi",
+    "https://www.fishipedia.fr/poissons/dario-dario"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "aquariumglaser.de",
+   "objet": "notation",
+   "organisme": "Aquarium Glaser GmbH (articles signés Frank Schäfer)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Importateur allemand dont les fiches sont signées par un ichtyologue nommé, avec références taxonomiques ; mentions légales complètes. Objectif du fondateur : au moins 6 organismes sérieux par domaine (règle I03 : 3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/caridina_black_tiger_yellow_eyes__en/",
+    "https://aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/caridina-multidentata-orange-and-snow",
+    "https://www.aquariumglaser.de/en/fish-archives/neocaridina_sp_fire_cherry_en"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "tfhmagazine.com",
+   "objet": "notation",
+   "organisme": "TFH Magazine (Tropical Fish Hobbyist, éditeur depuis 1952)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce, 3. Plantes d'aquarium. Magazine d'aquariophilie historique, articles signés par auteurs nommés (dont scientifiques). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://tfhmagazine.com/articles/aquatic-plants/cryptocoryne-wendtii",
+    "https://www.tfhmagazine.com/articles/freshwater/freshwater-crustaceans-part-one-shrimps-full-article",
+    "https://tfhmagazine.com/articles/freshwater/fantastic-freshwater-inverts"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "practicalfishkeeping.co.uk",
+   "objet": "notation",
+   "organisme": "Practical Fishkeeping (magazine, Warners Group Publications)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Magazine britannique de référence depuis 1966, articles signés par des auteurs nommés. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.practicalfishkeeping.co.uk/features/daisys-ricefish-a-little-fish-that-brings-a-lot-of-colour/",
+    "https://www.practicalfishkeeping.co.uk/features/tiny-and-temperate-the-reed-tetra/",
+    "https://www.practicalfishkeeping.co.uk/features/focus-on-commonly-kept-corydoras/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "nas.er.usgs.gov",
+   "objet": "notation",
+   "organisme": "U.S. Geological Survey (Nonindigenous Aquatic Species)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 1. Poissons d'eau douce, 2. Crevettes, écrevisses, escargots d'eau douce. Service géologique fédéral américain ; fiches par espèce (biologie, écologie, introductions par l'aquariophilie) avec bibliographie. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=217",
+    "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=1037",
+    "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2633"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "flowgrow.de",
+   "objet": "notation",
+   "organisme": "Flowgrow (base de plantes aquatiques, Allemagne)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Base de données de plantes aquatiques maintenue depuis 2006 avec mentions légales ; paramètres de culture par espèce (point faible : contributions communautaires relues). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.flowgrow.de/db/aquaticplants/anubias-barteri-var-nana",
+    "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-tropica",
+    "https://www.flowgrow.de/db/aquaticplants/rotala-indica"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "tropica.com",
+   "objet": "notation",
+   "organisme": "Tropica Aquarium Plants (Danemark)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Producteur historique de plantes d'aquarium, fiches de culture par espèce (lumière, CO2, croissance) ; pages courtes (700-1000 car.). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://tropica.com/collections/aquarium-plants/products/anubias-barteri-nana-101",
+    "https://tropica.com/collections/aquarium-plants/products/ammannia-crassicaulis",
+    "https://tropica.com/collections/aquarium-plants/products/aponogeton-boivinianus"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "nparks.gov.sg",
+   "objet": "notation",
+   "organisme": "National Parks Board (gouvernement de Singapour), Flora & Fauna Web",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium, 7. Plantes de terrarium. Organisme public ; fiches botaniques par espèce (description, écologie, culture). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5757",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5756",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1459"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "plant-directory.ifas.ufl.edu",
+   "objet": "notation",
+   "organisme": "University of Florida IFAS (Center for Aquatic and Invasive Plants)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Université publique ; fiches par espèce de plantes aquatiques (biologie, statut invasif). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://plant-directory.ifas.ufl.edu/plant-directory/hygrophila-polysperma",
+    "https://plant-directory.ifas.ufl.edu/plant-directory/egeria-densa",
+    "https://plant-directory.ifas.ufl.edu/plant-directory/cabomba-caroliniana"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "aquaplant.tamu.edu",
+   "objet": "notation",
+   "organisme": "Texas A&M AgriLife Extension (AquaPlant)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 3. Plantes d'aquarium. Service de vulgarisation universitaire ; fiches de biologie des plantes aquatiques (surtout plantes de plein air / invasives). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://aquaplant.tamu.edu/?p=2751",
+    "https://aquaplant.tamu.edu/plant-identification/alphabetical-index/egeria/",
+    "https://aquaplant.tamu.edu/plant-identification/alphabetical-index/water-wisteria/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "reptilesmagazine.com",
+   "objet": "notation",
+   "organisme": "Reptiles Magazine (EG Media, équipe nommée « meet the team »)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 4. Reptiles de terrarium, 5. Amphibiens de terrarium. Magazine de terrariophilie depuis 1993, fiches d'entretien par espèce rédigées par des auteurs nommés. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://reptilesmagazine.com/listings/frog-amphibian-species/red-eyed-treefrog/",
+    "https://reptilesmagazine.com/listings/lizard-species/leopard-gecko/",
+    "https://reptilesmagazine.com/listings/snake-species/corn-snake/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "australian.museum",
+   "objet": "notation",
+   "organisme": "Australian Museum",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 4. Reptiles de terrarium, 5. Amphibiens de terrarium, 6. Invertébrés terrestres de terrarium, 9. Oiseaux de compagnie. Musée national australien (fondé en 1827), pages rédigées par ses scientifiques. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://australian.museum/learn/animals/frogs/green-tree-frog/",
+    "https://australian.museum/learn/animals/insects/care-of-stick-insects/",
+    "https://australian.museum/learn/animals/spiders/australian-tarantulas/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "caudata.org",
+   "objet": "notation",
+   "organisme": "Caudata.org / Caudata Culture",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 5. Amphibiens de terrarium. Site de référence sur les urodèles depuis 1999 ; fiches d'espèce signées avec biologie, statut UICN et paramètres d'élevage (le site héberge aussi un forum, à ne pas citer). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.caudata.org/cc/species/Ambystoma/A_mexicanum.shtml",
+    "https://caudata.org/cc/species/Cynops/C_orientalis.shtml",
+    "https://caudata.org/cc/species/Cynops/C_cyanurus.shtml"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "keepinginsects.com",
+   "objet": "notation",
+   "organisme": "Keeping Insects (autrice nommée, page « about me »)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 6. Invertébrés terrestres de terrarium. Site d'élevage tenu depuis 2010 par une éleveuse nommée ; fiches d'élevage détaillées par espèce. Limite : site personnel, sans bibliographie. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://keepinginsects.com/praying-mantis/species/orchid-mantis/",
+    "https://keepinginsects.com/stick-insect/species/giant-prickly-stick-insect/",
+    "https://keepinginsects.com/praying-mantis/species/chinese-mantis/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "uky.edu",
+   "objet": "notation",
+   "organisme": "University of Kentucky, Department of Entomology (CritterFiles)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 6. Invertébrés terrestres de terrarium. Département universitaire ; fiches d'élevage d'invertébrés de compagnie et fiches par groupe (mantes, cloportes, scorpions). Limite : par groupe plutôt que par espèce. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.uky.edu/Ag/CritterFiles/casefile/bugconnection/petbugs/exotic/exotic.htm",
+    "https://www.uky.edu/Ag/CritterFiles/casefile/insects/mantids/mantids.htm",
+    "https://www.uky.edu/Ag/CritterFiles/casefile/relatives/sowbugs/sowbug.htm"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "carnivorousplants.org",
+   "objet": "notation",
+   "organisme": "International Carnivorous Plant Society (ICPS)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Société savante internationale (éditrice du Carnivorous Plant Newsletter) ; guides de culture détaillés par genre. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://carnivorousplants.org/grow/guides/Dionaea",
+    "https://carnivorousplants.org/grow/guides/Nepenthes",
+    "https://carnivorousplants.org/grow/guides/Sarracenia"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "plants.ces.ncsu.edu",
+   "objet": "notation",
+   "organisme": "NC State University Extension (Plant Toolbox)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Service universitaire ; fiches par espèce avec exigences de culture. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://plants.ces.ncsu.edu/plants/sarracenia/",
+    "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+    "https://plants.ces.ncsu.edu/plants/tillandsia-ionantha/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "gardeningsolutions.ifas.ufl.edu",
+   "objet": "notation",
+   "organisme": "University of Florida IFAS Extension (même organisme que plant-directory.ifas.ufl.edu)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Université publique ; fiches de culture (broméliacées, Tillandsia, Hoya…). Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/air-plants/",
+    "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/bromeliads/",
+    "https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/hoya/"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
+  },
+  {
+   "domaine": "orchidspecies.com",
+   "objet": "notation",
+   "organisme": "Internet Orchid Species Photo Encyclopedia (Jay Pfahl)",
+   "raison": "Notation de la fiabilité (rang A, B ou C) par le vote des IA.",
+   "note_actuelle": "Source d'entretien et de biologie pour : 7. Plantes de terrarium. Encyclopédie des orchidées botaniques en ligne depuis 1998, auteur nommé, bibliographie ; habitat et culture par espèce. Objectif du fondateur : au moins 6 organismes sérieux par domaine (3 organismes indépendants par champ).",
+   "theme": null,
+   "rang_avant": "C",
+   "exemples": [
+    "https://www.orchidspecies.com/phalequestris.htm",
+    "https://www.orchidspecies.com/barkskinneri.htm",
+    "https://www.orchidspecies.com/brachysceptrum.htm"
+   ],
+   "propose_par": "fondateur",
+   "le": "2026-12-13",
+   "statut": "au vote",
+   "votes": {}
   }
  ]
 }

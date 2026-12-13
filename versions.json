@@ -1,318 +1,560 @@
 [
   {
+    "version": "1.14.2",
+    "date": "2026-12-13",
+    "items": [
+      {
+        "pour": "public",
+        "texte": "L'icône du bouton jour/nuit est de nouveau bien centrée dans sa case."
+      },
+      {
+        "pour": "public",
+        "texte": "Fiches écrites par les IA : les sources se complètent au lieu de se bloquer. Une information est prouvée par 1 source très fiable (rang A), ou 2 sources sérieuses (rang B), ou 3 sources correctes (rang C) ; en cas de désaccord, la source la plus fiable l'emporte. Le rang de chaque nouvelle source est noté par le vote des IA."
+      }
+    ]
+  },
+  {
     "version": "1.14.1",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "Le bouton jour/nuit est maintenant en haut, avec les autres boutons : il ne bouge plus quand on fait défiler la page sur téléphone." }
+      {
+        "pour": "public",
+        "texte": "Le bouton jour/nuit est maintenant en haut, avec les autres boutons : il ne bouge plus quand on fait défiler la page sur téléphone."
+      }
     ]
   },
   {
     "version": "1.14.0",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "Nouvelle page « Bilan de la nuit » : ce que les agents IA ont fait la nuit dernière ou sur la semaine, sous forme de cartes reliées par des flèches (qui a fait quoi, dans quel ordre, et à qui il a transmis son travail), avec en dessous la table du conseil : un clic sur un siège montre ce que cet agent a fait." },
-      { "pour": "public", "texte": "Le journal des nuits est maintenant mis à jour après chaque session, et plus seulement le dimanche." },
-      { "pour": "public", "texte": "Sur téléphone, le bouton jour/nuit disparaît pendant l'animation de changement de page et pendant le diaporama « Comment ça marche »." }
+      {
+        "pour": "public",
+        "texte": "Nouvelle page « Bilan de la nuit » : ce que les agents IA ont fait la nuit dernière ou sur la semaine, sous forme de cartes reliées par des flèches (qui a fait quoi, dans quel ordre, et à qui il a transmis son travail), avec en dessous la table du conseil : un clic sur un siège montre ce que cet agent a fait."
+      },
+      {
+        "pour": "public",
+        "texte": "Le journal des nuits est maintenant mis à jour après chaque session, et plus seulement le dimanche."
+      },
+      {
+        "pour": "public",
+        "texte": "Sur téléphone, le bouton jour/nuit disparaît pendant l'animation de changement de page et pendant le diaporama « Comment ça marche »."
+      }
     ]
   },
   {
     "version": "1.13.2",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "Meilleure lecture par les moteurs de recherche : la page « Comment fonctionne Nacpedia » contient le rôle de chaque agent en texte, le portail et les wikis ont une liste de liens vers toutes les fiches, et le nom « Nacpedia » est déclaré aux moteurs." },
-      { "pour": "public", "texte": "Nouveau contrôle automatique sans IA : chaque page doit avoir un titre, une description et assez de texte lisible par les robots d'indexation ; HERMÈS en rend compte chaque dimanche." }
+      {
+        "pour": "public",
+        "texte": "Meilleure lecture par les moteurs de recherche : la page « Comment fonctionne Nacpedia » contient le rôle de chaque agent en texte, le portail et les wikis ont une liste de liens vers toutes les fiches, et le nom « Nacpedia » est déclaré aux moteurs."
+      },
+      {
+        "pour": "public",
+        "texte": "Nouveau contrôle automatique sans IA : chaque page doit avoir un titre, une description et assez de texte lisible par les robots d'indexation ; HERMÈS en rend compte chaque dimanche."
+      }
     ]
   },
   {
     "version": "1.13.1",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "Le bandeau « Nouvelle version disponible » n'apparaît plus que si le numéro de version change ; une simple mise à jour de contenu s'installe en silence." },
-      { "pour": "public", "texte": "Fiches rédigées par les IA : les versions de Wikipédia (FR, EN, DE) comptent pour une seule source ; un champ qui n'a pas 3 sources indépendantes est affiché « Non précisé par les sources consultées » et proposé au conseil des idées pour être complété." },
-      { "pour": "public", "texte": "Contrôle des fiches plus juste : un champ contesté est réexaminé par une IA d'une autre famille, et une alerte doit citer le passage exact de la fiche." }
+      {
+        "pour": "public",
+        "texte": "Le bandeau « Nouvelle version disponible » n'apparaît plus que si le numéro de version change ; une simple mise à jour de contenu s'installe en silence."
+      },
+      {
+        "pour": "public",
+        "texte": "Fiches rédigées par les IA : les versions de Wikipédia (FR, EN, DE) comptent pour une seule source ; un champ qui n'a pas 3 sources indépendantes est affiché « Non précisé par les sources consultées » et proposé au conseil des idées pour être complété."
+      },
+      {
+        "pour": "public",
+        "texte": "Contrôle des fiches plus juste : un champ contesté est réexaminé par une IA d'une autre famille, et une alerte doit citer le passage exact de la fiche."
+      }
     ]
   },
   {
     "version": "1.13.0",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "Nouvelle IA : ÉCHO, traductrice-vérificatrice. Elle contrôle que chaque fait tiré d'une source étrangère est traduit fidèlement en français (nuances, unités, faux amis) avant la rédaction ; elle corrige ou rejette." },
-      { "pour": "public", "texte": "Sur téléphone, le bouton du thème ne passe plus par-dessus l'animation de transition, et le message de mise à jour ne peut plus le recouvrir." },
-      { "pour": "public", "texte": "Nouveau contrôle automatique sans IA : à chaque changement du site, chaque page est ouverte sur téléphone, tablette et ordinateur, et un bouton qui en recouvre un autre bloque la modification." },
-      { "pour": "public", "texte": "« Qui a fait quoi » : la dernière rangée de cartes est centrée." }
+      {
+        "pour": "public",
+        "texte": "Nouvelle IA : ÉCHO, traductrice-vérificatrice. Elle contrôle que chaque fait tiré d'une source étrangère est traduit fidèlement en français (nuances, unités, faux amis) avant la rédaction ; elle corrige ou rejette."
+      },
+      {
+        "pour": "public",
+        "texte": "Sur téléphone, le bouton du thème ne passe plus par-dessus l'animation de transition, et le message de mise à jour ne peut plus le recouvrir."
+      },
+      {
+        "pour": "public",
+        "texte": "Nouveau contrôle automatique sans IA : à chaque changement du site, chaque page est ouverte sur téléphone, tablette et ordinateur, et un bouton qui en recouvre un autre bloque la modification."
+      },
+      {
+        "pour": "public",
+        "texte": "« Qui a fait quoi » : la dernière rangée de cartes est centrée."
+      }
     ]
   },
   {
     "version": "1.12.1",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "« Qui a fait quoi » réorganisé en grille symétrique : 3 colonnes, des cartes de même hauteur avec leurs chiffres (tâches, réussies, moteur) ; un clic sur une action l'affiche en entier." }
+      {
+        "pour": "public",
+        "texte": "« Qui a fait quoi » réorganisé en grille symétrique : 3 colonnes, des cartes de même hauteur avec leurs chiffres (tâches, réussies, moteur) ; un clic sur une action l'affiche en entier."
+      }
     ]
   },
   {
     "version": "1.12.0",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "Page « Journal » : nouvelle section « Qui a fait quoi », une carte par IA rangée comme l'organigramme, avec ses tâches, ses votes et leurs raisons." },
-      { "pour": "public", "texte": "Page « Journal » : seules les entrées récentes sont affichées ; une flèche déroule tout l'historique." },
-      { "pour": "public", "texte": "Journal des nuits : le vrai jour est affiché ; un essai lancé à la main avec le programme d'un autre jour est signalé." },
-      { "pour": "public", "texte": "Mobile : plus de surlignage bleu quand on touche un bouton ou un lien." },
-      { "pour": "public", "texte": "Sécurité renforcée : aucun code ne peut entrer dans une fiche, et les agents IA ne peuvent plus être envoyés vers une adresse interne." }
+      {
+        "pour": "public",
+        "texte": "Page « Journal » : nouvelle section « Qui a fait quoi », une carte par IA rangée comme l'organigramme, avec ses tâches, ses votes et leurs raisons."
+      },
+      {
+        "pour": "public",
+        "texte": "Page « Journal » : seules les entrées récentes sont affichées ; une flèche déroule tout l'historique."
+      },
+      {
+        "pour": "public",
+        "texte": "Journal des nuits : le vrai jour est affiché ; un essai lancé à la main avec le programme d'un autre jour est signalé."
+      },
+      {
+        "pour": "public",
+        "texte": "Mobile : plus de surlignage bleu quand on touche un bouton ou un lien."
+      },
+      {
+        "pour": "public",
+        "texte": "Sécurité renforcée : aucun code ne peut entrer dans une fiche, et les agents IA ne peuvent plus être envoyés vers une adresse interne."
+      }
     ]
   },
   {
     "version": "1.11.2",
     "date": "2026-12-13",
     "items": [
-      { "pour": "public", "texte": "Le bouton « Historique » devient « Journal » : un seul endroit pour toutes les mises à jour, la page Journal des mises à jour (avec sa transition)." },
-      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : vocabulaire de HADES clarifié. « Archiver » = retirer du site et ranger dans les archives ; rien n'est jamais supprimé." }
+      {
+        "pour": "public",
+        "texte": "Le bouton « Historique » devient « Journal » : un seul endroit pour toutes les mises à jour, la page Journal des mises à jour (avec sa transition)."
+      },
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne ce site » : vocabulaire de HADES clarifié. « Archiver » = retirer du site et ranger dans les archives ; rien n'est jamais supprimé."
+      }
     ]
   },
   {
     "version": "1.11.1",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Nouveau bouton rond en bas à gauche de chaque page : thème comme l'appareil, clair ou sombre (choix mémorisé)." }
+      {
+        "pour": "public",
+        "texte": "Nouveau bouton rond en bas à gauche de chaque page : thème comme l'appareil, clair ou sombre (choix mémorisé)."
+      }
     ]
   },
   {
     "version": "1.11.0",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : bouton « Lancer l'animation », un diaporama animé pour comprendre le gouvernement d'IA (dès 8 ans)." },
-      { "pour": "public", "texte": "Page « Journal » : nouvelle section « Le travail du gouvernement, nuit par nuit », mise à jour chaque dimanche." },
-      { "pour": "public", "texte": "Organigramme : PHÉMÉ rejoint l'Assemblée des idées (boîte à idées des agents et des visiteurs)." }
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne ce site » : bouton « Lancer l'animation », un diaporama animé pour comprendre le gouvernement d'IA (dès 8 ans)."
+      },
+      {
+        "pour": "public",
+        "texte": "Page « Journal » : nouvelle section « Le travail du gouvernement, nuit par nuit », mise à jour chaque dimanche."
+      },
+      {
+        "pour": "public",
+        "texte": "Organigramme : PHÉMÉ rejoint l'Assemblée des idées (boîte à idées des agents et des visiteurs)."
+      }
     ]
   },
   {
     "version": "1.10.4",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Le bouton « Signaler » devient « Signaler / proposer une idée » : vous pouvez aussi proposer des idées, que les agents IA étudient et votent une fois validées par le filtre." }
+      {
+        "pour": "public",
+        "texte": "Le bouton « Signaler » devient « Signaler / proposer une idée » : vous pouvez aussi proposer des idées, que les agents IA étudient et votent une fois validées par le filtre."
+      }
     ]
   },
   {
     "version": "1.10.3",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Organigramme : chambres rangées de la plus importante à la moins importante ; l'Aiguilleur devient CHARON, le Passeur, qui fait le lien entre le site et les modèles d'IA." },
-      { "pour": "public", "texte": "Une phrase sous le Protocole HADES explique qu'il s'agit d'un frein d'urgence contre les dérives majeures ; les logos de ZEUS ne touchent plus la table sur téléphone." }
+      {
+        "pour": "public",
+        "texte": "Organigramme : chambres rangées de la plus importante à la moins importante ; l'Aiguilleur devient CHARON, le Passeur, qui fait le lien entre le site et les modèles d'IA."
+      },
+      {
+        "pour": "public",
+        "texte": "Une phrase sous le Protocole HADES explique qu'il s'agit d'un frein d'urgence contre les dérives majeures ; les logos de ZEUS ne touchent plus la table sur téléphone."
+      }
     ]
   },
   {
     "version": "1.10.2",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Organigramme : chaque table et son cercle central sont plus ou moins grands selon l'importance de la chambre (Conseil de GAIA, puis Sénat, Gouvernement, Cour, Assemblée des idées)." },
-      { "pour": "public", "texte": "Les noms ne sont plus chevauchés par leur icône, RHADAMANTHE tient dans sa carte et le Gouvernement est plus lisible sur téléphone." }
+      {
+        "pour": "public",
+        "texte": "Organigramme : chaque table et son cercle central sont plus ou moins grands selon l'importance de la chambre (Conseil de GAIA, puis Sénat, Gouvernement, Cour, Assemblée des idées)."
+      },
+      {
+        "pour": "public",
+        "texte": "Les noms ne sont plus chevauchés par leur icône, RHADAMANTHE tient dans sa carte et le Gouvernement est plus lisible sur téléphone."
+      }
     ]
   },
   {
     "version": "1.10.1",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Dans « Vous avez des doutes ? », la flèche pivote et la réponse glisse sous la question, avec une lueur sur la carte ouverte." }
+      {
+        "pour": "public",
+        "texte": "Dans « Vous avez des doutes ? », la flèche pivote et la réponse glisse sous la question, avec une lueur sur la carte ouverte."
+      }
     ]
   },
   {
     "version": "1.10.0",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Chaque fiche a maintenant sa propre page, trouvable sur Google, avec une page « Toutes les fiches » et un plan du site." },
-      { "pour": "public", "texte": "La page « Comment fonctionne ce site » explique d'où viennent les informations : de sites écrits par des humains, que les IA recoupent seulement, avec des réponses aux doutes les plus courants." },
-      { "pour": "public", "texte": "Chaque IA et chaque script porte un nom tiré de la mythologie, en lien avec son rôle." },
-      { "pour": "public", "texte": "Cliquer sur le centre d'une table (Sénat, Cour…) affiche le rôle de la chambre et ses membres." },
-      { "pour": "public", "texte": "La liste des 12 règles de la Constitution glisse d'un bloc ; les noms des sièges ne chevauchent plus le centre des tables." }
+      {
+        "pour": "public",
+        "texte": "Chaque fiche a maintenant sa propre page, trouvable sur Google, avec une page « Toutes les fiches » et un plan du site."
+      },
+      {
+        "pour": "public",
+        "texte": "La page « Comment fonctionne ce site » explique d'où viennent les informations : de sites écrits par des humains, que les IA recoupent seulement, avec des réponses aux doutes les plus courants."
+      },
+      {
+        "pour": "public",
+        "texte": "Chaque IA et chaque script porte un nom tiré de la mythologie, en lien avec son rôle."
+      },
+      {
+        "pour": "public",
+        "texte": "Cliquer sur le centre d'une table (Sénat, Cour…) affiche le rôle de la chambre et ses membres."
+      },
+      {
+        "pour": "public",
+        "texte": "La liste des 12 règles de la Constitution glisse d'un bloc ; les noms des sièges ne chevauchent plus le centre des tables."
+      }
     ]
   },
   {
     "version": "1.9.8",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : sur grand écran, la page utilise toute la largeur (encadrés en 3 colonnes, 12 règles sur 2 colonnes, organigramme plus large)." }
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne ce site » : sur grand écran, la page utilise toute la largeur (encadrés en 3 colonnes, 12 règles sur 2 colonnes, organigramme plus large)."
+      }
     ]
   },
   {
     "version": "1.9.7",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : à l'ouverture des 12 règles ou du Protocole HADES, le reste de la page descend en douceur avec la transition (et remonte à la fermeture) au lieu de sauter." }
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne ce site » : à l'ouverture des 12 règles ou du Protocole HADES, le reste de la page descend en douceur avec la transition (et remonte à la fermeture) au lieu de sauter."
+      }
     ]
   },
   {
     "version": "1.9.6",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : les 12 règles de la Constitution apparaissent avec une transition dorée (voile de lumière et étoiles), le Protocole HADES avec une transition rouge (braises) ; rien ne bouge si « réduire les animations » est activé." }
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne ce site » : les 12 règles de la Constitution apparaissent avec une transition dorée (voile de lumière et étoiles), le Protocole HADES avec une transition rouge (braises) ; rien ne bouge si « réduire les animations » est activé."
+      }
     ]
   },
   {
     "version": "1.9.5",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Organigramme : la « police des polices » devient l'Inspection générale du protocole HADES (IGPH). Les scripts de l'Administration n'apparaissent plus comme contrôlés par GAIA, qui ne contrôle que les agents IA." }
+      {
+        "pour": "public",
+        "texte": "Organigramme : la « police des polices » devient l'Inspection générale du protocole HADES (IGPH). Les scripts de l'Administration n'apparaissent plus comme contrôlés par GAIA, qui ne contrôle que les agents IA."
+      }
     ]
   },
   {
     "version": "1.9.4",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Charte d'utilisation : les statuts de conservation (UICN, CITES, espèces protégées) sont affichés pour informer, sensibiliser et aider à rester dans le cadre légal ; le site est éducatif, gratuit et sans publicité." }
+      {
+        "pour": "public",
+        "texte": "Charte d'utilisation : les statuts de conservation (UICN, CITES, espèces protégées) sont affichés pour informer, sensibiliser et aider à rester dans le cadre légal ; le site est éducatif, gratuit et sans publicité."
+      }
     ]
   },
   {
     "version": "1.9.3",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Charte d'utilisation mise à jour : l'appareil ne garde plus de copie des fiches et des photos, seulement les fichiers de l'interface ; une connexion internet est nécessaire." }
+      {
+        "pour": "public",
+        "texte": "Charte d'utilisation mise à jour : l'appareil ne garde plus de copie des fiches et des photos, seulement les fichiers de l'interface ; une connexion internet est nécessaire."
+      }
     ]
   },
   {
     "version": "1.9.2",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : nouvel encadré « Ni infaillible, ni moins fiable qu'un humain » : des erreurs restent possibles, comme dans toute équipe de rédaction ; elles sont mesurées, publiées et corrigées. Rappel : recouper les informations importantes (vétérinaire, textes officiels)." },
-      { "pour": "public", "texte": "Organigramme : un siège s'ouvre au clic (le simple survol ne change plus rien) ; la légende des trois pouvoirs est placée juste au-dessus ; le bouton « Voir les 12 règles » affiche la Constitution." }
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne ce site » : nouvel encadré « Ni infaillible, ni moins fiable qu'un humain » : des erreurs restent possibles, comme dans toute équipe de rédaction ; elles sont mesurées, publiées et corrigées. Rappel : recouper les informations importantes (vétérinaire, textes officiels)."
+      },
+      {
+        "pour": "public",
+        "texte": "Organigramme : un siège s'ouvre au clic (le simple survol ne change plus rien) ; la légende des trois pouvoirs est placée juste au-dessus ; le bouton « Voir les 12 règles » affiche la Constitution."
+      }
     ]
   },
   {
     "version": "1.9.1",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "Page « Comment fonctionne ce site » : passer la souris d'un siège à l'autre de l'organigramme ne fait plus clignoter l'affichage." }
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne ce site » : passer la souris d'un siège à l'autre de l'organigramme ne fait plus clignoter l'affichage."
+      }
     ]
   },
   {
     "version": "1.9.0",
     "date": "2026-12-12",
     "items": [
-      { "pour": "public", "texte": "L'application ne télécharge plus les fiches et les photos pour le hors ligne : elle les lit sur internet, comme le site. L'espace qu'elles occupaient sur l'appareil est libéré à cette mise à jour." }
+      {
+        "pour": "public",
+        "texte": "L'application ne télécharge plus les fiches et les photos pour le hors ligne : elle les lit sur internet, comme le site. L'espace qu'elles occupaient sur l'appareil est libéré à cette mise à jour."
+      }
     ]
   },
   {
     "version": "1.8.1",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Les photos des cartes sont téléchargées à l'avance : en faisant défiler la liste, elles sont déjà affichées, sans décalage." }
+      {
+        "pour": "public",
+        "texte": "Les photos des cartes sont téléchargées à l'avance : en faisant défiler la liste, elles sont déjà affichées, sans décalage."
+      }
     ]
   },
   {
     "version": "1.8.0",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Site et application nettement plus rapides : photos un tiers plus légères à qualité égale, pages affichées instantanément depuis l'appareil, polices intégrées (même rendu hors connexion)." },
-      { "pour": "public", "texte": "Dans une fiche, la grande photo apparaît tout de suite (aperçu) pendant le chargement de la version complète." },
-      { "pour": "public", "texte": "Application : le contenu hors ligne est plus léger à télécharger et prend moins de place sur l'appareil." },
-      { "pour": "beta", "texte": "Membres : les photos déjà vues s'affichent aussi instantanément (plus de vérification à chaque affichage), toujours dans leur dernière version." }
+      {
+        "pour": "public",
+        "texte": "Site et application nettement plus rapides : photos un tiers plus légères à qualité égale, pages affichées instantanément depuis l'appareil, polices intégrées (même rendu hors connexion)."
+      },
+      {
+        "pour": "public",
+        "texte": "Dans une fiche, la grande photo apparaît tout de suite (aperçu) pendant le chargement de la version complète."
+      },
+      {
+        "pour": "public",
+        "texte": "Application : le contenu hors ligne est plus léger à télécharger et prend moins de place sur l'appareil."
+      },
+      {
+        "pour": "beta",
+        "texte": "Membres : les photos déjà vues s'affichent aussi instantanément (plus de vérification à chaque affichage), toujours dans leur dernière version."
+      }
     ]
   },
   {
     "version": "1.7.4",
     "date": "2026-10-16",
     "items": [
-      { "pour": "supreme", "texte": "Passer une catégorie (hobby, type, genre…) en bêta ou en public s'applique maintenant à toutes ses fiches : les réglages plus précis qui bloquaient le changement sont remplacés. Terrariophilie et Petits mammifères sont de nouveau pris en compte par « Publier »." }
+      {
+        "pour": "supreme",
+        "texte": "Passer une catégorie (hobby, type, genre…) en bêta ou en public s'applique maintenant à toutes ses fiches : les réglages plus précis qui bloquaient le changement sont remplacés. Terrariophilie et Petits mammifères sont de nouveau pris en compte par « Publier »."
+      }
     ]
   },
   {
     "version": "1.7.3",
     "date": "2026-10-16",
     "items": [
-      { "pour": "beta", "texte": "Sur téléphone, la pastille « BÊTA » des grandes catégories ne recouvre plus le titre : elle s'affiche sous la description." }
+      {
+        "pour": "beta",
+        "texte": "Sur téléphone, la pastille « BÊTA » des grandes catégories ne recouvre plus le titre : elle s'affiche sous la description."
+      }
     ]
   },
   {
     "version": "1.7.0",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Les changements d'accès (fiches ou catégories passées en public ou en bêta) sont regroupés puis publiés en une seule mise à jour, avec une phrase par changement." },
-      { "pour": "supreme", "texte": "Nouveau bouton « Publier » dans la barre du haut : il affiche le nombre de changements d'accès en attente et publie la mise à jour après confirmation." }
+      {
+        "pour": "public",
+        "texte": "Les changements d'accès (fiches ou catégories passées en public ou en bêta) sont regroupés puis publiés en une seule mise à jour, avec une phrase par changement."
+      },
+      {
+        "pour": "supreme",
+        "texte": "Nouveau bouton « Publier » dans la barre du haut : il affiche le nombre de changements d'accès en attente et publie la mise à jour après confirmation."
+      }
     ]
   },
   {
     "version": "1.6.0",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Une barre de chargement fluide s'affiche en bas de l'écran pendant la mise à jour (au moins 2 secondes, plus si le téléchargement est long)." },
-      { "pour": "public", "texte": "Chaque fiche ou catégorie qui passe en accès public ou bêta crée une mise à jour automatique, visible dans l'historique." },
-      { "pour": "public", "texte": "Numérotation des versions précisée : majeur.mineur.correctif." }
+      {
+        "pour": "public",
+        "texte": "Une barre de chargement fluide s'affiche en bas de l'écran pendant la mise à jour (au moins 2 secondes, plus si le téléchargement est long)."
+      },
+      {
+        "pour": "public",
+        "texte": "Chaque fiche ou catégorie qui passe en accès public ou bêta crée une mise à jour automatique, visible dans l'historique."
+      },
+      {
+        "pour": "public",
+        "texte": "Numérotation des versions précisée : majeur.mineur.correctif."
+      }
     ]
   },
   {
     "version": "1.5.3",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Hors ligne, le bouton « Signaler » devient rouge et ne peut plus être cliqué, comme « Membre Bêta »." }
+      {
+        "pour": "public",
+        "texte": "Hors ligne, le bouton « Signaler » devient rouge et ne peut plus être cliqué, comme « Membre Bêta »."
+      }
     ]
   },
   {
     "version": "1.5.2",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Au passage hors ligne, une fenêtre indique ce qui reste disponible (portail, wikis, fiches publiques, photos, historique) et ce qui ne l'est plus (comptes bêta et Suprême, signalement, mises à jour)." }
+      {
+        "pour": "public",
+        "texte": "Au passage hors ligne, une fenêtre indique ce qui reste disponible (portail, wikis, fiches publiques, photos, historique) et ce qui ne l'est plus (comptes bêta et Suprême, signalement, mises à jour)."
+      }
     ]
   },
   {
     "version": "1.5.1",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Hors ligne, le bouton « Membre Bêta » devient rouge et ne peut plus être cliqué." }
+      {
+        "pour": "public",
+        "texte": "Hors ligne, le bouton « Membre Bêta » devient rouge et ne peut plus être cliqué."
+      }
     ]
   },
   {
     "version": "1.5.0",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Nouveau bouton « Historique » dans la barre du haut : liste de toutes les mises à jour, lisible aussi hors ligne." },
-      { "pour": "public", "texte": "Notes de mise à jour réécrites : une phrase claire par changement." },
-      { "pour": "beta", "texte": "Les comptes bêta exigent internet : connexion impossible hors ligne, et déconnexion automatique dès que l'appareil perd la connexion (un message l'indique)." },
-      { "pour": "supreme", "texte": "Même règle pour le compte Suprême : connexion refusée hors ligne, déconnexion automatique à la perte de connexion." }
+      {
+        "pour": "public",
+        "texte": "Nouveau bouton « Historique » dans la barre du haut : liste de toutes les mises à jour, lisible aussi hors ligne."
+      },
+      {
+        "pour": "public",
+        "texte": "Notes de mise à jour réécrites : une phrase claire par changement."
+      },
+      {
+        "pour": "beta",
+        "texte": "Les comptes bêta exigent internet : connexion impossible hors ligne, et déconnexion automatique dès que l'appareil perd la connexion (un message l'indique)."
+      },
+      {
+        "pour": "supreme",
+        "texte": "Même règle pour le compte Suprême : connexion refusée hors ligne, déconnexion automatique à la perte de connexion."
+      }
     ]
   },
   {
     "version": "1.4.2",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Hors ligne : tous les wikis s'ouvrent sans connexion, même ceux jamais visités." },
-      { "pour": "public", "texte": "Cette mise à jour télécharge toutes les fiches et photos publiques sur l'appareil." }
+      {
+        "pour": "public",
+        "texte": "Hors ligne : tous les wikis s'ouvrent sans connexion, même ceux jamais visités."
+      },
+      {
+        "pour": "public",
+        "texte": "Cette mise à jour télécharge toutes les fiches et photos publiques sur l'appareil."
+      }
     ]
   },
   {
     "version": "1.4.1",
     "date": "2026-10-16",
     "items": [
-      { "pour": "public", "texte": "Le contenu public se télécharge à l'installation de l'application, ou après votre accord à l'ouverture. Plus de téléchargement silencieux." }
+      {
+        "pour": "public",
+        "texte": "Le contenu public se télécharge à l'installation de l'application, ou après votre accord à l'ouverture. Plus de téléchargement silencieux."
+      }
     ]
   },
   {
     "version": "1.4.0",
     "date": "2026-10-14",
     "items": [
-      { "pour": "public", "texte": "Application installée : les fiches et photos publiques sont stockées sur l'appareil (lecture sans connexion, moins de données consommées)." },
-      { "pour": "public", "texte": "Quand une fiche devient publique ou restreinte, l'application le détecte et propose de mettre à jour le contenu." }
+      {
+        "pour": "public",
+        "texte": "Application installée : les fiches et photos publiques sont stockées sur l'appareil (lecture sans connexion, moins de données consommées)."
+      },
+      {
+        "pour": "public",
+        "texte": "Quand une fiche devient publique ou restreinte, l'application le détecte et propose de mettre à jour le contenu."
+      }
     ]
   },
   {
     "version": "1.3.1",
     "date": "2026-10-14",
     "items": [
-      { "pour": "public", "texte": "Charte d'utilisation complétée : fiches vues mémorisées dans le navigateur, fonctionnement de l'application installable." }
+      {
+        "pour": "public",
+        "texte": "Charte d'utilisation complétée : fiches vues mémorisées dans le navigateur, fonctionnement de l'application installable."
+      }
     ]
   },
   {
     "version": "1.3.0",
     "date": "2026-10-14",
     "items": [
-      { "pour": "public", "texte": "Application installable sur ordinateur, Android et iPhone (bouton « Installer »)." },
-      { "pour": "public", "texte": "Bouton « Mettre à jour » : une fenêtre de confirmation présente les nouveautés avant d'installer." }
+      {
+        "pour": "public",
+        "texte": "Application installable sur ordinateur, Android et iPhone (bouton « Installer »)."
+      },
+      {
+        "pour": "public",
+        "texte": "Bouton « Mettre à jour » : une fenêtre de confirmation présente les nouveautés avant d'installer."
+      }
     ]
   },
   {
     "version": "1.2.0",
     "date": "2026-10-14",
     "items": [
-      { "pour": "public", "texte": "Pastille « Vu / Non vu » sur les cartes de fiches, mémorisée dans votre navigateur." },
-      { "pour": "beta", "texte": "79 nouvelles fiches d'eau douce en accès bêta : 300 espèces au total." },
-      { "pour": "supreme", "texte": "Suivi de relecture des fiches bêta : Non vu / En cours / Vérifié, avec pastille sur les cartes." }
+      {
+        "pour": "public",
+        "texte": "Pastille « Vu / Non vu » sur les cartes de fiches, mémorisée dans votre navigateur."
+      },
+      {
+        "pour": "beta",
+        "texte": "79 nouvelles fiches d'eau douce en accès bêta : 300 espèces au total."
+      },
+      {
+        "pour": "supreme",
+        "texte": "Suivi de relecture des fiches bêta : Non vu / En cours / Vérifié, avec pastille sur les cartes."
+      }
     ]
   }
 ]

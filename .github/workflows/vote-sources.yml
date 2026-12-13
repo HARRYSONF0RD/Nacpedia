@@ -1,6 +1,7 @@
 # Vote des agents IA sur les sources candidates (outils/sources.py voter-ia, PLAN.md « Liste blanche et nouvelles sources »).
 # Chaque demande « au vote » de data/sources-candidates.json reçoit le vote de HADES (veto), de l'Évaluateur, du
-# Vérificateur, du Gardien et de l'Avocat du diable. Admise = rang C (essai de 3 mois). Le commit porte une ligne
+# Vérificateur, du Gardien et de l'Avocat du diable. Chaque oui note le rang A/B/C (médiane prudente) ; essai de 3 mois.
+# Les demandes de notation (sources déjà admises) donnent le nouveau rang. Le commit porte une ligne
 # « Coffre-fort: vote-source <domaine> » par domaine admis ou retiré : seule exception du Coffre-fort pour la liste blanche.
 name: Vote des sources
 
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   vote:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,7 +49,7 @@ jobs:
         run: |
           git add data/sources-candidates.json data/liste-blanche.json site/journal-actions.json site/journal-nuits.json
           if git diff --cached --quiet; then echo "Aucun vote nouveau"; exit 0; fi
-          lignes=$(python -c "import json;d=json.load(open('vote.json',encoding='utf-8'));print(''.join(f'\nCoffre-fort: vote-source {k}' for k,v in d.items() if v in ('admise','retirée')))")
+          lignes=$(python -c "import json;d=json.load(open('vote.json',encoding='utf-8'));print(''.join(f'\nCoffre-fort: vote-source {k}' for k,v in d.items() if v in ('admise','retirée','notée')))")
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Vote des sources ($(date -u +%Y-%m-%d))" -m "$(cat vote.json)${lignes}"
           git push -q origin HEAD:main

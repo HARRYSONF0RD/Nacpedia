@@ -19,6 +19,7 @@ Utilisation :
     python outils/web.py chercher "question"
     python outils/web.py rang URL
 """
+from fractions import Fraction
 import hashlib
 import html
 import ipaddress
@@ -112,6 +113,27 @@ def rang_source(url):
     """Rang A / B / C si le domaine est dans la liste blanche et n'est pas suspendu, sinon None."""
     d = entree_liste_blanche(url)
     return d["rang"] if d and not d.get("suspendu") else None
+
+
+# Règle I03 pondérée (décision du fondateur du 2026-12-13) : les sources sont COMPLÉMENTAIRES, pas des verrous. La
+# confiance d'un champ dépend du rang : 1 source de rang A suffit, 2 de rang B, 3 de rang C (poids 1, 1/2, 1/3,
+# total >= 1). Un organisme compte une seule fois, avec le meilleur rang de ses pages citées.
+POIDS_RANG = {"A": Fraction(1), "B": Fraction(1, 2), "C": Fraction(1, 3)}
+
+
+def appui(paires):
+    """paires = [(rang, organisme)]. Renvoie (suffisant, poids total, {organisme: meilleur rang})."""
+    meilleur = {}
+    for rang, org in paires:
+        if rang in POIDS_RANG and (org not in meilleur or POIDS_RANG[rang] > POIDS_RANG[meilleur[org]]):
+            meilleur[org] = rang
+    total = sum((POIDS_RANG[r] for r in meilleur.values()), Fraction(0))
+    return total >= 1, total, meilleur
+
+
+def decrire_appui(meilleur):
+    """Texte court pour les messages : « fishipedia.fr (C), seriouslyfish.com (B) »."""
+    return ", ".join(f"{o} ({r})" for o, r in sorted(meilleur.items())) or "aucune"
 
 
 def en_liste_noire(url):

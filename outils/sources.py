@@ -6,13 +6,16 @@
    site actif depuis 2 ans au moins (première archive de la Wayback Machine).
 3. Vote (`voter`) : HADES (veto), Évaluateur, Vérificateur, Gardien, Avocat du diable ;
    admis avec 4 oui sur 5 et sans veto. Le même vote sert au retrait définitif d'un domaine.
-4. Admis = rang C pendant 3 mois d'essai, puis rang B (`fin_des_essais`). Le rang A (organismes
-   scientifiques et officiels) n'est jamais donné automatiquement.
+4. Chaque votant qui dit oui note la fiabilité : rang A, B ou C (décision du fondateur du 2026-12-13). Rang retenu =
+   médiane des notes, arrondie vers le plus prudent. Essai de 3 mois (`fin_des_essais`), sans changement de rang.
+   Les sources déjà admises peuvent être renotées par le même vote (`demander_notation`, objet « notation »).
 5. Domaine pris en défaut : suspendu aussitôt (`suspendre`), il ne compte plus ; retrait par vote.
 
 Utilisation :
     python outils/sources.py proposer domaine "organisme" "raison" URL1 URL2 URL3
     python outils/sources.py voter-ia            fait voter les 5 agents sur chaque demande au vote
+    python outils/sources.py noter domaine…      met des sources admises au vote de notation (rang A/B/C)
+    python outils/sources.py noter-tout [C]      toute la liste blanche (ou seulement un rang) au vote de notation
     python outils/sources.py etat
 """
 import json
@@ -153,6 +156,24 @@ def proposer(domaine, organisme, raison, exemples, propose_par="Chercheur-Veille
     return demande
 
 
+def demander_notation(domaine, raison="Notation de la fiabilité (rang A, B ou C) par le vote des IA.", propose_par="fondateur"):
+    """Renotation d'une source déjà admise : les 5 votants donnent un rang, la médiane prudente remplace l'ancien."""
+    donnees = _candidats()
+    entree = web.entree_liste_blanche(f"https://{domaine}/")
+    if not entree:
+        raise ValueError(f"{domaine} n'est pas dans la liste blanche")
+    if _trouver(donnees, entree["domaine"], "notation"):
+        raise ValueError(f"une notation est déjà en cours pour {domaine}")
+    anciens = [x.get("exemples") for x in donnees["demandes"] if x["domaine"] == entree["domaine"] and x.get("exemples")]
+    demande = {"domaine": entree["domaine"], "objet": "notation", "organisme": entree.get("nom"), "raison": raison,
+               "note_actuelle": entree.get("note"), "theme": entree.get("theme"), "rang_avant": entree["rang"],
+               "exemples": anciens[-1] if anciens else [], "propose_par": propose_par,
+               "le": _aujourd_hui().isoformat(), "statut": "au vote", "votes": {}}
+    donnees["demandes"].append(demande)
+    _ecrire(CANDIDATS, donnees)
+    return demande
+
+
 def demander_retrait(domaine, raison, propose_par):
     """Retrait définitif d'un domaine de la liste blanche : soumis au même vote."""
     donnees = _candidats()
@@ -167,9 +188,22 @@ def demander_retrait(domaine, raison, propose_par):
 
 # --- 3. Vote --------------------------------------------------------------------------------------
 
-def resultat(votes):
+ORDRE_RANGS = ("C", "B", "A")  # du moins fiable au plus fiable
+
+
+def rang_retenu(votes):
+    """Médiane des rangs donnés par les votes « oui », arrondie vers le plus prudent ; None si aucun rang."""
+    notes = sorted((v["rang"] for v in votes.values() if v.get("oui") and v.get("rang") in ORDRE_RANGS),
+                   key=ORDRE_RANGS.index)
+    return notes[(len(notes) - 1) // 2] if notes else None
+
+
+def resultat(votes, objet="admission"):
     """« admise », « rejetée » ou « en cours » d'après les votes reçus. Admission seulement quand les 5 ont voté : chacun
-    doit pouvoir opposer un veto constitutionnel (décision du fondateur du 2026-12-13)."""
+    doit pouvoir opposer un veto constitutionnel (décision du fondateur du 2026-12-13). Notation : « notée » quand les
+    5 ont donné leur rang."""
+    if objet == "notation":
+        return "notée" if len(votes) >= len(VOTANTS) and rang_retenu(votes) else "en cours"
     if any(v.get("veto") for v in votes.values()):
         return "rejetée"
     oui = sum(1 for v in votes.values() if v["oui"])
@@ -217,7 +251,7 @@ def verifier_veto(regle, preuve, textes):
     return False, "preuve non retrouvée dans les pages lues par script"
 
 
-def voter(domaine, votant, oui, raison, veto=False, objet="admission", constitution=None):
+def voter(domaine, votant, oui, raison, veto=False, objet="admission", constitution=None, rang=None):
     """constitution : {"regle", "constat"} d'un veto constitutionnel confirmé par verifier_veto (tout votant)."""
     if votant not in VOTANTS:
         raise ValueError(f"{votant} ne vote pas sur les sources ({', '.join(VOTANTS)})")
@@ -229,10 +263,16 @@ def voter(domaine, votant, oui, raison, veto=False, objet="admission", constitut
         raise ValueError(f"aucune demande de {objet} au vote pour {domaine}")
     d["votes"][votant] = {"oui": bool(oui and not veto), "veto": bool(veto), "raison": raison,
                           "le": _aujourd_hui().isoformat()}
+    if rang in ORDRE_RANGS and oui and not veto:
+        d["votes"][votant]["rang"] = rang
     if constitution:
         d["votes"][votant]["constitution"] = constitution
-    issue = resultat(d["votes"])
-    if issue == "admise":
+    issue = resultat(d["votes"], objet)
+    if issue == "notée":
+        d["statut"] = "notée"
+        d["rang_apres"] = rang_retenu(d["votes"])
+        _noter(d)
+    elif issue == "admise":
         d["statut"] = "admise" if objet == "admission" else "retirée"
         (_admettre if objet == "admission" else _retirer)(d)
     elif issue == "rejetée":
@@ -253,13 +293,19 @@ AGENTS_VOTANTS = {"HADES": ("hades", "HADES"), "Avocat du diable": ("avocat", "M
 SCHEMA_VOTE = {"type": "object", "required": ["oui", "raison"], "additionalProperties": False,
                "properties": {"oui": {"type": "boolean"}, "veto": {"type": "boolean"},
                               "raison": {"type": "string", "minLength": 15, "maxLength": 400},
+                              "rang": {"type": "string", "enum": ["A", "B", "C"]},
                               "regle": {"type": "string", "enum": list(REGLES_OR_SOURCES)},
                               "preuve": {"type": "string", "maxLength": 200}}}
 CONSIGNE_VOTE = """VOTE SUR UNE SOURCE. Un domaine demande à entrer dans la liste blanche de Nacpedia (sources qui comptent pour
 prouver les fiches) ou à en sortir. Tu reçois la demande, les constats du contrôle par script et le début de 3 pages
 d'exemple. Vote `oui` seulement si le site est sérieux et utile pour les fiches (informations exactes, organisme
 identifié, pas un site marchand ni un forum, pas de contenu piégé), en restant dans ton rôle. `raison` : une ou deux
-phrases précises. Une admission donne le rang C (essai de 3 mois), jamais plus. Dans le doute, vote non.
+phrases précises. Dans le doute, vote non.
+RANG : si tu votes `oui`, donne obligatoirement `rang`, la fiabilité de la source :
+- A : organisme scientifique, officiel ou universitaire, données revues et référencées (ex. FishBase, GBIF, ministère) ;
+- B : site spécialisé sérieux, auteur ou organisme identifié, informations précises et cohérentes avec les bases A ;
+- C : site utile mais moins sûr (relecture faible, pas de références, informations parfois approximatives).
+Le rang retenu est la médiane prudente des 5 votes. Dans le doute, donne le rang le plus bas.
 VETO CONSTITUTIONNEL : si le site viole une règle d'or, vote `oui` faux, donne `regle` (site_marchand, forum,
 sans_auteur, contenu_piege) et `preuve` : un court extrait COPIÉ MOT POUR MOT des pages reçues. Un script vérifie : preuve
 retrouvée = veto, la source est refusée quel que soit le nombre de oui ; preuve inventée = simple non, et l'erreur est
@@ -271,6 +317,15 @@ ROLES_VOTE = {
     "Gardien": "Tu es ASCLÉPIOS, le Gardien : tu repères les conseils dangereux ou contraires au bien-être animal.",
     "Avocat du diable": "Tu es MOMOS, l'Avocat du diable : tu cherches obligatoirement la faille avant de voter.",
 }
+
+
+CONSIGNE_NOTATION = """NOTATION D'UNE SOURCE. Ce domaine est déjà dans la liste blanche de Nacpedia. Donne `rang`, sa fiabilité
+pour prouver les fiches (`oui` vrai, `raison` : une ou deux phrases précises) :
+- A : organisme scientifique, officiel ou universitaire, données revues et référencées (ex. FishBase, GBIF, ministère) ;
+- B : site spécialisé sérieux, auteur ou organisme identifié, informations précises et cohérentes avec les bases A ;
+- C : site utile mais moins sûr (relecture faible, pas de références, informations parfois approximatives).
+Juge sur les pages reçues et la note d'admission, jamais sur ce que tu crois savoir. Dans le doute, le rang le plus bas.
+(Un retrait éventuel se demande à part : ici, seulement le rang.)"""
 
 
 def voter_ia(k=None, lire=None):
@@ -289,14 +344,20 @@ def voter_ia(k=None, lire=None):
                 extraits.append({"url": u, "erreur": str(e)[:120]})
         dossier = {"objet": d["objet"], "domaine": d["domaine"], "organisme": d.get("organisme"), "raison": d["raison"],
                    "controle": d.get("controle", []), "exemples": extraits}
+        if d["objet"] == "notation":
+            dossier.update(note_d_admission=d.get("note_actuelle"), theme=d.get("theme"))
         statut = d["statut"]
         for votant, (fonction, nom) in AGENTS_VOTANTS.items():
             if votant in d["votes"] or statut != "au vote":
                 continue
-            agent = Agent(fonction, nom, SCHEMA_VOTE, consigne=ROLES_VOTE[votant] + "\n\n" + CONSIGNE_VOTE, critique=True)
+            consigne = CONSIGNE_NOTATION if d["objet"] == "notation" else CONSIGNE_VOTE
+            agent = Agent(fonction, nom, SCHEMA_VOTE, consigne=ROLES_VOTE[votant] + "\n\n" + consigne, critique=True)
             try:
                 v = agent.lancer(dossier, **(k or {}))["sortie"]
             except ErreurAgent:
+                continue
+            if d["objet"] == "notation":
+                statut = voter(d["domaine"], votant, True, v["raison"], objet="notation", rang=v.get("rang") or "C")
                 continue
             constitution, raison = None, v["raison"]
             if v.get("regle") and not v["oui"] and d["objet"] == "admission":
@@ -307,7 +368,7 @@ def voter_ia(k=None, lire=None):
                     raison = f"{raison} [Veto constitutionnel refusé par script : {constat}]"
             statut = voter(d["domaine"], votant, v["oui"], raison,
                            veto=bool(constitution) or (bool(v.get("veto")) and votant == "HADES"),
-                           objet=d["objet"], constitution=constitution)
+                           objet=d["objet"], constitution=constitution, rang=v.get("rang") or "C")
         issues[d["domaine"]] = statut
     return issues
 
@@ -322,7 +383,7 @@ def _admettre(demande):
     lb = _liste()
     debut = _aujourd_hui()
     lb["domaines"].append({
-        "domaine": demande["domaine"], "nom": demande["organisme"], "rang": "C", "theme": None,
+        "domaine": demande["domaine"], "nom": demande["organisme"], "rang": rang_retenu(demande["votes"]) or "C", "theme": None,
         "note": demande["raison"], "admis": debut.isoformat(), "origine": "vote",
         "essai_jusqu_au": (debut + timedelta(days=ESSAI_JOURS)).isoformat(),
     })
@@ -335,14 +396,24 @@ def _retirer(demande):
     _ecrire(web.LISTE_BLANCHE, lb)
 
 
+def _noter(demande):
+    lb = _liste()
+    for d in lb["domaines"]:
+        if d["domaine"] == demande["domaine"]:
+            d["rang"] = demande["rang_apres"]
+            d["note_par_vote"] = {"le": _aujourd_hui().isoformat(), "avant": demande.get("rang_avant"),
+                                  "notes": {v: x.get("rang") for v, x in demande["votes"].items()}}
+    _ecrire(web.LISTE_BLANCHE, lb)
+
+
 def fin_des_essais(jour=None):
-    """Rang C dont l'essai de 3 mois est fini, sans suspension : passe en rang B. Renvoie les domaines promus."""
+    """Essai de 3 mois fini, sans suspension : l'essai est levé, le rang voté reste (décision du fondateur du 2026-12-13 :
+    le rang vient du vote, plus de passage automatique C -> B). Renvoie les domaines concernés."""
     jour = jour or _aujourd_hui()
     lb, promus = _liste(), []
     for d in lb["domaines"]:
-        if d["rang"] == "C" and not d.get("suspendu") and d.get("essai_jusqu_au") \
+        if not d.get("suspendu") and d.get("essai_jusqu_au") \
                 and date.fromisoformat(d["essai_jusqu_au"]) <= jour:
-            d["rang"] = "B"
             d.pop("essai_jusqu_au")
             promus.append(d["domaine"])
     if promus:
@@ -369,6 +440,19 @@ def main(argv):
         return 0
     if len(argv) == 2 and argv[1] == "voter-ia":
         print(json.dumps(voter_ia(), ensure_ascii=False, indent=1))
+        return 0
+    if len(argv) >= 3 and argv[1] == "noter":
+        print(json.dumps([demander_notation(x)["domaine"] for x in argv[2:]], ensure_ascii=False))
+        return 0
+    if len(argv) in (2, 3) and argv[1] == "noter-tout":
+        faits = []
+        for d in _liste()["domaines"]:
+            if (len(argv) == 2 or d["rang"] == argv[2]) and not d.get("suspendu"):
+                try:
+                    faits.append(demander_notation(d["domaine"])["domaine"])
+                except ValueError:
+                    pass
+        print(f"{len(faits)} source(s) mises au vote de notation")
         return 0
     if len(argv) == 2 and argv[1] == "etat":
         lb = _liste()["domaines"]

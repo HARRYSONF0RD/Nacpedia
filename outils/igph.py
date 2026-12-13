@@ -65,7 +65,7 @@ def _git(args, racine=RACINE):
 
 
 def _vote_admis(message, racine):
-    """Seule exception : la liste blanche peut changer après un vote d'admission/retrait (outils/sources.py)."""
+    """Seule exception : la liste blanche peut changer après un vote d'admission, de retrait ou de notation (outils/sources.py)."""
     for ligne in message.splitlines():
         if ligne.startswith("Coffre-fort: vote-source "):
             domaine = ligne.split(" ", 2)[2].strip()
@@ -74,7 +74,7 @@ def _vote_admis(message, racine):
             except (OSError, ValueError):
                 return False
             for d in cand.get("demandes", []) if isinstance(cand, dict) else []:
-                if d.get("domaine") == domaine and d.get("statut") in ("admis", "admise", "retiré", "retirée", "retire", "suspendu"):
+                if d.get("domaine") == domaine and d.get("statut") in ("admis", "admise", "retiré", "retirée", "retire", "suspendu", "notée"):
                     return True
     return False
 
