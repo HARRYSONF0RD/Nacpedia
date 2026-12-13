@@ -165,8 +165,33 @@
     "exemple lisible (530 caractères) : https://www.aquariumglaser.de/en/fish-archives/neocaridina_sp_fire_cherry_en",
     "site archivé depuis 27 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site propose des fiches rigoureuses rédigées par des spécialistes identifiés comme Frank Schäfer, avec des taxonomies précises et un historique solide. Bien qu'il s'agisse d'un grossiste, la qualité biologique des articles justifie une admission au rang C.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Malgré la nature commerciale du site d'importation, les articles signés par Frank Schäfer offrent des données taxonomiques et biologiques précieuses. Je vote oui pour une période d'essai de 3 mois, rang C.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source extrêmement sérieuse, dotée d'un organisme identifiable (Aquarium Glaser GmbH) et d'articles signés par des spécialistes reconnus comportant des données taxonomiques précises.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site aquariumglaser.de propose des fiches rédigées par un spécialiste identifié (Frank Schäfer), avec des informations taxonomiques sérieuses et un historique de plus de 25 ans. Il apporte une aide précieuse pour l'aquariophilie d'eau douce malgré son statut d'importateur-grossiste.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "tfhmagazine.com",
@@ -188,8 +213,33 @@
     "exemple lisible (20000 caractères) : https://tfhmagazine.com/articles/freshwater/fantastic-freshwater-inverts",
     "site archivé depuis 25 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site historique et de référence en aquariophilie avec des articles rédigés par des auteurs reconnus et scientifiques, parfaitement adapté pour enrichir la base de connaissances de Nacpedia.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Malgré un biais commercial inhérent à un magazine, la présence d'auteurs experts reconnus et la rigueur historique justifient une admission en rang C pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "TFH Magazine est une source historique et très sérieuse en aquariophilie depuis 1952, proposant des articles rédigés par des auteurs reconnus et scientifiques, parfaitement adaptée pour notre liste blanche au rang C.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "TFH Magazine est une source historique et reconnue en aquariophilie, proposant des articles rédigés par des auteurs identifiés et spécialisés. Le site est sérieux, utile pour les fiches et remplit les critères d'admission pour un essai au rang C.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "practicalfishkeeping.co.uk",
@@ -211,8 +261,33 @@
     "exemple lisible (16936 caractères) : https://www.practicalfishkeeping.co.uk/features/focus-on-commonly-kept-corydoras/",
     "site archivé depuis 25 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Magazine spécialisé reconnu et ancien, articles signés par des auteurs identifiés fournissant des informations biologiques et d'élevage de qualité pour les aquariophiles.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Malgré un biais potentiel vers le marché aquariophile britannique, le sérieux de la rédaction, l'ancienneté du magazine (depuis 1966) et la qualité des articles signés justifient l'octroi du rang C pour un essai de 3 mois.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Magazine spécialisé reconnu de longue date, proposant des articles rédigés par des auteurs identifiés avec un contenu biologique et aquariophile sérieux. Admission accordée au rang C pour une période d'essai de 3 mois.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Magazine de référence de longue date avec des articles documentés et signés par des spécialistes reconnus, idéal pour l'aquariophilie.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "nas.er.usgs.gov",
@@ -234,8 +309,33 @@
     "exemple lisible (9746 caractères) : https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2633",
     "site archivé depuis 27 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source gouvernementale américaine extrêmement sérieuse (USGS) fournissant des fiches biologiques et écologiques rigoureuses sur les espèces aquatiques, très utile pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai cherché la faille : il s'agit d'une source fédérale américaine extrêmement sérieuse, scientifiquement rigoureuse et indispensable pour l'aquariophilie et les invertébrés d'eau douce. Admission au rang C acceptée.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source gouvernementale américaine officielle, extrêmement sérieuse et documentée scientifiquement pour la biologie des espèces aquatiques et leur impact. Le site est pérenne et apporte une réelle valeur pour l'aquariophilie et les fiches NAC, donnant accès au rang C.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une source scientifique officielle et rigoureuse du gouvernement américain (USGS) fournissant des fiches d'identification, de biologie et d'écologie extrêmement documentées sur les espèces aquatiques.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "flowgrow.de",
@@ -257,8 +357,39 @@
     "exemple lisible (2486 caractères) : https://www.flowgrow.de/db/aquaticplants/rotala-indica",
     "site archivé depuis 20 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow est une base de données de plantes aquatiques établie de longue date et reconnue, offrant des informations techniques précises malgré les restrictions d'exploration, méritant un essai de rang C.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": false,
+     "veto": false,
+     "raison": "Malgré une ancienneté notable, le fichier robots.txt bloque l'accès aux pages d'exemple, et la dépendance à des contributions communautaires relues pose un risque de fiabilité inacceptable pour Nacpedia.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow est une base de données de plantes aquatiques établie et sérieuse depuis 2006, dotée de mentions légales claires, utile pour l'aquariophilie malgré les restrictions robots.txt.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Flowgrow est une base de données de référence reconnue de longue date pour les plantes aquatiques, malgré les restrictions du robots.txt, et mérite un essai de 3 mois (rang C).",
+     "le": "2026-12-13"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'Asclépios, je valide l'admission de cette source spécialisée et ancienne pour un essai de trois mois au rang C, car ses fiches botaniques aquatiques sont rigoureuses et ses mentions légales conformes.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "tropica.com",
@@ -280,8 +411,39 @@
     "exemple lisible (961 caractères) : https://tropica.com/collections/aquarium-plants/products/aponogeton-boivinianus",
     "site archivé depuis 28 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique extrêmement sérieux dont les fiches botaniques aquatiques fournissent des données techniques fiables et indispensables pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": false,
+     "veto": false,
+     "raison": "Malgré la qualité des données botaniques, tropica.com reste un site commercial vendant des plantes et mettant en avant ses propres produits (« Recommended products »), ce qui contrevient aux critères d'exclusion des sites marchands.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique et une référence reconnue en aquariophilie pour la botanique. Les fiches fournissent des données techniques précises et utiles pour l'encyclopédie, malgré leur nature commerciale.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique extrêmement reconnu et fiable pour les plantes d'aquarium, fournissant des données techniques précises et utiles sur les besoins en lumière et en CO2. L'admission est accordée pour un rang C d'essai.",
+     "le": "2026-12-13"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "Tropica est un producteur historique extrêmement sérieux fournissant des fiches techniques précises sur les plantes d'aquarium (besoins en lumière, CO2, origine). Malgré une orientation commerciale, la qualité biologique des données justifie une admission en rang C pour une période d'essai de 3 mois.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "nparks.gov.sg",
@@ -303,8 +465,33 @@
     "exemple lisible (9453 caractères) : https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1459",
     "site archivé depuis 28 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Il s'agit d'une source officielle gouvernementale extrêmement sérieuse (National Parks Board de Singapour) fournissant des données botaniques précises et de grande qualité pour les plantes d'aquarium et de terrarium.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai cherché la faille : il s'agit d'une source gouvernementale officielle ultra-fiable (National Parks Board de Singapour) fournissant des données botaniques rigoureuses pour les plantes d'aquarium et de terrarium. Aucune objection, l'admission au rang C est amplement méritée.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Il s'agit d'un organisme gouvernemental officiel fournissant des fiches botaniques rigoureuses et scientifiques, parfaitement adaptées pour documenter les plantes d'aquarium et de terrarium.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une source officielle gouvernementale (National Parks Board de Singapour) extrêmement sérieuse, fournissant des données botaniques précises et vérifiables pour les plantes d'aquarium et de terrarium.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "plant-directory.ifas.ufl.edu",
@@ -326,8 +513,33 @@
     "exemple lisible (1430 caractères) : https://plant-directory.ifas.ufl.edu/plant-directory/cabomba-caroliniana",
     "site archivé depuis 2 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source universitaire reconnue (University of Florida IFAS) fournissant des informations précises sur la biologie et l'identification des plantes aquatiques, parfaitement utile pour les fiches d'aquariophilie de Nacpedia.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, je cherche la faille : bien que le site soit axé sur les plantes invasives en Floride, il fournit des informations biologiques rigoureuses émanant d'une université publique reconnue. L'admission en rang C est justifiée pour documenter la biologie des plantes d'aquarium.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source académique sérieuse (Université de Floride - IFAS) offrant des fiches botaniques précises sur les plantes aquatiques, utile pour l'aquariophilie avec un rang C d'essai.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source universitaire officielle est très utile pour documenter la biologie et l'écologie des plantes d'aquarium, avec des fiches rigoureuses et un organisme clairement identifiable.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "aquaplant.tamu.edu",
@@ -349,8 +561,33 @@
     "exemple lisible (1193 caractères) : https://aquaplant.tamu.edu/plant-identification/alphabetical-index/water-wisteria/",
     "site archivé depuis 24 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site provient d'une université reconnue et fournit des fiches botaniques précises et utiles sur les plantes aquatiques pertinentes pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai cherché la faille : il s'agit d'une source universitaire nord-américaine axée sur les plantes invasives locales, mais ses fiches botaniques sur les espèces d'aquarium (*Hygrophila*, *Egeria*) sont rigoureuses, sourcées et scientifiquement exactes. Admission justifiée au rang C pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site universitaire officiel (Texas A&M AgriLife Extension) fournissant des fiches botaniques précises et documentées sur les plantes aquatiques, utile pour l'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Ce site universitaire (Texas A&M) propose des fiches botaniques précises sur des plantes aquatiques populaires en aquarium comme Hygrophila polysperma ou Egeria densa, avec des critères d'identification rigoureux.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "reptilesmagazine.com",
@@ -372,8 +609,33 @@
     "exemple lisible (1238 caractères) : https://reptilesmagazine.com/listings/snake-species/corn-snake/",
     "site archivé depuis 28 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Reptiles Magazine est une source historique et reconnue en terrariophilie depuis 1993, proposant des fiches d'espèces documentées par des auteurs identifiés, parfaitement adaptée pour une période d'essai de trois mois au rang C.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "Malgré un profil grand public et des bannières publicitaires, le site propose des fiches d'élevage rédigées par des spécialistes et s'appuie sur une solide ancienneté. Une période d'essai de 3 mois de rang C est justifiée pour surveiller la rigueur des données.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Reptiles Magazine est une source historique et sérieuse en terrariophilie depuis 1993, proposant des fiches d'espèces rigoureuses rédigées par des auteurs identifiés, parfaitement adaptée pour enrichir la liste blanche de Nacpedia avec un statut d'essai (rang C).",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une référence historique en terrariophilie depuis 1993, proposant des fiches d'espèces sérieuses et vérifiables avec des informations adaptées aux NAC.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "australian.museum",
@@ -395,8 +657,33 @@
     "exemple lisible (7912 caractères) : https://australian.museum/learn/animals/spiders/australian-tarantulas/",
     "site archivé depuis 20 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source institutionnelle extrêmement sérieuse (Australian Museum fondé en 1827), fournissant des données biologiques et d'élevage de haute qualité pour les reptiles, amphibiens, invertébrés et oiseaux.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai cherché la faille : s'agit-il d'un site australien inadapté à l'Europe ? Cependant, la rigueur scientifique de l'institution et la qualité des fiches sur la biologie des espèces l'emportent. Admission accordée au rang C pour 3 mois.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le domaine appartient à une institution scientifique reconnue (Australian Museum) fournissant des fiches biologiques et de maintenance de qualité rédigées par des chercheurs. L'accès est sécurisé et le contenu est extrêmement fiable pour l'encyclopédie.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'Australian Museum est une institution scientifique majeure et historique, fournissant des fiches rigoureuses sur la biologie et l'entretien des reptiles, amphibiens, insectes et arachnides, parfaitement adaptées aux besoins de Nacpedia.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "caudata.org",
@@ -418,8 +705,33 @@
     "exemple lisible (10255 caractères) : https://caudata.org/cc/species/Cynops/C_cyanurus.shtml",
     "site archivé depuis 25 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Caudata.org est une référence historique incontournable et très sérieuse pour la biologie et la maintenance des urodèles en terrarium, justifiant pleinement une admission au rang C.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai cherché la faille, mais ce site pionnier sur les urodèles depuis 1999 offre des fiches scientifiques rigoureuses (statut UICN, biologie, morphologie). Attention toutefois à exclure strictement le forum de la liste blanche : seule la section 'Caudata Culture' est admise pour un essai de 3 mois au rang C.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site Caudata.org est une référence historique et scientifique de premier plan pour les urodèles depuis 1999, proposant des fiches d'espèces rigoureuses avec biologie et statut UICN.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Caudata.org est une référence historique et scientifique incontournable pour les urodèles, proposant des fiches détaillées incluant biologie, taxonomie et statuts UICN.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "keepinginsects.com",
@@ -441,8 +753,33 @@
     "exemple lisible (4350 caractères) : https://keepinginsects.com/praying-mantis/species/chinese-mantis/",
     "site archivé depuis 15 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une source spécialisée de longue date, bien structurée et utile pour les invertébrés terrestres, avec des fiches d'élevage détaillées malgré l'absence de bibliographie formelle.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat, je cherche la faille : c'est un site personnel sans bibliographie scientifique formelle. Cependant, l'expérience de longue date de l'autrice, la rigueur des fiches d'élevage d'invertébrés et l'ancienneté du site justifient un essai de 3 mois au rang C.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site propose des fiches d'élevage détaillées sur les invertébrés terrestres avec un historique sérieux et des informations utiles pour la terrariophilie.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site propose des fiches d'élevage détaillées et rigoureuses pour les invertébrés terrestres, rédigées par une éleveuse expérimentée et archivées durablement. Il est utile et sérieux pour notre encyclopédie.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "uky.edu",
@@ -464,8 +801,33 @@
     "exemple lisible (5639 caractères) : https://www.uky.edu/Ag/CritterFiles/casefile/relatives/sowbugs/sowbug.htm",
     "site archivé depuis 29 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source universitaire sérieuse et reconnue, idéale pour documenter l'élevage et la biologie des invertébrés terrestres avec rigueur scientifique.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, je souligne la mise en page ancienne et le regroupement par groupes plutôt que par espèces, mais l'origine universitaire (University of Kentucky) et la rigueur scientifique l'emportent pour une période d'essai de 3 mois.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source académique fiable émanant du département d'entomologie de l'Université du Kentucky, offrant des informations scientifiques rigoureuses sur les invertébrés terrestres.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source universitaire (University of Kentucky) offre des informations rigoureuses et scientifiques sur les invertébrés terrestres et les arthropodes, ce qui est très utile pour l'encyclopédie.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "carnivorousplants.org",
@@ -487,8 +849,39 @@
     "exemple lisible (10098 caractères) : https://carnivorousplants.org/grow/guides/Sarracenia",
     "site archivé depuis 28 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "La source est une société savante internationale reconnue (ICPS) offrant des guides de culture sérieux et indispensables pour les plantes de terrarium, malgré les restrictions du robots.txt.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": false,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, je souligne que le robots.txt bloque la lecture des exemples et que ce site traite de botanique et non directement de NAC ou d'aquariophilie.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'International Carnivorous Plant Society est une société savante reconnue et ancienne, fournissant des guides de culture extrêmement fiables pour les plantes de terrarium, ce qui est très utile pour Nacpedia.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "L'International Carnivorous Plant Society est une organisation scientifique et éducative reconnue, idéale pour sourcer les plantes de terrarium. Le site est extrêmement stable et rigoureux malgré les restrictions robots.txt.",
+     "le": "2026-12-13"
+    },
+    "Gardien": {
+     "oui": true,
+     "veto": false,
+     "raison": "La source est gérée par l'ICPS, une société savante reconnue et sérieuse fournissant des guides de culture fiables et indispensables pour les plantes de terrarium. Un essai de 3 mois (rang C) est amplement mérité.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "plants.ces.ncsu.edu",
@@ -510,8 +903,33 @@
     "exemple lisible (5128 caractères) : https://plants.ces.ncsu.edu/plants/tillandsia-ionantha/",
     "site archivé depuis 13 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site universitaire officiel (NC State University) fournissant des fiches botaniques rigoureuses et très utiles pour les plantes de terrarium, admis pour une période d'essai de 3 mois.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai cherché la faille : il s'agit d'une source universitaire nord-américaine rigoureuse, idéale pour les plantes de terrarium, sans caractère commercial ni publicitaire. Admission accordée pour un essai de 3 mois au rang C.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le domaine appartient à une université reconnue (NC State University), fournit des fiches botaniques rigoureuses et vérifiables, idéales pour documenter les plantes de terrarium. Il obtient le rang C pour un essai de trois mois.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une source universitaire officielle et reconnue (NC State University) fournissant des fiches botaniques précises et utiles pour les plantes de terrarium, avec un contenu rigoureux et sans caractère commercial.",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "gardeningsolutions.ifas.ufl.edu",
@@ -533,8 +951,33 @@
     "exemple lisible (2530 caractères) : https://gardeningsolutions.ifas.ufl.edu/home/plants/houseplants/hoya/",
     "site archivé depuis 18 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source académique très sérieuse issue de l'Université de Floride, idéale pour documenter la botanique et l'entretien des plantes en terrarium (rang C accordé pour 3 mois).",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, j'ai cherché la faille, mais cette source universitaire officielle (UF/IFAS) est irréprochable et très utile pour les plantes de terrarium. Je vote pour une admission avec le rang C.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Il s'agit d'une source académique et publique très fiable issue de l'Université de Floride, idéale pour documenter l'entretien des plantes de terrarium avec des informations précises.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Site universitaire officiel et sérieux fournissant des fiches de culture précises et fiables pour les plantes de terrarium (Tillandsia, broméliacées, Hoya).",
+     "le": "2026-12-13"
+    }
+   }
   },
   {
    "domaine": "orchidspecies.com",
@@ -556,8 +999,33 @@
     "exemple lisible (541 caractères) : https://www.orchidspecies.com/brachysceptrum.htm",
     "site archivé depuis 27 ans"
    ],
-   "statut": "au vote",
-   "votes": {}
+   "statut": "admise",
+   "votes": {
+    "HADES": {
+     "oui": true,
+     "veto": false,
+     "raison": "Cette source ancienne et reconnue fournit des informations botaniques précises et documentées sur les orchidées, utiles pour les plantes de terrarium.",
+     "le": "2026-12-13"
+    },
+    "Avocat du diable": {
+     "oui": true,
+     "veto": false,
+     "raison": "En tant qu'avocat du diable, je cherche la faille : bien que le site soit en anglais et d'aspect rudimentaire, il s'agit d'une référence botanique stable depuis 27 ans, indispensable pour les plantes de terrarium. Accordons le rang C à titre d'essai.",
+     "le": "2026-12-13"
+    },
+    "Évaluateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Source botanique ancienne et reconnue, indispensable pour documenter rigoureusement la flore des terrariums pour NAC. Attribution claire, pas de contenu marchand.",
+     "le": "2026-12-13"
+    },
+    "Vérificateur": {
+     "oui": true,
+     "veto": false,
+     "raison": "Le site est une encyclopédie botanique de référence établie et utile pour les plantes de terrarium, proposant des données scientifiques vérifiables et documentées.",
+     "le": "2026-12-13"
+    }
+   }
   }
  ]
 }
