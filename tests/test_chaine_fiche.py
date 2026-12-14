@@ -85,6 +85,8 @@ class TestChaine(unittest.TestCase):
             r, appels = self.lancer(d, valider="ok")
             self.assertEqual(r["etat"], "brouillon", r["raisons"])
             n = r["etapes"]["pages"]["lues"].__len__()  # ARIANE : une requête par page lue
+            # Contrôleurs par lots (2026-12-14) : plusieurs appels successifs d'un même agent = un seul passage.
+            appels = [a for i, a in enumerate(appels) if i == 0 or a != appels[i - 1] or a == "extracteur"]
             self.assertEqual(appels, ["chercheur", "evaluateur"] + ["extracteur"] * n + ["traducteur", "redacteur", "verificateur", "detecteur", "gardien", "photographe"])
             self.assertEqual(r["fiche"]["redigePar"], "conseil-ia")
             self.assertEqual(len(r["fiche"]["sources"]["informations"]), 3)
