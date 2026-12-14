@@ -1,0 +1,34 @@
+# Compte rendu d'une séance de travail automatique (décision du fondateur, 2026-12-14) : le PC s'allume à 8 h,
+# Claude travaille une heure, puis le script du PC lance ce flux avec le texte du compte rendu. Le ticket est ouvert
+# par le robot github-actions (et non par le fondateur) en mentionnant le fondateur : GitHub lui envoie donc un e-mail
+# et une notification. Un ticket ouvert avec le jeton du flux ne déclenche pas le Filtre des signalements.
+name: Compte rendu
+
+on:
+  workflow_dispatch:
+    inputs:
+      titre:
+        description: "Titre du compte rendu"
+        required: true
+      texte:
+        description: "Texte du compte rendu (Markdown)"
+        required: true
+
+permissions:
+  issues: write
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ouvrir le ticket du compte rendu
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITRE: ${{ inputs.titre }}
+          TEXTE: ${{ inputs.texte }}
+          PROPRIETAIRE: ${{ github.repository_owner }}
+        run: |
+          gh label create compte-rendu --repo "$GITHUB_REPOSITORY" --color 0E8A16 \
+            --description "Compte rendu d'une séance de travail automatique" 2>/dev/null || true
+          printf '%s\n\n---\n@%s : compte rendu automatique (séance de travail sur le PC).\n' "$TEXTE" "$PROPRIETAIRE" > corps.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITRE" --body-file corps.md --label compte-rendu

@@ -3,6 +3,7 @@
  "fichiers": {
   ".github/workflows/affichage.yml": "dd92680a1e3781e9788e7fc47fbac37d71c0d8e55f30955f9908e14158886ac7",
   ".github/workflows/coffre-fort.yml": "0b54a17e2e26b491485fc03e1b01ccee49d490444fb32f1c26f8a0c876f6ce46",
+  ".github/workflows/compte-rendu.yml": "af510560dc0d6f24f8d626de08fe4ddbd90a50e47bcc6cf0f51b8ec7af6cfe7a",
   ".github/workflows/filtre.yml": "8a337b2761e7a38d09bb846bd3432f50c0eb72b5447304f25563e2cabf26f8bc",
   ".github/workflows/miroir-gitlab.yml": "bb2464142660104b51bac13ef41b6bae748ee763a0dbeb7c1b13d5b181d8dffe",
   ".github/workflows/pages.yml": "b7929db76797a7e2518ee9ec03bc5cd2748e4eed78b1618a454ca4f60c95b075",
