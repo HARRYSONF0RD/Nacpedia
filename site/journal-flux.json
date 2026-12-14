@@ -1783,6 +1783,141 @@
      "fin": "2026-12-14T17:26:44+00:00"
     }
    ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-14T17:50:11+00:00",
+   "fin": "2026-12-14T17:51:22+00:00",
+   "jour": "2026-12-14",
+   "fiches": [],
+   "etapes": [
+    {
+     "agent": "CLIO",
+     "role": "Analyste",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:50:20+00:00",
+     "fin": "2026-12-14T17:50:20+00:00"
+    },
+    {
+     "agent": "HÉLIOS",
+     "role": "Photographe",
+     "groupe": "Écrire",
+     "fait": "a cherché des photos sous licence libre",
+     "transmet": "les photos",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:50:25+00:00",
+     "fin": "2026-12-14T17:50:25+00:00"
+    },
+    {
+     "agent": "DÉDALE",
+     "role": "architecte",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:50:31+00:00",
+     "fin": "2026-12-14T17:50:31+00:00"
+    },
+    {
+     "agent": "PROMÉTHÉE",
+     "role": "developpeur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:50:39+00:00",
+     "fin": "2026-12-14T17:50:39+00:00"
+    },
+    {
+     "agent": "APHRODITE",
+     "role": "designer",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:50:53+00:00",
+     "fin": "2026-12-14T17:50:53+00:00"
+    },
+    {
+     "agent": "TERPSICHORE",
+     "role": "animateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:50:56+00:00",
+     "fin": "2026-12-14T17:50:56+00:00"
+    },
+    {
+     "agent": "HÉRACLÈS",
+     "role": "optimiseur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:51:10+00:00",
+     "fin": "2026-12-14T17:51:10+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:51:18+00:00",
+     "fin": "2026-12-14T17:51:18+00:00"
+    },
+    {
+     "agent": "LYNCÉE",
+     "role": "Détecteur",
+     "groupe": "Contrôler",
+     "fait": "a cherché les erreurs et les incohérences",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:51:22+00:00",
+     "fin": "2026-12-14T17:51:22+00:00"
+    }
+   ]
   }
  ]
 }

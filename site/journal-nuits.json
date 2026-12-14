@@ -12,6 +12,20 @@
    "lignes": [
     "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
     "Constat de CLIO : constat de CLIO écrit",
+    "Idées des agents (dont amendements) : Photographe : refusée; Architecte : reçue; Développeur : reçue; Designer : reçue; Animateur : refusée; Optimiseur : refusée; Vérificateur : refusée; Détecteur : refusée"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "jour": "lundi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 9,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Constat de CLIO : constat de CLIO écrit",
     "Idées des agents (dont amendements) : Gardien bien-être : reçue; Idéateur Contenu : refusée; Idéateur Formats : reçue; Idéateur Tendances : refusée; Planificateur : refusée; Évaluateur : reçue; Extracteur : refusée; Rédacteur : reçue"
    ]
   },

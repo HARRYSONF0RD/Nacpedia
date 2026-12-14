@@ -5,8 +5,8 @@
    "nom": "CLIO",
    "role": "Analyste",
    "groupe": "Décider",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
@@ -389,6 +389,18 @@
    "actions": []
   },
   {
+   "nom": "HÉLIOS",
+   "role": "Photographe",
+   "groupe": "Écrire",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
@@ -405,11 +417,12 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 37,
-   "reussies": 28,
+   "taches": 38,
+   "reussies": 29,
    "moteurs": [
     "groq",
-    "workers-ai"
+    "workers-ai",
+    "gemini"
    ],
    "derniere": "2026-12-14",
    "actions": [
@@ -729,11 +742,12 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 13,
-   "reussies": 12,
+   "taches": 14,
+   "reussies": 13,
    "moteurs": [
     "workers-ai",
-    "groq"
+    "groq",
+    "gemini"
    ],
    "derniere": "2026-12-14",
    "actions": [
@@ -933,6 +947,18 @@
    "actions": []
   },
   {
+   "nom": "APHRODITE",
+   "role": "designer",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
    "nom": "CALLIOPE",
    "role": "ideateur-contenu",
    "groupe": "Autres",
@@ -947,6 +973,54 @@
   {
    "nom": "CHRONOS",
    "role": "planificateur",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "DÉDALE",
+   "role": "architecte",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "HÉRACLÈS",
+   "role": "optimiseur",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "PROMÉTHÉE",
+   "role": "developpeur",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "TERPSICHORE",
+   "role": "animateur",
    "groupe": "Autres",
    "taches": 1,
    "reussies": 1,
