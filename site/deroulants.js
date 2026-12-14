@@ -5,6 +5,7 @@
    - <details> (accordéons, groupes de filtres) ;
    - panneaux montrés/cachés par l'attribut hidden et pilotés par un bouton aria-controls (filtres, règles…) ;
    - listes dépliées par la classe « ouvert » (portail) et fenêtres « .modale-nac.ouverte ».
+   Un élément qui a sa propre animation porte data-anim-propre (ou son clic fait preventDefault) : on n'y touche pas.
    prefers-reduced-motion : aucune animation. */
 (function () {
   if (window.nacDeroulants) return;
@@ -31,7 +32,9 @@
   document.addEventListener('click', function (e) {
     var s = e.target.closest && e.target.closest('summary');
     var d = s && s.parentElement;
-    if (!d || d.tagName !== 'DETAILS' || d.dataset.nacAnim) return;
+    // Une page qui anime déjà ses propres accordéons (preventDefault, ou data-anim-propre) garde la main : sinon les deux
+    // animations se battent et le menu se referme aussitôt (bug du 2026-12-14, questions-réponses de fonctionnement.html).
+    if (!d || d.tagName !== 'DETAILS' || d.dataset.nacAnim || e.defaultPrevented || d.hasAttribute('data-anim-propre')) return;
     e.preventDefault();
     var corps = Array.prototype.filter.call(d.children, function (c) { return c !== s; });
     if (!d.open) {
@@ -49,7 +52,7 @@
   // 2. Panneaux à attribut hidden, pilotés par un bouton aria-controls : apparition et disparition animées.
   var ignorer = new WeakSet();
   function surveiller(el) {
-    if (!el || el.dataset.nacSurveille) return;
+    if (!el || el.dataset.nacSurveille || el.hasAttribute('data-anim-propre')) return;  // animation propre à la page
     el.dataset.nacSurveille = '1';
     new MutationObserver(function (ms) {
       ms.forEach(function (m) {

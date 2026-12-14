@@ -1,10 +1,13 @@
 {
- "genere_le": "2026-12-14T20:21:36+00:00",
+ "genere_le": "2026-12-14T21:23:53+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
    "outils/moteur.py",
    "outils/votants.py"
+  ],
+  "Autres outils": [
+   "outils/reverification.py"
   ],
   "Chaîne des fiches": [
    "outils/agents.py",
@@ -311,6 +314,7 @@
     "outils/photographe.py",
     "outils/planning.py",
     "outils/retour.py",
+    "outils/reverification.py",
     "outils/seance.py",
     "outils/senat.py",
     "outils/sources.py"
@@ -454,7 +458,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
-   "lignes": 879,
+   "lignes": 990,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -468,10 +472,11 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "a8a05444397b",
+   "empreinte": "635c01e9a9ca",
    "tests": [
     "tests/test_anticipation.py",
-    "tests/test_chaine_fiche.py"
+    "tests/test_chaine_fiche.py",
+    "tests/test_seuil_publication.py"
    ],
    "utilise_par": [
     "outils/anticipation.py",
@@ -700,7 +705,7 @@
     "outils/amendements.py"
    ],
    "agents": [],
-   "empreinte": "d05fc08eec20",
+   "empreinte": "259d268cf025",
    "tests": [
     "tests/test_chaine_fiche.py",
     "tests/test_com.py",
@@ -727,6 +732,7 @@
     "outils/rapport.py",
     "outils/retour.py",
     "outils/retour_arriere.py",
+    "outils/reverification.py",
     "outils/seance.py",
     "outils/session.py",
     "outils/sources.py",
@@ -1023,6 +1029,26 @@
     ".github/workflows/sante.yml"
    ]
   },
+  "outils/reverification.py": {
+   "id": "outils/reverification.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Revérification hebdomadaire de 10 faits au hasard (promesse de site/fonctionnement.html).",
+   "lignes": 181,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/igph.py",
+    "outils/web.py"
+   ],
+   "agents": [
+    "VÉRIFICATEUR"
+   ],
+   "empreinte": "3d8518ff9bd5",
+   "tests": [
+    "tests/test_reverification.py"
+   ],
+   "utilise_par": []
+  },
   "outils/sauvegarde_auto.py": {
    "id": "outils/sauvegarde_auto.py",
    "type": "module",
@@ -1216,6 +1242,7 @@
     "outils/langue.py",
     "outils/photographe.py",
     "outils/photos.py",
+    "outils/reverification.py",
     "outils/senat.py",
     "outils/sources.py",
     "outils/validateur.py"
@@ -1358,10 +1385,10 @@
    "type": "script",
    "bloc": "Site public",
    "role": "Transitions localisées (règle de design du fondateur, 2026-12-13 ; prompts/competences/visuel.md, section 4).",
-   "lignes": 110,
+   "lignes": 113,
    "depend_de": [],
    "lit": [],
-   "empreinte": "fe5139515268",
+   "empreinte": "49038bdfa5ab",
    "utilise_par": [
     "site/sw.js",
     "site/theme.js"
@@ -1414,7 +1441,7 @@
     "site/transition.js"
    ],
    "lit": [],
-   "empreinte": "66cafb9efcfb",
+   "empreinte": "169a395f43d6",
    "utilise_par": [
     "site/architecture.html",
     "site/bilan-nuit.html",
@@ -1883,6 +1910,7 @@
   "outils/reprise.py",
   "outils/retour.py",
   "outils/retour_arriere.py",
+  "outils/reverification.py",
   "outils/sauvegarde_auto.py",
   "outils/seance.py",
   "outils/senat.py",

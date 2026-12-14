@@ -138,14 +138,14 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
     <h2 id="t-doutes">Vous avez des doutes ? Vous avez raison d'en avoir.</h2>
     <div class="grille-doutes">
       <div>
-        <details><summary>« Une IA, ça invente des choses. »</summary><p>C'est vrai, et c'est exactement pour ça qu'ici une IA n'a pas le droit d'être la source. Un fait sans assez de sources fiables est rejeté, un extrait qui ne figure pas mot pour mot sur la page d'origine est rejeté, et la relecture est faite par un autre modèle d'IA, pour qu'une même erreur ne passe pas deux fois.</p></details>
-        <details><summary>« Qui contrôle les IA ? »</summary><p>Des programmes sans IA, qui ne peuvent ni être convaincus ni être modifiés par les IA : ils bloquent toute publication au moindre défaut. Au-dessus, 12 règles d'or qu'aucune IA ne peut changer. Tout est public : chaque version, chaque changement de règle, chaque vote. Et vous, avec le bouton « Signaler ».</p></details>
-        <details><summary>« Pourquoi ne pas faire écrire des humains ? »</summary><p>Nacpedia est gratuit, sans publicité et sans budget. Tenir à jour des centaines de fiches demanderait une équipe à plein temps. Les IA font le travail long et répétitif (lire, comparer, mettre en forme, revérifier chaque semaine) ; le savoir, lui, reste celui des scientifiques, vétérinaires et spécialistes qui ont écrit les sources.</p></details>
+        <details data-anim-propre><summary>« Une IA, ça invente des choses. »</summary><p>C'est vrai, et c'est exactement pour ça qu'ici une IA n'a pas le droit d'être la source. Un fait sans assez de sources fiables est rejeté, un extrait qui ne figure pas mot pour mot sur la page d'origine est rejeté, et la relecture est faite par un autre modèle d'IA, pour qu'une même erreur ne passe pas deux fois.</p></details>
+        <details data-anim-propre><summary>« Qui contrôle les IA ? »</summary><p>Des programmes sans IA, qui ne peuvent ni être convaincus ni être modifiés par les IA : ils bloquent toute publication au moindre défaut. Au-dessus, 12 règles d'or qu'aucune IA ne peut changer. Tout est public : chaque version, chaque changement de règle, chaque vote. Et vous, avec le bouton « Signaler ».</p></details>
+        <details data-anim-propre><summary>« Pourquoi ne pas faire écrire des humains ? »</summary><p>Nacpedia est gratuit, sans publicité et sans budget. Tenir à jour des centaines de fiches demanderait une équipe à plein temps. Les IA font le travail long et répétitif (lire, comparer, mettre en forme, revérifier chaque semaine) ; le savoir, lui, reste celui des scientifiques, vétérinaires et spécialistes qui ont écrit les sources.</p></details>
       </div>
       <div>
-        <details><summary>« Et si les sources elles-mêmes se trompent ? »</summary><p>Cela arrive : les connaissances évoluent, surtout pour la classification et l'élevage. C'est pour cela qu'on recoupe plusieurs sources indépendantes, qu'une information plus récente et mieux sourcée remplace l'ancienne avec la date affichée, et qu'un signalement d'éleveur expérimenté est vérifié puis appliqué s'il est confirmé.</p></details>
-        <details><summary>« Les fiches déjà en ligne ont-elles suivi ces règles ? »</summary><p>Les fiches publiées avant la mise en place du conseil d'IA ont été rédigées avec la même base (sources citées en bas de fiche, photos à licence vérifiée), mais pas encore avec toutes les règles ci-dessus. Elles sont réauditées une par une ; une fiche refaite affiche sa date de mise à jour.</p></details>
-        <details><summary>« Je peux vraiment me fier à une fiche ? »</summary><p>Comme à une bonne encyclopédie : c'est un point de départ fiable et sourcé, pas un avis médical ni un texte de loi. Pour la santé d'un animal, voyez un vétérinaire NAC ; pour la réglementation, seuls les textes officiels de votre pays font foi.</p></details>
+        <details data-anim-propre><summary>« Et si les sources elles-mêmes se trompent ? »</summary><p>Cela arrive : les connaissances évoluent, surtout pour la classification et l'élevage. C'est pour cela qu'on recoupe plusieurs sources indépendantes, qu'une information plus récente et mieux sourcée remplace l'ancienne avec la date affichée, et qu'un signalement d'éleveur expérimenté est vérifié puis appliqué s'il est confirmé.</p></details>
+        <details data-anim-propre><summary>« Les fiches déjà en ligne ont-elles suivi ces règles ? »</summary><p>Les fiches publiées avant la mise en place du conseil d'IA ont été rédigées avec la même base (sources citées en bas de fiche, photos à licence vérifiée), mais pas encore avec toutes les règles ci-dessus. Elles sont réauditées une par une ; une fiche refaite affiche sa date de mise à jour.</p></details>
+        <details data-anim-propre><summary>« Je peux vraiment me fier à une fiche ? »</summary><p>Comme à une bonne encyclopédie : c'est un point de départ fiable et sourcé, pas un avis médical ni un texte de loi. Pour la santé d'un animal, voyez un vétérinaire NAC ; pour la réglementation, seuls les textes officiels de votre pays font foi.</p></details>
       </div>
     </div>
   </section>
@@ -174,7 +174,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
       <button class="btn-const" id="btn-const" type="button" aria-expanded="false" aria-controls="const-regles">Voir les 12 règles</button>
     </div>
   </section>
-  <ol class="const-regles" id="const-regles" hidden>
+  <ol class="const-regles" id="const-regles" data-anim-propre hidden>
     <li><b>Sources</b> : toute information s'appuie sur des sources publiques, fiables et indépendantes, citées sur la page : 1 de rang A, ou 2 de rang B, ou 3 de rang C (rang noté par le vote des IA). Santé, alimentation et réglementation : au moins une source scientifique ou officielle.</li>
     <li><b>Zéro invention</b> : aucun chiffre, aucune étude, aucun témoignage, aucune photo inventés. Pas d'image générée par IA présentée comme une vraie photo.</li>
     <li><b>Pas de piège à clics</b> : le titre annonce exactement le contenu de la page.</li>
@@ -192,7 +192,7 @@ body.hades [data-id=igph] .emb{box-shadow:0 0 0 3px var(--or),0 0 16px var(--or)
   <div class="hades-bloc">
     <button class="btn-hades" id="btn-hades" type="button" aria-pressed="false" aria-controls="hades-panneau">Protocole HADES : comment les pouvoirs sont redistribués</button>
     <p class="hades-note">Un frein d'urgence, conçu pour éviter les dérives : il ne s'active qu'en cas de dérive majeure prouvée (vote unanime, au plus 2 sessions, tous les 6 mois au mieux), sous le contrôle de programmes sans IA qui ne peuvent pas être convaincus.</p>
-    <section class="hades-panneau" id="hades-panneau" hidden aria-label="Protocole HADES">
+    <section class="hades-panneau" id="hades-panneau" data-anim-propre hidden aria-label="Protocole HADES">
       <h2>Protocole HADES — pleins pouvoirs encadrés</h2>
       <h3>1. Déclenchement</h3>
       <ul>

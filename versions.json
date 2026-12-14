@@ -1,4 +1,8 @@
 [
+  {"version": "1.17.0", "date": "2026-12-14", "items": [
+    {"pour": "public", "texte": "Nouvelle page « La carte du site » : toute l'architecture du code, lue directement dans le code à chaque publication, avec ce que fait chaque pièce et qui dépend de quoi (lien depuis « Comment fonctionne Nacpedia »)."},
+    {"pour": "public", "texte": "Les questions-réponses de la page « Comment fonctionne Nacpedia » s'ouvrent de nouveau, et les panneaux de la Constitution et du protocole HADES retrouvent leur animation normale (deux animations se superposaient)."}
+  ]},
   {
     "version": "1.16.4",
     "date": "2026-12-14",
