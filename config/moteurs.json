@@ -137,7 +137,7 @@
       "actif": true,
       "url": "https://api.z.ai/api/paas/v4/chat/completions",
       "cle_env": "ZAI_API_KEY",
-      "modele": "glm-4.7-flash",
+      "modele": "glm-4.5-flash",
       "parametres": {
         "thinking": {
           "type": "disabled"
@@ -151,9 +151,10 @@
         "par_jour": 300,
         "verifie_le": "2026-12-14",
         "source": "https://z.ai/manage-apikey/rate-limits (console du fondateur, lue le 2026-12-14 : limite = concurrence, GLM-4.7-Flash = 1 requête à la fois ; nos agents appellent un par un, donc respecté) + https://docs.z.ai/guides/overview/pricing (GLM-4.7-Flash gratuit ; GLM-5.3-Flash payant, ne pas utiliser). Pas de limite par minute ni par jour publiée : 10/min et 300/jour fixés par prudence (après marges : 5/min, 210/jour) ; les 429 « surchargé » (code 1305) mettent le moteur en pause.",
-        "concurrence": 1
+        "concurrence": 2
       },
-      "conditions": "Vérifiées le 2026-12-14 (https://docs.z.ai/legal-agreement/terms-of-use) : API = service « Business » ; « We will not train models on such User Content, except as necessary to prevent abuse » ; pas d'interdiction de l'appel programmé (seulement aspiration de données non autorisées, rétro-ingénierie, concurrence). Taille : 30 Md (GLM-4.7-Flash 30B-A3B, non écrite sur docs.z.ai). Ajouté le 2026-12-14 (décision du fondateur : 2e moteur de la famille zhipu, gratuit sans carte)."
+      "conditions": "Vérifiées le 2026-12-14 (https://docs.z.ai/legal-agreement/terms-of-use) : API = service « Business » ; « We will not train models on such User Content, except as necessary to prevent abuse » ; pas d'interdiction de l'appel programmé (seulement aspiration de données non autorisées, rétro-ingénierie, concurrence). Taille : 30 Md (GLM-4.7-Flash 30B-A3B, non écrite sur docs.z.ai). Ajouté le 2026-12-14 (décision du fondateur : 2e moteur de la famille zhipu, gratuit sans carte).",
+      "_modele": "2026-12-14 : glm-4.7-flash (concurrence 1) répondait « surchargé » (429, code 1305) 3 fois sur 4 ; essai de glm-4.5-flash (gratuit, concurrence 2). GLM-4.7-Flash reste disponible via cf-glm (Cloudflare)."
     },
     {
       "nom": "cf-glm",

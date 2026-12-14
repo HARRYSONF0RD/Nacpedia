@@ -355,7 +355,7 @@ def tester(alerte=False):
                 texte, jetons, limites = appeler(m, question, 300, 0, delai_max=60)
             except ErreurMoteur as e:
                 # Raté passager (surcharge 429/503, coupure) : une seconde chance avant d'alerter.
-                if not (alerte and (e.code in (429, 500, 502, 503, 504) or e.code is None)):
+                if m.get("dernier_recours") or not (alerte and (e.code in (429, 500, 502, 503, 504) or e.code is None)):
                     raise
                 print(f"- {m['nom']} : raté passager ({str(e)[:80]}), nouvel essai dans 30 s")
                 time.sleep(ATTENTE_RETEST_S)
