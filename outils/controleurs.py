@@ -153,6 +153,26 @@ def tags_contestes(filtres, texte):
             and re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", texte or "", re.I)]
 
 
+def verifier_champ(fiche, chemin, faits, appuis, famille_redacteur, **k):
+    """ALÉTHEIA sur un seul champ réécrit après les contrôleurs (accroche d'ÉCHO après réparation, 2026-12-14).
+    Renvoie (True | False | None si ALÉTHEIA indisponible, raison)."""
+    par_fait = {f["id"]: f for f in faits}
+    ids = next((a["faits"] for a in appuis if a["champ"] == chemin), [])
+    champ = {"champ": chemin, "valeur": validateur._valeur(fiche, chemin),
+             "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"),
+                        "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")} for i in ids if i in par_fait]}
+    if not champ["faits"]:
+        return True, "aucun fait cité : faite des seuls champs posés par script"
+    try:
+        r = VERIFICATEUR.lancer({"champs": [champ]}, exclure_familles=[famille_redacteur] if famille_redacteur else [], **k)
+    except ErreurAgent as e:
+        return None, f"ALÉTHEIA indisponible : {str(e)[:150]}"
+    v = next((x for x in r["sortie"]["verdicts"] if x["champ"] == chemin), None)
+    if v is None:
+        return None, "ALÉTHEIA muette sur ce champ"
+    return v["verdict"] == "confirmée", v["raison"]
+
+
 def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     if not famille_redacteur:
         raise ErreurAgent("famille de modèle du Rédacteur inconnue : contrôle croisé impossible (règle 3.8)")

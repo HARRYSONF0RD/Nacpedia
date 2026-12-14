@@ -183,14 +183,16 @@ def decider_accroche(fiche, fichier, appuis, faits, pages, famille_redacteur=Non
         return {"decision": "gardee"}
 
     def secours(motif):
-        fiche["accroche"] = accroche_par_script(fiche)
-        preuves.pop("accroche", None)
-        noter_manques(fiche, fichier, [{"champ": "accroche", "organismes": sorted(meilleur),
-                      "motif": motif}], racine)
-        return motif
+        """ÉCHO réécrit l'accroche avec les seuls champs vérifiés de la fiche ; ÉCHO indisponible = attente."""
+        e = ecrire_accroche(fiche, faits, appuis, modes=("fiche",), racine=racine, **k)
+        if not e["mode"]:
+            return None
+        noter_manques(fiche, fichier, [{"champ": "accroche", "organismes": sorted(meilleur), "motif": motif}], racine)
+        return motif + " : réécrite par ÉCHO avec les champs vérifiés"
 
     if not connus:
-        return {"decision": "secours", "detail": secours("aucune source de rang connu : accroche de secours")}
+        d = secours("aucune source de rang connu derrière l'accroche")
+        return {"decision": "secours", "detail": d} if d else {"decision": "attente", "raison": "ÉCHO indisponible"}
     ids_faits = next((a["faits"] for a in appuis if a["champ"] == "accroche"), [])
     cites = [f for f in faits if f.get("id") in ids_faits]
     import senat
@@ -200,10 +202,69 @@ def decider_accroche(fiche, fichier, appuis, faits, pages, famille_redacteur=Non
         senat.marquer_sources(fiche, "accroche", ids, r)
         return {"decision": "senat-oui", "senat": r}
     if r["issue"] == "non":
-        return {"decision": "senat-non", "senat": r,
-                "detail": secours(f"appui insuffisant ({web.decrire_appui(meilleur)}) et jugé non fiable par le Sénat "
-                                  f"({r['raison']}) : accroche de secours")}
-    return {"decision": "attente", "senat": r}
+        d = secours(f"appui insuffisant ({web.decrire_appui(meilleur)}) et jugé non fiable par le Sénat ({r['raison']})")
+        return ({"decision": "senat-non", "senat": r, "detail": d} if d
+                else {"decision": "attente", "senat": r, "raison": "Sénat : non ; ÉCHO indisponible pour réécrire"})
+    return {"decision": "attente", "senat": r, "raison": f"Sénat : {r['raison']}"}
+
+
+ANECDOTES_MAX = 6
+_HORS_ACCROCHE = ("accroche", "filtres", "legalite", "nomScientifique", "nom")
+
+
+def elements_fiche(fiche, appuis):
+    """Champs de la fiche qui ont passé les contrôles par script (appuyés après affaiblir), pour ÉCHO quand il n'y a
+    pas d'anecdote : (éléments numérotés C1, C2…, {id: faits qui les prouvent})."""
+    els, vers = [], {}
+    if fiche.get("famille"):  # famille : GBIF, posée par script
+        els.append({"id": "C1", "champ": "famille", "valeur": f"famille des {fiche['famille']}"})
+        vers["C1"] = []
+    for a in appuis:
+        if a["champ"].split(".")[0] in _HORS_ACCROCHE:
+            continue
+        v = validateur._valeur(fiche, a["champ"])
+        if not isinstance(v, str) or not v.strip() or v == controleurs.NON_PRECISE:
+            continue
+        i = f"C{len(els) + 1}"
+        els.append({"id": i, "champ": a["champ"], "valeur": v[:300]})
+        vers[i] = list(a["faits"])
+    return els, vers
+
+
+def ecrire_accroche(fiche, faits, appuis, modes=("anecdotes", "fiche"), racine=RACINE, **k):
+    """ÉCHO écrit l'accroche (fondateur, 2026-12-14) : avec les anecdotes d'ARIANE, sinon avec les champs vérifiés de
+    la fiche. Script : éléments cités existants, chaque nombre présent dans un élément cité. L'accroche remplace celle
+    de CADMOS (appuis et preuves recalculés). Renvoie {"mode": "anecdotes" | "fiche" | None, "faits", "raison"} ;
+    None = ÉCHO indisponible ou refusé partout : la chaîne met la fiche en attente (jamais de gabarit)."""
+    raisons = []
+    for mode in modes:
+        if mode == "anecdotes":
+            anec = [f for f in faits if f.get("champ") == "anecdote"][:ANECDOTES_MAX]
+            elements = [{"id": f["id"], "valeur": f.get("valeur"), "extrait": f.get("extrait")} for f in anec]
+            vers = {f["id"]: [f["id"]] for f in anec}
+        else:
+            elements, vers = elements_fiche(fiche, appuis)
+        if not elements:
+            raisons.append(f"{mode} : aucun élément")
+            continue
+        try:
+            r = agents.PLUME.lancer({"espece": fiche.get("nomScientifique"), "nom": fiche.get("nom"),
+                                     "elements": elements}, racine=racine, **k)
+        except ErreurAgent as e:
+            return {"mode": None, "raison": f"ÉCHO indisponible : {str(e)[:200]}"}
+        texte, cites = r["sortie"]["accroche"].strip(), [i for i in r["sortie"]["faits"] if i in vers]
+        source = " ".join(f"{e.get('valeur')} {e.get('extrait') or ''}" for e in elements if e["id"] in cites)
+        if not cites or not agents.nombres_presents(texte, source):
+            raisons.append(f"{mode} : refusée par script (élément cité absent ou nombre sans élément)")
+            continue
+        fiche["accroche"] = texte
+        ids_faits = sorted({x for i in cites for x in vers[i]})
+        appuis[:] = [a for a in appuis if a["champ"] != "accroche"] + ([{"champ": "accroche", "faits": ids_faits}] if ids_faits else [])
+        fiche.setdefault("preuves", {}).pop("accroche", None)
+        if ids_faits:
+            reconstruire_preuves(fiche, [{"champ": "accroche", "faits": ids_faits}], faits)
+        return {"mode": mode, "faits": ids_faits, "moteur": r["moteur"]}
+    return {"mode": None, "raison": "; ".join(raisons) or "aucun mode"}
 
 
 def noter_manques(fiche, fichier, manques, racine=RACINE):
@@ -600,7 +661,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         if len(pages) < 3:
             return fin("abandon", "sources", [f"{len(pages)} page(s) lisible(s), il en faut 3"])
         # 4. ARIANE
-        ex = agents.extraire(nom, champs_voulus(modele), pages, **k)
+        ex = agents.extraire(nom, champs_voulus(modele) + ["anecdote"], pages, **k)  # anecdotes : accroche d'ÉCHO
         rapport["etapes"]["ARIANE"] = {"moteur": ex["moteur"], "acceptes": len(ex["acceptes"]), "rejetes": ex["rejetes"]}
         # 4 bis. ÉCHO : fidélité de la traduction des faits tirés de pages étrangères
         tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
@@ -684,13 +745,16 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         # 5 bis. Champs sans appui suffisant (1 A, 2 B ou 3 C) : « Non précisé », noté pour le conseil des idées
         appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
         rapport["etapes"]["manques"] = manques
-        # 5 quater. Accroche : gardée, accroche de secours, ou doute tranché par le Sénat (fondateur, 2026-12-14)
+        # 5 quater. Accroche (fondateur, 2026-12-14) : écrite par ÉCHO avec les anecdotes d'ARIANE, sinon avec les champs
+        # vérifiés ; doute sur ses sources = Sénat ; ÉCHO ou Sénat sans quota = fiche en attente (reprise ensuite).
+        plume = ecrire_accroche(fiche, ex["acceptes"], appuis, **k)
+        rapport["etapes"]["accroche"] = {"plume": plume}
+        if not plume["mode"]:
+            return fin("attente", "accroche", [plume["raison"]])
         acc = decider_accroche(fiche, fichier, appuis, ex["acceptes"], pages, red["famille"], **k)
-        rapport["etapes"]["accroche"] = acc
-        if acc["decision"] == "attente":  # pas de quorum ni de quota pour voter : reprise à une séance suivante
-            return fin("attente", "senat", [f"Sénat : {acc['senat']['raison']}"])
-        if acc["decision"] in ("secours", "senat-non"):
-            appuis = [a for a in appuis if a["champ"] != "accroche"]
+        rapport["etapes"]["accroche"].update(acc)
+        if acc["decision"] == "attente":
+            return fin("attente", "accroche", [acc.get("raison") or "attente"])
         # 6. Contrôleurs (veto)
         # Faits et appuis gardés dans le brouillon : outils/anticipation.py rejoue la réparation sans IA
         rapport["etapes"]["faits"] = ex["acceptes"]
@@ -703,6 +767,19 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             if notes is None:
                 return fin("abandon", "controleurs", ctl["raisons"])
             rapport["etapes"]["reparations"] = {"refus": ctl["raisons"], "faites": notes}
+            if "accroche" in ctl["refus"]:
+                # Accroche démentie : ÉCHO la réécrit avec les champs vérifiés restants (fondateur, 2026-12-14) ; le
+                # gabarit de reparer() ne reste que pour le rejeu sans IA (anticipation.py). ÉCHO sans quota = attente.
+                appuis = [a for a in appuis if a["champ"] not in ctl["refus"]]
+                plume = ecrire_accroche(fiche, ex["acceptes"], appuis, modes=("fiche",), **k)
+                notes.append(f"accroche réécrite par ÉCHO ({plume['mode']})" if plume["mode"] else plume["raison"])
+                if not plume["mode"]:
+                    return fin("attente", "accroche", [plume["raison"]])
+                ok, pourquoi = controleurs.verifier_champ(fiche, "accroche", ex["acceptes"], appuis, red["famille"], **k)
+                if ok is None:
+                    return fin("attente", "accroche", [pourquoi])
+                if not ok:
+                    return fin("abandon", "controleurs", ctl["raisons"] + [f"accroche réécrite par ÉCHO démentie : {pourquoi}"])
             retires_ctl = [{"champ": c, "organismes": [], "motif": "démenti par ALÉTHEIA et la contre-expertise : à compléter "
                             "avec une source sérieuse qui le dit"} for c in ctl["refus"]]
             noter_manques(fiche, fichier, retires_ctl, racine)

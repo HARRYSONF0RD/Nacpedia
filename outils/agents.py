@@ -63,11 +63,20 @@ TRADUCTEUR = Agent("traducteur", "ÉCHO", {
 REDACTEUR = Agent("redacteur", "CADMOS", {
     "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
     "properties": {
-        "fiche": {"type": "object", "required": ["nomScientifique", "accroche"]},
+        "fiche": {"type": "object", "required": ["nomScientifique"]},  # accroche : ÉCHO (2026-12-14)
         "appuis": {"type": "array", "minItems": 1, "items": {
             "type": "object", "required": ["champ", "faits"],
             "properties": {"champ": TEXTE, "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": r"^F\d+$"}}}}},
         "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=6144)
+
+
+# ÉCHO, plume de l'accroche (fondateur, 2026-12-14) : à partir des anecdotes d'ARIANE, sinon des champs vérifiés de la
+# fiche ; il met en forme, n'ajoute rien (nombres vérifiés par script, ALÉTHEIA contrôle ensuite comme tout champ).
+PLUME = Agent("accroche", "ÉCHO", {
+    "type": "object", "required": ["accroche", "faits"], "additionalProperties": False,
+    "properties": {"accroche": {"type": "string", "minLength": 40, "maxLength": 500},
+                   "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": r"^[A-Z]+\d+$"}}}},
+    max_jetons=700, temperature=0.4)
 
 
 def _nombres(texte):

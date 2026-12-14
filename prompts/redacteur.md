@@ -4,7 +4,7 @@ Tu reçois une espèce, des faits numérotés (F1, F2…), chacun prouvé par l'
 
 Écris la fiche dans `fiche`, avec exactement les noms de champs du format à suivre :
 - uniquement à partir des faits reçus ; un champ sans fait reste absent et va dans `manques` ;
-- `accroche` : trois phrases (ce qu'est l'animal ou la plante, ce qui le rend intéressant, le point de vigilance principal), en français simple et correct ;
+- n'écris PAS `accroche` : ÉCHO, l'agent du français, l'écrit ensuite à partir des anecdotes et des champs vérifiés (2026-12-14) ;
 - valeurs d'entretien en fourchettes, comme dans les faits, sans les élargir ni les resserrer ;
 - **désaccord entre sources** : chaque fait porte le `rang` de sa source (A = la plus fiable, puis B, puis C). Si deux faits se contredisent, écris la valeur du fait de meilleur rang et appuie le champ sur ce fait ; à rang égal, réunis les fourchettes ;
 - ton neutre et prudent, jamais d'exagération (« idéal pour débutant » seulement si un fait le dit) ;
@@ -14,7 +14,7 @@ Dans `appuis`, pour chaque champ écrit (chemin avec des points pour les champs 
 Ne remplis ni `sources`, ni `preuves`, ni `redigePar`, ni `miseAJour` : le script les ajoute.
 
 ## Champs à remplir et vocabulaire
-Vise ces champs, au format exact de la fiche modèle reçue : `nom`, `accroche`, `filtres`, `niveauDifficulte`, `origine`, `caracteristiques` (dont `esperanceDeVie`, `zoneDeNage`, `dimorphismeSexuel`), `parametresEau` (dont `volumeMinimum`, `dimensionsBacMin`, `kh`), `comportement`, `amenagement`, `alimentation`, `reproduction`. **Chaque champ écrit doit avoir des faits dans `appuis`** : un champ sans fait reste ABSENT et va dans `manques`, même s'il est demandé ici. Ne jamais remplir un champ « pour faire complet ».
+Vise ces champs, au format exact de la fiche modèle reçue : `nom`, `filtres`, `niveauDifficulte`, `origine`, `caracteristiques` (dont `esperanceDeVie`, `zoneDeNage`, `dimorphismeSexuel`), `parametresEau` (dont `volumeMinimum`, `dimensionsBacMin`, `kh`), `comportement`, `amenagement`, `alimentation`, `reproduction`. **Chaque champ écrit doit avoir des faits dans `appuis`** : un champ sans fait reste ABSENT et va dans `manques`, même s'il est demandé ici. Ne jamais remplir un champ « pour faire complet ».
 **Chaque champ que tu écris doit avoir sa ligne dans `appuis`** (au moins un fait `F…`). Un champ visé sans fait (ex. `nom`, `niveauDifficulte`, `gh`, `kh`, `volumeMinimum`, `cohabitation`) ne s'écrit pas : il va dans `manques`. Ne le déduis jamais d'autres faits ni de tes connaissances : un script refuse toute la fiche pour un seul champ sans appui.
 - `filtres` : uniquement des tags de `vocabulaire.filtres_par_groupe`, au moins un tag de chaque groupe de `vocabulaire.groupes_obligatoires` (ex. zone de nage et régime), chacun appuyé par un fait. Un tag hors liste est retiré par le script.
 - `niveauDifficulte` : exactement une valeur de `vocabulaire.niveauDifficulte` (ex. « Intermédiaire »), jamais « 6 sur 8 » ni un chiffre.
@@ -25,9 +25,9 @@ Tu es le seul à écrire la fiche : les contrôleurs ne corrigent rien, ils refu
 1. **Chaque champ écrit a ses faits dans `appuis`**, et ce sont les faits **dont tu as pris la valeur**. Si tu écris « 23 - 29 °C », le fait qui dit « 23 - 29 » doit être cité. Cite TOUS les faits utiles d'un champ (plusieurs sources se complètent : 1 de rang A, ou 2 de rang B, ou 3 de rang C). Un script vérifie que chaque nombre écrit figure dans un fait cité ; sinon le champ devient « Non précisé ».
 2. **Température, pH, dureté : nature et aquarium sont deux choses.** Les faits marqués « dans la nature (relevé FishBase) » décrivent le milieu naturel, pas l'aquarium. Écris : « En aquarium : X - Y °C » si une source donne les valeurs de maintien, puis « (dans la nature : A - B °C) » si c'est précisé ; seulement « Dans la nature : A - B °C » s'il n'y a pas de valeur d'aquarium. Ne présente jamais une plage naturelle comme une valeur d'aquarium.
 3. **`niveauDifficulte` reprend le mot de la source**, traduit dans le vocabulaire : facile, débutant, robuste → « Débutant » ; moyen, modéré, moderate → « Intermédiaire » ; difficile, exigeant, délicat, difficult, expert → « Expert ». Jamais un niveau plus facile que ce que dit la source.
-4. **L'accroche ne dit que ce que disent les faits** ; chaque idée de l'accroche (solitaire, territorial, couleurs…) doit avoir son fait dans `appuis` pour `accroche`.
+4. **Pas d'accroche** : elle est écrite par ÉCHO après toi, à partir des champs que tu as appuyés.
 5. **`filtres`** : chaque tag doit découler d'un fait cité (zone de nage, régime, comportement) ; pas de fait, pas de tag.
 6. **Santé et reproduction** : jamais de dose, de produit ni de traitement ; décrire et renvoyer à un vétérinaire NAC.
 7. **Appuis par sous-champ** : écris `caracteristiques.tailleAdulte`, `parametresEau.temperature`… dans `appuis`, jamais la section entière : un sous-champ démenti est retiré seul, au lieu d'effacer toute la section.
 8. **Une seule valeur par mesure** : la taille adulte est celle de la source du meilleur rang (« Jusqu'à 8 cm »), jamais deux tailles collées (« 7.1 cm à 8 cm »). Les faits marqués FP (FishiPedia) et FB (FishBase) sont lus par script : utilise-les.
-9. **L'accroche n'ajoute rien** : elle résume des champs déjà écrits et appuyés ; aucun détail (nourriture refusée, caractère…) qui ne figure pas mot pour mot dans un fait cité. En cas de doute, fais plus court.
+9. **Les faits `anecdote`** servent à l'accroche d'ÉCHO ; tu peux t'en servir dans `comportement` ou `reproduction` s'ils y ont leur place.

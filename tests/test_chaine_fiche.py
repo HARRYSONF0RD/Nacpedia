@@ -33,11 +33,14 @@ REPONSES = {
                   "appuis": [{"champ": "parametresEau.temperature", "faits": ["F1", "F2", "F3"]},
                              {"champ": "taille", "faits": ["F4", "F5", "F6"]}]},
     "verificateur": {"verdicts": [{"champ": "parametresEau.temperature", "verdict": "confirmée", "raison": "trois extraits"},
-                                  {"champ": "taille", "verdict": "confirmée", "raison": "trois extraits"}]},
+                                  {"champ": "taille", "verdict": "confirmée", "raison": "trois extraits"},
+                                  {"champ": "accroche", "verdict": "confirmée", "raison": "taille de 4 cm dans les extraits"}]},
     "detecteur": {"anomalies": []}, "gardien": {"alertes": []},
     "photographe": {"notes": [{"id": f"p{i}", "note": 4, "vue": "entier"} for i in range(1, 4)],
                     "choix": {"principale": "p1", "gauche": "p2", "droite": "p3"},
                     "legendes": {"p1": "Paracheirodon innesi", "p2": "Groupe", "p3": "Adulte"}},
+    # ÉCHO, plume de l'accroche (2026-12-14) : pas d'anecdote ici, donc les champs vérifiés (C1 = température, C2 = taille)
+    "accroche": {"accroche": "Le néon est un petit poisson de banc qui ne dépasse pas 4 cm.", "faits": ["C2"]},
 }
 FAMILLES = {"chercheur": "openai", "redacteur": "openai", "traducteur": "meta"}
 
@@ -87,8 +90,10 @@ class TestChaine(unittest.TestCase):
             n = r["etapes"]["pages"]["lues"].__len__()  # ARIANE : une requête par page lue
             # Contrôleurs par lots (2026-12-14) : plusieurs appels successifs d'un même agent = un seul passage.
             appels = [a for i, a in enumerate(appels) if i == 0 or a != appels[i - 1] or a == "extracteur"]
-            self.assertEqual(appels, ["chercheur", "evaluateur"] + ["extracteur"] * n + ["traducteur", "redacteur", "verificateur", "detecteur", "gardien", "photographe"])
+            self.assertEqual(appels, ["chercheur", "evaluateur"] + ["extracteur"] * n + ["traducteur", "redacteur", "accroche", "verificateur", "detecteur", "gardien", "photographe"])
             self.assertEqual(r["fiche"]["redigePar"], "conseil-ia")
+            self.assertEqual(r["fiche"]["accroche"], "Le néon est un petit poisson de banc qui ne dépasse pas 4 cm.")
+            self.assertEqual(r["etapes"]["accroche"]["plume"]["mode"], "fiche")
             self.assertEqual(len(r["fiche"]["sources"]["informations"]), 3)
             self.assertEqual(len(r["photos"]), 3)
             self.assertTrue((Path(d) / ch.BROUILLONS / "paracheirodon-innesi.json").exists())
@@ -322,7 +327,12 @@ class TestPreuveFaibleReparable(unittest.TestCase):
     def _decider(self, fiche, issue):
         r = {"issue": issue, "raison": "x", "oui": 2 if issue == "oui" else 0, "valides": 3}
         appuis = [{"champ": "accroche", "faits": ["F1"]}]
-        with tempfile.TemporaryDirectory() as d, mock.patch("senat.voter", return_value=r) as v:
+        def plume(fiche, *a, **k):  # ÉCHO réécrit avec les champs vérifiés (faux, sans moteur)
+            fiche["accroche"] = "Badis badis, de la famille des Badidae."
+            fiche["preuves"].pop("accroche", None)
+            return {"mode": "fiche", "faits": []}
+        with tempfile.TemporaryDirectory() as d, mock.patch("senat.voter", return_value=r) as v, \
+                mock.patch.object(ch, "ecrire_accroche", side_effect=plume):
             acc = ch.decider_accroche(fiche, "poisson", appuis, [{"id": "F1"}], [], "google", racine=d)
         return acc, v
 
@@ -338,7 +348,7 @@ class TestPreuveFaibleReparable(unittest.TestCase):
         fiche = self._fiche_badis()
         acc, _ = self._decider(fiche, "non")
         self.assertEqual(acc["decision"], "senat-non")
-        self.assertTrue(fiche["accroche"].startswith("Badis badis appartient"))
+        self.assertEqual(fiche["accroche"], "Badis badis, de la famille des Badidae.")
         self.assertNotIn("accroche", fiche["preuves"])
         acc, _ = self._decider(self._fiche_badis(), "attente")
         self.assertEqual(acc["decision"], "attente")
@@ -351,6 +361,47 @@ class TestPreuveFaibleReparable(unittest.TestCase):
         acc, v = self._decider(fiche, "oui")
         self.assertEqual(acc["decision"], "secours")
         v.assert_not_called()
+
+
+class TestPlumeEcho(unittest.TestCase):
+    """L'accroche écrite par ÉCHO (fondateur, 2026-12-14) : anecdotes d'abord, sinon champs vérifiés ; sans quota = attente."""
+    FAITS = [{"id": "F1", "champ": "anecdote", "valeur": "surnommé poisson caméléon : change de couleur selon l'humeur",
+              "extrait": "known as the chameleon fish", "url": "https://www.seriouslyfish.com/a"},
+             {"id": "F2", "champ": "caracteristiques", "valeur": "8 cm", "extrait": "8 cm", "url": "https://www.fishbase.se/a"}]
+
+    def plume(self, rep, fiche=None, modes=("anecdotes", "fiche")):
+        fiche = fiche or {"nomScientifique": "Badis badis", "famille": "Badidae", "accroche": "ancienne",
+                          "caracteristiques": {"tailleAdulte": "Jusqu'à 8 cm"}}
+        appuis = [{"champ": "caracteristiques.tailleAdulte", "faits": ["F2"]}, {"champ": "accroche", "faits": ["F2"]}]
+
+        def dem(messages, **k):
+            if isinstance(rep, Exception):
+                raise rep
+            r = rep.pop(0) if isinstance(rep, list) else rep
+            return {"texte": json.dumps(r), "moteur": "faux", "famille": "meta", "jetons": 1}
+        with tempfile.TemporaryDirectory() as d:
+            e = ch.ecrire_accroche(fiche, self.FAITS, appuis, modes=modes, demander=dem, racine=d)
+        return e, fiche, appuis
+
+    def test_anecdotes(self):
+        e, fiche, appuis = self.plume({"accroche": "Surnommé poisson caméléon, le Badis change de couleur selon son humeur.", "faits": ["F1"]})
+        self.assertEqual(e["mode"], "anecdotes")
+        self.assertIn("caméléon", fiche["accroche"])
+        self.assertEqual([a for a in appuis if a["champ"] == "accroche"], [{"champ": "accroche", "faits": ["F1"]}])
+        self.assertTrue(fiche["preuves"]["accroche"])
+
+    def test_nombre_invente_puis_champs_verifies(self):
+        """Un nombre absent des éléments cités : refusé ; ÉCHO repasse avec les champs vérifiés de la fiche."""
+        e, fiche, _ = self.plume([{"accroche": "Le Badis vit 10 ans et change de couleur.", "faits": ["F1"]},
+                                  {"accroche": "Le Badis, de la famille des Badidae, mesure jusqu'à 8 cm.", "faits": ["C1", "C2"]}])
+        self.assertEqual(e["mode"], "fiche")
+        self.assertIn("8 cm", fiche["accroche"])
+
+    def test_sans_quota_attente(self):
+        e, fiche, _ = self.plume(ch.moteur_aucun("quota") if hasattr(ch, "moteur_aucun") else __import__("moteur").AucunMoteur("quota"))
+        self.assertIsNone(e["mode"])
+        self.assertIn("indisponible", e["raison"])
+        self.assertEqual(fiche["accroche"], "ancienne")  # rien inventé, rien remplacé : la chaîne met en attente
 
 
 class TestCompleterAppuis(unittest.TestCase):

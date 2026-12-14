@@ -122,6 +122,17 @@ class TestControleurs(unittest.TestCase):
         self.assertEqual(c.tags_contestes(["Fond", "Pleine eau"], "« pleine eau » non justifié"), ["Pleine eau"])
         self.assertEqual(c.tags_contestes(["Fond"], "Le fondateur"), [])  # mot entier seulement
 
+    def test_verifier_champ_seul(self):
+        """Accroche réécrite par ÉCHO après réparation : revérifiée seule par ALÉTHEIA (2026-12-14)."""
+        fiche = {"accroche": "Un poisson qui aime une eau de 20 à 26 °C."}
+        ap = [{"champ": "accroche", "faits": ["F1"]}]
+        ok = {"verificateur": {"verdicts": [{"champ": "accroche", "verdict": "confirmée", "raison": "conforme"}]}}
+        self.assertEqual(c.verifier_champ(fiche, "accroche", FAITS, ap, "openai", demander=faux_demander(ok), racine=self.d.name)[0], True)
+        non = {"verificateur": {"verdicts": [{"champ": "accroche", "verdict": "démentie", "raison": "inventé"}]}}
+        self.assertEqual(c.verifier_champ(fiche, "accroche", FAITS, ap, "openai", demander=faux_demander(non), racine=self.d.name)[0], False)
+        muet = {"verificateur": {"verdicts": []}}
+        self.assertIsNone(c.verifier_champ(fiche, "accroche", FAITS, ap, "openai", demander=faux_demander(muet), racine=self.d.name)[0])
+
     def test_champ_oublie_par_le_verificateur(self):
         rep = dict(TOUT_VA_BIEN)
         rep["verificateur"] = {"verdicts": []}
