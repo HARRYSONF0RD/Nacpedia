@@ -107,6 +107,21 @@ class TestControleurs(unittest.TestCase):
         r, _ = self.lancer({"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "20-26 °C"}}, rep)
         self.assertTrue(r["bloque"])  # les deux avis concordent : refus
 
+    def test_tag_conteste_reparable(self):
+        """Badis badis (essai n°10) : « Solitaire » contesté par LYNCÉE avec citation = refus réparable « filtres:Solitaire »."""
+        rep = dict(TOUT_VA_BIEN)
+        rep["detecteur"] = {"anomalies": [{"champ": "filtres", "type": "contradiction", "gravite": "bloquante",
+                                           "detail": "Le tag 'Solitaire' contredit le texte (un mâle avec plusieurs femelles).",
+                                           "citation": "Solitaire"}]}
+        fiche = {"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "20-26 °C"},
+                 "filtres": ["Solitaire", "Territorial", "Fond"]}
+        r, _ = self.lancer(fiche, rep)
+        self.assertTrue(r["bloque"])
+        self.assertEqual(r["refus"], ["filtres:Solitaire"])
+        self.assertEqual(len(r["refus"]), len(r["raisons"]))  # seule raison, donc réparable
+        self.assertEqual(c.tags_contestes(["Fond", "Pleine eau"], "« pleine eau » non justifié"), ["Pleine eau"])
+        self.assertEqual(c.tags_contestes(["Fond"], "Le fondateur"), [])  # mot entier seulement
+
     def test_champ_oublie_par_le_verificateur(self):
         rep = dict(TOUT_VA_BIEN)
         rep["verificateur"] = {"verdicts": []}

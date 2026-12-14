@@ -46,10 +46,15 @@ def type_de(raison):
     return next((t for t, m in TYPES if m.search(raison)), "autre")
 
 
-def champs_refuses(raisons):
-    """Mêmes champs « réparables » que ceux que les contrôleurs renvoient (refus) ; None si une raison ne l'est pas."""
+def champs_refuses(raisons, fiche=None):
+    """Mêmes champs « réparables » que ceux que les contrôleurs renvoient (refus) ; None si une raison ne l'est pas.
+    fiche : pour retrouver les tags contestés par LYNCÉE sur les filtres (« filtres:Tag »)."""
     refus = []
     for r in raisons:
+        t = re.match(r"LYNCÉE : filtres \(", r) and controleurs.tags_contestes((fiche or {}).get("filtres"), r)
+        if t:
+            refus.append("filtres:" + "|".join(t))
+            continue
         m = (re.search(r"ALÉTHEIA : (\S+) (?:démentie|invérifiable|non vérifié)", r)
              or re.search(r"champ sans fait à l'appui : (\S+)", r)
              or re.search(r"\bI03 preuves\.([\w.]+)", r)
@@ -63,7 +68,7 @@ def champs_refuses(raisons):
 def simuler(brouillon):
     """Rejoue réparation + Validateur sur la fiche d'un brouillon abandonné aux contrôleurs. Renvoie les blocages."""
     raisons = brouillon.get("raisons") or []
-    refus, bloquante = champs_refuses(raisons)
+    refus, bloquante = champs_refuses(raisons, brouillon.get("fiche"))
     if refus is None:
         return [f"NON RÉPARABLE ({type_de(bloquante)}) : {bloquante[:200]}"]
     fiche = copy.deepcopy(brouillon.get("fiche") or {})

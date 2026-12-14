@@ -306,6 +306,30 @@ class TestPreuveFaibleReparable(unittest.TestCase):
         self.assertNotIn("accroche", fiche["preuves"])
         self.assertTrue(fiche["accroche"].startswith("Badis badis appartient"))
 
+    def test_tag_conteste_retire(self):
+        fiche = {"filtres": ["Solitaire", "Territorial", "Fond", "Carnivore"], "preuves": {}}
+        ctl = {"raisons": ["LYNCÉE a", "LYNCÉE b"], "refus": ["filtres:Solitaire", "filtres:Solitaire"]}
+        self.assertTrue(ch.reparer(fiche, "poisson", ctl, [], []))
+        self.assertEqual(fiche["filtres"], ["Territorial", "Fond", "Carnivore"])
+
+    def test_accroche_faible_avant_controleurs(self):
+        """Essai n°10 : accroche appuyée sur un seul site de rang B → accroche de secours dès affaiblir, sans contrôleur."""
+        fiche = {"nom": "Badis badis", "nomScientifique": "Badis badis", "famille": "Badidae",
+                 "accroche": "Il refuse les nourritures sèches. Deux. Trois.",
+                 "sources": {"informations": [{"id": "src-1", "lien": "https://www.seriouslyfish.com/a"},
+                                              {"id": "src-2", "lien": "https://www.fishbase.se/a"}]},
+                 "preuves": {"accroche": ["src-1"]}}
+        appuis = [{"champ": "accroche", "faits": ["F1"]}]
+        with tempfile.TemporaryDirectory() as d:
+            gardes, manques = ch.affaiblir(fiche, "poisson", appuis, racine=d)
+        self.assertTrue(fiche["accroche"].startswith("Badis badis appartient"))
+        self.assertNotIn("accroche", fiche["preuves"])
+        self.assertEqual((gardes, manques[0]["champ"]), ([], "accroche"))
+        fiche["accroche"], fiche["preuves"] = "Texte sûr.", {"accroche": ["src-2"]}  # rang A : gardée
+        with tempfile.TemporaryDirectory() as d:
+            ch.affaiblir(fiche, "poisson", appuis, racine=d)
+        self.assertEqual(fiche["accroche"], "Texte sûr.")
+
 
 class TestCompleterAppuis(unittest.TestCase):
     def test_alimentation_et_origine_seulement(self):

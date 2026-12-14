@@ -156,6 +156,16 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
         del preuves[chemin]
         manques.append({"champ": chemin, "organismes": orgs,
                         "motif": "pas de source de rang A" if ok else f"appui insuffisant : {web.decrire_appui(meilleur)} (il faut 1 A, 2 B ou 3 C)"})
+    # Accroche (2026-12-14, Badis badis : 3 faits d'un seul site de rang B) : vérifiée ici par script, avant les
+    # contrôleurs ; sans appui suffisant, accroche de secours faite des champs vérifiés (après les retraits ci-dessus).
+    if "accroche" in preuves:
+        connus = [par_id[i] for i in preuves["accroche"] if i in par_id]
+        ok, _, meilleur = web.appui(connus)
+        if not ok:
+            fiche["accroche"] = accroche_par_script(fiche)
+            del preuves["accroche"]
+            manques.append({"champ": "accroche", "organismes": sorted(meilleur),
+                            "motif": f"appui insuffisant : {web.decrire_appui(meilleur)} (il faut 1 A, 2 B ou 3 C) : accroche de secours"})
     noter_manques(fiche, fichier, manques, racine)
     retires = {m["champ"] for m in manques}
     return [a for a in appuis if a["champ"] not in retires], manques
@@ -392,6 +402,11 @@ def reparer(fiche, fichier, ctl, appuis, faits):
     taille = next((f for f in faits if f.get("par_script") and f["champ"] == "caracteristiques" and "taille maximale" in f["valeur"]), None)
     notes, a_refaire = [], False
     for c in ctl["refus"]:
+        if c.startswith("filtres:"):  # tag contesté par LYNCÉE (2026-12-14) : retiré ; le Validateur repasse ensuite
+            tags = set(c.split(":", 1)[1].split("|"))
+            fiche["filtres"] = [t for t in fiche.get("filtres") or [] if t not in tags]
+            notes.append(f"filtres : {', '.join(sorted(tags))} contesté(s) par LYNCÉE → retiré(s)")
+            continue
         section, _, sous = c.partition(".")
         if c == "accroche":
             a_refaire = True

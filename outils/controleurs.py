@@ -146,6 +146,13 @@ def _bloquantes(liste):
     return [x for x in liste if x.get("gravite") == "bloquante"]
 
 
+def tags_contestes(filtres, texte):
+    """Tags de la fiche nommés dans une anomalie de LYNCÉE sur les filtres (2026-12-14, « Solitaire » de Badis badis) :
+    la chaîne les retire au lieu d'abandonner (la fiche perd une information, n'en invente aucune)."""
+    return [t for t in filtres or [] if isinstance(t, str)
+            and re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", texte or "", re.I)]
+
+
 def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     if not famille_redacteur:
         raise ErreurAgent("famille de modèle du Rédacteur inconnue : contrôle croisé impossible (règle 3.8)")
@@ -235,6 +242,11 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
         anomalies = r["sortie"]["anomalies"]
         for a in _bloquantes(anomalies):
             (raisons if prouvee(a) else sans_preuve).append(f"LYNCÉE : {a['champ']} ({a['type']}) {a['detail']}")
+            # Tag contesté (citation retrouvée) : réparable, la chaîne retire le tag (une entrée de refus par raison).
+            if prouvee(a) and a.get("champ") == "filtres":
+                tags = tags_contestes(fiche.get("filtres"), f"{a.get('detail') or ''} {a.get('citation') or ''}")
+                if tags:
+                    refus.append("filtres:" + "|".join(tags))
         raisons += _indisponible("LYNCÉE", r, decrire)
     except ErreurAgent as e:
         raisons.append(f"LYNCÉE indisponible : {e}")
