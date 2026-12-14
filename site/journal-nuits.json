@@ -1,6 +1,34 @@
 {
- "mis_a_jour": "2026-12-13",
+ "mis_a_jour": "2026-12-14",
  "nuits": [
+  {
+   "date": "2026-12-14",
+   "jour": "lundi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 21,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (controleurs) ; informations manquantes → idée pour le conseil : reçue",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "jour": "dimanche",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 11,
+   "budget": 40,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (agent)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
   {
    "date": "2026-12-13",
    "jour": "dimanche",

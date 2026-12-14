@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13",
+ "mis_a_jour": "2026-12-14",
  "agents": [
   {
    "nom": "MOMOS",
@@ -166,29 +166,29 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 11,
-   "reussies": 11,
+   "taches": 13,
+   "reussies": 13,
    "moteurs": [
     "gemini",
     "groq",
     "gemini-31-lite"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-14",
    "actions": []
   },
   {
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 54,
-   "reussies": 52,
+   "taches": 70,
+   "reussies": 68,
    "moteurs": [
     "gemini",
     "workers-ai",
     "groq",
     "gemini-31-lite"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-14",
    "actions": [
     {
      "date": "2026-12-12",
@@ -364,41 +364,47 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 9,
-   "reussies": 9,
+   "taches": 10,
+   "reussies": 10,
    "moteurs": [
     "gemini",
     "groq",
     "workers-ai",
     "gemini-31-lite"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-14",
    "actions": []
   },
   {
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 7,
-   "reussies": 7,
+   "taches": 13,
+   "reussies": 12,
    "moteurs": [
-    "workers-ai"
+    "workers-ai",
+    "groq"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-14",
    "actions": []
   },
   {
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 28,
+   "taches": 29,
    "reussies": 24,
    "moteurs": [
     "groq",
     "workers-ai"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-14",
    "actions": [
+    {
+     "date": "2026-12-14",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 4 point(s) à corriger."
+    },
     {
      "date": "2026-12-13",
      "type": "vote",
@@ -543,11 +549,6 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques détaillées sur les plantes d'aquarium avec des informations morphologiques et de maintenance précises, soutenues par une longue existence depuis 2006."
-    },
-    {
-     "date": "2026-12-13",
-     "type": "vote",
-     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica Aquarium Plants est un producteur historique reconnu qui fournit des fiches botaniques détaillées et cohérentes pour les plantes d'aquarium, avec des informations précises sur la culture."
     }
    ]
   },
@@ -555,14 +556,19 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 9,
+   "taches": 10,
    "reussies": 9,
    "moteurs": [
     "workers-ai",
     "groq"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-14",
    "actions": [
+    {
+     "date": "2026-12-14",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
+    },
     {
      "date": "2026-12-13",
      "type": "vote",
@@ -714,16 +720,16 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 9,
+   "taches": 10,
    "reussies": 9,
    "moteurs": [
     "workers-ai",
     "groq"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-14",
    "actions": [
     {
-     "date": "2026-12-13",
+     "date": "2026-12-14",
      "type": "refus",
      "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
     },
