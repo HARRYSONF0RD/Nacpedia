@@ -156,6 +156,26 @@
       "conditions": "Vérifiées le 2026-12-14 (https://docs.z.ai/legal-agreement/terms-of-use) : API = service « Business » ; « We will not train models on such User Content, except as necessary to prevent abuse » ; pas d'interdiction de l'appel programmé (seulement aspiration de données non autorisées, rétro-ingénierie, concurrence). Taille : 30 Md (GLM-4.7-Flash 30B-A3B, non écrite sur docs.z.ai). Ajouté le 2026-12-14 (décision du fondateur : 2e moteur de la famille zhipu, gratuit sans carte)."
     },
     {
+      "nom": "cf-glm",
+      "famille": "zhipu",
+      "actif": true,
+      "secours": true,
+      "url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions",
+      "cle_env": "CLOUDFLARE_API_TOKEN",
+      "modele": "@cf/zai-org/glm-4.7-flash",
+      "taille_b": 30,
+      "sujets_interdits": [],
+      "quota": {
+        "par_minute": 300,
+        "par_jour": null,
+        "verifie_le": "2026-12-14",
+        "neurones_par_jour": 10000,
+        "note": "Remplaçant de secours (résilience, décision du fondateur 2026-12-14) : placé après les moteurs principaux, il ne sert que si ceux-ci sont épuisés ou si sa famille est imposée. Partage les 10 000 neurones/jour gratuits du compte Cloudflare avec workers-ai (remise à 0 h UTC) ; coût en neurones non publié dans la grille (absent aussi de la liste des modèles payants). Ajouté le 2026-12-14 : Z.ai direct répond souvent « surchargé » (429, code 1305).",
+        "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/ + /limits/ (lues le 2026-12-14)"
+      },
+      "conditions": "Même compte et mêmes conditions que workers-ai (vérifiées le 2026-12-12) : gratuit dans le quota, s'arrête sans facturer, pas d'entraînement. Modèle absent de la liste des modèles exigeant un moyen de paiement (pricing, 2026-12-14)."
+    },
+    {
       "nom": "cf-gpt-oss",
       "famille": "openai",
       "actif": true,
@@ -185,15 +205,15 @@
       "secours": true,
       "url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions",
       "cle_env": "CLOUDFLARE_API_TOKEN",
-      "modele": "@cf/qwen/qwen3-30b-a3b-fp8",
-      "taille_b": 30,
+      "modele": "@cf/qwen/qwen3.8-27b",
+      "taille_b": 27,
       "sujets_interdits": [],
       "quota": {
         "par_minute": 300,
         "par_jour": null,
         "verifie_le": "2026-12-14",
         "neurones_par_jour": 10000,
-        "note": "Remplaçant de secours (résilience, décision du fondateur 2026-12-14) : placé après les moteurs principaux, il ne sert que si ceux-ci sont épuisés ou si sa famille est imposée. Partage les 10 000 neurones/jour gratuits du compte Cloudflare avec workers-ai (remise à 0 h UTC) ; 4 625 neurones par million envoyés, 30 475 par million reçus.",
+        "note": "Remplaçant de secours (résilience, décision du fondateur 2026-12-14) : placé après les moteurs principaux, il ne sert que si ceux-ci sont épuisés ou si sa famille est imposée. Partage les 10 000 neurones/jour gratuits du compte Cloudflare avec workers-ai (remise à 0 h UTC) ; 40 909 neurones par million envoyés, 290 909 par million reçus (cher en sortie : secours seulement). 2026-12-14 : qwen3-30b-a3b-fp8 retiré par Cloudflare le 2026-11-20 (HTTP 410).",
         "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/ + /limits/ (lues le 2026-12-14)"
       },
       "conditions": "Même compte et mêmes conditions que workers-ai (vérifiées le 2026-12-12) : gratuit dans le quota, s'arrête sans facturer, pas d'entraînement. Modèle absent de la liste des modèles exigeant un moyen de paiement (pricing, 2026-12-14)."
