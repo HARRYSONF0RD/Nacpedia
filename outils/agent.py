@@ -195,16 +195,38 @@ def _toutes_familles():
         return set(FAMILLES_VOTE)
 
 
-def lancer_en_famille(agent, entree, famille, **k):
-    """Lance l'agent sur un moteur de la famille imposée ; si elle n'est pas disponible, repli (r["repli"] = True)."""
-    autres = tuple(f for f in _toutes_familles() | set(FAMILLES_VOTE) if f and f != famille)
+# Résilience (décision du fondateur, 2026-12-14) : si une famille de vote tombe, une famille de secours (moteurs
+# Cloudflare Workers AI de remplacement, config/moteurs.json « secours ») prend son siège avant tout repli banal.
+FAMILLES_SECOURS = ("qwen", "mistral")
+
+
+def lancer_strict(agent, entree, famille, **k):
+    """Lance l'agent UNIQUEMENT sur un moteur de la famille donnée (ErreurAgent si elle n'est pas disponible)."""
+    autres = tuple(f for f in _toutes_familles() | set(FAMILLES_VOTE) | set(FAMILLES_SECOURS) if f and f != famille)
     exclues = tuple(k.pop("exclure_familles", ()) or ())
+    return agent.lancer(entree, exclure_familles=exclues + autres, **k)
+
+
+def lancer_en_famille(agent, entree, famille, **k):
+    """Lance l'agent sur un moteur de la famille imposée ; si elle n'est pas disponible, une famille de secours prend
+    sa place (r["substitut"]) ; sinon repli sur n'importe quel moteur (r["repli"] = True)."""
+    exclues = tuple(k.get("exclure_familles", ()) or ())
     try:
-        r = agent.lancer(entree, exclure_familles=exclues + autres, **k)
+        r = lancer_strict(agent, entree, famille, **k)
         return {**r, "famille_imposee": famille, "repli": False}
     except ErreurAgent:
-        r = agent.lancer(entree, exclure_familles=exclues, **k)
-        return {**r, "famille_imposee": famille, "repli": True}
+        pass
+    for sub in FAMILLES_SECOURS:
+        if sub == famille or sub in exclues:
+            continue
+        try:
+            r = lancer_strict(agent, entree, sub, **k)
+            return {**r, "famille_imposee": famille, "repli": False, "substitut": sub}
+        except ErreurAgent:
+            continue
+    k.pop("exclure_familles", None)
+    r = agent.lancer(entree, exclure_familles=exclues, **k)
+    return {**r, "famille_imposee": famille, "repli": True}
 
 
 IDENTITE_VOTE = ("\n\nTON IDENTITÉ DE VOTANT : tu juges UNIQUEMENT depuis ton rôle et tes propres critères ci-dessus, "

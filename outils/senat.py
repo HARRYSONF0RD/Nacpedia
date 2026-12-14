@@ -27,7 +27,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
-from agent import Agent, ErreurAgent, FAMILLES_VOTE, lancer_en_famille  # noqa: E402
+from agent import Agent, ErreurAgent, FAMILLES_SECOURS, FAMILLES_VOTE, lancer_strict  # noqa: E402
 import web  # noqa: E402
 
 SENATEURS = 3
@@ -113,18 +113,27 @@ def _seance(items, pages, famille_redacteur, k):
             return {it["champ"]: {"issue": "attente", "raison": raison} for it in items}
         # Arguments sans citation retrouvée dans la page de leur champ : écartés par script (rien d'inventé).
         plaidoiries[cote] = [a for a in r["sortie"]["arguments"] if a["champ"] in textes and cite(a["citation"], textes[a["champ"]])]
-    familles = [f for f in FAMILLES_SENAT if f != famille_redacteur][:SENATEURS]
+    # Chaque sénateur siège pour une famille différente, jamais celle du rédacteur. Une famille indisponible est
+    # remplacée par la suivante, puis par une famille de secours (résilience, fondateur 2026-12-14) ; jamais deux
+    # sénateurs de la même famille. Moins de SENATEURS familles disponibles = quorum non atteint = attente.
+    candidates = [f for f in FAMILLES_SENAT + FAMILLES_SECOURS if f != famille_redacteur]
     votes = {c: [] for c in textes}
-    for i, fam in enumerate(familles, 1):
-        agent = Agent("senateur", f"SÉNATEUR {i}", SENATEUR, consigne=CONSIGNE_SENATEUR, critique=True,
+    i = 0
+    for fam in candidates:
+        if i >= SENATEURS:
+            break
+        agent = Agent("senateur", f"SÉNATEUR {i + 1}", SENATEUR, consigne=CONSIGNE_SENATEUR, critique=True,
                       max_jetons=300 + 350 * len(items))
         try:
-            r = lancer_en_famille(agent, {**dossier, "plaidoirie_pour": plaidoiries["pour"],
-                                          "plaidoirie_contre": plaidoiries["contre"]}, fam, **k)
+            r = lancer_strict(agent, {**dossier, "plaidoirie_pour": plaidoiries["pour"],
+                                      "plaidoirie_contre": plaidoiries["contre"]}, fam, **k)
         except ErreurAgent as e:
             for c in votes:
-                votes[c].append({"senateur": i, "valide": False, "motif": f"indisponible : {str(e)[:150]}"})
+                votes[c].append({"senateur": None, "famille": fam, "valide": False,
+                                 "motif": f"famille indisponible, remplacée : {str(e)[:150]}"})
             continue
+        i += 1
+        r["repli"] = fam not in FAMILLES_SENAT
         vus = set()
         for v in r["sortie"]["votes"]:
             if v["champ"] not in votes or v["champ"] in vus:

@@ -330,11 +330,14 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     raise AucunMoteur("aucun moteur disponible : " + "; ".join(f"{k} = {v}" for k, v in raisons.items()))
 
 
-def tester():
-    """Essaie chaque moteur un par un avec une petite question. Code de sortie 1 si aucun ne répond."""
+def tester(alerte=False):
+    """Essaie chaque moteur un par un avec une petite question. Code de sortie 1 si aucun ne répond ; avec alerte
+    (test hebdomadaire, résilience 2026-12-14), code 1 dès qu'un moteur actif muni de sa clé ne répond plus : l'échec
+    du flux GitHub envoie alors un courriel au propriétaire (le moteur « pc », dernier recours local, est ignoré)."""
     cfg = charger_config()
     question = [{"role": "user", "content": "Réponds uniquement par le mot : OK"}]
     ok = 0
+    tombes, familles_ok = [], set()
     for m in cfg["moteurs"]:
         if not m.get("actif", True):
             print(f"- {m['nom']} : désactivé")
@@ -350,17 +353,24 @@ def tester():
             if limites:
                 print("    limites annoncées : " + ", ".join(f"{k}={v}" for k, v in sorted(limites.items())))
             ok += 1
+            familles_ok.add(m.get("famille"))
         except ErreurMoteur as e:
             print(f"- {m['nom']} ({m['modele']}) : ÉCHEC — {str(e)[:300]}")
+            if not m.get("dernier_recours"):
+                tombes.append(m["nom"])
             if e.code == 404:
                 print("    modèles disponibles : " + ", ".join(lister_modeles(m))[:1500])
-    print(f"\n{ok} moteur(s) répondent sur {len(cfg['moteurs'])}.")
+    print(f"\n{ok} moteur(s) répondent sur {len(cfg['moteurs'])}. Familles qui répondent : {', '.join(sorted(f for f in familles_ok if f))}.")
+    if alerte and tombes:
+        print(f"ALERTE : moteur(s) tombé(s) : {', '.join(tombes)}. Les remplaçants prennent le relais ; vérifier l'offre "
+              "du fournisseur (offre gratuite changée ? clé expirée ?) et mettre à jour config/moteurs.json.")
+        return 1
     return 0 if ok else 1
 
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--test":
-        sys.exit(tester())
+        sys.exit(tester(alerte="--alerte" in sys.argv))
     if len(sys.argv) > 1:
         r = demander([{"role": "user", "content": " ".join(sys.argv[1:])}])
         print(f"[{r['moteur']} / {r['modele']}]\n{r['texte']}")
