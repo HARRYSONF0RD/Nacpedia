@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-14T17:25:30+00:00",
+ "constat": {
+  "constat": [
+   {
+    "indicateur": "contenu.total",
+    "valeur": 352,
+    "phrase": "Le total des fiches présentes dans l'encyclopédie est de 352 entrées."
+   },
+   {
+    "indicateur": "contenu.beta",
+    "valeur": 265,
+    "phrase": "Le nombre de fiches au statut bêta s'élève à 265."
+   },
+   {
+    "indicateur": "signalements.ouvertes",
+    "valeur": 0,
+    "phrase": "Il n'y a actuellement aucun signalement ouvert sur GitHub."
+   },
+   {
+    "indicateur": "visites_du_depot",
+    "valeur": "indisponible",
+    "phrase": "La métrique des visites du dépôt est indisponible dans les statistiques."
+   }
+  ],
+  "pages_faibles": [],
+  "indisponible": [
+   "visites_du_depot",
+   "visites_du_site"
+  ],
+  "resume": "L'encyclopédie compte 352 fiches au total, dont une grande majorité au statut bêta (265). Aucun signalement n'est ouvert pour le moment. Les données relatives aux visites du dépôt et du site sont indisponibles."
+ },
+ "refus": []
+}

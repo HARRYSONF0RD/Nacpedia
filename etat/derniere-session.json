@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14T12:26:51+00:00",
- "jour": "jeudi",
+ "date": "2026-12-14T17:25:30+00:00",
+ "jour": "lundi",
  "mode": "reel",
  "taches": [
   {
@@ -8,17 +8,17 @@
    "resultat": "aucun agent suspendu à examiner"
   },
   {
-   "tache": "Chaîne d'une fiche",
-   "resultat": "Badis badis : abandon (controleurs) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)"
+   "tache": "Constat de CLIO",
+   "resultat": "constat de CLIO écrit"
   },
   {
-   "tache": "Publication en bêta (IRIS)",
-   "resultat": "aucun brouillon prêt à publier"
+   "tache": "Idées des agents (dont amendements)",
+   "resultat": "Gardien bien-être : reçue; Idéateur Contenu : refusée; Idéateur Formats : reçue; Idéateur Tendances : refusée; Planificateur : refusée; Évaluateur : reçue; Extracteur : refusée; Rédacteur : reçue"
   }
  ],
  "etat": "terminée",
- "requetes": 35,
- "jetons": 109317,
+ "requetes": 9,
+ "jetons": 18047,
  "budget": 40,
- "minutes": 21.7
+ "minutes": 1.2
 }

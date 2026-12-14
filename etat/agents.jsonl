@@ -187,3 +187,12 @@
 {"date": "2026-12-14T12:46:32+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 1686, "reussi": true}
 {"date": "2026-12-14T12:47:32+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 2315, "reussi": true}
 {"date": "2026-12-14T12:48:32+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "groq", "famille": "openai", "essais": 1, "jetons": 1631, "reussi": true}
+{"date": "2026-12-14T17:25:32+00:00", "agent": "CLIO", "fonction": "analyste", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1659, "reussi": true}
+{"date": "2026-12-14T17:25:48+00:00", "agent": "ASCLÉPIOS", "fonction": "gardien", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2298, "reussi": true}
+{"date": "2026-12-14T17:25:52+00:00", "agent": "CALLIOPE", "fonction": "ideateur-contenu", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1742, "reussi": true}
+{"date": "2026-12-14T17:25:58+00:00", "agent": "THALIE", "fonction": "ideateur-formats", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1775, "reussi": true}
+{"date": "2026-12-14T17:26:15+00:00", "agent": "URANIE", "fonction": "ideateur-tendances", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1764, "reussi": true}
+{"date": "2026-12-14T17:26:21+00:00", "agent": "CHRONOS", "fonction": "planificateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1803, "reussi": true}
+{"date": "2026-12-14T17:26:29+00:00", "agent": "THÉMIS", "fonction": "evaluateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1995, "reussi": true}
+{"date": "2026-12-14T17:26:38+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2035, "reussi": true}
+{"date": "2026-12-14T17:26:44+00:00", "agent": "CADMOS", "fonction": "redacteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2976, "reussi": true}
