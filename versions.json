@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.16.3",
+    "date": "2026-12-14",
+    "items": [
+      {
+        "pour": "public",
+        "texte": "Sur téléphone, les pages « Qui a fait quoi » et « Bilan de la nuit » s'affichent toujours dans leur dernière version (elles ne restaient plus bloquées sur l'ancienne mise en page jusqu'au bouton « Mettre à jour »)."
+      },
+      {
+        "pour": "public",
+        "texte": "Page « Comment fonctionne Nacpedia » corrigée pour dire exactement ce qui existe : 35 agents IA (et non 26), équipe encore en phase d'essai, revérification hebdomadaire et taux d'erreur publié marqués comme prévus."
+      }
+    ]
+  },
+  {
     "version": "1.16.2",
     "date": "2026-12-14",
     "items": [

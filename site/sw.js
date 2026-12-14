@@ -13,6 +13,10 @@ const rel = (p) => p.startsWith(RACINE) ? p.slice(RACINE.length) : null;
 const COQUE = /\.(html|js|css|webmanifest|png|svg|woff2)$|^$|^images\//;
 const FICHE = /^donnees\/(poisson|plantes|terrarium|invertebres|amphibiens|mammiferes|oiseaux)\.json$/;
 const PHOTO = /^(photos|vignettes)\//;
+// Pages vivantes (journal « Qui a fait quoi », bilan de la nuit) et leurs fichiers propres : réseau d'abord, copie de
+// l'appareil seulement hors ligne. Sans cela, un téléphone gardait l'ancienne mise en page jusqu'au clic sur
+// « Mettre à jour » alors que les données, elles, étaient récentes (2026-12-14).
+const VIVANT = /^(journal|bilan-nuit)(\.html)?$|^conseil\.(js|css)$/;
 
 // Coque complète du site (toutes les pages et leurs scripts / styles) stockée dès l'installation de cette version :
 // sans cela seules les pages déjà visitées s'ouvriraient hors connexion.
@@ -46,6 +50,20 @@ self.addEventListener('message', (e) => {
 // Coque du site (pages, scripts, styles, polices) : la version installée avec ce service worker est servie directement depuis
 // l'appareil. Une nouvelle version du site = un nouveau service worker, appliqué au clic sur « Mettre à jour » (pwa.js).
 // Le site accepte des adresses sans « .html » (…/wiki-reptiles) : on retrouve la page quelle que soit l'écriture du lien.
+async function vivant(req, chemin) {
+  const c = await caches.open(CACHE);
+  try {
+    const r = await fetch(req, { cache: 'no-cache' });
+    if (r.ok && r.type === 'basic' && !r.redirected) c.put(req, r.clone()).catch(() => {});
+    return r;
+  } catch (err) {
+    const cle = chemin.replace(/\.html$/, '');
+    const rep = await c.match(req, { ignoreSearch: true, ignoreVary: true })
+      || await c.match(new URL(/\.(js|css)$/.test(cle) ? cle : cle + '.html', self.location).href, { ignoreVary: true });
+    return rep || coque(req, null, chemin);
+  }
+}
+
 async function coque(req, url, chemin) {
   const c = await caches.open(CACHE);
   let rep = await c.match(req, { ignoreSearch: true, ignoreVary: true });
@@ -75,5 +93,6 @@ self.addEventListener('fetch', (e) => {
   if (FICHE.test(chemin) || PHOTO.test(chemin)) return; // fiches et photos : réseau + cache normal du navigateur
   if (chemin.startsWith('fiches/') || chemin === 'sitemap.xml') return; // pages statiques des fiches (moteurs de recherche, liens partagés) : réseau
   if (req.mode !== 'navigate' && !COQUE.test(chemin)) return;
+  if (VIVANT.test(chemin)) { e.respondWith(vivant(req, chemin)); return; }
   e.respondWith(coque(req, url, chemin));
 });

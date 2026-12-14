@@ -111,6 +111,23 @@
       "conditions": "Vérifiées le 2026-12-12 : 10 000 neurones/jour gratuits, s'arrête sans facturer, pas d'entraînement."
     },
     {
+      "nom": "openrouter-glm",
+      "famille": "zhipu",
+      "actif": true,
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "cle_env": "OPENROUTER_API_KEY",
+      "modele": "z-ai/glm-5.3:free",
+      "taille_b": 744,
+      "sujets_interdits": [],
+      "quota": {
+        "par_minute": 20,
+        "par_jour": 50,
+        "verifie_le": "2026-12-14",
+        "source": "https://openrouter.ai/docs/api-reference/limits (modèles « :free » sans crédits achetés : 20 requêtes/min, 50 requêtes/jour)"
+      },
+      "conditions": "Vérifiées le 2026-12-14 : compte gratuit sans carte ; API faite pour l'usage programmé (les conditions interdisent seulement d'aspirer le site, de revendre l'accès ou de contourner les limites). Le fournisseur d'un modèle gratuit peut garder les demandes : contenu public seulement. Taille : 744 Md de paramètres publiés pour GLM-5, non republiée pour 5.3. Ajouté le 2026-12-14 (décision du fondateur : moteur d'une famille nouvelle pour les contrôles croisés)."
+    },
+    {
       "nom": "mistral",
       "famille": "mistral",
       "actif": false,
