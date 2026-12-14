@@ -92,6 +92,20 @@
    "date": "2026-12-14",
    "manques": [
     {
+     "champ": "comportement.tailleGroupe",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "caracteristiques.esperanceDeVie",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
      "champ": "caracteristiques.zoneDeNage",
      "organismes": [
       "fishipedia.fr"
@@ -99,18 +113,32 @@
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
     },
     {
-     "champ": "comportement.sociabilite",
-     "organismes": [
-      "aquaristatlas.com"
-     ],
-     "motif": "appui insuffisant : aquaristatlas.com (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "comportement.tailleGroupe",
+     "champ": "parametresEau.volumeMinimum",
      "organismes": [
       "fishipedia.fr"
      ],
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "parametresEau.dimensionsBacMin",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "amenagement",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
     }
    ]
   }
