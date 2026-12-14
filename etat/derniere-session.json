@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14T17:50:11+00:00",
- "jour": "lundi",
+ "date": "2026-12-14T17:52:55+00:00",
+ "jour": "jeudi",
  "mode": "reel",
  "taches": [
   {
@@ -8,17 +8,17 @@
    "resultat": "aucun agent suspendu à examiner"
   },
   {
-   "tache": "Constat de CLIO",
-   "resultat": "constat de CLIO écrit"
+   "tache": "Chaîne d'une fiche",
+   "resultat": "rien à faire : aucune espèce en attente (config/session.json, « fiches_a_ecrire »)"
   },
   {
-   "tache": "Idées des agents (dont amendements)",
-   "resultat": "Photographe : refusée; Architecte : reçue; Développeur : reçue; Designer : reçue; Animateur : refusée; Optimiseur : refusée; Vérificateur : refusée; Détecteur : refusée"
+   "tache": "Publication en bêta (IRIS)",
+   "resultat": "aucun brouillon prêt à publier"
   }
  ],
  "etat": "terminée",
- "requetes": 9,
- "jetons": 23865,
+ "requetes": 0,
+ "jetons": 0,
  "budget": 40,
- "minutes": 1.2
+ "minutes": 0.0
 }
