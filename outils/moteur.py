@@ -118,6 +118,27 @@ def plafond_jetons(moteur, marges):
     return max(1, int(tpm * marges["par_minute"])) if tpm else None
 
 
+BUDGET_DEFAUT = 3400  # taille de paquet quand aucun moteur disponible n'a de limite connue (2026-12-14)
+MARGE_RENVOI = 600    # place gardée dans chaque paquet pour un nouvel essai (erreurs renvoyées au moteur)
+
+
+def budget_jetons(sujet=None, critique=False, exclure_familles=(), vision=False):
+    """Contrôle du flux par l'Aiguilleur (décision du fondateur, 2026-12-14) : taille de requête (jetons estimés,
+    réponse comprise) que les agents ne doivent pas dépasser, d'après les moteurs disponibles MAINTENANT pour cette
+    question. = la plus grande limite par minute parmi les moteurs en ligne disponibles, moins MARGE_RENVOI ; aucun
+    moteur à limite connue = BUDGET_DEFAUT. Un agent dont la demande dépasse ce budget l'envoie en petits paquets."""
+    cfg = charger_config()
+    marges, q = cfg["marges"], charger_quotas()
+    connus = []
+    for m in cfg["moteurs"]:
+        if m.get("dernier_recours") or disponible(m, marges, etat(q, m["nom"]), sujet, critique, exclure_familles, vision, 0):
+            continue
+        pt = plafond_jetons(m, marges)
+        if pt:
+            connus.append(pt)
+    return max(connus) - MARGE_RENVOI if connus else BUDGET_DEFAUT
+
+
 def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=False, estimation=0):
     """Renvoie None si utilisable, sinon la raison (en français)."""
     if not moteur.get("actif", True):

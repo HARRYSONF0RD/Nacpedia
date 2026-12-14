@@ -114,33 +114,24 @@ class TestControleurs(unittest.TestCase):
         self.assertTrue(any("non vérifié" in x for x in r["raisons"]))
 
 
-class TestLotsControleurs(unittest.TestCase):
-    """2026-12-14 (essai n°9) : contrôleurs découpés en lots sous 4 000 jetons ; un lot sans réponse bloque ses champs."""
-    def test_lots_sous_la_limite(self):
-        import moteur
-        champs = [{"champ": f"c{i}", "valeur": "x" * 200, "faits": [{"valeur": "v", "extrait": "y" * 300, "source": "https://a.org", "rang": "A"}] * 3}
-                  for i in range(12)]
-        lots = c._lots(c.VERIFICATEUR, champs, lambda l: {"champs": l})
-        self.assertGreater(len(lots), 1)
-        self.assertEqual(sum(len(l) for l in lots), 12)
-        for l in lots:
-            a = c._agent_pour(c.VERIFICATEUR, len(l))
-            self.assertLessEqual(moteur.estimer_jetons(a.messages({"champs": l}), a.max_jetons), 4000)
-
-    def test_lot_en_echec(self):
-        appels = []
+class TestPaquetsControleurs(unittest.TestCase):
+    """2026-12-14 (essai n°9) : contrôleurs en paquets décidés par l'Aiguilleur ; un paquet sans réponse bloque ses champs."""
+    def test_paquet_sans_reponse(self):
+        champs = [{"champ": f"c{i}", "valeur": "x" * 200, "faits": [{"valeur": "v", "extrait": "y" * 300}] * 3} for i in range(12)]
         def demander(messages, **k):
-            appels.append(1)
-            if "c0" in messages[-1]["content"]:
+            if '"c0"' in messages[-1]["content"]:
                 raise c.ErreurAgent("panne")
-            return {"texte": json.dumps({"verdicts": []}), "moteur": "faux", "famille": "openai", "jetons": 1}
+            noms = [x["champ"] for x in json.loads(messages[-1]["content"].split("\n", 1)[1].rsplit("\n", 1)[0])["champs"]]
+            return {"texte": json.dumps({"verdicts": [{"champ": n, "verdict": "confirmée", "raison": "conforme"} for n in noms]}),
+                    "moteur": "faux", "famille": "openai", "jetons": 1}
         with tempfile.TemporaryDirectory() as d:
-            res = c._par_lots(c.VERIFICATEUR, [{"champ": "c0"}, {"champ": "c1" + "z" * 9000}], lambda l: {"champs": l},
-                              ["google"], demander=demander, racine=d)
-        self.assertEqual(len(res), 2)
-        raisons = c._indisponible("ALÉTHEIA", res, lambda lot: ", ".join(x["champ"][:2] for x in lot))
+            r = c.VERIFICATEUR.lancer({"champs": champs}, exclure_familles=["google"], demander=demander, racine=d,
+                                      budget=3400, partiel=True)
+        self.assertGreater(len(r["lots"]), 1)
+        raisons = c._indisponible("ALÉTHEIA", r, lambda els: ", ".join(x["champ"] for x in els))
         self.assertEqual(len(raisons), 1)
         self.assertIn("indisponible pour c0", raisons[0])
+        self.assertEqual(len(r["sortie"]["verdicts"]) + len(r["lots"][0]["elements"]), 12)
 
 
 if __name__ == "__main__":

@@ -16,9 +16,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
-import copy
 from agent import Agent, ErreurAgent  # noqa: E402
-import moteur  # noqa: E402
 import validateur  # noqa: E402
 import web  # noqa: E402
 
@@ -35,7 +33,8 @@ VERIFICATEUR = Agent("verificateur", "ALÉTHEIA", {
         "type": "object", "required": ["champ", "verdict", "raison"],
         "properties": {"champ": TEXTE, "verdict": {"enum": ["confirmée", "démentie", "invérifiable"]},
                        "raison": {"type": "string", "minLength": 5, "maxLength": 400},
-                       "citation": {"type": ["string", "null"], "maxLength": 300}}}}}}, critique=True)
+                       "citation": {"type": ["string", "null"], "maxLength": 300}}}}}}, critique=True,
+    decoupe={"entree": "champs", "sortie": "verdicts"})
 
 DETECTEUR = Agent("detecteur", "LYNCÉE", {
     "type": "object", "required": ["anomalies"], "additionalProperties": False,
@@ -43,7 +42,7 @@ DETECTEUR = Agent("detecteur", "LYNCÉE", {
         "type": "object", "required": ["champ", "type", "gravite", "detail"],
         "properties": {"champ": TEXTE, "type": {"enum": ["contradiction", "ton", "filtre", "valeur", "autre"]},
                        "gravite": GRAVITE, "detail": TEXTE, "citation": {"type": ["string", "null"], "maxLength": 300}}}}}},
-    critique=True)
+    critique=True, decoupe={"entree": "fiche", "sortie": "anomalies", "toujours": ["nomScientifique"]})
 
 GARDIEN = Agent("gardien", "ASCLÉPIOS", {
     "type": "object", "required": ["alertes"], "additionalProperties": False,
@@ -51,7 +50,7 @@ GARDIEN = Agent("gardien", "ASCLÉPIOS", {
         "type": "object", "required": ["champ", "type", "gravite", "detail"],
         "properties": {"champ": TEXTE, "type": {"enum": ["danger", "dose", "veterinaire", "legalite", "terrarium-general", "autre"]},
                        "gravite": GRAVITE, "detail": TEXTE, "citation": {"type": ["string", "null"], "maxLength": 300}}}}}},
-    sujet="sante", critique=True)
+    sujet="sante", critique=True, decoupe={"entree": "fiche", "sortie": "alertes", "toujours": ["nomScientifique"]})
 
 # Doses et traitements : jamais dans une fiche (renvoi vétérinaire). Script, sans IA.
 DOSE = re.compile(r"\b\d+([.,]\d+)?\s*(mg|µg|ug|ml|mL|g|gouttes?|UI)\s*(/|par)\s*(kg|l|litre|jour|animal|individu)\b", re.I)
@@ -138,51 +137,9 @@ def _ecart_photo(e):
     return e.code in ("B13", "B14", "B15") or (e.code in ("B01", "B02") and e.message.rstrip().endswith((": image", ": photosSecondaires")))
 
 
-# Petits lots (2026-12-14) : l'essai n°9 a vu les trois contrôleurs sans moteur (requêtes de 5 000 à 7 200 jetons, Groq
-# limité à 4 000 par minute après la marge). Chaque requête est découpée pour rester sous BUDGET_LOT jetons estimés,
-# réponse comprise (la place réservée à la réponse suit la taille du lot, au moins REPONSE_MIN).
-BUDGET_LOT = 3800
-REPONSE_MIN = 1024
-
-
-def _agent_pour(agent, n):
-    a = copy.copy(agent)
-    a.max_jetons = min(agent.max_jetons, max(REPONSE_MIN, 300 + 250 * n))
-    return a
-
-
-def _lots(agent, elements, entree, budget=BUDGET_LOT):
-    """Regroupe les éléments dans l'ordre en lots dont la requête estimée reste sous le budget ; un élément trop gros
-    à lui seul forme son propre lot (le moteur décidera)."""
-    lots, cur = [], []
-    for e in elements:
-        essai = cur + [e]
-        a = _agent_pour(agent, len(essai))
-        if cur and moteur.estimer_jetons(a.messages(entree(essai)), a.max_jetons) > budget:
-            lots.append(cur)
-            cur = [e]
-        else:
-            cur = essai
-    return lots + ([cur] if cur else [])
-
-
-def _par_lots(agent, elements, entree, exclure, **k):
-    """Lance l'agent lot par lot. Renvoie [(lot, résultat ou None, erreur ou None)] ; un lot en échec n'arrête pas les autres."""
-    sortie = []
-    for lot in _lots(agent, elements, entree):
-        try:
-            sortie.append((lot, _agent_pour(agent, len(lot)).lancer(entree(lot), exclure_familles=exclure, **k), None))
-        except ErreurAgent as e:
-            sortie.append((lot, None, e))
-    return sortie
-
-
-def _indisponible(nom, resultats, decrire):
-    """Raisons bloquantes pour les lots sans réponse (tous en échec = une seule raison, comme avant les lots)."""
-    echecs = [(lot, e) for lot, r, e in resultats if e is not None]
-    if echecs and len(echecs) == len(resultats):
-        return [f"{nom} indisponible : {echecs[-1][1]}"]
-    return [f"{nom} indisponible pour {decrire(lot)} : {str(e)[:200]}" for lot, e in echecs]
+def _indisponible(nom, r, decrire):
+    """Paquets sans réponse (contrôle du flux par l'Aiguilleur, 2026-12-14) : raisons bloquantes pour leurs éléments."""
+    return [f"{nom} indisponible pour {decrire(l['elements'] or [])} : {l['erreur'][:200]}" for l in r.get("lots") or [] if l["erreur"]]
 
 
 def _bloquantes(liste):
@@ -219,17 +176,14 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
                          for i in a["faits"] if i in par_fait]} for a in appuis]
     verdicts, anomalies, alertes_ia, contre, sans_preuve, refus = [], [], [], [], [], list(orphelins) + preuves_faibles
     try:
-        res = _par_lots(VERIFICATEUR, champs, lambda l: {"champs": l}, exclure, **k)
+        r1 = VERIFICATEUR.lancer({"champs": champs}, exclure_familles=exclure, partiel=True, **k)
+        noms = {x["champ"] for x in champs}
+        verdicts = [v for v in r1["sortie"]["verdicts"] if v["champ"] in noms]  # rien hors des champs envoyés
         famille_de = {}
-        for lot, r1, _ in res:
-            if r1 is None:
-                continue
-            noms = {x["champ"] for x in lot}
-            vs = [v for v in r1["sortie"]["verdicts"] if v["champ"] in noms]  # rien hors du lot
-            verdicts += vs
-            famille_de.update({v["champ"]: r1.get("famille") for v in vs})
-        raisons += _indisponible("ALÉTHEIA", res, lambda lot: ", ".join(x["champ"] for x in lot))
-        sans_avis = {x["champ"] for lot, r, _ in res if r is None for x in lot}
+        for l in r1.get("lots") or [{"elements": champs, "famille": r1.get("famille"), "erreur": None}]:
+            famille_de.update({x["champ"]: l["famille"] for x in l["elements"] or [] if not l["erreur"]})
+        raisons += _indisponible("ALÉTHEIA", r1, lambda els: ", ".join(x["champ"] for x in els))
+        sans_avis = {x["champ"] for l in r1.get("lots") or [] if l["erreur"] for x in l["elements"] or []}
         oublies = {a["champ"] for a in appuis} - {v["champ"] for v in verdicts} - sans_avis
         raisons += [f"ALÉTHEIA : {c} non vérifié" for c in sorted(oublies)]
         refus += sorted(oublies)
@@ -275,22 +229,23 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
             if nombres and all(n in extraits for n in nombres):
                 return False
         return True
-    # Fiche découpée par champs de premier niveau (le nom scientifique est rappelé dans chaque lot).
-    parties = [(c, v) for c, v in fiche.items() if c != "nomScientifique"]
-    def morceau(lot):
-        return {"fichier": fichier, "fiche": {"nomScientifique": fiche.get("nomScientifique"), **dict(lot)}}
-    def decrire(lot):
-        return ", ".join(c for c, _ in lot)
-    res = _par_lots(DETECTEUR, parties, morceau, exclure, **k)
-    anomalies = [a for _, r, _ in res if r for a in r["sortie"]["anomalies"]]
-    for a in _bloquantes(anomalies):
-        (raisons if prouvee(a) else sans_preuve).append(f"LYNCÉE : {a['champ']} ({a['type']}) {a['detail']}")
-    raisons += _indisponible("LYNCÉE", res, decrire)
-    res = _par_lots(GARDIEN, parties, morceau, exclure, **k)
-    alertes_ia = [a for _, r, _ in res if r for a in r["sortie"]["alertes"]]
-    for a in _bloquantes(alertes_ia):
-        (raisons if prouvee(a) else sans_preuve).append(f"ASCLÉPIOS : {a['champ']} ({a['type']}) {a['detail']}")
-    raisons += _indisponible("ASCLÉPIOS", res, decrire)
+    decrire = lambda els: ", ".join(c for c, _ in els)  # noqa: E731
+    try:
+        r = DETECTEUR.lancer({"fichier": fichier, "fiche": fiche}, exclure_familles=exclure, partiel=True, **k)
+        anomalies = r["sortie"]["anomalies"]
+        for a in _bloquantes(anomalies):
+            (raisons if prouvee(a) else sans_preuve).append(f"LYNCÉE : {a['champ']} ({a['type']}) {a['detail']}")
+        raisons += _indisponible("LYNCÉE", r, decrire)
+    except ErreurAgent as e:
+        raisons.append(f"LYNCÉE indisponible : {e}")
+    try:
+        r = GARDIEN.lancer({"fichier": fichier, "fiche": fiche}, exclure_familles=exclure, partiel=True, **k)
+        alertes_ia = r["sortie"]["alertes"]
+        for a in _bloquantes(alertes_ia):
+            (raisons if prouvee(a) else sans_preuve).append(f"ASCLÉPIOS : {a['champ']} ({a['type']}) {a['detail']}")
+        raisons += _indisponible("ASCLÉPIOS", r, decrire)
+    except ErreurAgent as e:
+        raisons.append(f"ASCLÉPIOS indisponible : {e}")
     return {"bloque": bool(raisons), "raisons": raisons, "verdicts": verdicts, "contre_expertise": contre,
             "anomalies": anomalies, "alertes": alertes + alertes_ia, "orphelins": orphelins, "sans_preuve": sans_preuve,
             "refus": refus}  # champs refusés par ALÉTHEIA : réparables par la chaîne (retirés, jamais publiés)

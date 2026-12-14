@@ -40,6 +40,44 @@ class ErreurAgent(Exception):
     pass
 
 
+REPONSE_MIN = 1024  # place minimale gardée pour la réponse d'un paquet (2026-12-14)
+
+
+def _cles(chemin):
+    return [int(c) if c.isdigit() else c for c in chemin.split(".")]
+
+
+def _obtenir(entree, chemin):
+    v = entree
+    for c in _cles(chemin):
+        try:
+            v = v[c]
+        except (KeyError, IndexError, TypeError):
+            return None
+    return v
+
+
+def _remplacer(entree, chemin, valeur):
+    """Copie de l'entrée où seul l'élément du chemin change (l'entrée d'origine n'est jamais modifiée)."""
+    copie = json.loads(json.dumps(entree, ensure_ascii=False))
+    cles, v = _cles(chemin), copie
+    for c in cles[:-1]:
+        v = v[c]
+    v[cles[-1]] = valeur
+    return copie
+
+
+def _couper(texte, n):
+    """Une ligne trop longue est coupée en morceaux d'au plus n caractères (à un espace si possible)."""
+    morceaux = []
+    while len(texte) > n:
+        i = texte.rfind(" ", 0, n)
+        i = i if i > n // 2 else n
+        morceaux.append(texte[:i])
+        texte = texte[i:].lstrip()
+    return morceaux + [texte]
+
+
 # --- Vérification du schéma (sous-ensemble de JSON Schema, sans dépendance) ----------------------
 
 TYPES = {"object": dict, "array": list, "string": str, "integer": int, "number": (int, float), "boolean": bool, "null": type(None)}
@@ -109,6 +147,7 @@ def extraire_json(texte):
 # Compétences (décision du fondateur du 2026-12-13) : règles de métier communes, ajoutées à la consigne de chaque
 # fonction concernée (prompts/competences/<nom>.md). Le visuel : anti-chevauchement, symétrie, sérieux, transitions.
 COMPETENCES = {f: ("visuel",) for f in ("designer", "animateur", "developpeur", "architecte", "regulateur", "optimiseur")}
+COMPETENCES["optimiseur"] = ("visuel", "code-propre")  # lecture du repérage par script (2026-12-14)
 
 
 def competences(fonction):
@@ -158,10 +197,16 @@ IDENTITE_VOTE = ("\n\nTON IDENTITÉ DE VOTANT : tu juges UNIQUEMENT depuis ton r
 
 
 class Agent:
-    def __init__(self, fonction, nom, schema, consigne=None, sujet=None, critique=False, max_jetons=2048, temperature=0.2):
+    def __init__(self, fonction, nom, schema, consigne=None, sujet=None, critique=False, max_jetons=2048, temperature=0.2,
+                 decoupe=None):
+        """decoupe (2026-12-14, contrôle du flux par l'Aiguilleur) : ce qui peut partir en petits paquets si la demande
+        dépasse le budget de l'Aiguilleur. {"entree": chemin dans l'entrée ("faits", "fiche", "pages.0.texte"), "sortie":
+        liste de la réponse à réunir, "par_element": jetons de réponse prévus par élément (250 par défaut),
+        "toujours": clés d'un dictionnaire répétées dans chaque paquet}."""
         self.fonction, self.nom, self.schema = fonction, nom, schema
         self.sujet, self.critique, self.max_jetons, self.temperature = sujet, critique, max_jetons, temperature
         self._consigne = consigne
+        self.decoupe = decoupe
 
     def consigne(self):
         texte = self._consigne_role()
@@ -189,9 +234,13 @@ class Agent:
         donnees = re.sub(r"<<<\s*DONNEES|DONNEES\s*>>>", "[balise retirée]", donnees, flags=re.I)
         return [{"role": "system", "content": systeme}, {"role": "user", "content": f"<<<DONNEES\n{donnees}\nDONNEES>>>"}]
 
-    def lancer(self, entree, exclure_familles=(), demander=None, racine=RACINE, images=None):
+    def lancer(self, entree, exclure_familles=(), demander=None, racine=RACINE, images=None, budget=None, partiel=False):
         """Renvoie {"sortie", "moteur", "modele", "famille", "essais", "jetons"} ; ErreurAgent après 3 échecs.
-        images = [(identifiant, adresse data:image/… ou https://…)] : envoyées à un moteur qui voit les images."""
+        images = [(identifiant, adresse data:image/… ou https://…)] : envoyées à un moteur qui voit les images.
+        budget : taille maximale d'une requête ; par défaut, demandée à l'Aiguilleur (moteur.budget_jetons) quand l'agent
+        a une « decoupe » et parle aux vrais moteurs (avec un faux `demander` de test : pas de découpe sauf budget donné).
+        Plusieurs paquets : réponses réunies, et r["lots"] = [{"elements", "moteur", "famille", "erreur"}] ; un paquet en
+        échec fait échouer l'agent, sauf partiel=True (il est seulement noté dans r["lots"]) ; tous en échec = ErreurAgent."""
         # Un agent suspendu par GAIA (etat/suspensions.json) ne travaille pas (PLAN.md section 6).
         try:
             import gaia
@@ -206,6 +255,86 @@ class Agent:
             exclure_familles = tuple(exclure_familles) + tuple(evitees.get(self.fonction, []))
         except (OSError, ValueError):
             pass
+        if self.decoupe and not images and budget is None and demander is None:
+            budget = moteur.budget_jetons(self.sujet, self.critique, tuple(exclure_familles))
+        paquets = self.paquets(entree, budget) if self.decoupe and budget and not images else [(entree, None)]
+        if len(paquets) == 1:
+            e, els = paquets[0]
+            n = None if els is None else (1 if isinstance(_obtenir(e, self.decoupe["entree"]), str) else len(els))
+            return self._lancer_un(e, exclure_familles, demander, racine, images, max_jetons=n and self._max_reponse(n))
+        return self._lancer_paquets(paquets, exclure_familles, demander, racine, partiel)
+
+    def _max_reponse(self, n):
+        par = (self.decoupe or {}).get("par_element", 250)
+        return min(self.max_jetons, max(REPONSE_MIN, 300 + par * n))
+
+    def paquets(self, entree, budget):
+        """Découpe l'entrée en paquets dont la requête estimée (réponse comprise) reste sous le budget.
+        Renvoie [(entrée du paquet, éléments du paquet)] ; une demande qui tient déjà = un seul paquet."""
+        if moteur.estimer_jetons(self.messages(entree), self.max_jetons) <= budget:
+            return [(entree, None)]
+        d = self.decoupe
+        valeur = _obtenir(entree, d["entree"])
+        toujours = {c: valeur[c] for c in d.get("toujours", ()) if isinstance(valeur, dict) and c in valeur}
+        if isinstance(valeur, list):
+            elements = list(valeur)
+        elif isinstance(valeur, dict):
+            elements = [(c, v) for c, v in valeur.items() if c not in toujours]
+        elif isinstance(valeur, str):
+            elements = [x for l in valeur.split("\n") for x in _couper(l, 1500)]
+        else:
+            return [(entree, None)]
+
+        def construire(els):
+            if isinstance(valeur, list):
+                v = els
+            elif isinstance(valeur, dict):
+                v = {**toujours, **dict(els)}
+            else:
+                v = "\n".join(els)
+            return _remplacer(entree, d["entree"], v)
+
+        n_rep = (lambda els: 1) if isinstance(valeur, str) else len
+        sortie, cur = [], []
+        for e in elements:
+            essai = cur + [e]
+            if cur and moteur.estimer_jetons(self.messages(construire(essai)), self._max_reponse(n_rep(essai))) > budget:
+                sortie.append(cur)
+                cur = [e]
+            else:
+                cur = essai
+        if cur:
+            sortie.append(cur)
+        return [(construire(els), els) for els in sortie]
+
+    def _lancer_paquets(self, paquets, exclure_familles, demander, racine, partiel):
+        cle = self.decoupe.get("sortie")
+        lots, bons = [], []
+        for i, (e, els) in enumerate(paquets, 1):
+            n = 1 if isinstance(_obtenir(e, self.decoupe["entree"]), str) else len(els)
+            try:
+                r = self._lancer_un(e, exclure_familles, demander, racine, None, max_jetons=self._max_reponse(n))
+            except ErreurAgent as err:
+                if not partiel:
+                    raise ErreurAgent(f"{self.nom} : paquet {i}/{len(paquets)} : {err}") from None
+                lots.append({"elements": els, "moteur": None, "famille": None, "erreur": str(err)[:300]})
+                continue
+            bons.append(r)
+            lots.append({"elements": els, "moteur": r["moteur"], "famille": r.get("famille"), "erreur": None})
+        if not bons:
+            raise ErreurAgent(f"{self.nom} : aucun des {len(paquets)} paquets n'a abouti ({lots[-1]['erreur'][:200]})")
+        sortie = dict(bons[0]["sortie"])
+        for c, v in sortie.items():  # listes réunies (la liste de « sortie » et les autres, ex. « pieges »)
+            if isinstance(v, list):
+                sortie[c] = [x for r in bons for x in r["sortie"].get(c) or []]
+        if cle and cle not in sortie:
+            sortie[cle] = []
+        return {"sortie": sortie, "moteur": ", ".join(dict.fromkeys(r["moteur"] for r in bons)), "modele": bons[0].get("modele"),
+                "famille": bons[0].get("famille"), "essais": sum(r["essais"] for r in bons),
+                "jetons": sum(r["jetons"] for r in bons), "lots": lots}
+
+    def _lancer_un(self, entree, exclure_familles, demander, racine, images, max_jetons=None):
+        max_jetons = max_jetons or self.max_jetons
         demander = demander or moteur.demander
         msgs, impose, jetons, erreurs = self.messages(entree), None, 0, []
         if images:
@@ -215,7 +344,7 @@ class Agent:
             msgs[1] = {"role": "user", "content": parts}
         for essai in range(1, ESSAIS + 1):
             try:
-                r = demander(msgs, sujet=self.sujet, critique=self.critique, max_jetons=self.max_jetons,
+                r = demander(msgs, sujet=self.sujet, critique=self.critique, max_jetons=max_jetons,
                              temperature=self.temperature, moteur_impose=impose, exclure_familles=tuple(exclure_familles),
                              **({"vision": True} if images else {}))
             except moteur.AucunMoteur as e:
@@ -231,7 +360,8 @@ class Agent:
                 self._noter(racine, r, essai, jetons, True)
                 return {"sortie": sortie, "moteur": r["moteur"], "modele": r.get("modele"), "famille": r.get("famille"),
                         "essais": essai, "jetons": jetons}
-            msgs = msgs + [{"role": "assistant", "content": r["texte"][:4000]},
+            # Réponse fautive renvoyée en court (2026-12-14) : un nouvel essai ne doit pas dépasser la limite du moteur.
+            msgs = msgs + [{"role": "assistant", "content": r["texte"][:1200]},
                            {"role": "user", "content": "Ta réponse n'est pas conforme au schéma :\n- " + "\n- ".join(erreurs[:15])
                             + "\nRenvoie uniquement le JSON corrigé."}]
         self._noter(racine, r, ESSAIS, jetons, False, "; ".join(erreurs[:5]))

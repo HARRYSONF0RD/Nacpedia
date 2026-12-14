@@ -4,6 +4,7 @@ import re
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "outils"))
@@ -170,6 +171,81 @@ class TestChaine(unittest.TestCase):
             self.assertGreater(len(a.consigne()), 200, a.fonction)
 
 
+class TestPaquets(unittest.TestCase):
+    """Contrôle du flux par l'Aiguilleur (2026-12-14) : une demande trop grosse part en petits paquets."""
+    def faux(self, cle, panne=None):
+        tailles = []
+        def demander(messages, **k):
+            tailles.append(moteur.estimer_jetons(messages, k["max_jetons"]))
+            if panne and panne in messages[-1]["content"]:
+                raise agent.ErreurAgent("panne")
+            return {"texte": json.dumps({cle: [{"id": "x"}], "autre": "a"}), "moteur": "m", "famille": "f", "jetons": 2}
+        demander.tailles = tailles
+        return demander
+
+    def agent(self, decoupe):
+        return agent.Agent("test", "TEST", {"type": "object"}, consigne="Consigne courte.", max_jetons=2048, decoupe=decoupe)
+
+    def test_liste(self):
+        a = self.agent({"entree": "faits", "sortie": "verifs"})
+        d = self.faux("verifs")
+        with tempfile.TemporaryDirectory() as dd:
+            r = a.lancer({"faits": ["x" * 900] * 20}, demander=d, racine=dd, budget=3400)
+        self.assertGreater(len(r["lots"]), 1)
+        self.assertTrue(all(n <= 3400 for n in d.tailles))
+        self.assertEqual(len(r["sortie"]["verifs"]), len(r["lots"]))  # réponses réunies
+        self.assertEqual(sum(len(l["elements"]) for l in r["lots"]), 20)
+
+    def test_petite_demande_un_seul_envoi(self):
+        a = self.agent({"entree": "faits", "sortie": "verifs"})
+        d = self.faux("verifs")
+        with tempfile.TemporaryDirectory() as dd:
+            r = a.lancer({"faits": ["court"]}, demander=d, racine=dd, budget=3400)
+        self.assertEqual(len(d.tailles), 1)
+        self.assertNotIn("lots", r)
+
+    def test_dictionnaire_et_cles_repetees(self):
+        a = self.agent({"entree": "fiche", "sortie": "anomalies", "toujours": ["nomScientifique"]})
+        d = self.faux("anomalies")
+        fiche = {"nomScientifique": "Badis badis", **{f"c{i}": "y" * 1500 for i in range(8)}}
+        with tempfile.TemporaryDirectory() as dd:
+            r = a.lancer({"fichier": "poisson", "fiche": fiche}, demander=d, racine=dd, budget=3400)
+        self.assertGreater(len(r["lots"]), 1)
+        self.assertTrue(all(n <= 3400 for n in d.tailles))
+        for e, _ in a.paquets({"fichier": "poisson", "fiche": fiche}, 3400):
+            self.assertEqual(e["fiche"]["nomScientifique"], "Badis badis")
+            self.assertEqual(e["fichier"], "poisson")
+
+    def test_texte(self):
+        a = self.agent({"entree": "pages.0.texte", "sortie": "faits", "par_element": 1500})
+        d = self.faux("faits")
+        texte = "\n".join("phrase " * 150 for _ in range(30))
+        with tempfile.TemporaryDirectory() as dd:
+            r = a.lancer({"pages": [{"id": "p1", "texte": texte}]}, demander=d, racine=dd, budget=3400)
+        self.assertGreater(len(r["lots"]), 1)
+        self.assertTrue(all(n <= 3400 for n in d.tailles))
+        self.assertEqual("\n".join(x for l in r["lots"] for x in l["elements"]), texte)  # rien de perdu
+
+    def test_paquet_en_echec(self):
+        a = self.agent({"entree": "faits", "sortie": "verifs"})
+        entree = {"faits": ["PANNE" + "x" * 900] + ["x" * 900] * 10}
+        with tempfile.TemporaryDirectory() as dd:
+            with self.assertRaises(agent.ErreurAgent):  # par défaut, un paquet en échec fait échouer l'agent
+                a.lancer(entree, demander=self.faux("verifs", "PANNE"), racine=dd, budget=3400)
+            r = a.lancer(entree, demander=self.faux("verifs", "PANNE"), racine=dd, budget=3400, partiel=True)
+        self.assertTrue(r["lots"][0]["erreur"])
+        self.assertTrue(all(l["erreur"] is None for l in r["lots"][1:]))
+
+    def test_budget_aiguilleur(self):
+        """Le budget suit les moteurs disponibles : grande limite si Google est permis, petite sinon."""
+        with mock.patch.dict("os.environ", {"GEMINI_API_KEY": "x", "GROQ_API_KEY": "x", "GOOGLE_API_KEY": "x"}), \
+             mock.patch.object(moteur, "charger_quotas", return_value={"jour": "x", "services": {}}):
+            grand = moteur.budget_jetons()
+            petit = moteur.budget_jetons(exclure_familles=("google",))
+        self.assertGreater(grand, petit)
+        self.assertLessEqual(petit, 4000)
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -204,7 +280,7 @@ class TestEcho(unittest.TestCase):
         self.assertIsNone(r["moteur"])
 
     def test_petits_lots(self):
-        """2026-12-14 : 52 faits d'un coup dépassaient la limite de Groq ; envoi par lots de LOT_ECHO, un lot en échec
+        """2026-12-14 : 52 faits d'un coup dépassaient la limite de Groq ; envoi par paquets (budget de l'Aiguilleur), un paquet en échec
         rejette seulement ses faits, et chaque requête reste sous 4 000 jetons estimés."""
         faits = [{"id": f"F{i}", "champ": "taille", "valeur": "4 cm", "extrait": "Adults reach up to 4 cm " + "x" * 270,
                   "url": "https://en.wikipedia.org/x"} for i in range(1, 21)]
@@ -213,13 +289,13 @@ class TestEcho(unittest.TestCase):
             appels.append(1)
             self.assertLessEqual(moteur.estimer_jetons(messages, k["max_jetons"]), 4000)
             ids = re.findall(r'"id":\s*"(F\d+)"', messages[-1]["content"])
-            if "F9" in ids:  # le 2e lot tombe toujours en panne
+            if "F1" in ids:  # le 1er paquet tombe toujours en panne
                 raise agent.ErreurAgent("panne")
             return {"texte": json.dumps({"verifs": [{"id": i, "fidele": True, "raison": "ok"} for i in ids]}),
                     "moteur": "faux", "famille": "mistral", "jetons": 1}
         with tempfile.TemporaryDirectory() as d:
-            r = agents.traduire(faits, "google", demander=faux, racine=d)
-        self.assertEqual(r["lots"], -(-20 // agents.LOT_ECHO))
+            r = agents.traduire(faits, "google", demander=faux, racine=d, budget=3400)
+        self.assertGreater(r["lots"], 1)
         self.assertEqual(len(r["acceptes"]) + len(r["rejetes"]), 20)
         self.assertTrue(all(f["motif"] == "traduction non vérifiée par ÉCHO" for f in r["rejetes"]))
         self.assertTrue(r["rejetes"])

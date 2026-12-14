@@ -612,7 +612,13 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
                       "fichiers_actuels": _fichiers_utiles(dossier, plan), "refus_precedents": refus,
                       "lignes_max": LIGNES_MAX[auteur]}
             if auteur == "optimiseur":
-                entree["reperage"] = idee
+                # Repérage par script (outils/reperage_code.py, 2026-12-14) : fonctions jamais appelées, sélecteurs CSS
+                # inutilisés, images orphelines, blocs en double, poids ; ce ne sont que des suspects.
+                try:
+                    import reperage_code
+                    entree["reperage"] = {"chantier": idee, **reperage_code.reperer(Path(dossier) / "site")}
+                except Exception as e:  # noqa: BLE001 — sans repérage, HÉRACLÈS garde le chantier seul
+                    entree["reperage"] = {"chantier": idee, "erreur_reperage": str(e)[:200]}
             try:
                 c = codeur.lancer(entree, **k)
             except ErreurAgent as e:

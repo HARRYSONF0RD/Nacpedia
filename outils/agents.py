@@ -40,7 +40,8 @@ EVALUATEUR = Agent("evaluateur", "THÉMIS", {
     "properties": {"evaluations": {"type": "array", "items": {
         "type": "object", "required": ["id", "rang", "raison"],
         "properties": {"id": TEXTE, "rang": {"enum": ["A", "B", "C", "rejet"]}, "copie_de": {"type": ["string", "null"]},
-                       "raison": {"type": "string", "minLength": 10, "maxLength": 400}}}}}}, critique=True)
+                       "raison": {"type": "string", "minLength": 10, "maxLength": 400}}}}}}, critique=True,
+    decoupe={"entree": "sources", "sortie": "evaluations"})
 
 EXTRACTEUR = Agent("extracteur", "ARIANE", {
     "type": "object", "required": ["faits"], "additionalProperties": False,
@@ -48,7 +49,8 @@ EXTRACTEUR = Agent("extracteur", "ARIANE", {
         "type": "object", "required": ["champ", "valeur", "extrait", "source"],
         "properties": {"champ": TEXTE, "valeur": TEXTE, "extrait": {"type": "string", "minLength": 20, "maxLength": 300},
                        "source": TEXTE}}},
-        "pieges": {"type": "array", "items": {"type": "string"}}}}, max_jetons=8192)
+        "pieges": {"type": "array", "items": {"type": "string"}}}}, max_jetons=8192,
+    decoupe={"entree": "pages.0.texte", "sortie": "faits", "par_element": 1500})  # une page longue = plusieurs morceaux
 
 TRADUCTEUR = Agent("traducteur", "ÉCHO", {
     "type": "object", "required": ["verifs"], "additionalProperties": False,
@@ -56,9 +58,7 @@ TRADUCTEUR = Agent("traducteur", "ÉCHO", {
         "type": "object", "required": ["id", "fidele", "raison"],
         "properties": {"id": {"type": "string", "pattern": r"^F\d+$"}, "fidele": {"type": "boolean"},
                        "valeur_fr": {"type": ["string", "null"]}, "raison": {"type": "string", "maxLength": 300}}}}}},
-    critique=True, max_jetons=1536)  # petits lots (LOT_ECHO faits) : chaque requête tient sous 4 000 jetons (Groq)
-
-LOT_ECHO = 8  # faits par requête d'ÉCHO (2026-12-14 : 52 faits d'un coup = ~8 000 jetons, refusés par Groq)
+    critique=True, max_jetons=4096, decoupe={"entree": "faits", "sortie": "verifs"})
 
 REDACTEUR = Agent("redacteur", "CADMOS", {
     "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
@@ -159,23 +159,13 @@ def traduire(faits, famille_extracteur=None, **k):
     etrangers = [f for f in faits if not page_francaise(f.get("url"))]
     if not etrangers:
         return {"acceptes": faits, "rejetes": [], "corriges": 0, "moteur": None}
-    # Petits lots (2026-12-14), comme la contre-expertise champ par champ : un lot qui échoue rejette ses faits
-    # (« non vérifiée ») sans arrêter les autres ; aucun lot vérifié = échec.
-    avis, moteurs, erreurs = {}, [], []
-    for i in range(0, len(etrangers), LOT_ECHO):
-        lot = etrangers[i:i + LOT_ECHO]
-        try:
-            r = TRADUCTEUR.lancer({"faits": [{"id": f["id"], "champ": f["champ"], "valeur": f["valeur"], "extrait": f["extrait"]}
-                                             for f in lot]},
-                                  exclure_familles=[famille_extracteur] if famille_extracteur else [], **k)
-        except ErreurAgent as e:
-            erreurs.append(f"lot {i // LOT_ECHO + 1} : {str(e)[:150]}")
-            continue
-        ids = {f["id"] for f in lot}
-        avis.update({v["id"]: v for v in r["sortie"]["verifs"] if v["id"] in ids})  # rien hors du lot
-        moteurs.append(r["moteur"])
-    if not moteurs:
-        raise ErreurAgent("ÉCHO : aucun lot vérifié (" + " ; ".join(erreurs)[:400] + ")")
+    # Petits paquets décidés par l'Aiguilleur (2026-12-14) : un paquet en échec rejette ses faits (« non vérifiée »)
+    # sans arrêter les autres ; aucun paquet vérifié = échec.
+    r = TRADUCTEUR.lancer({"faits": [{"id": f["id"], "champ": f["champ"], "valeur": f["valeur"], "extrait": f["extrait"]}
+                                     for f in etrangers]},
+                          exclure_familles=[famille_extracteur] if famille_extracteur else [], partiel=True, **k)
+    avis = {v["id"]: v for v in r["sortie"]["verifs"]}
+    lots = r.get("lots") or [{"erreur": None}]
     acceptes, rejetes, corriges = [], [], 0
     for f in faits:
         if page_francaise(f.get("url")):
@@ -192,7 +182,7 @@ def traduire(faits, famille_extracteur=None, **k):
         else:
             rejetes.append({**f, "motif": f"traduction infidèle : {v['raison'][:150]}"})
     return {"acceptes": acceptes, "rejetes": rejetes, "corriges": corriges,
-            "moteur": ", ".join(dict.fromkeys(moteurs)), "lots": -(-len(etrangers) // LOT_ECHO), "erreurs_lots": erreurs}
+            "moteur": r["moteur"], "lots": len(lots), "erreurs_lots": [x["erreur"] for x in lots if x["erreur"]]}
 
 
 def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
