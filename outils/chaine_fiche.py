@@ -38,6 +38,65 @@ ARRETE_2018 = {"nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'
 REGLEMENT_338 = {"nom": "EUR-Lex — règlement (CE) n° 338/97 (commerce des espèces de faune et de flore sauvages)",
                  "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338"}
 
+# Seuil minimal de publication (fondateur, 2026-12-14 ; liste de champs vitaux : avis de Gemini du 2026-12-13, notes/prochaines-etapes.md).
+# Contrôle PAR SCRIPT, sans IA, après les réparations : une fiche dont un champ vital manque (absent, vide ou « Non précisé »)
+# ou dont la part de « Non précisé » dépasse SEUIL_NON_PRECISE est abandonnée (pas de fiche coquille vide), avec la liste des manques.
+# Chemins pointés (comme les preuves). Identité commune à tous les groupes ; l'alimentation s'y ajoute sauf pour les plantes.
+VITAUX_COMMUNS = ["nomScientifique", "famille"]
+VITAUX = {
+    # eau douce : température, pH, dureté (gh), volume, taille adulte, comportement social (+ légalité)
+    "poisson": ["legalite", "parametresEau.temperature", "parametresEau.pH", "parametresEau.gh",
+                "parametresEau.volumeMinimum", "caracteristiques.tailleAdulte", "comportement.sociabilite"],
+    # plantes (extension : non listé par Gemini) : conditions de culture et taille
+    "plantes": ["legalite", "parametresEau.temperature", "parametresEau.pH", "parametresEau.lumiere",
+                "caracteristiques.tailleAdulte"],
+    # reptiles : gradient thermique (point chaud et froid), hygrométrie, UVB, terrarium
+    "terrarium": ["legalite", "parametresTerrarium.temperatureJourChaud", "parametresTerrarium.temperatureJourFroid",
+                  "parametresTerrarium.hygrometrie", "parametresTerrarium.uvb", "parametresTerrarium.dimensionsTerrariumMin",
+                  "comportement.sociabilite"],
+    # amphibiens et invertébrés (extension) : une seule température (pas de point chaud/froid), hygrométrie, bac ; sans UVB
+    "amphibiens": ["legalite", "parametresTerrarium.temperature", "parametresTerrarium.hygrometrie", "parametresTerrarium.dimensionsTerrariumMin", "comportement.sociabilite"],
+    "invertebres": ["legalite", "parametresTerrarium.temperature", "parametresTerrarium.hygrometrie", "parametresTerrarium.dimensionsTerrariumMin", "comportement.sociabilite"],
+    # rongeurs : vie sociale, habitat minimal, litière sûre (l'alimentation et ses aliments toxiques sont dans « alimentation »)
+    "mammiferes": ["comportement.sociabilite", "parametresHabitat.logement", "parametresHabitat.substrat"],
+    # oiseaux : vie sociale, cage ou volière (alimentation et toxiques : « alimentation ») + légalité
+    "oiseaux": ["legalite", "comportement.sociabilite", "parametresHabitat.logement"],
+}
+SEUIL_NON_PRECISE = 0.40  # part maximale de champs texte « Non précisé » dans la fiche (au-delà : abandon)
+_HORS_SEUIL = {"nom", "nomScientifique", "famille", "genre", "milieu", "climat", "regne", "type", "acces", "image", "niveauDifficulte",
+               "accroche", "filtres", "sources", "photosSecondaires", "preuves", "legalite", "redigePar"}
+
+
+def _vide(v):
+    return v is None or (isinstance(v, str) and (not v.strip() or v.strip().startswith(controleurs.NON_PRECISE.rstrip(".")))) \
+        or (isinstance(v, (list, dict)) and not v)
+
+
+def _feuilles(v):
+    if isinstance(v, dict):
+        for x in v.values():
+            yield from _feuilles(x)
+    elif isinstance(v, list):
+        for x in v:
+            yield from _feuilles(x)
+    else:
+        yield v
+
+
+def verifier_seuil(fiche, fichier):
+    """Renvoie la liste des raisons d'abandon (vide = seuil atteint) : champs vitaux du groupe manquants, puis part de « Non précisé »."""
+    raisons = []
+    manquants = [c for c in VITAUX_COMMUNS + (VITAUX.get(fichier, []) + ([] if fichier == "plantes" else ["alimentation"])) if _vide(validateur._valeur(fiche, c))]
+    if manquants:
+        raisons.append("seuil minimal de publication : champ(s) vital(aux) manquant(s) ou « Non précisé » : " + ", ".join(manquants))
+    textes = [x for k, v in fiche.items() if k not in _HORS_SEUIL for x in _feuilles(v)]
+    textes = [x for x in textes if isinstance(x, str)]
+    if textes:
+        part = sum(1 for x in textes if _vide(x)) / len(textes)
+        if part > SEUIL_NON_PRECISE:
+            raisons.append(f"seuil minimal de publication : {part:.0%} de champs « Non précisé » (maximum {SEUIL_NON_PRECISE:.0%})")
+    return raisons
+
 
 def legalite_par_script(nom, fichier, speciesplus=None):
     """Bloc `legalite` rempli sans IA : CITES et annexes UE lues sur Species+, statut France déduit seulement dans le cas
@@ -848,6 +907,11 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             restes += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in controleurs.regles_gardien(fiche, fichier)]
             if restes:
                 return fin("abandon", "controleurs", ctl["raisons"] + ["après réparation : " + r for r in restes])
+        # 6 bis. Seuil minimal de publication (script) : champs vitaux du groupe présents, pas trop de « Non précisé »
+        manque_seuil = verifier_seuil(fiche, fichier)
+        rapport["etapes"]["seuil"] = {"raisons": manque_seuil}
+        if manque_seuil:
+            return fin("abandon", "seuil", manque_seuil)
         # 7. HÉLIOS
         gardees, _ = o["photos"](nom)
         ph = photographe.choisir(nom, gardees, lecteur=o.get("lecteur_images") or photographe.telecharger, **k)

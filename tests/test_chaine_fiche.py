@@ -75,7 +75,8 @@ class TestChaine(unittest.TestCase):
         outils = {"api": api or (lambda n: {"gbif": {"nom": n}}), "lire": lambda u: PAGES[u], "photos": lambda n: (cands, []),
                   "lecteur_images": lambda u: (imgs[u], "image/jpeg"), "demander": faux_demander(appels)}
         patch = mock.patch.object(ch.controleurs.validateur, "valider", return_value=[]) if valider == "ok" else mock.patch.object(ch, "FAITS_MIN", 6)
-        with patch:
+        # Le faux brouillon est minimal : le seuil de publication a ses propres tests (test_seuil_publication.py)
+        with patch, mock.patch.object(ch, "verifier_seuil", return_value=[]):
             r = ch.lancer("Paracheirodon innesi", "poisson", {"parametresEau": {"temperature": "x"}, "taille": "x"}, outils=outils, racine=d)
         return r, appels
 
