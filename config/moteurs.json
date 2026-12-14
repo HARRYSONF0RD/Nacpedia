@@ -132,6 +132,29 @@
       "conditions": "Vérifiées le 2026-12-14 : compte gratuit sans carte ; API faite pour l'usage programmé (les conditions interdisent seulement d'aspirer le site, de revendre l'accès ou de contourner les limites). Le fournisseur d'un modèle gratuit peut garder les demandes : contenu public seulement. Taille : 744 Md de paramètres publiés pour GLM-5, non republiée pour 5.3. Ajouté le 2026-12-14 (décision du fondateur : moteur d'une famille nouvelle pour les contrôles croisés)."
     },
     {
+      "nom": "zai-glm-flash",
+      "famille": "zhipu",
+      "actif": true,
+      "url": "https://api.z.ai/api/paas/v4/chat/completions",
+      "cle_env": "ZAI_API_KEY",
+      "modele": "glm-4.7-flash",
+      "parametres": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "_parametres": "2026-12-14 : la série GLM-4.7 réfléchit par défaut (https://docs.z.ai/guides/capabilities/thinking-mode) ; désactivé pour ne pas manger max_tokens (même problème que Groq gpt-oss).",
+      "taille_b": 30,
+      "sujets_interdits": [],
+      "quota": {
+        "par_minute": 10,
+        "par_jour": null,
+        "verifie_le": "2026-12-14",
+        "source": "https://docs.z.ai/guides/overview/pricing (GLM-4.7-Flash : gratuit). Aucune limite de débit publiée lisible (page des limites = console) : 10/min par prudence, par jour = plafond « inconnu_max_jour » des marges ; les erreurs 429 mettent le moteur en pause."
+      },
+      "conditions": "Vérifiées le 2026-12-14 (https://docs.z.ai/legal-agreement/terms-of-use) : API = service « Business » ; « We will not train models on such User Content, except as necessary to prevent abuse » ; pas d'interdiction de l'appel programmé (seulement aspiration de données non autorisées, rétro-ingénierie, concurrence). Taille : 30 Md (GLM-4.7-Flash 30B-A3B, non écrite sur docs.z.ai). Ajouté le 2026-12-14 (décision du fondateur : 2e moteur de la famille zhipu, gratuit sans carte)."
+    },
+    {
       "nom": "mistral",
       "famille": "mistral",
       "actif": false,
