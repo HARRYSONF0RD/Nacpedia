@@ -330,6 +330,9 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     raise AucunMoteur("aucun moteur disponible : " + "; ".join(f"{k} = {v}" for k, v in raisons.items()))
 
 
+ATTENTE_RETEST_S = 30
+
+
 def tester(alerte=False):
     """Essaie chaque moteur un par un avec une petite question. Code de sortie 1 si aucun ne répond ; avec alerte
     (test hebdomadaire, résilience 2026-12-14), code 1 dès qu'un moteur actif muni de sa clé ne répond plus : l'échec
@@ -348,7 +351,16 @@ def tester(alerte=False):
             continue
         try:
             debut = time.time()
-            texte, jetons, limites = appeler(m, question, 300, 0, delai_max=60)
+            try:
+                texte, jetons, limites = appeler(m, question, 300, 0, delai_max=60)
+            except ErreurMoteur as e:
+                # Raté passager (surcharge 429/503, coupure) : une seconde chance avant d'alerter.
+                if not (alerte and (e.code in (429, 500, 502, 503, 504) or e.code is None)):
+                    raise
+                print(f"- {m['nom']} : raté passager ({str(e)[:80]}), nouvel essai dans 30 s")
+                time.sleep(ATTENTE_RETEST_S)
+                debut = time.time()
+                texte, jetons, limites = appeler(m, question, 300, 0, delai_max=60)
             print(f"- {m['nom']} ({m['modele']}) : OK en {time.time() - debut:.1f} s, réponse « {texte.strip()[:40]} », {jetons} jetons")
             if limites:
                 print("    limites annoncées : " + ", ".join(f"{k}={v}" for k, v in sorted(limites.items())))

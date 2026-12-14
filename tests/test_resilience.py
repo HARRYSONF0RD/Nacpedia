@@ -128,6 +128,20 @@ class TestAlerteMoteurs(unittest.TestCase):
             cfg["moteurs"][1]["actif"] = False
             self.assertEqual(moteur.tester(alerte=True), 0)  # seul « pc » (dernier recours) échoue : pas d'alerte
 
+    def test_rate_passager_reessaye(self):
+        cfg = {"marges": {}, "moteurs": [{"nom": "a", "famille": "google", "modele": "m", "cle_env": None}]}
+        essais = []
+
+        def appeler(m, *a, **k):
+            essais.append(1)
+            if len(essais) == 1:
+                raise moteur.ErreurMoteur("HTTP 503", 503)
+            return "OK", 1, {}
+        with mock.patch.object(moteur, "charger_config", return_value=cfg), mock.patch.object(moteur, "ATTENTE_RETEST_S", 0), \
+                mock.patch.object(moteur, "appeler", side_effect=appeler), mock.patch("builtins.print"):
+            self.assertEqual(moteur.tester(alerte=True), 0)
+        self.assertEqual(len(essais), 2)
+
 
 if __name__ == "__main__":
     unittest.main()
