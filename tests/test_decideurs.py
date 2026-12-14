@@ -65,9 +65,11 @@ def faux(reponses, vus=None):
 class TestConsignes(unittest.TestCase):
     def test_consignes_du_conseil(self):
         for fonction, nom in (("analyste", "CLIO"), ("stratege", "MÉTIS"), ("avocat", "MOMOS"), ("com", "HERMÈS")):
-            texte = agent.Agent(fonction, nom, {}).consigne()
-            self.assertIn(nom, texte)
-            self.assertLess(len(texte), 1600, fonction)  # même longueur que les autres consignes
+            a = agent.Agent(fonction, nom, {})
+            self.assertIn(nom, a.consigne())
+            self.assertLess(len(a._consigne_role()), 1600, fonction)  # même longueur que les autres consignes
+            # compétences communes (intégrité du juge, 2026-12-14) : courtes, pour les quotas
+            self.assertLess(len(agent.competences(fonction)), 1000, fonction)
 
 
 class TestClio(unittest.TestCase):

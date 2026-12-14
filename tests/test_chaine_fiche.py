@@ -363,6 +363,46 @@ class TestPreuveFaibleReparable(unittest.TestCase):
         v.assert_not_called()
 
 
+class TestDoutesSenat(unittest.TestCase):
+    """Fondateur, 2026-12-14 : juste sous le seuil (une B, deux C) = vote du Sénat ; une seule C ou rien = refus."""
+    SOURCES = [{"id": "src-1", "lien": "https://www.seriouslyfish.com/a"}, {"id": "src-2", "lien": "https://www.fishipedia.fr/a"},
+               {"id": "src-3", "lien": "https://blog-c.example/a"}]
+
+    def fiche(self):
+        return {"nomScientifique": "X y", "parametresEau": {"temperature": "20-26 °C", "pH": "6-7", "gh": "5-12"},
+                "sources": {"informations": [dict(s) for s in self.SOURCES]},
+                "preuves": {"parametresEau.temperature": ["src-1"], "parametresEau.pH": ["src-3"], "parametresEau.gh": ["src-1"]}}
+
+    def test_tri_et_vote(self):
+        rangs = {"https://www.seriouslyfish.com/a": "B", "https://www.fishipedia.fr/a": "C", "https://blog-c.example/a": "C"}
+        appuis = [{"champ": c, "faits": ["F1"]} for c in ("parametresEau.temperature", "parametresEau.pH", "parametresEau.gh")]
+        fiche = self.fiche()
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ch.web, "rang_source", side_effect=lambda u: rangs.get(u)):
+            doutes = []
+            gardes, manques = ch.affaiblir(fiche, "poisson", appuis, racine=d, doutes=doutes)
+            # une B = doute (vote) ; une seule C = refus direct
+            self.assertEqual(sorted(x["champ"] for x in doutes), ["parametresEau.gh", "parametresEau.temperature"])
+            self.assertEqual(fiche["parametresEau"]["pH"], ch.controleurs.NON_PRECISE)
+            res = {"parametresEau.temperature": {"issue": "oui", "raison": "3 oui", "oui": 3, "valides": 3},
+                   "parametresEau.gh": {"issue": "non", "raison": "0 oui", "oui": 0, "valides": 3}}
+            with mock.patch("senat.voter_lot", return_value=res):
+                issues, attente = ch.voter_doutes(fiche, "poisson", gardes, [{"id": "F1"}], [], doutes, "google", racine=d)
+        self.assertEqual(attente, [])
+        self.assertEqual(fiche["parametresEau"]["temperature"], "20-26 °C")
+        self.assertEqual(fiche["parametresEau"]["gh"], ch.controleurs.NON_PRECISE)
+        self.assertNotIn("parametresEau.gh", fiche["preuves"])
+        self.assertTrue(ch.validateur.senat_fiable(fiche["sources"]["informations"][0]["senat"], "parametresEau.temperature"))
+        self.assertEqual([a["champ"] for a in gardes], ["parametresEau.temperature"])
+
+    def test_seuils(self):
+        from fractions import Fraction as F
+        self.assertTrue(ch.web.doute(F(1, 2)))       # une B
+        self.assertTrue(ch.web.doute(F(2, 3)))       # deux C
+        self.assertFalse(ch.web.doute(F(1, 3)))      # une seule C : refus
+        self.assertFalse(ch.web.doute(F(0)))         # rien : refus
+        self.assertFalse(ch.web.doute(F(1)))         # seuil atteint : pas de vote
+
+
 class TestPlumeEcho(unittest.TestCase):
     """L'accroche écrite par ÉCHO (fondateur, 2026-12-14) : anecdotes d'abord, sinon champs vérifiés ; sans quota = attente."""
     FAITS = [{"id": "F1", "champ": "anecdote", "valeur": "surnommé poisson caméléon : change de couleur selon l'humeur",

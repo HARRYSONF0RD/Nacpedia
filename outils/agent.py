@@ -148,6 +148,12 @@ def extraire_json(texte):
 # fonction concernée (prompts/competences/<nom>.md). Le visuel : anti-chevauchement, symétrie, sérieux, transitions.
 COMPETENCES = {f: ("visuel",) for f in ("designer", "animateur", "developpeur", "architecte", "regulateur", "optimiseur")}
 COMPETENCES["optimiseur"] = ("visuel", "code-propre")  # lecture du repérage par script (2026-12-14)
+# Intégrité du juge (fondateur, 2026-12-14) : contre la complaisance (« oui mon seigneur ») de tous les agents qui
+# jugent, contrôlent ou votent. Pas pour les rédacteurs (aucun verdict à rendre : jetons économisés).
+JUGES = ("senateur", "verificateur", "detecteur", "gardien", "avocat", "evaluateur", "hades", "hades-diagnostic",
+         "gaia", "analyste", "stratege", "regulateur", "traducteur", "architecte")
+for _f in JUGES:
+    COMPETENCES[_f] = ("integrite",) + COMPETENCES.get(_f, ())
 
 
 def competences(fonction):

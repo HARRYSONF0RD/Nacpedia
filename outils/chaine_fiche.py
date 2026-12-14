@@ -122,13 +122,15 @@ def _lire(url):
     return p["texte"]
 
 
-def affaiblir(fiche, fichier, appuis, racine=RACINE):
+def affaiblir(fiche, fichier, appuis, racine=RACINE, doutes=None):
     """Décision du fondateur du 2026-12-13 : un champ d'entretien sans appui suffisant (pondéré par le rang : 1 A, 2 B ou
     3 C, web.appui) (ou pas de source de rang A quand elle est exigée) n'est pas publié tel quel : sa valeur est remplacée par
     « Non précisé par les sources consultées. », sa preuve retirée, et le manque est noté dans etat/infos-manquantes.json.
     Ce registre est transmis au conseil des idées : les IA devront trouver de nouveaux sites sérieux pour compléter.
     Seuls les sous-champs des sections et les textes d'entretien sont concernés ; accroche, filtres, difficulté et
-    légalité restent soumis aux règles normales. Renvoie (appuis gardés, manques)."""
+    légalité restent soumis aux règles normales. Renvoie (appuis gardés, manques).
+    doutes (liste) : si elle est donnée, les champs JUSTE sous le seuil (web.doute) y sont ajoutés et laissés en place
+    pour le vote du Sénat (voter_doutes) au lieu d'être retirés."""
     sch = validateur.SCH["fichiers"].get(fichier) or {}
     remplacables = {f"{s}.{x}" for s, sous in (sch.get("sections") or {}).items() for x in sous} | set(sch.get("textes") or [])
     prefixes_a = validateur.SCH["sujetsRangA"]["prefixes"]
@@ -143,10 +145,15 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
         if chemin not in remplacables:
             continue
         connus = [par_id[i] for i in preuves[chemin] if i in par_id]
-        ok, _, meilleur = web.appui(connus)
+        ok, total, meilleur = web.appui(connus)
         orgs = sorted(meilleur)
         manque_a = any(chemin == p or chemin.startswith(p + ".") for p in prefixes_a) and not any(r == "A" for r, _ in connus)
         if ok and not manque_a:
+            continue
+        # Juste sous le seuil (une B, deux C, une B et une C) : le Sénat tranchera (fondateur, 2026-12-14) ; le champ
+        # reste en place en attendant. Jamais pour un champ qui exige le rang A (santé, alimentation, réglementation).
+        if doutes is not None and not manque_a and web.doute(total):
+            doutes.append({"champ": chemin, "organismes": orgs, "appui": web.decrire_appui(meilleur)})
             continue
         section, _, sous = chemin.partition(".")
         if sous:
@@ -159,6 +166,43 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
     noter_manques(fiche, fichier, manques, racine)
     retires = {m["champ"] for m in manques}
     return [a for a in appuis if a["champ"] not in retires], manques
+
+
+def _retirer(fiche, chemin):
+    section, _, sous = chemin.partition(".")
+    if sous:
+        fiche.setdefault(section, {})[sous] = controleurs.NON_PRECISE
+    else:
+        fiche[section] = controleurs.NON_PRECISE
+    (fiche.get("preuves") or {}).pop(chemin, None)
+
+
+def voter_doutes(fiche, fichier, appuis, faits, pages, doutes, famille_redacteur=None, racine=RACINE, **k):
+    """Champs juste sous le seuil (affaiblir) : votés ensemble par le Sénat (fondateur, 2026-12-14).
+    oui = gardé, vote écrit sur ses sources ; non = « Non précisé », noté pour le conseil des idées ;
+    attente = renvoyé pour que la chaîne mette la fiche en attente. Renvoie (résultats {champ: issue}, en attente)."""
+    import senat
+    par_id = {f["id"]: f for f in faits}
+    items = [{"champ": d["champ"], "valeur": validateur._valeur(fiche, d["champ"]),
+              "faits": [par_id[i] for a in appuis if a["champ"] == d["champ"] for i in a["faits"] if i in par_id]}
+             for d in doutes]
+    res = senat.voter_lot(items, pages, famille_redacteur, racine=racine, **k)
+    issues, attente, manques = {}, [], []
+    for d in doutes:
+        c, r = d["champ"], res.get(d["champ"]) or {"issue": "attente", "raison": "pas de résultat"}
+        issues[c] = r["issue"]
+        if r["issue"] == "oui":
+            senat.marquer_sources(fiche, c, (fiche.get("preuves") or {}).get(c) or [], r)
+        elif r["issue"] == "non":
+            _retirer(fiche, c)
+            appuis[:] = [a for a in appuis if a["champ"] != c]
+            manques.append({"champ": c, "organismes": d["organismes"],
+                            "motif": f"appui juste sous le seuil ({d['appui']}) et jugé non fiable par le Sénat ({r['raison']})"})
+        else:
+            attente.append(f"{c} : {r['raison']}")
+    noter_manques(fiche, fichier, manques, racine)
+    igph.greffer("Sénat", f"champs en doute : {len(doutes)}", {"issues": issues}, racine=racine)
+    return issues, attente
 
 
 def decider_accroche(fiche, fichier, appuis, faits, pages, famille_redacteur=None, racine=RACINE, **k):
@@ -178,7 +222,7 @@ def decider_accroche(fiche, fichier, appuis, faits, pages, famille_redacteur=Non
         if rang in ("A", "B", "C"):
             par_id[s.get("id")] = (rang, web.organisme(s.get("lien") or ""))
     connus = [par_id[i] for i in ids if i in par_id]
-    ok, _, meilleur = web.appui(connus)
+    ok, total, meilleur = web.appui(connus)
     if ok:
         return {"decision": "gardee"}
 
@@ -190,8 +234,8 @@ def decider_accroche(fiche, fichier, appuis, faits, pages, famille_redacteur=Non
         noter_manques(fiche, fichier, [{"champ": "accroche", "organismes": sorted(meilleur), "motif": motif}], racine)
         return motif + " : réécrite par ÉCHO avec les champs vérifiés"
 
-    if not connus:
-        d = secours("aucune source de rang connu derrière l'accroche")
+    if not web.doute(total):  # sous 1/2 (une seule C, aucune source) : pas de vote (fondateur, 2026-12-14)
+        d = secours(f"appui trop faible pour un vote ({web.decrire_appui(meilleur)})")
         return {"decision": "secours", "detail": d} if d else {"decision": "attente", "raison": "ÉCHO indisponible"}
     ids_faits = next((a["faits"] for a in appuis if a["champ"] == "accroche"), [])
     cites = [f for f in faits if f.get("id") in ids_faits]
@@ -743,8 +787,15 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         reconstruire_preuves(fiche, red["sortie"]["appuis"], ex["acceptes"], retires)
         rapport["etapes"]["nom_gbif"] = poser_preuve_nom(fiche, gb, nom)
         # 5 bis. Champs sans appui suffisant (1 A, 2 B ou 3 C) : « Non précisé », noté pour le conseil des idées
-        appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
+        doutes = []
+        appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine, doutes=doutes)
         rapport["etapes"]["manques"] = manques
+        # 5 ter bis. Champs juste sous le seuil : vote du Sénat (fondateur, 2026-12-14) ; sans quota = attente
+        if doutes:
+            issues, en_attente = voter_doutes(fiche, fichier, appuis, ex["acceptes"], pages, doutes, red["famille"], **k)
+            rapport["etapes"]["senat"] = issues
+            if en_attente:
+                return fin("attente", "senat", [f"Sénat : {x}" for x in en_attente])
         # 5 quater. Accroche (fondateur, 2026-12-14) : écrite par ÉCHO avec les anecdotes d'ARIANE, sinon avec les champs
         # vérifiés ; doute sur ses sources = Sénat ; ÉCHO ou Sénat sans quota = fiche en attente (reprise ensuite).
         plume = ecrire_accroche(fiche, ex["acceptes"], appuis, **k)

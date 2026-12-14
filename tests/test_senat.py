@@ -29,9 +29,10 @@ def faux(votes, plaidoirie_ok=True, panne=None):
             raise moteur.AucunMoteur("aucun moteur disponible : quota")
         if "(senateur)" in sys_msg:
             v, c = votes[appels.count("senateur") - 1]
-            rep = {"vote": v, "fiabilite": 2, "raison": "La page de ce site spécialisé dit exactement ce point.", "citation": c}
+            rep = {"votes": [{"champ": "accroche", "vote": v, "fiabilite": 2,
+                              "raison": "La page de ce site spécialisé dit exactement ce point.", "citation": c}]}
         else:
-            rep = {"arguments": [{"argument": "La page le dit clairement et ce site est spécialisé.",
+            rep = {"arguments": [{"champ": "accroche", "argument": "La page le dit clairement et ce site est spécialisé.",
                                   "citation": "refuses dried foods" if plaidoirie_ok else "texte inventé de toutes pièces"}]}
         return {"texte": json.dumps(rep), "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
     demander.appels = appels
@@ -73,6 +74,26 @@ class TestSenat(unittest.TestCase):
         r = self.voter(faux([], panne="(avocat)"))
         self.assertEqual(r["issue"], "attente")
         self.assertIn("contre", r["raison"])
+
+    def test_lot_de_champs(self):
+        """Plusieurs champs en doute votés dans la même séance (5 requêtes), issue champ par champ."""
+        appels = []
+        cit = "often refuses dried foods"
+
+        def dem(messages, **k):
+            s = messages[0]["content"]
+            appels.append(s)
+            if "(senateur)" in s:
+                rep = {"votes": [{"champ": "alimentation", "vote": "oui", "fiabilite": 2, "raison": "La page le dit en toutes lettres ici.", "citation": cit},
+                                 {"champ": "comportement", "vote": "non", "fiabilite": 1, "raison": "Rien dans la page ne parle de ce point.", "citation": "Males are territorial"}]}
+            else:
+                rep = {"arguments": [{"champ": "alimentation", "argument": "La page le dit clairement ici.", "citation": cit}]}
+            return {"texte": json.dumps(rep), "moteur": "faux", "modele": "m", "famille": "meta", "jetons": 1}
+        items = [{"champ": "alimentation", "valeur": "refuse le sec", "faits": FAITS},
+                 {"champ": "comportement", "valeur": "territorial", "faits": FAITS}]
+        r = senat.voter_lot(items, PAGES, "google", demander=dem, racine=self.d.name)
+        self.assertEqual((r["alimentation"]["issue"], r["comportement"]["issue"]), ("oui", "non"))
+        self.assertEqual(len(appels), 5)
 
     def test_passage_autour_de_l_extrait(self):
         p = senat.passages(FAITS, PAGES)[0]["passage"]

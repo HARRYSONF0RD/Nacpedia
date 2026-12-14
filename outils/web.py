@@ -131,6 +131,15 @@ def appui(paires):
     return total >= 1, total, meilleur
 
 
+SEUIL_VOTE = Fraction(1, 2)
+
+
+def doute(total):
+    """Juste sous le seuil (fondateur, 2026-12-14) : au moins 1/2 et moins de 1 (une B, deux C, une B et une C) =
+    le Sénat vote. Sous 1/2 (une seule C, aucune source) : refus, sans vote."""
+    return SEUIL_VOTE <= total < 1
+
+
 def decrire_appui(meilleur):
     """Texte court pour les messages : « fishipedia.fr (C), seriouslyfish.com (B) »."""
     return ", ".join(f"{o} ({r})" for o, r in sorted(meilleur.items())) or "aucune"
