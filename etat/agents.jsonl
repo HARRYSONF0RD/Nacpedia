@@ -205,3 +205,13 @@
 {"date": "2026-12-14T17:51:10+00:00", "agent": "HÉRACLÈS", "fonction": "optimiseur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3201, "reussi": true}
 {"date": "2026-12-14T17:51:18+00:00", "agent": "ALÉTHEIA", "fonction": "verificateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2399, "reussi": true}
 {"date": "2026-12-14T17:51:22+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2108, "reussi": true}
+{"date": "2026-12-14T17:55:53+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2691, "reussi": true}
+{"date": "2026-12-14T17:56:11+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1362, "reussi": true}
+{"date": "2026-12-14T17:56:21+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2746, "reussi": true}
+{"date": "2026-12-14T17:56:30+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3840, "reussi": true}
+{"date": "2026-12-14T17:56:38+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 4931, "reussi": true}
+{"date": "2026-12-14T17:56:50+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 4597, "reussi": true}
+{"date": "2026-12-14T17:56:55+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1858, "reussi": true}
+{"date": "2026-12-14T17:57:05+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini-31-lite", "famille": "google", "essais": 1, "jetons": 2182, "reussi": true}
+{"date": "2026-12-14T17:57:17+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2298, "reussi": true}
+{"date": "2026-12-14T17:59:34+00:00", "agent": "ÉCHO", "fonction": "traducteur", "moteur": "cf-glm", "famille": "zhipu", "essais": 3, "jetons": 24888, "reussi": false, "erreur": "JSON illisible : aucun JSON dans la réponse (réponse vide : écris directement le JSON, sans longue réflexion)"}
