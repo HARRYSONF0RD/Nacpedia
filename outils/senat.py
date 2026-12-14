@@ -119,29 +119,49 @@ def _seance(items, pages, famille_redacteur, k):
     candidates = [f for f in FAMILLES_SENAT + FAMILLES_SECOURS if f != famille_redacteur]
     votes = {c: [] for c in textes}
     i = 0
-    for fam in candidates:
-        if i >= SENATEURS:
-            break
+
+    def sieger(fam, champs_a_voter):
+        """Un sénateur de la famille fam vote sur champs_a_voter. Renvoie False si la famille est indisponible."""
+        nonlocal i
+        sous = {"champs": [c for c in champs if c["champ"] in champs_a_voter]}
         agent = Agent("senateur", f"SÉNATEUR {i + 1}", SENATEUR, consigne=CONSIGNE_SENATEUR, critique=True,
-                      max_jetons=300 + 350 * len(items))
+                      max_jetons=300 + 350 * len(sous["champs"]))
         try:
-            r = lancer_strict(agent, {**dossier, "plaidoirie_pour": plaidoiries["pour"],
-                                      "plaidoirie_contre": plaidoiries["contre"]}, fam, **k)
+            r = lancer_strict(agent, {**sous, "plaidoirie_pour": [a for a in plaidoiries["pour"] if a["champ"] in champs_a_voter],
+                                      "plaidoirie_contre": [a for a in plaidoiries["contre"] if a["champ"] in champs_a_voter]}, fam, **k)
         except ErreurAgent as e:
-            for c in votes:
+            for c in champs_a_voter:
                 votes[c].append({"senateur": None, "famille": fam, "valide": False,
                                  "motif": f"famille indisponible, remplacée : {str(e)[:150]}"})
-            continue
+            return False
         i += 1
         r["repli"] = fam not in FAMILLES_SENAT
         vus = set()
         for v in r["sortie"]["votes"]:
-            if v["champ"] not in votes or v["champ"] in vus:
+            if v["champ"] not in champs_a_voter or v["champ"] in vus:
                 continue  # champ inconnu ou second vote du même sénateur : ignoré
             vus.add(v["champ"])
             ok = cite(v["citation"], textes[v["champ"]])
             votes[v["champ"]].append({"senateur": i, "famille": r.get("famille"), "repli": r.get("repli"), "valide": ok,
                                       **({} if ok else {"motif": "citation introuvable dans la page"}), **v})
+        for c in champs_a_voter:
+            if c not in vus:
+                votes[c].append({"senateur": i, "famille": r.get("famille"), "valide": False, "motif": "pas de vote sur ce champ"})
+        return True
+
+    restantes = list(candidates)
+    while restantes and i < SENATEURS:
+        sieger(restantes.pop(0), list(textes))
+    # Vote manquant ou non valable sur un champ (citation introuvable, champ oublié) : redemandé, pour ce champ
+    # seulement, à un sénateur d'une AUTRE famille (2026-12-14, essai n°13 : une fiche entière en attente pour un
+    # seul vote invalide). Jamais deux votes de la même famille sur un champ ; plus de famille = attente, comme avant.
+    def manquants():
+        return [c for c, vs in votes.items() if sum(1 for v in vs if v["valide"]) < QUORUM]
+    while restantes and manquants():
+        fam = restantes.pop(0)
+        a_voter = [c for c in manquants() if not any(v["valide"] and v.get("famille") == fam for v in votes[c])]
+        if a_voter:
+            sieger(fam, a_voter)
     sortie = {}
     for c, vs in votes.items():
         valides = [v for v in vs if v["valide"]]

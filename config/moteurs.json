@@ -210,6 +210,8 @@
       "url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions",
       "cle_env": "CLOUDFLARE_API_TOKEN",
       "modele": "@cf/qwen/qwen3.8-27b",
+      "parametres": {"chat_template_kwargs": {"enable_thinking": false}},
+      "_note_parametres": "2026-12-14 (essai n°13) : réponse vide au Sénat (réflexion qui a mangé la place, fin « length ») ; réflexion coupée comme pour cf-glm.",
       "taille_b": 27,
       "sujets_interdits": [],
       "quota": {

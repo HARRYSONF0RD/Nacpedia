@@ -59,11 +59,20 @@ class TestSenat(unittest.TestCase):
         cit = "Males are territorial"
         self.assertEqual(self.voter(faux([("non", cit), ("non", cit), ("oui", cit)]))["issue"], "non")
 
-    def test_citation_inventee_pas_comptee(self):
-        """Un vote dont la citation n'est pas dans la page n'est pas compté : quorum manqué = attente."""
+    def test_citation_inventee_pas_comptee_remplacee(self):
+        """Un vote dont la citation n'est pas dans la page n'est pas compté ; il est redemandé à un sénateur d'une
+        autre famille (essai n°13, 2026-12-14) : quorum atteint."""
         cit = "often refuses dried foods"
-        r = self.voter(faux([("oui", cit), ("oui", "cette phrase n'existe pas dans la page"), ("oui", cit)]))
-        self.assertEqual((r["issue"], r["valides"]), ("attente", 2))
+        dem = faux([("oui", cit), ("oui", "cette phrase n'existe pas dans la page"), ("oui", cit), ("non", cit)])
+        r = self.voter(dem)
+        self.assertEqual((r["issue"], r["valides"], r["oui"]), ("oui", 3, 2))
+        self.assertEqual(dem.appels.count("senateur"), 4)
+
+    def test_citations_inventees_sans_remplacant_attente(self):
+        """Plus aucune famille pour remplacer les votes invalides : quorum manqué = attente (jamais de repli silencieux)."""
+        faux_vote = ("oui", "cette phrase n'existe pas dans la page")
+        r = self.voter(faux([("oui", "often refuses dried foods")] + [faux_vote] * 10))
+        self.assertEqual((r["issue"], r["valides"]), ("attente", 1))
 
     def test_plaidoirie_inventee_ecartee(self):
         cit = "often refuses dried foods"
