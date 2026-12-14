@@ -60,6 +60,10 @@
       "url": "https://api.groq.com/openai/v1/chat/completions",
       "cle_env": "GROQ_API_KEY",
       "modele": "openai/gpt-oss-120b",
+      "parametres": {
+        "reasoning_effort": "low"
+      },
+      "_parametres": "2026-12-14 : gpt-oss réfléchit avant de répondre et cette réflexion compte dans max_tokens ; en effort normal elle mangeait toute la place des petits paquets (réponses vides d'ALÉTHEIA, essai n°10). Doc : https://console.groq.com/docs/reasoning",
       "taille_b": 120,
       "sujets_interdits": [],
       "quota": {

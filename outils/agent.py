@@ -362,6 +362,8 @@ class Agent:
                 erreurs = verifier_schema(sortie, self.schema)
             except ValueError as e:
                 erreurs = [f"JSON illisible : {e}"]
+                if not (r["texte"] or "").strip():  # réflexion qui a mangé toute la place de réponse (Groq gpt-oss)
+                    erreurs[0] += " (réponse vide : écris directement le JSON, sans longue réflexion)"
             if not erreurs:
                 self._noter(racine, r, essai, jetons, True)
                 return {"sortie": sortie, "moteur": r["moteur"], "modele": r.get("modele"), "famille": r.get("famille"),

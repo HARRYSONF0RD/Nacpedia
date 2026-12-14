@@ -254,6 +254,26 @@ class TestPaquets(unittest.TestCase):
         self.assertGreater(grand, petit)
         self.assertLessEqual(petit, 4000)
 
+    def test_parametres_du_moteur(self):
+        """« parametres » de config/moteurs.json ajoutés à la requête (reasoning_effort de Groq, 2026-12-14),
+        sans pouvoir écraser max_tokens ni le modèle."""
+        envoye = {}
+
+        class Rep:
+            headers = {}
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return json.dumps({"choices": [{"message": {"content": "{}"}}]}).encode()
+
+        def urlopen(req, timeout=None):
+            envoye.update(json.loads(req.data))
+            return Rep()
+        m = {"nom": "g", "modele": "m", "url": "https://x/chat/completions",
+             "parametres": {"reasoning_effort": "low", "max_tokens": 99999}}
+        with mock.patch.object(moteur.urllib.request, "urlopen", urlopen):
+            moteur.appeler(m, [{"role": "user", "content": "x"}], 500, 0.2)
+        self.assertEqual((envoye["reasoning_effort"], envoye["max_tokens"]), ("low", 500))
+
     def test_413_appris(self):
         """HTTP 413 : facteur appris d'après « Requested N », moteur suivant essayé, budget réduit d'autant."""
         s = moteur.etat({"services": {}}, "groq")

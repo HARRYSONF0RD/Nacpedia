@@ -224,6 +224,8 @@ def appeler(moteur, messages, max_jetons, temperature, delai_max=120):
     """Un appel au format OpenAI. Renvoie (texte, jetons utilisés, entêtes de limites)."""
     corps = {"model": moteur["modele"], "messages": messages,
              "max_tokens": max_jetons, "temperature": temperature}
+    # Paramètres propres à un moteur (config/moteurs.json, « parametres ») : ex. reasoning_effort de Groq gpt-oss.
+    corps.update({k: v for k, v in (moteur.get("parametres") or {}).items() if k not in corps})
     entetes = {"Content-Type": "application/json", "User-Agent": "nacpedia-aiguilleur"}
     if moteur.get("cle_env"):
         entetes["Authorization"] = "Bearer " + os.environ[moteur["cle_env"]]
