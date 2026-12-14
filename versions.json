@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.16.4",
+    "date": "2026-12-14",
+    "items": [
+      {
+        "pour": "public",
+        "texte": "La carte Terrariophilie du portail utilise la nouvelle photo du Gecko léopard."
+      }
+    ]
+  },
+  {
     "version": "1.16.3",
     "date": "2026-12-14",
     "items": [
