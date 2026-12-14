@@ -40,6 +40,16 @@ class TestReprise(unittest.TestCase):
         self.assertIn("ancienne 2", arch)
         self.assertEqual(reprise.archiver(), ["Rien à archiver."])
 
+    def test_anciens_brouillons_separes(self):
+        """2026-12-14 : des brouillons du 12 et du 13 étaient lus comme des résultats de l'essai n°10."""
+        b = [("a", {"espece": "Badis badis", "_date": "2026-12-14T13:48:32+01:00"}),
+             ("b", {"espece": "Dario dario", "_date": "2026-12-12T21:40:11Z"})]
+        recents, anciens = reprise.trier_brouillons(b, {"createdAt": "2026-12-14T12:26:00Z"})
+        self.assertEqual(([d["espece"] for _, d in recents], [d["espece"] for _, d in anciens]),
+                         (["Badis badis"], ["Dario dario"]))
+        self.assertIn("Dario dario (2026-12-12)", reprise.lignes_anciens(anciens)[0])
+        self.assertEqual(reprise.trier_brouillons(b, None), (b, []))  # pas de run connu : tout est montré
+
 
 if __name__ == "__main__":
     unittest.main()

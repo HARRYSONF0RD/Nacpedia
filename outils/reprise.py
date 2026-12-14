@@ -70,6 +70,7 @@ def travail(chemin):
 
 
 def brouillons():
+    """[(chemin, brouillon)] ; brouillon["_date"] = date UTC (ISO) du dernier commit qui l'a écrit sur travail."""
     noms = [l for l in sh("git", "ls-tree", "--name-only", "origin/travail", "etat/brouillons/").splitlines() if l.endswith(".json")]
     sortie = []
     for n in noms:
@@ -77,8 +78,35 @@ def brouillons():
             d = json.loads(travail(n))
         except ValueError:
             continue
+        d["_date"] = sh("git", "log", "-1", "--format=%cI", "origin/travail", "--", n, defaut="")
         sortie.append((n, d))
     return sortie
+
+
+def _utc(iso):
+    """'2026-12-14T13:48:32+01:00' ou '…Z' → '2026-12-14 12:48' (UTC, comparable entre eux)."""
+    from datetime import datetime, timezone
+    try:
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    except (ValueError, AttributeError):
+        return ""
+
+
+def trier_brouillons(b, run):
+    """(brouillons écrits par ce run ou après, anciens) : un brouillon antérieur au run ne vient PAS de cet essai
+    (2026-12-14 : des brouillons du 12 et du 13 étaient lus comme des résultats de l'essai n°10)."""
+    debut = _utc((run or {}).get("createdAt", ""))
+    if not debut:
+        return b, []
+    return ([x for x in b if _utc(x[1].get("_date", "")) >= debut],
+            [x for x in b if _utc(x[1].get("_date", "")) < debut])
+
+
+def lignes_anciens(anciens):
+    if not anciens:
+        return []
+    return [f"Anciens brouillons (avant ce run, code d'alors : ne pas diagnostiquer dessus) : "
+            + ", ".join(f"{d.get('espece', '?')} ({_utc(d.get('_date', ''))[:10]})" for _, d in anciens)]
 
 
 def resume_brouillon(d, detail=False):
@@ -143,10 +171,11 @@ def essai(run=None):
         log = sh("gh", "run", "view", str(r["databaseId"]), "--log-failed")
         erreurs = [court(l.split("\t")[-1], 200) for l in log.splitlines() if re.search(r"Error|Erreur|Traceback|abandon", l)]
         lignes += ["  journal en échec :"] + [f"    {e}" for e in erreurs[-8:]]
-    b = brouillons()
-    lignes += [f"Brouillons sur travail : {len(b)}"]
-    for _, d in b:
+    recents, anciens = trier_brouillons(brouillons(), r)
+    lignes += [f"Brouillons de cet essai : {len(recents)}"]
+    for _, d in recents:
         lignes += ["  " + l for l in resume_brouillon(d, detail=True)]
+    lignes += lignes_anciens(anciens)
     erreurs = [l for l in travail("etat/erreurs-chaine.jsonl").splitlines() if l.strip()]
     if erreurs:
         lignes.append("Derniers abandons (etat/erreurs-chaine.jsonl) :")
@@ -166,8 +195,11 @@ def reprise():
     sauve = NOTES / "sauvegarde-auto.md"
     if sauve.exists() and "aucun fichier modifié" not in sauve.read_text(encoding="utf-8"):
         lignes.append("⚠ notes/sauvegarde-auto.md signale des fichiers non publiés")
-    lignes += ["", "== Chaîne =="] + dernier_run()[0]
-    lignes += ["  " + l for _, d in brouillons() for l in resume_brouillon(d)]
+    run_lignes, run = dernier_run()
+    lignes += ["", "== Chaîne =="] + run_lignes
+    recents, anciens = trier_brouillons(brouillons(), run)
+    lignes += ["  " + l for _, d in recents for l in resume_brouillon(d)]
+    lignes += ["  " + l for l in lignes_anciens(anciens)]
     lignes += quotas()
     lignes.append("\nDétail d'un essai : python outils/reprise.py essai [run]")
     return lignes
