@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-14T16:21:17+00:00",
+ "semaine": "2026-S51",
+ "contenu": {
+  "total": 352,
+  "par_fichier": {
+   "amphibiens": 10,
+   "invertebres": 10,
+   "mammiferes": 1,
+   "oiseaux": 20,
+   "plantes": 113,
+   "poisson": 187,
+   "terrarium": 11
+  },
+  "beta": 265,
+  "ecrites_par_le_conseil": 0,
+  "plus_de_6_mois": 0,
+  "a_mettre_a_jour": []
+ },
+ "signalements": {
+  "ouvertes": 0,
+  "ouvertes_par_etiquette": {},
+  "recues_cette_semaine": {}
+ },
+ "visites_du_depot": "indisponible",
+ "visites_du_site": "indisponible : aucune mesure d'audience installée (à décider par le fondateur)"
+}
