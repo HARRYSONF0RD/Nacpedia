@@ -151,5 +151,14 @@
   "nom": "Badis badis",
   "etat": "attente",
   "etape": "senat"
+ },
+ {
+  "semaine": [
+   2026,
+   51
+  ],
+  "nom": "Badis badis",
+  "etat": "attente",
+  "etape": "senat"
  }
 ]

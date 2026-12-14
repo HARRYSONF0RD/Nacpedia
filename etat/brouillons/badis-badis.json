@@ -30,32 +30,37 @@
   },
   "ARIANE": {
    "moteur": "gemini",
-   "acceptes": 52,
+   "acceptes": 55,
    "rejetes": [
     {
      "champ": "reproduction",
-     "valeur": "Espèce pondant en cavités formant des couples temporaires, le mâle protège les œufs et les alevins",
-     "extrait": "Members of this genus are cave-spawners that form temporary pair bonds. [...] the male takes sole responsibility for the eggs and fry",
+     "valeur": "Cave-spawners forming temporary pair bonds; 30-100 eggs; male takes sole responsibility for eggs and fry",
+     "extrait": "Members of this genus are cave-spawners that form temporary pair bonds. ... spawning takes place with 30-100 eggs typical.\nPost-spawning the female is ejected and the male takes sole responsibility for the eggs and fry",
      "source": "p6",
      "motif": "extrait absent de la page (règle 3.7)"
+    },
+    {
+     "champ": "amenagement",
+     "valeur": "Volume minimum 50 litres, environnement riche en végétation",
+     "extrait": "L'espèce apprécie un environnement particulièrement riche en végétation. L'ajout de plantes offrira de nombreuses cachettes utiles pour le repos.",
+     "source": "p7",
+     "motif": "un nombre de la valeur ne figure pas dans l'extrait"
     }
    ]
   },
   "ÉCHO": {
-   "moteur": "groq",
-   "corriges": 6,
+   "moteur": "groq, cf-gpt-oss",
+   "corriges": 7,
    "rejetes": []
   },
   "CADMOS": {
    "moteur": "gemini",
    "manques": [
-    "parametresEau.kh"
+    "comportement.cohabitation"
    ],
    "difficulte": null,
    "faits_script": [
-    "origine.region : FB6 (www.fishbase.se)",
-    "alimentation : FB5 (www.fishbase.se)",
-    "alimentation : AA4 (www.aquaristatlas.com)"
+    "origine.region : FB6 (www.fishbase.se)"
    ],
    "nombres": []
   },
@@ -63,11 +68,9 @@
   "manques": [],
   "senat": {
    "caracteristiques.esperanceDeVie": "non",
-   "caracteristiques.zoneDeNage": "oui",
-   "parametresEau.volumeMinimum": "oui",
-   "parametresEau.dimensionsBacMin": "oui",
-   "comportement.tailleGroupe": "attente",
-   "comportement.cohabitation": "non"
+   "caracteristiques.zoneDeNage": "attente",
+   "parametresEau.volumeMinimum": "attente",
+   "parametresEau.dimensionsBacMin": "oui"
   }
  },
  "fiche": {
@@ -79,73 +82,53 @@
    "Carnivore"
   ],
   "origine": {
-   "region": "Asie (Inde, Bangladesh, Népal, Bhoutan, Pakistan)",
-   "biotope": "Rivières, étangs, fossés et marécages"
+   "region": "Asie : Gange et drainages voisins (Inde, Bangladesh, Népal, Bhoutan et Pakistan)",
+   "biotope": "Rivières, étangs, fossés et marais."
   },
   "caracteristiques": {
-   "tailleAdulte": "Jusqu'à 7,1 cm (longueur totale)",
+   "tailleAdulte": "7.1 cm (jusqu'à 8 cm pour les mâles dominants)",
    "esperanceDeVie": "Non précisé par les sources consultées.",
    "zoneDeNage": "Mi-profondeur et à proximité du fond",
-   "dimorphismeSexuel": "Les mâles sont plus grands, plus colorés avec du bleu dans les nageoires et un abdomen concave ; les femelles sont plus petites, moins colorées, avec un corps plus court et plus rond."
+   "dimorphismeSexuel": "Les mâles sont plus grands, plus colorés avec des reflets bleus, rouges et des barres sombres, et développent des nageoires dorsale, anale et caudale prolongées ainsi qu'un abdomen concave ; les femelles sont plus petites, moins colorées et ont un corps plus court et plus rond."
   },
   "parametresEau": {
    "volumeMinimum": "50 litres",
-   "dimensionsBacMin": "Bac avec une base mesurant 80 × 30 cm ou plus",
+   "dimensionsBacMin": "80 × 30 cm",
    "temperature": "En aquarium : 23 - 29 °C (dans la nature : 14 - 30 °C)",
    "pH": "6 - 8",
    "gh": "5 - 19",
    "kh": "Non précisé par les sources consultées."
   },
   "comportement": {
-   "sociabilite": "Poisson calme, pacifique mais légèrement territorial ; les mâles rivaux peuvent se montrer agressifs dans les espaces confinés et l'espèce stresse facilement.",
-   "tailleGroupe": "En petit groupe ou en couple",
+   "sociabilite": "Poisson au tempérament calme, lent, réservé et légèrement territorial ; les mâles rivaux peuvent se montrer agressifs dans les espaces confinés.",
+   "tailleGroupe": "Vit de manière solitaire ou en petits groupes",
    "cohabitation": "Non précisé par les sources consultées."
   },
-  "amenagement": "Aquarium planté avec un éclairage tamisé, un substrat de sable ou de gravier, des roches et des cachettes",
-  "alimentation": "Carnivore / microprédateur : vers, crustacés, insectes, zooplancton, ainsi que des aliments secs, de la nourriture fraîche et congelée",
-  "reproduction": "Espèce ovipare polygame qui pond de 30 à 100 œufs dans des cavités ou des nids cachés, avec une garde parentale des œufs et des alevins par le mâle",
+  "amenagement": "Aquarium bien structuré avec un substrat de sable ou de gravier, des roches, des galets, des racines, des plantes flottantes, des litières de feuilles et des structures en forme de grottes pour offrir des cachettes et un éclairage tamisé.",
+  "alimentation": "Carnivore / microprédateur se nourrissant de vers, de crustacés, d'insectes et d'autres zooplanctons ; accepte les proies vivantes ou congelées (artémias, daphnies, larves de moustiques) et parfois des aliments secs.",
+  "reproduction": "Espèce ovipare et polygame qui pond de 30 à 100 œufs dans des cavités ou des grottes après une parade sous forme d'étreinte ; le mâle garde les œufs et les alevins.",
   "sources": {
    "informations": [
     {
      "id": "src-1",
      "nomSite": "www.fishipedia.fr",
      "lien": "https://www.fishipedia.fr/fr/poissons/badis-badis",
-     "rang": "B",
-     "senat": [
-      {
-       "champ": "caracteristiques.zoneDeNage",
-       "issue": "fiable",
-       "votes": "3/3",
-       "date": "2026-12-14"
-      },
-      {
-       "champ": "parametresEau.volumeMinimum",
-       "issue": "fiable",
-       "votes": "3/3",
-       "date": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "id": "src-2",
-     "nomSite": "www.aquaristatlas.com",
-     "lien": "https://www.aquaristatlas.com/oddballs/badis-badis/",
      "rang": "B"
     },
     {
-     "id": "src-3",
+     "id": "src-2",
      "nomSite": "www.fishbase.se",
      "lien": "https://www.fishbase.se/summary/Badis-badis.html",
      "rang": "A"
     },
     {
-     "id": "src-4",
-     "nomSite": "de.wikipedia.org",
-     "lien": "https://de.wikipedia.org/wiki/Badis_badis",
+     "id": "src-3",
+     "nomSite": "www.aquaristatlas.com",
+     "lien": "https://www.aquaristatlas.com/oddballs/badis-badis/",
      "rang": "B"
     },
     {
-     "id": "src-5",
+     "id": "src-4",
      "nomSite": "www.seriouslyfish.com",
      "lien": "https://www.seriouslyfish.com/species/badis-badis/",
      "rang": "B",
@@ -159,15 +142,21 @@
      ]
     },
     {
+     "id": "src-5",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
      "id": "src-6",
-     "nomSite": "fr.wikipedia.org",
-     "lien": "https://fr.wikipedia.org/wiki/Badis_badis",
+     "nomSite": "de.wikipedia.org",
+     "lien": "https://de.wikipedia.org/wiki/Badis_badis",
      "rang": "B"
     },
     {
      "id": "src-7",
-     "nomSite": "en.wikipedia.org",
-     "lien": "https://en.wikipedia.org/wiki/Badis_badis",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Badis_badis",
      "rang": "B"
     },
     {
@@ -202,37 +191,47 @@
    ],
    "filtres": [
     "src-1",
-    "src-2",
-    "src-3"
+    "src-2"
    ],
    "origine.region": [
+    "src-2",
     "src-3",
-    "src-4"
+    "src-4",
+    "src-5",
+    "src-6"
    ],
    "origine.biotope": [
-    "src-3"
+    "src-2",
+    "src-5",
+    "src-6"
    ],
    "caracteristiques.tailleAdulte": [
-    "src-3"
+    "src-1",
+    "src-2",
+    "src-5",
+    "src-6",
+    "src-7"
    ],
    "caracteristiques.zoneDeNage": [
     "src-1"
    ],
    "caracteristiques.dimorphismeSexuel": [
+    "src-3",
+    "src-4",
     "src-5",
-    "src-6",
     "src-7"
    ],
    "parametresEau.volumeMinimum": [
     "src-1"
    ],
    "parametresEau.dimensionsBacMin": [
-    "src-5"
+    "src-4"
    ],
    "parametresEau.temperature": [
     "src-1",
     "src-2",
-    "src-3"
+    "src-3",
+    "src-7"
    ],
    "parametresEau.pH": [
     "src-1",
@@ -246,26 +245,31 @@
    ],
    "comportement.sociabilite": [
     "src-1",
-    "src-5"
+    "src-4"
    ],
    "comportement.tailleGroupe": [
-    "src-1"
-   ],
-   "amenagement": [
     "src-1",
     "src-2",
-    "src-5"
+    "src-6"
+   ],
+   "amenagement": [
+    "src-3",
+    "src-4"
    ],
    "alimentation": [
     "src-1",
     "src-2",
     "src-3",
-    "src-5"
+    "src-4",
+    "src-5",
+    "src-6",
+    "src-7"
    ],
    "reproduction": [
     "src-1",
     "src-2",
-    "src-3"
+    "src-3",
+    "src-6"
    ],
    "legalite": [
     "src-8",
@@ -309,6 +313,7 @@
  "etat": "attente",
  "etape": "senat",
  "raisons": [
-  "Sénat : comportement.tailleGroupe : quorum non atteint (2 vote(s) valide(s) sur 3)"
+  "Sénat : caracteristiques.zoneDeNage : quorum non atteint (2 vote(s) valide(s) sur 3)",
+  "Sénat : parametresEau.volumeMinimum : quorum non atteint (2 vote(s) valide(s) sur 3)"
  ]
 }
