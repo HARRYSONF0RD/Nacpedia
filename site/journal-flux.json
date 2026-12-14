@@ -1918,6 +1918,63 @@
      "fin": "2026-12-14T17:51:22+00:00"
     }
    ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-14T17:55:46+00:00",
+   "fin": "2026-12-14T17:59:34+00:00",
+   "jour": "2026-12-14",
+   "fiches": [
+    {
+     "espece": "Badis badis",
+     "issue": "abandon (étape : agent)"
+    }
+   ],
+   "etapes": [
+    {
+     "agent": "ARGOS",
+     "role": "Chercheur-Veilleur",
+     "groupe": "Chercher",
+     "fait": "a cherché des pages sur l'espèce",
+     "transmet": "les pages trouvées",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T17:55:53+00:00",
+     "fin": "2026-12-14T17:55:53+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 8,
+     "reussies": 8,
+     "moteurs": [
+      "gemini",
+      "gemini-31-lite"
+     ],
+     "debut": "2026-12-14T17:56:11+00:00",
+     "fin": "2026-12-14T17:57:17+00:00"
+    },
+    {
+     "agent": "ÉCHO",
+     "role": "Traductrice-vérificatrice",
+     "groupe": "Écrire",
+     "fait": "a vérifié la traduction des faits",
+     "transmet": "les faits vérifiés",
+     "n": 1,
+     "reussies": 0,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-14T17:59:34+00:00",
+     "fin": "2026-12-14T17:59:34+00:00"
+    }
+   ]
   }
  ]
 }

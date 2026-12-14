@@ -178,8 +178,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 14,
-   "reussies": 14,
+   "taches": 15,
+   "reussies": 15,
    "moteurs": [
     "gemini",
     "groq",
@@ -192,13 +192,13 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 79,
-   "reussies": 77,
+   "taches": 87,
+   "reussies": 85,
    "moteurs": [
     "gemini",
+    "gemini-31-lite",
     "workers-ai",
-    "groq",
-    "gemini-31-lite"
+    "groq"
    ],
    "derniere": "2026-12-14",
    "actions": [
@@ -404,14 +404,21 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 18,
+   "taches": 19,
    "reussies": 17,
    "moteurs": [
     "groq",
-    "workers-ai"
+    "workers-ai",
+    "cf-glm"
    ],
    "derniere": "2026-12-14",
-   "actions": []
+   "actions": [
+    {
+     "date": "2026-12-14",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
+    }
+   ]
   },
   {
    "nom": "ALÉTHEIA",
@@ -426,11 +433,6 @@
    ],
    "derniere": "2026-12-14",
    "actions": [
-    {
-     "date": "2026-12-14",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 2 point(s) à corriger."
-    },
     {
      "date": "2026-12-13",
      "type": "vote",
@@ -575,6 +577,11 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques détaillées sur les plantes d'aquarium avec des informations morphologiques et de maintenance précises, soutenues par une longue existence depuis 2006."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica Aquarium Plants est un producteur historique reconnu qui fournit des fiches botaniques détaillées et cohérentes pour les plantes d'aquarium, avec des informations précises sur la culture."
     }
    ]
   },
@@ -751,11 +758,6 @@
    ],
    "derniere": "2026-12-14",
    "actions": [
-    {
-     "date": "2026-12-14",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 3 point(s) à corriger."
-    },
     {
      "date": "2026-12-13",
      "type": "refus",
