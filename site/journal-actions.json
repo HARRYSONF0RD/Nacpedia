@@ -17,10 +17,12 @@
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 0,
-   "reussies": 0,
-   "moteurs": [],
-   "derniere": "",
+   "taches": 3,
+   "reussies": 3,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
    "actions": [
     {
      "date": "2026-12-13",
@@ -178,8 +180,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 16,
-   "reussies": 16,
+   "taches": 18,
+   "reussies": 18,
    "moteurs": [
     "gemini",
     "groq",
@@ -192,8 +194,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 95,
-   "reussies": 93,
+   "taches": 111,
+   "reussies": 109,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -377,8 +379,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 13,
-   "reussies": 12,
+   "taches": 18,
+   "reussies": 17,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -386,13 +388,7 @@
     "workers-ai"
    ],
    "derniere": "2026-12-14",
-   "actions": [
-    {
-     "date": "2026-12-14",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
-    }
-   ]
+   "actions": []
   },
   {
    "nom": "HÉLIOS",
@@ -410,12 +406,13 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 20,
-   "reussies": 18,
+   "taches": 35,
+   "reussies": 33,
    "moteurs": [
     "groq",
     "workers-ai",
-    "cf-glm"
+    "cf-glm",
+    "cf-gpt-oss"
    ],
    "derniere": "2026-12-14",
    "actions": []
@@ -1016,6 +1013,55 @@
    "reussies": 1,
    "moteurs": [
     "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "SÉNATEUR 1",
+   "role": "senateur",
+   "groupe": "Autres",
+   "taches": 3,
+   "reussies": 3,
+   "moteurs": [
+    "cf-gpt-oss"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "SÉNATEUR 2",
+   "role": "senateur",
+   "groupe": "Autres",
+   "taches": 6,
+   "reussies": 3,
+   "moteurs": [
+    "cf-glm"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "SÉNATEUR 3",
+   "role": "senateur",
+   "groupe": "Autres",
+   "taches": 4,
+   "reussies": 3,
+   "moteurs": [
+    "cf-qwen",
+    "cf-mistral"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "SÉNATEUR 4",
+   "role": "senateur",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "cf-mistral"
    ],
    "derniere": "2026-12-14",
    "actions": []

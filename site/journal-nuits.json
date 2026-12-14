@@ -7,6 +7,34 @@
    "programme": "jeudi",
    "essai": false,
    "etat": "terminée",
+   "requetes": 25,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : attente (senat)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "jour": "lundi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 32,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : attente (senat)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "jour": "lundi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
    "requetes": 14,
    "budget": 40,
    "lignes": [
