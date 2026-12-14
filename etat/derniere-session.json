@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T19:45:29+00:00",
+ "date": "2026-12-14T20:26:39+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Badis badis : attente (senat)"
+   "resultat": "Badis badis : abandon (controleurs)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 25,
- "jetons": 77663,
+ "requetes": 49,
+ "jetons": 117674,
  "budget": 80,
- "minutes": 9.9
+ "minutes": 31.5
 }
