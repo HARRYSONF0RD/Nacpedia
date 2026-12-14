@@ -21,7 +21,8 @@
      1631
     ]
    ],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "workers-ai": {
    "pause_jusqu_a": 1797280841.4845128,
@@ -35,7 +36,8 @@
    "minute": [],
    "echecs_429": 0,
    "jetons_minute": [],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "gemini": {
    "pause_jusqu_a": 0,
@@ -43,50 +45,30 @@
    "semaine": {
     "2026-12-13": 95
    },
-   "requetes": 51,
-   "jetons": 169170,
+   "requetes": 64,
+   "jetons": 227466,
    "minute": [
-    1797270970.554916,
-    1797270979.1265087,
-    1797270987.6980824,
-    1797270996.2696426,
-    1797271004.8412106,
-    1797271013.4127803,
-    1797271021.984328,
-    1797271030.5559492
+    1797272269.9817011,
+    1797272319.702415,
+    1797272328.273993
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797270979.126509,
-     2746
+     1797272269.9817014,
+     2351
     ],
     [
-     1797270987.698083,
-     3840
+     1797272319.7024155,
+     14147
     ],
     [
-     1797270996.2696433,
-     4931
-    ],
-    [
-     1797271004.841211,
-     4597
-    ],
-    [
-     1797271013.4127805,
-     1858
-    ],
-    [
-     1797271021.9843283,
-     10214
-    ],
-    [
-     1797271030.5559494,
-     2298
+     1797272328.2739933,
+     13825
     ]
    ],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "gemini-31-lite": {
    "pause_jusqu_a": 0,
@@ -94,19 +76,20 @@
    "semaine": {
     "2026-12-13": 6
    },
-   "requetes": 3,
-   "jetons": 30163,
+   "requetes": 4,
+   "jetons": 43999,
    "minute": [
-    1797271023.6496937
+    1797272332.616485
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797271023.649694,
-     2182
+     1797272332.616485,
+     13836
     ]
    ],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "gemma": {
    "pause_jusqu_a": 0,
@@ -119,7 +102,8 @@
    "minute": [],
    "echecs_429": 0,
    "jetons_minute": [],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "mistral": {
    "pause_jusqu_a": 0,
@@ -131,7 +115,9 @@
    "jetons": 0,
    "minute": [],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [],
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "pc": {
    "pause_jusqu_a": 0,
@@ -178,7 +164,8 @@
    "echecs_429": 0,
    "semaine": {},
    "jetons_minute": [],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "zai-glm-flash": {
    "requetes": 0,
@@ -189,14 +176,14 @@
    "echecs_429": 0,
    "semaine": {},
    "jetons_minute": [],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
   },
   "cf-glm": {
-   "requetes": 3,
-   "jetons": 24888,
+   "requetes": 4,
+   "jetons": 31555,
    "minute": [
-    1797271072.301139,
-    1797271120.642207
+    1797272277.7251859
    ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
@@ -214,9 +201,62 @@
     [
      1797271120.6422071,
      8347
+    ],
+    [
+     1797272277.7251859,
+     6667
     ]
    ],
-   "facteur_jetons": 1.0
+   "facteur_jetons": 1.0,
+   "echecs": []
+  },
+  "cf-gpt-oss": {
+   "requetes": 0,
+   "jetons": 0,
+   "minute": [],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [],
+   "facteur_jetons": 1.0,
+   "echecs": []
+  },
+  "cf-qwen": {
+   "requetes": 0,
+   "jetons": 0,
+   "minute": [],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [],
+   "facteur_jetons": 1.0,
+   "echecs": []
+  },
+  "cf-mistral": {
+   "requetes": 0,
+   "jetons": 0,
+   "minute": [],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [],
+   "facteur_jetons": 1.0,
+   "echecs": []
+  },
+  "cf-gemma": {
+   "requetes": 0,
+   "jetons": 0,
+   "minute": [],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [],
+   "facteur_jetons": 1.0,
+   "echecs": []
   }
  }
 }

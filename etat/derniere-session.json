@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T17:55:46+00:00",
+ "date": "2026-12-14T18:15:59+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 12,
- "jetons": 51393,
+ "requetes": 14,
+ "jetons": 78799,
  "budget": 40,
- "minutes": 3.8
+ "minutes": 3.0
 }
