@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.16.2",
+    "date": "2026-12-14",
+    "items": [
+      {
+        "pour": "public",
+        "texte": "Nouvelle photo principale pour la fiche du Gecko léopard (Wikimedia Commons, licence vérifiée)."
+      },
+      {
+        "pour": "public",
+        "texte": "La section Terrariophilie n'affiche plus le badge « Bêta » ; les fiches encore en relecture gardent le leur."
+      }
+    ]
+  },
+  {
     "version": "1.16.1",
     "date": "2026-12-13",
     "items": [

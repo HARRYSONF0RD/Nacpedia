@@ -7,7 +7,7 @@
   "climat": "Terrarium désertique",
   "regne": "Reptiles",
   "type": "Gecko",
-  "image": "images/gecko léopard.jpg",
+  "image": "images/gecko-leopard-principale.jpg",
   "niveauDifficulte": "Débutant",
   "acces": "beta",
   "accroche": "Contrairement à presque tous les autres geckos, le Gecko léopard peut fermer les yeux et cligner des paupières — une particularité si rare chez les geckos qu'elle a donné son nom au genre Eublepharis, « les vraies paupières ». Il vit caché le jour dans les failles rocheuses et terriers des zones désertiques et semi-désertiques du Pakistan, d'Afghanistan et du nord-ouest de l'Inde, ne sortant chasser qu'à la tombée de la nuit. Calme, robuste et increvable (certains individus dépassent 20 ans en captivité), c'est le reptile de compagnie le plus recommandé pour débuter en terrariophilie.",
@@ -40,9 +40,9 @@
   "reproduction": "Ovipare. Il n'y a de reproduction que si un mâle et une femelle sont mis en présence (sans rencontre, pas d'œufs fécondés). La femelle pond des œufs par petites pontes, dont l'incubation dépend de la température ; particularité remarquable, le sexe des juvéniles est déterminé par la température d'incubation et non génétiquement.",
   "sources": {
     "photo": {
-      "auteur": "Fourni par l'utilisateur",
-      "licence": "Non vérifiée",
-      "lien": null
+      "auteur": "Kerstin Franke (Tinie)",
+      "licence": "CC BY-SA 3.0",
+      "lien": "https://commons.wikimedia.org/wiki/File:Eublepharis_macularius.jpg"
     },
     "informations": [
       {

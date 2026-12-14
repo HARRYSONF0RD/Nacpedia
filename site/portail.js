@@ -157,7 +157,8 @@ const HOBBIES = [
     image: 'images/terrario-portail.jpg',
     nom: 'Terrariophilie',
     description: 'Reptiles, amphibiens et invertébrés de terrarium',
-    disponible: true
+    disponible: true,
+    sansBadgeBeta: true // décision du fondateur (2026-12-14) : plus de badge « Bêta » sur la section ; les fiches bêta gardent le leur
   },
   {
     id: 'mammiferes',
@@ -367,7 +368,7 @@ btnRetourAccueil.addEventListener('click', () => {
 fetch('donnees/resume.json').then(r => r.json()).catch(() => ({})).then((resume) => {
   for (const h of HOBBIES) {
     const r = resume[h.id] || { total: 0, tousBeta: false };
-    h.tousBeta = !!r.tousBeta;
+    h.tousBeta = !!r.tousBeta && !h.sansBadgeBeta;
   }
   rendreHobbies();
 });
