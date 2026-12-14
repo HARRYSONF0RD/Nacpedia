@@ -1,0 +1,314 @@
+{
+ "espece": "Badis badis",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "gemini",
+   "changements": []
+  },
+  "pages": {
+   "lues": [
+    "https://www.wikidata.org/wiki/Q882379",
+    "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "https://www.fishbase.se/summary/Badis-badis.html",
+    "https://www.seriouslyfish.com/species/badis-badis/",
+    "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "https://fr.wikipedia.org/wiki/Badis_badis",
+    "https://en.wikipedia.org/wiki/Badis_badis",
+    "https://de.wikipedia.org/wiki/Badis_badis"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2389470",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2389470"
+    },
+    {
+     "url": "https://www.iucnredlist.org/search?query=Badis%20badis",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/search?query=Badis%20badis"
+    }
+   ]
+  },
+  "ARIANE": {
+   "moteur": "gemini",
+   "acceptes": 52,
+   "rejetes": [
+    {
+     "champ": "reproduction",
+     "valeur": "Espèce pondant en cavités formant des couples temporaires, le mâle protège les œufs et les alevins",
+     "extrait": "Members of this genus are cave-spawners that form temporary pair bonds. [...] the male takes sole responsibility for the eggs and fry",
+     "source": "p6",
+     "motif": "extrait absent de la page (règle 3.7)"
+    }
+   ]
+  },
+  "ÉCHO": {
+   "moteur": "groq",
+   "corriges": 6,
+   "rejetes": []
+  },
+  "CADMOS": {
+   "moteur": "gemini",
+   "manques": [
+    "parametresEau.kh"
+   ],
+   "difficulte": null,
+   "faits_script": [
+    "origine.region : FB6 (www.fishbase.se)",
+    "alimentation : FB5 (www.fishbase.se)",
+    "alimentation : AA4 (www.aquaristatlas.com)"
+   ],
+   "nombres": []
+  },
+  "nom_gbif": true,
+  "manques": [],
+  "senat": {
+   "caracteristiques.esperanceDeVie": "non",
+   "caracteristiques.zoneDeNage": "oui",
+   "parametresEau.volumeMinimum": "oui",
+   "parametresEau.dimensionsBacMin": "oui",
+   "comportement.tailleGroupe": "attente",
+   "comportement.cohabitation": "non"
+  }
+ },
+ "fiche": {
+  "nomScientifique": "Badis badis",
+  "niveauDifficulte": "Expert",
+  "filtres": [
+   "Solitaire",
+   "Fond",
+   "Carnivore"
+  ],
+  "origine": {
+   "region": "Asie (Inde, Bangladesh, Népal, Bhoutan, Pakistan)",
+   "biotope": "Rivières, étangs, fossés et marécages"
+  },
+  "caracteristiques": {
+   "tailleAdulte": "Jusqu'à 7,1 cm (longueur totale)",
+   "esperanceDeVie": "Non précisé par les sources consultées.",
+   "zoneDeNage": "Mi-profondeur et à proximité du fond",
+   "dimorphismeSexuel": "Les mâles sont plus grands, plus colorés avec du bleu dans les nageoires et un abdomen concave ; les femelles sont plus petites, moins colorées, avec un corps plus court et plus rond."
+  },
+  "parametresEau": {
+   "volumeMinimum": "50 litres",
+   "dimensionsBacMin": "Bac avec une base mesurant 80 × 30 cm ou plus",
+   "temperature": "En aquarium : 23 - 29 °C (dans la nature : 14 - 30 °C)",
+   "pH": "6 - 8",
+   "gh": "5 - 19",
+   "kh": "Non précisé par les sources consultées."
+  },
+  "comportement": {
+   "sociabilite": "Poisson calme, pacifique mais légèrement territorial ; les mâles rivaux peuvent se montrer agressifs dans les espaces confinés et l'espèce stresse facilement.",
+   "tailleGroupe": "En petit groupe ou en couple",
+   "cohabitation": "Non précisé par les sources consultées."
+  },
+  "amenagement": "Aquarium planté avec un éclairage tamisé, un substrat de sable ou de gravier, des roches et des cachettes",
+  "alimentation": "Carnivore / microprédateur : vers, crustacés, insectes, zooplancton, ainsi que des aliments secs, de la nourriture fraîche et congelée",
+  "reproduction": "Espèce ovipare polygame qui pond de 30 à 100 œufs dans des cavités ou des nids cachés, avec une garde parentale des œufs et des alevins par le mâle",
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "www.fishipedia.fr",
+     "lien": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "rang": "B",
+     "senat": [
+      {
+       "champ": "caracteristiques.zoneDeNage",
+       "issue": "fiable",
+       "votes": "3/3",
+       "date": "2026-12-14"
+      },
+      {
+       "champ": "parametresEau.volumeMinimum",
+       "issue": "fiable",
+       "votes": "3/3",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "id": "src-2",
+     "nomSite": "www.aquaristatlas.com",
+     "lien": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+     "rang": "B"
+    },
+    {
+     "id": "src-3",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Badis-badis.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "de.wikipedia.org",
+     "lien": "https://de.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-5",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/badis-badis/",
+     "rang": "B",
+     "senat": [
+      {
+       "champ": "parametresEau.dimensionsBacMin",
+       "issue": "fiable",
+       "votes": "3/3",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "id": "src-6",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-7",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-8",
+     "nomSite": "speciesplus.net",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis",
+     "rang": "A"
+    },
+    {
+     "id": "src-9",
+     "nomSite": "legifrance.gouv.fr",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137",
+     "rang": "A"
+    },
+    {
+     "id": "src-10",
+     "nomSite": "eur-lex.europa.eu",
+     "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338",
+     "rang": "A"
+    },
+    {
+     "id": "src-11",
+     "nomSite": "api.gbif.org",
+     "lien": "https://api.gbif.org/v1/species/2389470",
+     "rang": "A"
+    }
+   ]
+  },
+  "preuves": {
+   "niveauDifficulte": [
+    "src-1"
+   ],
+   "filtres": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "origine.region": [
+    "src-3",
+    "src-4"
+   ],
+   "origine.biotope": [
+    "src-3"
+   ],
+   "caracteristiques.tailleAdulte": [
+    "src-3"
+   ],
+   "caracteristiques.zoneDeNage": [
+    "src-1"
+   ],
+   "caracteristiques.dimorphismeSexuel": [
+    "src-5",
+    "src-6",
+    "src-7"
+   ],
+   "parametresEau.volumeMinimum": [
+    "src-1"
+   ],
+   "parametresEau.dimensionsBacMin": [
+    "src-5"
+   ],
+   "parametresEau.temperature": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "parametresEau.pH": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "parametresEau.gh": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "comportement.sociabilite": [
+    "src-1",
+    "src-5"
+   ],
+   "comportement.tailleGroupe": [
+    "src-1"
+   ],
+   "amenagement": [
+    "src-1",
+    "src-2",
+    "src-5"
+   ],
+   "alimentation": [
+    "src-1",
+    "src-2",
+    "src-3",
+    "src-5"
+   ],
+   "reproduction": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "legalite": [
+    "src-8",
+    "src-9",
+    "src-10"
+   ],
+   "nomScientifique": [
+    "src-11"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-14",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "milieu": "Eau douce",
+  "famille": "Badidae",
+  "genre": "Badis",
+  "nom": "Badis badis",
+  "legalite": {
+   "restrictions": [],
+   "france": {
+    "statut": "Libre",
+    "source": {
+     "nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"
+    }
+   },
+   "cites": {
+    "annexe": "Non listée",
+    "annexeUE": "—",
+    "source": {
+     "nom": "Species+ (PNUE-WCMC et CITES) : espèce absente, donc non inscrite",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis"
+    }
+   },
+   "ailleurs": "Légale à notre connaissance : espèce non inscrite à la CITES ni aux annexes du règlement (CE) 338/97.",
+   "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
+   "avertissement": "Vérification automatique limitée à la CITES, aux annexes du règlement (CE) 338/97 (Species+) et à l'arrêté français du 8 octobre 2018. La liste UE des espèces exotiques envahissantes (règlement 1143/2014) et les règles locales ne sont pas vérifiées ici."
+  }
+ },
+ "etat": "attente",
+ "etape": "senat",
+ "raisons": [
+  "Sénat : comportement.tailleGroupe : quorum non atteint (2 vote(s) valide(s) sur 3)"
+ ]
+}

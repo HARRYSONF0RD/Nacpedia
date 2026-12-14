@@ -99,13 +99,6 @@
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
     },
     {
-     "champ": "caracteristiques.esperanceDeVie",
-     "organismes": [
-      "fishipedia.fr"
-     ],
-     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
      "champ": "caracteristiques.zoneDeNage",
      "organismes": [
       "fishipedia.fr"
@@ -139,6 +132,20 @@
       "seriouslyfish.com"
      ],
      "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "caracteristiques.esperanceDeVie",
+     "organismes": [
+      "fishipedia.fr"
+     ],
+     "motif": "appui juste sous le seuil (fishipedia.fr (B)) et jugé non fiable par le Sénat (0 oui sur 3 votes valides)"
+    },
+    {
+     "champ": "comportement.cohabitation",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "appui juste sous le seuil (seriouslyfish.com (B)) et jugé non fiable par le Sénat (0 oui sur 3 votes valides)"
     }
    ]
   }

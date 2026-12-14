@@ -8,17 +8,17 @@
     "2026-12-12": 19,
     "2026-12-13": 14
    },
-   "requetes": 26,
-   "jetons": 62332,
+   "requetes": 33,
+   "jetons": 76357,
    "minute": [
-    1797252451.6046395,
-    1797252511.6047857
+    1797276753.5609941,
+    1797276813.5611484
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797252511.604786,
-     1631
+     1797276813.5611491,
+     1731
     ]
    ],
    "facteur_jetons": 1.0,
@@ -45,26 +45,21 @@
    "semaine": {
     "2026-12-13": 95
    },
-   "requetes": 64,
-   "jetons": 227466,
+   "requetes": 78,
+   "jetons": 276858,
    "minute": [
-    1797272269.9817011,
-    1797272319.702415,
-    1797272328.273993
+    1797276898.9664447,
+    1797276907.5379999
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797272269.9817014,
-     2351
+     1797276898.9664447,
+     1946
     ],
     [
-     1797272319.7024155,
-     14147
-    ],
-    [
-     1797272328.2739933,
-     13825
+     1797276907.538,
+     2188
     ]
    ],
    "facteur_jetons": 1.0,
@@ -125,11 +120,10 @@
    "semaine": {
     "2026-12-13": 4
    },
-   "requetes": 5,
+   "requetes": 6,
    "jetons": 0,
    "minute": [
-    1797252034.358775,
-    1797252092.6436386
+    1797276951.583852
    ],
    "echecs_429": 0,
    "jetons_minute": [
@@ -152,6 +146,17 @@
     [
      1797252092.6436386,
      3474
+    ],
+    [
+     1797276951.5838525,
+     4416
+    ]
+   ],
+   "facteur_jetons": 1.0,
+   "echecs": [
+    [
+     1797276951.584685,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
     ]
    ]
   },
@@ -180,10 +185,11 @@
    "echecs": []
   },
   "cf-glm": {
-   "requetes": 4,
-   "jetons": 31555,
+   "requetes": 8,
+   "jetons": 45976,
    "minute": [
-    1797272277.7251859
+    1797276920.9131024,
+    1797276926.2920432
    ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
@@ -205,44 +211,103 @@
     [
      1797272277.7251859,
      6667
+    ],
+    [
+     1797276846.3050983,
+     3862
+    ],
+    [
+     1797276853.0855186,
+     4244
+    ],
+    [
+     1797276920.9131026,
+     3006
+    ],
+    [
+     1797276926.2920434,
+     3309
+    ]
+   ],
+   "facteur_jetons": 1.0,
+   "echecs": [
+    [
+     1797276853.0845115,
+     "$.votes[3].citation : texte trop court"
+    ],
+    [
+     1797276926.291345,
+     "$.votes[0].citation : texte trop long (331 > 300)"
+    ]
+   ]
+  },
+  "cf-gpt-oss": {
+   "requetes": 2,
+   "jetons": 7103,
+   "minute": [
+    1797276910.1648314
+   ],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [
+    [
+     1797276834.7494118,
+     3898
+    ],
+    [
+     1797276910.1648316,
+     3205
     ]
    ],
    "facteur_jetons": 1.0,
    "echecs": []
   },
-  "cf-gpt-oss": {
-   "requetes": 0,
-   "jetons": 0,
-   "minute": [],
-   "pause_jusqu_a": 0,
-   "plafond_appris": null,
-   "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [],
-   "facteur_jetons": 1.0,
-   "echecs": []
-  },
   "cf-qwen": {
-   "requetes": 0,
-   "jetons": 0,
-   "minute": [],
+   "requetes": 2,
+   "jetons": 4858,
+   "minute": [
+    1797276929.9346235
+   ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "echecs_429": 0,
    "semaine": {},
-   "jetons_minute": [],
+   "jetons_minute": [
+    [
+     1797276860.8820627,
+     4858
+    ],
+    [
+     1797276929.9346237,
+     4416
+    ]
+   ],
    "facteur_jetons": 1.0,
-   "echecs": []
+   "echecs": [
+    [
+     1797276951.5833354,
+     "réponse vide (fin : length, jetons de réflexion : None, 3669 jetons en tout)"
+    ]
+   ]
   },
   "cf-mistral": {
-   "requetes": 0,
-   "jetons": 0,
-   "minute": [],
+   "requetes": 1,
+   "jetons": 2854,
+   "minute": [
+    1797276951.586334
+   ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "echecs_429": 0,
    "semaine": {},
-   "jetons_minute": [],
+   "jetons_minute": [
+    [
+     1797276951.5863342,
+     2854
+    ]
+   ],
    "facteur_jetons": 1.0,
    "echecs": []
   },

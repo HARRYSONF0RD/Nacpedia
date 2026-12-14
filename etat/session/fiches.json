@@ -142,5 +142,14 @@
   "nom": "Badis badis",
   "etat": "abandon",
   "etape": "agent"
+ },
+ {
+  "semaine": [
+   2026,
+   51
+  ],
+  "nom": "Badis badis",
+  "etat": "attente",
+  "etape": "senat"
  }
 ]
