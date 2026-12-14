@@ -1,5 +1,6 @@
 """Tests du moteur d'agents (outils/agent.py, outils/agents.py) avec un faux Aiguilleur : aucun appel en ligne."""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -201,6 +202,27 @@ class TestEcho(unittest.TestCase):
         r = agents.traduire([self.FAITS[3]], "google", demander=lambda *a, **k: self.fail("ÉCHO appelée pour rien"))
         self.assertEqual(r["acceptes"], [self.FAITS[3]])
         self.assertIsNone(r["moteur"])
+
+    def test_petits_lots(self):
+        """2026-12-14 : 52 faits d'un coup dépassaient la limite de Groq ; envoi par lots de LOT_ECHO, un lot en échec
+        rejette seulement ses faits, et chaque requête reste sous 4 000 jetons estimés."""
+        faits = [{"id": f"F{i}", "champ": "taille", "valeur": "4 cm", "extrait": "Adults reach up to 4 cm " + "x" * 270,
+                  "url": "https://en.wikipedia.org/x"} for i in range(1, 21)]
+        appels = []
+        def faux(messages, **k):
+            appels.append(1)
+            self.assertLessEqual(moteur.estimer_jetons(messages, k["max_jetons"]), 4000)
+            ids = re.findall(r'"id":\s*"(F\d+)"', messages[-1]["content"])
+            if "F9" in ids:  # le 2e lot tombe toujours en panne
+                raise agent.ErreurAgent("panne")
+            return {"texte": json.dumps({"verifs": [{"id": i, "fidele": True, "raison": "ok"} for i in ids]}),
+                    "moteur": "faux", "famille": "mistral", "jetons": 1}
+        with tempfile.TemporaryDirectory() as d:
+            r = agents.traduire(faits, "google", demander=faux, racine=d)
+        self.assertEqual(r["lots"], -(-20 // agents.LOT_ECHO))
+        self.assertEqual(len(r["acceptes"]) + len(r["rejetes"]), 20)
+        self.assertTrue(all(f["motif"] == "traduction non vérifiée par ÉCHO" for f in r["rejetes"]))
+        self.assertTrue(r["rejetes"])
 
     def test_nombre_invente_refuse(self):
         self.assertFalse(agents.nombres_presents("10-12 °C", "Keep between 20 and 26 °C in groups"))

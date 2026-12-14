@@ -56,7 +56,9 @@ TRADUCTEUR = Agent("traducteur", "ÉCHO", {
         "type": "object", "required": ["id", "fidele", "raison"],
         "properties": {"id": {"type": "string", "pattern": r"^F\d+$"}, "fidele": {"type": "boolean"},
                        "valeur_fr": {"type": ["string", "null"]}, "raison": {"type": "string", "maxLength": 300}}}}}},
-    critique=True, max_jetons=4096)
+    critique=True, max_jetons=1536)  # petits lots (LOT_ECHO faits) : chaque requête tient sous 4 000 jetons (Groq)
+
+LOT_ECHO = 8  # faits par requête d'ÉCHO (2026-12-14 : 52 faits d'un coup = ~8 000 jetons, refusés par Groq)
 
 REDACTEUR = Agent("redacteur", "CADMOS", {
     "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
@@ -157,10 +159,23 @@ def traduire(faits, famille_extracteur=None, **k):
     etrangers = [f for f in faits if not page_francaise(f.get("url"))]
     if not etrangers:
         return {"acceptes": faits, "rejetes": [], "corriges": 0, "moteur": None}
-    r = TRADUCTEUR.lancer({"faits": [{"id": f["id"], "champ": f["champ"], "valeur": f["valeur"], "extrait": f["extrait"]}
-                                     for f in etrangers]},
-                          exclure_familles=[famille_extracteur] if famille_extracteur else [], **k)
-    avis = {v["id"]: v for v in r["sortie"]["verifs"]}
+    # Petits lots (2026-12-14), comme la contre-expertise champ par champ : un lot qui échoue rejette ses faits
+    # (« non vérifiée ») sans arrêter les autres ; aucun lot vérifié = échec.
+    avis, moteurs, erreurs = {}, [], []
+    for i in range(0, len(etrangers), LOT_ECHO):
+        lot = etrangers[i:i + LOT_ECHO]
+        try:
+            r = TRADUCTEUR.lancer({"faits": [{"id": f["id"], "champ": f["champ"], "valeur": f["valeur"], "extrait": f["extrait"]}
+                                             for f in lot]},
+                                  exclure_familles=[famille_extracteur] if famille_extracteur else [], **k)
+        except ErreurAgent as e:
+            erreurs.append(f"lot {i // LOT_ECHO + 1} : {str(e)[:150]}")
+            continue
+        ids = {f["id"] for f in lot}
+        avis.update({v["id"]: v for v in r["sortie"]["verifs"] if v["id"] in ids})  # rien hors du lot
+        moteurs.append(r["moteur"])
+    if not moteurs:
+        raise ErreurAgent("ÉCHO : aucun lot vérifié (" + " ; ".join(erreurs)[:400] + ")")
     acceptes, rejetes, corriges = [], [], 0
     for f in faits:
         if page_francaise(f.get("url")):
@@ -176,7 +191,8 @@ def traduire(faits, famille_extracteur=None, **k):
             corriges += 1
         else:
             rejetes.append({**f, "motif": f"traduction infidèle : {v['raison'][:150]}"})
-    return {"acceptes": acceptes, "rejetes": rejetes, "corriges": corriges, "moteur": r["moteur"]}
+    return {"acceptes": acceptes, "rejetes": rejetes, "corriges": corriges,
+            "moteur": ", ".join(dict.fromkeys(moteurs)), "lots": -(-len(etrangers) // LOT_ECHO), "erreurs_lots": erreurs}
 
 
 def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):

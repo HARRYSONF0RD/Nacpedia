@@ -28,6 +28,7 @@ JOURNAL = "etat/erreurs-chaine.jsonl"
 TYPES = [
     ("sources illisibles", re.compile(r"page\(s\) lisible|il en faut 3")),
     ("faits trop peu nombreux", re.compile(r"fait\(s\) prouvé")),
+    ("aucun moteur pour un agent (quota, famille, requête trop longue)", re.compile(r"aucun moteur disponible|requête trop longue|aucun lot vérifié")),
     ("contrôleur indisponible", re.compile(r"indisponible|contre-expertise (muette|indisponible)")),
     ("preuve insuffisante (I03)", re.compile(r"\bI03\b")),
     ("rang A manquant (I04)", re.compile(r"\bI04\b")),

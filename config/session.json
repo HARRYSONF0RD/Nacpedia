@@ -17,6 +17,14 @@
     "Phase de débogage (fondateur, 2026-12-13) : 8e essai de Badis badis après l'ajout par script des faits FishBase (rang A) aux appuis de l'alimentation et de l'origine."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
+  },
+  "2026-W51": {
+   "en_plus": 3,
+   "raison": "Décision du fondateur du 2026-12-14 : « règle les problèmes et on relance la chaîne » (phase de débogage).",
+   "decisions_supplementaires": [
+    "Phase de débogage (fondateur, 2026-12-14) : 9e essai de Badis badis après le découpage d'ÉCHO en petits lots (8 faits par requête, sous la limite de Groq)."
+   ],
+   "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   }
  },
  "gaia": true,
