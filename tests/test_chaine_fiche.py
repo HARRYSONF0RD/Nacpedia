@@ -312,23 +312,45 @@ class TestPreuveFaibleReparable(unittest.TestCase):
         self.assertTrue(ch.reparer(fiche, "poisson", ctl, [], []))
         self.assertEqual(fiche["filtres"], ["Territorial", "Fond", "Carnivore"])
 
-    def test_accroche_faible_avant_controleurs(self):
-        """Essai n°10 : accroche appuyée sur un seul site de rang B → accroche de secours dès affaiblir, sans contrôleur."""
-        fiche = {"nom": "Badis badis", "nomScientifique": "Badis badis", "famille": "Badidae",
-                 "accroche": "Il refuse les nourritures sèches. Deux. Trois.",
-                 "sources": {"informations": [{"id": "src-1", "lien": "https://www.seriouslyfish.com/a"},
-                                              {"id": "src-2", "lien": "https://www.fishbase.se/a"}]},
-                 "preuves": {"accroche": ["src-1"]}}
+    def _fiche_badis(self, ids=("src-1",)):
+        return {"nom": "Badis badis", "nomScientifique": "Badis badis", "famille": "Badidae",
+                "accroche": "Il refuse les nourritures sèches. Deux. Trois.",
+                "sources": {"informations": [{"id": "src-1", "lien": "https://www.seriouslyfish.com/a", "rang": "B"},
+                                             {"id": "src-2", "lien": "https://www.fishbase.se/a", "rang": "A"}]},
+                "preuves": {"accroche": list(ids)}}
+
+    def _decider(self, fiche, issue):
+        r = {"issue": issue, "raison": "x", "oui": 2 if issue == "oui" else 0, "valides": 3}
         appuis = [{"champ": "accroche", "faits": ["F1"]}]
-        with tempfile.TemporaryDirectory() as d:
-            gardes, manques = ch.affaiblir(fiche, "poisson", appuis, racine=d)
+        with tempfile.TemporaryDirectory() as d, mock.patch("senat.voter", return_value=r) as v:
+            acc = ch.decider_accroche(fiche, "poisson", appuis, [{"id": "F1"}], [], "google", racine=d)
+        return acc, v
+
+    def test_accroche_doute_tranche_par_le_senat(self):
+        """Essai n°10 : accroche sur un seul site de rang B = doute → vote du Sénat (fondateur, 2026-12-14)."""
+        import senat  # noqa: F401
+        fiche = self._fiche_badis()
+        acc, v = self._decider(fiche, "oui")
+        self.assertEqual(acc["decision"], "senat-oui")
+        self.assertEqual(fiche["accroche"], "Il refuse les nourritures sèches. Deux. Trois.")
+        self.assertTrue(ch.validateur.senat_fiable(fiche["sources"]["informations"][0]["senat"], "accroche"))
+        self.assertFalse(ch.validateur.senat_fiable(fiche["sources"]["informations"][0]["senat"], "sante"))
+        fiche = self._fiche_badis()
+        acc, _ = self._decider(fiche, "non")
+        self.assertEqual(acc["decision"], "senat-non")
         self.assertTrue(fiche["accroche"].startswith("Badis badis appartient"))
         self.assertNotIn("accroche", fiche["preuves"])
-        self.assertEqual((gardes, manques[0]["champ"]), ([], "accroche"))
-        fiche["accroche"], fiche["preuves"] = "Texte sûr.", {"accroche": ["src-2"]}  # rang A : gardée
-        with tempfile.TemporaryDirectory() as d:
-            ch.affaiblir(fiche, "poisson", appuis, racine=d)
-        self.assertEqual(fiche["accroche"], "Texte sûr.")
+        acc, _ = self._decider(self._fiche_badis(), "attente")
+        self.assertEqual(acc["decision"], "attente")
+
+    def test_accroche_sans_vote(self):
+        acc, v = self._decider(self._fiche_badis(("src-2",)), "non")  # rang A : gardée, pas de vote
+        self.assertEqual(acc["decision"], "gardee")
+        v.assert_not_called()
+        fiche = self._fiche_badis(("src-9",))  # aucune source connue : secours direct, pas de vote
+        acc, v = self._decider(fiche, "oui")
+        self.assertEqual(acc["decision"], "secours")
+        v.assert_not_called()
 
 
 class TestCompleterAppuis(unittest.TestCase):

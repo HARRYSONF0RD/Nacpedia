@@ -270,6 +270,17 @@ def _plages():
         return {}
 
 
+def senat_fiable(decisions, champ):
+    """Vrai si la source porte un vote « fiable » complet du Sénat pour ce champ (votes « n/m » avec n ≥ 2, date)."""
+    for d in decisions if isinstance(decisions, list) else []:
+        if not isinstance(d, dict) or d.get("champ") != champ or d.get("issue") != "fiable" or not d.get("date"):
+            continue
+        m = re.match(r"^(\d+)/(\d+)$", str(d.get("votes") or ""))
+        if m and int(m.group(1)) >= 2 and int(m.group(1)) <= int(m.group(2)):
+            return True
+    return False
+
+
 def regles_ia(fiche, fichier, liens=False):
     e = []
     infos = _sources(fiche)
@@ -278,6 +289,7 @@ def regles_ia(fiche, fichier, liens=False):
     if len(infos) < 6:
         e.append(Ecart("I01", "erreur", "ia", f"{len(infos)} sources, minimum 6 pour une nouvelle fiche"))
     par_id, domaines_ok = {}, set()
+    par_senat = {(s or {}).get("id"): (s or {}).get("senat") for s in infos}
     for s in infos:
         lien = (s or {}).get("lien") or ""
         entree = web.entree_liste_blanche(lien)
@@ -313,6 +325,10 @@ def regles_ia(fiche, fichier, liens=False):
             e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : source(s) inconnue(s) {inconnus}"))
         connus = [par_id[i] for i in ids if i in par_id]
         ok, _, meilleur = web.appui([(rang, d) for _, rang, d in connus])
+        # Vote du Sénat (fondateur, 2026-12-14, outils/senat.py) : une source jugée fiable SUR CE CHAMP par 2 sénateurs
+        # sur 3 (passages de la page vérifiés par script) suffit, quel que soit son rang. Décision écrite sur la source.
+        if not ok and any(senat_fiable(par_senat.get(i), chemin) for i in ids if i in par_id):
+            ok = True
         # Niveau de difficulté (fondateur, 2026-12-13) : il varie de toute façon selon les sources ; une seule source
         # de rang B suffit s'il n'y en a pas d'autre, jamais une source de rang C seule.
         if chemin == "niveauDifficulte" and any(r in ("A", "B") for r in meilleur.values()):

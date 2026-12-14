@@ -156,19 +156,54 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE):
         del preuves[chemin]
         manques.append({"champ": chemin, "organismes": orgs,
                         "motif": "pas de source de rang A" if ok else f"appui insuffisant : {web.decrire_appui(meilleur)} (il faut 1 A, 2 B ou 3 C)"})
-    # Accroche (2026-12-14, Badis badis : 3 faits d'un seul site de rang B) : vérifiée ici par script, avant les
-    # contrôleurs ; sans appui suffisant, accroche de secours faite des champs vérifiés (après les retraits ci-dessus).
-    if "accroche" in preuves:
-        connus = [par_id[i] for i in preuves["accroche"] if i in par_id]
-        ok, _, meilleur = web.appui(connus)
-        if not ok:
-            fiche["accroche"] = accroche_par_script(fiche)
-            del preuves["accroche"]
-            manques.append({"champ": "accroche", "organismes": sorted(meilleur),
-                            "motif": f"appui insuffisant : {web.decrire_appui(meilleur)} (il faut 1 A, 2 B ou 3 C) : accroche de secours"})
     noter_manques(fiche, fichier, manques, racine)
     retires = {m["champ"] for m in manques}
     return [a for a in appuis if a["champ"] not in retires], manques
+
+
+def decider_accroche(fiche, fichier, appuis, faits, pages, famille_redacteur=None, racine=RACINE, **k):
+    """Accroche vérifiée avant les contrôleurs (2026-12-14, Badis badis : 3 faits d'un seul site de rang B).
+    Appui suffisant (1 A, 2 B ou 3 C) : gardée. Aucune source connue derrière : accroche de secours (champs vérifiés).
+    Sinon, le DOUTE est tranché par le Sénat (outils/senat.py, décision du fondateur) : il lit la page et juge si le
+    site est assez fiable sur ce point malgré son rang. oui = gardée (vote écrit sur la source) ; non = accroche de
+    secours ; pas de quorum ou de quota = « attente » (la fiche est reprise à une séance suivante).
+    Renvoie {"decision": "gardee" | "secours" | "senat-oui" | "senat-non" | "attente", …}."""
+    preuves = fiche.get("preuves") or {}
+    ids = preuves.get("accroche")
+    if not ids:
+        return {"decision": "gardee", "detail": "pas de preuve citée"}
+    par_id = {}
+    for s in (fiche.get("sources") or {}).get("informations") or []:
+        rang = web.rang_source(s.get("lien") or "")
+        if rang in ("A", "B", "C"):
+            par_id[s.get("id")] = (rang, web.organisme(s.get("lien") or ""))
+    connus = [par_id[i] for i in ids if i in par_id]
+    ok, _, meilleur = web.appui(connus)
+    if ok:
+        return {"decision": "gardee"}
+
+    def secours(motif):
+        fiche["accroche"] = accroche_par_script(fiche)
+        preuves.pop("accroche", None)
+        noter_manques(fiche, fichier, [{"champ": "accroche", "organismes": sorted(meilleur),
+                      "motif": motif}], racine)
+        return motif
+
+    if not connus:
+        return {"decision": "secours", "detail": secours("aucune source de rang connu : accroche de secours")}
+    ids_faits = next((a["faits"] for a in appuis if a["champ"] == "accroche"), [])
+    cites = [f for f in faits if f.get("id") in ids_faits]
+    import senat
+    r = senat.voter("accroche", fiche.get("accroche"), cites, pages, famille_redacteur, racine=racine, **k)
+    igph.greffer("Sénat", f"accroche : {r['issue']}", {"raison": r["raison"], "appui": web.decrire_appui(meilleur)}, racine=racine)
+    if r["issue"] == "oui":
+        senat.marquer_sources(fiche, "accroche", ids, r)
+        return {"decision": "senat-oui", "senat": r}
+    if r["issue"] == "non":
+        return {"decision": "senat-non", "senat": r,
+                "detail": secours(f"appui insuffisant ({web.decrire_appui(meilleur)}) et jugé non fiable par le Sénat "
+                                  f"({r['raison']}) : accroche de secours")}
+    return {"decision": "attente", "senat": r}
 
 
 def noter_manques(fiche, fichier, manques, racine=RACINE):
@@ -649,6 +684,13 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         # 5 bis. Champs sans appui suffisant (1 A, 2 B ou 3 C) : « Non précisé », noté pour le conseil des idées
         appuis, manques = affaiblir(fiche, fichier, red["sortie"]["appuis"], racine=racine)
         rapport["etapes"]["manques"] = manques
+        # 5 quater. Accroche : gardée, accroche de secours, ou doute tranché par le Sénat (fondateur, 2026-12-14)
+        acc = decider_accroche(fiche, fichier, appuis, ex["acceptes"], pages, red["famille"], **k)
+        rapport["etapes"]["accroche"] = acc
+        if acc["decision"] == "attente":  # pas de quorum ni de quota pour voter : reprise à une séance suivante
+            return fin("attente", "senat", [f"Sénat : {acc['senat']['raison']}"])
+        if acc["decision"] in ("secours", "senat-non"):
+            appuis = [a for a in appuis if a["champ"] != "accroche"]
         # 6. Contrôleurs (veto)
         # Faits et appuis gardés dans le brouillon : outils/anticipation.py rejoue la réparation sans IA
         rapport["etapes"]["faits"] = ex["acceptes"]

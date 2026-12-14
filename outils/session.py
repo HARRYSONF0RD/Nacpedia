@@ -136,7 +136,15 @@ def t_gaia(ctx):
 
 
 def _fiche_suivante(ctx):
-    faites = {b.stem for b in (Path(ctx["racine"]) / "etat" / "brouillons").glob("*.json")}
+    # Une fiche « en attente » (vote du Sénat sans quorum ni quota, 2026-12-14) n'est pas faite : elle est reprise.
+    faites = set()
+    for b in (Path(ctx["racine"]) / "etat" / "brouillons").glob("*.json"):
+        try:
+            if json.loads(b.read_text(encoding="utf-8")).get("etat") == "attente":
+                continue
+        except (OSError, ValueError):
+            pass
+        faites.add(b.stem)
     import validateur
     for f in ctx["config"].get("fiches_a_ecrire") or []:
         if validateur.slug(f["nom"]) not in faites:
