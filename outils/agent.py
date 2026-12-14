@@ -200,6 +200,11 @@ def _toutes_familles():
 FAMILLES_SECOURS = ("qwen", "mistral")
 
 
+def vrai_moteur(demander):
+    """L'agent parle-t-il aux vrais moteurs (Aiguilleur direct, ou compteur de la session qui l'enveloppe) ?"""
+    return demander is None or demander is moteur.demander or getattr(demander, "vrai_moteur", False)
+
+
 def lancer_strict(agent, entree, famille, **k):
     """Lance l'agent UNIQUEMENT sur un moteur de la famille donnée (ErreurAgent si elle n'est pas disponible)."""
     autres = tuple(f for f in _toutes_familles() | set(FAMILLES_VOTE) | set(FAMILLES_SECOURS) if f and f != famille)
@@ -293,7 +298,7 @@ class Agent:
             exclure_familles = tuple(exclure_familles) + tuple(evitees.get(self.fonction, []))
         except (OSError, ValueError):
             pass
-        if self.decoupe and not images and budget is None and demander is None:
+        if self.decoupe and not images and budget is None and vrai_moteur(demander):
             budget = moteur.budget_jetons(self.sujet, self.critique, tuple(exclure_familles))
         paquets = self.paquets(entree, budget) if self.decoupe and budget and not images else [(entree, None)]
         if len(paquets) == 1:
@@ -415,7 +420,7 @@ class Agent:
                 return {"sortie": sortie, "moteur": r["moteur"], "modele": r.get("modele"), "famille": r.get("famille"),
                         "essais": essai, "jetons": jetons}
             fautes_moteur += 1
-            if demander is moteur.demander:  # vrai moteur : la panne compte pour sa santé
+            if vrai_moteur(demander):  # vrai moteur : la panne compte pour sa santé
                 moteur.signaler_echec(r["moteur"], erreurs[0])
             # Pas de JSON du tout, ou 2e réponse hors schéma du même moteur : on change de moteur (demande d'origine).
             if erreurs[0].startswith("JSON illisible") or fautes_moteur >= 2:

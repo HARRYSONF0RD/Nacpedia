@@ -60,13 +60,17 @@ TRADUCTEUR = Agent("traducteur", "ÉCHO", {
                        "valeur_fr": {"type": ["string", "null"]}, "raison": {"type": "string", "maxLength": 300}}}}}},
     critique=True, max_jetons=4096, decoupe={"entree": "faits", "sortie": "verifs"})
 
+# Identifiants des faits (2026-12-14, essai n°12) : F = ARIANE, FB = FishBase, FP = FishiPedia, AA = Aquarist Atlas,
+# G = GBIF (faits ajoutés par script). Le schéma n'acceptait que F : CADMOS était refusé dès qu'il citait FishBase.
+ID_FAIT = r"^(F|FB|FP|AA|G)\d+$"
+
 REDACTEUR = Agent("redacteur", "CADMOS", {
     "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
     "properties": {
         "fiche": {"type": "object", "required": ["nomScientifique"]},  # accroche : ÉCHO (2026-12-14)
         "appuis": {"type": "array", "minItems": 1, "items": {
             "type": "object", "required": ["champ", "faits"],
-            "properties": {"champ": TEXTE, "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": r"^F\d+$"}}}}},
+            "properties": {"champ": TEXTE, "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": ID_FAIT}}}}},
         "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=6144)
 
 

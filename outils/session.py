@@ -68,6 +68,9 @@ class Compteur:
     def __init__(self, budget, demander=None):
         self.budget, self.requetes, self.jetons = budget, 0, 0
         self._demander = demander or moteur.demander
+        # 2026-12-14 (essai n°12) : l'agent doit savoir qu'il parle aux VRAIS moteurs à travers ce compteur, sinon il ne
+        # découpe pas en paquets (ÉCHO avait envoyé ~9 200 jetons d'un bloc, refusés par Groq) ni ne signale les pannes.
+        self.vrai_moteur = demander is None or demander is moteur.demander
 
     def __call__(self, messages, **k):
         if self.requetes >= self.budget:

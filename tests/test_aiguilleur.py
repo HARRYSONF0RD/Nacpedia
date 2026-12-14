@@ -168,5 +168,30 @@ class TestAgentChangeDeMoteur(Base):
         self.assertEqual((r["moteur"], vus), ("b", ["a", "a", "b"]))
 
 
+class TestEssai12(Base):
+    def test_compteur_de_session_garde_la_decoupe(self):
+        """Le compteur de la session enveloppe le vrai Aiguilleur : l'agent doit quand même découper en paquets."""
+        import session
+        c = session.Compteur(40)
+        self.assertTrue(agent.vrai_moteur(c))
+        self.assertFalse(agent.vrai_moteur(session.Compteur(40, demander=lambda m, **k: {})))
+        vus = []
+        with mock.patch.object(moteur, "budget_jetons", return_value=2500), \
+                mock.patch.object(moteur, "demander", side_effect=lambda m, **k: vus.append(1) or {
+                    "texte": json.dumps({"verifs": []}), "moteur": "a", "famille": "x", "jetons": 1, "ecartes": {}}):
+            c = session.Compteur(40)
+            import agents
+            faits = [{"id": f"F{i}", "champ": "c", "valeur": "v" * 200, "extrait": "e" * 300} for i in range(30)]
+            agents.TRADUCTEUR.lancer({"faits": faits}, demander=c, racine=self.d.name, partiel=True)
+        self.assertGreater(len(vus), 1)
+
+    def test_cadmos_peut_citer_les_faits_ajoutes_par_script(self):
+        import agents
+        sortie = {"fiche": {"nomScientifique": "X y"}, "appuis": [{"champ": "alimentation", "faits": ["F1", "FB2", "FP3", "AA4", "G1"]}]}
+        self.assertEqual(agent.verifier_schema(sortie, agents.REDACTEUR.schema), [])
+        sortie["appuis"][0]["faits"] = ["X1"]
+        self.assertTrue(agent.verifier_schema(sortie, agents.REDACTEUR.schema))
+
+
 if __name__ == "__main__":
     unittest.main()
