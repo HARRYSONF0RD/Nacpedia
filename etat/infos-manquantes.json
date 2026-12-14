@@ -89,50 +89,8 @@
   },
   "Badis badis": {
    "fichier": "poisson",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "manques": [
-    {
-     "champ": "caracteristiques.esperanceDeVie",
-     "organismes": [
-      "fishipedia.fr"
-     ],
-     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "comportement.sociabilite",
-     "organismes": [
-      "seriouslyfish.com"
-     ],
-     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "comportement.tailleGroupe",
-     "organismes": [
-      "fishipedia.fr"
-     ],
-     "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "amenagement",
-     "organismes": [
-      "seriouslyfish.com"
-     ],
-     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "caracteristiques.dimorphismeSexuel",
-     "organismes": [
-      "Wikimedia"
-     ],
-     "motif": "appui insuffisant : Wikimedia (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "origine.region",
-     "organismes": [
-      "seriouslyfish.com"
-     ],
-     "motif": "appui insuffisant : seriouslyfish.com (B) (il faut 1 A, 2 B ou 3 C)"
-    },
     {
      "champ": "caracteristiques.zoneDeNage",
      "organismes": [
@@ -141,19 +99,18 @@
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
     },
     {
-     "champ": "parametresEau.volumeMinimum",
+     "champ": "comportement.sociabilite",
+     "organismes": [
+      "aquaristatlas.com"
+     ],
+     "motif": "appui insuffisant : aquaristatlas.com (B) (il faut 1 A, 2 B ou 3 C)"
+    },
+    {
+     "champ": "comportement.tailleGroupe",
      "organismes": [
       "fishipedia.fr"
      ],
      "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
-    },
-    {
-     "champ": "alimentation",
-     "organismes": [
-      "aquaristatlas.com",
-      "fishipedia.fr"
-     ],
-     "motif": "pas de source de rang A"
     }
    ]
   }

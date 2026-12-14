@@ -1,36 +1,15 @@
 {
- "semaine": "2026-S50",
+ "semaine": "2026-S51",
  "idees": [
   {
-   "titre": "Trouver de nouveaux sites sérieux pour compléter 1 fiche(s)",
-   "but": "Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : origine.biotope (1 fiche(s)), caracteristiques.tailleAdulte (1 fiche(s)), caracteristiques.zoneDeNage (1 fiche(s)), caracteristiques.dimorphismeSexuel (1 fiche(s)), parametresEau.temperature (1 fiche(s)), parametresEau.pH (1 fiche(s)), parametresEau.gh (1 fiche(s)), comportement.sociabilite (1 fiche(s)). Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme sources, puis relancer ces fiches pour les compléter.",
+   "titre": "Trouver de nouveaux sites sérieux pour compléter 2 fiche(s)",
+   "but": "Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : caracteristiques.zoneDeNage (2 fiche(s)), comportement.sociabilite (2 fiche(s)), comportement.tailleGroupe (2 fiche(s)), origine.biotope (1 fiche(s)), caracteristiques.tailleAdulte (1 fiche(s)), caracteristiques.dimorphismeSexuel (1 fiche(s)), parametresEau.temperature (1 fiche(s)), parametresEau.pH (1 fiche(s)). Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme sources, puis relancer ces fiches pour les compléter.",
    "type": "amelioration",
    "auteur": "Chercheur-Veilleur",
    "origine": "agent",
-   "id": "pheme-2026-S50-1"
+   "id": "pheme-2026-S51-1"
   }
  ],
  "pour_humain": [],
- "refus": [
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  }
- ]
+ "refus": []
 }

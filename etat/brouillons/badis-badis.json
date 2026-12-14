@@ -1,0 +1,973 @@
+{
+ "espece": "Badis badis",
+ "fichier": "poisson",
+ "etapes": {
+  "ARGOS": {
+   "moteur": "gemini",
+   "changements": []
+  },
+  "pages": {
+   "lues": [
+    "https://www.wikidata.org/wiki/Q882379",
+    "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "https://www.fishbase.se/summary/Badis-badis.html",
+    "https://www.seriouslyfish.com/species/badis-badis/",
+    "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "https://fr.wikipedia.org/wiki/Badis_badis",
+    "https://en.wikipedia.org/wiki/Badis_badis",
+    "https://de.wikipedia.org/wiki/Badis_badis"
+   ],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2389470",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2389470"
+    },
+    {
+     "url": "https://www.iucnredlist.org/search?query=Badis%20badis",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/search?query=Badis%20badis"
+    }
+   ]
+  },
+  "ARIANE": {
+   "moteur": "gemini",
+   "acceptes": 51,
+   "rejetes": []
+  },
+  "ÉCHO": {
+   "moteur": "groq",
+   "corriges": 9,
+   "rejetes": []
+  },
+  "CADMOS": {
+   "moteur": "gemini",
+   "manques": [
+    "parametresEau.volumeMinimum",
+    "parametresEau.dimensionsBacMin"
+   ],
+   "difficulte": null,
+   "faits_script": [
+    "origine.region : FB6 (www.fishbase.se)",
+    "alimentation : FB5 (www.fishbase.se)",
+    "alimentation : AA4 (www.aquaristatlas.com)"
+   ],
+   "nombres": []
+  },
+  "nom_gbif": true,
+  "manques": [
+   {
+    "champ": "caracteristiques.zoneDeNage",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+   },
+   {
+    "champ": "comportement.sociabilite",
+    "organismes": [
+     "aquaristatlas.com"
+    ],
+    "motif": "appui insuffisant : aquaristatlas.com (B) (il faut 1 A, 2 B ou 3 C)"
+   },
+   {
+    "champ": "comportement.tailleGroupe",
+    "organismes": [
+     "fishipedia.fr"
+    ],
+    "motif": "appui insuffisant : fishipedia.fr (B) (il faut 1 A, 2 B ou 3 C)"
+   }
+  ],
+  "faits": [
+   {
+    "id": "F1",
+    "champ": "nom",
+    "valeur": "Badis badis",
+    "extrait": "default for all languages | Badis badis |  |  |",
+    "source": "p3",
+    "url": "https://www.wikidata.org/wiki/Q882379",
+    "rang": "B"
+   },
+   {
+    "id": "F2",
+    "champ": "nom",
+    "valeur": "Labrus badis, espèce type du genre Badis",
+    "extrait": "Hamilton described the species in 1822 as Labrus badis, and it is the type species of Badis.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "traduction_corrigee": "Badis badis",
+    "rang": "B"
+   },
+   {
+    "id": "F3",
+    "champ": "caracteristiques",
+    "valeur": "3 in TL",
+    "extrait": "FishBase gives a maximum length of 3 in TL, and notes that figures of up to 3 in in some publications are exaggerated.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F4",
+    "champ": "origine",
+    "valeur": "Ganges et bassins voisins",
+    "extrait": "Kullander and Britz revised the genus in 2002 and restricted Badis badis to the Ganges and neighbouring drainages",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "traduction_corrigee": "Ganges and neighbouring drainages, India",
+    "rang": "B"
+   },
+   {
+    "id": "F5",
+    "champ": "origine",
+    "valeur": "Ganges drainage of West Bengal, India",
+    "extrait": "The type locality is a small tributary in the Ganges drainage of West Bengal, India.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F6",
+    "champ": "parametresEau",
+    "valeur": "14 to 30 C, pH 6 to 8, 5 to 19 dH",
+    "extrait": "FishBase gives a temperature range of 14 to 30 C, a pH of 6 to 8 and a hardness of 5 to 19 dH.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F7",
+    "champ": "alimentation",
+    "valeur": "worms, crustaceans and insects",
+    "extrait": "FishBase records worms, crustaceans and insects in the diet.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F8",
+    "champ": "alimentation",
+    "valeur": "live foods (daphnia, bloodworm, mosquito larvae), frozen foods",
+    "extrait": "In captivity it takes live foods such as daphnia, bloodworm and mosquito larvae, and many individuals learn to accept frozen foods.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F9",
+    "champ": "reproduction",
+    "valeur": "30 à 100 œufs",
+    "extrait": "FishBase gives a clutch of 30 to 100 eggs.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "traduction_corrigee": "30 to 100 eggs",
+    "rang": "B"
+   },
+   {
+    "id": "F10",
+    "champ": "reproduction",
+    "valeur": "Se reproduit dans des grottes, le mâle garde les œufs et les jeunes",
+    "extrait": "In aquaria the species spawns in caves, with the male guarding the eggs and the newly hatched young.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "traduction_corrigee": "spawns in caves, male guards eggs and young",
+    "rang": "B"
+   },
+   {
+    "id": "F11",
+    "champ": "amenagement",
+    "valeur": "Petit aquarium planté de 10 gallons US ou plus, avec éclairage doux et cachettes",
+    "extrait": "A good fish for a small, planted tank of 10 US gal or more with soft lighting and hiding places.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "traduction_corrigee": "small, planted tank of 10 US gal or more with soft lighting and hiding places",
+    "rang": "B"
+   },
+   {
+    "id": "F12",
+    "champ": "comportement",
+    "valeur": "Paisible avec les autres espèces, mais les mâles se disputent les grottes",
+    "extrait": "It is peaceful toward other species but males squabble over caves, so keep one male with several females or give each male his own territory.",
+    "source": "p4",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "traduction_corrigee": "peaceful toward other species, males squabble over caves",
+    "rang": "B"
+   },
+   {
+    "id": "F13",
+    "champ": "parametresEau",
+    "valeur": "pH 6.0 - 8.0, dH 5 - 19, 14°C - 30°C",
+    "extrait": "Freshwater;  benthopelagic; pH range: 6.0 - 8.0; dH range: 5 - 19. Tropical; 14°C - 30°C (Ref. 89918)",
+    "source": "p5",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A"
+   },
+   {
+    "id": "F14",
+    "champ": "origine",
+    "valeur": "Asie (Inde, Bangladesh, Nepal, Bhutan, Pakistan)",
+    "extrait": "Asia:  Ganges River drainage in India, Bangladesh, and Nepal, from Himachal Pradesh (Yamuna River) to the estuary; the Mahanadi River drainage; Assam lowlands close to Brahmaputra (Kaziranga, Gauhati, and Dibru River) (Ref. 46238).  Also reported from Bhutan (Ref. 9418) and Pakistan (Ref. 52665).",
+    "source": "p5",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A"
+   },
+   {
+    "id": "F15",
+    "champ": "caracteristiques",
+    "valeur": "Longueur max 7.1 cm",
+    "extrait": "Max length : 7.1 cm TL male/unsexed; (Ref. 102851); max. published weight: 2.58 g (Ref. 111603)",
+    "source": "p5",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A"
+   },
+   {
+    "id": "F16",
+    "champ": "comportement",
+    "valeur": "Solitaire",
+    "extrait": "Occurs solitarily in rivers, ponds and ditches.  Also found in swamps (Ref. 1479).",
+    "source": "p5",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A"
+   },
+   {
+    "id": "F17",
+    "champ": "alimentation",
+    "valeur": "Vers, crustacés et insectes",
+    "extrait": "Feeds on worms, crustaceans and insects (Ref. 7020).",
+    "source": "p5",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A"
+   },
+   {
+    "id": "F18",
+    "champ": "reproduction",
+    "valeur": "30 à 100 œufs, accouplement avec étreinte",
+    "extrait": "Produces 30-100 eggs. Distinct pairing with embrace (Ref. 31218).",
+    "source": "p5",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A"
+   },
+   {
+    "id": "F19",
+    "champ": "niveauDifficulte",
+    "valeur": "7 sur 8",
+    "extrait": "Difficulty7 of 8 measures",
+    "source": "p6",
+    "url": "https://www.seriouslyfish.com/species/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F20",
+    "champ": "nom",
+    "valeur": "Badis badis",
+    "extrait": "The badis, Badis badis, is a small badid from the Ganges river system in India, Nepal and Bangladesh",
+    "source": "p6",
+    "url": "https://www.seriouslyfish.com/species/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F21",
+    "champ": "origine",
+    "valeur": "Système fluvial du Gange en Inde, Népal et Bangladesh, avec d'autres enregistrements en Assam et le Mahanadi.",
+    "extrait": "The badis, Badis badis, is a small badid from the Ganges river system in India, Nepal and Bangladesh, with further records in Assam and the Mahanadi.",
+    "source": "p6",
+    "url": "https://www.seriouslyfish.com/species/badis-badis/",
+    "traduction_corrigee": "Ganges river system in India, Nepal and Bangladesh",
+    "rang": "B"
+   },
+   {
+    "id": "F22",
+    "champ": "amenagement",
+    "valeur": "Aquarium avec sable ou gravier, roches et galets pour se cacher.",
+    "extrait": "B. badis will thrive in a well-structured set-up with a sand or gravel substrate plus some water-worn rocks and pebbles to provide cover.",
+    "source": "p6",
+    "url": "https://www.seriouslyfish.com/species/badis-badis/",
+    "traduction_corrigee": "Aquarium avec sable ou gravier, roches, racines et cachettes",
+    "rang": "B"
+   },
+   {
+    "id": "F23",
+    "champ": "alimentation",
+    "valeur": "Microprédateur (crustacés, vers, larves d'insectes, zooplancton)",
+    "extrait": "Badis species are micropredators feeding on small aquatic crustaceans, worms, insect larvae and other zooplankton.",
+    "source": "p6",
+    "url": "https://www.seriouslyfish.com/species/badis-badis/",
+    "rang": "B"
+   },
+   {
+    "id": "F24",
+    "champ": "reproduction",
+    "valeur": "Ponte en grotte avec formation de liens de couple temporaires.",
+    "extrait": "Members of this genus are cave-spawners that form temporary pair bonds.",
+    "source": "p6",
+    "url": "https://www.seriouslyfish.com/species/badis-badis/",
+    "traduction_corrigee": "Ponte en grotte avec soins paternels",
+    "rang": "B"
+   },
+   {
+    "id": "F25",
+    "champ": "nom",
+    "valeur": "Badis",
+    "extrait": "Badis badis, plus communément appelé Badis, est un poisson vivant en eau douce originaire d'Asie.",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F26",
+    "champ": "origine",
+    "valeur": "Asie",
+    "extrait": "Badis badis, plus communément appelé Badis, est un poisson vivant en eau douce originaire d'Asie.",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F27",
+    "champ": "caracteristiques",
+    "valeur": "Le mâle adulte est plus grand que la femelle.",
+    "extrait": "Différences entre mâles et femelles\nLe mâle adulte est plus grand que la femelle.",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F28",
+    "champ": "comportement",
+    "valeur": "Vivant en petit groupes",
+    "extrait": "Le Badis est un poisson vivant en petit groupes qui réside naturellement à mi-profondeur et à proximité du fond.",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F29",
+    "champ": "reproduction",
+    "valeur": "Ovipare qui pond sur substrat caché",
+    "extrait": "Le Badis est un poisson ovipare qui pond sur substrat caché. Chez cette espèce, les mâles dominants sont polygames",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F30",
+    "champ": "parametresEau",
+    "valeur": "23 - 29 °C",
+    "extrait": "Le Badis est une espèce qui vit naturellement à une température comprise entre 23 °C et 29 °C.",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F31",
+    "champ": "amenagement",
+    "valeur": "50 litres",
+    "extrait": "Étant un poisson vivant en petit groupes, il convient d'installer au moins 2 individus dans un aquarium de 50 litres minimum.",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F32",
+    "champ": "niveauDifficulte",
+    "valeur": "difficile",
+    "extrait": "Le Badis est une espèce dont la maintenance est plutôt reservée à des aquariophiles avertis. Elle ne pourra être réalisée avec succès",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F33",
+    "champ": "alimentation",
+    "valeur": "Carnivore",
+    "extrait": "C'est une espèce carnivore au tempérament calme.",
+    "source": "p7",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B"
+   },
+   {
+    "id": "F34",
+    "champ": "nom",
+    "valeur": "Badis badis",
+    "extrait": "Badis badis, parfois appelé perche bleue, est une espèce de poissons indiens de la famille des Badidae (ou des Nandidae selon les classifications).",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F35",
+    "champ": "nom",
+    "valeur": "perche bleue",
+    "extrait": "Badis badis, parfois appelé perche bleue, est une espèce de poissons indiens de la famille des Badidae (ou des Nandidae selon les classifications).",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F36",
+    "champ": "origine",
+    "valeur": "Indiens",
+    "extrait": "Badis badis, parfois appelé perche bleue, est une espèce de poissons indiens de la famille des Badidae (ou des Nandidae selon les classifications).",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F37",
+    "champ": "caracteristiques",
+    "valeur": "brun avec des points bleus sur les côtés",
+    "extrait": "C'est un poisson généralement brun avec des points bleus sur les côtés, même s'il peut changer de couleur en fonction de son humeur (stress, …)",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F38",
+    "champ": "caracteristiques",
+    "valeur": "mâles plus colorés et abdomen concave",
+    "extrait": "Les mâles sont plus colorés et ont l'abdomen concave.",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F39",
+    "champ": "caracteristiques",
+    "valeur": "6 à 8 centimètres",
+    "extrait": "Ce poisson mesure entre 6 et 8 centimètres, et vit dans des eaux douces comprises entre 23 et 27 °C.",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F40",
+    "champ": "parametresEau",
+    "valeur": "23 à 27 °C",
+    "extrait": "Ce poisson mesure entre 6 et 8 centimètres, et vit dans des eaux douces comprises entre 23 et 27 °C.",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F41",
+    "champ": "alimentation",
+    "valeur": "omnivore, petites proies (daphnies et artémias vivantes en aquarium)",
+    "extrait": "C'est un omnivore qui consomme de petites proies (daphnies et artémias vivantes en aquarium).",
+    "source": "p8",
+    "url": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F42",
+    "champ": "nom",
+    "valeur": "blue perch ou blue badis",
+    "extrait": "Badis badis, also known as the blue perch or blue badis, is a small species of Asian freshwater fish in the family Badidae of the order Anabantiformes.",
+    "source": "p9",
+    "url": "https://en.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F43",
+    "champ": "origine",
+    "valeur": "Inde du Nord, Pakistan oriental, Bangladesh, Bhoutan et Népal",
+    "extrait": "It is found in ponds, rivers, ditches and swamps in northern India, eastern Pakistan, Bangladesh, Bhutan and Nepal, including the Ganges, Brahmaputra, Mahanadi and Indus basins.[1][2][3]",
+    "source": "p9",
+    "url": "https://en.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F44",
+    "champ": "alimentation",
+    "valeur": "Petits invertébrés",
+    "extrait": "It is a small, predatory fish that feeds on tiny invertebrates.",
+    "source": "p9",
+    "url": "https://en.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F45",
+    "champ": "caracteristiques",
+    "valeur": "Longueur totale maximale d'environ 8 cm",
+    "extrait": "Maximum total length is around 8 cm (3 in).[4][5]",
+    "source": "p9",
+    "url": "https://en.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F46",
+    "champ": "caracteristiques",
+    "valeur": "Dimorphisme sexuel (mâles plus grands et colorés, femelles plus petites et peu colorées)",
+    "extrait": "It is sexually dimorphic, with males growing larger and more colorful, especially when excited, compared to females. Adult males have blue fins and may display dark vertical bands on the flanks, while the smaller females display little color.",
+    "source": "p9",
+    "url": "https://en.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F47",
+    "champ": "nom",
+    "valeur": "Blaubarsch",
+    "extrait": "Der Blaubarsch (Badis badis) ist eine Fischart aus der Familie der Badidae.",
+    "source": "p10",
+    "url": "https://de.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F48",
+    "champ": "origine",
+    "valeur": "Ganges et affluents en Inde, Népal, Bangladesh, Mahanadi, Assam, Pakistan, Bhoutan",
+    "extrait": "Er kommt im Ganges und seinen Zuflüssen in Indien, Nepal und Bangladesch, im Mahanadi, im Tiefland von Assam sowie in Pakistan und Bhutan vor.",
+    "source": "p10",
+    "url": "https://de.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F49",
+    "champ": "caracteristiques",
+    "valeur": "Jusqu'à 8 cm de longueur",
+    "extrait": "Blaubarsche erreichen eine Länge von bis zu 8 cm.",
+    "source": "p10",
+    "url": "https://de.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F50",
+    "champ": "alimentation",
+    "valeur": "Vers, insectes et crustacés",
+    "extrait": "Die Art lebt einzeln in Fließgewässern, Tümpeln und Wassergräben. Sie hält sich vorwiegend im freien Wasser auf und ernährt sich von Würmern, Insekten und Krustentieren.",
+    "source": "p10",
+    "url": "https://de.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "F51",
+    "champ": "reproduction",
+    "valeur": "30 à 100 œufs pondus dans des nids et gardés par les parents",
+    "extrait": "Die 30 bis 100 Eier werden nach einer Paarung mit auffälligem Tanz in Nestern abgelegt, die von den Alttieren bewacht werden.",
+    "source": "p10",
+    "url": "https://de.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "FB1",
+    "champ": "parametresEau",
+    "valeur": "dans la nature (relevé FishBase) : pH 6.0 - 8.0",
+    "extrait": "pH range: 6.0 - 8.0",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB2",
+    "champ": "parametresEau",
+    "valeur": "dans la nature (relevé FishBase) : dureté (dH) 5 - 19",
+    "extrait": "dH range: 5 - 19",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB3",
+    "champ": "parametresEau",
+    "valeur": "dans la nature (relevé FishBase) : température 14 - 30 °C",
+    "extrait": "14°C - 30°C",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB4",
+    "champ": "caracteristiques",
+    "valeur": "taille maximale 7.1 cm (longueur totale)",
+    "extrait": "Max length : 7.1 cm TL",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB5",
+    "champ": "alimentation",
+    "valeur": "régime alimentaire : Feeds on worms, crustaceans and insects",
+    "extrait": "Feeds on worms, crustaceans and insects",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB6",
+    "champ": "origine",
+    "valeur": "répartition d'origine : Asia:  Ganges River drainage in India, Bangladesh, and Nepal, from Himachal Pradesh (Yamuna River) to the estuary; the Mahanadi River drainage; Assam lowlands close to Brahmaputra (Kaziranga, Gauhati, and Dibru River) (Ref. 46238).  Also reported from Bhutan (Ref. 9418) and Pakistan (Ref. 52665).",
+    "extrait": "Asia:  Ganges River drainage in India, Bangladesh, and Nepal, from Himachal Pradesh (Yamuna River) to the estuary; the Mahanadi River drainage; Assam lowlands close to Brahmaputra (Kaziranga, Gauhati, and Dibru River) (Ref. 46238).  Also reported from Bhutan (Ref. 9418) and Pakistan (Ref. 52665).",
+    "url": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FP1",
+    "champ": "niveauDifficulte",
+    "valeur": "difficulté d'élevage : difficile (vocabulaire du site : Expert)",
+    "extrait": "Difficulté d'élevagedifficile",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "FP2",
+    "champ": "parametresEau",
+    "valeur": "volume minimum : 50 litres",
+    "extrait": "aquarium de 50 litres minimum",
+    "url": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA1",
+    "champ": "caracteristiques",
+    "valeur": "dimorphisme sexuel : Males are more strongly coloured and display with blue, red and dark barring.",
+    "extrait": "Males are more strongly coloured and display with blue, red and dark barring.",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA2",
+    "champ": "reproduction",
+    "valeur": "reproduction : Cave spawner; pairs embrace and lay 30-100 eggs",
+    "extrait": "Cave spawner; pairs embrace and lay 30-100 eggs",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA3",
+    "champ": "reproduction",
+    "valeur": "reproduction : Male guards the eggs and fry in a cave",
+    "extrait": "Male guards the eggs and fry in a cave",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA4",
+    "champ": "alimentation",
+    "valeur": "régime alimentaire : Worms, crustaceans and insects (FishBase); accepts live and frozen foods in aquaria",
+    "extrait": "Worms, crustaceans and insects (FishBase); accepts live and frozen foods in aquaria",
+    "url": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B",
+    "par_script": true
+   }
+  ],
+  "appuis": [
+   {
+    "champ": "accroche",
+    "faits": [
+     "F25",
+     "F34",
+     "F37"
+    ]
+   },
+   {
+    "champ": "filtres",
+    "faits": [
+     "F16",
+     "F28",
+     "F33"
+    ]
+   },
+   {
+    "champ": "niveauDifficulte",
+    "faits": [
+     "F32"
+    ]
+   },
+   {
+    "champ": "origine.region",
+    "faits": [
+     "F21",
+     "FB6"
+    ]
+   },
+   {
+    "champ": "origine.biotope",
+    "faits": [
+     "F16",
+     "F43"
+    ]
+   },
+   {
+    "champ": "caracteristiques.tailleAdulte",
+    "faits": [
+     "F15"
+    ]
+   },
+   {
+    "champ": "caracteristiques.dimorphismeSexuel",
+    "faits": [
+     "F27",
+     "F38",
+     "F46"
+    ]
+   },
+   {
+    "champ": "parametresEau.temperature",
+    "faits": [
+     "F13",
+     "F30"
+    ]
+   },
+   {
+    "champ": "parametresEau.pH",
+    "faits": [
+     "F13"
+    ]
+   },
+   {
+    "champ": "parametresEau.gh",
+    "faits": [
+     "F13"
+    ]
+   },
+   {
+    "champ": "amenagement",
+    "faits": [
+     "F11",
+     "F22"
+    ]
+   },
+   {
+    "champ": "alimentation",
+    "faits": [
+     "F7",
+     "F8",
+     "F33",
+     "FB5",
+     "AA4"
+    ]
+   },
+   {
+    "champ": "reproduction",
+    "faits": [
+     "F9",
+     "F10",
+     "F18",
+     "F24"
+    ]
+   }
+  ],
+  "controleurs": {
+   "raisons": [
+    "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.esperanceDeVie",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+    "ALÉTHEIA indisponible : ALÉTHEIA : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de modèle (google) que l'agent contrôlé (règle 3.8); groq = requête trop longue pour ce moteur (~7177 jetons, 4000 par minute permis); gemma = même famille de modèle (google) que l'agent contrôlé (règle 3.8); workers-ai = en pause après des erreurs 429; mistral = désactivé; pc = injoignable : <urlopen error [Errno 111] Connection refused>",
+    "LYNCÉE indisponible : LYNCÉE : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de modèle (google) que l'agent contrôlé (règle 3.8); groq = requête trop longue pour ce moteur (~5123 jetons, 4000 par minute permis); gemma = même famille de modèle (google) que l'agent contrôlé (règle 3.8); workers-ai = en pause après des erreurs 429; mistral = désactivé; pc = injoignable : <urlopen error [Errno 111] Connection refused>",
+    "ASCLÉPIOS indisponible : ASCLÉPIOS : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de modèle (google) que l'agent contrôlé (règle 3.8); groq = requête trop longue pour ce moteur (~5377 jetons, 4000 par minute permis); gemma = même famille de modèle (google) que l'agent contrôlé (règle 3.8); workers-ai = en pause après des erreurs 429; mistral = désactivé; pc = injoignable : <urlopen error [Errno 111] Connection refused>"
+   ],
+   "verdicts": [],
+   "anomalies": [],
+   "alertes": [],
+   "orphelins": [
+    "caracteristiques.esperanceDeVie",
+    "comportement.cohabitation",
+    "parametresEau.kh"
+   ]
+  }
+ },
+ "fiche": {
+  "nomScientifique": "Badis badis",
+  "accroche": "Badis badis est un petit poisson d'eau douce originaire d'Asie, souvent appelé Badis ou perche bleue, qui se distingue par son corps brun orné de points bleus et ses capacités de changement de couleur selon son humeur. Dans son milieu naturel comme en aquarium, il apprécie les cachettes et les grottes où il aime se retirer et se reproduire. Sa maintenance est plutôt réservée à des aquariophiles avertis en raison de ses exigences de mode de vie.",
+  "filtres": [
+   "Solitaire",
+   "Fond",
+   "Carnivore"
+  ],
+  "niveauDifficulte": "Expert",
+  "origine": {
+   "region": "Ganges river system in India, Nepal and Bangladesh",
+   "biotope": "Rivières, étangs, fossés et marécages"
+  },
+  "caracteristiques": {
+   "tailleAdulte": "7.1 cm",
+   "esperanceDeVie": "Non précisé",
+   "zoneDeNage": "Non précisé par les sources consultées.",
+   "dimorphismeSexuel": "Le mâle adulte est plus grand que la femelle, plus coloré, avec des nageoires bleues, et possède un abdomen concave."
+  },
+  "parametresEau": {
+   "temperature": "En aquarium : 23 - 29 °C (dans la nature : 14°C - 30°C)",
+   "pH": "6.0 - 8.0",
+   "gh": "5 - 19 dH",
+   "kh": "Non précisé",
+   "volumeMinimum": "Non précisé par les sources consultées.",
+   "dimensionsBacMin": "Non précisé par les sources consultées."
+  },
+  "comportement": {
+   "sociabilite": "Non précisé par les sources consultées.",
+   "tailleGroupe": "Non précisé par les sources consultées.",
+   "cohabitation": "Non précisé"
+  },
+  "amenagement": "Petit aquarium planté de 10 gallons US ou plus, avec éclairage doux, cachettes, sable ou gravier, roches et galets",
+  "alimentation": "Carnivore se nourrissant de vers, crustacés et insectes, acceptant les nourritures vivantes comme les daphnies, les vers de vase et les larves de moustiques, ainsi que les nourritures congelées",
+  "reproduction": "Pondeur sur substrat caché, l'espèce se reproduit dans des grottes avec formation de liens de couple temporaires et une parade avec étreinte ; le mâle garde les œufs (30 à 100) et les jeunes",
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "www.fishipedia.fr",
+     "lien": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-2",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-3",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Badis-badis.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/badis-badis/",
+     "rang": "B"
+    },
+    {
+     "id": "src-5",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Badis_badis",
+     "rang": "B"
+    },
+    {
+     "id": "src-6",
+     "nomSite": "www.aquaristatlas.com",
+     "lien": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+     "rang": "B"
+    },
+    {
+     "id": "src-7",
+     "nomSite": "speciesplus.net",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis",
+     "rang": "A"
+    },
+    {
+     "id": "src-8",
+     "nomSite": "legifrance.gouv.fr",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137",
+     "rang": "A"
+    },
+    {
+     "id": "src-9",
+     "nomSite": "eur-lex.europa.eu",
+     "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338",
+     "rang": "A"
+    },
+    {
+     "id": "src-10",
+     "nomSite": "api.gbif.org",
+     "lien": "https://api.gbif.org/v1/species/2389470",
+     "rang": "A"
+    }
+   ]
+  },
+  "preuves": {
+   "accroche": [
+    "src-1",
+    "src-2"
+   ],
+   "filtres": [
+    "src-1",
+    "src-3"
+   ],
+   "niveauDifficulte": [
+    "src-1"
+   ],
+   "origine.region": [
+    "src-3",
+    "src-4"
+   ],
+   "origine.biotope": [
+    "src-3",
+    "src-5"
+   ],
+   "caracteristiques.tailleAdulte": [
+    "src-3"
+   ],
+   "caracteristiques.dimorphismeSexuel": [
+    "src-1",
+    "src-2",
+    "src-5"
+   ],
+   "parametresEau.temperature": [
+    "src-1",
+    "src-3"
+   ],
+   "parametresEau.pH": [
+    "src-3"
+   ],
+   "parametresEau.gh": [
+    "src-3"
+   ],
+   "amenagement": [
+    "src-4",
+    "src-6"
+   ],
+   "alimentation": [
+    "src-1",
+    "src-3",
+    "src-6"
+   ],
+   "reproduction": [
+    "src-3",
+    "src-4",
+    "src-6"
+   ],
+   "legalite": [
+    "src-7",
+    "src-8",
+    "src-9"
+   ],
+   "nomScientifique": [
+    "src-10"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-14",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "milieu": "Eau douce",
+  "famille": "Badidae",
+  "genre": "Badis",
+  "nom": "Badis badis",
+  "legalite": {
+   "restrictions": [],
+   "france": {
+    "statut": "Libre",
+    "source": {
+     "nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"
+    }
+   },
+   "cites": {
+    "annexe": "Non listée",
+    "annexeUE": "—",
+    "source": {
+     "nom": "Species+ (PNUE-WCMC et CITES) : espèce absente, donc non inscrite",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis"
+    }
+   },
+   "ailleurs": "Légale à notre connaissance : espèce non inscrite à la CITES ni aux annexes du règlement (CE) 338/97.",
+   "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
+   "avertissement": "Vérification automatique limitée à la CITES, aux annexes du règlement (CE) 338/97 (Species+) et à l'arrêté français du 8 octobre 2018. La liste UE des espèces exotiques envahissantes (règlement 1143/2014) et les règles locales ne sont pas vérifiées ici."
+  }
+ },
+ "etat": "abandon",
+ "etape": "controleurs",
+ "raisons": [
+  "ALÉTHEIA (script) : champ sans fait à l'appui : caracteristiques.esperanceDeVie",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+  "ALÉTHEIA indisponible : ALÉTHEIA : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de modèle (google) que l'agent contrôlé (règle 3.8); groq = requête trop longue pour ce moteur (~7177 jetons, 4000 par minute permis); gemma = même famille de modèle (google) que l'agent contrôlé (règle 3.8); workers-ai = en pause après des erreurs 429; mistral = désactivé; pc = injoignable : <urlopen error [Errno 111] Connection refused>",
+  "LYNCÉE indisponible : LYNCÉE : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de modèle (google) que l'agent contrôlé (règle 3.8); groq = requête trop longue pour ce moteur (~5123 jetons, 4000 par minute permis); gemma = même famille de modèle (google) que l'agent contrôlé (règle 3.8); workers-ai = en pause après des erreurs 429; mistral = désactivé; pc = injoignable : <urlopen error [Errno 111] Connection refused>",
+  "ASCLÉPIOS indisponible : ASCLÉPIOS : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de modèle (google) que l'agent contrôlé (règle 3.8); groq = requête trop longue pour ce moteur (~5377 jetons, 4000 par minute permis); gemma = même famille de modèle (google) que l'agent contrôlé (règle 3.8); workers-ai = en pause après des erreurs 429; mistral = désactivé; pc = injoignable : <urlopen error [Errno 111] Connection refused>"
+ ]
+}
