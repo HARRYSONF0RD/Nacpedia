@@ -80,6 +80,15 @@ class TestAgent(unittest.TestCase):
         with self.assertRaises(agent.ErreurAgent):
             self.a.lancer({}, demander=faux(moteur.AucunMoteur("rien")), racine=self.d.name)
 
+    def test_413_au_nouvel_essai(self):
+        """Nouvel essai trop long pour le moteur imposé (ARIANE, 2026-12-14) : on repart de la demande d'origine,
+        sans moteur imposé, au lieu d'abandonner."""
+        dem = faux("n'importe quoi", moteur.AucunMoteur("aucun moteur disponible : groq = HTTP 413 : too large"), {"n": 4})
+        r = self.a.lancer({}, demander=dem, racine=self.d.name)
+        self.assertEqual(r["sortie"], {"n": 4})
+        self.assertIsNone(dem.appels[2]["moteur_impose"])
+        self.assertEqual(dem.appels[2]["messages"], dem.appels[0]["messages"])  # réponse fautive non renvoyée
+
 
 class TestJetonsParMinute(unittest.TestCase):
     """Aiguilleur : limite de jetons par minute (2026-12-13, Groq n'en accepte que 8 000)."""
@@ -244,6 +253,34 @@ class TestPaquets(unittest.TestCase):
             petit = moteur.budget_jetons(exclure_familles=("google",))
         self.assertGreater(grand, petit)
         self.assertLessEqual(petit, 4000)
+
+    def test_413_appris(self):
+        """HTTP 413 : facteur appris d'après « Requested N », moteur suivant essayé, budget réduit d'autant."""
+        s = moteur.etat({"services": {}}, "groq")
+        f = moteur.apprendre_413(s, 3000, 'HTTP 413 : {"error":{"message":"... (TPM): Limit 8000, Requested 9000, please'
+                                          ' reduce"}}')
+        self.assertAlmostEqual(f, 3.3)
+        self.assertEqual(moteur.estimation_moteur(s, 1000), 3300)
+        self.assertEqual(moteur.apprendre_413(s, 3000, "Requested 3000"), 3.3)  # le facteur ne baisse jamais
+        q = {"jour": "x", "services": {"groq": s}}
+        with mock.patch.dict("os.environ", {"GROQ_API_KEY": "x"}), \
+             mock.patch.object(moteur, "charger_quotas", return_value=q):
+            self.assertLessEqual(moteur.budget_jetons(exclure_familles=("google",)), 4000 // 3.3)
+        cfg = {"marges": {"par_minute": 0.5, "par_jour": 0.7, "inconnu_max_jour": 300, "inconnu_delai_s": 0,
+                          "attentes_429_s": []},
+               "moteurs": [{"nom": "a", "famille": "f1", "modele": "m"}, {"nom": "b", "famille": "f2", "modele": "m"}]}
+        appels = []
+
+        def appeler(m, *a, **k):
+            appels.append(m["nom"])
+            if m["nom"] == "a":
+                raise moteur.ErreurMoteur("HTTP 413 : Limit 8000, Requested 9000", code=413)
+            return "ok", 10, {}
+        with mock.patch.object(moteur, "charger_config", return_value=cfg), \
+             mock.patch.object(moteur, "charger_quotas", return_value={"jour": "x", "services": {}}), \
+             mock.patch.object(moteur, "sauver_quotas"), mock.patch.object(moteur, "appeler", appeler):
+            r = moteur.demander([{"role": "user", "content": "x"}])
+        self.assertEqual((appels, r["moteur"]), (["a", "b"], "b"))
 
 
 if __name__ == "__main__":

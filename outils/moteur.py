@@ -72,7 +72,8 @@ def charger_quotas():
                 semaine[q["jour"]] = s.get("requetes", 0)
             semaine = {j: v for j, v in sorted(semaine.items())[-6:]}  # 6 jours passés + aujourd'hui = 7
             services[n] = {"pause_jusqu_a": s.get("pause_jusqu_a", 0),
-                           "plafond_appris": s.get("plafond_appris"), "semaine": semaine}
+                           "plafond_appris": s.get("plafond_appris"), "semaine": semaine,
+                           "facteur_jetons": s.get("facteur_jetons", 1.0)}
         q = {"jour": aujourd_hui(), "services": services}
     q.setdefault("services", {})
     return q
@@ -86,9 +87,30 @@ def sauver_quotas(q):
 def etat(q, nom):
     s = q["services"].setdefault(nom, {})
     for k, v in (("requetes", 0), ("jetons", 0), ("minute", []), ("pause_jusqu_a", 0),
-                 ("plafond_appris", None), ("echecs_429", 0), ("semaine", {}), ("jetons_minute", [])):
+                 ("plafond_appris", None), ("echecs_429", 0), ("semaine", {}), ("jetons_minute", []),
+                 ("facteur_jetons", 1.0)):
         s.setdefault(k, v)
     return s
+
+
+FACTEUR_MAX = 4.0  # correction maximale de l'estimation des jetons pour un moteur
+
+
+def estimation_moteur(s, estimation):
+    """Estimation corrigée pour ce moteur : son propre compte de jetons peut être plus élevé que le nôtre (2026-12-14 :
+    groq a refusé en HTTP 413 des requêtes estimées sous sa limite). Le facteur est appris à chaque 413."""
+    return int(estimation * s.get("facteur_jetons", 1.0))
+
+
+def apprendre_413(s, estimation, message):
+    """Après un HTTP 413 (« Requested N ») : facteur = jetons comptés par le moteur / notre estimation, +10 %."""
+    m = re.search(r"Requested\s+(\d+)", message or "")
+    if m and estimation:
+        f = int(m.group(1)) / estimation * 1.1
+    else:
+        f = s.get("facteur_jetons", 1.0) * 1.5
+    s["facteur_jetons"] = round(min(FACTEUR_MAX, max(s.get("facteur_jetons", 1.0), f)), 2)
+    return s["facteur_jetons"]
 
 
 def plafonds(moteur, marges, s):
@@ -134,8 +156,8 @@ def budget_jetons(sujet=None, critique=False, exclure_familles=(), vision=False)
         if m.get("dernier_recours") or disponible(m, marges, etat(q, m["nom"]), sujet, critique, exclure_familles, vision, 0):
             continue
         pt = plafond_jetons(m, marges)
-        if pt:
-            connus.append(pt)
+        if pt:  # limite exprimée dans NOTRE estimation (facteur appris après un 413)
+            connus.append(int(pt / etat(q, m["nom"]).get("facteur_jetons", 1.0)))
     return max(connus) - MARGE_RENVOI if connus else BUDGET_DEFAUT
 
 
@@ -212,7 +234,7 @@ def appeler(moteur, messages, max_jetons, temperature, delai_max=120):
             limites = {k: v for k, v in r.headers.items() if "ratelimit" in k.lower()}
     except urllib.error.HTTPError as e:
         limite = e.headers.get("x-ratelimit-limit-requests") if e.headers else None
-        detail = e.read()[:300].decode("utf-8", "replace")
+        detail = e.read()[:500].decode("utf-8", "replace")  # 500 : le « Requested N » d'un 413 doit rester lisible
         raise ErreurMoteur(f"HTTP {e.code} : {detail}", code=e.code,
                            limite=int(limite) if limite and limite.isdigit() else None)
     except (urllib.error.URLError, TimeoutError, OSError) as e:
@@ -263,10 +285,11 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     en_ligne = [m for m in moteurs if not m.get("dernier_recours")]
     recours = [m for m in moteurs if m.get("dernier_recours")]
     raisons = {}
-    estimation = estimer_jetons(messages, max_jetons)
+    base = estimer_jetons(messages, max_jetons)
     for moteur in en_ligne + recours:
         nom = moteur["nom"]
         s = etat(q, nom)
+        estimation = estimation_moteur(s, base)
         raison = disponible(moteur, marges, s, sujet, critique, exclure_familles, vision, estimation)
         if raison:
             raisons[nom] = raison
@@ -289,6 +312,9 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                     constatee = e.limite or s["requetes"]
                     s["plafond_appris"] = max(1, int(constatee * marges["baisse_apres_429"]))
                     raisons[nom] = "429 répétés : pause 24 h"
+                elif e.code == 413:  # trop long selon le moteur : on apprend son compte et on passe au moteur suivant
+                    f = apprendre_413(s, base, str(e))
+                    raisons[nom] = f"requête trop longue (HTTP 413, ~{estimation} jetons estimés) : estimation × {f} désormais"
                 else:
                     raisons[nom] = str(e)[:200]
                 sauver_quotas(q)

@@ -337,6 +337,7 @@ class Agent:
         max_jetons = max_jetons or self.max_jetons
         demander = demander or moteur.demander
         msgs, impose, jetons, erreurs = self.messages(entree), None, 0, []
+        depart = msgs
         if images:
             parts = [{"type": "text", "text": msgs[1]["content"]}]
             for ident, url in images:
@@ -348,6 +349,11 @@ class Agent:
                              temperature=self.temperature, moteur_impose=impose, exclure_familles=tuple(exclure_familles),
                              **({"vision": True} if images else {}))
             except moteur.AucunMoteur as e:
+                # Nouvel essai trop long pour le moteur imposé (HTTP 413, 2026-12-14) : on repart de la demande
+                # d'origine, sans la réponse fautive, et l'Aiguilleur choisit un moteur qui l'accepte.
+                if impose and "413" in str(e) and essai < ESSAIS:
+                    msgs, impose = depart, None
+                    continue
                 self._noter(racine, None, essai, jetons, False, str(e))
                 raise ErreurAgent(f"{self.nom} : {e}") from None
             impose, jetons = r["moteur"], jetons + (r.get("jetons") or 0)
