@@ -2,6 +2,18 @@
  "mis_a_jour": "2026-12-14",
  "agents": [
   {
+   "nom": "CLIO",
+   "role": "Analyste",
+   "groupe": "Décider",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
@@ -166,8 +178,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 13,
-   "reussies": 13,
+   "taches": 14,
+   "reussies": 14,
    "moteurs": [
     "gemini",
     "groq",
@@ -180,8 +192,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 70,
-   "reussies": 68,
+   "taches": 79,
+   "reussies": 77,
    "moteurs": [
     "gemini",
     "workers-ai",
@@ -201,12 +213,13 @@
    "nom": "THÉMIS",
    "role": "Évaluatrice des sources",
    "groupe": "Chercher",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 4,
+   "reussies": 4,
    "moteurs": [
-    "workers-ai"
+    "workers-ai",
+    "gemini"
    ],
-   "derniere": "2026-12-12",
+   "derniere": "2026-12-14",
    "actions": [
     {
      "date": "2026-12-13",
@@ -364,13 +377,13 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 10,
-   "reussies": 10,
+   "taches": 12,
+   "reussies": 12,
    "moteurs": [
     "gemini",
+    "gemini-31-lite",
     "groq",
-    "workers-ai",
-    "gemini-31-lite"
+    "workers-ai"
    ],
    "derniere": "2026-12-14",
    "actions": []
@@ -379,11 +392,11 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 13,
-   "reussies": 12,
+   "taches": 18,
+   "reussies": 17,
    "moteurs": [
-    "workers-ai",
-    "groq"
+    "groq",
+    "workers-ai"
    ],
    "derniere": "2026-12-14",
    "actions": []
@@ -392,8 +405,8 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 29,
-   "reussies": 24,
+   "taches": 37,
+   "reussies": 28,
    "moteurs": [
     "groq",
     "workers-ai"
@@ -403,7 +416,7 @@
     {
      "date": "2026-12-14",
      "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 4 point(s) à corriger."
+     "texte": "A refusé la fiche « Badis badis » : 2 point(s) à corriger."
     },
     {
      "date": "2026-12-13",
@@ -556,19 +569,15 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 10,
-   "reussies": 9,
+   "taches": 14,
+   "reussies": 13,
    "moteurs": [
     "workers-ai",
-    "groq"
+    "groq",
+    "gemini"
    ],
    "derniere": "2026-12-14",
    "actions": [
-    {
-     "date": "2026-12-14",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
-    },
     {
      "date": "2026-12-13",
      "type": "vote",
@@ -720,8 +729,8 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 10,
-   "reussies": 9,
+   "taches": 13,
+   "reussies": 12,
    "moteurs": [
     "workers-ai",
     "groq"
@@ -731,7 +740,7 @@
     {
      "date": "2026-12-14",
      "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
+     "texte": "A refusé la fiche « Badis badis » : 3 point(s) à corriger."
     },
     {
      "date": "2026-12-13",
@@ -921,6 +930,54 @@
     "gemini-31-lite"
    ],
    "derniere": "2026-12-13",
+   "actions": []
+  },
+  {
+   "nom": "CALLIOPE",
+   "role": "ideateur-contenu",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "CHRONOS",
+   "role": "planificateur",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "THALIE",
+   "role": "ideateur-formats",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "URANIE",
+   "role": "ideateur-tendances",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-14",
    "actions": []
   }
  ]
