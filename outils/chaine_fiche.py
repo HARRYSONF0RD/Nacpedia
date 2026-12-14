@@ -201,10 +201,16 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE, doutes=None):
     preuves = fiche.get("preuves") or {}
     manques = []
     for chemin in list(preuves):
-        if chemin not in remplacables:
+        # Nom commun et difficulté : jamais remplacés par « Non précisé » ; juste sous le seuil, ils vont au Sénat
+        # (fondateur, 2026-12-14, après l'essai n°15 : nom appuyé par une seule source B, refusé sans vote).
+        if chemin not in remplacables and chemin not in SENAT_SANS_RETRAIT:
             continue
         connus = [par_id[i] for i in preuves[chemin] if i in par_id]
         ok, total, meilleur = web.appui(connus)
+        if chemin in SENAT_SANS_RETRAIT:
+            if not ok and doutes is not None and web.doute(total):
+                doutes.append({"champ": chemin, "organismes": sorted(meilleur), "appui": web.decrire_appui(meilleur)})
+            continue
         orgs = sorted(meilleur)
         manque_a = any(chemin == p or chemin.startswith(p + ".") for p in prefixes_a) and not any(r == "A" for r, _ in connus)
         if ok and not manque_a:
@@ -227,7 +233,23 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE, doutes=None):
     return [a for a in appuis if a["champ"] not in retires], manques
 
 
+# Champs hors sections et textes que le Sénat peut juger quand leur appui est juste sous le seuil (sans jamais les
+# remplacer par « Non précisé » : nom non fiable → nom scientifique ; difficulté non fiable → refus du Validateur).
+SENAT_SANS_RETRAIT = ("nom", "niveauDifficulte")
+
+
 def _retirer(fiche, chemin):
+    if chemin == "nom":  # nom commun jugé non fiable : le nom scientifique, prouvé par GBIF (rang A)
+        fiche["nom"] = fiche.get("nomScientifique")
+        preuves = fiche.setdefault("preuves", {})
+        if preuves.get("nomScientifique"):
+            preuves["nom"] = list(preuves["nomScientifique"])
+        else:
+            preuves.pop("nom", None)
+        return
+    if chemin == "niveauDifficulte":  # rien à mettre à la place : la preuve tombe, le Validateur refusera la fiche
+        (fiche.get("preuves") or {}).pop(chemin, None)
+        return
     section, _, sous = chemin.partition(".")
     if sous:
         fiche.setdefault(section, {})[sous] = controleurs.NON_PRECISE
@@ -615,6 +637,16 @@ def reparer(fiche, fichier, ctl, appuis, faits):
         if c == "accroche":
             a_refaire = True
             continue
+        if c == "nom":
+            # Nom commun mal appuyé (I03) ou démenti : remplacé par le nom scientifique, prouvé par GBIF (rang A) ;
+            # l'accroche, qui peut citer le nom commun, est refaite (essai n°15).
+            if not (fiche.get("preuves") or {}).get("nomScientifique"):
+                return None
+            fiche["nom"] = fiche["nomScientifique"]
+            preuves["nom"] = list(preuves["nomScientifique"])
+            a_refaire = True
+            notes.append("nom : appui insuffisant → nom scientifique (prouvé par GBIF)")
+            continue
         if section in sections and isinstance(fiche.get(section), dict):
             for s in ([sous] if sous else sections[section]):
                 if s == "tailleAdulte" and taille:
@@ -815,6 +847,21 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                 red["sortie"]["appuis"] = [a for a in red["sortie"]["appuis"] if a.get("champ") != "nom"] + \
                     [{"champ": "nom", "faits": ["G1"]}]
                 fiche["nom"] = fr[0]
+        else:
+            # Nom commun donné par CADMOS et présent aussi dans les noms français de GBIF (rang A) : GBIF le prouve
+            # en plus de la source de CADMOS (essai n°15 : un nom appuyé par une seule source B était refusé, I03).
+            fr = ((((api or {}).get("gbif") or {}).get("noms_communs") or {}).get("fr") or [])
+            cle = ((api or {}).get("gbif") or {}).get("cle_gbif")
+            nom_fiche = (fiche.get("nom") or "").strip().casefold()
+            if cle and nom_fiche and any(n.strip().casefold() == nom_fiche for n in fr):
+                lien = f"https://api.gbif.org/v1/species/{cle}/vernacularNames"
+                infos = fiche.setdefault("sources", {}).setdefault("informations", [])
+                sid = next((x["id"] for x in infos if x.get("lien") == lien), None)
+                if not sid:
+                    sid = f"src-{len(infos) + 1}"
+                    infos.append({"id": sid, "nomSite": "api.gbif.org", "lien": lien, "rang": "A"})
+                preuves = fiche.setdefault("preuves", {})
+                preuves["nom"] = list(dict.fromkeys((preuves.get("nom") or []) + [sid]))
         if not validateur._texte(fiche.get("nom")):
             fiche["nom"] = fiche["nomScientifique"]  # pas de nom commun sourcé : le nom scientifique, sans rien inventer
         # Champs obligatoires qu'aucune source ne donne : mention honnête par script, jamais une valeur devinée.

@@ -176,6 +176,24 @@ class TestChampsSansSources(unittest.TestCase):
             self.assertEqual(session.deposer_manques(d).split(" ")[0], "refusée")  # une idée par agent et par semaine
 
 
+    def test_nom_et_difficulte_juste_sous_le_seuil_vont_au_senat(self):
+        # Essai n°15 : le nom commun appuyé par une seule source B partait au refus sans vote du Sénat.
+        fiche = {"nom": "Badis", "nomScientifique": "Badis badis", "niveauDifficulte": "Moyen",
+                 "sources": {"informations": [{"id": "src-1", "lien": "https://www.fishipedia.fr/a"},
+                                              {"id": "src-2", "lien": "https://www.fishbase.se/a"}]},
+                 "preuves": {"nom": ["src-1"], "niveauDifficulte": ["src-1"], "nomScientifique": ["src-2"]}}
+        doutes = []
+        with tempfile.TemporaryDirectory() as d:
+            ch.affaiblir(fiche, "poisson", [], racine=d, doutes=doutes)
+        self.assertEqual(sorted(x["champ"] for x in doutes), ["niveauDifficulte", "nom"])
+        self.assertEqual(fiche["nom"], "Badis")  # laissé en place jusqu'au vote
+        ch._retirer(fiche, "nom")  # vote « non » : nom scientifique, prouvé par GBIF
+        self.assertEqual((fiche["nom"], fiche["preuves"]["nom"]), ("Badis badis", ["src-2"]))
+        ch._retirer(fiche, "niveauDifficulte")
+        self.assertEqual(fiche["niveauDifficulte"], "Moyen")
+        self.assertNotIn("niveauDifficulte", fiche["preuves"])
+
+
 class TestFaitsFishBase(unittest.TestCase):
     """Faits FishBase lus par script (rang A, sans IA, 2026-12-13)."""
     TEXTE = ("Environment\n\t\tFreshwater;  pelagic; pH range: 5.0 - 7.0; dH range: 1 - 2. Tropical; 20°C - 26°C (Ref. 1672)\t\t\n"
@@ -266,6 +284,17 @@ class TestReparation(unittest.TestCase):
         self.assertNotIn("refuse", fiche["accroche"])
         self.assertIn("Badidae", fiche["accroche"])
         self.assertEqual(fiche["accroche"].count(". "), 2)
+
+    def test_reparer_nom_mal_appuye(self):
+        # Essai n°15 : nom commun appuyé par une seule source B (I03) → nom scientifique prouvé par GBIF, accroche refaite
+        fiche = {**self._fiche(), "preuves": {"nomScientifique": ["src-9"], "nom": ["src-2"]}}
+        notes = ch.reparer(fiche, "poisson", {"raisons": ["I03 preuves.nom"], "refus": ["nom"]}, [], [])
+        self.assertTrue(notes)
+        self.assertEqual(fiche["nom"], "Badis badis")
+        self.assertEqual(fiche["preuves"]["nom"], ["src-9"])
+        self.assertNotIn("refuse", fiche["accroche"])
+        # Sans preuve du nom scientifique : pas de réparation
+        self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a"], "refus": ["nom"]}, [], []))
 
     def test_section_entiere_et_non_reparable(self):
         fiche = self._fiche()
