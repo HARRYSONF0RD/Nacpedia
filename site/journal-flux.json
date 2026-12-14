@@ -1975,6 +1975,76 @@
      "fin": "2026-12-14T17:59:34+00:00"
     }
    ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-14T18:15:59+00:00",
+   "fin": "2026-12-14T18:18:58+00:00",
+   "jour": "2026-12-14",
+   "fiches": [
+    {
+     "espece": "Badis badis",
+     "issue": "abandon (étape : agent)"
+    }
+   ],
+   "etapes": [
+    {
+     "agent": "ARGOS",
+     "role": "Chercheur-Veilleur",
+     "groupe": "Chercher",
+     "fait": "a cherché des pages sur l'espèce",
+     "transmet": "les pages trouvées",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T18:16:07+00:00",
+     "fin": "2026-12-14T18:16:07+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 8,
+     "reussies": 8,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-14T18:16:33+00:00",
+     "fin": "2026-12-14T18:17:57+00:00"
+    },
+    {
+     "agent": "ÉCHO",
+     "role": "Traductrice-vérificatrice",
+     "groupe": "Écrire",
+     "fait": "a vérifié la traduction des faits",
+     "transmet": "les faits vérifiés",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-14T18:18:39+00:00",
+     "fin": "2026-12-14T18:18:39+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 0,
+     "moteurs": [
+      "gemini-31-lite"
+     ],
+     "debut": "2026-12-14T18:18:58+00:00",
+     "fin": "2026-12-14T18:18:58+00:00"
+    }
+   ]
   }
  ]
 }

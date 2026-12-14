@@ -178,8 +178,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 15,
-   "reussies": 15,
+   "taches": 16,
+   "reussies": 16,
    "moteurs": [
     "gemini",
     "groq",
@@ -192,8 +192,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 87,
-   "reussies": 85,
+   "taches": 95,
+   "reussies": 93,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -377,7 +377,7 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 12,
+   "taches": 13,
    "reussies": 12,
    "moteurs": [
     "gemini",
@@ -386,7 +386,13 @@
     "workers-ai"
    ],
    "derniere": "2026-12-14",
-   "actions": []
+   "actions": [
+    {
+     "date": "2026-12-14",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
+    }
+   ]
   },
   {
    "nom": "HÉLIOS",
@@ -404,21 +410,15 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 19,
-   "reussies": 17,
+   "taches": 20,
+   "reussies": 18,
    "moteurs": [
     "groq",
     "workers-ai",
     "cf-glm"
    ],
    "derniere": "2026-12-14",
-   "actions": [
-    {
-     "date": "2026-12-14",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
-    }
-   ]
+   "actions": []
   },
   {
    "nom": "ALÉTHEIA",
