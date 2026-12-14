@@ -42,6 +42,32 @@
    "auteur": "Rédacteur",
    "origine": "agent",
    "id": "pheme-2026-S51-5"
+  },
+  {
+   "titre": "Amendement budget_requetes -> 35",
+   "but": "Le compte rendu de la dernière nuit montre une consommation de 9 requêtes d'IA sur un budget fixé à 40, témoignant d'une marge opérationnelle confortable. Pour optimiser la gestion des ressources sans compromettre la stabilité, nous proposons de baisser prudemment le budget maximal de requêtes de nuit à 35, ce qui reste bien au-dessus de la consommation constatée tout en renforçant la discipline d'utilisation.",
+   "type": "amendement",
+   "auteur": "Architecte",
+   "origine": "agent",
+   "id": "amd-1",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "Amendement minutes_max -> 85",
+   "but": "Le compte rendu de la dernière nuit montre une exécution fluide et rapide des tâches en un peu plus d'une minute, ce qui permet de resserrer légèrement les marges temporelles sans risque. Cet amendement abaisse la durée maximale d'une session de nuit (minutes_max) de 90 à 85 minutes pour gagner en efficacité tout en restant largement au-dessus de la borne prudente.",
+   "type": "amendement",
+   "auteur": "Développeur",
+   "origine": "agent",
+   "id": "amd-2",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "Renforcement de la cohérence visuelle des boutons d'icônes isolées",
+   "but": "Le compte rendu montre que nos agents fonctionnent bien et que les requêtes restent stables sous le budget fixé. Pour parfaire la conformité avec la compétence de contenu visuel sérieux (règle 2 : icône seule centrée en carré), cette amélioration formalise l'application stricte de l'alignement géométrique des icônes isolées sur l'ensemble des pages, garantissant une ergonomie irréprochable sur mobile comme sur PC, en mode clair et sombre.",
+   "type": "amelioration",
+   "auteur": "Designer",
+   "origine": "agent",
+   "id": "pheme-2026-S51-8"
   }
  ],
  "pour_humain": [],
@@ -65,6 +91,26 @@
   {
    "auteur": "Extracteur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Photographe",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+  },
+  {
+   "auteur": "Animateur",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+  },
+  {
+   "auteur": "Optimiseur",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Vérificateur",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Détecteur",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T17:25:30+00:00",
+ "date": "2026-12-14T17:50:11+00:00",
  "jour": "lundi",
  "mode": "reel",
  "taches": [
@@ -13,12 +13,12 @@
   },
   {
    "tache": "Idées des agents (dont amendements)",
-   "resultat": "Gardien bien-être : reçue; Idéateur Contenu : refusée; Idéateur Formats : reçue; Idéateur Tendances : refusée; Planificateur : refusée; Évaluateur : reçue; Extracteur : refusée; Rédacteur : reçue"
+   "resultat": "Photographe : refusée; Architecte : reçue; Développeur : reçue; Designer : reçue; Animateur : refusée; Optimiseur : refusée; Vérificateur : refusée; Détecteur : refusée"
   }
  ],
  "etat": "terminée",
  "requetes": 9,
- "jetons": 18047,
+ "jetons": 23865,
  "budget": 40,
  "minutes": 1.2
 }

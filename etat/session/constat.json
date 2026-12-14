@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T17:25:30+00:00",
+ "date": "2026-12-14T17:50:11+00:00",
  "constat": {
   "constat": [
    {
@@ -10,17 +10,17 @@
    {
     "indicateur": "contenu.beta",
     "valeur": 265,
-    "phrase": "Le nombre de fiches au statut bêta s'élève à 265."
+    "phrase": "Il y a 265 fiches qui sont actuellement au format bêta sur le site."
+   },
+   {
+    "indicateur": "contenu.plus_de_6_mois",
+    "valeur": 0,
+    "phrase": "Aucune fiche n'est non modifiée depuis plus de six mois dans l'encyclopédie."
    },
    {
     "indicateur": "signalements.ouvertes",
     "valeur": 0,
-    "phrase": "Il n'y a actuellement aucun signalement ouvert sur GitHub."
-   },
-   {
-    "indicateur": "visites_du_depot",
-    "valeur": "indisponible",
-    "phrase": "La métrique des visites du dépôt est indisponible dans les statistiques."
+    "phrase": "Le nombre de signalements ouverts sur le dépôt GitHub est de zéro."
    }
   ],
   "pages_faibles": [],
@@ -28,7 +28,7 @@
    "visites_du_depot",
    "visites_du_site"
   ],
-  "resume": "L'encyclopédie compte 352 fiches au total, dont une grande majorité au statut bêta (265). Aucun signalement n'est ouvert pour le moment. Les données relatives aux visites du dépôt et du site sont indisponibles."
+  "resume": "L'analyse des statistiques de la semaine montre un total de 352 fiches pour l'encyclopédie, avec une forte proportion de fiches au statut bêta (265). Aucune fiche n'est restée inchangée depuis plus de six mois et il n'y a aucun signalement ouvert. Les données de visites du dépôt et du site sont actuellement indisponibles."
  },
  "refus": []
 }

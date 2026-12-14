@@ -196,3 +196,12 @@
 {"date": "2026-12-14T17:26:29+00:00", "agent": "THÉMIS", "fonction": "evaluateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1995, "reussi": true}
 {"date": "2026-12-14T17:26:38+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2035, "reussi": true}
 {"date": "2026-12-14T17:26:44+00:00", "agent": "CADMOS", "fonction": "redacteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2976, "reussi": true}
+{"date": "2026-12-14T17:50:20+00:00", "agent": "CLIO", "fonction": "analyste", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1701, "reussi": true}
+{"date": "2026-12-14T17:50:25+00:00", "agent": "HÉLIOS", "fonction": "photographe", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1835, "reussi": true}
+{"date": "2026-12-14T17:50:31+00:00", "agent": "DÉDALE", "fonction": "architecte", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3455, "reussi": true}
+{"date": "2026-12-14T17:50:39+00:00", "agent": "PROMÉTHÉE", "fonction": "developpeur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3346, "reussi": true}
+{"date": "2026-12-14T17:50:53+00:00", "agent": "APHRODITE", "fonction": "designer", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2995, "reussi": true}
+{"date": "2026-12-14T17:50:56+00:00", "agent": "TERPSICHORE", "fonction": "animateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2825, "reussi": true}
+{"date": "2026-12-14T17:51:10+00:00", "agent": "HÉRACLÈS", "fonction": "optimiseur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3201, "reussi": true}
+{"date": "2026-12-14T17:51:18+00:00", "agent": "ALÉTHEIA", "fonction": "verificateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2399, "reussi": true}
+{"date": "2026-12-14T17:51:22+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2108, "reussi": true}
