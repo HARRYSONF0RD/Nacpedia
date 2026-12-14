@@ -111,6 +111,10 @@
   {
    "auteur": "Détecteur",
    "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+  },
+  {
+   "auteur": "Chercheur-Veilleur",
+   "raison": "déjà 1 idée cette semaine"
   }
  ]
 }
