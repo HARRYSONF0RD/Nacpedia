@@ -65,12 +65,22 @@ class TestAgent(unittest.TestCase):
         self.assertIn('"reussi": true', journal)
 
     def test_nouvel_essai_meme_moteur(self):
-        dem = faux("n'importe quoi", {"n": 0}, {"n": 5})
+        """Réponse hors schéma : UNE correction sur le même moteur (Aiguilleur amélioré, 2026-12-14)."""
+        dem = faux({"n": 0}, {"n": 5})
         r = self.a.lancer({}, demander=dem, racine=self.d.name)
-        self.assertEqual(r["essais"], 3)
+        self.assertEqual(r["essais"], 2)
         self.assertIsNone(dem.appels[0]["moteur_impose"])
-        self.assertEqual(dem.appels[1]["moteur_impose"], "faux")  # pas de changement de moteur en cours de tâche
-        self.assertIn("pas conforme", dem.appels[2]["messages"][-1]["content"])
+        self.assertEqual(dem.appels[1]["moteur_impose"], "faux")
+        self.assertIn("pas conforme", dem.appels[1]["messages"][-1]["content"])
+
+    def test_sans_json_autre_moteur(self):
+        """Pas de JSON du tout (réponse vide, bavardage) : le moteur est écarté et la demande d'origine repart."""
+        dem = faux("n'importe quoi", {"n": 5})
+        r = self.a.lancer({}, demander=dem, racine=self.d.name)
+        self.assertEqual(r["sortie"], {"n": 5})
+        self.assertIsNone(dem.appels[1]["moteur_impose"])
+        self.assertEqual(dem.appels[1]["exclure_moteurs"], ("faux",))
+        self.assertEqual(dem.appels[1]["messages"], dem.appels[0]["messages"])
 
     def test_echec_apres_3(self):
         with self.assertRaises(agent.ErreurAgent):
@@ -83,7 +93,7 @@ class TestAgent(unittest.TestCase):
     def test_413_au_nouvel_essai(self):
         """Nouvel essai trop long pour le moteur imposé (ARIANE, 2026-12-14) : on repart de la demande d'origine,
         sans moteur imposé, au lieu d'abandonner."""
-        dem = faux("n'importe quoi", moteur.AucunMoteur("aucun moteur disponible : groq = HTTP 413 : too large"), {"n": 4})
+        dem = faux({"n": 0}, moteur.AucunMoteur("aucun moteur disponible : groq = HTTP 413 : too large"), {"n": 4})
         r = self.a.lancer({}, demander=dem, racine=self.d.name)
         self.assertEqual(r["sortie"], {"n": 4})
         self.assertIsNone(dem.appels[2]["moteur_impose"])

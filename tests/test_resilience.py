@@ -120,7 +120,7 @@ class TestAlerteMoteurs(unittest.TestCase):
         def appeler(m, *a, **k):
             if m["nom"] != "a":
                 raise moteur.ErreurMoteur("HTTP 401", 401)
-            return "OK", 1, {}
+            return '{"ok": true}', 1, {}
         with mock.patch.object(moteur, "charger_config", return_value=cfg), \
                 mock.patch.object(moteur, "appeler", side_effect=appeler), mock.patch("builtins.print"):
             self.assertEqual(moteur.tester(), 0)
@@ -136,7 +136,7 @@ class TestAlerteMoteurs(unittest.TestCase):
             essais.append(1)
             if len(essais) == 1:
                 raise moteur.ErreurMoteur("HTTP 503", 503)
-            return "OK", 1, {}
+            return '{"ok": true}', 1, {}
         with mock.patch.object(moteur, "charger_config", return_value=cfg), mock.patch.object(moteur, "ATTENTE_RETEST_S", 0), \
                 mock.patch.object(moteur, "appeler", side_effect=appeler), mock.patch("builtins.print"):
             self.assertEqual(moteur.tester(alerte=True), 0)

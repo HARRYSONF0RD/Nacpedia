@@ -376,6 +376,9 @@ class Agent:
         demander = demander or moteur.demander
         msgs, impose, jetons, erreurs = self.messages(entree), None, 0, []
         depart = msgs
+        # Aiguilleur amélioré (2026-12-14, essai n°11 : 3 réponses vides du même moteur) : un moteur dont la réponse est
+        # inutilisable (pas de JSON, ou 2 fois hors schéma) est ÉCARTÉ et la demande d'origine part sur un autre moteur.
+        evites, ecartes, fautes_moteur, r = [], {}, 0, None
         if images:
             parts = [{"type": "text", "text": msgs[1]["content"]}]
             for ident, url in images:
@@ -385,15 +388,20 @@ class Agent:
             try:
                 r = demander(msgs, sujet=self.sujet, critique=self.critique, max_jetons=max_jetons,
                              temperature=self.temperature, moteur_impose=impose, exclure_familles=tuple(exclure_familles),
-                             **({"vision": True} if images else {}))
+                             **({"vision": True} if images else {}), **({"exclure_moteurs": tuple(evites)} if evites else {}))
             except moteur.AucunMoteur as e:
-                # Nouvel essai trop long pour le moteur imposé (HTTP 413, 2026-12-14) : on repart de la demande
-                # d'origine, sans la réponse fautive, et l'Aiguilleur choisit un moteur qui l'accepte.
-                if impose and "413" in str(e) and essai < ESSAIS:
-                    msgs, impose = depart, None
+                ecartes.update(getattr(e, "raisons", {}) or {})
+                # Le moteur imposé ne répond plus (413, réponse vide, panne) : on repart de la demande d'origine,
+                # sans la réponse fautive, et l'Aiguilleur choisit un autre moteur.
+                if impose and essai < ESSAIS:
+                    evites.append(impose)
+                    msgs, impose, fautes_moteur = depart, None, 0
                     continue
-                self._noter(racine, None, essai, jetons, False, str(e))
+                self._noter(racine, None, essai, jetons, False, str(e), ecartes)
                 raise ErreurAgent(f"{self.nom} : {e}") from None
+            ecartes.update(r.get("ecartes") or {})
+            if r["moteur"] != impose:
+                fautes_moteur = 0
             impose, jetons = r["moteur"], jetons + (r.get("jetons") or 0)
             try:
                 sortie = extraire_json(r["texte"])
@@ -403,17 +411,26 @@ class Agent:
                 if not (r["texte"] or "").strip():  # réflexion qui a mangé toute la place de réponse (Groq gpt-oss)
                     erreurs[0] += " (réponse vide : écris directement le JSON, sans longue réflexion)"
             if not erreurs:
-                self._noter(racine, r, essai, jetons, True)
+                self._noter(racine, r, essai, jetons, True, ecartes=ecartes)
                 return {"sortie": sortie, "moteur": r["moteur"], "modele": r.get("modele"), "famille": r.get("famille"),
                         "essais": essai, "jetons": jetons}
+            fautes_moteur += 1
+            if demander is moteur.demander:  # vrai moteur : la panne compte pour sa santé
+                moteur.signaler_echec(r["moteur"], erreurs[0])
+            # Pas de JSON du tout, ou 2e réponse hors schéma du même moteur : on change de moteur (demande d'origine).
+            if erreurs[0].startswith("JSON illisible") or fautes_moteur >= 2:
+                ecartes[r["moteur"]] = f"réponse inutilisable : {erreurs[0][:150]}"
+                evites.append(r["moteur"])
+                msgs, impose, fautes_moteur = depart, None, 0
+                continue
             # Réponse fautive renvoyée en court (2026-12-14) : un nouvel essai ne doit pas dépasser la limite du moteur.
             msgs = msgs + [{"role": "assistant", "content": r["texte"][:1200]},
                            {"role": "user", "content": "Ta réponse n'est pas conforme au schéma :\n- " + "\n- ".join(erreurs[:15])
                             + "\nRenvoie uniquement le JSON corrigé."}]
-        self._noter(racine, r, ESSAIS, jetons, False, "; ".join(erreurs[:5]))
+        self._noter(racine, r, ESSAIS, jetons, False, "; ".join(erreurs[:5]), ecartes)
         raise ErreurAgent(f"{self.nom} : réponse non conforme après {ESSAIS} essais : {'; '.join(erreurs[:5])}")
 
-    def _noter(self, racine, r, essais, jetons, reussi, erreur=None):
+    def _noter(self, racine, r, essais, jetons, reussi, erreur=None, ecartes=None):
         f = Path(racine) / JOURNAL
         f.parent.mkdir(parents=True, exist_ok=True)
         ligne = {"date": datetime.now(timezone.utc).isoformat(timespec="seconds"), "agent": self.nom, "fonction": self.fonction,
@@ -421,5 +438,7 @@ class Agent:
                  "reussi": reussi}
         if erreur:
             ligne["erreur"] = erreur[:300]
+        if ecartes:  # pourquoi les autres moteurs n'ont pas servi (Aiguilleur, 2026-12-14)
+            ligne["ecartes"] = {k: str(v)[:160] for k, v in ecartes.items()}
         with f.open("a", encoding="utf-8", newline="\n") as s:
             s.write(json.dumps(ligne, ensure_ascii=False) + "\n")

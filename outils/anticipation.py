@@ -7,6 +7,8 @@
 2. Classement : les raisons passées (journal + brouillons) sont rangées par type, avec leur fréquence.
 3. Simulation : pour chaque brouillon abandonné aux contrôleurs, la réparation (chaine_fiche.reparer) puis le
    Validateur sont rejoués sur la fiche, sans IA ; tout ce qui bloquerait encore est signalé « NON RÉPARABLE ».
+4. Aiguillage (2026-12-14) : pour chaque agent, les moteurs qui le prendraient maintenant (quotas, pauses, santé,
+   familles interdites, taille des paquets) : `--quotas etat.json --cles A,B` pour rejouer l'état de la branche travail.
 Code de sortie 1 s'il reste un blocage non réparable : il faut le corriger avant de relancer.
 """
 import copy
@@ -110,12 +112,77 @@ def rapport(dossier, racine=RACINE):
     return "\n".join(lignes), bloque
 
 
+# --- Simulation de l'Aiguilleur (2026-12-14, après l'essai n°11 : ÉCHO envoyée sur un moteur qui rendait du vide) ---
+# Pour chaque agent de la chaîne : quels moteurs le prendraient MAINTENANT (quotas, pauses, santé, familles interdites,
+# taille des paquets), dans quel ordre. Aucun appel d'IA.
+SCENARIO = [  # (agent, critique, sujet, exclure la famille de, vision)
+    ("ARGOS (sources)", False, None, None, False),
+    ("THÉMIS (rang des sources)", True, None, None, False),
+    ("ARIANE (faits)", False, None, None, False),
+    ("ÉCHO (traduction)", True, None, "ARIANE", False),
+    ("CADMOS (rédaction)", False, None, None, False),
+    ("ÉCHO (accroche)", True, None, "CADMOS", False),
+    ("ALÉTHEIA (vérification)", True, None, "CADMOS", False),
+    ("LYNCÉE (anomalies)", True, None, "CADMOS", False),
+    ("ASCLÉPIOS (bien-être)", True, "sante", "CADMOS", False),
+    ("HÉLIOS (photos)", False, None, None, True),
+]
+
+
+def simuler_aiguillage(quotas=None, cles=()):
+    """Renvoie (lignes, bloque). quotas : état des quotas à utiliser (sinon celui du disque) ; cles : variables de clés
+    supposées présentes (secrets du dépôt)."""
+    import os
+    import moteur
+    if quotas is not None:
+        moteur.charger_quotas = lambda q=quotas: q
+    for c in cles:
+        os.environ.setdefault(c, "simulation")
+    cfg = moteur.charger_config()
+    marges, q = cfg["marges"], moteur.charger_quotas()
+    familles, lignes, bloque = {}, ["Aiguillage simulé (moteurs qui prendraient chaque agent maintenant, dans l'ordre) :"], False
+    for nom, critique, sujet, apres, vision in SCENARIO:
+        exclure = (familles[apres],) if apres and familles.get(apres) else ()
+        budget = moteur.budget_jetons(sujet, critique, exclure, vision)
+        ordre = moteur.trier_par_sante([m for m in cfg["moteurs"] if not m.get("dernier_recours")], q)
+        ok, refus = [], []
+        for m in ordre:
+            s = moteur.etat(q, m["nom"])
+            r = moteur.disponible(m, marges, s, sujet, critique, exclure, vision, moteur.estimation_moteur(s, budget))
+            if r:
+                refus.append(f"{m['nom']} ({r[:60]})")
+            else:
+                n = len(moteur.echecs_recents(s))
+                ok.append(m["nom"] + (" [secours]" if m.get("secours") else "") + (f" [{n} panne(s) récente(s)]" if n else ""))
+        cle = nom.split(" ")[0]
+        if ok:
+            familles.setdefault(cle, next(m.get("famille") for m in ordre if m["nom"] == ok[0].split(" ")[0]))
+        if not ok:
+            bloque = True
+            lignes.append(f"- {nom} : BLOCAGE, aucun moteur (paquets de {budget} jetons) ; écartés : " + "; ".join(refus))
+        else:
+            alerte = "  ⚠ seulement des moteurs de secours" if all("[secours]" in x for x in ok) else ""
+            lignes.append(f"- {nom} : paquets ≤ {budget} jetons → " + ", ".join(ok[:4]) + alerte)
+    return lignes, bloque
+
+
 def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
+    quotas, cles = None, ()
+    if "--quotas" in argv:  # état des quotas de la branche travail (git show origin/travail:etat/quotas.json > …)
+        i = argv.index("--quotas")
+        quotas = json.loads(Path(argv[i + 1]).read_text(encoding="utf-8"))
+        argv = argv[:i] + argv[i + 2:]
+    if "--cles" in argv:  # clés présentes dans les secrets du dépôt (gh secret list), séparées par des virgules
+        i = argv.index("--cles")
+        cles = tuple(c for c in argv[i + 1].split(",") if c)
+        argv = argv[:i] + argv[i + 2:]
     dossier = argv[0] if argv else RACINE / "etat" / "brouillons"
     texte, bloque = rapport(dossier)
     print(texte)
-    return 1 if bloque else 0
+    lignes, bloque_moteurs = simuler_aiguillage(quotas, cles)
+    print("\n" + "\n".join(lignes))
+    return 1 if bloque or bloque_moteurs else 0
 
 
 if __name__ == "__main__":

@@ -165,6 +165,8 @@
       "url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions",
       "cle_env": "CLOUDFLARE_API_TOKEN",
       "modele": "@cf/zai-org/glm-4.7-flash",
+      "parametres": {"chat_template_kwargs": {"enable_thinking": false}},
+      "_note_parametres": "2026-12-14 (essai n°11) : réflexion activée par défaut = 3 réponses vides pour ÉCHO ; coupée par chat_template_kwargs.enable_thinking=false (schéma d'entrée du modèle, developers.cloudflare.com/workers-ai/models/glm-4.7-flash/).",
       "taille_b": 30,
       "sujets_interdits": [],
       "quota": {

@@ -17,6 +17,13 @@ Règles appliquées :
 - sujets interdits par moteur (Mistral : santé, maladies, légalité) ;
 - rôles critiques : jamais un modèle de moins de 9 milliards de paramètres ;
 - le PC (Ollama) seulement en dernier recours ;
+- réponse VIDE (modèle qui a passé toute sa place à réfléchir) = panne de ce moteur
+  pour cette question : on passe au moteur suivant (2026-12-14, essai n°11) ;
+- erreur passagère (5xx, coupure) : un seul nouvel essai après 5 s, puis moteur suivant ;
+- santé : chaque panne (vide, erreur, JSON illisible signalé par l'agent) est notée ;
+  un moteur qui a échoué 2 fois en 6 h passe APRÈS les moteurs sains (pas exclu) ;
+- chaque question rend la liste des moteurs écartés et pourquoi (« ecartes »),
+  écrite au journal des agents : on sait toujours pourquoi un moteur n'a pas servi ;
 - les clés viennent des variables d'environnement (Secrets GitHub ou .env),
   ne sont jamais écrites ni affichées.
 
@@ -73,7 +80,8 @@ def charger_quotas():
             semaine = {j: v for j, v in sorted(semaine.items())[-6:]}  # 6 jours passés + aujourd'hui = 7
             services[n] = {"pause_jusqu_a": s.get("pause_jusqu_a", 0),
                            "plafond_appris": s.get("plafond_appris"), "semaine": semaine,
-                           "facteur_jetons": s.get("facteur_jetons", 1.0)}
+                           "facteur_jetons": s.get("facteur_jetons", 1.0),
+                           "echecs": [e for e in s.get("echecs", []) if e[0] > time.time() - 86400]}
         q = {"jour": aujourd_hui(), "services": services}
     q.setdefault("services", {})
     return q
@@ -88,9 +96,41 @@ def etat(q, nom):
     s = q["services"].setdefault(nom, {})
     for k, v in (("requetes", 0), ("jetons", 0), ("minute", []), ("pause_jusqu_a", 0),
                  ("plafond_appris", None), ("echecs_429", 0), ("semaine", {}), ("jetons_minute", []),
-                 ("facteur_jetons", 1.0)):
+                 ("facteur_jetons", 1.0), ("echecs", [])):
         s.setdefault(k, v)
     return s
+
+
+SANTE_FENETRE_H = 6      # pannes comptées sur les 6 dernières heures
+SANTE_SEUIL = 2          # à partir de 2 pannes récentes, le moteur passe après les moteurs sains
+ATTENTE_PASSAGERE_S = 5  # erreur passagère (5xx, coupure) : un seul nouvel essai après 5 s
+PASSAGERES = (500, 502, 503, 504, None)
+
+
+def echecs_recents(s, maintenant=None):
+    limite = (maintenant or time.time()) - SANTE_FENETRE_H * 3600
+    return [e for e in s.get("echecs", []) if e[0] > limite]
+
+
+def noter_echec(s, motif):
+    s["echecs"] = (echecs_recents(s) + [[time.time(), str(motif)[:120]]])[-20:]
+
+
+def signaler_echec(nom, motif):
+    """Appelé par un agent quand la réponse d'un moteur est inutilisable (JSON illisible…) : la panne compte pour sa santé."""
+    q = charger_quotas()
+    noter_echec(etat(q, nom), motif)
+    sauver_quotas(q)
+
+
+def en_forme(s):
+    return len(echecs_recents(s)) < SANTE_SEUIL
+
+
+def trier_par_sante(moteurs, q):
+    """Ordre de config/moteurs.json gardé, mais les moteurs en mauvaise santé passent après les autres."""
+    return ([m for m in moteurs if en_forme(etat(q, m["nom"]))]
+            + [m for m in moteurs if not en_forme(etat(q, m["nom"]))])
 
 
 FACTEUR_MAX = 4.0  # correction maximale de l'estimation des jetons pour un moteur
@@ -151,10 +191,12 @@ def budget_jetons(sujet=None, critique=False, exclure_familles=(), vision=False)
     moteur à limite connue = BUDGET_DEFAUT. Un agent dont la demande dépasse ce budget l'envoie en petits paquets."""
     cfg = charger_config()
     marges, q = cfg["marges"], charger_quotas()
+    dispo = [m for m in cfg["moteurs"] if not m.get("dernier_recours")
+             and not disponible(m, marges, etat(q, m["nom"]), sujet, critique, exclure_familles, vision, 0)]
+    # Les moteurs en mauvaise santé ne fixent pas la taille des paquets (sinon paquets trop gros pour ceux qui marchent).
+    sains = [m for m in dispo if en_forme(etat(q, m["nom"]))] or dispo
     connus = []
-    for m in cfg["moteurs"]:
-        if m.get("dernier_recours") or disponible(m, marges, etat(q, m["nom"]), sujet, critique, exclure_familles, vision, 0):
-            continue
+    for m in sains:
         pt = plafond_jetons(m, marges)
         if pt:  # limite exprimée dans NOTRE estimation (facteur appris après un 413)
             connus.append(int(pt / etat(q, m["nom"]).get("facteur_jetons", 1.0)))
@@ -242,12 +284,18 @@ def appeler(moteur, messages, max_jetons, temperature, delai_max=120):
     except (urllib.error.URLError, TimeoutError, OSError) as e:
         raise ErreurMoteur(f"injoignable : {e}")
     try:
-        texte = rep["choices"][0]["message"]["content"]
+        choix = rep["choices"][0]
+        texte = choix["message"]["content"]
     except (KeyError, IndexError, TypeError):
         raise ErreurMoteur("réponse illisible : " + json.dumps(rep)[:300])
     # Certains modèles (Gemma) écrivent leur réflexion avant la réponse : elle est retirée.
     texte = re.sub(r"<(thought|think)>.*?</\1>", "", texte or "", flags=re.S).strip()
-    jetons = (rep.get("usage") or {}).get("total_tokens", 0)
+    usage = rep.get("usage") or {}
+    jetons = usage.get("total_tokens", 0)
+    if not texte:  # 2026-12-14 (essai n°11) : réflexion qui a mangé toute la place = panne, pas une réponse
+        reflexion = (usage.get("completion_tokens_details") or {}).get("reasoning_tokens")
+        raise ErreurMoteur(f"réponse vide (fin : {choix.get('finish_reason')}, jetons de réflexion : {reflexion}, "
+                           f"{jetons} jetons en tout)", code="vide")
     return texte, jetons, limites
 
 
@@ -266,7 +314,7 @@ def lister_modeles(moteur):
 
 
 def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=0.3,
-             moteur_impose=None, journal=print, exclure_familles=(), vision=False):
+             moteur_impose=None, journal=print, exclure_familles=(), vision=False, exclure_moteurs=()):
     """Pose la question au premier moteur disponible.
 
     messages : liste {"role", "content"} (contenu PUBLIC uniquement).
@@ -276,7 +324,8 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                     changement au milieu d'une fiche) ; s'il échoue, AucunMoteur.
     vision : la question contient des images (seuls les moteurs marqués "vision" dans la configuration).
     exclure_familles : contrôle croisé (règle 3.8) : familles de modèle interdites pour cette question.
-    Renvoie {"texte", "moteur", "modele", "famille", "jetons"}.
+    exclure_moteurs : moteurs à ne pas reprendre (l'agent vient d'en recevoir une réponse inutilisable).
+    Renvoie {"texte", "moteur", "modele", "famille", "jetons", "ecartes"} (ecartes = {moteur: raison}).
     """
     cfg = charger_config()
     marges = cfg["marges"]
@@ -284,7 +333,7 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     moteurs = cfg["moteurs"]
     if moteur_impose:
         moteurs = [m for m in moteurs if m["nom"] == moteur_impose]
-    en_ligne = [m for m in moteurs if not m.get("dernier_recours")]
+    en_ligne = trier_par_sante([m for m in moteurs if not m.get("dernier_recours")], q)
     recours = [m for m in moteurs if m.get("dernier_recours")]
     raisons = {}
     base = estimer_jetons(messages, max_jetons)
@@ -292,10 +341,12 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
         nom = moteur["nom"]
         s = etat(q, nom)
         estimation = estimation_moteur(s, base)
-        raison = disponible(moteur, marges, s, sujet, critique, exclure_familles, vision, estimation)
+        raison = "écarté par l'agent (réponse inutilisable juste avant)" if nom in exclure_moteurs else \
+            disponible(moteur, marges, s, sujet, critique, exclure_familles, vision, estimation)
         if raison:
             raisons[nom] = raison
             continue
+        passagere_deja = False
         for essai, attente in enumerate(marges["attentes_429_s"] + [None]):
             attendre_debit(moteur, marges, s, estimation)
             s["minute"].append(time.time())
@@ -309,6 +360,11 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                     journal(f"[aiguilleur] {nom} : trop de requêtes, nouvel essai dans {attente} s")
                     time.sleep(attente)
                     continue
+                if e.code in PASSAGERES and not passagere_deja and not moteur.get("dernier_recours"):
+                    passagere_deja = True
+                    journal(f"[aiguilleur] {nom} : raté passager ({str(e)[:80]}), nouvel essai dans {ATTENTE_PASSAGERE_S} s")
+                    time.sleep(ATTENTE_PASSAGERE_S)
+                    continue
                 if e.code == 429:
                     s["pause_jusqu_a"] = time.time() + marges["pause_apres_429_h"] * 3600
                     constatee = e.limite or s["requetes"]
@@ -319,6 +375,9 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                     raisons[nom] = f"requête trop longue (HTTP 413, ~{estimation} jetons estimés) : estimation × {f} désormais"
                 else:
                     raisons[nom] = str(e)[:200]
+                if e.code != 413:  # un 413 n'est pas une panne : la question était trop longue pour lui
+                    noter_echec(s, raisons[nom])
+                journal(f"[aiguilleur] {nom} écarté : {raisons[nom][:150]}")
                 sauver_quotas(q)
                 break
             s["jetons"] += jetons
@@ -326,8 +385,13 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                 s["jetons_minute"][-1][1] = jetons
             s["echecs_429"] = 0
             sauver_quotas(q)
-            return {"texte": texte, "moteur": nom, "modele": moteur["modele"], "famille": moteur.get("famille"), "jetons": jetons}
-    raise AucunMoteur("aucun moteur disponible : " + "; ".join(f"{k} = {v}" for k, v in raisons.items()))
+            return {"texte": texte, "moteur": nom, "modele": moteur["modele"], "famille": moteur.get("famille"), "jetons": jetons,
+                    "ecartes": dict(raisons)}
+        else:
+            continue  # toutes les attentes 429 épuisées sans réponse : moteur suivant
+    e = AucunMoteur("aucun moteur disponible : " + "; ".join(f"{k} = {v}" for k, v in raisons.items()))
+    e.raisons = dict(raisons)
+    raise e
 
 
 ATTENTE_RETEST_S = 30
@@ -338,7 +402,8 @@ def tester(alerte=False):
     (test hebdomadaire, résilience 2026-12-14), code 1 dès qu'un moteur actif muni de sa clé ne répond plus : l'échec
     du flux GitHub envoie alors un courriel au propriétaire (le moteur « pc », dernier recours local, est ignoré)."""
     cfg = charger_config()
-    question = [{"role": "user", "content": "Réponds uniquement par le mot : OK"}]
+    # Vraie petite tâche JSON (2026-12-14) : un moteur qui « réfléchit » sans rien rendre est repéré ici, pas en pleine chaîne.
+    question = [{"role": "user", "content": 'Réponds uniquement avec ce JSON, sans rien d\'autre : {"ok": true}'}]
     ok = 0
     tombes, familles_ok = [], set()
     for m in cfg["moteurs"]:
@@ -352,7 +417,7 @@ def tester(alerte=False):
         try:
             debut = time.time()
             try:
-                texte, jetons, limites = appeler(m, question, 300, 0, delai_max=60)
+                texte, jetons, limites = appeler(m, question, 600, 0, delai_max=60)
             except ErreurMoteur as e:
                 # Raté passager (surcharge 429/503, coupure) : une seconde chance avant d'alerter.
                 if m.get("dernier_recours") or not (alerte and (e.code in (429, 500, 502, 503, 504) or e.code is None)):
@@ -360,7 +425,9 @@ def tester(alerte=False):
                 print(f"- {m['nom']} : raté passager ({str(e)[:80]}), nouvel essai dans 30 s")
                 time.sleep(ATTENTE_RETEST_S)
                 debut = time.time()
-                texte, jetons, limites = appeler(m, question, 300, 0, delai_max=60)
+                texte, jetons, limites = appeler(m, question, 600, 0, delai_max=60)
+            if '"ok"' not in texte.replace(" ", "").lower():
+                raise ErreurMoteur(f"réponse hors consigne : « {texte.strip()[:80]} »", code="hors-consigne")
             print(f"- {m['nom']} ({m['modele']}) : OK en {time.time() - debut:.1f} s, réponse « {texte.strip()[:40]} », {jetons} jetons")
             if limites:
                 print("    limites annoncées : " + ", ".join(f"{k}={v}" for k, v in sorted(limites.items())))
