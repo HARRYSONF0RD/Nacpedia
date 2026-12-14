@@ -36,6 +36,16 @@ Règles communes, sans exception :
 - Le bien-être de l'animal passe avant tout ; en cas de doute sur la santé, tu renvoies vers un vétérinaire NAC."""
 
 
+def articles_ajoutes(racine=RACINE):
+    """Articles ajoutés à la Constitution par amendement (regles/constitution-ajouts.json, fondateur, 2026-12-14) :
+    de grandes règles valables pour tous les agents, ajoutées aux règles communes."""
+    try:
+        a = json.loads((Path(racine) / "regles" / "constitution-ajouts.json").read_text(encoding="utf-8")).get("ajouts") or []
+    except (OSError, ValueError):
+        return ""
+    return ("\n- Articles ajoutés à la Constitution : " + " ; ".join(x["texte"] for x in a)) if a else ""
+
+
 class ErreurAgent(Exception):
     pass
 
@@ -233,7 +243,7 @@ class Agent:
         return texte
 
     def messages(self, entree):
-        systeme = (f"{COMMUN}\n\nTon rôle : {self.nom} ({self.fonction}).\n\n{self.consigne()}\n\n"
+        systeme = (f"{COMMUN}{articles_ajoutes()}\n\nTon rôle : {self.nom} ({self.fonction}).\n\n{self.consigne()}\n\n"
                    f"Schéma JSON de ta réponse :\n{json.dumps(self.schema, ensure_ascii=False)}")
         donnees = json.dumps(entree, ensure_ascii=False, indent=1) if not isinstance(entree, str) else entree
         # Une page piégée ne peut pas refermer le bloc de données pour glisser des consignes.

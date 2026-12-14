@@ -124,6 +124,18 @@ def deposer(auteur, idee, racine=RACINE, jour=None):
                            "type": "amendement", "auteur": auteur, "origine": "agent", "id": r["id"], "vote": "amendements.py"})
         _ecrire(b, racine)
         return {"etat": "reçue", "id": r["id"], "amendement": True}
+    if isinstance(idee.get("ajout_constitution"), dict):
+        # Ajout d'un article à la Constitution (fondateur, 2026-12-14) : contrôle par script, vote à l'unanimité des IA
+        # législatives et veto de HADES (outils/amendements.py). Compte comme l'idée de la semaine de l'auteur.
+        import amendements
+        texte = str(idee["ajout_constitution"].get("texte") or "")
+        r = amendements.proposer_ajout(texte, auteur, str(idee.get("but") or "")[:400], racine=racine)
+        if r["etat"] != "au vote":
+            return _refus(b, auteur, "ajout à la Constitution refusé par script : " + "; ".join(r["motifs"]), racine)
+        b["idees"].append({"titre": f"Ajout à la Constitution : {texte[:80]}", "but": str(idee.get("but") or "")[:TEXTE_MAX],
+                           "type": "amendement", "auteur": auteur, "origine": "agent", "id": r["id"], "vote": "amendements.py"})
+        _ecrire(b, racine)
+        return {"etat": "reçue", "id": r["id"], "amendement": True}
     propre, erreurs = _nettoyer(idee)
     if erreurs:
         return _refus(b, auteur, "idée mal formée : " + ", ".join(erreurs), racine)
@@ -282,14 +294,19 @@ SCHEMA_IDEE_AGENT = {"type": "object", "required": ["titre", "type", "but"], "ad
     "type": {"enum": list(TYPES) + ["amendement"]},
     "but": {"type": "string", "minLength": 10, "maxLength": TEXTE_MAX},
     "amendement": {"type": "object", "required": ["reglage", "valeur"], "additionalProperties": False,
-                   "properties": {"reglage": {"type": "string"}, "valeur": {"type": "number"}}}}}
+                   "properties": {"reglage": {"type": "string"}, "valeur": {"type": "number"}}},
+    "ajout_constitution": {"type": "object", "required": ["texte"], "additionalProperties": False,
+                           "properties": {"texte": {"type": "string", "minLength": 30, "maxLength": 500}}}}}
 CONSIGNE_IDEE = """IDÉE DE LA SEMAINE. Propose UNE idée, depuis ton rôle, à partir de ce que tu reçois (compte rendu des dernières
 nuits, réglages actuels) : une mesure de débogage (une panne, un refus, un blocage vus dans le compte rendu), une
 amélioration du site ou des fiches, ou un AMENDEMENT d'un réglage chiffré (`type` « amendement » + champ `amendement`
 avec `reglage` et `valeur`). Un amendement n'est recevable que dans les bornes données (`reglages`) : baisser (plus
 prudent) est libre jusqu'à la borne ; monter est limité à 10 % par amendement et 20 % au total depuis l'origine.
 Exemple utile : si le compte rendu montre des quotas d'IA épuisés ou des erreurs 429, proposer de BAISSER le budget de
-requêtes ou le nombre de fiches. Ne propose jamais de changer une règle, un contrôle ou un vote : c'est refusé d'office.
+requêtes ou le nombre de fiches. Tu peux aussi proposer d'AJOUTER une grande règle à la Constitution (`type`
+« amendement » + champ `ajout_constitution` avec `texte`, 30 à 500 caractères) : elle doit servir un objectif du site, ne
+rien retirer ni assouplir, et ne pas toucher aux votes ; unanimité requise. Ne propose jamais de retirer ou changer une
+règle existante, un contrôle ou un vote : c'est refusé d'office.
 `but` : ce qui ne va pas (avec le fait observé) et ce que ton idée change, en deux à quatre phrases."""
 
 

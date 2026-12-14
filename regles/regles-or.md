@@ -19,7 +19,7 @@ Nacpedia est une encyclopédie gratuite, en français, des animaux de compagnie 
 
 Une idée qui ne sert aucun objectif n'est pas proposée ; une idée qui en dessert un est refusée.
 
-**Modification** : cette Constitution ne peut être modifiée que par un vote unanime, et seulement par un **ajout** ; un ajout qui contredit l'un des objectifs ci-dessus est refusé. Rien ne peut en être retiré ni changé.
+**Modification** (par le système d'amendements, `outils/amendements.py`) : rien du texte d'origine ne peut être retiré. Les IA peuvent **ajouter** de grandes règles, sans limite de nombre, par vote unanime des IA législatives sans veto de HADES, après un essai de 14 jours (articles dans `regles/constitution-ajouts.json`) ; un ajout qui contredit un objectif ou une règle, ou qui empêche une IA de bien fonctionner, est refusé. Un réglage chiffré d'origine ne peut être **modifié** que par amendement, dans les pourcentages fixés par le fondateur (`config/amendements.json`).
 
 ## Règles d'or
 

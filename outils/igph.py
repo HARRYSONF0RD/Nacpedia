@@ -101,6 +101,7 @@ def _amendement_valide(commit, fichier, message, racine):
                 except ValueError:
                     return False
                 fichiers = {r.get("fichier") for r in (const.get("reglages") or {}).values()}
+                fichiers.add(amendements.AJOUTS)  # ajouts à la Constitution (fondateur, 2026-12-14) : un article de plus
                 if fichier in fichiers and amendements.amendement_valide(id_dem, avant, apres, dem, const, retour=retour):
                     return True
                 break
