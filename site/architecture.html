@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#3f5f4a">
+<script src="transition.js"></script>
+<title>Architecture du site — Nacpedia</title>
+<meta name="description" content="La carte de l'architecture de Nacpedia, lue directement dans le code à chaque publication : pages, scripts, agents IA, contrôles et flux automatiques, et qui dépend de quoi. La même carte sert à l'Architecte IA (DÉDALE).">
+<link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+@font-face{font-family:Newsreader;src:url(polices/newsreader-latin.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:Inter;src:url(polices/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--fond:#f4efe6;--fond2:#fbf8f2;--carte:#fbf8f2;--filet:#d6cdbb;--texte:#1d1a15;--doux:#5e564a;--or:#8a5a12;--vert:#3f5f4a;--rouge:#b5523d;--ombre:rgba(60,45,20,.16);
+  --page:#3f5f4a;--script:#7a5a12;--style:#6a4f86;--module:#2f6b80;--flux:#8a4b2a}
+@media (prefers-color-scheme:dark){:root{--fond:#151310;--fond2:#1d1a16;--carte:#1d1a16;--filet:#3a352c;--texte:#efe9dd;--doux:#b5ab9a;--or:#d9b26a;--vert:#7fae92;--rouge:#e08a74;--ombre:rgba(0,0,0,.45);
+  --page:#7fae92;--script:#d9b26a;--style:#b49be0;--module:#7cc0d6;--flux:#e0a07a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+a{color:var(--vert)}
+.nav-haut{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:14px 16px 0;font-size:.9rem}
+.nav-haut a{color:var(--doux);text-decoration:none;border:1px solid var(--filet);border-radius:999px;padding:6px 14px}
+.nav-droite{display:flex;gap:8px;flex-wrap:wrap}
+.nav-haut a:focus-visible{color:var(--texte);border-color:var(--vert);background:var(--fond2)}
+header{text-align:center;padding:34px 18px 4px}
+.sur{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--or);margin:0 0 8px}
+h1{font:600 clamp(1.9rem,4vw,2.6rem)/1.1 Newsreader,Georgia,serif;margin:0}
+.intro{max-width:760px;margin:12px auto 0;color:var(--doux)}
+main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
+.chiffres{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.chiffres li{border:1px solid var(--filet);border-radius:999px;padding:4px 12px;font-size:.85rem;color:var(--doux);background:var(--fond2)}
+.chiffres b{color:var(--texte)}
+.legende{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:12px 0 0;font-size:.8rem;color:var(--doux)}
+.legende span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:6px;vertical-align:-1px}
+.recherche{display:block;margin:20px auto 0;width:min(420px,100%);font:inherit;padding:9px 14px;border:1px solid var(--filet);border-radius:999px;background:var(--fond2);color:var(--texte)}
+.recherche:focus-visible{outline:2px solid var(--vert);outline-offset:2px}
+.blocs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin:22px 0 0}
+.bloc{background:var(--fond2);border:1px solid var(--filet);border-radius:16px;padding:14px 14px 16px}
+.bloc h2{font:600 1.1rem Newsreader,Georgia,serif;margin:0 0 2px}
+.bloc .nb{font-size:.78rem;color:var(--doux);margin:0 0 10px}
+.puces{display:flex;flex-wrap:wrap;gap:6px}
+.puce{font:500 .78rem Inter,system-ui,sans-serif;color:var(--texte);background:var(--carte);border:1px solid var(--filet);border-left:4px solid var(--c);border-radius:8px;padding:3px 8px;cursor:pointer}
+.puce:focus-visible{outline:2px solid var(--texte);outline-offset:2px}
+.puce[aria-pressed=true]{background:var(--c);color:var(--fond);border-color:var(--c)}
+.puce.revoir::after{content:" ⟳";color:var(--rouge)}
+.puce.cache{display:none}
+.puce.lie{box-shadow:0 0 0 2px var(--or)}
+.detail{position:sticky;bottom:0;margin:22px 0 0;background:var(--carte);border:1px solid var(--filet);border-top:4px solid var(--c,var(--vert));border-radius:16px;padding:16px 18px;box-shadow:0 -4px 18px var(--ombre);max-height:60vh;overflow:auto}
+.detail[hidden]{display:none}
+.detail h3{margin:0;font:600 1.2rem Newsreader,Georgia,serif;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.detail h3 button{font:inherit;font-size:.85rem;background:none;border:1px solid var(--filet);border-radius:999px;padding:2px 10px;color:var(--doux);cursor:pointer}
+.detail .type{font-size:.8rem;color:var(--doux);margin:2px 0 8px}
+.detail p{margin:6px 0}
+.detail .desc{border-left:3px solid var(--or);padding-left:10px}
+.detail .revoir{color:var(--rouge);font-size:.85rem}
+.detail dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 12px;margin:10px 0 0;font-size:.88rem}
+.detail dt{color:var(--doux)}
+.detail dd{margin:0;display:flex;flex-wrap:wrap;gap:5px}
+.liens-blocs{margin:30px 0 0}
+.liens-blocs h2{font:600 1.3rem Newsreader,Georgia,serif;text-align:center;margin:0 0 4px}
+.liens-blocs p.sous{text-align:center;color:var(--doux);font-size:.88rem;margin:0 0 12px}
+.liens-blocs ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 14px;font-size:.88rem}
+.liens-blocs li{border-bottom:1px dashed var(--filet);padding:4px 0;display:flex;justify-content:space-between;gap:8px}
+.vide{color:var(--doux);font-style:italic;text-align:center}
+@media (prefers-reduced-motion:no-preference){.detail:not([hidden]){animation:monte .25s ease-out}@keyframes monte{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<nav class="nav-haut" aria-label="Navigation">
+  <a href="./">← Retour à Nacpedia</a>
+  <span class="nav-droite"><a href="fonctionnement.html">Comment fonctionne ce site</a><a href="journal.html">Journal</a></span>
+</nav>
+<header>
+  <p class="sur">Nacpedia · architecture</p>
+  <h1>La carte du site</h1>
+  <p class="intro">Chaque pièce du site et du gouvernement d'IA, et qui dépend de quoi. Cette carte est <strong>lue directement dans le code</strong> par un programme sans IA à chaque publication : elle ne peut pas mentir sur la structure. Les descriptions sont écrites par <strong>DÉDALE, l'Architecte IA</strong>, après chaque modification du code ; il reçoit la même carte pour juger l'effet d'un changement avant de l'accepter. Cliquez sur un fichier pour voir son rôle et ses liens.</p>
+  <ul class="chiffres" id="chiffres"></ul>
+  <div class="legende"><span style="--c:var(--page)">page</span><span style="--c:var(--script)">script</span><span style="--c:var(--style)">style</span><span style="--c:var(--module)">module du gouvernement</span><span style="--c:var(--flux)">flux automatique</span><span style="--c:var(--rouge)">⟳ description à revoir</span></div>
+</header>
+<main>
+  <input class="recherche" id="recherche" type="search" placeholder="Chercher un fichier, un agent, un rôle…" aria-label="Chercher dans la carte">
+  <div class="blocs" id="blocs"><p class="vide">Chargement de la carte…</p></div>
+  <section class="detail" id="detail" hidden aria-live="polite"></section>
+  <section class="liens-blocs"><h2>Liens entre les blocs</h2><p class="sous">Combien de fichiers d'un bloc s'appuient sur un autre bloc.</p><ul id="liens"></ul></section>
+</main>
+<script src="architecture.js"></script>
+</body>
+</html>

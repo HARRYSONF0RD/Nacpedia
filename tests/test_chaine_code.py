@@ -293,7 +293,8 @@ class TestChaineCode(unittest.TestCase):
     def test_animation_sans_reduire(self):
         anim = avec({"chemin": "site/quiz.css", "action": "ecrire",
                      "contenu": "@keyframes pop { from { opacity: 0 } to { opacity: 1 } }\n.q { animation: pop 300ms; }\n"})
-        r = self.lancer(FausseIA([anim]))
+        plan = {**PLAN, "fichiers": PLAN["fichiers"] + [{"chemin": "site/quiz.css", "quoi": "le style"}]}
+        r = self.lancer(FausseIA([anim], plan=plan))
         self.assertTrue(any("prefers-reduced-motion" in x for x in r["raisons"]), r["raisons"])
 
     def test_sans_nouveau_test(self):
@@ -309,9 +310,38 @@ class TestChaineCode(unittest.TestCase):
     def test_page_trop_lourde(self):
         lourd = avec({"chemin": "site/journal.html", "action": "remplacer",
                       "remplacements": [{"ancien": "<h1>Journal</h1>", "nouveau": "<h1>Journal</h1>" + "<p>texte</p>" * 40}]})
-        r = self.lancer(FausseIA([lourd]))
+        plan = {**PLAN, "fichiers": PLAN["fichiers"] + [{"chemin": "site/journal.html", "quoi": "le texte"}]}
+        r = self.lancer(FausseIA([lourd], plan=plan))
         self.assertEqual(r["statut"], "retour_planning")
         self.assertTrue(any("journal.html" in x and "plus de 10" in x for x in r["raisons"]), r["raisons"])
+
+    # --- Carte de l'architecture (outils/carte.py) ---
+
+    def test_fichier_hors_plan(self):
+        hors = avec({"chemin": "site/journal.html", "action": "remplacer",
+                     "remplacements": [{"ancien": "<h1>Journal</h1>", "nouveau": "<h1>Le journal</h1>"}]})
+        r = self.lancer(FausseIA([hors]))
+        self.assertEqual(r["statut"], "retour_planning")
+        self.assertTrue(any("non prévu par le plan" in x and "site/journal.html" in x for x in r["raisons"]), r["raisons"])
+
+    def test_hors_plan_exceptions(self):
+        chg = {"site/quiz.html": 1, "site/sw.js": 1, "site/transition.js": 1, "tests/test_chantier_quiz.py": 1,
+               "site/architecture-descriptions.json": 1, "site/index.html": 1, "site/app.js": 1}
+        self.assertEqual(cc.hors_plan(PLAN, chg), ["site/app.js"])
+
+    def test_dedale_met_la_carte_a_jour(self):
+        relecture = {"decision": "accord", "raisons": [], "descriptions": [
+            {"chemin": "site/quiz.html", "texte": "Page du quiz pour débutants, reliée au portail."},
+            {"chemin": "site/journal.html", "texte": "Fichier non modifié : description ignorée."}]}
+        ia = FausseIA([BON], relecture=relecture)
+        r = self.lancer(ia)
+        self.assertEqual(r["statut"], "pret_essai", r["raisons"])
+        self.assertEqual(r["essais"][-1]["descriptions"], ["site/quiz.html"])
+        self.assertIn("site/quiz.html", r["essais"][-1]["impact"])
+        self.assertIn("site/architecture-descriptions.json", self.fichiers_branche())
+        desc = json.loads(git(["show", "chantier/quiz:site/architecture-descriptions.json"], self.racine))
+        self.assertEqual(desc["site/quiz.html"]["par"], "DÉDALE")
+        self.assertNotIn("site/journal.html", desc)
 
     # --- Relecture et contrôle croisé ---
 

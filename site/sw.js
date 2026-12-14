@@ -16,13 +16,13 @@ const PHOTO = /^(photos|vignettes)\//;
 // Pages vivantes (journal « Qui a fait quoi », bilan de la nuit) et leurs fichiers propres : réseau d'abord, copie de
 // l'appareil seulement hors ligne. Sans cela, un téléphone gardait l'ancienne mise en page jusqu'au clic sur
 // « Mettre à jour » alors que les données, elles, étaient récentes (2026-12-14).
-const VIVANT = /^(journal|bilan-nuit)(\.html)?$|^conseil\.(js|css)$/;
+const VIVANT = /^(journal|bilan-nuit|architecture)(\.html)?$|^conseil\.(js|css)$|^architecture\.(js|json)$/;
 
 // Coque complète du site (toutes les pages et leurs scripts / styles) stockée dès l'installation de cette version :
 // sans cela seules les pages déjà visitées s'ouvriraient hors connexion.
 // Liste à tenir à jour si une page / un script / une feuille de style est ajouté.
 const COQUE_COMPLETE = ['./', 'theme.js', 'deroulants.js', 'index.html', 'wiki-eau-douce.html', 'wiki-reptiles.html',
-  'wiki-amphibiens.html', 'wiki-invertebres.html', 'wiki-mammiferes.html', 'wiki-oiseaux.html', 'fonctionnement.html', 'journal.html', 'bilan-nuit.html', 'journal-charte.json', 'journal-actions.json', 'journal-flux.json', 'conseil.js', 'conseil.css', 'app.js', 'beta.js', 'portail.js', 'transition.js', 'pwa.js', 'diaporama.js', 'diaporama.css',
+  'wiki-amphibiens.html', 'wiki-invertebres.html', 'wiki-mammiferes.html', 'wiki-oiseaux.html', 'fonctionnement.html', 'journal.html', 'bilan-nuit.html', 'architecture.html', 'architecture.js', 'architecture.json', 'journal-charte.json', 'journal-actions.json', 'journal-flux.json', 'conseil.js', 'conseil.css', 'app.js', 'beta.js', 'portail.js', 'transition.js', 'pwa.js', 'diaporama.js', 'diaporama.css',
   'style.css', 'style-portail.css', 'portail.css', 'habillage-wiki.css', 'manifest.webmanifest', 'pwa/apple-touch-icon.png', 'pwa/favicon-32.png',
   'pwa/icon-192.png', 'pwa/icon-512.png', 'polices/inter-latin.woff2', 'polices/inter-latin-ext.woff2', 'polices/newsreader-latin.woff2',
   'polices/newsreader-latin-ext.woff2', 'images/Apistogramma-cacatuoides-couple.jpg', 'images/terrario-portail.jpg', 'images/portail-mammiferes.jpg',

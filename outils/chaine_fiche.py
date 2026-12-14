@@ -177,7 +177,7 @@ def _retirer(fiche, chemin):
     (fiche.get("preuves") or {}).pop(chemin, None)
 
 
-def voter_doutes(fiche, fichier, appuis, faits, pages, doutes, famille_redacteur=None, racine=RACINE, **k):
+def voter_doutes(fiche, fichier, appuis, faits, pages, doutes, famille_redacteur=None, racine=RACINE, detail=None, **k):
     """Champs juste sous le seuil (affaiblir) : votés ensemble par le Sénat (fondateur, 2026-12-14).
     oui = gardé, vote écrit sur ses sources ; non = « Non précisé », noté pour le conseil des idées ;
     attente = renvoyé pour que la chaîne mette la fiche en attente. Renvoie (résultats {champ: issue}, en attente)."""
@@ -191,6 +191,11 @@ def voter_doutes(fiche, fichier, appuis, faits, pages, doutes, famille_redacteur
     for d in doutes:
         c, r = d["champ"], res.get(d["champ"]) or {"issue": "attente", "raison": "pas de résultat"}
         issues[c] = r["issue"]
+        if detail is not None:  # 2026-12-14 (essai n°14) : qui a voté quoi, et pourquoi un vote n'a pas compté
+            detail[c] = {"issue": r["issue"], "raison": r.get("raison"),
+                         "votes": [{k2: (str(v.get(k2))[:160] if k2 == "citation" else v.get(k2))
+                                    for k2 in ("senateur", "famille", "vote", "valide", "motif", "citation") if v.get(k2) is not None}
+                                   for v in r.get("votes") or []]}
         if r["issue"] == "oui":
             senat.marquer_sources(fiche, c, (fiche.get("preuves") or {}).get(c) or [], r)
         elif r["issue"] == "non":
@@ -792,8 +797,11 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["etapes"]["manques"] = manques
         # 5 ter bis. Champs juste sous le seuil : vote du Sénat (fondateur, 2026-12-14) ; sans quota = attente
         if doutes:
-            issues, en_attente = voter_doutes(fiche, fichier, appuis, ex["acceptes"], pages, doutes, red["famille"], **k)
+            detail = {}
+            issues, en_attente = voter_doutes(fiche, fichier, appuis, ex["acceptes"], pages, doutes, red["famille"],
+                                              detail=detail, **k)
             rapport["etapes"]["senat"] = issues
+            rapport["etapes"]["senat_detail"] = detail
             if en_attente:
                 return fin("attente", "senat", [f"Sénat : {x}" for x in en_attente])
         # 5 quater. Accroche (fondateur, 2026-12-14) : écrite par ÉCHO avec les anecdotes d'ARIANE, sinon avec les champs

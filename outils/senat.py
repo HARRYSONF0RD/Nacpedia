@@ -21,6 +21,7 @@ Usages : l'accroche écrite par ÉCHO, et tout champ d'entretien en doute (chain
 
 Le script ne juge jamais à la place des sénateurs : il vérifie seulement les citations et compte les voix.
 """
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -94,8 +95,18 @@ def passages(faits, pages):
 
 
 def cite(citation, textes):
+    """La citation figure-t-elle dans la page ? Même tolérance que les extraits d'ARIANE (espaces,
+    guillemets, tirets ; 10 signes au moins) ; une citation coupée par « … » est acceptée si CHAQUE morceau d'au moins 10 signes
+    figure dans le même passage (2026-12-14, essai n°14 : votes refusés pour une coupure ou une espace)."""
     c = web.normaliser(citation or "")
-    return len(c) >= 10 and any(c in web.normaliser(t) for t in textes)
+    if len(c) < 10:
+        return False
+    morceaux = [m.strip(" .,;:") for m in re.split(r"\.\.\.|…|\[\.\.\.\]", citation or "")]
+    morceaux = [m for m in morceaux if len(web.normaliser(m)) >= 10] or [citation]
+    def present(m, texte):
+        e, x = web.normaliser(m), web.normaliser(texte)
+        return e in x or re.sub(r"\s+", "", e) in re.sub(r"\s+", "", x)
+    return any(all(present(m, t) for m in morceaux) for t in textes)
 
 
 def _seance(items, pages, famille_redacteur, k):
@@ -120,10 +131,12 @@ def _seance(items, pages, famille_redacteur, k):
     votes = {c: [] for c in textes}
     i = 0
 
-    def sieger(fam, champs_a_voter):
+    def sieger(fam, champs_a_voter, rappel=None):
         """Un sénateur de la famille fam vote sur champs_a_voter. Renvoie False si la famille est indisponible."""
         nonlocal i
         sous = {"champs": [c for c in champs if c["champ"] in champs_a_voter]}
+        if rappel:
+            sous["rappel"] = rappel
         agent = Agent("senateur", f"SÉNATEUR {i + 1}", SENATEUR, consigne=CONSIGNE_SENATEUR, critique=True,
                       max_jetons=300 + 350 * len(sous["champs"]))
         try:
@@ -147,6 +160,21 @@ def _seance(items, pages, famille_redacteur, k):
         for c in champs_a_voter:
             if c not in vus:
                 votes[c].append({"senateur": i, "famille": r.get("famille"), "valide": False, "motif": "pas de vote sur ce champ"})
+        # Seconde chance (2026-12-14, essai n°14) : citation introuvable = le MÊME sénateur revote une fois ces champs,
+        # avec la consigne de copier le passage mot pour mot ; son vote invalide est remplacé s'il cite juste.
+        if not rappel:
+            fautifs = [c for c in champs_a_voter if votes[c] and votes[c][-1].get("senateur") == i
+                       and not votes[c][-1]["valide"] and votes[c][-1].get("motif") == "citation introuvable dans la page"]
+            if fautifs:
+                avant = {c: votes[c].pop() for c in fautifs}
+                siege = i
+                i -= 1  # même sénateur, même numéro
+                sieger(fam, fautifs, rappel="Ta citation précédente est introuvable dans les passages : copie MOT POUR MOT "
+                                            "une phrase des passages_de_la_page (sans la traduire ni la résumer).")
+                i = siege
+                for c in fautifs:  # toujours pas valable : on garde le premier vote (trace), pas deux votes du même sénateur
+                    if not votes[c][-1]["valide"]:
+                        votes[c][-1] = {**avant[c], "motif": avant[c]["motif"] + " (seconde chance sans succès)"}
         return True
 
     restantes = list(candidates)

@@ -19,7 +19,7 @@
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   },
   "2026-W51": {
-   "en_plus": 7,
+   "en_plus": 8,
    "raison": "Décision du fondateur du 2026-12-14 : « règle les problèmes et on relance la chaîne » (phase de débogage).",
    "decisions_supplementaires": [
     "Phase de débogage (fondateur, 2026-12-14) : 9e essai de Badis badis après le découpage d'ÉCHO en petits lots (8 faits par requête, sous la limite de Groq).",
@@ -27,7 +27,8 @@
     "Phase de débogage (fondateur, 2026-12-14, soir : « si tout est bon on lance la chaîne ») : 11e essai de Badis badis après reasoning_effort bas pour Groq, accroche décidée avant les contrôleurs (Sénat si doute), tags contestés réparables et 413 = moteur suivant.",
     "Phase de débogage (fondateur, 2026-12-14, soir : « fais les 3 corrections et améliore énormément l'aiguilleur », puis « lance le simulateur … puis relance la chaîne ») : 12e essai de Badis badis après l'Aiguilleur amélioré (réponse vide = moteur suivant, santé des moteurs, raisons écartées au journal) et la réflexion de cf-glm coupée.",
     "Phase de débogage (fondateur, 2026-12-14, soir) : 13e essai de Badis badis après la découpe en paquets rétablie en session réelle et les identifiants FB/FP/AA/G acceptés pour CADMOS ; budget de la nuit porté à 80 requêtes.",
-    "Phase de débogage (fondateur, 2026-12-14, soir : corriger, lancer le simulateur, puis relancer la chaîne) : 14e essai de Badis badis après le sénateur de remplacement pour un vote invalide et la réflexion de cf-qwen coupée."
+    "Phase de débogage (fondateur, 2026-12-14, soir : corriger, lancer le simulateur, puis relancer la chaîne) : 14e essai de Badis badis après le sénateur de remplacement pour un vote invalide et la réflexion de cf-qwen coupée.",
+    "Phase de débogage (fondateur, 2026-12-14, soir) : 15e essai de Badis badis après les corrections du Sénat (citations tolérantes, seconde chance d'un sénateur, détail des votes)."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   }

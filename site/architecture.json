@@ -1,0 +1,1924 @@
+{
+ "genere_le": "2026-12-14T20:21:36+00:00",
+ "blocs": {
+  "Aiguilleur (moteurs d'IA)": [
+   "outils/agent.py",
+   "outils/moteur.py",
+   "outils/votants.py"
+  ],
+  "Chaîne des fiches": [
+   "outils/agents.py",
+   "outils/anticipation.py",
+   "outils/apis.py",
+   "outils/chaine_fiche.py",
+   "outils/controleurs.py",
+   "outils/iris.py",
+   "outils/langue.py",
+   "outils/photographe.py",
+   "outils/photos.py",
+   "outils/senat.py",
+   "outils/sources.py",
+   "outils/validateur.py",
+   "outils/web.py"
+  ],
+  "Chaîne du code": [
+   "outils/carte.py",
+   "outils/chaine_code.py",
+   "outils/reperage_code.py"
+  ],
+  "Flux automatiques (GitHub)": [
+   ".github/workflows/affichage.yml",
+   ".github/workflows/coffre-fort.yml",
+   ".github/workflows/compte-rendu.yml",
+   ".github/workflows/filtre.yml",
+   ".github/workflows/miroir-gitlab.yml",
+   ".github/workflows/pages.yml",
+   ".github/workflows/rapport.yml",
+   ".github/workflows/sante.yml",
+   ".github/workflows/session-nuit.yml",
+   ".github/workflows/stats.yml",
+   ".github/workflows/test-moteurs.yml",
+   ".github/workflows/test-outils-web.yml",
+   ".github/workflows/vote-sources.yml"
+  ],
+  "Gouvernement et décisions": [
+   "outils/amendements.py",
+   "outils/chevauchements.py",
+   "outils/coherence.py",
+   "outils/com.py",
+   "outils/conseil.py",
+   "outils/decideurs.py",
+   "outils/envoi_com.py",
+   "outils/gaia.py",
+   "outils/pheme.py",
+   "outils/planning.py",
+   "outils/retour.py",
+   "outils/seance.py",
+   "outils/session.py"
+  ],
+  "Publication et suivi": [
+   "outils/indexation.py",
+   "outils/journal_nuits.py",
+   "outils/publieur.py",
+   "outils/rapport.py",
+   "outils/reprise.py",
+   "outils/stats.py"
+  ],
+  "Site public": [
+   "site/app.js",
+   "site/architecture.html",
+   "site/architecture.js",
+   "site/beta.js",
+   "site/bilan-nuit.html",
+   "site/conseil.css",
+   "site/conseil.js",
+   "site/deroulants.js",
+   "site/diaporama.css",
+   "site/diaporama.js",
+   "site/fonctionnement.html",
+   "site/habillage-wiki.css",
+   "site/index.html",
+   "site/journal.html",
+   "site/portail.css",
+   "site/portail.js",
+   "site/pwa.js",
+   "site/style-portail.css",
+   "site/style.css",
+   "site/sw.js",
+   "site/theme.js",
+   "site/transition.js",
+   "site/wiki-amphibiens.html",
+   "site/wiki-eau-douce.html",
+   "site/wiki-invertebres.html",
+   "site/wiki-mammiferes.html",
+   "site/wiki-oiseaux.html",
+   "site/wiki-reptiles.html"
+  ],
+  "Sécurité et garde-fous": [
+   "outils/filtre_signalements.py",
+   "outils/garde.py",
+   "outils/igph.py",
+   "outils/retour_arriere.py",
+   "outils/sauvegarde_auto.py"
+  ]
+ },
+ "noeuds": {
+  ".github/workflows/affichage.yml": {
+   "id": ".github/workflows/affichage.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Contrôler l'affichage",
+   "lignes": 36,
+   "depend_de": [
+    "outils/chevauchements.py",
+    "outils/indexation.py",
+    "scripts/construire.py"
+   ],
+   "empreinte": "dd92680a1e37",
+   "utilise_par": []
+  },
+  ".github/workflows/coffre-fort.yml": {
+   "id": ".github/workflows/coffre-fort.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Coffre-fort et tests",
+   "lignes": 49,
+   "depend_de": [
+    "outils/etat_travail.sh",
+    "outils/igph.py"
+   ],
+   "empreinte": "0b54a17e2e26",
+   "utilise_par": []
+  },
+  ".github/workflows/compte-rendu.yml": {
+   "id": ".github/workflows/compte-rendu.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Compte rendu",
+   "lignes": 35,
+   "depend_de": [],
+   "empreinte": "af510560dc0d",
+   "utilise_par": []
+  },
+  ".github/workflows/filtre.yml": {
+   "id": ".github/workflows/filtre.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Filtre des signalements",
+   "lignes": 71,
+   "depend_de": [
+    "outils/filtre_signalements.py"
+   ],
+   "empreinte": "8a337b2761e7",
+   "utilise_par": []
+  },
+  ".github/workflows/miroir-gitlab.yml": {
+   "id": ".github/workflows/miroir-gitlab.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Copie sur GitLab (programmé : 47 4 * * *)",
+   "lignes": 55,
+   "depend_de": [],
+   "empreinte": "bb2464142660",
+   "utilise_par": []
+  },
+  ".github/workflows/pages.yml": {
+   "id": ".github/workflows/pages.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Publier le site",
+   "lignes": 95,
+   "depend_de": [
+    "outils/carte.py",
+    "outils/igph.py",
+    "outils/testeur.mjs",
+    "outils/validateur.py",
+    "scripts/construire.py",
+    "scripts/images_avif.py"
+   ],
+   "empreinte": "b2b239386dde",
+   "utilise_par": []
+  },
+  ".github/workflows/rapport.yml": {
+   "id": ".github/workflows/rapport.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Rapport de la semaine (programmé : 23 19 * * 0)",
+   "lignes": 32,
+   "depend_de": [
+    "outils/etat_travail.sh",
+    "outils/rapport.py"
+   ],
+   "empreinte": "e038692cf334",
+   "utilise_par": []
+  },
+  ".github/workflows/sante.yml": {
+   "id": ".github/workflows/sante.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Santé du site (programmé : 17 */6 * * *)",
+   "lignes": 57,
+   "depend_de": [
+    "outils/etat_travail.sh",
+    "outils/garde.py",
+    "outils/retour_arriere.py"
+   ],
+   "empreinte": "0c480102737d",
+   "utilise_par": []
+  },
+  ".github/workflows/session-nuit.yml": {
+   "id": ".github/workflows/session-nuit.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Session de nuit (programmé : 17 2 * * *)",
+   "lignes": 85,
+   "depend_de": [
+    "outils/envoi_com.py",
+    "outils/etat_travail.sh",
+    "outils/igph.py",
+    "outils/indexation.py",
+    "outils/journal_nuits.py",
+    "outils/session.py",
+    "scripts/construire.py"
+   ],
+   "empreinte": "037fd4759892",
+   "utilise_par": []
+  },
+  ".github/workflows/stats.yml": {
+   "id": ".github/workflows/stats.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Stats de la semaine (programmé : 41 1 * * 1)",
+   "lignes": 35,
+   "depend_de": [
+    "outils/etat_travail.sh",
+    "outils/stats.py"
+   ],
+   "empreinte": "57d06f1ca61f",
+   "utilise_par": []
+  },
+  ".github/workflows/test-moteurs.yml": {
+   "id": ".github/workflows/test-moteurs.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Tester les moteurs d'IA (programmé : 23 6 * * 1)",
+   "lignes": 29,
+   "depend_de": [
+    "outils/moteur.py"
+   ],
+   "empreinte": "62caf3bdceaf",
+   "utilise_par": []
+  },
+  ".github/workflows/test-outils-web.yml": {
+   "id": ".github/workflows/test-outils-web.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Tester les outils web",
+   "lignes": 26,
+   "depend_de": [
+    "outils/apis.py"
+   ],
+   "empreinte": "9627629d8ed1",
+   "utilise_par": []
+  },
+  ".github/workflows/vote-sources.yml": {
+   "id": ".github/workflows/vote-sources.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Vote des sources (programmé : 37 3 * * 1)",
+   "lignes": 76,
+   "depend_de": [
+    "outils/amendements.py",
+    "outils/etat_travail.sh",
+    "outils/igph.py",
+    "outils/journal_nuits.py",
+    "outils/sources.py"
+   ],
+   "empreinte": "09547df62332",
+   "utilise_par": []
+  },
+  "outils/agent.py": {
+   "id": "outils/agent.py",
+   "type": "module",
+   "bloc": "Aiguilleur (moteurs d'IA)",
+   "role": "Moteur d'agents (PLAN.md section 5, étape 5) : la classe commune de tous les agents IA du conseil.",
+   "lignes": 450,
+   "depend_de": [
+    "outils/gaia.py",
+    "outils/moteur.py"
+   ],
+   "agents": [],
+   "empreinte": "9e701f15a72d",
+   "tests": [
+    "tests/test_agents.py",
+    "tests/test_aiguilleur.py",
+    "tests/test_competences.py",
+    "tests/test_decideurs.py",
+    "tests/test_photos.py",
+    "tests/test_resilience.py"
+   ],
+   "utilise_par": [
+    "outils/agents.py",
+    "outils/amendements.py",
+    "outils/chaine_code.py",
+    "outils/chaine_fiche.py",
+    "outils/coherence.py",
+    "outils/com.py",
+    "outils/controleurs.py",
+    "outils/decideurs.py",
+    "outils/gaia.py",
+    "outils/pheme.py",
+    "outils/photographe.py",
+    "outils/planning.py",
+    "outils/retour.py",
+    "outils/seance.py",
+    "outils/senat.py",
+    "outils/sources.py"
+   ]
+  },
+  "outils/agents.py": {
+   "id": "outils/agents.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Les quatre premiers agents (étape 5) : chercher → évaluer → extraire → rédiger.",
+   "lignes": 237,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/web.py"
+   ],
+   "agents": [
+    "ARGOS",
+    "ARIANE",
+    "CADMOS",
+    "THÉMIS",
+    "ÉCHO"
+   ],
+   "empreinte": "decdce599f68",
+   "tests": [
+    "tests/test_agents.py",
+    "tests/test_aiguilleur.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_fiche.py"
+   ]
+  },
+  "outils/amendements.py": {
+   "id": "outils/amendements.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Amendements de la constitution (décision du fondateur du 2026-12-13).",
+   "lignes": 439,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/validateur.py",
+    "outils/votants.py"
+   ],
+   "agents": [],
+   "empreinte": "4878faf2c4df",
+   "tests": [
+    "tests/test_amendements.py",
+    "tests/test_pheme.py"
+   ],
+   "utilise_par": [
+    "outils/igph.py",
+    "outils/pheme.py",
+    ".github/workflows/vote-sources.yml"
+   ]
+  },
+  "outils/anticipation.py": {
+   "id": "outils/anticipation.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Anticiper les erreurs de la chaîne d'une fiche à partir des erreurs passées (fondateur, 2026-12-13).",
+   "lignes": 190,
+   "depend_de": [
+    "outils/chaine_fiche.py",
+    "outils/controleurs.py",
+    "outils/moteur.py",
+    "outils/validateur.py"
+   ],
+   "agents": [],
+   "empreinte": "a5653ae60301",
+   "tests": [
+    "tests/test_anticipation.py"
+   ],
+   "utilise_par": []
+  },
+  "outils/apis.py": {
+   "id": "outils/apis.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Clients des bases scientifiques (scripts sans IA, PLAN.md section 2 « Accès à internet »).",
+   "lignes": 293,
+   "depend_de": [
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "dcefa1f14de7",
+   "tests": [
+    "tests/test_outils_web.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_fiche.py",
+    "outils/photos.py",
+    ".github/workflows/test-outils-web.yml"
+   ]
+  },
+  "outils/carte.py": {
+   "id": "outils/carte.py",
+   "type": "module",
+   "bloc": "Chaîne du code",
+   "role": "Carte de l'architecture de Nacpedia (script sans IA, décision du fondateur du 2026-12-14).",
+   "lignes": 262,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "551a1cb5dc2b",
+   "tests": [
+    "tests/test_carte.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_code.py",
+    ".github/workflows/pages.yml"
+   ]
+  },
+  "outils/chaine_code.py": {
+   "id": "outils/chaine_code.py",
+   "type": "module",
+   "bloc": "Chaîne du code",
+   "role": "La chaîne de mise en ligne du code (PLAN.md section 5, « Coder une nouvelle section » et « Entretien du code »).",
+   "lignes": 856,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/carte.py",
+    "outils/igph.py",
+    "outils/reperage_code.py"
+   ],
+   "agents": [
+    "APHRODITE",
+    "DÉDALE",
+    "HÉRACLÈS",
+    "NÉMÉSIS",
+    "PROMÉTHÉE",
+    "TERPSICHORE"
+   ],
+   "empreinte": "48e4ccf109f4",
+   "tests": [
+    "tests/test_chaine_code.py"
+   ],
+   "utilise_par": [
+    "outils/session.py"
+   ]
+  },
+  "outils/chaine_fiche.py": {
+   "id": "outils/chaine_fiche.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
+   "lignes": 879,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/agents.py",
+    "outils/apis.py",
+    "outils/controleurs.py",
+    "outils/igph.py",
+    "outils/photographe.py",
+    "outils/photos.py",
+    "outils/senat.py",
+    "outils/validateur.py",
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "a8a05444397b",
+   "tests": [
+    "tests/test_anticipation.py",
+    "tests/test_chaine_fiche.py"
+   ],
+   "utilise_par": [
+    "outils/anticipation.py",
+    "outils/session.py"
+   ]
+  },
+  "outils/chevauchements.py": {
+   "id": "outils/chevauchements.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Contrôle d'affichage sans IA (2026-12-13) : aucun bouton ni lien ne doit en recouvrir un autre, sur téléphone, tablette et ordinateur.",
+   "lignes": 118,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "c1dc2237a405",
+   "utilise_par": [
+    ".github/workflows/affichage.yml"
+   ]
+  },
+  "outils/coherence.py": {
+   "id": "outils/coherence.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Session de cohérence des propos (décision du fondateur du 2026-12-13) : éviter que le site se contredise.",
+   "lignes": 153,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/pheme.py",
+    "outils/validateur.py"
+   ],
+   "agents": [
+    "LYNCÉE"
+   ],
+   "empreinte": "a5ea171e3f30",
+   "tests": [
+    "tests/test_coherence.py"
+   ],
+   "utilise_par": [
+    "outils/session.py"
+   ]
+  },
+  "outils/com.py": {
+   "id": "outils/com.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "HERMÈS, le Chargé de com (PLAN.md section 5, « Communication sur GitHub ») : PRÉPARE des brouillons, n'envoie rien.",
+   "lignes": 264,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/decideurs.py",
+    "outils/filtre_signalements.py",
+    "outils/igph.py"
+   ],
+   "agents": [
+    "HERMÈS"
+   ],
+   "empreinte": "84ad38f56d9c",
+   "tests": [
+    "tests/test_com.py"
+   ],
+   "utilise_par": [
+    "outils/envoi_com.py",
+    "outils/session.py"
+   ]
+  },
+  "outils/conseil.py": {
+   "id": "outils/conseil.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Étape 8 (partie script, sans IA) : le calcul des votes du conseil, que personne ne peut arranger.",
+   "lignes": 173,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "2bc2f116d2d2",
+   "tests": [
+    "tests/test_conseil.py",
+    "tests/test_pheme.py",
+    "tests/test_seance.py"
+   ],
+   "utilise_par": [
+    "outils/seance.py"
+   ]
+  },
+  "outils/controleurs.py": {
+   "id": "outils/controleurs.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Étape 6 : les trois contrôleurs d'une fiche écrite par CADMOS.",
+   "lignes": 291,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/validateur.py",
+    "outils/web.py"
+   ],
+   "agents": [
+    "ALÉTHEIA",
+    "ASCLÉPIOS",
+    "LYNCÉE"
+   ],
+   "empreinte": "c89ce70dd6a0",
+   "tests": [
+    "tests/test_controleurs.py"
+   ],
+   "utilise_par": [
+    "outils/anticipation.py",
+    "outils/chaine_fiche.py",
+    "outils/retour.py"
+   ]
+  },
+  "outils/decideurs.py": {
+   "id": "outils/decideurs.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Étape 8 : les rôles propres de deux votants du conseil, en plus de leur vote (outils/seance.py).",
+   "lignes": 200,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/igph.py"
+   ],
+   "agents": [
+    "CLIO",
+    "MÉTIS"
+   ],
+   "empreinte": "32788ab0e290",
+   "tests": [
+    "tests/test_decideurs.py"
+   ],
+   "utilise_par": [
+    "outils/com.py",
+    "outils/session.py"
+   ]
+  },
+  "outils/envoi_com.py": {
+   "id": "outils/envoi_com.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Envoi des brouillons de HERMÈS sur GitHub (script sans IA, PLAN.md « Communication sur GitHub »).",
+   "lignes": 125,
+   "depend_de": [
+    "outils/com.py",
+    "outils/filtre_signalements.py",
+    "outils/igph.py"
+   ],
+   "agents": [],
+   "empreinte": "3c9e41591ee8",
+   "tests": [
+    "tests/test_envoi_com.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/session-nuit.yml"
+   ]
+  },
+  "outils/filtre_signalements.py": {
+   "id": "outils/filtre_signalements.py",
+   "type": "module",
+   "bloc": "Sécurité et garde-fous",
+   "role": "Filtre des signalements (script sans IA, PLAN.md section 5) : passe sur chaque Issue GitHub AVANT qu'une IA la lise.",
+   "lignes": 161,
+   "depend_de": [
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "3f2f44f3145c",
+   "tests": [
+    "tests/test_filtre_signalements.py"
+   ],
+   "utilise_par": [
+    "outils/com.py",
+    "outils/envoi_com.py",
+    "outils/pheme.py",
+    ".github/workflows/filtre.yml"
+   ]
+  },
+  "outils/gaia.py": {
+   "id": "outils/gaia.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Conseil GAIA (mensuel) et HADES (PLAN.md section 6), encadrés par les scripts de l'IGPH (outils/igph.py).",
+   "lignes": 674,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/igph.py"
+   ],
+   "agents": [
+    "ALÉTHEIA",
+    "GAIA",
+    "HADES",
+    "MOMOS",
+    "NÉMÉSIS"
+   ],
+   "empreinte": "d5d69352f587",
+   "tests": [
+    "tests/test_gaia.py",
+    "tests/test_retour.py"
+   ],
+   "utilise_par": [
+    "outils/agent.py",
+    "outils/retour.py",
+    "outils/session.py"
+   ]
+  },
+  "outils/garde.py": {
+   "id": "outils/garde.py",
+   "type": "module",
+   "bloc": "Sécurité et garde-fous",
+   "role": "CERBÈRE, le Chien de garde (script sans IA, PLAN.md section 1 bis) : santé du site toutes les 6 h.",
+   "lignes": 181,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "8bb7c00827b9",
+   "tests": [
+    "tests/test_garde_retour.py"
+   ],
+   "utilise_par": [
+    "outils/retour_arriere.py",
+    ".github/workflows/sante.yml"
+   ]
+  },
+  "outils/igph.py": {
+   "id": "outils/igph.py",
+   "type": "module",
+   "bloc": "Sécurité et garde-fous",
+   "role": "IGPH — Inspection générale du protocole HADES (scripts sans IA, PLAN.md section 6).",
+   "lignes": 459,
+   "depend_de": [
+    "outils/amendements.py"
+   ],
+   "agents": [],
+   "empreinte": "d05fc08eec20",
+   "tests": [
+    "tests/test_chaine_fiche.py",
+    "tests/test_com.py",
+    "tests/test_decideurs.py",
+    "tests/test_gaia.py",
+    "tests/test_garde_retour.py",
+    "tests/test_igph.py",
+    "tests/test_iris.py",
+    "tests/test_pheme.py",
+    "tests/test_rapport.py",
+    "tests/test_seance.py",
+    "tests/test_session.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_code.py",
+    "outils/chaine_fiche.py",
+    "outils/com.py",
+    "outils/decideurs.py",
+    "outils/envoi_com.py",
+    "outils/gaia.py",
+    "outils/iris.py",
+    "outils/pheme.py",
+    "outils/publieur.py",
+    "outils/rapport.py",
+    "outils/retour.py",
+    "outils/retour_arriere.py",
+    "outils/seance.py",
+    "outils/session.py",
+    "outils/sources.py",
+    ".github/workflows/coffre-fort.yml",
+    ".github/workflows/pages.yml",
+    ".github/workflows/session-nuit.yml",
+    ".github/workflows/vote-sources.yml"
+   ]
+  },
+  "outils/indexation.py": {
+   "id": "outils/indexation.py",
+   "type": "module",
+   "bloc": "Publication et suivi",
+   "role": "Contrôle sans IA (2026-12-13) : chaque page du site est-elle lisible par les robots d'indexation (moteurs de recherche, aperçus de liens) ?",
+   "lignes": 88,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "0add186beb56",
+   "utilise_par": [
+    ".github/workflows/affichage.yml",
+    ".github/workflows/session-nuit.yml"
+   ]
+  },
+  "outils/iris.py": {
+   "id": "outils/iris.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "IRIS, publication des fiches écrites par le gouvernement (script sans IA ; décision du fondateur du 2026-12-12 : pas de semaine à blanc, tout ce que le gouvernement publie porte le badge Bêta).",
+   "lignes": 141,
+   "depend_de": [
+    "outils/igph.py",
+    "outils/photographe.py",
+    "outils/publieur.py",
+    "outils/validateur.py"
+   ],
+   "agents": [],
+   "empreinte": "5fb22526275a",
+   "tests": [
+    "tests/test_iris.py"
+   ],
+   "utilise_par": [
+    "outils/session.py"
+   ]
+  },
+  "outils/journal_nuits.py": {
+   "id": "outils/journal_nuits.py",
+   "type": "module",
+   "bloc": "Publication et suivi",
+   "role": "Journal public des nuits (script sans IA, demande du fondateur du 2026-12-12 : transparence maximale).",
+   "lignes": 290,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "1c5b42fb5d75",
+   "tests": [
+    "tests/test_journal_actions.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/session-nuit.yml",
+    ".github/workflows/vote-sources.yml"
+   ]
+  },
+  "outils/langue.py": {
+   "id": "outils/langue.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Correcteur de français par script, sans IA (2026-12-13) : première brique de l'agent du français (ÉCHO).",
+   "lignes": 86,
+   "depend_de": [
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "6f0432d6356f",
+   "tests": [
+    "tests/test_langue.py"
+   ],
+   "utilise_par": []
+  },
+  "outils/moteur.py": {
+   "id": "outils/moteur.py",
+   "type": "module",
+   "bloc": "Aiguilleur (moteurs d'IA)",
+   "role": "Aiguilleur des moteurs d'IA de Nacpedia (script sans IA, PLAN.md section 2).",
+   "lignes": 458,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "cca6d72cbe6f",
+   "tests": [
+    "tests/test_agents.py",
+    "tests/test_aiguilleur.py",
+    "tests/test_photos.py",
+    "tests/test_resilience.py",
+    "tests/test_senat.py"
+   ],
+   "utilise_par": [
+    "outils/agent.py",
+    "outils/anticipation.py",
+    "outils/session.py",
+    ".github/workflows/test-moteurs.yml"
+   ]
+  },
+  "outils/pheme.py": {
+   "id": "outils/pheme.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "PHÉMÉ, la boîte à idées du conseil (ajout du 2026-12-12, demande du fondateur).",
+   "lignes": 354,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/amendements.py",
+    "outils/filtre_signalements.py",
+    "outils/igph.py"
+   ],
+   "agents": [
+    "PHÉMÉ"
+   ],
+   "empreinte": "94e64fbfeb59",
+   "tests": [
+    "tests/test_pheme.py"
+   ],
+   "utilise_par": [
+    "outils/coherence.py",
+    "outils/retour.py",
+    "outils/session.py"
+   ]
+  },
+  "outils/photographe.py": {
+   "id": "outils/photographe.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "HÉLIOS, le Photographe (étape 7) : choisit 3 photos parmi les candidates filtrées par outils/photos.py.",
+   "lignes": 97,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/photos.py",
+    "outils/web.py"
+   ],
+   "agents": [
+    "HÉLIOS"
+   ],
+   "empreinte": "1abb666aa9e8",
+   "tests": [
+    "tests/test_photos.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_fiche.py",
+    "outils/iris.py"
+   ]
+  },
+  "outils/photos.py": {
+   "id": "outils/photos.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Étape 7 (partie script, sans IA) : les photos candidates pour HÉLIOS, le Photographe (PLAN.md section 8).",
+   "lignes": 135,
+   "depend_de": [
+    "outils/apis.py",
+    "outils/validateur.py",
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "3e3e444c3020",
+   "tests": [
+    "tests/test_photos.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_fiche.py",
+    "outils/photographe.py"
+   ]
+  },
+  "outils/planning.py": {
+   "id": "outils/planning.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "CHRONOS, le Planificateur (étape 8) : l'agent propose le planning, ce script le refuse s'il déborde des limites du plan.",
+   "lignes": 98,
+   "depend_de": [
+    "outils/agent.py"
+   ],
+   "agents": [
+    "CHRONOS"
+   ],
+   "empreinte": "a82d668d0e97",
+   "tests": [
+    "tests/test_planning.py"
+   ],
+   "utilise_par": []
+  },
+  "outils/publieur.py": {
+   "id": "outils/publieur.py",
+   "type": "module",
+   "bloc": "Publication et suivi",
+   "role": "Publieur (script sans IA, PLAN.md section 5) : le SEUL à publier, et seulement si tous les contrôles sont verts.",
+   "lignes": 180,
+   "depend_de": [
+    "outils/igph.py"
+   ],
+   "agents": [],
+   "empreinte": "7892db32a306",
+   "tests": [
+    "tests/test_publieur.py"
+   ],
+   "utilise_par": [
+    "outils/iris.py"
+   ]
+  },
+  "outils/rapport.py": {
+   "id": "outils/rapport.py",
+   "type": "module",
+   "bloc": "Publication et suivi",
+   "role": "Rapport de la semaine (script sans IA, PLAN.md étape 9) : ce que le système a fait, en français clair.",
+   "lignes": 147,
+   "depend_de": [
+    "outils/igph.py"
+   ],
+   "agents": [],
+   "empreinte": "109e52ac1af0",
+   "tests": [
+    "tests/test_rapport.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/rapport.yml"
+   ]
+  },
+  "outils/reperage_code.py": {
+   "id": "outils/reperage_code.py",
+   "type": "module",
+   "bloc": "Chaîne du code",
+   "role": "Repérage du code mort et des doublons du site (script, sans IA ; ne supprime rien).",
+   "lignes": 164,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "a299fd3b711e",
+   "tests": [
+    "tests/test_reperage_code.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_code.py"
+   ]
+  },
+  "outils/reprise.py": {
+   "id": "outils/reprise.py",
+   "type": "module",
+   "bloc": "Publication et suivi",
+   "role": "Résumé compact pour la reprise d'une séance de travail avec Claude (0 token : script seul).",
+   "lignes": 241,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "4f90b1866bbf",
+   "tests": [
+    "tests/test_reprise.py"
+   ],
+   "utilise_par": []
+  },
+  "outils/retour.py": {
+   "id": "outils/retour.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Retour autonome des agents suspendus par GAIA (ajout du 2026-12-12, demande du fondateur).",
+   "lignes": 228,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/controleurs.py",
+    "outils/gaia.py",
+    "outils/igph.py",
+    "outils/pheme.py"
+   ],
+   "agents": [
+    "HADES"
+   ],
+   "empreinte": "03087e5a6be8",
+   "tests": [
+    "tests/test_retour.py"
+   ],
+   "utilise_par": [
+    "outils/session.py"
+   ]
+  },
+  "outils/retour_arriere.py": {
+   "id": "outils/retour_arriere.py",
+   "type": "module",
+   "bloc": "Sécurité et garde-fous",
+   "role": "MNÉMOSYNE, le Retour arrière (script sans IA, PLAN.md section 5) : si le site en ligne est cassé après un changement, remet le dépôt dans son dernier état sain connu (mesuré par CERBÈRE, outils/garde.py).",
+   "lignes": 114,
+   "depend_de": [
+    "outils/garde.py",
+    "outils/igph.py"
+   ],
+   "agents": [],
+   "empreinte": "a1c0fbd978d3",
+   "tests": [
+    "tests/test_garde_retour.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/sante.yml"
+   ]
+  },
+  "outils/sauvegarde_auto.py": {
+   "id": "outils/sauvegarde_auto.py",
+   "type": "module",
+   "bloc": "Sécurité et garde-fous",
+   "role": "Sauvegarde automatique sans IA (0 token) : lancée par Claude Code avant chaque /compact et en fin de session.",
+   "lignes": 19,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "10ace26af014",
+   "utilise_par": []
+  },
+  "outils/seance.py": {
+   "id": "outils/seance.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Étape 8 : une séance du conseil (le samedi), avec les agents IA et le calcul des votes par script (outils/conseil.py).",
+   "lignes": 175,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/conseil.py",
+    "outils/igph.py",
+    "outils/votants.py"
+   ],
+   "agents": [],
+   "empreinte": "4c3cfd2e8350",
+   "tests": [
+    "tests/test_pheme.py",
+    "tests/test_seance.py"
+   ],
+   "utilise_par": [
+    "outils/session.py"
+   ]
+  },
+  "outils/senat.py": {
+   "id": "outils/senat.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Le Sénat (décision du fondateur, 2026-12-14) : un vote impartial tranche quand une information est JUSTE SOUS le seuil de sources (1 A, ou 2 B, ou 3 C : poids A = 1, B = 1/2, C = 1/3, total ≥ 1).",
+   "lignes": 229,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/web.py"
+   ],
+   "agents": [
+    "CADMOS",
+    "MOMOS",
+    "SÉNATEUR {i + 1}"
+   ],
+   "empreinte": "d0533699cf42",
+   "tests": [
+    "tests/test_chaine_fiche.py",
+    "tests/test_resilience.py",
+    "tests/test_senat.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_fiche.py"
+   ]
+  },
+  "outils/session.py": {
+   "id": "outils/session.py",
+   "type": "module",
+   "bloc": "Gouvernement et décisions",
+   "role": "Le chef d'orchestre des sessions de nuit (étape 10, PLAN.md section 1 bis « Répartition du travail sur la semaine »).",
+   "lignes": 349,
+   "depend_de": [
+    "outils/chaine_code.py",
+    "outils/chaine_fiche.py",
+    "outils/coherence.py",
+    "outils/com.py",
+    "outils/decideurs.py",
+    "outils/gaia.py",
+    "outils/igph.py",
+    "outils/iris.py",
+    "outils/moteur.py",
+    "outils/pheme.py",
+    "outils/retour.py",
+    "outils/seance.py",
+    "outils/validateur.py"
+   ],
+   "agents": [],
+   "empreinte": "3c5a6b0dd789",
+   "tests": [
+    "tests/test_aiguilleur.py",
+    "tests/test_chaine_fiche.py",
+    "tests/test_session.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/session-nuit.yml"
+   ]
+  },
+  "outils/sources.py": {
+   "id": "outils/sources.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Admission des nouvelles sources (script sans IA, PLAN.md section 5 « Liste blanche et nouvelles sources »).",
+   "lignes": 557,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/igph.py",
+    "outils/votants.py",
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "1164f7be0a9f",
+   "tests": [
+    "tests/test_outils_web.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/vote-sources.yml"
+   ]
+  },
+  "outils/stats.py": {
+   "id": "outils/stats.py",
+   "type": "module",
+   "bloc": "Publication et suivi",
+   "role": "Collecteur de stats (script sans IA, PLAN.md section 5) : les chiffres de la semaine pour l'Analyste CLIO.",
+   "lignes": 133,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "b808322f1518",
+   "tests": [
+    "tests/test_stats.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/stats.yml"
+   ]
+  },
+  "outils/validateur.py": {
+   "id": "outils/validateur.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Validateur des fiches (script sans IA, PLAN.md section 5) : il peut interrompre toute publication.",
+   "lignes": 623,
+   "depend_de": [
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "7bdb818a0b40",
+   "tests": [
+    "tests/test_senat.py",
+    "tests/test_validateur.py"
+   ],
+   "utilise_par": [
+    "outils/amendements.py",
+    "outils/anticipation.py",
+    "outils/chaine_fiche.py",
+    "outils/coherence.py",
+    "outils/controleurs.py",
+    "outils/iris.py",
+    "outils/photos.py",
+    "outils/session.py",
+    ".github/workflows/pages.yml"
+   ]
+  },
+  "outils/votants.py": {
+   "id": "outils/votants.py",
+   "type": "module",
+   "bloc": "Aiguilleur (moteurs d'IA)",
+   "role": "Identité des votants (décision du fondateur du 2026-12-13) : un même moteur doit penser différemment selon le rôle.",
+   "lignes": 94,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "7e1c2418d15f",
+   "tests": [
+    "tests/test_votants.py"
+   ],
+   "utilise_par": [
+    "outils/amendements.py",
+    "outils/seance.py",
+    "outils/sources.py"
+   ]
+  },
+  "outils/web.py": {
+   "id": "outils/web.py",
+   "type": "module",
+   "bloc": "Chaîne des fiches",
+   "role": "Outils web de Nacpedia (scripts sans IA, PLAN.md section 2 « Accès à internet »).",
+   "lignes": 428,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "9b4ed51bd740",
+   "tests": [
+    "tests/test_outils_web.py"
+   ],
+   "utilise_par": [
+    "outils/agents.py",
+    "outils/apis.py",
+    "outils/chaine_fiche.py",
+    "outils/controleurs.py",
+    "outils/filtre_signalements.py",
+    "outils/langue.py",
+    "outils/photographe.py",
+    "outils/photos.py",
+    "outils/senat.py",
+    "outils/sources.py",
+    "outils/validateur.py"
+   ]
+  },
+  "site/app.js": {
+   "id": "site/app.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "--- Wiki (commun à toutes les pages wiki-*.html) --- Chaque page déclare ses sources via `window.SOURCES_DONNEES` avant de charger app.js (défaut : poisson + plantes, wiki eau douce).",
+   "lignes": 531,
+   "depend_de": [],
+   "lit": [
+    "donnees/plantes.json",
+    "donnees/poisson.json"
+   ],
+   "empreinte": "3d3c66c3f38f",
+   "utilise_par": [
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/architecture.html": {
+   "id": "site/architecture.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Architecture du site — Nacpedia : La carte de l'architecture de Nacpedia, lue directement dans le code à chaque publication : pages, scripts, agents IA, contrôles et flux automatiques, et qui dépend de quoi.",
+   "lignes": 91,
+   "depend_de": [
+    "site/architecture.js",
+    "site/fonctionnement.html",
+    "site/journal.html",
+    "site/transition.js"
+   ],
+   "lit": [],
+   "empreinte": "67e8d15af868",
+   "utilise_par": [
+    "site/fonctionnement.html",
+    "site/sw.js"
+   ]
+  },
+  "site/architecture.js": {
+   "id": "site/architecture.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Page « La carte du site » (2026-12-14) : affiche site/architecture.json, écrit par outils/carte.py (sans IA) à chaque publication.",
+   "lignes": 101,
+   "depend_de": [],
+   "lit": [
+    "architecture.json"
+   ],
+   "empreinte": "5b28ea792173",
+   "utilise_par": [
+    "site/architecture.html",
+    "site/sw.js"
+   ]
+  },
+  "site/beta.js": {
+   "id": "site/beta.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Barre en haut à droite : Installer / Mettre à jour / Journal (ouvre journal.html ; logique dans pwa.js), Signaler (ouvre un ticket GitHub) et Charte.",
+   "lignes": 118,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "64068aaf8a64",
+   "utilise_par": [
+    "site/index.html",
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/bilan-nuit.html": {
+   "id": "site/bilan-nuit.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Bilan de la nuit — Nacpedia : Ce que les agents IA de Nacpedia ont fait la nuit dernière et cette semaine : qui a travaillé, dans quel ordre, et à qui chacun a transmis son travail.",
+   "lignes": 251,
+   "depend_de": [
+    "site/conseil.css",
+    "site/conseil.js",
+    "site/fonctionnement.html",
+    "site/journal.html",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [
+    "journal-actions.json",
+    "journal-flux.json"
+   ],
+   "empreinte": "898b77b28c29",
+   "utilise_par": [
+    "site/index.html",
+    "site/journal.html",
+    "site/sw.js"
+   ]
+  },
+  "site/conseil.css": {
+   "id": "site/conseil.css",
+   "type": "style",
+   "bloc": "Site public",
+   "role": "Table du conseil : partagée par fonctionnement.html et bilan-nuit.html (2026-12-13)",
+   "lignes": 108,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "f14f81d8918d",
+   "utilise_par": [
+    "site/bilan-nuit.html",
+    "site/fonctionnement.html",
+    "site/sw.js"
+   ]
+  },
+  "site/conseil.js": {
+   "id": "site/conseil.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Données et dessin de la table du conseil, partagés par fonctionnement.html et bilan-nuit.html (2026-12-13).",
+   "lignes": 175,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "c19b02d3db43",
+   "utilise_par": [
+    "site/bilan-nuit.html",
+    "site/fonctionnement.html",
+    "site/sw.js"
+   ]
+  },
+  "site/deroulants.js": {
+   "id": "site/deroulants.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Transitions localisées (règle de design du fondateur, 2026-12-13 ; prompts/competences/visuel.md, section 4).",
+   "lignes": 110,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "fe5139515268",
+   "utilise_par": [
+    "site/sw.js",
+    "site/theme.js"
+   ]
+  },
+  "site/diaporama.css": {
+   "id": "site/diaporama.css",
+   "type": "style",
+   "bloc": "Site public",
+   "role": "Diaporama « Comment ça marche ?",
+   "lignes": 314,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "aceecf0b29c8",
+   "utilise_par": [
+    "site/fonctionnement.html",
+    "site/sw.js"
+   ]
+  },
+  "site/diaporama.js": {
+   "id": "site/diaporama.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Diaporama « Comment ça marche ?",
+   "lignes": 300,
+   "depend_de": [
+    "site/journal.html"
+   ],
+   "lit": [],
+   "empreinte": "a968efbefa45",
+   "utilise_par": [
+    "site/fonctionnement.html",
+    "site/sw.js"
+   ]
+  },
+  "site/fonctionnement.html": {
+   "id": "site/fonctionnement.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Comment fonctionne Nacpedia : Nacpedia : 35 agents IA (en phase d'essai) et des scripts sans IA, encadrés par 12 règles d'or : sources citées, contrôles, signalements.",
+   "lignes": 455,
+   "depend_de": [
+    "site/architecture.html",
+    "site/conseil.css",
+    "site/conseil.js",
+    "site/diaporama.css",
+    "site/diaporama.js",
+    "site/journal.html",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [],
+   "empreinte": "66cafb9efcfb",
+   "utilise_par": [
+    "site/architecture.html",
+    "site/bilan-nuit.html",
+    "site/index.html",
+    "site/journal.html",
+    "site/sw.js"
+   ]
+  },
+  "site/habillage-wiki.css": {
+   "id": "site/habillage-wiki.css",
+   "type": "style",
+   "bloc": "Site public",
+   "role": "============================================================ Habillage « guide naturaliste » des wikis (placement inchangé : voir style.css) Éditorial / Swiss : papier chaud, encre, filets fins, un seul accent par univer",
+   "lignes": 241,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "89f654e923ff",
+   "utilise_par": [
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/index.html": {
+   "id": "site/index.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Nacpedia — encyclopédie des NAC : aquariophilie, terrariophilie, petits mammifères, oiseaux : Nacpedia, encyclopédie gratuite et sourcée des NAC : fiches de poissons, crevettes, plantes d'aquarium, reptiles, amphibiens, ",
+   "lignes": 73,
+   "depend_de": [
+    "site/beta.js",
+    "site/bilan-nuit.html",
+    "site/fonctionnement.html",
+    "site/journal.html",
+    "site/portail.css",
+    "site/portail.js",
+    "site/pwa.js",
+    "site/style-portail.css",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [],
+   "empreinte": "b1b482d4c4e5",
+   "utilise_par": [
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/journal.html": {
+   "id": "site/journal.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Journal des mises à jour — Nacpedia : Toutes les versions de Nacpedia et l'historique de sa charte : ce qui a changé, quand et pourquoi.",
+   "lignes": 169,
+   "depend_de": [
+    "site/bilan-nuit.html",
+    "site/fonctionnement.html",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [
+    "donnees/versions.json",
+    "journal-actions.json",
+    "journal-charte.json",
+    "journal-nuits.json"
+   ],
+   "empreinte": "bdaeeeef7078",
+   "utilise_par": [
+    "site/architecture.html",
+    "site/bilan-nuit.html",
+    "site/diaporama.js",
+    "site/fonctionnement.html",
+    "site/index.html",
+    "site/pwa.js",
+    "site/sw.js"
+   ]
+  },
+  "site/portail.css": {
+   "id": "site/portail.css",
+   "type": "style",
+   "bloc": "Site public",
+   "role": "============================================================ Portail — accueil et vue d'un hobby (charte « guide naturaliste », jetons et polices dans style.css) ==========================================================",
+   "lignes": 141,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "32b891fe9eb7",
+   "utilise_par": [
+    "site/index.html",
+    "site/sw.js"
+   ]
+  },
+  "site/portail.js": {
+   "id": "site/portail.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "--- Catalogues : feuille de route de la structure du site --- Structure : milieu (colonne) → règne → type → sous-catégories.",
+   "lignes": 374,
+   "depend_de": [
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ],
+   "lit": [
+    "donnees/amphibiens.json",
+    "donnees/invertebres.json",
+    "donnees/mammiferes.json",
+    "donnees/oiseaux.json",
+    "donnees/plantes.json",
+    "donnees/poisson.json",
+    "donnees/resume.json",
+    "donnees/terrarium.json"
+   ],
+   "empreinte": "56992cc2738b",
+   "utilise_par": [
+    "site/index.html",
+    "site/sw.js"
+   ]
+  },
+  "site/pwa.js": {
+   "id": "site/pwa.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Application installable (PWA) : enregistre le service worker, gère l'installation (PC, Android, iPhone) et la mise à jour.",
+   "lignes": 296,
+   "depend_de": [
+    "site/journal.html",
+    "site/sw.js"
+   ],
+   "lit": [
+    "donnees/versions.json"
+   ],
+   "empreinte": "7b76ccd1a5c6",
+   "utilise_par": [
+    "site/index.html",
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/style-portail.css": {
+   "id": "site/style-portail.css",
+   "type": "style",
+   "bloc": "Site public",
+   "role": "Polices auto-hébergées (Inter, Newsreader : licence SIL OFL), mêmes fichiers et graisses que Google Fonts : aucune requête vers un site tiers, et disponibles hors ligne dans l'application.",
+   "lignes": 473,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "32f2858178ed",
+   "utilise_par": [
+    "site/index.html",
+    "site/sw.js"
+   ]
+  },
+  "site/style.css": {
+   "id": "site/style.css",
+   "type": "style",
+   "bloc": "Site public",
+   "role": "Polices auto-hébergées (Inter, Newsreader : licence SIL OFL), mêmes fichiers et graisses que Google Fonts : aucune requête vers un site tiers, et disponibles hors ligne dans l'application.",
+   "lignes": 979,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "f705b4431524",
+   "utilise_par": [
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/sw.js": {
+   "id": "site/sw.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Service worker de Nacpedia (site statique GitHub Pages, servi sous un sous-chemin : tout est relatif à ce fichier).",
+   "lignes": 99,
+   "depend_de": [
+    "site/app.js",
+    "site/architecture.html",
+    "site/architecture.js",
+    "site/beta.js",
+    "site/bilan-nuit.html",
+    "site/conseil.css",
+    "site/conseil.js",
+    "site/deroulants.js",
+    "site/diaporama.css",
+    "site/diaporama.js",
+    "site/fonctionnement.html",
+    "site/habillage-wiki.css",
+    "site/index.html",
+    "site/journal.html",
+    "site/portail.css",
+    "site/portail.js",
+    "site/pwa.js",
+    "site/style-portail.css",
+    "site/style.css",
+    "site/theme.js",
+    "site/transition.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ],
+   "lit": [
+    "architecture.json",
+    "journal-actions.json",
+    "journal-charte.json",
+    "journal-flux.json"
+   ],
+   "empreinte": "43c268b106db",
+   "utilise_par": [
+    "site/pwa.js"
+   ]
+  },
+  "site/theme.js": {
+   "id": "site/theme.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Choix du thème : Système (réglage de l'appareil), Clair ou Sombre.",
+   "lignes": 88,
+   "depend_de": [
+    "site/deroulants.js"
+   ],
+   "lit": [],
+   "empreinte": "80991b80e82b",
+   "utilise_par": [
+    "site/bilan-nuit.html",
+    "site/fonctionnement.html",
+    "site/index.html",
+    "site/journal.html",
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/transition.js": {
+   "id": "site/transition.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "============================================================ Nacpedia — transitions thématiques (partagé portail + wikis) Un motif par univers : bulles (aquariophilie), feuillage (terrariophilie), traces de pattes (petit",
+   "lignes": 332,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "0337c2457e04",
+   "utilise_par": [
+    "site/architecture.html",
+    "site/bilan-nuit.html",
+    "site/fonctionnement.html",
+    "site/index.html",
+    "site/journal.html",
+    "site/sw.js",
+    "site/wiki-amphibiens.html",
+    "site/wiki-eau-douce.html",
+    "site/wiki-invertebres.html",
+    "site/wiki-mammiferes.html",
+    "site/wiki-oiseaux.html",
+    "site/wiki-reptiles.html"
+   ]
+  },
+  "site/wiki-amphibiens.html": {
+   "id": "site/wiki-amphibiens.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Wiki Amphibiens — Nacpedia : Grenouilles, salamandres et tritons — terrarium, paramètres de l&#x27;eau, alimentation et plus.",
+   "lignes": 62,
+   "depend_de": [
+    "site/app.js",
+    "site/beta.js",
+    "site/habillage-wiki.css",
+    "site/index.html",
+    "site/pwa.js",
+    "site/style.css",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [
+    "donnees/amphibiens.json"
+   ],
+   "empreinte": "7f905c2063d7",
+   "utilise_par": [
+    "site/portail.js",
+    "site/sw.js"
+   ]
+  },
+  "site/wiki-eau-douce.html": {
+   "id": "site/wiki-eau-douce.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Wiki Eau douce — Nacpedia : Poissons et plantes d&#x27;eau douce — origine, paramètres d&#x27;eau, entretien et plus, pour les espèces les plus courantes en aquariophilie.",
+   "lignes": 59,
+   "depend_de": [
+    "site/app.js",
+    "site/beta.js",
+    "site/habillage-wiki.css",
+    "site/index.html",
+    "site/pwa.js",
+    "site/style.css",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [],
+   "empreinte": "8ab435b0db0e",
+   "utilise_par": [
+    "site/portail.js",
+    "site/sw.js"
+   ]
+  },
+  "site/wiki-invertebres.html": {
+   "id": "site/wiki-invertebres.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Wiki Invertébrés — Nacpedia : Insectes de terrarium (phasmes, mantes, blattes, coléoptères, fourmis) — terrarium, conditions générales de maintenance, alimentation et plus.",
+   "lignes": 62,
+   "depend_de": [
+    "site/app.js",
+    "site/beta.js",
+    "site/habillage-wiki.css",
+    "site/index.html",
+    "site/pwa.js",
+    "site/style.css",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [
+    "donnees/invertebres.json"
+   ],
+   "empreinte": "1a654de2dbd0",
+   "utilise_par": [
+    "site/portail.js",
+    "site/sw.js"
+   ]
+  },
+  "site/wiki-mammiferes.html": {
+   "id": "site/wiki-mammiferes.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Wiki Petits mammifères — Nacpedia : Hamsters, lapins, cochons d&#x27;Inde et autres compagnons — origine, logement, alimentation, comportement et plus.",
+   "lignes": 62,
+   "depend_de": [
+    "site/app.js",
+    "site/beta.js",
+    "site/habillage-wiki.css",
+    "site/index.html",
+    "site/pwa.js",
+    "site/style.css",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [
+    "donnees/mammiferes.json"
+   ],
+   "empreinte": "2bf0d65fef84",
+   "utilise_par": [
+    "site/portail.js",
+    "site/sw.js"
+   ]
+  },
+  "site/wiki-oiseaux.html": {
+   "id": "site/wiki-oiseaux.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Wiki Oiseaux — Nacpedia : Perruches, canaris, diamants mandarins et autres oiseaux — origine, logement, alimentation, comportement et plus.",
+   "lignes": 62,
+   "depend_de": [
+    "site/app.js",
+    "site/beta.js",
+    "site/habillage-wiki.css",
+    "site/index.html",
+    "site/pwa.js",
+    "site/style.css",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [
+    "donnees/oiseaux.json"
+   ],
+   "empreinte": "d3a0522e6f95",
+   "utilise_par": [
+    "site/portail.js",
+    "site/sw.js"
+   ]
+  },
+  "site/wiki-reptiles.html": {
+   "id": "site/wiki-reptiles.html",
+   "type": "page",
+   "bloc": "Site public",
+   "role": "Wiki Reptiles — Nacpedia : Geckos, lézards, caméléons… — terrarium, conditions générales de maintenance, alimentation et plus.",
+   "lignes": 62,
+   "depend_de": [
+    "site/app.js",
+    "site/beta.js",
+    "site/habillage-wiki.css",
+    "site/index.html",
+    "site/pwa.js",
+    "site/style.css",
+    "site/theme.js",
+    "site/transition.js"
+   ],
+   "lit": [
+    "donnees/terrarium.json"
+   ],
+   "empreinte": "ac442676a609",
+   "utilise_par": [
+    "site/portail.js",
+    "site/sw.js"
+   ]
+  }
+ },
+ "a_revoir": [],
+ "sans_description": [
+  "outils/agent.py",
+  "outils/agents.py",
+  "outils/amendements.py",
+  "outils/anticipation.py",
+  "outils/apis.py",
+  "outils/carte.py",
+  "outils/chaine_code.py",
+  "outils/chaine_fiche.py",
+  "outils/chevauchements.py",
+  "outils/coherence.py",
+  "outils/com.py",
+  "outils/conseil.py",
+  "outils/controleurs.py",
+  "outils/decideurs.py",
+  "outils/envoi_com.py",
+  "outils/filtre_signalements.py",
+  "outils/gaia.py",
+  "outils/garde.py",
+  "outils/igph.py",
+  "outils/indexation.py",
+  "outils/iris.py",
+  "outils/journal_nuits.py",
+  "outils/langue.py",
+  "outils/moteur.py",
+  "outils/pheme.py",
+  "outils/photographe.py",
+  "outils/photos.py",
+  "outils/planning.py",
+  "outils/publieur.py",
+  "outils/rapport.py",
+  "outils/reperage_code.py",
+  "outils/reprise.py",
+  "outils/retour.py",
+  "outils/retour_arriere.py",
+  "outils/sauvegarde_auto.py",
+  "outils/seance.py",
+  "outils/senat.py",
+  "outils/session.py",
+  "outils/sources.py",
+  "outils/stats.py",
+  "outils/validateur.py",
+  "outils/votants.py",
+  "outils/web.py",
+  "site/app.js",
+  "site/architecture.html",
+  "site/architecture.js",
+  "site/beta.js",
+  "site/bilan-nuit.html",
+  "site/conseil.css",
+  "site/conseil.js",
+  "site/deroulants.js",
+  "site/diaporama.css",
+  "site/diaporama.js",
+  "site/fonctionnement.html",
+  "site/habillage-wiki.css",
+  "site/index.html",
+  "site/journal.html",
+  "site/portail.css",
+  "site/portail.js",
+  "site/pwa.js",
+  "site/style-portail.css",
+  "site/style.css",
+  "site/sw.js",
+  "site/theme.js",
+  "site/transition.js",
+  "site/wiki-amphibiens.html",
+  "site/wiki-eau-douce.html",
+  "site/wiki-invertebres.html",
+  "site/wiki-mammiferes.html",
+  "site/wiki-oiseaux.html",
+  "site/wiki-reptiles.html"
+ ]
+}

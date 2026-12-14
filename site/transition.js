@@ -301,7 +301,7 @@
   const THEME_PAGE = {
     'wiki-eau-douce': 'aquariophilie', 'wiki-eau-salee': 'aquariophilie',
     'wiki-reptiles': 'terrariophilie', 'wiki-invertebres': 'terrariophilie', 'wiki-amphibiens': 'terrariophilie', 'wiki-mammiferes': 'mammiferes', 'wiki-oiseaux': 'oiseaux',
-    'fonctionnement': 'nacpedia', 'journal': 'nacpedia', 'bilan-nuit': 'nacpedia'
+    'fonctionnement': 'nacpedia', 'journal': 'nacpedia', 'bilan-nuit': 'nacpedia', 'architecture': 'nacpedia'
   };
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

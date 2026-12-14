@@ -119,5 +119,31 @@ class TestSenat(unittest.TestCase):
         self.assertFalse(validateur.senat_fiable("n'importe quoi", "accroche"))
 
 
+class TestCitations(unittest.TestCase):
+    def test_coupure_et_espaces(self):
+        page = "Males are territorial. It often refuses dried foods and needs live food."
+        self.assertTrue(senat.cite("It often refuses dried foods … needs live food", [page]))
+        self.assertTrue(senat.cite("refuses  dried\nfoods", [page]))
+        self.assertFalse(senat.cite("It often refuses dried foods … eats pellets happily", [page]))
+        self.assertFalse(senat.cite("court", [page]))
+
+
+class TestSecondeChance(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.TemporaryDirectory()
+
+    def tearDown(self):
+        self.d.cleanup()
+
+    def test_citation_fausse_puis_juste(self):
+        """Le sénateur dont la citation est introuvable revote une fois : son vote compte s'il cite juste."""
+        cit = "often refuses dried foods"
+        dem = faux([("oui", cit), ("oui", "phrase inventée de toutes pièces ici"), ("oui", cit), ("oui", cit)])
+        r = senat.voter("accroche", ACCROCHE, FAITS, PAGES, "google", demander=dem, racine=self.d.name)
+        self.assertEqual((r["issue"], r["valides"]), ("oui", 3))
+        self.assertEqual(dem.appels.count("senateur"), 4)  # 3 sénateurs + 1 seconde chance, pas de 4e famille
+        self.assertEqual(sorted(v["senateur"] for v in r["votes"]), [1, 2, 3])
+
+
 if __name__ == "__main__":
     unittest.main()

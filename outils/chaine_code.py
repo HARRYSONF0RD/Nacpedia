@@ -38,6 +38,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
+import carte  # noqa: E402
 import igph  # noqa: E402
 from agent import Agent, ErreurAgent  # noqa: E402
 
@@ -57,6 +58,9 @@ INTERDITS = (".git/", ".github/", "data/", "regles/", "reference/", "rapports/",
              "prompts/", "outils/", "scripts/", "archives/", "site/images/", "site/donnees/", "site/photos/",
              "site/vignettes/", "public/", "images/")
 FICHIERS_INTERDITS = ("site/journal-charte.json", "versions.json")
+# Fichiers qu'un chantier peut toucher sans les déclarer dans le plan (déclaration d'une page, tests du chantier,
+# descriptions de la carte écrites par DÉDALE après accord).
+HORS_PLAN = ("site/transition.js", "site/sw.js", carte.DESCRIPTIONS)
 ANIMATION = re.compile(r"@keyframes|\banimation\s*:|\.animate\s*\(|requestAnimationFrame|\btransition\s*:", re.I)
 REDUIRE = re.compile(r"prefers-reduced-motion")
 
@@ -97,7 +101,12 @@ ARCHITECTE_PLAN = Agent("architecte", "DÉDALE", {
 RELECTURE = {
     "type": "object", "required": ["decision", "raisons"], "additionalProperties": False,
     "properties": {"decision": {"enum": ["accord", "refus"]}, "raisons": {"type": "array", "items": TEXTE},
-                   "corrections": LISTE}}
+                   "corrections": LISTE,
+                   # Carte de l'architecture : DÉDALE décrit chaque fichier du site modifié ou créé (site/architecture.html).
+                   "descriptions": {"type": "array", "maxItems": 15, "items": {
+                       "type": "object", "required": ["chemin", "texte"], "additionalProperties": False,
+                       "properties": {"chemin": {"type": "string", "pattern": r"^site/[a-z0-9_-]+\.(html|js|css)$"},
+                                      "texte": {"type": "string", "minLength": 10, "maxLength": 400}}}}}}
 ARCHITECTE_RELECTURE = Agent("architecte", "DÉDALE", RELECTURE, critique=True, max_jetons=2000)
 
 REGULATEUR = Agent("regulateur", "NÉMÉSIS", {
@@ -483,8 +492,9 @@ def _croise(r, famille_codeur, qui):
     return r
 
 
-def relire(plan, proposition, diff, mesures, famille_codeur, auteur, changements, **k):
-    """Renvoie la liste des refus (vide = accord de DÉDALE et de NÉMÉSIS, et des gardiens du style si besoin)."""
+def relire(plan, proposition, diff, mesures, famille_codeur, auteur, changements, descriptions=None, **k):
+    """Renvoie la liste des refus (vide = accord de DÉDALE et de NÉMÉSIS, et des gardiens du style si besoin).
+    descriptions (dict) reçoit les descriptions de fichiers données par DÉDALE (carte de l'architecture)."""
     exclure = [famille_codeur]
     entree = {"mission": "relecture", "plan": plan, "resume": proposition["resume"], "diff": diff[:60000],
               "mesures": mesures, "auteur": auteur}
@@ -492,6 +502,9 @@ def relire(plan, proposition, diff, mesures, famille_codeur, auteur, changements
     a = _croise(ARCHITECTE_RELECTURE.lancer(entree, exclure_familles=exclure, **k), famille_codeur, "DÉDALE")
     if a["sortie"]["decision"] != "accord":
         refus += [f"DÉDALE : {x}" for x in a["sortie"]["raisons"] or ["refus sans raison"]]
+    elif descriptions is not None:
+        descriptions.update({d["chemin"]: d["texte"] for d in a["sortie"].get("descriptions") or []
+                             if d.get("chemin") in changements})
     n = _croise(REGULATEUR.lancer(entree, exclure_familles=exclure, **k), famille_codeur, "NÉMÉSIS")
     if n["sortie"]["decision"] != "ok":
         refus += [f"NÉMÉSIS : {x}" for x in (n["sortie"]["raisons"] or []) + (n["sortie"].get("retraits") or [])
@@ -575,7 +588,7 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
     try:
         # 1. Plan technique (DÉDALE), apparence (APHRODITE), animations (TERPSICHORE)
         if auteur == "developpeur":
-            p = ARCHITECTE_PLAN.lancer({"mission": "plan", "idee": idee}, **k)
+            p = ARCHITECTE_PLAN.lancer({"mission": "plan", "idee": idee, "carte": _carte_site(racine)}, **k)
             plan = p["sortie"]
             etat["nom"] = plan["nom"]
             if plan["decision"] != "plan":
@@ -624,7 +637,8 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
             except ErreurAgent as e:
                 return fin("abandon", "code", [str(e)])
             proposition, famille = c["sortie"], c.get("famille")
-            refus, mesures = _controler(dossier, sha_base, proposition, auteur, o, poids_avant, etat["nom"])
+            descriptions = {}
+            refus, mesures = _controler(dossier, sha_base, proposition, auteur, o, poids_avant, etat["nom"], plan)
             if not refus:
                 if not famille:
                     remettre_a_zero(dossier, sha_base)
@@ -632,7 +646,8 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
                                                            "croisé impossible (règle 3.8)"])
                 diff = _git(["diff", sha_base, "HEAD"], dossier)
                 try:
-                    refus = relire(plan, proposition, diff, mesures, famille, auteur, mesures.pop("_changements"), **k)
+                    refus = relire(plan, proposition, diff, mesures, famille, auteur, mesures.pop("_changements"),
+                                   descriptions=descriptions, **k)
                     if not refus:
                         refus = juger_captures(o["captures"](dossier), images_avant, famille, auteur, **k)
                 except ErreurAgent as e:
@@ -640,6 +655,8 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
                     remettre_a_zero(dossier, sha_base)  # code non relu : il ne reste pas sur la branche
                     return fin("en_attente", "relecture", [str(e)])
             sale = bool(mesures.pop("_changements", None)) or "lignes" in mesures
+            if not refus and descriptions:
+                mesures["descriptions"] = _noter_carte(dossier, descriptions, etat["nom"])
             etat["essais"].append({"essai": essai, "moteur": c["moteur"], "famille": famille, "refus": refus, **mesures})
             igph.greffer("chaîne du code", f"essai {essai} : {branche}", {"refus": refus[:5]}, racine=racine)
             if not refus:
@@ -660,12 +677,47 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
         fermer_chantier(racine, dossier)
 
 
-def _controler(dossier, sha_base, proposition, auteur, o, poids_avant, nom):
+def _carte_site(racine):
+    """Carte de l'architecture du site (outils/carte.py) donnée à DÉDALE pour son plan : qui dépend de quoi."""
+    try:
+        return carte.resume_site(carte.generer(racine))
+    except Exception as e:  # noqa: BLE001 — sans carte, DÉDALE planifie avec les seuls fichiers qu'il connaît
+        return {"erreur_carte": str(e)[:200]}
+
+
+def hors_plan(plan, changements):
+    """Fichiers changés que le plan de DÉDALE ne déclare pas (l'architecte décide de ce qui est touché)."""
+    declares = {f["chemin"] for f in plan.get("fichiers") or [] if isinstance(f, dict)}
+    declares |= {f for f in plan.get("fichiers") or [] if isinstance(f, str)}
+    declares |= {p["chemin"] for p in plan.get("pages_nouvelles") or []}
+    return sorted(c for c in changements if c not in declares and c not in HORS_PLAN and not TEST_NOUVEAU.match(c))
+
+
+def _noter_carte(dossier, descriptions, nom):
+    """Après accord : DÉDALE met à jour la carte (descriptions des fichiers changés), commit sur la branche du chantier."""
+    try:
+        notees = carte.noter_descriptions(dossier, descriptions, "DÉDALE")
+        if notees:
+            committer(dossier, [carte.DESCRIPTIONS], f"Chantier {nom} : carte de l'architecture mise à jour par DÉDALE")
+        return notees
+    except Exception as e:  # noqa: BLE001 — la carte ne bloque jamais un chantier accepté
+        return [f"carte non mise à jour : {str(e)[:200]}"]
+
+
+def _controler(dossier, sha_base, proposition, auteur, o, poids_avant, nom, plan=None):
     """Contrôles par script d'une proposition. Renvoie (refus, mesures)."""
     refus, changements = appliquer(dossier, sha_base, proposition, auteur)
     mesures = {"_changements": changements}
     if refus:
         return refus, mesures
+    if auteur == "developpeur" and plan:
+        refus = [f"fichier non prévu par le plan de DÉDALE : {c}" for c in hors_plan(plan, changements)]
+        if refus:
+            return refus, mesures
+    try:
+        mesures["impact"] = carte.impact(carte.generer(dossier), list(changements))
+    except Exception as e:  # noqa: BLE001
+        mesures["impact"] = [f"impact inconnu : {str(e)[:200]}"]
     mesures["lignes"] = compter_lignes(changements)
     if mesures["lignes"] > LIGNES_MAX[auteur]:
         return [f"{mesures['lignes']} lignes changées, plafond {LIGNES_MAX[auteur]}"], mesures
