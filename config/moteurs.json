@@ -71,12 +71,14 @@
       "taille_b": 120,
       "sujets_interdits": [],
       "quota": {
-        "par_minute": 30,
-        "par_jour": 1000,
+        "par_minute": 10,
+        "par_jour": 100,
         "jetons_par_minute": 8000,
         "jetons_par_jour": 200000,
-        "verifie_le": "2026-12-13",
-        "source": "https://console.groq.com/docs/rate-limits (gpt-oss-120b : 30/min, 1 000/jour, 8 000 jetons/min, 200 000 jetons/jour) + entêtes x-ratelimit du 2026-12-12"
+        "verifie_le": "2026-12-15",
+        "source": "https://console.groq.com/docs/rate-limits (page collée par le fondateur le 2026-12-15, offre gratuite, gpt-oss-120b : 10/min, 100/jour, 8 000 jetons/min, 200 000 jetons/jour) ; avant : 30/min et 1 000/jour (2026-12-13). Chiffres exacts du compte : console.groq.com/settings/limits",
+        "remise": "glissante",
+        "remise_note": "L'en-tête x-ratelimit-reset-requests donne un délai (ex. 2m59s) : fenêtre glissante, pas de minuit fixe ; le compteur local repart à 0 h UTC (approximation, prudente avec 100/jour)."
       },
       "conditions": "Vérifiées le 2026-12-12 : usage automatisé autorisé, pas d'entraînement sur nos données."
     },
