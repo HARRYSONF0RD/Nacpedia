@@ -37,7 +37,7 @@ jobs:
         run: python outils/validateur.py tout --rapport rapports/audit-validateur.md
       - name: Tests du Validateur
         run: python -m unittest tests.test_validateur
-      - name: Carte de l'architecture (lue dans le code, sans IA : site/architecture.json)
+      - name: "Carte de l'architecture (lue dans le code, sans IA : site/architecture.json)"
         run: python outils/carte.py
       - run: python scripts/construire.py
       - uses: actions/setup-node@v4

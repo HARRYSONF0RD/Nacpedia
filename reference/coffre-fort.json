@@ -6,7 +6,7 @@
   ".github/workflows/compte-rendu.yml": "af510560dc0d6f24f8d626de08fe4ddbd90a50e47bcc6cf0f51b8ec7af6cfe7a",
   ".github/workflows/filtre.yml": "8a337b2761e7a38d09bb846bd3432f50c0eb72b5447304f25563e2cabf26f8bc",
   ".github/workflows/miroir-gitlab.yml": "bb2464142660104b51bac13ef41b6bae748ee763a0dbeb7c1b13d5b181d8dffe",
-  ".github/workflows/pages.yml": "b2b239386ddeb959ee09a6ad2f4f89962b9fd6c89d08d7bbc4d36cc429133d61",
+  ".github/workflows/pages.yml": "86aff482cea4b7062a4df0fd2bf8f609cb21977b2e0d46448cc70eb2f79ddfe2",
   ".github/workflows/rapport.yml": "e038692cf33480c39986a2cf336ef797b8a451de55765f13f0748a7d2765de35",
   ".github/workflows/sante.yml": "0c480102737d589e5d28f619581e68927a2c4f56a437fd24f9ff3c4684578695",
   ".github/workflows/session-nuit.yml": "037fd47598920c12fae170f46a6260d0f87ee4ac0a8c1cb4613c04a0274107bb",
