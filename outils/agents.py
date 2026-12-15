@@ -67,7 +67,7 @@ ID_FAIT = r"^(F|FB|FP|AA|G)\d+$"
 AVIS_TRI = ("appuie", "contredit", "hors_sujet")
 # Moteurs permis pour RÉDIGER (2026-12-15, essai n°18 : Gemini épuisé, CADMOS parti sur workers-ai = fiche inutilisable).
 # Aucun disponible = la fiche est mise en attente et reprise quand le quota revient, jamais rédigée par un secours.
-MOTEURS_REDACTION = ("gemini", "gemini-31-lite", "openrouter-glm")
+MOTEURS_REDACTION = ("gemini", "gemini-31-lite", "openrouter-glm", "openrouter-nemotron")  # nemotron : remplaçant de GLM saturé (2026-12-15)
 
 
 def ids_des_dossiers(entree):

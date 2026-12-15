@@ -140,6 +140,23 @@
       "conditions": "Vérifiées le 2026-12-14 : compte gratuit sans carte ; API faite pour l'usage programmé (les conditions interdisent seulement d'aspirer le site, de revendre l'accès ou de contourner les limites). Le fournisseur d'un modèle gratuit peut garder les demandes : contenu public seulement. Taille : 744 Md de paramètres publiés pour GLM-5, non republiée pour 5.3. Ajouté le 2026-12-14 (décision du fondateur : moteur d'une famille nouvelle pour les contrôles croisés)."
     },
     {
+      "nom": "openrouter-nemotron",
+      "famille": "nvidia",
+      "actif": true,
+      "url": "https://openrouter.ai/api/v1/chat/completions",
+      "cle_env": "OPENROUTER_API_KEY",
+      "modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "taille_b": 550,
+      "sujets_interdits": [],
+      "quota": {
+        "par_minute": 20,
+        "par_jour": 50,
+        "verifie_le": "2026-12-15",
+        "source": "https://openrouter.ai/docs/api-reference/limits (modèles « :free » sans crédits achetés : 20 requêtes/min, 50 requêtes/jour, limite du COMPTE partagée avec openrouter-glm)"
+      },
+      "conditions": "Ajouté le 2026-12-15 : remplaçant d'openrouter-glm quand z-ai/glm-5.3:free est saturé chez son fournisseur (HTTP 429 « temporarily rate-limited upstream », test des moteurs du 2026-12-15). Même compte et mêmes conditions qu'openrouter-glm (contenu public seulement). Modèle choisi dans la liste publique https://openrouter.ai/api/v1/models (:free, 550 Md de paramètres, famille nouvelle)."
+    },
+    {
       "nom": "zai-glm-flash",
       "famille": "zhipu",
       "actif": false,
