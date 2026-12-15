@@ -2,6 +2,7 @@
 et moteurs permis par agent (CADMOS jamais rédigé par un moteur de secours, essai n°18)."""
 import json
 import sys
+import tempfile
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
@@ -37,7 +38,10 @@ class TestMoteursPermis(unittest.TestCase):
         def dem(messages, **k):
             vus.append(k.get("seulement"))
             return {"texte": json.dumps({"valeur": "Vit seul", "faits": ["F1"]}), "moteur": "gemini", "famille": "google", "jetons": 1}
-        agents.REECRITURE.lancer({"champ": "x", "faits": []}, demander=dem, racine=Path(__file__).parent / "_tmp_inexistant")
+        # Dossier temporaire du système, jamais dans tests/ (le coffre scelle tests/ : un fichier écrit ici faisait échouer
+        # le contrôle du coffre sur GitHub et bloquait la publication, 2026-12-15).
+        with tempfile.TemporaryDirectory() as tmp:
+            agents.REECRITURE.lancer({"champ": "x", "faits": []}, demander=dem, racine=Path(tmp))
         self.assertEqual(vus, [agents.MOTEURS_REDACTION])
         self.assertNotIn("workers-ai", agents.MOTEURS_REDACTION)
         self.assertEqual(agents.REDACTEUR.moteurs, agents.MOTEURS_REDACTION)

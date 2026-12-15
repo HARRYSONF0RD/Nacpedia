@@ -70,9 +70,9 @@
       "quota": {
         "par_minute": 5,
         "par_jour": 20,
-        "jetons_par_minute": 100000,
-        "verifie_le": null,
-        "source": "PROVISOIRE (2026-12-15) : modèle gratuit d'après https://aistudio.google.com/docs/pricing (« Free of charge ») ; limites du compte NON relevées dans AI Studio > Limite de débit : valeurs prudentes en attendant",
+        "jetons_par_minute": 250000,
+        "verifie_le": "2026-12-15",
+        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais, capture du 2026-12-15) : 5 requêtes/min, 250 000 jetons d'entrée/min, 20 requêtes/jour ; compteur séparé par modèle",
         "remise": "pacifique",
         "remise_source": "https://ai.google.dev/gemini-api/docs/rate-limits (lue le 2026-12-15) : « Requests per day (RPD) quotas reset at midnight Pacific time » ; limites par projet, pas par clé"
       },
@@ -91,9 +91,9 @@
       "quota": {
         "par_minute": 5,
         "par_jour": 20,
-        "jetons_par_minute": 100000,
-        "verifie_le": null,
-        "source": "PROVISOIRE (2026-12-15) : modèle gratuit d'après https://aistudio.google.com/docs/pricing (« Free of charge ») ; limites du compte NON relevées dans AI Studio > Limite de débit : valeurs prudentes en attendant",
+        "jetons_par_minute": 250000,
+        "verifie_le": "2026-12-15",
+        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais, capture du 2026-12-15) : 5 requêtes/min, 250 000 jetons d'entrée/min, 20 requêtes/jour ; compteur séparé par modèle",
         "remise": "pacifique",
         "remise_source": "https://ai.google.dev/gemini-api/docs/rate-limits (lue le 2026-12-15) : « Requests per day (RPD) quotas reset at midnight Pacific time » ; limites par projet, pas par clé"
       },
