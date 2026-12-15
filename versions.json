@@ -1,4 +1,7 @@
 [
+  {"version": "1.17.1", "date": "2026-12-15", "items": [
+    {"pour": "public", "texte": "La carte du site devient un vrai plan dessiné : chaque grand bloc est une bulle (ses points sont ses fichiers), reliée aux autres par des flèches dont l'épaisseur dit combien de fichiers en dépendent. Un clic sur une bulle montre ses fichiers en cartes lisibles, un clic sur un fichier éclaire ses liens sur le plan."}
+  ]},
   {"version": "1.17.0", "date": "2026-12-14", "items": [
     {"pour": "public", "texte": "Nouvelle page « La carte du site » : toute l'architecture du code, lue directement dans le code à chaque publication, avec ce que fait chaque pièce et qui dépend de quoi (lien depuis « Comment fonctionne Nacpedia »)."},
     {"pour": "public", "texte": "Les questions-réponses de la page « Comment fonctionne Nacpedia » s'ouvrent de nouveau, et les panneaux de la Constitution et du protocole HADES retrouvent leur animation normale (deux animations se superposaient)."}
