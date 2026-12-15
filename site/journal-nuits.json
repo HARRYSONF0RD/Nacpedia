@@ -1,6 +1,76 @@
 {
- "mis_a_jour": "2026-12-14",
+ "mis_a_jour": "2026-12-15",
  "nuits": [
+  {
+   "date": "2026-12-15",
+   "jour": "mardi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 10,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Idées des agents (dont amendements) : Régulateur : reçue; Président : refusée; Analyste : refusée; Stratège : refusée; Avocat du diable : reçue; Chargé de com : reçue",
+    "Boîte à idées de PHÉMÉ : PHÉMÉ : 4 idée(s) pour le conseil, 15 refusée(s)"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "jour": "mardi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 48,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (controleurs) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "jour": "mardi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 49,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "jour": "lundi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 54,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (seuil) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "jour": "lundi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 49,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
   {
    "date": "2026-12-14",
    "jour": "lundi",

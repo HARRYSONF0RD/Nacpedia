@@ -1,28 +1,32 @@
 {
- "mis_a_jour": "2026-12-14",
+ "mis_a_jour": "2026-12-15",
  "agents": [
   {
    "nom": "CLIO",
    "role": "Analyste",
    "groupe": "Décider",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
-    "gemini"
+    "gemini",
+    "gemini-36-flash"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 9,
+   "reussies": 9,
    "moteurs": [
-    "gemini"
+    "gemini",
+    "gemini-31-lite",
+    "cf-glm",
+    "gemini-36-flash"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": [
     {
      "date": "2026-12-13",
@@ -177,32 +181,56 @@
    ]
   },
   {
+   "nom": "NÉMÉSIS",
+   "role": "Régulateur",
+   "groupe": "Décider",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini-38-flash"
+   ],
+   "derniere": "2026-12-15",
+   "actions": []
+  },
+  {
+   "nom": "PHÉMÉ",
+   "role": "Boîte à idées",
+   "groupe": "Décider",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "openrouter-nemotron"
+   ],
+   "derniere": "2026-12-15",
+   "actions": []
+  },
+  {
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 18,
-   "reussies": 18,
+   "taches": 22,
+   "reussies": 22,
    "moteurs": [
     "gemini",
     "groq",
     "gemini-31-lite"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 111,
-   "reussies": 109,
+   "taches": 141,
+   "reussies": 139,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
-    "workers-ai",
-    "groq"
+    "groq",
+    "workers-ai"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": [
     {
      "date": "2026-12-12",
@@ -379,15 +407,16 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 18,
-   "reussies": 17,
+   "taches": 27,
+   "reussies": 26,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
+    "workers-ai",
     "groq",
-    "workers-ai"
+    "cf-glm"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
@@ -406,29 +435,33 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 35,
-   "reussies": 33,
+   "taches": 70,
+   "reussies": 68,
    "moteurs": [
     "groq",
     "workers-ai",
     "cf-glm",
-    "cf-gpt-oss"
+    "gemini",
+    "cf-gpt-oss",
+    "gemini-31-lite"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 38,
-   "reussies": 29,
+   "taches": 84,
+   "reussies": 75,
    "moteurs": [
     "groq",
     "workers-ai",
+    "cf-glm",
+    "cf-gpt-oss",
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": [
     {
      "date": "2026-12-13",
@@ -586,14 +619,15 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 14,
-   "reussies": 13,
+   "taches": 38,
+   "reussies": 37,
    "moteurs": [
-    "workers-ai",
     "groq",
+    "workers-ai",
+    "cf-gpt-oss",
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": [
     {
      "date": "2026-12-13",
@@ -746,14 +780,15 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 14,
-   "reussies": 13,
+   "taches": 36,
+   "reussies": 35,
    "moteurs": [
-    "workers-ai",
     "groq",
+    "workers-ai",
+    "cf-gpt-oss",
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": [
     {
      "date": "2026-12-13",
@@ -937,12 +972,13 @@
    "nom": "HERMÈS",
    "role": "Chargé de communication",
    "groupe": "Communiquer",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
-    "gemini-31-lite"
+    "gemini-31-lite",
+    "gemini-36-flash"
    ],
-   "derniere": "2026-12-13",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
@@ -1006,6 +1042,18 @@
    "actions": []
   },
   {
+   "nom": "MÉTIS",
+   "role": "stratege",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini-36-flash"
+   ],
+   "derniere": "2026-12-15",
+   "actions": []
+  },
+  {
    "nom": "PROMÉTHÉE",
    "role": "developpeur",
    "groupe": "Autres",
@@ -1021,49 +1069,55 @@
    "nom": "SÉNATEUR 1",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 9,
+   "reussies": 9,
    "moteurs": [
-    "cf-gpt-oss"
+    "cf-gpt-oss",
+    "groq",
+    "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 2",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 6,
-   "reussies": 3,
+   "taches": 12,
+   "reussies": 8,
    "moteurs": [
-    "cf-glm"
+    "cf-glm",
+    "workers-ai",
+    "cf-gpt-oss"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 3",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 4,
-   "reussies": 3,
+   "taches": 9,
+   "reussies": 8,
    "moteurs": [
+    "cf-glm",
     "cf-qwen",
     "cf-mistral"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 4",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
-    "cf-mistral"
+    "cf-mistral",
+    "cf-qwen"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-15",
    "actions": []
   },
   {
@@ -1100,6 +1154,18 @@
     "gemini"
    ],
    "derniere": "2026-12-14",
+   "actions": []
+  },
+  {
+   "nom": "ZEUS",
+   "role": "president",
+   "groupe": "Autres",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "gemini-38-flash"
+   ],
+   "derniere": "2026-12-15",
    "actions": []
   }
  ]
