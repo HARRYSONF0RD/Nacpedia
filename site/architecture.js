@@ -24,6 +24,8 @@
     'Site public': { icone: '🌐', c: 'var(--b8)', resume: 'Les pages, scripts et styles que vous voyez dans votre navigateur.' },
   };
   const W = 236; const H = 96; const HAUT_ETAGE = 158; const PAS = 300;
+  // Le trait s'arrête à la base de la pointe (refX 1) et la pointe (13 de long) finit juste avant le bord de la tuile.
+  const ECART = 15;
   const $ = (id) => document.getElementById(id);
   const SVG = 'http://www.w3.org/2000/svg';
   const nomCourt = (id) => id.split('/').pop();
@@ -68,15 +70,17 @@
       const s = Math.sign(b.x - a.x) || 1;
       if (Math.abs(b.x - a.x) > PAS * 1.5) { // pas voisines : en arc sous les tuiles, sans traverser celle du milieu
         const y = a.y + H / 2; const sx = a.x + s * 30 + decal; const ex = b.x - s * 30 + decal;
-        return [sx, y, sx, y + 30, ex, y + 30, ex, y + 6];
+        return [sx, y, sx, y + 34, ex, y + 34, ex, y + ECART];
       }
-      const sx = a.x + s * W / 2; const ex = b.x - s * (W / 2 + 6); const y = a.y + decal * 1.6;
+      const sx = a.x + s * W / 2; const ex = b.x - s * (W / 2 + ECART); const y = a.y + decal * 1.6;
       return [sx, y, sx + s * 10, y, ex - s * 10, y, ex, y];
     }
     const bas = b.y > a.y;
-    const sx = a.x + Math.max(-80, Math.min(80, (b.x - a.x) * 0.3)) + decal;
-    const ex = b.x + Math.max(-80, Math.min(80, (a.x - b.x) * 0.3)) + decal;
-    const sy = a.y + (bas ? H / 2 : -H / 2); const ey = b.y + (bas ? -H / 2 - 6 : H / 2 + 6);
+    // décalage borné : la pointe tombe dans le tiers du milieu de la tuile, jamais dans un coin (2026-12-15)
+    const borne = (v) => Math.max(-48, Math.min(48, v));
+    const sx = a.x + borne((b.x - a.x) * 0.3 + decal);
+    const ex = b.x + borne((a.x - b.x) * 0.3 + decal);
+    const sy = a.y + (bas ? H / 2 : -H / 2); const ey = b.y + (bas ? -H / 2 - ECART : H / 2 + ECART);
     const m = (ey - sy) / 2;
     return [sx, sy, sx, sy + m, ex, ey - m, ex, ey];
   }
@@ -84,7 +88,7 @@
   function dessinerPlan() {
     const svg = $('carte'); svg.innerHTML = '';
     const defs = el('defs', {}, svg);
-    const mk = el('marker', { id: 'tete', viewBox: '0 0 10 10', refX: '8', refY: '5', markerUnits: 'userSpaceOnUse', markerWidth: '11', markerHeight: '11', orient: 'auto-start-reverse' }, defs);
+    const mk = el('marker', { id: 'tete', viewBox: '0 0 10 10', refX: '1', refY: '5', markerUnits: 'userSpaceOnUse', markerWidth: '13', markerHeight: '13', orient: 'auto-start-reverse' }, defs);
     el('path', { d: 'M0,0 L10,5 L0,10 z', class: 'fleche-tete' }, mk);
     ETAGES.forEach((e, i) => {
       el('rect', { x: 8, y: 30 + i * HAUT_ETAGE, width: 984, height: HAUT_ETAGE - 12, rx: 16, class: 'fond-etage' }, svg);
@@ -101,7 +105,7 @@
       const decal = l.de < l.vers ? -7 : 7; // un aller et un retour ne se superposent pas
       const [sx, sy, c1x, c1y, c2x, c2y, ex, ey] = chemin(a, b, decal);
       const g = el('g', { class: 'fleche' + (l.n < 3 ? ' fin' : '') }, gl); g.dataset.de = l.de; g.dataset.vers = l.vers;
-      const p = el('path', { d: `M${sx},${sy} C${c1x},${c1y} ${c2x},${c2y} ${ex},${ey}`, 'stroke-width': String(1.4 + l.n * 0.45), 'marker-end': 'url(#tete)' }, g);
+      const p = el('path', { d: `M${sx},${sy} C${c1x},${c1y} ${c2x},${c2y} ${ex},${ey}`, 'stroke-width': String(Math.min(4.5, 1.4 + l.n * 0.45)), 'marker-end': 'url(#tete)' }, g);
       p.style.setProperty('--long', String(Math.ceil(Math.hypot(ex - sx, ey - sy) * 1.4)));
       {
         const mx = (sx + 3 * c1x + 3 * c2x + ex) / 8; const my = (sy + 3 * c1y + 3 * c2y + ey) / 8;
