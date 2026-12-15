@@ -38,7 +38,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -66,6 +66,26 @@ def aujourd_hui():
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 
+def _decalage_pacifique(t):
+    """Heure du Pacifique (États-Unis) : UTC-7 de 2e dimanche de mars 10 h UTC au 1er dimanche de novembre 9 h UTC, sinon UTC-8."""
+    def dimanche(annee, mois, rang):
+        d = datetime(annee, mois, 1, tzinfo=timezone.utc)
+        premier = d + timedelta(days=(6 - d.weekday()) % 7)
+        return premier + timedelta(weeks=rang - 1)
+    debut = dimanche(t.year, 3, 2) + timedelta(hours=10)
+    fin = dimanche(t.year, 11, 1) + timedelta(hours=9)
+    return timedelta(hours=-7 if debut <= t < fin else -8)
+
+
+def jour_du_moteur(moteur, maintenant=None):
+    """Jour du compteur d'un moteur, à l'heure de SA remise à zéro (2026-12-15) : Google remet les quotas par jour à
+    minuit heure du Pacifique (ai.google.dev, « Rate limits ») ; les autres, faute de mieux, à 0 h UTC."""
+    t = maintenant or datetime.now(timezone.utc)
+    if (moteur or {}).get("quota", {}).get("remise") == "pacifique":
+        t = t + _decalage_pacifique(t)
+    return t.strftime("%Y-%m-%d")
+
+
 def charger_quotas():
     try:
         q = json.loads(QUOTAS.read_text(encoding="utf-8"))
@@ -75,10 +95,14 @@ def charger_quotas():
         services = {}
         for n, s in q.get("services", {}).items():
             semaine = dict(s.get("semaine", {}))
-            if q.get("jour"):
+            garde = bool(s.get("jour_compteur")) and s.get("jour_compteur") == _jour_service(n)
+            if q.get("jour") and not garde:
                 semaine[q["jour"]] = s.get("requetes", 0)
             semaine = {j: v for j, v in sorted(semaine.items())[-6:]}  # 6 jours passés + aujourd'hui = 7
-            services[n] = {"pause_jusqu_a": s.get("pause_jusqu_a", 0),
+            services[n] = {"pause_jusqu_a": s.get("pause_jusqu_a", 0), "jour_compteur": s.get("jour_compteur"),
+                           # compteur gardé si le jour du moteur n'a pas changé (Google : minuit Pacifique, pas 0 h UTC)
+                           **({"requetes": s.get("requetes", 0), "jetons": s.get("jetons", 0)}
+                              if garde else {}),
                            "plafond_appris": s.get("plafond_appris"), "semaine": semaine,
                            "facteur_jetons": s.get("facteur_jetons", 1.0),
                            "echecs": [e for e in s.get("echecs", []) if e[0] > time.time() - 86400]}
@@ -92,8 +116,24 @@ def sauver_quotas(q):
     QUOTAS.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def _jour_service(nom):
+    try:
+        return jour_du_moteur(next((x for x in charger_config()["moteurs"] if x["nom"] == nom), None))
+    except (OSError, ValueError, KeyError):
+        return aujourd_hui()
+
+
 def etat(q, nom):
     s = q["services"].setdefault(nom, {})
+    # Compteur du jour à l'heure de remise du moteur (2026-12-15) : Gemini repart à 9 h à Paris, pas à 1 h.
+    try:
+        m = next((x for x in charger_config()["moteurs"] if x["nom"] == nom), None)
+    except (OSError, ValueError, KeyError):
+        m = None
+    j = jour_du_moteur(m)
+    if s.get("jour_compteur") and s["jour_compteur"] != j:
+        s["requetes"], s["jetons"] = 0, 0
+    s["jour_compteur"] = j
     for k, v in (("requetes", 0), ("jetons", 0), ("minute", []), ("pause_jusqu_a", 0),
                  ("plafond_appris", None), ("echecs_429", 0), ("semaine", {}), ("jetons_minute", []),
                  ("facteur_jetons", 1.0), ("echecs", [])):
@@ -314,7 +354,7 @@ def lister_modeles(moteur):
 
 
 def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=0.3,
-             moteur_impose=None, journal=print, exclure_familles=(), vision=False, exclure_moteurs=()):
+             moteur_impose=None, journal=print, exclure_familles=(), vision=False, exclure_moteurs=(), seulement=()):
     """Pose la question au premier moteur disponible.
 
     messages : liste {"role", "content"} (contenu PUBLIC uniquement).
@@ -325,6 +365,7 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
     vision : la question contient des images (seuls les moteurs marqués "vision" dans la configuration).
     exclure_familles : contrôle croisé (règle 3.8) : familles de modèle interdites pour cette question.
     exclure_moteurs : moteurs à ne pas reprendre (l'agent vient d'en recevoir une réponse inutilisable).
+    seulement : moteurs permis pour cet agent (2026-12-15 : CADMOS rédigé par un moteur de secours = fiche inutilisable).
     Renvoie {"texte", "moteur", "modele", "famille", "jetons", "ecartes"} (ecartes = {moteur: raison}).
     """
     cfg = charger_config()
@@ -342,6 +383,7 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
         s = etat(q, nom)
         estimation = estimation_moteur(s, base)
         raison = "écarté par l'agent (réponse inutilisable juste avant)" if nom in exclure_moteurs else \
+            "non permis pour cet agent" if seulement and nom not in seulement else \
             disponible(moteur, marges, s, sujet, critique, exclure_familles, vision, estimation)
         if raison:
             raisons[nom] = raison

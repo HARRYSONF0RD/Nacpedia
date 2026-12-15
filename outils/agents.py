@@ -65,6 +65,9 @@ TRADUCTEUR = Agent("traducteur", "ÉCHO", {
 ID_FAIT = r"^(F|FB|FP|AA|G)\d+$"
 
 AVIS_TRI = ("appuie", "contredit", "hors_sujet")
+# Moteurs permis pour RÉDIGER (2026-12-15, essai n°18 : Gemini épuisé, CADMOS parti sur workers-ai = fiche inutilisable).
+# Aucun disponible = la fiche est mise en attente et reprise quand le quota revient, jamais rédigée par un secours.
+MOTEURS_REDACTION = ("gemini", "gemini-31-lite", "openrouter-glm")
 
 
 def ids_des_dossiers(entree):
@@ -100,7 +103,7 @@ REDACTEUR = Agent("redacteur", "CADMOS", {
         "appuis": {"type": "array", "minItems": 1, "items": {
             "type": "object", "required": ["champ", "faits"],
             "properties": {"champ": TEXTE, "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": ID_FAIT}}}}},
-        "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=10000, valider=verifier_tri)
+        "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=10000, valider=verifier_tri, moteurs=MOTEURS_REDACTION)
 
 
 # ÉCHO, plume de l'accroche (fondateur, 2026-12-14) : à partir des anecdotes d'ARIANE, sinon des champs vérifiés de la
@@ -119,7 +122,7 @@ REECRITURE = Agent("reecriture", "CADMOS", {
     "type": "object", "required": ["valeur", "faits"], "additionalProperties": False,
     "properties": {"valeur": {"type": "string", "minLength": 3, "maxLength": 300},
                    "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": ID_FAIT}}}},
-    max_jetons=500, temperature=0.1)
+    max_jetons=500, temperature=0.1, moteurs=MOTEURS_REDACTION)
 
 
 def _nombres(texte):

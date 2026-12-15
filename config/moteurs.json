@@ -30,7 +30,9 @@
         "par_jour": 500,
         "jetons_par_minute": 250000,
         "verifie_le": "2026-12-13",
-        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais) : 15 requêtes/min, 250 000 jetons d'entrée/min, 500 requêtes/jour"
+        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais) : 15 requêtes/min, 250 000 jetons d'entrée/min, 500 requêtes/jour",
+        "remise": "pacifique",
+        "remise_source": "https://ai.google.dev/gemini-api/docs/rate-limits (lue le 2026-12-15) : « Requests per day (RPD) quotas reset at midnight Pacific time » ; limites par projet, pas par clé"
       },
       "conditions": "Vérifiées le 2026-12-12 : contenu public seulement (l'offre gratuite peut servir à l'entraînement), jamais d'ancrage Search/Maps, jamais depuis le navigateur des visiteurs."
     },
@@ -49,7 +51,9 @@
         "par_jour": 500,
         "jetons_par_minute": 250000,
         "verifie_le": "2026-12-13",
-        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais) : 15 requêtes/min, 250000 jetons d'entrée/min, 500 requêtes/jour ; quota séparé de gemini-3.5-flash-lite"
+        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais) : 15 requêtes/min, 250000 jetons d'entrée/min, 500 requêtes/jour ; quota séparé de gemini-3.5-flash-lite",
+        "remise": "pacifique",
+        "remise_source": "https://ai.google.dev/gemini-api/docs/rate-limits (lue le 2026-12-15) : « Requests per day (RPD) quotas reset at midnight Pacific time » ; limites par projet, pas par clé"
       },
       "conditions": "Vérifiées le 2026-12-12 : contenu public seulement (l'offre gratuite peut servir à l'entraînement), jamais d'ancrage Search/Maps, jamais depuis le navigateur des visiteurs."
     },
@@ -91,7 +95,9 @@
         "par_jour": 14400,
         "jetons_par_minute": 16000,
         "verifie_le": "2026-12-13",
-        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais) : 30 requêtes/min, 16000 jetons d'entrée/min, 14400 requêtes/jour ; quota séparé de gemini-3.5-flash-lite"
+        "source": "AI Studio > Limite de débit (compte du fondateur, niveau sans frais) : 30 requêtes/min, 16000 jetons d'entrée/min, 14400 requêtes/jour ; quota séparé de gemini-3.5-flash-lite",
+        "remise": "pacifique",
+        "remise_source": "https://ai.google.dev/gemini-api/docs/rate-limits (lue le 2026-12-15) : « Requests per day (RPD) quotas reset at midnight Pacific time » ; limites par projet, pas par clé"
       },
       "conditions": "Vérifiées le 2026-12-12 : contenu public seulement (l'offre gratuite peut servir à l'entraînement), jamais d'ancrage Search/Maps, jamais depuis le navigateur des visiteurs."
     },
@@ -165,7 +171,11 @@
       "url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions",
       "cle_env": "CLOUDFLARE_API_TOKEN",
       "modele": "@cf/zai-org/glm-4.7-flash",
-      "parametres": {"chat_template_kwargs": {"enable_thinking": false}},
+      "parametres": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
       "_note_parametres": "2026-12-14 (essai n°11) : réflexion activée par défaut = 3 réponses vides pour ÉCHO ; coupée par chat_template_kwargs.enable_thinking=false (schéma d'entrée du modèle, developers.cloudflare.com/workers-ai/models/glm-4.7-flash/).",
       "taille_b": 30,
       "sujets_interdits": [],
@@ -210,7 +220,11 @@
       "url": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1/chat/completions",
       "cle_env": "CLOUDFLARE_API_TOKEN",
       "modele": "@cf/qwen/qwen3.8-27b",
-      "parametres": {"chat_template_kwargs": {"enable_thinking": false}},
+      "parametres": {
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
       "_note_parametres": "2026-12-14 (essai n°13) : réponse vide au Sénat (réflexion qui a mangé la place, fin « length ») ; réflexion coupée comme pour cf-glm.",
       "taille_b": 27,
       "sujets_interdits": [],

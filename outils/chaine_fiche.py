@@ -898,7 +898,14 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS
-        red = agents.rediger(nom, ex["acceptes"], modele, **k)
+        try:
+            red = agents.rediger(nom, ex["acceptes"], modele, **k)
+        except ErreurAgent as e:
+            # Aucun moteur de rédaction (Gemini, GLM) disponible : la fiche attend le retour du quota (2026-12-15),
+            # au lieu d'être rédigée par un moteur de secours (essai n°18).
+            if "aucun moteur disponible" in str(e):
+                return fin("attente", "CADMOS", [f"aucun moteur de rédaction disponible ({', '.join(agents.MOTEURS_REDACTION)}) : {str(e)[:300]}"])
+            raise
         fiche = red["sortie"]["fiche"]
         # Champs de structure remplis par script (jamais devinés par l'IA) : règne, type, milieu du fichier ; famille et
         # genre selon GBIF.
@@ -1011,6 +1018,16 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                     return fin("attente", "reecriture", [att])
                 if not ok_d:
                     return fin("abandon", "senat", ["niveauDifficulte refusée par le Sénat et non réécrite : " + "; ".join(notes_d)])
+            # Champ VITAL refusé par le Sénat (essai n°18 : sociabilité) : réécrit comme après un démenti des contrôleurs ;
+            # s'il ne peut pas l'être, il reste « Non précisé » et le seuil minimal tranche ensuite.
+            vit_non = [c for c, i in issues.items() if i == "non" and c in vitaux(fichier)]
+            if vit_non:
+                motifs_v = [f"Sénat : {(detail.get(c) or {}).get('raison', 'non fiable')}" for c in vit_non]
+                notes_v, ok_v, att = reecrire_vitaux(fiche, fichier, {"refus": vit_non, "raisons": motifs_v}, {}, ex["acceptes"],
+                                                     appuis, red["famille"], **k)
+                rapport["etapes"]["senat_vitaux"] = notes_v
+                if att:
+                    return fin("attente", "reecriture", [att])
         # 5 quater. Accroche (fondateur, 2026-12-14) : écrite par ÉCHO avec les anecdotes d'ARIANE, sinon avec les champs
         # vérifiés ; doute sur ses sources = Sénat ; ÉCHO ou Sénat sans quota = fiche en attente (reprise ensuite).
         plume = ecrire_accroche(fiche, ex["acceptes"], appuis, **k)
