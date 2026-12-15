@@ -188,10 +188,22 @@ def essai(run=None):
     return lignes
 
 
+def sauvegarde_disque():
+    """Copie de secours sur E: (outils/sauvegarde_disque.ps1, faite par les hooks) : alerte si elle date de plus d'un jour."""
+    m = Path("E:/Sauvegarde Nacpedia/derniere-sauvegarde.txt")
+    if not m.exists():
+        return ["⚠ Copie de secours sur E: introuvable (disque E absent ou jamais faite : powershell -File outils/sauvegarde_disque.ps1 -Force)"]
+    texte = m.read_text(encoding="utf-8-sig").strip()
+    age_h = (time.time() - m.stat().st_mtime) / 3600
+    alerte = " ⚠ plus d'un jour : relancer powershell -File outils/sauvegarde_disque.ps1 -Force" if age_h > 24 or "ÉCHEC" in texte else ""
+    return [f"Copie de secours (E:) : {texte}{alerte}"]
+
+
 def reprise():
     sh("git", "fetch", "-q", "origin")
     lignes = ["== Tâches ouvertes (notes/a-faire-demain.md) =="] + taches_ouvertes()
     lignes += ["", "== Git =="] + etat_git()
+    lignes += sauvegarde_disque()
     sauve = NOTES / "sauvegarde-auto.md"
     if sauve.exists() and "aucun fichier modifié" not in sauve.read_text(encoding="utf-8"):
         lignes.append("⚠ notes/sauvegarde-auto.md signale des fichiers non publiés")

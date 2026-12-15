@@ -1,13 +1,44 @@
 {
   "hooks": {
     "PreCompact": [
-      { "hooks": [ { "type": "command", "command": "python outils/sauvegarde_auto.py" } ] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python outils/sauvegarde_auto.py"
+          }
+        ]
+      }
     ],
     "SessionEnd": [
-      { "hooks": [ { "type": "command", "command": "python outils/sauvegarde_auto.py" } ] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python outils/sauvegarde_auto.py"
+          }
+        ]
+      }
     ],
     "Stop": [
-      { "hooks": [ { "type": "command", "command": "python outils/sauvegarde_auto.py" } ] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python outils/sauvegarde_auto.py"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python outils/sauvegarde_auto.py"
+          }
+        ]
+      }
     ]
   }
 }
