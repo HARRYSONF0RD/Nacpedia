@@ -258,6 +258,29 @@
   });
   $('recherche').addEventListener('input', (e) => chercher(e.target.value.trim().toLowerCase()));
 
+  // « Tous les liens entre les blocs » : ouverture et fermeture en douceur (hauteur + fondu), au clic (2026-12-15).
+  (function deroulant() {
+    const d = document.querySelector('.liens-blocs'); if (!d) return;
+    const resume = d.querySelector('summary'); const corps = d.querySelector('ul');
+    const calme = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let anim = null;
+    resume.addEventListener('click', (e) => {
+      if (calme.matches || !corps.animate) return; // mouvement réduit : ouverture directe
+      e.preventDefault();
+      const ouvrir = !d.open || d.classList.contains('ferme');
+      if (anim) anim.cancel();
+      d.classList.remove('ferme');
+      if (ouvrir) d.open = true; else d.classList.add('ferme');
+      const h = corps.scrollHeight;
+      anim = corps.animate(ouvrir
+        ? [{ height: '0px', opacity: 0 }, { height: h + 'px', opacity: 1 }]
+        : [{ height: h + 'px', opacity: 1 }, { height: '0px', opacity: 0 }],
+      { duration: Math.min(520, 220 + h * 0.4), easing: 'cubic-bezier(.2,.7,.2,1)' });
+      corps.style.overflow = 'hidden';
+      anim.onfinish = () => { corps.style.overflow = ''; anim = null; if (!ouvrir) { d.open = false; d.classList.remove('ferme'); } };
+    });
+  })();
+
   fetch('architecture.json', { cache: 'no-cache' }).then((r) => r.json()).then((c) => { carte = c; dessiner(); })
     .catch(() => { $('carte').innerHTML = '<text x="500" y="330" text-anchor="middle" fill="currentColor">La carte n\'a pas pu être chargée.</text>'; });
 })();

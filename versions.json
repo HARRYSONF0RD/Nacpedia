@@ -1,4 +1,5 @@
 [
+  {"version": "1.17.5", "date": "2026-12-15", "items": [{"pour": "public", "texte": "Carte du site : la liste « Tous les liens entre les blocs » s'ouvre et se ferme en douceur, et sa petite flèche pivote."}]},
   {"version": "1.17.4", "date": "2026-12-15", "items": [{"pour": "public", "texte": "Carte du site : les pointes des flèches arrivent maintenant nettement au bord des tuiles, au milieu et jamais dans un coin, et les traits épais ne dépassent plus de leur pointe."}]},
   {"version": "1.17.3", "date": "2026-12-15", "items": [
     {"pour": "public", "texte": "Carte du site plus lisible : plus de textes recouverts par les traits, les petits liens et les nombres n'apparaissent qu'au clic sur une tuile, et le panneau garde la hauteur de la carte (la page ne saute plus quand on clique), avec un changement en fondu."}

@@ -103,7 +103,8 @@ main{max-width:1320px;margin:0 auto;padding:18px 16px 60px}
 .liens-blocs{margin:22px 0 0}
 .liens-blocs summary{cursor:pointer;font:600 1.05rem Newsreader,Georgia,serif;text-align:center;list-style:none}
 .liens-blocs summary::-webkit-details-marker{display:none}
-.liens-blocs summary::after{content:" ▾";color:var(--doux)}
+.liens-blocs summary::after{content:"▾";display:inline-block;margin-left:.35em;color:var(--doux);transition:transform .35s ease}
+.liens-blocs[open]:not(.ferme) summary::after{transform:rotate(180deg)}
 .liens-blocs ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 14px;font-size:.86rem}
 .liens-blocs li{border-bottom:1px dashed var(--filet);padding:4px 0;display:flex;justify-content:space-between;gap:8px}
 @media (max-width:980px){
