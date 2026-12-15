@@ -83,6 +83,16 @@ PLUME = Agent("accroche", "ÉCHO", {
     max_jetons=700, temperature=0.4)
 
 
+# CADMOS, réécriture d'un champ VITAL démenti par ALÉTHEIA (essai n°16, 2026-12-15) : au lieu de le vider (fiche alors
+# recalée au seuil minimal), il le réécrit avec les seuls faits acceptés de ce champ ; nombres vérifiés par script,
+# puis ALÉTHEIA revérifie (autre famille de modèle). Échec = « Non précisé » comme avant.
+REECRITURE = Agent("reecriture", "CADMOS", {
+    "type": "object", "required": ["valeur", "faits"], "additionalProperties": False,
+    "properties": {"valeur": {"type": "string", "minLength": 3, "maxLength": 300},
+                   "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": ID_FAIT}}}},
+    max_jetons=500, temperature=0.1)
+
+
 def _nombres(texte):
     return {n.replace(",", ".").rstrip("0").rstrip(".") or "0" for n in re.findall(r"\d+(?:[.,]\d+)?", texte or "")}
 

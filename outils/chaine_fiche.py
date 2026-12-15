@@ -83,10 +83,15 @@ def _feuilles(v):
         yield v
 
 
+def vitaux(fichier):
+    """Champs vitaux du groupe (chemins pointés), identité commune et alimentation comprises."""
+    return VITAUX_COMMUNS + VITAUX.get(fichier, []) + ([] if fichier == "plantes" else ["alimentation"])
+
+
 def verifier_seuil(fiche, fichier):
     """Renvoie la liste des raisons d'abandon (vide = seuil atteint) : champs vitaux du groupe manquants, puis part de « Non précisé »."""
     raisons = []
-    manquants = [c for c in VITAUX_COMMUNS + (VITAUX.get(fichier, []) + ([] if fichier == "plantes" else ["alimentation"])) if _vide(validateur._valeur(fiche, c))]
+    manquants = [c for c in vitaux(fichier) if _vide(validateur._valeur(fiche, c))]
     if manquants:
         raisons.append("seuil minimal de publication : champ(s) vital(aux) manquant(s) ou « Non précisé » : " + ", ".join(manquants))
     textes = [x for k, v in fiche.items() if k not in _HORS_SEUIL for x in _feuilles(v)]
@@ -682,6 +687,82 @@ def reparer(fiche, fichier, ctl, appuis, faits):
     return notes
 
 
+FAITS_REECRITURE_MAX = 15
+
+
+def _poser(fiche, chemin, valeur):
+    section, _, sous = chemin.partition(".")
+    if sous:
+        fiche.setdefault(section, {})[sous] = valeur
+    else:
+        fiche[section] = valeur
+
+
+def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacteur, **k):
+    """Champ VITAL démenti → réécrit au lieu d'être vidé (essai n°16, 2026-12-15 : « solitaire » de Badis badis, juste
+    selon FishBase mais appuyé par CADMOS sur trois faits qui ne le disaient pas → vidé → fiche recalée au seuil).
+    Après reparer() : pour chaque champ vital refusé et resté vide, CADMOS le réécrit avec les seuls faits acceptés de
+    ce champ (ou de sa section) ; scripts : faits cités existants, nombres présents, appui suffisant (I03) ; puis
+    ALÉTHEIA revérifie (autre famille que CADMOS). Tout échec laisse « Non précisé » (le seuil tranche ensuite).
+    Renvoie (notes, champs réécrits, raison d'attente ou None si un agent est sans quota)."""
+    motifs = {}
+    for c, r in zip(ctl.get("refus") or [], ctl.get("raisons") or []):
+        motifs.setdefault(c, r)
+    notes, reecrits = [], []
+    for c in dict.fromkeys(ctl.get("refus") or []):
+        if c not in vitaux(fichier) or not _vide(validateur._valeur(fiche, c)):
+            continue  # pas vital, ou déjà repris par script (taille FishBase, alimentation FishBase)
+        section = c.split(".")[0]
+        cands = [f for f in faits if f.get("champ") in (c, section)][:FAITS_REECRITURE_MAX]
+        if not cands:
+            notes.append(f"{c} : aucun fait accepté pour le réécrire")
+            continue
+        try:
+            r = agents.REECRITURE.lancer({
+                "espece": fiche.get("nomScientifique"), "champ": c, "ancienne_valeur": anciens.get(c),
+                "motif": motifs.get(c, "")[:500],
+                "faits": [{"id": f["id"], "valeur": f.get("valeur"), "extrait": f.get("extrait"), "rang": f.get("rang")} for f in cands]},
+                **k)
+        except ErreurAgent as e:
+            return notes, reecrits, f"CADMOS (réécriture de {c}) indisponible : {str(e)[:150]}"
+        valeur = r["sortie"]["valeur"].strip()
+        ids_ok = {f["id"] for f in cands}
+        ids = [i for i in dict.fromkeys(r["sortie"]["faits"]) if i in ids_ok]
+        source = " ".join(f"{f.get('valeur')} {f.get('extrait')}" for f in cands if f["id"] in ids)
+        if not ids or len(ids) != len(r["sortie"]["faits"]) or not agents.nombres_presents(valeur, source):
+            notes.append(f"{c} : réécriture refusée par script (fait cité inconnu ou nombre absent des extraits)")
+            continue
+        if valeur == anciens.get(c) and set(ids) == set(next((a["faits"] for a in appuis if a["champ"] == c), [])):
+            notes.append(f"{c} : réécriture identique à la valeur démentie")
+            continue
+        _poser(fiche, c, valeur)
+        appui = [{"champ": c, "faits": ids}]
+        appuis[:] = [a for a in appuis if a["champ"] != c] + appui
+        reconstruire_preuves(fiche, appui, faits)
+
+        def annuler(pourquoi):
+            _poser(fiche, c, controleurs.NON_PRECISE)
+            fiche.get("preuves", {}).pop(c, None)
+            appuis[:] = [a for a in appuis if a["champ"] != c]
+            notes.append(f"{c} : réécriture « {valeur[:80]} » refusée ({pourquoi[:200]})")
+        faible = [e for e in validateur.valider(fiche, fichier, strict=True) if e.code == "I03"
+                  and re.match(r"preuves\." + re.escape(c) + r"\b(?!\.)", e.message)]
+        if faible:
+            annuler(f"LYNCÉE : {faible[0].message}")
+            continue
+        exclure = [x for x in (famille_redacteur, r.get("famille")) if x]
+        ok, pourquoi = controleurs.verifier_champ(fiche, c, faits, appuis, exclure, **k)
+        if ok is None:
+            annuler(pourquoi)
+            return notes, reecrits, pourquoi
+        if not ok:
+            annuler(f"ALÉTHEIA : {pourquoi}")
+            continue
+        reecrits.append(c)
+        notes.append(f"{c} : démenti → réécrit par CADMOS (« {valeur[:80]} », faits {', '.join(ids)}) et confirmé par ALÉTHEIA")
+    return notes, reecrits, None
+
+
 _NB = re.compile(r"\d+(?:[.,]\d+)?")
 
 
@@ -928,14 +1009,20 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
         if ctl["bloque"]:
             # Réparer plutôt qu'abandonner : les champs démentis sont retirés, puis la fiche repasse les scripts.
+            anciens = {c: validateur._valeur(fiche, c) for c in ctl.get("refus") or []}
             notes = reparer(fiche, fichier, ctl, appuis, ex["acceptes"])
             if notes is None:
                 return fin("abandon", "controleurs", ctl["raisons"])
             rapport["etapes"]["reparations"] = {"refus": ctl["raisons"], "faites": notes}
+            # Champ vital démenti : réécrit par CADMOS puis revérifié par ALÉTHEIA, au lieu d'être vidé (2026-12-15)
+            notes_v, reecrits, attente = reecrire_vitaux(fiche, fichier, ctl, anciens, ex["acceptes"], appuis, red["famille"], **k)
+            notes += notes_v
+            if attente:
+                return fin("attente", "reecriture", [attente])
             if "accroche" in ctl["refus"]:
                 # Accroche démentie : ÉCHO la réécrit avec les champs vérifiés restants (fondateur, 2026-12-14) ; le
                 # gabarit de reparer() ne reste que pour le rejeu sans IA (anticipation.py). ÉCHO sans quota = attente.
-                appuis = [a for a in appuis if a["champ"] not in ctl["refus"]]
+                appuis = [a for a in appuis if a["champ"] not in ctl["refus"] or a["champ"] in reecrits]
                 plume = ecrire_accroche(fiche, ex["acceptes"], appuis, modes=("fiche",), **k)
                 notes.append(f"accroche réécrite par ÉCHO ({plume['mode']})" if plume["mode"] else plume["raison"])
                 if not plume["mode"]:
@@ -946,7 +1033,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                 if not ok:
                     return fin("abandon", "controleurs", ctl["raisons"] + [f"accroche réécrite par ÉCHO démentie : {pourquoi}"])
             retires_ctl = [{"champ": c, "organismes": [], "motif": "démenti par ALÉTHEIA et la contre-expertise : à compléter "
-                            "avec une source sérieuse qui le dit"} for c in ctl["refus"]]
+                            "avec une source sérieuse qui le dit"} for c in dict.fromkeys(ctl["refus"]) if c not in reecrits]
             noter_manques(fiche, fichier, retires_ctl, racine)
             rapport["etapes"]["manques"] = manques + retires_ctl
             restes = [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in validateur.valider(fiche, fichier, strict=True)

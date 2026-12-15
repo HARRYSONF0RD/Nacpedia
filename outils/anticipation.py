@@ -125,6 +125,7 @@ SCENARIO = [  # (agent, critique, sujet, exclure la famille de, vision)
     ("ALÉTHEIA (vérification)", True, None, "CADMOS", False),
     ("LYNCÉE (anomalies)", True, None, "CADMOS", False),
     ("ASCLÉPIOS (bien-être)", True, "sante", "CADMOS", False),
+    ("CADMOS (réécriture d'un champ vital démenti)", False, None, None, False),
     ("HÉLIOS (photos)", False, None, None, True),
 ]
 

@@ -164,7 +164,9 @@ def verifier_champ(fiche, chemin, faits, appuis, famille_redacteur, **k):
     if not champ["faits"]:
         return True, "aucun fait cité : faite des seuls champs posés par script"
     try:
-        r = VERIFICATEUR.lancer({"champs": [champ]}, exclure_familles=[famille_redacteur] if famille_redacteur else [], **k)
+        # famille_redacteur : une famille, ou une liste (rédacteur + réécrivain d'un champ vital, 2026-12-15)
+        exclure = list(famille_redacteur) if isinstance(famille_redacteur, (list, tuple)) else [famille_redacteur] if famille_redacteur else []
+        r = VERIFICATEUR.lancer({"champs": [champ]}, exclure_familles=exclure, **k)
     except ErreurAgent as e:
         return None, f"ALÉTHEIA indisponible : {str(e)[:150]}"
     v = next((x for x in r["sortie"]["verdicts"] if x["champ"] == chemin), None)
