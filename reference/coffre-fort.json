@@ -13,7 +13,7 @@
   ".github/workflows/stats.yml": "57d06f1ca61f6032236d7e343c1ef942c7ec147a3b5ec92d219127c9350bef58",
   ".github/workflows/test-moteurs.yml": "62caf3bdceaf46f35ff35a63f70f14f215bf1e66dd788420378c0b6358bc072a",
   ".github/workflows/test-outils-web.yml": "9627629d8ed17642292861d321181a24af374f157e4d89b59e6fcae1b64547f6",
-  ".github/workflows/vote-sources.yml": "09547df62332f83a5a9552f9348153ebf3721fa9140c77bc70f3fdea4b794c3c",
+  ".github/workflows/vote-sources.yml": "cbe3c910387245005c32dc04e6d91a309e553fbee856cb677ecb444891b59507",
   "LICENSE": "6eb29144742d84ed098380dae808d6486d1c1b1d6343eeacce55674f0b44d882",
   "PLAN.md": "b863a0266f85a8fb05367916f45e58884acd818fe1a7664e7b0221c473648947",
   "config/amendements.json": "d0fa1aeb69084560307f33e893f1d6e071400860f3a864bd8c925c62ed6eb853",
