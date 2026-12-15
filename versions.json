@@ -1,4 +1,7 @@
 [
+  {"version": "1.17.3", "date": "2026-12-15", "items": [
+    {"pour": "public", "texte": "Carte du site plus lisible : plus de textes recouverts par les traits, les petits liens et les nombres n'apparaissent qu'au clic sur une tuile, et le panneau garde la hauteur de la carte (la page ne saute plus quand on clique), avec un changement en fondu."}
+  ]},
   {"version": "1.17.2", "date": "2026-12-15", "items": [
     {"pour": "public", "texte": "La carte du site se lit maintenant par étages (les réveils, les décideurs, les ateliers, ce que vous voyez), avec des tuiles aux couleurs du site et un panneau d'accueil à côté de la carte : un clic sur une tuile ou un fichier s'affiche dans ce panneau, sans faire défiler la page. Sur téléphone, le panneau s'ouvre en bas de l'écran."}
   ]},

@@ -66,8 +66,12 @@
   function chemin(a, b, decal) {
     if (a.etage === b.etage) { // même étage : de côté à côté, en arc par-dessus
       const s = Math.sign(b.x - a.x) || 1;
-      const sx = a.x + s * W / 2; const ex = b.x - s * W / 2; const y = a.y - 14 + decal;
-      return [sx, y, sx + s * 40, y - 40, ex - s * 40, y - 40, ex, y];
+      if (Math.abs(b.x - a.x) > PAS * 1.5) { // pas voisines : en arc sous les tuiles, sans traverser celle du milieu
+        const y = a.y + H / 2; const sx = a.x + s * 30 + decal; const ex = b.x - s * 30 + decal;
+        return [sx, y, sx, y + 30, ex, y + 30, ex, y + 6];
+      }
+      const sx = a.x + s * W / 2; const ex = b.x - s * (W / 2 + 6); const y = a.y + decal * 1.6;
+      return [sx, y, sx + s * 10, y, ex - s * 10, y, ex, y];
     }
     const bas = b.y > a.y;
     const sx = a.x + Math.max(-80, Math.min(80, (b.x - a.x) * 0.3)) + decal;
@@ -83,22 +87,23 @@
     const mk = el('marker', { id: 'tete', viewBox: '0 0 10 10', refX: '8', refY: '5', markerUnits: 'userSpaceOnUse', markerWidth: '11', markerHeight: '11', orient: 'auto-start-reverse' }, defs);
     el('path', { d: 'M0,0 L10,5 L0,10 z', class: 'fleche-tete' }, mk);
     ETAGES.forEach((e, i) => {
-      const g = el('g', { class: 'etage' }, svg);
-      const y0 = 30 + i * HAUT_ETAGE;
-      el('rect', { x: 8, y: y0, width: 984, height: HAUT_ETAGE - 12, rx: 16 }, g);
-      const tx = el('text', { x: 26, y: y0 + 21 }, g);
+      el('rect', { x: 8, y: 30 + i * HAUT_ETAGE, width: 984, height: HAUT_ETAGE - 12, rx: 16, class: 'fond-etage' }, svg);
+    });
+    const gl = el('g', {}, svg);
+    const titres = el('g', { class: 'etage' }, svg);
+    ETAGES.forEach((e, i) => {
+      const tx = el('text', { x: 26, y: 30 + i * HAUT_ETAGE + 21 }, titres);
       el('tspan', {}, tx).textContent = `${i + 1} · ${e.titre}`;
       el('tspan', { class: 'sous', dx: '10' }, tx).textContent = `— ${e.sous}`;
     });
-    const gl = el('g', {}, svg);
     for (const l of liensBlocs().sort((a, b) => a.n - b.n)) {
       const a = place[l.de]; const b = place[l.vers]; if (!a || !b) continue;
       const decal = l.de < l.vers ? -7 : 7; // un aller et un retour ne se superposent pas
       const [sx, sy, c1x, c1y, c2x, c2y, ex, ey] = chemin(a, b, decal);
-      const g = el('g', { class: 'fleche' + (l.n === 1 ? ' fin' : '') }, gl); g.dataset.de = l.de; g.dataset.vers = l.vers;
+      const g = el('g', { class: 'fleche' + (l.n < 3 ? ' fin' : '') }, gl); g.dataset.de = l.de; g.dataset.vers = l.vers;
       const p = el('path', { d: `M${sx},${sy} C${c1x},${c1y} ${c2x},${c2y} ${ex},${ey}`, 'stroke-width': String(1.4 + l.n * 0.45), 'marker-end': 'url(#tete)' }, g);
       p.style.setProperty('--long', String(Math.ceil(Math.hypot(ex - sx, ey - sy) * 1.4)));
-      if (l.n > 1) {
+      {
         const mx = (sx + 3 * c1x + 3 * c2x + ex) / 8; const my = (sy + 3 * c1y + 3 * c2y + ey) / 8;
         el('rect', { x: mx - 12, y: my - 9, width: 24, height: 18, rx: 9 }, g);
         el('text', { x: mx, y: my }, g).textContent = l.n;
@@ -153,7 +158,8 @@
   function remplir(html, couleur) {
     const p = $('panneau'); p.style.setProperty('--c', couleur || 'var(--vert)');
     p.classList.remove('replie'); $('poignee').setAttribute('aria-expanded', 'true'); $('poignee').textContent = '▾ réduire';
-    $('corps').innerHTML = html; p.scrollTop = 0;
+    const corps = $('corps'); corps.classList.remove('fondu'); void corps.offsetWidth;
+    corps.innerHTML = html; corps.classList.add('fondu'); p.scrollTop = 0;
   }
 
   function ligneFichier(id) {
@@ -169,7 +175,7 @@
       <p class="chapo">Nacpedia est fabriqué par une équipe d'IA encadrée par des programmes de contrôle. Cette carte montre qui fait quoi, étage par étage.</p>
       <ol class="etapes"><li><b>1</b><span>Cliquez sur une <strong>tuile</strong> de la carte : ses fichiers s'affichent ici.</span></li>
       <li><b>2</b><span>Cliquez sur un <strong>fichier</strong> pour lire son rôle, écrit par DÉDALE.</span></li>
-      <li><b>3</b><span>Ses liens s'éclairent sur la carte : tuile en <strong>pointillés dorés</strong> = il s'en sert ; <strong>contour doré</strong> = elle se sert de lui.</span></li></ol>
+      <li><b>3</b><span>Les traits relient les blocs (plus le trait est épais, plus il y a de fichiers liés). Ses liens s'éclairent sur la carte : tuile en <strong>pointillés dorés</strong> = il s'en sert ; <strong>contour doré</strong> = elle se sert de lui.</span></li></ol>
       <div class="legende"><span style="--c:var(--page)">page</span><span style="--c:var(--script)">script</span><span style="--c:var(--style)">style</span><span style="--c:var(--module)">module d'IA</span><span style="--c:var(--flux)">flux GitHub</span></div>`);
     if (window.matchMedia('(max-width: 980px)').matches) { // téléphone : la carte d'abord, le panneau s'ouvre au clic
       $('panneau').classList.add('replie'); $('poignee').textContent = '▴ ouvrir le panneau'; $('poignee').setAttribute('aria-expanded', 'false');
