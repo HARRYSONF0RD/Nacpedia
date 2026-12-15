@@ -698,20 +698,23 @@ def _poser(fiche, chemin, valeur):
         fiche[section] = valeur
 
 
-def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacteur, **k):
+def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacteur, forcer=(), **k):
     """Champ VITAL démenti → réécrit au lieu d'être vidé (essai n°16, 2026-12-15 : « solitaire » de Badis badis, juste
     selon FishBase mais appuyé par CADMOS sur trois faits qui ne le disaient pas → vidé → fiche recalée au seuil).
     Après reparer() : pour chaque champ vital refusé et resté vide, CADMOS le réécrit avec les seuls faits acceptés de
     ce champ (ou de sa section) ; scripts : faits cités existants, nombres présents, appui suffisant (I03) ; puis
     ALÉTHEIA revérifie (autre famille que CADMOS). Tout échec laisse « Non précisé » (le seuil tranche ensuite).
+    forcer : champs réécrits même s'ils ne sont ni vitaux ni vides (difficulté refusée par le Sénat, essai n°17) ;
+    un champ à vocabulaire fermé (niveauDifficulte) reçoit ses valeurs permises et une valeur hors liste est refusée.
     Renvoie (notes, champs réécrits, raison d'attente ou None si un agent est sans quota)."""
     motifs = {}
     for c, r in zip(ctl.get("refus") or [], ctl.get("raisons") or []):
         motifs.setdefault(c, r)
     notes, reecrits = [], []
     for c in dict.fromkeys(ctl.get("refus") or []):
-        if c not in vitaux(fichier) or not _vide(validateur._valeur(fiche, c)):
-            continue  # pas vital, ou déjà repris par script (taille FishBase, alimentation FishBase)
+        if c not in forcer and (c not in vitaux(fichier) or not _vide(validateur._valeur(fiche, c))):
+            continue
+        permises = list(validateur.SCH["niveauDifficulte"]) if c == "niveauDifficulte" else None  # pas vital, ou déjà repris par script (taille FishBase, alimentation FishBase)
         section = c.split(".")[0]
         cands = [f for f in faits if f.get("champ") in (c, section)][:FAITS_REECRITURE_MAX]
         if not cands:
@@ -720,7 +723,7 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
         try:
             r = agents.REECRITURE.lancer({
                 "espece": fiche.get("nomScientifique"), "champ": c, "ancienne_valeur": anciens.get(c),
-                "motif": motifs.get(c, "")[:500],
+                "motif": motifs.get(c, "")[:500], **({"valeurs_permises": permises} if permises else {}),
                 "faits": [{"id": f["id"], "valeur": f.get("valeur"), "extrait": f.get("extrait"), "rang": f.get("rang")} for f in cands]},
                 **k)
         except ErreurAgent as e:
@@ -729,7 +732,10 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
         ids_ok = {f["id"] for f in cands}
         ids = [i for i in dict.fromkeys(r["sortie"]["faits"]) if i in ids_ok]
         source = " ".join(f"{f.get('valeur')} {f.get('extrait')}" for f in cands if f["id"] in ids)
-        if not ids or len(ids) != len(r["sortie"]["faits"]) or not agents.nombres_presents(valeur, source):
+        if permises and valeur not in permises:
+            notes.append(f"{c} : réécriture « {valeur[:40]} » hors vocabulaire ({', '.join(permises)})")
+            continue
+        if not ids or len(ids) != len(r["sortie"]["faits"]) or (not permises and not agents.nombres_presents(valeur, source)):
             notes.append(f"{c} : réécriture refusée par script (fait cité inconnu ou nombre absent des extraits)")
             continue
         if valeur == anciens.get(c) and set(ids) == set(next((a["faits"] for a in appuis if a["champ"] == c), [])):
@@ -741,7 +747,7 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
         reconstruire_preuves(fiche, appui, faits)
 
         def annuler(pourquoi):
-            _poser(fiche, c, controleurs.NON_PRECISE)
+            _poser(fiche, c, anciens.get(c) if permises else controleurs.NON_PRECISE)
             fiche.get("preuves", {}).pop(c, None)
             appuis[:] = [a for a in appuis if a["champ"] != c]
             notes.append(f"{c} : réécriture « {valeur[:80]} » refusée ({pourquoi[:200]})")
@@ -969,7 +975,9 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         except Exception as e:  # noqa: BLE001 — sans Species+, la légalité reste vide et le Validateur refuse
             rapport["etapes"]["legalite"] = {"erreur": str(e)[:200]}
         rapport["fiche"] = fiche
-        rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", [])}
+        rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", []),
+                                       "tri": {"classes": len(red["sortie"].get("tri") or []), "ajouts": red.get("completes") or [],
+                                               "contraires": red.get("contraires") or {}}}
         # 5 ter. Renfort de CADMOS : les nombres écrits doivent venir des faits cités (script)
         rapport["etapes"]["CADMOS"]["difficulte"] = difficulte_par_script(fiche, red["sortie"]["appuis"], ex["acceptes"])
         rapport["etapes"]["CADMOS"]["faits_script"] = completer_appuis(red["sortie"]["appuis"], ex["acceptes"])
@@ -991,6 +999,18 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             rapport["etapes"]["senat_detail"] = detail
             if en_attente:
                 return fin("attente", "senat", [f"Sénat : {x}" for x in en_attente])
+            # Difficulté refusée par le Sénat (essai n°17 : restée sans appui → bloquée par ALÉTHEIA) : réécrite par
+            # CADMOS avec tous les faits de difficulté, dans le vocabulaire, puis revérifiée ; sinon abandon motivé.
+            if issues.get("niveauDifficulte") == "non":
+                motif = f"Sénat : {(detail.get('niveauDifficulte') or {}).get('raison', 'non fiable')}"
+                notes_d, ok_d, att = reecrire_vitaux(fiche, fichier, {"refus": ["niveauDifficulte"], "raisons": [motif]},
+                                                     {"niveauDifficulte": fiche.get("niveauDifficulte")}, ex["acceptes"], appuis,
+                                                     red["famille"], forcer=("niveauDifficulte",), **k)
+                rapport["etapes"]["senat_difficulte"] = notes_d
+                if att:
+                    return fin("attente", "reecriture", [att])
+                if not ok_d:
+                    return fin("abandon", "senat", ["niveauDifficulte refusée par le Sénat et non réécrite : " + "; ".join(notes_d)])
         # 5 quater. Accroche (fondateur, 2026-12-14) : écrite par ÉCHO avec les anecdotes d'ARIANE, sinon avec les champs
         # vérifiés ; doute sur ses sources = Sénat ; ÉCHO ou Sénat sans quota = fiche en attente (reprise ensuite).
         plume = ecrire_accroche(fiche, ex["acceptes"], appuis, **k)
@@ -1005,7 +1025,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         # Faits et appuis gardés dans le brouillon : outils/anticipation.py rejoue la réparation sans IA
         rapport["etapes"]["faits"] = ex["acceptes"]
         rapport["etapes"]["appuis"] = appuis
-        ctl = controleurs.controler(fiche, fichier, ex["acceptes"], appuis, red["famille"], **k)
+        ctl = controleurs.controler(fiche, fichier, ex["acceptes"], appuis, red["famille"], contraires=red.get("contraires"), **k)
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
         if ctl["bloque"]:
             # Réparer plutôt qu'abandonner : les champs démentis sont retirés, puis la fiche repasse les scripts.

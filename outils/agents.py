@@ -64,14 +64,43 @@ TRADUCTEUR = Agent("traducteur", "ÉCHO", {
 # G = GBIF (faits ajoutés par script). Le schéma n'acceptait que F : CADMOS était refusé dès qu'il citait FishBase.
 ID_FAIT = r"^(F|FB|FP|AA|G)\d+$"
 
+AVIS_TRI = ("appuie", "contredit", "hors_sujet")
+
+
+def ids_des_dossiers(entree):
+    return [f["id"] for d in (entree.get("dossiers") or {}).values() for f in d]
+
+
+def verifier_tri(sortie, entree):
+    """Tri de CADMOS (idée du fondateur, 2026-12-15, après les essais n°16 et n°17 : un fait juste mais oublié faisait
+    tomber le champ) : CHAQUE fait des dossiers doit être classé au moins une fois ; un fait inconnu est refusé."""
+    attendus = ids_des_dossiers(entree)
+    if not attendus:
+        return []
+    classes = {t.get("fait") for t in sortie.get("tri") or []}
+    oublies = [i for i in attendus if i not in classes]
+    inconnus = sorted(classes - set(attendus))
+    err = []
+    if oublies:
+        err.append(f"tri incomplet : {len(oublies)} fait(s) non classé(s) : {', '.join(oublies[:40])} ; classe CHAQUE fait "
+                   "(appuie / contredit / hors_sujet) pour le champ qu'il concerne")
+    if inconnus:
+        err.append(f"tri : faits inexistants : {', '.join(inconnus[:20])}")
+    return err
+
+
 REDACTEUR = Agent("redacteur", "CADMOS", {
-    "type": "object", "required": ["fiche", "appuis"], "additionalProperties": False,
+    "type": "object", "required": ["tri", "fiche", "appuis"], "additionalProperties": False,
     "properties": {
+        # Tri (2026-12-15) : chaque fait des dossiers classé pour un champ (chemin pointé), AVANT d'écrire la fiche
+        "tri": {"type": "array", "minItems": 1, "items": {
+            "type": "object", "required": ["fait", "champ", "avis"],
+            "properties": {"fait": {"type": "string", "pattern": ID_FAIT}, "champ": TEXTE, "avis": {"enum": list(AVIS_TRI)}}}},
         "fiche": {"type": "object", "required": ["nomScientifique"]},  # accroche : ÉCHO (2026-12-14)
         "appuis": {"type": "array", "minItems": 1, "items": {
             "type": "object", "required": ["champ", "faits"],
             "properties": {"champ": TEXTE, "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": ID_FAIT}}}}},
-        "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=6144)
+        "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=10000, valider=verifier_tri)
 
 
 # ÉCHO, plume de l'accroche (fondateur, 2026-12-14) : à partir des anecdotes d'ARIANE, sinon des champs vérifiés de la
@@ -208,11 +237,62 @@ def traduire(faits, famille_extracteur=None, **k):
             "moteur": r["moteur"], "lots": len(lots), "erreurs_lots": [x["erreur"] for x in lots if x["erreur"]]}
 
 
+_ORDRE_RANG = {"A": 0, "B": 1, "C": 2}
+
+
+def dossiers(faits):
+    """Les faits rangés par script (sans IA) : un dossier par champ d'ARIANE, du meilleur rang au moins bon."""
+    par = {}
+    for f in faits:
+        par.setdefault(f.get("champ") or "autre", []).append(f)
+    return {c: sorted(v, key=lambda f: (_ORDRE_RANG.get(f.get("rang"), 3), f["id"])) for c, v in sorted(par.items())}
+
+
+def _valeur_chemin(fiche, chemin):
+    v = fiche
+    for p in chemin.split("."):
+        if not isinstance(v, dict):
+            return None
+        v = v.get(p)
+    return v
+
+
+def _ecrit(v):
+    if isinstance(v, str):
+        return bool(v.strip()) and not v.strip().lower().startswith("non précisé")
+    return bool(v)
+
+
+def appuis_du_tri(fiche, sortie, connus):
+    """Complète les appuis de CADMOS par SON tri : tout fait classé « appuie » pour un champ écrit s'ajoute aux faits
+    de ce champ (un fait juste ne peut plus être oublié). Renvoie (ajouts notés, {champ: faits classés « contredit »})."""
+    appuis = sortie["appuis"]
+    par_champ = {a["champ"]: a for a in appuis}
+    notes, contraires = [], {}
+    for t in sortie.get("tri") or []:
+        c, i = t["champ"], t["fait"]
+        if i not in connus or not _ecrit(_valeur_chemin(fiche, c)):
+            continue
+        if t["avis"] == "contredit":
+            contraires.setdefault(c, [])
+            if i not in contraires[c]:
+                contraires[c].append(i)
+        elif t["avis"] == "appuie":
+            a = par_champ.get(c)
+            if a is None:
+                a = par_champ[c] = {"champ": c, "faits": []}
+                appuis.append(a)
+            if i not in a["faits"]:
+                a["faits"].append(i)
+                notes.append(f"{c} : {i}")
+    return notes, contraires
+
+
 def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
     """faits = faits acceptés d'extraire(). modele_fiche = une fiche existante du même règne (format à suivre).
     Les appuis qui citent un fait inexistant font échouer la rédaction (ErreurAgent)."""
     voc = vocabulaire(modele_fiche.get("regne"))
-    r = REDACTEUR.lancer({"espece": espece, "faits": faits, "format_a_suivre": modele_fiche, "vocabulaire": voc}, **k)
+    r = REDACTEUR.lancer({"espece": espece, "dossiers": dossiers(faits), "format_a_suivre": modele_fiche, "vocabulaire": voc}, **k)
     connus = {f["id"] for f in faits}
     inconnus = sorted({i for a in r["sortie"]["appuis"] for i in a["faits"] if i not in connus})
     if inconnus:
@@ -229,6 +309,8 @@ def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
         hors.append(f"niveauDifficulte={fiche.pop('niveauDifficulte')}")
     if hors:
         r["sortie"].setdefault("manques", []).extend(f"hors vocabulaire : {h}" for h in hors)
+    # Tri de CADMOS (2026-12-15) : tout fait classé « appuie » pour un champ écrit rejoint ses appuis.
+    r["completes"], r["contraires"] = appuis_du_tri(fiche, r["sortie"], connus)
     # Sources et preuves construites par script à partir des faits cités (l'agent ne peut pas en inventer).
     par_fait = {f["id"]: f for f in faits}
     sources, ids_par_url = [], {}

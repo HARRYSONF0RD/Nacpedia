@@ -187,7 +187,8 @@ class TestEssai12(Base):
 
     def test_cadmos_peut_citer_les_faits_ajoutes_par_script(self):
         import agents
-        sortie = {"fiche": {"nomScientifique": "X y"}, "appuis": [{"champ": "alimentation", "faits": ["F1", "FB2", "FP3", "AA4", "G1"]}]}
+        sortie = {"fiche": {"nomScientifique": "X y"}, "appuis": [{"champ": "alimentation", "faits": ["F1", "FB2", "FP3", "AA4", "G1"]}],
+                  "tri": [{"fait": "FB2", "champ": "alimentation", "avis": "appuie"}]}
         self.assertEqual(agent.verifier_schema(sortie, agents.REDACTEUR.schema), [])
         sortie["appuis"][0]["faits"] = ["X1"]
         self.assertTrue(agent.verifier_schema(sortie, agents.REDACTEUR.schema))

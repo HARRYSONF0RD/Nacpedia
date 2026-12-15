@@ -1,5 +1,6 @@
 """Test de bout en bout de la chaîne d'une fiche, avec de faux moteurs d'IA, de fausses API et de fausses pages."""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -52,7 +53,11 @@ def faux_demander(appels):
         famille = FAMILLES.get(role, "google")
         assert famille not in k.get("exclure_familles", ()), f"{role} : contrôle croisé violé"
         appels.append(role)
-        return {"texte": json.dumps(REPONSES[role]), "moteur": "faux-" + famille, "famille": famille, "jetons": 1}
+        rep = REPONSES[role]
+        if role == "redacteur" and "tri" not in rep:  # tri (2026-12-15) : chaque fait reçu classé, comme l'exige le script
+            ids = dict.fromkeys(re.findall(r'"id": "((?:F|FB|FP|AA|G)\d+)"', messages[1]["content"]))
+            rep = {**rep, "tri": [{"fait": i, "champ": "autre", "avis": "hors_sujet"} for i in ids]}
+        return {"texte": json.dumps(rep), "moteur": "faux-" + famille, "famille": famille, "jetons": 1}
     return demander
 
 

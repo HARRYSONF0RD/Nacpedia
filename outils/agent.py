@@ -241,7 +241,7 @@ IDENTITE_VOTE = ("\n\nTON IDENTITÉ DE VOTANT : tu juges UNIQUEMENT depuis ton r
 
 class Agent:
     def __init__(self, fonction, nom, schema, consigne=None, sujet=None, critique=False, max_jetons=2048, temperature=0.2,
-                 decoupe=None):
+                 decoupe=None, valider=None):
         """decoupe (2026-12-14, contrôle du flux par l'Aiguilleur) : ce qui peut partir en petits paquets si la demande
         dépasse le budget de l'Aiguilleur. {"entree": chemin dans l'entrée ("faits", "fiche", "pages.0.texte"), "sortie":
         liste de la réponse à réunir, "par_element": jetons de réponse prévus par élément (250 par défaut),
@@ -250,6 +250,9 @@ class Agent:
         self.sujet, self.critique, self.max_jetons, self.temperature = sujet, critique, max_jetons, temperature
         self._consigne = consigne
         self.decoupe = decoupe
+        # valider(sortie, entree) -> [erreurs] (2026-12-15, tri de CADMOS) : contrôle par script après le schéma ; une
+        # erreur renvoie la réponse à corriger, exactement comme une erreur de schéma.
+        self.valider = valider
 
     def consigne(self):
         texte = self._consigne_role()
@@ -411,6 +414,8 @@ class Agent:
             try:
                 sortie = extraire_json(r["texte"])
                 erreurs = verifier_schema(sortie, self.schema)
+                if not erreurs and self.valider:
+                    erreurs = list(self.valider(sortie, entree) or [])
             except ValueError as e:
                 erreurs = [f"JSON illisible : {e}"]
                 if not (r["texte"] or "").strip():  # réflexion qui a mangé toute la place de réponse (Groq gpt-oss)

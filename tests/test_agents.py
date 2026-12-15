@@ -173,7 +173,9 @@ class TestChaine(unittest.TestCase):
         faits = [{"id": "F1", "champ": "temperature", "url": "https://fr.wikipedia.org/wiki/Néon"},
                  {"id": "F2", "champ": "temperature", "url": "https://www.fishbase.se/x"}]
         ok = {"fiche": {"nomScientifique": "Paracheirodon innesi", "accroche": "a", "redigePar": "moi", "acces": "public"},
-              "appuis": [{"champ": "parametres.temperature", "faits": ["F1", "F2"]}]}
+              "appuis": [{"champ": "parametres.temperature", "faits": ["F1", "F2"]}],
+              "tri": [{"fait": "F1", "champ": "parametres.temperature", "avis": "appuie"},
+                      {"fait": "F2", "champ": "parametres.temperature", "avis": "appuie"}]}
         with tempfile.TemporaryDirectory() as d:
             r = agents.rediger("Paracheirodon innesi", faits, {}, demander=faux(ok), racine=d)
             f = r["sortie"]["fiche"]

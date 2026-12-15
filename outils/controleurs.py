@@ -175,7 +175,8 @@ def verifier_champ(fiche, chemin, faits, appuis, famille_redacteur, **k):
     return v["verdict"] == "confirmée", v["raison"]
 
 
-def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
+def controler(fiche, fichier, faits, appuis, famille_redacteur=None, contraires=None, **k):
+    """contraires = {champ: [faits classés « contredit » par le tri de CADMOS]} (2026-12-15) : montrés à ALÉTHEIA."""
     if not famille_redacteur:
         raise ErreurAgent("famille de modèle du Rédacteur inconnue : contrôle croisé impossible (règle 3.8)")
     exclure = [famille_redacteur]
@@ -203,6 +204,11 @@ def controler(fiche, fichier, faits, appuis, famille_redacteur=None, **k):
     champs = [{"champ": a["champ"], "valeur": dict(_feuilles(fiche)).get(a["champ"]) or _sous_arbre(fiche, a["champ"]),
                "faits": [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"), "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")}
                          for i in a["faits"] if i in par_fait]} for a in appuis]
+    for x in champs:  # faits que CADMOS a lui-même classés « contredit » pour ce champ : ALÉTHEIA en juge
+        ids = [i for i in (contraires or {}).get(x["champ"], []) if i in par_fait]
+        if ids:
+            x["faits_contraires"] = [{"valeur": par_fait[i].get("valeur"), "extrait": par_fait[i].get("extrait"),
+                                      "source": par_fait[i].get("url"), "rang": par_fait[i].get("rang")} for i in ids]
     verdicts, anomalies, alertes_ia, contre, sans_preuve, refus = [], [], [], [], [], list(orphelins) + preuves_faibles
     try:
         r1 = VERIFICATEUR.lancer({"champs": champs}, exclure_familles=exclure, partiel=True, **k)

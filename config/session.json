@@ -19,7 +19,7 @@
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   },
   "2026-W51": {
-   "en_plus": 10,
+   "en_plus": 11,
    "raison": "Décision du fondateur du 2026-12-14 : « règle les problèmes et on relance la chaîne » (phase de débogage).",
    "decisions_supplementaires": [
     "Phase de débogage (fondateur, 2026-12-14) : 9e essai de Badis badis après le découpage d'ÉCHO en petits lots (8 faits par requête, sous la limite de Groq).",
@@ -30,7 +30,8 @@
     "Phase de débogage (fondateur, 2026-12-14, soir : corriger, lancer le simulateur, puis relancer la chaîne) : 14e essai de Badis badis après le sénateur de remplacement pour un vote invalide et la réflexion de cf-qwen coupée.",
     "Phase de débogage (fondateur, 2026-12-14, soir) : 15e essai de Badis badis après les corrections du Sénat (citations tolérantes, seconde chance d'un sénateur, détail des votes).",
     "Phase de débogage (fondateur, 2026-12-14, soir) : 16e essai de Badis badis après le nom commun rendu réparable (nom scientifique prouvé par GBIF) et prouvé par GBIF quand il y figure.",
-    "Phase de débogage (fondateur, 2026-12-15 : « on attaque la réécriture du champ vital ») : 17e essai de Badis badis après la réécriture d'un champ vital démenti par CADMOS (faits acceptés du champ, nombres vérifiés par script, appui I03) revérifiée par ALÉTHEIA, au lieu de le vider."
+    "Phase de débogage (fondateur, 2026-12-15 : « on attaque la réécriture du champ vital ») : 17e essai de Badis badis après la réécriture d'un champ vital démenti par CADMOS (faits acceptés du champ, nombres vérifiés par script, appui I03) revérifiée par ALÉTHEIA, au lieu de le vider.",
+    "Phase de débogage (fondateur, 2026-12-15 : « et si CADMOS trouvait toutes les infos, les mettait dans une liste et les triait ensuite » → « oui ») : 18e essai de Badis badis après le tri de CADMOS (faits rangés par champ et par rang, chaque fait classé appuie/contredit/hors sujet, oubli refusé par script, appuis complétés par le tri, contradictions montrées à ALÉTHEIA) et la difficulté refusée par le Sénat réécrite dans le vocabulaire."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   }
