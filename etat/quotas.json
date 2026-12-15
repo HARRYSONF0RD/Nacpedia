@@ -1,26 +1,14 @@
 {
- "jour": "2026-12-14",
+ "jour": "2026-12-15",
  "services": {
   "groq": {
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "semaine": {
     "2026-12-12": 19,
-    "2026-12-13": 14
+    "2026-12-13": 14,
+    "2026-12-14": 99
    },
-   "requetes": 99,
-   "jetons": 198471,
-   "minute": [
-    1797284275.9909518,
-    1797284335.991095
-   ],
-   "echecs_429": 0,
-   "jetons_minute": [
-    [
-     1797284335.9910953,
-     3085
-    ]
-   ],
    "facteur_jetons": 1.0,
    "echecs": [
     [
@@ -31,6 +19,19 @@
      1797284336.339412,
      "réponse vide (fin : stop, jetons de réflexion : 56, 1517 jetons en tout)"
     ]
+   ],
+   "requetes": 31,
+   "jetons": 57625,
+   "minute": [
+    1797355065.925357,
+    1797355125.925502
+   ],
+   "echecs_429": 0,
+   "jetons_minute": [
+    [
+     1797355125.9255025,
+     1826
+    ]
    ]
   },
   "workers-ai": {
@@ -38,185 +39,153 @@
    "plafond_appris": 25,
    "semaine": {
     "2026-12-12": 10,
-    "2026-12-13": 36
+    "2026-12-13": 36,
+    "2026-12-14": 11
    },
-   "requetes": 11,
-   "jetons": 22884,
+   "facteur_jetons": 1.0,
+   "echecs": [],
+   "requetes": 2,
+   "jetons": 4582,
    "minute": [
-    1797284336.3400037,
-    1797284341.8711743,
-    1797284342.6826053,
-    1797284343.8426034,
-    1797284344.5636961
+    1797354462.5886667
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797281228.5198202,
-     1885
+     1797353922.6571665,
+     2711
     ],
     [
-     1797281232.8873558,
-     1789
-    ],
-    [
-     1797283226.9326096,
-     4007
-    ],
-    [
-     1797283253.2540407,
-     2683
-    ],
-    [
-     1797283912.5883236,
-     1887
-    ],
-    [
-     1797283914.6272755,
-     1740
-    ],
-    [
-     1797284336.3400044,
-     1579
-    ],
-    [
-     1797284341.8711746,
-     2257
-    ],
-    [
-     1797284342.6826055,
-     1877
-    ],
-    [
-     1797284343.8426037,
-     1380
-    ],
-    [
-     1797284344.5636964,
-     1800
+     1797354462.5886667,
+     1871
     ]
-   ],
-   "facteur_jetons": 1.0,
-   "echecs": []
+   ]
   },
   "gemini": {
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "semaine": {
-    "2026-12-13": 95
+    "2026-12-13": 95,
+    "2026-12-14": 121
    },
-   "requetes": 121,
-   "jetons": 420590,
+   "facteur_jetons": 1.0,
+   "echecs": [
+    [
+     1797353298.9936097,
+     "HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in "
+    ],
+    [
+     1797353345.7311141,
+     "HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in "
+    ]
+   ],
+   "requetes": 9,
+   "jetons": 12975,
    "minute": [
-    1797283241.0816298,
-    1797283249.6532032,
-    1797283270.883178
+    1797353280.918988,
+    1797353289.4905777,
+    1797353298.7214105,
+    1797353307.293018,
+    1797353315.8646214,
+    1797353324.436311,
+    1797353339.845398
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797283241.08163,
-     1649
+     1797353280.9189882,
+     1357
     ],
     [
-     1797283249.653204,
-     1892
+     1797353289.490578,
+     10548
     ],
     [
-     1797283270.8831782,
-     1384
+     1797353298.7214108,
+     10548
+    ],
+    [
+     1797353307.2930183,
+     3818
+    ],
+    [
+     1797353315.8646216,
+     5075
+    ],
+    [
+     1797353324.4363112,
+     13656
+    ],
+    [
+     1797353339.8453982,
+     13656
     ]
-   ],
-   "facteur_jetons": 1.0,
-   "echecs": []
+   ]
   },
   "gemini-31-lite": {
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "semaine": {
-    "2026-12-13": 6
+    "2026-12-13": 6,
+    "2026-12-14": 4
    },
-   "requetes": 4,
-   "jetons": 43999,
+   "facteur_jetons": 1.0,
+   "echecs": [
+    [
+     1797353349.2762456,
+     "$.faits[5].extrait : texte trop court"
+    ]
+   ],
+   "requetes": 10,
+   "jetons": 37575,
    "minute": [
-    1797272332.616485
+    1797353936.9787865
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797272332.616485,
-     13836
+     1797353936.9787867,
+     1369
     ]
-   ],
-   "facteur_jetons": 1.0,
-   "echecs": []
+   ]
   },
   "gemma": {
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "semaine": {
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
+   "facteur_jetons": 1.0,
+   "echecs": [],
    "requetes": 0,
    "jetons": 0,
    "minute": [],
    "echecs_429": 0,
-   "jetons_minute": [],
-   "facteur_jetons": 1.0,
-   "echecs": []
+   "jetons_minute": []
   },
   "mistral": {
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "semaine": {
-    "2026-12-13": 0
+    "2026-12-13": 0,
+    "2026-12-14": 0
    },
+   "facteur_jetons": 1.0,
+   "echecs": [],
    "requetes": 0,
    "jetons": 0,
    "minute": [],
    "echecs_429": 0,
-   "jetons_minute": [],
-   "facteur_jetons": 1.0,
-   "echecs": []
+   "jetons_minute": []
   },
   "pc": {
    "pause_jusqu_a": 0,
    "plafond_appris": null,
    "semaine": {
-    "2026-12-13": 4
+    "2026-12-13": 4,
+    "2026-12-14": 6
    },
-   "requetes": 6,
-   "jetons": 0,
-   "minute": [
-    1797276951.583852
-   ],
-   "echecs_429": 0,
-   "jetons_minute": [
-    [
-     1797250809.418765,
-     7177
-    ],
-    [
-     1797250809.4215856,
-     5123
-    ],
-    [
-     1797250809.42326,
-     5377
-    ],
-    [
-     1797252034.3587751,
-     3990
-    ],
-    [
-     1797252092.6436386,
-     3474
-    ],
-    [
-     1797276951.5838525,
-     4416
-    ]
-   ],
    "facteur_jetons": 1.0,
    "echecs": [
     [
@@ -226,90 +195,39 @@
    ]
   },
   "openrouter-glm": {
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "semaine": {
+    "2026-12-14": 0
+   },
+   "facteur_jetons": 1.0,
+   "echecs": [],
    "requetes": 0,
    "jetons": 0,
    "minute": [],
-   "pause_jusqu_a": 0,
-   "plafond_appris": null,
    "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [],
-   "facteur_jetons": 1.0,
-   "echecs": []
+   "jetons_minute": []
   },
   "zai-glm-flash": {
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "semaine": {
+    "2026-12-14": 0
+   },
+   "facteur_jetons": 1.0,
+   "echecs": [],
    "requetes": 0,
    "jetons": 0,
    "minute": [],
-   "pause_jusqu_a": 0,
-   "plafond_appris": null,
    "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [],
-   "facteur_jetons": 1.0,
-   "echecs": []
+   "jetons_minute": []
   },
   "cf-glm": {
-   "requetes": 12,
-   "jetons": 59788,
-   "minute": [
-    1797283234.2399864,
-    1797283259.3602178
-   ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
-   "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [
-    [
-     1797271037.3638773,
-     8245
-    ],
-    [
-     1797271072.3011394,
-     8296
-    ],
-    [
-     1797271120.6422071,
-     8347
-    ],
-    [
-     1797272277.7251859,
-     6667
-    ],
-    [
-     1797276846.3050983,
-     3862
-    ],
-    [
-     1797276853.0855186,
-     4244
-    ],
-    [
-     1797276920.9131026,
-     3006
-    ],
-    [
-     1797276926.2920434,
-     3309
-    ],
-    [
-     1797278090.4167523,
-     4012
-    ],
-    [
-     1797280659.093385,
-     3366
-    ],
-    [
-     1797283234.2399867,
-     3890
-    ],
-    [
-     1797283259.360218,
-     2544
-    ]
-   ],
+   "semaine": {
+    "2026-12-14": 12
+   },
    "facteur_jetons": 1.0,
    "echecs": [
     [
@@ -320,117 +238,87 @@
      1797276926.291345,
      "$.votes[0].citation : texte trop long (331 > 300)"
     ]
+   ],
+   "requetes": 1,
+   "jetons": 2571,
+   "minute": [
+    1797353927.6956313
+   ],
+   "echecs_429": 0,
+   "jetons_minute": [
+    [
+     1797353927.6956315,
+     2571
+    ]
    ]
   },
   "cf-gpt-oss": {
-   "requetes": 6,
-   "jetons": 20544,
-   "minute": [
-    1797283212.3829713
-   ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
-   "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [
-    [
-     1797276834.7494118,
-     3898
-    ],
-    [
-     1797276910.1648316,
-     3205
-    ],
-    [
-     1797277689.8439312,
-     2138
-    ],
-    [
-     1797278081.727822,
-     4056
-    ],
-    [
-     1797280647.303997,
-     3327
-    ],
-    [
-     1797283212.3829718,
-     3920
-    ]
-   ],
+   "semaine": {
+    "2026-12-14": 6
+   },
    "facteur_jetons": 1.0,
-   "echecs": []
+   "echecs": [],
+   "requetes": 0,
+   "jetons": 0,
+   "minute": [],
+   "echecs_429": 0,
+   "jetons_minute": []
   },
   "cf-qwen": {
-   "requetes": 4,
-   "jetons": 12212,
-   "minute": [
-    1797280664.5909462
-   ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
-   "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [
-    [
-     1797276860.8820627,
-     4858
-    ],
-    [
-     1797276929.9346237,
-     4416
-    ],
-    [
-     1797278095.440671,
-     4122
-    ],
-    [
-     1797280664.5909467,
-     3232
-    ]
-   ],
+   "semaine": {
+    "2026-12-14": 4
+   },
    "facteur_jetons": 1.0,
    "echecs": [
     [
      1797276951.5833354,
      "réponse vide (fin : length, jetons de réflexion : None, 3669 jetons en tout)"
     ]
+   ],
+   "requetes": 1,
+   "jetons": 1806,
+   "minute": [
+    1797353931.8471649
+   ],
+   "echecs_429": 0,
+   "jetons_minute": [
+    [
+     1797353931.847165,
+     1806
+    ]
    ]
   },
   "cf-mistral": {
-   "requetes": 2,
-   "jetons": 6132,
-   "minute": [
-    1797278111.251966
-   ],
    "pause_jusqu_a": 0,
    "plafond_appris": null,
-   "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [
-    [
-     1797276951.5863342,
-     2854
-    ],
-    [
-     1797278111.2519662,
-     3278
-    ]
-   ],
+   "semaine": {
+    "2026-12-14": 2
+   },
    "facteur_jetons": 1.0,
-   "echecs": []
-  },
-  "cf-gemma": {
+   "echecs": [],
    "requetes": 0,
    "jetons": 0,
    "minute": [],
+   "echecs_429": 0,
+   "jetons_minute": []
+  },
+  "cf-gemma": {
    "pause_jusqu_a": 0,
    "plafond_appris": null,
-   "echecs_429": 0,
-   "semaine": {},
-   "jetons_minute": [],
+   "semaine": {
+    "2026-12-14": 0
+   },
    "facteur_jetons": 1.0,
-   "echecs": []
+   "echecs": [],
+   "requetes": 0,
+   "jetons": 0,
+   "minute": [],
+   "echecs_429": 0,
+   "jetons_minute": []
   }
  }
 }
