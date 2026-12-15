@@ -32,7 +32,8 @@
      1797357484.9505153,
      1866
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "workers-ai": {
    "pause_jusqu_a": 1797280841.4845128,
@@ -104,7 +105,8 @@
      1797357529.549125,
      13097
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "gemini": {
    "pause_jusqu_a": 0,
@@ -135,7 +137,8 @@
      1797357691.3646264,
      4103
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "gemini-31-lite": {
    "pause_jusqu_a": 0,
@@ -176,7 +179,8 @@
      1797356929.2324984,
      5563
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "gemma": {
    "pause_jusqu_a": 0,
@@ -208,7 +212,8 @@
      1797357626.4478397,
      5421
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "mistral": {
    "pause_jusqu_a": 0,
@@ -223,7 +228,8 @@
    "jetons": 0,
    "minute": [],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [],
+   "jour_compteur": "2026-12-15"
   },
   "pc": {
    "pause_jusqu_a": 0,
@@ -241,18 +247,43 @@
    ]
   },
   "openrouter-glm": {
-   "pause_jusqu_a": 0,
-   "plafond_appris": null,
+   "pause_jusqu_a": 1797458307.6649356,
+   "plafond_appris": 2,
    "semaine": {
     "2026-12-14": 0
    },
    "facteur_jetons": 1.0,
-   "echecs": [],
-   "requetes": 0,
+   "echecs": [
+    [
+     1797371907.6649458,
+     "429 répétés : pause 24 h"
+    ]
+   ],
+   "requetes": 4,
    "jetons": 0,
-   "minute": [],
+   "minute": [
+    1797371907.113532
+   ],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [
+    [
+     1797371155.4136477,
+     4107
+    ],
+    [
+     1797371185.9462724,
+     4107
+    ],
+    [
+     1797371306.4370444,
+     4107
+    ],
+    [
+     1797371907.1135333,
+     4107
+    ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "zai-glm-flash": {
    "pause_jusqu_a": 0,
@@ -266,7 +297,8 @@
    "jetons": 0,
    "minute": [],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [],
+   "jour_compteur": "2026-12-15"
   },
   "cf-glm": {
    "pause_jusqu_a": 0,
@@ -364,7 +396,8 @@
      1797357854.3701108,
      1667
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "cf-gpt-oss": {
    "pause_jusqu_a": 0,
@@ -449,7 +482,8 @@
      1797357884.654086,
      1708
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "cf-qwen": {
    "pause_jusqu_a": 0,
@@ -475,7 +509,8 @@
      1797353931.847165,
      1806
     ]
-   ]
+   ],
+   "jour_compteur": "2026-12-15"
   },
   "cf-mistral": {
    "pause_jusqu_a": 0,
@@ -489,7 +524,8 @@
    "jetons": 0,
    "minute": [],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [],
+   "jour_compteur": "2026-12-15"
   },
   "cf-gemma": {
    "pause_jusqu_a": 0,
@@ -515,7 +551,93 @@
      1797357655.133718,
      6444
     ]
+   ],
+   "jour_compteur": "2026-12-15"
+  },
+  "gemini-38-flash": {
+   "jour_compteur": "2026-12-15",
+   "requetes": 4,
+   "jetons": 15950,
+   "minute": [
+    1797370990.3388267,
+    1797371024.0857928
+   ],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [
+    [
+     1797370990.338827,
+     3939
+    ],
+    [
+     1797371024.085793,
+     3951
+    ]
+   ],
+   "facteur_jetons": 1.0,
+   "echecs": [
+    [
+     1797371004.375927,
+     "JSON illisible : aucun JSON dans la réponse"
+    ],
+    [
+     1797371038.79408,
+     "JSON illisible : aucun JSON dans la réponse"
+    ]
    ]
+  },
+  "gemini-36-flash": {
+   "jour_compteur": "2026-12-15",
+   "requetes": 5,
+   "jetons": 17516,
+   "minute": [
+    1797371068.7981465,
+    1797371100.273166,
+    1797371130.2733872
+   ],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [
+    [
+     1797371100.2731662,
+     3431
+    ],
+    [
+     1797371130.2733874,
+     3697
+    ]
+   ],
+   "facteur_jetons": 1.0,
+   "echecs": [
+    [
+     1797371155.4099264,
+     "JSON illisible : aucun JSON dans la réponse"
+    ]
+   ]
+  },
+  "openrouter-nemotron": {
+   "jour_compteur": "2026-12-15",
+   "requetes": 1,
+   "jetons": 3296,
+   "minute": [
+    1797371907.6658661
+   ],
+   "pause_jusqu_a": 0,
+   "plafond_appris": null,
+   "echecs_429": 0,
+   "semaine": {},
+   "jetons_minute": [
+    [
+     1797371907.6658666,
+     3296
+    ]
+   ],
+   "facteur_jetons": 1.0,
+   "echecs": []
   }
  }
 }

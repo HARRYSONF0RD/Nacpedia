@@ -68,6 +68,31 @@
    "auteur": "Designer",
    "origine": "agent",
    "id": "pheme-2026-S51-8"
+  },
+  {
+   "titre": "Amendement budget_requetes -> 50",
+   "but": "Lors de la dernière session, 48 requêtes ont été consommées pour une fiche finalement abandonnée faute d'informations, alors que le plafond actuel s'élève à 80 requêtes. Cette marge excessive expose le projet à des dépassements de quotas d'IA sans améliorer le taux de publication. Abaisser ce réglage à 50 requêtes par nuit rétablit un cadre plus sobre et protecteur pour les ressources du site, tout en laissant la marge nécessaire à une session normale.",
+   "type": "amendement",
+   "auteur": "Régulateur",
+   "origine": "agent",
+   "id": "amd-1",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "Vérification préalable des sources avant rédaction de fiche",
+   "but": "Le compte rendu signale l'abandon de la fiche Badis badis par les contrôleurs en raison d'informations manquantes, ce qui a consommé des ressources inutiles. Je propose d'instaurer une vérification automatique et stricte du dossier de sources avant d'engager la rédaction d'une fiche. Cela évitera le blocage en fin de chaîne, le gaspillage de requêtes et garantira que seules les espèces suffisamment documentées entrent en production.",
+   "type": "amelioration",
+   "auteur": "Avocat du diable",
+   "origine": "agent",
+   "id": "pheme-2026-S51-10"
+  },
+  {
+   "titre": "Journal de suivi des fiches suspendues sur GitHub Discussions",
+   "but": "Le compte rendu de la dernière nuit montre l'abandon de la fiche Badis badis par manque d'informations vérifiables. Cette idée propose de publier un récapitulatif des fiches suspendues dans les Discussions du dépôt GitHub pour informer le public et orienter les recherches documentaires. Cela permettra d'impliquer la communauté tout en garantissant l'exactitude des futures fiches.",
+   "type": "amelioration",
+   "auteur": "Chargé de com",
+   "origine": "agent",
+   "id": "pheme-2026-S51-11"
   }
  ],
  "pour_humain": [],
@@ -119,6 +144,18 @@
   {
    "auteur": "Chercheur-Veilleur",
    "raison": "déjà 1 idée cette semaine"
+  },
+  {
+   "auteur": "Président",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+  },
+  {
+   "auteur": "Analyste",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+  },
+  {
+   "auteur": "Stratège",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
   }
  ]
 }
