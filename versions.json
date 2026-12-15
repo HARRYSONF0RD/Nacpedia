@@ -1,4 +1,7 @@
 [
+  {"version": "1.17.2", "date": "2026-12-15", "items": [
+    {"pour": "public", "texte": "La carte du site se lit maintenant par étages (les réveils, les décideurs, les ateliers, ce que vous voyez), avec des tuiles aux couleurs du site et un panneau d'accueil à côté de la carte : un clic sur une tuile ou un fichier s'affiche dans ce panneau, sans faire défiler la page. Sur téléphone, le panneau s'ouvre en bas de l'écran."}
+  ]},
   {"version": "1.17.1", "date": "2026-12-15", "items": [
     {"pour": "public", "texte": "La carte du site devient un vrai plan dessiné : chaque grand bloc est une bulle (ses points sont ses fichiers), reliée aux autres par des flèches dont l'épaisseur dit combien de fichiers en dépendent. Un clic sur une bulle montre ses fichiers en cartes lisibles, un clic sur un fichier éclaire ses liens sur le plan."}
   ]},

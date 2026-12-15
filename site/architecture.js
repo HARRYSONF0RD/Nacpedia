@@ -1,33 +1,34 @@
-// Page « La carte du site » (2026-12-14 ; carte dessinée le 2026-12-15) : affiche site/architecture.json, écrit par
-// outils/carte.py (sans IA) à chaque publication. Les blocs, les fichiers et les liens viennent tous de ce fichier :
-// un bloc créé par DÉDALE (via site/architecture-descriptions.json) apparaît seul sur un emplacement libre.
-// Tout s'ouvre au clic (jamais au survol) ; aucune donnée personnelle.
+// Page « La carte du site » (2026-12-14 ; en étages le 2026-12-15) : affiche site/architecture.json, écrit par
+// outils/carte.py (sans IA) à chaque publication. Blocs, fichiers et liens viennent tous de ce fichier : un bloc créé
+// par DÉDALE (site/architecture-descriptions.json) se range seul dans l'étage des ateliers.
+// Tout s'ouvre au clic (jamais au survol), dans le panneau à côté de la carte : l'écran ne défile jamais tout seul.
 (() => {
   const COULEUR = { page: 'var(--page)', script: 'var(--script)', style: 'var(--style)', module: 'var(--module)', flux: 'var(--flux)' };
   const TYPE = { page: 'Page du site', script: 'Script du site', style: 'Feuille de style', module: 'Module du gouvernement d\'IA', flux: 'Flux automatique (GitHub)' };
-  const TYPE_COURT = { page: 'page', script: 'script', style: 'style', module: 'module', flux: 'flux' };
-  // Présentation des blocs connus (place sur le plan, icône, phrase pour le public). Un bloc inconnu reçoit une place libre.
-  const BLOCS = {
-    'Flux automatiques (GitHub)': { x: 500, y: 95, icone: '⏰', c: 'var(--b7)', resume: 'Les réveils : GitHub lance les séances de nuit, publie le site et surveille sa santé.' },
-    'Gouvernement et décisions': { x: 265, y: 250, icone: '🏛️', c: 'var(--b5)', resume: 'Le conseil des IA : programme des séances, idées votées, décisions et comptes rendus.' },
-    "Aiguilleur (moteurs d'IA)": { x: 770, y: 250, icone: '🔀', c: 'var(--b2)', resume: 'Choisit quel modèle d\'IA répond à chaque agent, selon les quotas et la santé des moteurs.' },
-    'Sécurité et garde-fous': { x: 115, y: 590, icone: '🛡️', c: 'var(--b4)', resume: 'Coffre-fort, retour en arrière, filtres : rien ne passe sans contrôle.' },
-    'Chaîne des fiches': { x: 345, y: 455, icone: '🐟', c: 'var(--b1)', resume: 'De la recherche des sources à la fiche vérifiée : chercher, extraire, rédiger, contrôler, illustrer.' },
-    'Chaîne du code': { x: 690, y: 455, icone: '🧰', c: 'var(--b3)', resume: 'Les IA qui proposent, mesurent et vérifient les changements du code du site.' },
-    'Publication et suivi': { x: 520, y: 610, icone: '📣', c: 'var(--b6)', resume: 'Mise en ligne, tests, statistiques, rapports et journal public des nuits.' },
-    'Site public': { x: 880, y: 600, icone: '🌐', c: 'var(--b8)', resume: 'Les pages, scripts et styles que vous voyez dans votre navigateur.' },
-    'Autres outils': { x: 115, y: 95, icone: '🧩', c: 'var(--b9)', resume: 'Petits outils qui ne rentrent dans aucun grand bloc.' },
+  // Étages lus de haut en bas : qui réveille, qui décide, qui fabrique, ce qui en sort.
+  const ETAGES = [
+    { titre: 'Les réveils', sous: 'GitHub lance les séances, la nuit et à chaque envoi', blocs: ['Flux automatiques (GitHub)', 'Autres outils'] },
+    { titre: 'Les décideurs', sous: 'le conseil des IA, le choix des moteurs, les garde-fous', blocs: ['Gouvernement et décisions', "Aiguilleur (moteurs d'IA)", 'Sécurité et garde-fous'] },
+    { titre: 'Les ateliers', sous: 'là où les fiches et le code sont fabriqués et vérifiés', blocs: ['Chaîne des fiches', 'Chaîne du code'] },
+    { titre: 'Ce que vous voyez', sous: 'la mise en ligne et le site lui-même', blocs: ['Publication et suivi', 'Site public'] },
+  ];
+  const INFO = {
+    'Flux automatiques (GitHub)': { icone: '⏰', c: 'var(--b7)', resume: 'Les réveils : GitHub lance les séances de nuit, publie le site et surveille sa santé.' },
+    'Autres outils': { icone: '🧩', c: 'var(--b9)', resume: 'Petits outils qui ne rentrent dans aucun grand bloc.' },
+    'Gouvernement et décisions': { icone: '🏛️', c: 'var(--b5)', resume: 'Le conseil des IA : programme des séances, idées votées, décisions et comptes rendus.' },
+    "Aiguilleur (moteurs d'IA)": { icone: '🔀', c: 'var(--b2)', resume: 'Choisit quel modèle d\'IA répond à chaque agent, selon les quotas et la santé des moteurs.' },
+    'Sécurité et garde-fous': { icone: '🛡️', c: 'var(--b4)', resume: 'Coffre-fort, retour en arrière, filtres : rien ne passe sans contrôle.' },
+    'Chaîne des fiches': { icone: '🐟', c: 'var(--b1)', resume: 'De la recherche des sources à la fiche vérifiée : chercher, extraire, rédiger, contrôler, illustrer.' },
+    'Chaîne du code': { icone: '🧰', c: 'var(--b3)', resume: 'Les IA qui proposent, mesurent et vérifient les changements du code du site.' },
+    'Publication et suivi': { icone: '📣', c: 'var(--b6)', resume: 'Mise en ligne, tests, statistiques, rapports et journal public des nuits.' },
+    'Site public': { icone: '🌐', c: 'var(--b8)', resume: 'Les pages, scripts et styles que vous voyez dans votre navigateur.' },
   };
-  const LIBRES = [[885, 95], [115, 360], [500, 290], [885, 400], [300, 640]];
-  const ICONES_LIBRES = ['✨', '📦', '🔭', '🧪', '🗂️'];
+  const W = 236; const H = 96; const HAUT_ETAGE = 158; const PAS = 300;
   const $ = (id) => document.getElementById(id);
   const SVG = 'http://www.w3.org/2000/svg';
   const nomCourt = (id) => id.split('/').pop();
   const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  let carte = null;
-  let place = {};
-  let blocChoisi = null;
-  let fichierChoisi = null;
+  let carte = null; let place = {}; let blocChoisi = null; let fichierChoisi = null;
 
   function el(nom, attrs = {}, parent = null) {
     const e = document.createElementNS(SVG, nom);
@@ -35,23 +36,22 @@
     if (parent) parent.appendChild(e);
     return e;
   }
-
-  function impact(id) { // le fichier + tout ce qui en dépend, de proche en proche
+  function impact(id) {
     const vus = new Set(); const a = [id];
     while (a.length) { const f = a.pop(); if (vus.has(f) || !carte.noeuds[f]) continue; vus.add(f); a.push(...(carte.noeuds[f].utilise_par || [])); }
     return vus;
   }
-
-  const rayon = (n) => 32 + 5.6 * Math.sqrt(n);
+  const info = (nom) => INFO[nom] || { icone: '✨', c: 'var(--b9)', resume: 'Bloc créé par DÉDALE, l\'Architecte IA.' };
 
   function placer() {
-    place = {}; let i = 0;
-    for (const nom of Object.keys(carte.blocs)) {
-      const p = BLOCS[nom] || { x: LIBRES[i % LIBRES.length][0], y: LIBRES[i % LIBRES.length][1], icone: ICONES_LIBRES[i % ICONES_LIBRES.length],
-        c: `var(--b${(i % 9) + 1})`, resume: 'Bloc créé par DÉDALE, l\'Architecte IA.' };
-      if (!BLOCS[nom]) i += 1;
-      place[nom] = { ...p, r: rayon(carte.blocs[nom].length) };
-    }
+    const connus = new Set(ETAGES.flatMap((e) => e.blocs));
+    const inconnus = Object.keys(carte.blocs).filter((b) => !connus.has(b));
+    place = {};
+    ETAGES.forEach((e, i) => {
+      const blocs = e.blocs.filter((b) => carte.blocs[b]).concat(i === 2 ? inconnus : []);
+      const pas = Math.min(PAS, 880 / Math.max(blocs.length, 1));
+      blocs.forEach((b, k) => { place[b] = { x: 545 + (k - (blocs.length - 1) / 2) * pas, y: 30 + i * HAUT_ETAGE + 84, etage: i }; });
+    });
   }
 
   function liensBlocs() {
@@ -63,101 +63,84 @@
     return Object.entries(compte).map(([k, v]) => { const [de, vers] = k.split('\u0000'); return { de, vers, n: v }; });
   }
 
+  function chemin(a, b, decal) {
+    if (a.etage === b.etage) { // même étage : de côté à côté, en arc par-dessus
+      const s = Math.sign(b.x - a.x) || 1;
+      const sx = a.x + s * W / 2; const ex = b.x - s * W / 2; const y = a.y - 14 + decal;
+      return [sx, y, sx + s * 40, y - 40, ex - s * 40, y - 40, ex, y];
+    }
+    const bas = b.y > a.y;
+    const sx = a.x + Math.max(-80, Math.min(80, (b.x - a.x) * 0.3)) + decal;
+    const ex = b.x + Math.max(-80, Math.min(80, (a.x - b.x) * 0.3)) + decal;
+    const sy = a.y + (bas ? H / 2 : -H / 2); const ey = b.y + (bas ? -H / 2 - 6 : H / 2 + 6);
+    const m = (ey - sy) / 2;
+    return [sx, sy, sx, sy + m, ex, ey - m, ex, ey];
+  }
+
   function dessinerPlan() {
     const svg = $('carte'); svg.innerHTML = '';
     const defs = el('defs', {}, svg);
-    const m = el('marker', { id: 'tete', viewBox: '0 0 10 10', refX: '8', refY: '5', markerUnits: 'userSpaceOnUse', markerWidth: '14', markerHeight: '14', orient: 'auto-start-reverse' }, defs);
-    el('path', { d: 'M0,0 L10,5 L0,10 z', class: 'fleche-tete' }, m);
+    const mk = el('marker', { id: 'tete', viewBox: '0 0 10 10', refX: '8', refY: '5', markerUnits: 'userSpaceOnUse', markerWidth: '11', markerHeight: '11', orient: 'auto-start-reverse' }, defs);
+    el('path', { d: 'M0,0 L10,5 L0,10 z', class: 'fleche-tete' }, mk);
+    ETAGES.forEach((e, i) => {
+      const g = el('g', { class: 'etage' }, svg);
+      const y0 = 30 + i * HAUT_ETAGE;
+      el('rect', { x: 8, y: y0, width: 984, height: HAUT_ETAGE - 12, rx: 16 }, g);
+      const tx = el('text', { x: 26, y: y0 + 21 }, g);
+      el('tspan', {}, tx).textContent = `${i + 1} · ${e.titre}`;
+      el('tspan', { class: 'sous', dx: '10' }, tx).textContent = `— ${e.sous}`;
+    });
     const gl = el('g', {}, svg);
     for (const l of liensBlocs().sort((a, b) => a.n - b.n)) {
       const a = place[l.de]; const b = place[l.vers]; if (!a || !b) continue;
-      const dx = b.x - a.x; const dy = b.y - a.y; const d = Math.hypot(dx, dy) || 1;
-      const ux = dx / d; const uy = dy / d;
-      const courbe = Math.min(70, d * 0.18); // courbe vers la droite du trajet : les allers et retours ne se superposent pas
-      const cx = (a.x + b.x) / 2 - uy * courbe; const cy = (a.y + b.y) / 2 + ux * courbe;
-      const sx = a.x + ux * (a.r + 4); const sy = a.y + uy * (a.r + 4);
-      const ex = b.x - ux * (b.r + 9); const ey = b.y - uy * (b.r + 9);
+      const decal = l.de < l.vers ? -7 : 7; // un aller et un retour ne se superposent pas
+      const [sx, sy, c1x, c1y, c2x, c2y, ex, ey] = chemin(a, b, decal);
       const g = el('g', { class: 'fleche' + (l.n === 1 ? ' fin' : '') }, gl); g.dataset.de = l.de; g.dataset.vers = l.vers;
-      const p = el('path', { d: `M${sx},${sy} Q${cx},${cy} ${ex},${ey}`, 'stroke-width': String(1.6 + l.n * 0.55), 'marker-end': 'url(#tete)' }, g);
-      p.style.setProperty('--long', String(Math.ceil(d * 1.2)));
-      const mx = 0.25 * sx + 0.5 * cx + 0.25 * ex; const my = 0.25 * sy + 0.5 * cy + 0.25 * ey;
-      if (l.n > 1) { // un lien à un seul fichier reste un trait fin, sans pastille : la carte reste lisible
-        el('rect', { x: mx - 13, y: my - 10, width: 26, height: 20, rx: 10 }, g);
+      const p = el('path', { d: `M${sx},${sy} C${c1x},${c1y} ${c2x},${c2y} ${ex},${ey}`, 'stroke-width': String(1.4 + l.n * 0.45), 'marker-end': 'url(#tete)' }, g);
+      p.style.setProperty('--long', String(Math.ceil(Math.hypot(ex - sx, ey - sy) * 1.4)));
+      if (l.n > 1) {
+        const mx = (sx + 3 * c1x + 3 * c2x + ex) / 8; const my = (sy + 3 * c1y + 3 * c2y + ey) / 8;
+        el('rect', { x: mx - 12, y: my - 9, width: 24, height: 18, rx: 9 }, g);
         el('text', { x: mx, y: my }, g).textContent = l.n;
       }
       el('title', {}, g).textContent = `${l.n} fichier(s) de « ${l.de} » s'appuient sur « ${l.vers} »`;
     }
     let k = 0;
     for (const [nom, ids] of Object.entries(carte.blocs)) {
-      const p = place[nom];
-      const g = el('g', { class: 'bulle', tabindex: '0', role: 'button', 'aria-label': `${nom} : ${ids.length} fichier(s). ${p.resume}` }, svg);
-      g.dataset.bloc = nom; g.style.setProperty('--c', p.c); g.style.setProperty('--retard', `${k * 0.06}s`); k += 1;
-      el('circle', { class: 'halo', cx: p.x, cy: p.y, r: p.r + 12 }, g);
-      el('circle', { class: 'fond', cx: p.x, cy: p.y, r: p.r }, g);
-      ids.forEach((id, i) => { // un point par fichier, sur l'anneau intérieur, à la couleur de son type
-        const ang = -Math.PI / 2 + (2 * Math.PI * i) / ids.length;
-        const n = carte.noeuds[id];
-        el('circle', { class: 'point', cx: p.x + Math.cos(ang) * (p.r - 9), cy: p.y + Math.sin(ang) * (p.r - 9), r: ids.length > 20 ? 3.4 : 4.2, fill: COULEUR[n ? n.type : 'script'] }, g);
-      });
-      el('text', { class: 'icone', x: p.x, y: p.y - 6 }, g).textContent = p.icone;
-      el('text', { class: 'nb', x: p.x, y: p.y + 24 }, g).textContent = ids.length;
+      const p = place[nom]; if (!p) continue; const inf = info(nom);
+      const g = el('g', { class: 'tuile', tabindex: '0', role: 'button', 'aria-label': `${nom} : ${ids.length} fichier(s). ${inf.resume}` }, svg);
+      g.dataset.bloc = nom; g.style.setProperty('--c', inf.c); g.style.setProperty('--retard', `${k * 0.05}s`); k += 1;
+      const x0 = p.x - W / 2; const y0 = p.y - H / 2;
+      el('rect', { class: 'fond', x: x0, y: y0, width: W, height: H, rx: 14 }, g);
+      el('rect', { class: 'bande', x: x0, y: y0 + 12, width: 5, height: H - 24, rx: 2.5 }, g);
+      el('circle', { class: 'pastille', cx: x0 + 36, cy: y0 + 36, r: 21 }, g);
+      el('text', { class: 'icone', x: x0 + 36, y: y0 + 37 }, g).textContent = inf.icone;
       const [l1, l2] = nom.includes(' (') ? [nom.split(' (')[0], `(${nom.split(' (')[1]}`] : [nom, ''];
-      el('text', { class: 'nom', x: p.x, y: p.y + p.r + 24 }, g).textContent = l1;
-      if (l2) el('text', { class: 'nom2', x: p.x, y: p.y + p.r + 42 }, g).textContent = l2;
+      el('text', { class: 'nom', x: x0 + 66, y: y0 + 32 }, g).textContent = l1;
+      el('text', { class: 'nb', x: x0 + 66, y: y0 + 51 }, g).textContent = `${ids.length} fichier${ids.length > 1 ? 's' : ''}${l2 ? ` · ${l2.slice(1, -1)}` : ''}`;
+      const pas = Math.min(8.5, (W - 40) / ids.length);
+      ids.forEach((id, i) => {
+        const n = carte.noeuds[id];
+        el('circle', { class: 'point', cx: x0 + 22 + i * pas, cy: y0 + H - 16, r: 3, fill: COULEUR[n ? n.type : 'script'] }, g);
+      });
       const revoir = ids.filter((i) => carte.noeuds[i] && carte.noeuds[i].a_revoir).length;
       if (revoir) {
-        el('circle', { class: 'badge', cx: p.x + p.r * 0.72, cy: p.y - p.r * 0.72, r: 11 }, g);
-        el('text', { class: 'badge-t', x: p.x + p.r * 0.72, y: p.y - p.r * 0.72 }, g).textContent = '⟳';
+        el('circle', { class: 'badge', cx: x0 + W - 14, cy: y0 + 14, r: 10 }, g);
+        el('text', { class: 'badge-t', x: x0 + W - 14, y: y0 + 14 }, g).textContent = revoir;
         el('title', {}, g).textContent = `${revoir} description(s) à revoir par DÉDALE`;
       }
     }
-  }
-
-  function carteFichier(id) {
-    const n = carte.noeuds[id];
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'fichier' + (n.a_revoir ? ' revoir' : '');
-    b.dataset.id = id; b.style.setProperty('--c', COULEUR[n.type]);
-    b.setAttribute('aria-pressed', String(id === fichierChoisi));
-    const texte = n.description || n.role || 'Pas encore décrit.';
-    b.innerHTML = `<span class="t"><span>${esc(nomCourt(id))}</span><small>${TYPE_COURT[n.type]}</small></span>
-      <span class="d">${esc(texte)}</span>
-      <span class="m">s'appuie sur ${n.depend_de.length} · utilisé par ${n.utilise_par.length}${n.agents && n.agents.length ? ` · ${n.agents.length} agent(s) IA` : ''}</span>`;
-    return b;
-  }
-
-  function puce(id) {
-    const n = carte.noeuds[id];
-    if (!n) return `<span>${esc(id)}</span>`;
-    return `<button type="button" class="puce" data-id="${esc(id)}" style="--c:${COULEUR[n.type]}">${esc(nomCourt(id))}</button>`;
-  }
-  const liste = (ids) => (ids && ids.length ? ids.map(puce).join('') : '<span class="vide">aucun</span>');
-
-  function montrerZone(ids, titre, sousTitre, icone, couleur) {
-    const z = $('zone');
-    z.innerHTML = `<div class="zone-tete" style="--c:${couleur}"><span class="ico" aria-hidden="true">${icone}</span><div><h2>${esc(titre)}</h2><p>${esc(sousTitre)}</p></div></div>`;
-    const grille = document.createElement('div'); grille.className = 'fichiers';
-    ids.forEach((id, i) => { const c = carteFichier(id); c.style.animationDelay = `${Math.min(i, 20) * 0.025}s`; grille.appendChild(c); });
-    if (!ids.length) grille.innerHTML = '<p class="vide">Aucun fichier.</p>';
-    z.appendChild(grille);
-  }
-
-  function choisirBloc(nom, defiler = true) {
-    blocChoisi = nom; const p = place[nom];
-    montrerZone(carte.blocs[nom], nom, `${p.resume} · ${carte.blocs[nom].length} fichier(s)`, p.icone, p.c);
-    etatPlan();
-    if (defiler) $('zone').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function etatPlan() {
     const n = fichierChoisi && carte.noeuds[fichierChoisi];
     const sur = new Set(n ? n.depend_de.map((d) => carte.noeuds[d] && carte.noeuds[d].bloc).filter(Boolean) : []);
     const par = new Set(n ? n.utilise_par.map((d) => carte.noeuds[d] && carte.noeuds[d].bloc).filter(Boolean) : []);
-    document.querySelectorAll('.bulle').forEach((b) => {
-      const nom = b.dataset.bloc;
-      b.classList.toggle('actif', nom === blocChoisi);
-      b.classList.toggle('lie-sur', !!n && sur.has(nom) && nom !== n.bloc);
-      b.classList.toggle('lie-par', !!n && par.has(nom) && nom !== n.bloc);
+    document.querySelectorAll('.tuile').forEach((t) => {
+      const nom = t.dataset.bloc;
+      t.classList.toggle('actif', nom === blocChoisi);
+      t.classList.toggle('lie-sur', !!n && sur.has(nom) && nom !== n.bloc);
+      t.classList.toggle('lie-par', !!n && par.has(nom) && nom !== n.bloc);
     });
     document.querySelectorAll('.fleche').forEach((f) => {
       const actif = n ? (f.dataset.de === n.bloc && sur.has(f.dataset.vers)) || (f.dataset.vers === n.bloc && par.has(f.dataset.de))
@@ -167,56 +150,74 @@
     });
   }
 
+  function remplir(html, couleur) {
+    const p = $('panneau'); p.style.setProperty('--c', couleur || 'var(--vert)');
+    p.classList.remove('replie'); $('poignee').setAttribute('aria-expanded', 'true'); $('poignee').textContent = '▾ réduire';
+    $('corps').innerHTML = html; p.scrollTop = 0;
+  }
+
+  function ligneFichier(id) {
+    const n = carte.noeuds[id];
+    return `<li><button type="button" class="fichier${n.a_revoir ? ' revoir' : ''}" data-id="${esc(id)}" style="--c:${COULEUR[n.type]}">
+      <span class="t">${esc(nomCourt(id))}</span><span class="m">${n.depend_de.length} ↗ · ${n.utilise_par.length} ↙</span>
+      <span class="d">${esc(n.description || n.role || 'Pas encore décrit.')}</span></button></li>`;
+  }
+
+  function accueil() {
+    blocChoisi = null; fichierChoisi = null; etatPlan();
+    remplir(`<h2><span class="ico" aria-hidden="true">🗺️</span>Bienvenue dans les coulisses</h2>
+      <p class="chapo">Nacpedia est fabriqué par une équipe d'IA encadrée par des programmes de contrôle. Cette carte montre qui fait quoi, étage par étage.</p>
+      <ol class="etapes"><li><b>1</b><span>Cliquez sur une <strong>tuile</strong> de la carte : ses fichiers s'affichent ici.</span></li>
+      <li><b>2</b><span>Cliquez sur un <strong>fichier</strong> pour lire son rôle, écrit par DÉDALE.</span></li>
+      <li><b>3</b><span>Ses liens s'éclairent sur la carte : tuile en <strong>pointillés dorés</strong> = il s'en sert ; <strong>contour doré</strong> = elle se sert de lui.</span></li></ol>
+      <div class="legende"><span style="--c:var(--page)">page</span><span style="--c:var(--script)">script</span><span style="--c:var(--style)">style</span><span style="--c:var(--module)">module d'IA</span><span style="--c:var(--flux)">flux GitHub</span></div>`);
+    if (window.matchMedia('(max-width: 980px)').matches) { // téléphone : la carte d'abord, le panneau s'ouvre au clic
+      $('panneau').classList.add('replie'); $('poignee').textContent = '▴ ouvrir le panneau'; $('poignee').setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  function choisirBloc(nom) {
+    blocChoisi = nom; fichierChoisi = null; etatPlan();
+    const inf = info(nom); const ids = carte.blocs[nom];
+    remplir(`<button type="button" class="retour" data-action="accueil">← Accueil de la carte</button>
+      <h2><span class="ico" aria-hidden="true">${inf.icone}</span>${esc(nom)}</h2>
+      <p class="chapo">${esc(inf.resume)} · ${ids.length} fichier(s)</p>
+      <ul class="fichiers">${ids.map(ligneFichier).join('')}</ul>`, inf.c);
+  }
+
+  const puce = (id) => (carte.noeuds[id]
+    ? `<button type="button" class="puce" data-id="${esc(id)}" style="--c:${COULEUR[carte.noeuds[id].type]}">${esc(nomCourt(id))}</button>` : `<span>${esc(id)}</span>`);
+  const liste = (ids) => (ids && ids.length ? ids.map(puce).join('') : '<span class="vide">aucun</span>');
+
   function montrer(id) {
     const n = carte.noeuds[id]; if (!n) return;
-    fichierChoisi = id;
-    if (blocChoisi !== n.bloc && !$('recherche').value.trim()) choisirBloc(n.bloc, false);
-    document.querySelectorAll('.fichier').forEach((f) => f.setAttribute('aria-pressed', String(f.dataset.id === id)));
-    etatPlan();
-    const touches = impact(id);
-    const d = $('detail');
-    d.style.setProperty('--c', COULEUR[n.type]);
-    d.innerHTML = `<h3><span>${esc(nomCourt(id))}</span><button type="button" id="fermer">Fermer</button></h3>
-      <p class="type">${TYPE[n.type]} · ${esc(id)} · ${n.lignes} lignes · bloc « ${esc(n.bloc)} »</p>
+    blocChoisi = n.bloc; fichierChoisi = id; etatPlan();
+    remplir(`<button type="button" class="retour" data-action="bloc" data-bloc="${esc(n.bloc)}">← ${esc(n.bloc)}</button>
+      <div class="detail"><h2>${esc(nomCourt(id))}</h2>
+      <p class="type">${TYPE[n.type]} · ${esc(id)} · ${n.lignes} lignes</p>
       ${n.role ? `<p><strong>D'après le code :</strong> ${esc(n.role)}</p>` : ''}
-      ${n.description ? `<p class="desc"><strong>Description de ${esc(n.decrit_par || 'DÉDALE')}</strong>${n.decrit_le ? ` (${esc(n.decrit_le)})` : ''} : ${esc(n.description)}</p>`
+      ${n.description ? `<p class="desc"><strong>${esc(n.decrit_par || 'DÉDALE')}</strong>${n.decrit_le ? ` (${esc(n.decrit_le)})` : ''} : ${esc(n.description)}</p>`
         : (n.type !== 'flux' ? '<p class="desc vide">Pas encore décrit par DÉDALE.</p>' : '')}
       ${n.a_revoir ? '<p class="revoir">⟳ Ce fichier a changé depuis sa description : DÉDALE doit la revoir.</p>' : ''}
-      <dl>
-        <dt>S'appuie sur</dt><dd>${liste(n.depend_de)}</dd>
-        <dt>Utilisé par</dt><dd>${liste(n.utilise_par)}</dd>
+      <dl><dt>S'appuie sur</dt><dd>${liste(n.depend_de)}</dd><dt>Utilisé par</dt><dd>${liste(n.utilise_par)}</dd>
         ${n.agents && n.agents.length ? `<dt>Agents IA</dt><dd>${n.agents.map(esc).join(', ')}</dd>` : ''}
         ${n.lit && n.lit.length ? `<dt>Données lues</dt><dd>${n.lit.map(esc).join(', ')}</dd>` : ''}
         ${n.tests && n.tests.length ? `<dt>Tests</dt><dd>${n.tests.map((t) => esc(nomCourt(t))).join(', ')}</dd>` : ''}
-        <dt>Si on le modifie</dt><dd>${touches.size - 1} autre(s) fichier(s) concerné(s)</dd>
-        <dt>Sur la carte</dt><dd>bulle en pointillés = il s'appuie sur ce bloc ; bulle éclairée = ce bloc l'utilise</dd>
-      </dl>`;
-    d.hidden = false;
-    $('fermer').addEventListener('click', () => {
-      d.hidden = true; fichierChoisi = null;
-      document.querySelectorAll('.fichier').forEach((f) => f.setAttribute('aria-pressed', 'false'));
-      etatPlan();
-    });
+        <dt>Si on le modifie</dt><dd>${impact(id).size - 1} autre(s) fichier(s) concerné(s)</dd></dl></div>`, COULEUR[n.type]);
   }
 
   function chercher(q) {
-    const bulles = document.querySelectorAll('.bulle');
-    if (q.length < 2) {
-      bulles.forEach((b) => b.classList.remove('terne'));
-      if (blocChoisi) choisirBloc(blocChoisi, false); else accueil();
-      return;
-    }
+    const tuiles = document.querySelectorAll('.tuile');
+    if (q.length < 2) { tuiles.forEach((t) => t.classList.remove('terne')); if (blocChoisi) choisirBloc(blocChoisi); else accueil(); return; }
     const ids = Object.keys(carte.noeuds).filter((id) => {
       const n = carte.noeuds[id];
       return [id, n.role, n.description, (n.agents || []).join(' ')].join(' ').toLowerCase().includes(q);
     });
     const blocs = new Set(ids.map((i) => carte.noeuds[i].bloc));
-    bulles.forEach((b) => b.classList.toggle('terne', !blocs.has(b.dataset.bloc)));
-    montrerZone(ids, `Recherche « ${q} »`, `${ids.length} fichier(s) trouvé(s), dans ${blocs.size} bloc(s) éclairé(s) sur la carte`, '🔎', 'var(--or)');
-  }
-
-  function accueil() {
-    $('zone').innerHTML = '<p class="vide">Cliquez sur une bulle de la carte pour voir ses fichiers.</p>';
+    tuiles.forEach((t) => t.classList.toggle('terne', !blocs.has(t.dataset.bloc)));
+    remplir(`<h2><span class="ico" aria-hidden="true">🔎</span>« ${esc(q)} »</h2>
+      <p class="chapo">${ids.length} fichier(s), dans ${blocs.size} tuile(s) éclairée(s) sur la carte</p>
+      <ul class="fichiers">${ids.map(ligneFichier).join('') || '<li class="vide">Rien trouvé.</li>'}</ul>`, 'var(--or)');
   }
 
   function dessiner() {
@@ -226,25 +227,27 @@
     const date = new Date(carte.genere_le).toLocaleString('fr-FR', { dateStyle: 'long', timeStyle: 'short' });
     $('chiffres').innerHTML = `<li><b>${noeuds.length}</b> fichiers</li><li><b>${liens}</b> liens</li><li><b>${Object.keys(carte.blocs).length}</b> blocs</li>`
       + `<li><b>${decrits}</b> décrits par DÉDALE</li><li>lue dans le code le ${esc(date)}</li>`;
-    placer();
-    dessinerPlan();
-    accueil();
+    placer(); dessinerPlan(); accueil();
     $('liens').innerHTML = liensBlocs().sort((a, b) => b.n - a.n)
       .map((l) => `<li><span>${esc(l.de)} → ${esc(l.vers)}</span><b>${l.n}</b></li>`).join('') || '<li class="vide">aucun</li>';
   }
 
   document.addEventListener('click', (e) => {
-    const f = e.target.closest && e.target.closest('.fichier, .puce');
-    if (f) { montrer(f.dataset.id); return; }
-    const b = e.target.closest && e.target.closest('.bulle');
-    if (b) choisirBloc(b.dataset.bloc);
+    const t = e.target && e.target.closest ? e.target : null; if (!t) return;
+    const f = t.closest('.fichier, .puce'); if (f) { montrer(f.dataset.id); return; }
+    const r = t.closest('.retour'); if (r) { if (r.dataset.action === 'bloc') choisirBloc(r.dataset.bloc); else accueil(); return; }
+    const b = t.closest('.tuile'); if (b) { choisirBloc(b.dataset.bloc); return; }
+    if (t.closest('#poignee')) {
+      const p = $('panneau'); const replie = p.classList.toggle('replie');
+      $('poignee').textContent = replie ? '▴ ouvrir le panneau' : '▾ réduire'; $('poignee').setAttribute('aria-expanded', String(!replie));
+    }
   });
   document.addEventListener('keydown', (e) => {
-    const b = e.target.closest && e.target.closest('.bulle');
+    const b = e.target.closest && e.target.closest('.tuile');
     if (b && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); choisirBloc(b.dataset.bloc); }
   });
   $('recherche').addEventListener('input', (e) => chercher(e.target.value.trim().toLowerCase()));
 
   fetch('architecture.json', { cache: 'no-cache' }).then((r) => r.json()).then((c) => { carte = c; dessiner(); })
-    .catch(() => { $('carte').innerHTML = '<text x="500" y="350" text-anchor="middle" fill="currentColor">La carte n\'a pas pu être chargée.</text>'; });
+    .catch(() => { $('carte').innerHTML = '<text x="500" y="330" text-anchor="middle" fill="currentColor">La carte n\'a pas pu être chargée.</text>'; });
 })();
