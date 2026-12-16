@@ -1,5 +1,5 @@
 {
- "scelle": "2026-12-15",
+ "scelle": "2026-12-16",
  "fichiers": {
   ".github/workflows/affichage.yml": "dd92680a1e3781e9788e7fc47fbac37d71c0d8e55f30955f9908e14158886ac7",
   ".github/workflows/coffre-fort.yml": "0b54a17e2e26b491485fc03e1b01ccee49d490444fb32f1c26f8a0c876f6ce46",
@@ -19,16 +19,16 @@
   "config/amendements.json": "d0fa1aeb69084560307f33e893f1d6e071400860f3a864bd8c925c62ed6eb853",
   "config/miroirs.json": "9c6c237be6cf6bb8bf75929b0001b47824497f73d529c4e10c1fabf452b1d6b2",
   "config/moteurs.json": "741eed60b0c0699b63f16b993662b687b01c6622b9b8936648961e2ad43e3b37",
-  "config/session.json": "6245571da91614cdc625e9bfe5d76adc6228e5d53e0fcac48c781767e2418359",
+  "config/session.json": "a3adad72ad3ec4bbb295f11ea793c4513dbc87a4bbaf96aa25a5e5957478aa17",
   "config/web.json": "495803a624bb602abed6326e452e5ab0dcb652956ca5771aa92f1af7b24c881e",
   "data/liste-blanche.json": "3d05d8ee94a24591e8f099871c5936d04df6d6408dfecb183b72d628a66c8766",
   "data/liste-noire.json": "2909e4aa667bea2b976cbc6f0523375764c7f0593666748f429ee33203f25075",
   "outils/agent.py": "3ec7cac866d30a4fc7c5f35230814688e021b6f6d1eb54bf2cdc238354e7fb7b",
-  "outils/agents.py": "2e3fe86a7f4a95cc948266e925becb02ad4246b8e7a51ba2b8a384b6acad2c49",
+  "outils/agents.py": "8e217e398b2dd618f58717c47a288bd24881573c9c860df520cc20d0d2f4efd8",
   "outils/amendements.py": "4878faf2c4dfa76220ec68f611de871c28304cc0425cf1c2b68f7f002f1d8c21",
   "outils/carte.py": "551a1cb5dc2b0bd604de17c12939f679318a3bcd601238669e1468844446cc4b",
   "outils/chaine_code.py": "48e4ccf109f44645fbf97e54491448f12d708b3a41db55a565950dfc46c42845",
-  "outils/chaine_fiche.py": "af4a66bc63a9217ee26ff6e40ecd6215e30186f6dbf81a7374e3bbdf0df10db4",
+  "outils/chaine_fiche.py": "2aef08434dd494125815d40f6f5f542ffb2b75bbd421e825ad735775cf78b7ee",
   "outils/chevauchements.py": "c1dc2237a4054c4842035192a1efc130c9a4eda628bcc9c346c7cd7c185a2bd9",
   "outils/coherence.py": "a5ea171e3f30240cfb722a18057d455324c1cf15de7c45e27cddd63b129374db",
   "outils/com.py": "84ad38f56d9c67a6f1c1574294ee38df63f19e93f53e1f6c9e3161267764b0ee",
@@ -149,7 +149,7 @@
   "tests/test_session.py": "df9258cac7add85b307e0c7f43a62d87373367657366f6ecb8c0d856059e9c05",
   "tests/test_seuil_publication.py": "748e44d237688cd79f0c50ecae1cf535eb08d5e5ed0d0cb1069e392d10bdf378",
   "tests/test_stats.py": "f74f48d6713a8de8c075929c036be7691cf9530baf26e9720a5c4e0025c0c880",
-  "tests/test_tri_cadmos.py": "42a1342b39a14377ce1019c314bff1b3d5217bb77af36761e0097f2024875e50",
+  "tests/test_tri_cadmos.py": "2f9ed9e4bd014e582987c7c15b8eb014cbb7bf097bfaa0d8fa21f22507f2d874",
   "tests/test_validateur.py": "8acb63fe72e4cc6a82aad7f16dd02955702d689748c87a7126c0aae6f03c71b1",
   "tests/test_votants.py": "0050cf64cbeba8dd05b54faa3e6e4133e133dcef064da1d0ddfbaedfb111fcb2"
  }

@@ -907,6 +907,9 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                 return fin("attente", "CADMOS", [f"aucun moteur de rédaction disponible ({', '.join(agents.MOTEURS_REDACTION)}) : {str(e)[:300]}"])
             raise
         fiche = red["sortie"]["fiche"]
+        # Fiche telle que CADMOS l'a rendue, gardée dans le brouillon pour le diagnostic (essai n°19 : fiche coquille
+        # impossible à expliquer sans sa réponse brute).
+        fiche_brute = json.loads(json.dumps({c: v for c, v in fiche.items() if c not in ("sources", "preuves")}, ensure_ascii=False))
         # Champs de structure remplis par script (jamais devinés par l'IA) : règne, type, milieu du fichier ; famille et
         # genre selon GBIF.
         for c in ("regne", "type", "milieu"):
@@ -984,7 +987,8 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["fiche"] = fiche
         rapport["etapes"]["CADMOS"] = {"moteur": red["moteur"], "manques": red["sortie"].get("manques", []),
                                        "tri": {"classes": len(red["sortie"].get("tri") or []), "ajouts": red.get("completes") or [],
-                                               "contraires": red.get("contraires") or {}}}
+                                               "contraires": red.get("contraires") or {}},
+                                       "essais": red.get("essais"), "fiche_brute": fiche_brute}
         # 5 ter. Renfort de CADMOS : les nombres écrits doivent venir des faits cités (script)
         rapport["etapes"]["CADMOS"]["difficulte"] = difficulte_par_script(fiche, red["sortie"]["appuis"], ex["acceptes"])
         rapport["etapes"]["CADMOS"]["faits_script"] = completer_appuis(red["sortie"]["appuis"], ex["acceptes"])

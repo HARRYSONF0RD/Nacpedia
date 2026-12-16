@@ -116,3 +116,33 @@ class TestDifficulteRefuseeParLeSenat(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFicheCoquille(unittest.TestCase):
+    """Essai n°19 (2026-12-16) : 65 faits classés, 16 champs appuyés, mais aucun texte dans la fiche."""
+    COQUILLE = {**SORTIE, "fiche": {"nomScientifique": "Badis badis", "niveauDifficulte": "Expert",
+                                    "comportement": {"sociabilite": "", "cohabitation": ["paisible"]}}}
+
+    def test_coquille_refusee_puis_redemandee(self):
+        dem = faux(self.COQUILLE, SORTIE)
+        with tempfile.TemporaryDirectory() as d:
+            r = agents.rediger("Badis badis", FAITS, {"regne": "poisson"}, demander=dem, racine=d)
+        self.assertEqual(r["essais"], 2)
+        self.assertIn("fiche incomplète", dem.vus[1][-1]["content"])
+        self.assertEqual(r["sortie"]["fiche"]["comportement"]["sociabilite"], "Solitaire")
+
+    def test_un_seul_oubli_tolere(self):
+        s = {**SORTIE, "appuis": SORTIE["appuis"] + [{"champ": "reproduction", "faits": ["F9"]}]}
+        self.assertEqual(agents.verifier_fiche(s, {}), [])
+
+    def test_filtres_obligatoires(self):
+        voc = {"groupes_obligatoires": ["zone", "regime"], "filtres_par_groupe": {"zone": ["fond"], "regime": ["carnivore"]}}
+        err = agents.verifier_fiche(SORTIE, {"vocabulaire": voc})
+        self.assertTrue(err and "zone, regime" in err[0])
+        s = {**SORTIE, "fiche": {**SORTIE["fiche"], "filtres": ["fond", "carnivore"]}}
+        self.assertEqual(agents.verifier_fiche(s, {"vocabulaire": voc}), [])
+
+    def test_casse_des_chemins(self):
+        f = {"parametresEau": {"pH": "6 à 8"}}
+        self.assertEqual(agents._chemin_reel(f, "parametresEau.ph"), "parametresEau.pH")
+        self.assertEqual(agents._chemin_reel(f, "parametresEau.gh"), "parametresEau.gh")

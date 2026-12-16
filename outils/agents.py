@@ -103,7 +103,7 @@ REDACTEUR = Agent("redacteur", "CADMOS", {
         "appuis": {"type": "array", "minItems": 1, "items": {
             "type": "object", "required": ["champ", "faits"],
             "properties": {"champ": TEXTE, "faits": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": ID_FAIT}}}}},
-        "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=10000, valider=verifier_tri, moteurs=MOTEURS_REDACTION)
+        "manques": {"type": "array", "items": {"type": "string"}}}}, max_jetons=10000, valider=lambda s, e: verifier_cadmos(s, e), moteurs=MOTEURS_REDACTION)
 
 
 # ÉCHO, plume de l'accroche (fondateur, 2026-12-14) : à partir des anecdotes d'ARIANE, sinon des champs vérifiés de la
@@ -266,6 +266,50 @@ def _ecrit(v):
     return bool(v)
 
 
+def _chemin_reel(fiche, chemin):
+    """Chemin pointé écrit avec la casse des clés de la fiche (essai n°19 : appui « parametresEau.ph » pour la clé « pH »,
+    preuve orpheline refusée par LYNCÉE, I03)."""
+    v, parts = fiche, []
+    for p in (chemin or "").split("."):
+        if not isinstance(v, dict):
+            return chemin
+        cle = p if p in v else next((x for x in v if isinstance(x, str) and x.lower() == p.lower()), p)
+        parts.append(cle)
+        v = v.get(cle)
+    return ".".join(parts)
+
+
+def verifier_fiche(sortie, entree):
+    """Fiche coquille (essai n°19, Badis badis, 2026-12-16) : CADMOS avait classé les 65 faits et donné des appuis pour
+    16 champs, mais la fiche n'avait de texte pour aucun ; le script les a remplis de « Non précisé » et la fiche est
+    tombée aux contrôles. Désormais : un quart (au moins 2) des champs appuyés sans valeur texte, ou un groupe de filtres
+    obligatoire sans tag = réponse renvoyée à CADMOS, puis changement de moteur (agent.Agent.lancer)."""
+    fiche = sortie.get("fiche") if isinstance(sortie.get("fiche"), dict) else {}
+    err = []
+    champs = list(dict.fromkeys(a.get("champ") for a in sortie.get("appuis") or [] if isinstance(a, dict) and a.get("champ")))
+    vides = []
+    for c in champs:
+        v = _valeur_chemin(fiche, _chemin_reel(fiche, c))
+        if not _ecrit(v) or (c != "filtres" and not isinstance(v, str)):
+            vides.append(c)
+    if len(vides) >= 2 and len(vides) * 4 >= len(champs):
+        err.append(f"fiche incomplète : {len(vides)} champ(s) cités dans « appuis » sans valeur texte dans « fiche » : "
+                   f"{', '.join(vides[:20])} ; écris chaque valeur (texte en français, chaîne de caractères) à son chemin "
+                   "dans « fiche », avec la même structure que « format_a_suivre »")
+    voc = entree.get("vocabulaire") or {}
+    filtres = set(fiche.get("filtres") or []) if isinstance(fiche.get("filtres"), list) else set()
+    manquants = [g for g in voc.get("groupes_obligatoires") or []
+                 if not filtres & set((voc.get("filtres_par_groupe") or {}).get(g) or [])]
+    if manquants:
+        err.append(f"fiche.filtres : aucun tag des groupes obligatoires {', '.join(manquants)} ; mets dans « filtres » "
+                   "(liste) au moins un tag de chacun, pris dans vocabulaire.filtres_par_groupe")
+    return err
+
+
+def verifier_cadmos(sortie, entree):
+    return verifier_tri(sortie, entree) + verifier_fiche(sortie, entree)
+
+
 def appuis_du_tri(fiche, sortie, connus):
     """Complète les appuis de CADMOS par SON tri : tout fait classé « appuie » pour un champ écrit s'ajoute aux faits
     de ce champ (un fait juste ne peut plus être oublié). Renvoie (ajouts notés, {champ: faits classés « contredit »})."""
@@ -296,6 +340,9 @@ def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
     Les appuis qui citent un fait inexistant font échouer la rédaction (ErreurAgent)."""
     voc = vocabulaire(modele_fiche.get("regne"))
     r = REDACTEUR.lancer({"espece": espece, "dossiers": dossiers(faits), "format_a_suivre": modele_fiche, "vocabulaire": voc}, **k)
+    # Chemins des appuis et du tri remis à la casse des clés de la fiche (essai n°19 : « ph » pour « pH »)
+    for a in list(r["sortie"]["appuis"]) + list(r["sortie"].get("tri") or []):
+        a["champ"] = _chemin_reel(r["sortie"]["fiche"], a["champ"])
     connus = {f["id"] for f in faits}
     inconnus = sorted({i for a in r["sortie"]["appuis"] for i in a["faits"] if i not in connus})
     if inconnus:

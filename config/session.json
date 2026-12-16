@@ -19,7 +19,7 @@
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   },
   "2026-W51": {
-   "en_plus": 12,
+   "en_plus": 13,
    "raison": "Décision du fondateur du 2026-12-14 : « règle les problèmes et on relance la chaîne » (phase de débogage).",
    "decisions_supplementaires": [
     "Phase de débogage (fondateur, 2026-12-14) : 9e essai de Badis badis après le découpage d'ÉCHO en petits lots (8 faits par requête, sous la limite de Groq).",
@@ -32,7 +32,8 @@
     "Phase de débogage (fondateur, 2026-12-14, soir) : 16e essai de Badis badis après le nom commun rendu réparable (nom scientifique prouvé par GBIF) et prouvé par GBIF quand il y figure.",
     "Phase de débogage (fondateur, 2026-12-15 : « on attaque la réécriture du champ vital ») : 17e essai de Badis badis après la réécriture d'un champ vital démenti par CADMOS (faits acceptés du champ, nombres vérifiés par script, appui I03) revérifiée par ALÉTHEIA, au lieu de le vider.",
     "Phase de débogage (fondateur, 2026-12-15 : « et si CADMOS trouvait toutes les infos, les mettait dans une liste et les triait ensuite » → « oui ») : 18e essai de Badis badis après le tri de CADMOS (faits rangés par champ et par rang, chaque fait classé appuie/contredit/hors sujet, oubli refusé par script, appuis complétés par le tri, contradictions montrées à ALÉTHEIA) et la difficulté refusée par le Sénat réécrite dans le vocabulaire.",
-    "Phase de débogage (fondateur, 2026-12-15 : « applique les trois et lance le 19 ») : 19e essai de Badis badis après CADMOS réservé aux moteurs de rédaction (Gemini, GLM ; sinon attente), la réécriture des champs vitaux refusés par le Sénat et la remise à zéro des quotas Gemini à minuit heure du Pacifique ; lancé le 2026-12-16 à 9 h 30 (Paris), après la remise des quotas."
+    "Phase de débogage (fondateur, 2026-12-15 : « applique les trois et lance le 19 ») : 19e essai de Badis badis après CADMOS réservé aux moteurs de rédaction (Gemini, GLM ; sinon attente), la réécriture des champs vitaux refusés par le Sénat et la remise à zéro des quotas Gemini à minuit heure du Pacifique ; lancé le 2026-12-16 à 9 h 30 (Paris), après la remise des quotas.",
+   "Phase de débogage (fondateur, 2026-12-16 : « Vasy ») : 20e essai de Badis badis après le contrôle de la fiche rendue par CADMOS (essai n°19 : fiche coquille, 16 champs appuyés sans texte et sans filtres → réponse renvoyée à CADMOS puis moteur suivant), les chemins des appuis remis à la casse des clés (ph → pH) et la fiche brute de CADMOS gardée dans le brouillon."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   }
