@@ -18,8 +18,8 @@
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 10,
-   "reussies": 10,
+   "taches": 11,
+   "reussies": 11,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -208,12 +208,13 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 24,
-   "reussies": 24,
+   "taches": 25,
+   "reussies": 25,
    "moteurs": [
     "gemini",
     "groq",
-    "gemini-31-lite"
+    "gemini-31-lite",
+    "gemini-36-flash"
    ],
    "derniere": "2026-12-16",
    "actions": []
@@ -222,11 +223,12 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 157,
-   "reussies": 155,
+   "taches": 165,
+   "reussies": 163,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
+    "gemini-36-flash",
     "groq",
     "workers-ai"
    ],
@@ -407,8 +409,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 31,
-   "reussies": 30,
+   "taches": 33,
+   "reussies": 32,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -435,13 +437,13 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 87,
-   "reussies": 85,
+   "taches": 99,
+   "reussies": 97,
    "moteurs": [
     "groq",
     "workers-ai",
-    "cf-glm",
     "gemini",
+    "cf-glm",
     "cf-gpt-oss",
     "gemini-31-lite"
    ],
@@ -452,14 +454,15 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 108,
-   "reussies": 99,
+   "taches": 127,
+   "reussies": 118,
    "moteurs": [
     "groq",
     "workers-ai",
     "cf-glm",
     "cf-gpt-oss",
-    "gemini"
+    "gemini",
+    "openrouter-nemotron"
    ],
    "derniere": "2026-12-16",
    "actions": [
@@ -619,12 +622,13 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 44,
-   "reussies": 43,
+   "taches": 50,
+   "reussies": 49,
    "moteurs": [
     "groq",
     "workers-ai",
     "cf-gpt-oss",
+    "cf-glm",
     "gemini"
    ],
    "derniere": "2026-12-16",
@@ -780,8 +784,8 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 41,
-   "reussies": 40,
+   "taches": 46,
+   "reussies": 45,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -790,6 +794,11 @@
    ],
    "derniere": "2026-12-16",
    "actions": [
+    {
+     "date": "2026-12-16",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 6 point(s) à corriger."
+    },
     {
      "date": "2026-12-13",
      "type": "refus",
@@ -1069,8 +1078,8 @@
    "nom": "SÉNATEUR 1",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 10,
-   "reussies": 10,
+   "taches": 11,
+   "reussies": 11,
    "moteurs": [
     "cf-gpt-oss",
     "groq",
@@ -1083,11 +1092,11 @@
    "nom": "SÉNATEUR 2",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 13,
-   "reussies": 9,
+   "taches": 14,
+   "reussies": 10,
    "moteurs": [
-    "cf-glm",
     "workers-ai",
+    "cf-glm",
     "cf-gpt-oss"
    ],
    "derniere": "2026-12-16",
@@ -1097,8 +1106,8 @@
    "nom": "SÉNATEUR 3",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 10,
-   "reussies": 9,
+   "taches": 11,
+   "reussies": 10,
    "moteurs": [
     "cf-glm",
     "cf-qwen",
