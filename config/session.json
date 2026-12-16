@@ -19,7 +19,7 @@
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   },
   "2026-W51": {
-   "en_plus": 14,
+   "en_plus": 15,
    "raison": "Décision du fondateur du 2026-12-14 : « règle les problèmes et on relance la chaîne » (phase de débogage).",
    "decisions_supplementaires": [
     "Phase de débogage (fondateur, 2026-12-14) : 9e essai de Badis badis après le découpage d'ÉCHO en petits lots (8 faits par requête, sous la limite de Groq).",
@@ -34,7 +34,8 @@
     "Phase de débogage (fondateur, 2026-12-15 : « et si CADMOS trouvait toutes les infos, les mettait dans une liste et les triait ensuite » → « oui ») : 18e essai de Badis badis après le tri de CADMOS (faits rangés par champ et par rang, chaque fait classé appuie/contredit/hors sujet, oubli refusé par script, appuis complétés par le tri, contradictions montrées à ALÉTHEIA) et la difficulté refusée par le Sénat réécrite dans le vocabulaire.",
     "Phase de débogage (fondateur, 2026-12-15 : « applique les trois et lance le 19 ») : 19e essai de Badis badis après CADMOS réservé aux moteurs de rédaction (Gemini, GLM ; sinon attente), la réécriture des champs vitaux refusés par le Sénat et la remise à zéro des quotas Gemini à minuit heure du Pacifique ; lancé le 2026-12-16 à 9 h 30 (Paris), après la remise des quotas.",
    "Phase de débogage (fondateur, 2026-12-16 : « Vasy ») : 20e essai de Badis badis après le contrôle de la fiche rendue par CADMOS (essai n°19 : fiche coquille, 16 champs appuyés sans texte et sans filtres → réponse renvoyée à CADMOS puis moteur suivant), les chemins des appuis remis à la casse des clés (ph → pH) et la fiche brute de CADMOS gardée dans le brouillon.",
-   "Phase de débogage (fondateur, 2026-12-16 : « vasy lance le 21 maintenant et anticipe les problème ») : 21e essai de Badis badis après la taille des moteurs gemini-38-flash et 36-flash (null → plantage TypeError de l'essai n°20 ; taille inconnue = écartée) et la trace complète des erreurs de session ; anticipation rejouée avant le lancement (aiguillage de chaque agent, quotas, valeurs nulles de la configuration)."
+   "Phase de débogage (fondateur, 2026-12-16 : « vasy lance le 21 maintenant et anticipe les problème ») : 21e essai de Badis badis après la taille des moteurs gemini-38-flash et 36-flash (null → plantage TypeError de l'essai n°20 ; taille inconnue = écartée) et la trace complète des erreurs de session ; anticipation rejouée avant le lancement (aiguillage de chaque agent, quotas, valeurs nulles de la configuration).",
+   "Phase de débogage (fondateur, 2026-12-16 soir : « demain matin après 8h30 puis fini tu éteins le pc ») : 22e essai de Badis badis après le règne, le type et le milieu interdits à CADMOS (« Animalia » de l'essai n°21) et les appuis de section dépliés ; lancé le 2026-12-17 à 9 h 05 (Paris) par le PC sorti de veille, après la remise des quotas Gemini, puis extinction du PC."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   }
