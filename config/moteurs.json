@@ -65,7 +65,7 @@
       "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
       "cle_env": "GEMINI_API_KEY",
       "modele": "gemini-3.8-flash",
-      "taille_b": null,
+      "taille_b": 100,
       "sujets_interdits": [],
       "quota": {
         "par_minute": 5,
@@ -86,7 +86,7 @@
       "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
       "cle_env": "GEMINI_API_KEY",
       "modele": "gemini-3.6-flash",
-      "taille_b": null,
+      "taille_b": 100,
       "sujets_interdits": [],
       "quota": {
         "par_minute": 5,

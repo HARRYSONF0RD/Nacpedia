@@ -19,6 +19,7 @@ import json
 import shutil
 import sys
 import time
+import traceback
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -313,7 +314,11 @@ def nuit(jour=None, a_blanc=None, demander=None, racine=RACINE, maintenant=None)
         except BudgetEpuise as e:
             resultat = f"arrêtée : {e} ; reprise la nuit suivante"
         except Exception as e:  # une tâche qui plante ne fait pas tomber la nuit : elle est notée au rapport
-            resultat = f"erreur : {type(e).__name__} : {str(e)[:200]}"
+            # Trace complète dans le journal du flux, et dernier endroit du code dans le rapport (essai n°20 :
+            # « TypeError » sans trace, impossible à localiser sans relancer).
+            traceback.print_exc()
+            ou = traceback.extract_tb(e.__traceback__)[-1]
+            resultat = f"erreur : {type(e).__name__} : {str(e)[:200]} ({Path(ou.filename).name}:{ou.lineno})"
         compte_rendu["taches"].append({"tache": nom, "resultat": resultat})
     compte_rendu.update({"etat": "terminée", "requetes": compteur.requetes, "jetons": compteur.jetons,
                          "budget": cfg["budget_requetes"], "minutes": round((time.monotonic() - t0) / 60, 1)})

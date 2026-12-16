@@ -253,7 +253,9 @@ def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=F
         return f"même famille de modèle ({moteur.get('famille')}) que l'agent contrôlé (règle 3.8)"
     if sujet and sujet in moteur.get("sujets_interdits", []):
         return f"interdit pour le sujet « {sujet} »"
-    if critique and moteur.get("taille_b", 0) < TAILLE_MIN_CRITIQUE:
+    # Taille inconnue (null) = trop petit, jamais un plantage (essai n°20, 2026-12-16 : gemini-38-flash et 36-flash
+    # sans taille, TypeError dans la chaîne après CADMOS).
+    if critique and (moteur.get("taille_b") or 0) < TAILLE_MIN_CRITIQUE:
         return "modèle trop petit pour un rôle critique"
     cle = moteur.get("cle_env")
     if cle and not os.environ.get(cle):

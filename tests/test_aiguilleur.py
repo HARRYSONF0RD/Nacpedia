@@ -196,3 +196,16 @@ class TestEssai12(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestTailleInconnue(unittest.TestCase):
+    """Essai n°20 (2026-12-16) : gemini-38-flash et 36-flash avaient « taille_b »: null → TypeError dans la chaîne."""
+    def test_taille_null_ecartee_sans_plantage(self):
+        import moteur as m
+        r = m.disponible({"nom": "x", "taille_b": None}, {}, {}, None, True)
+        self.assertEqual(r, "modèle trop petit pour un rôle critique")
+
+    def test_tous_les_moteurs_ont_une_taille(self):
+        import moteur as m
+        cfg = json.loads(m.CONFIG.read_text(encoding="utf-8"))
+        self.assertEqual([x["nom"] for x in cfg["moteurs"] if not isinstance(x.get("taille_b"), (int, float))], [])
