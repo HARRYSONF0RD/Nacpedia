@@ -208,8 +208,8 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 23,
-   "reussies": 23,
+   "taches": 24,
+   "reussies": 24,
    "moteurs": [
     "gemini",
     "groq",
@@ -222,8 +222,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 149,
-   "reussies": 147,
+   "taches": 157,
+   "reussies": 155,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -407,8 +407,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 30,
-   "reussies": 29,
+   "taches": 31,
+   "reussies": 30,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -435,8 +435,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 79,
-   "reussies": 77,
+   "taches": 87,
+   "reussies": 85,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -463,11 +463,6 @@
    ],
    "derniere": "2026-12-16",
    "actions": [
-    {
-     "date": "2026-12-16",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 11 point(s) à corriger."
-    },
     {
      "date": "2026-12-13",
      "type": "vote",
@@ -612,6 +607,11 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques détaillées sur les plantes d'aquarium avec des informations morphologiques et de maintenance précises, soutenues par une longue existence depuis 2006."
+    },
+    {
+     "date": "2026-12-13",
+     "type": "vote",
+     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica Aquarium Plants est un producteur historique reconnu qui fournit des fiches botaniques détaillées et cohérentes pour les plantes d'aquarium, avec des informations précises sur la culture."
     }
    ]
   },
@@ -790,11 +790,6 @@
    ],
    "derniere": "2026-12-16",
    "actions": [
-    {
-     "date": "2026-12-16",
-     "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 5 point(s) à corriger."
-    },
     {
      "date": "2026-12-13",
      "type": "refus",

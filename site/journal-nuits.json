@@ -4,6 +4,20 @@
   {
    "date": "2026-12-16",
    "jour": "mercredi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 20,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : erreur : TypeError : '<' not supported between instances of 'NoneType' and 'int'",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "jour": "mercredi",
    "programme": null,
    "essai": false,
    "etat": "terminée",
