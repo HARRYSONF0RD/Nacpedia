@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T18:25:57+00:00",
+ "date": "2026-12-16T19:05:58+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "erreur : TypeError : '<' not supported between instances of 'NoneType' and 'int'"
+   "resultat": "Badis badis : abandon (controleurs)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -17,8 +17,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 20,
- "jetons": 73329,
+ "requetes": 61,
+ "jetons": 208492,
  "budget": 80,
- "minutes": 9.3
+ "minutes": 52.1
 }

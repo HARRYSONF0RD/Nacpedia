@@ -14,21 +14,21 @@
    "facteur_jetons": 1.0,
    "echecs": [
     [
-     1797428295.3366408,
-     "réponse vide (fin : stop, jetons de réflexion : 69, 1778 jetons en tout)"
+     1797450411.5383604,
+     "$.verdicts[0].citation : texte trop long (335 > 300)"
     ]
    ],
-   "requetes": 39,
-   "jetons": 72419,
+   "requetes": 70,
+   "jetons": 132302,
    "minute": [
-    1797446009.931202,
-    1797446069.9313426
+    1797451010.682993,
+    1797451070.6833322
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797446069.931343,
-     1554
+     1797451070.6833327,
+     1330
     ]
    ]
   },
@@ -53,23 +53,10 @@
      "$.verdicts[0].raison : texte trop long (408 > 400)"
     ]
    ],
-   "requetes": 16,
-   "jetons": 35080,
+   "requetes": 17,
+   "jetons": 39411,
    "minute": [
-    1797428956.0755115,
-    1797428958.6170204,
-    1797428962.7290614,
-    1797428968.5251794,
-    1797428970.5673351,
-    1797428974.6093373,
-    1797428978.2582424,
-    1797428980.5403872,
-    1797428982.442815,
-    1797428987.7380154,
-    1797428989.6419144,
-    1797428994.5516417,
-    1797428998.4985275,
-    1797429001.7944524
+    1797449906.0270643
    ],
    "echecs_429": 0,
    "jetons_minute": [
@@ -136,6 +123,10 @@
     [
      1797429001.7944527,
      2253
+    ],
+    [
+     1797449906.0270646,
+     4331
     ]
    ]
   },
@@ -159,21 +150,26 @@
      "HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in "
     ]
    ],
-   "requetes": 26,
-   "jetons": 77139,
+   "requetes": 30,
+   "jetons": 105210,
    "minute": [
-    1797446070.8483596,
-    1797446080.155177
+    1797449888.2606018,
+    1797449896.83217,
+    1797449929.7281783
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797446070.8483598,
-     23820
+     1797449888.260602,
+     2627
     ],
     [
-     1797446080.1551774,
-     23820
+     1797449896.8321702,
+     2937
+    ],
+    [
+     1797449929.7281783,
+     1397
     ]
    ]
   },
@@ -318,24 +314,68 @@
    "facteur_jetons": 1.0,
    "echecs": [
     [
-     1797357641.9515345,
-     "$.arguments[0].citation : texte trop long (331 > 300)"
-    ],
-    [
-     1797357861.5166516,
-     "JSON illisible : Expecting ',' delimiter: line 8 column 37 (char 467)"
+     1797451083.2756543,
+     "JSON illisible : Expecting ',' delimiter: line 8 column 27 (char 304)"
     ]
    ],
-   "requetes": 1,
-   "jetons": 3368,
+   "requetes": 12,
+   "jetons": 27692,
    "minute": [
-    1797428281.152816
+    1797451071.1311119,
+    1797451073.6409445,
+    1797451074.1229608,
+    1797451074.5570552,
+    1797451075.1785445
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
      1797428281.1528163,
      3368
+    ],
+    [
+     1797449915.0487702,
+     4090
+    ],
+    [
+     1797450616.9315608,
+     2699
+    ],
+    [
+     1797450618.8258984,
+     2664
+    ],
+    [
+     1797450711.5087116,
+     1822
+    ],
+    [
+     1797450712.9896922,
+     1735
+    ],
+    [
+     1797450714.0708334,
+     2068
+    ],
+    [
+     1797451071.131112,
+     1829
+    ],
+    [
+     1797451073.6409445,
+     1568
+    ],
+    [
+     1797451074.122961,
+     2104
+    ],
+    [
+     1797451074.5570555,
+     1912
+    ],
+    [
+     1797451075.178545,
+     1833
     ]
    ]
   },
@@ -349,16 +389,24 @@
    },
    "facteur_jetons": 1.0,
    "echecs": [],
-   "requetes": 1,
-   "jetons": 3308,
+   "requetes": 3,
+   "jetons": 9143,
    "minute": [
-    1797428265.468942
+    1797451083.2797816
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
      1797428265.4689422,
      3308
+    ],
+    [
+     1797449898.361467,
+     4076
+    ],
+    [
+     1797451083.2797818,
+     1759
     ]
    ]
   },
@@ -425,19 +473,26 @@
    "facteur_jetons": 1.0,
    "echecs": [
     [
-     1797371004.375927,
-     "JSON illisible : aucun JSON dans la réponse"
+     1797448005.6290703,
+     "HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in "
     ],
     [
-     1797371038.79408,
-     "JSON illisible : aucun JSON dans la réponse"
+     1797448323.8428996,
+     "HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in "
     ]
    ],
-   "requetes": 0,
+   "requetes": 4,
    "jetons": 0,
-   "minute": [],
+   "minute": [
+    1797448321.0545392
+   ],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [
+    [
+     1797448321.05454,
+     9735
+    ]
+   ]
   },
   "gemini-36-flash": {
    "pause_jusqu_a": 0,
@@ -449,15 +504,31 @@
    "facteur_jetons": 1.0,
    "echecs": [
     [
-     1797371155.4099264,
+     1797449433.409954,
+     "JSON illisible : Expecting ',' delimiter: line 1 column 3491 (char 3490)"
+    ],
+    [
+     1797449888.2572956,
      "JSON illisible : aucun JSON dans la réponse"
     ]
    ],
-   "requetes": 0,
-   "jetons": 0,
-   "minute": [],
+   "requetes": 15,
+   "jetons": 82872,
+   "minute": [
+    1797449822.7337985,
+    1797449852.7339659
+   ],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [
+    [
+     1797449822.7337985,
+     5032
+    ],
+    [
+     1797449852.733966,
+     4301
+    ]
+   ]
   },
   "openrouter-nemotron": {
    "pause_jusqu_a": 0,
@@ -467,12 +538,36 @@
     "2026-12-15": 1
    },
    "facteur_jetons": 1.0,
-   "echecs": [],
-   "requetes": 0,
-   "jetons": 0,
-   "minute": [],
+   "echecs": [
+    [
+     1797449802.1360376,
+     "réponse vide (fin : length, jetons de réflexion : 10000, 25249 jetons en tout)"
+    ],
+    [
+     1797450616.9307804,
+     "réponse vide (fin : length, jetons de réflexion : 1024, 3450 jetons en tout)"
+    ]
+   ],
+   "requetes": 3,
+   "jetons": 3176,
+   "minute": [
+    1797450591.6156042
+   ],
    "echecs_429": 0,
-   "jetons_minute": []
+   "jetons_minute": [
+    [
+     1797449433.4139788,
+     27212
+    ],
+    [
+     1797450111.4631176,
+     3176
+    ],
+    [
+     1797450591.6156044,
+     4051
+    ]
+   ]
   }
  }
 }
