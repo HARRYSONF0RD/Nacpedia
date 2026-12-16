@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15T21:41:14+00:00",
- "jour": "mardi",
+ "date": "2026-12-16T13:28:30+00:00",
+ "jour": "mercredi",
  "mode": "reel",
  "taches": [
   {
@@ -8,17 +8,17 @@
    "resultat": "aucun agent suspendu à examiner"
   },
   {
-   "tache": "Idées des agents (dont amendements)",
-   "resultat": "Régulateur : reçue; Président : refusée; Analyste : refusée; Stratège : refusée; Avocat du diable : reçue; Chargé de com : reçue"
+   "tache": "Chaîne d'une fiche",
+   "resultat": "Badis badis : abandon (controleurs)"
   },
   {
-   "tache": "Boîte à idées de PHÉMÉ",
-   "resultat": "PHÉMÉ : 4 idée(s) pour le conseil, 15 refusée(s)"
+   "tache": "Publication en bêta (IRIS)",
+   "resultat": "aucun brouillon prêt à publier"
   }
  ],
  "etat": "terminée",
- "requetes": 10,
- "jetons": 36762,
+ "requetes": 64,
+ "jetons": 180682,
  "budget": 80,
- "minutes": 17.7
+ "minutes": 31.8
 }
