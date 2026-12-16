@@ -135,7 +135,9 @@ def nombres_presents(valeur, extrait):
 
 
 # Champs que l'agent n'a jamais le droit d'écrire : décidés par script ou par le conseil.
-INTERDITS_AU_REDACTEUR = ("acces", "redigePar", "miseAJour", "sources", "preuves", "id", "legalite")
+# regne, type, milieu : fixés par le fichier (essai n°21, 2026-12-16 : CADMOS avait écrit « Animalia », règne de GBIF,
+# et le Validateur jugeait alors les filtres pour un règne inconnu).
+INTERDITS_AU_REDACTEUR = ("acces", "redigePar", "miseAJour", "sources", "preuves", "id", "legalite", "regne", "type", "milieu")
 
 
 def vocabulaire(regne):
@@ -310,6 +312,24 @@ def verifier_cadmos(sortie, entree):
     return verifier_tri(sortie, entree) + verifier_fiche(sortie, entree)
 
 
+def deplier_sections(fiche, appuis):
+    """Appui posé sur une section entière (essai n°21 : « comportement », « caracteristiques ») : la preuve d'une section
+    n'a pas de sens (le Validateur la juge comme un champ, I03). L'appui est retiré ; ses faits passent aux sous-champs
+    écrits qui n'ont pas d'appui propre (ALÉTHEIA les vérifie ensuite comme les autres). Renvoie les sous-champs complétés."""
+    notes = []
+    par = {a["champ"]: a for a in appuis}
+    for a in [a for a in appuis if isinstance(_valeur_chemin(fiche, a["champ"]), dict)]:
+        appuis.remove(a)
+        for k, x in _valeur_chemin(fiche, a["champ"]).items():
+            c = f"{a['champ']}.{k}"
+            if c in par or not isinstance(x, str) or not _ecrit(x):
+                continue
+            par[c] = {"champ": c, "faits": list(a["faits"])}
+            appuis.append(par[c])
+            notes.append(c)
+    return notes
+
+
 def appuis_du_tri(fiche, sortie, connus):
     """Complète les appuis de CADMOS par SON tri : tout fait classé « appuie » pour un champ écrit s'ajoute aux faits
     de ce champ (un fait juste ne peut plus être oublié). Renvoie (ajouts notés, {champ: faits classés « contredit »})."""
@@ -361,6 +381,7 @@ def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
         r["sortie"].setdefault("manques", []).extend(f"hors vocabulaire : {h}" for h in hors)
     # Tri de CADMOS (2026-12-15) : tout fait classé « appuie » pour un champ écrit rejoint ses appuis.
     r["completes"], r["contraires"] = appuis_du_tri(fiche, r["sortie"], connus)
+    r["deplies"] = deplier_sections(fiche, r["sortie"]["appuis"])
     # Sources et preuves construites par script à partir des faits cités (l'agent ne peut pas en inventer).
     par_fait = {f["id"]: f for f in faits}
     sources, ids_par_url = [], {}

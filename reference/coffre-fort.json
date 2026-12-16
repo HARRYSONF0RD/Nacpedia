@@ -24,7 +24,7 @@
   "data/liste-blanche.json": "3d05d8ee94a24591e8f099871c5936d04df6d6408dfecb183b72d628a66c8766",
   "data/liste-noire.json": "2909e4aa667bea2b976cbc6f0523375764c7f0593666748f429ee33203f25075",
   "outils/agent.py": "3ec7cac866d30a4fc7c5f35230814688e021b6f6d1eb54bf2cdc238354e7fb7b",
-  "outils/agents.py": "8e217e398b2dd618f58717c47a288bd24881573c9c860df520cc20d0d2f4efd8",
+  "outils/agents.py": "86275507f8ac9d05ee113ad1361a1200b2c3856033200faf61f84717dee773c0",
   "outils/amendements.py": "4878faf2c4dfa76220ec68f611de871c28304cc0425cf1c2b68f7f002f1d8c21",
   "outils/carte.py": "551a1cb5dc2b0bd604de17c12939f679318a3bcd601238669e1468844446cc4b",
   "outils/chaine_code.py": "48e4ccf109f44645fbf97e54491448f12d708b3a41db55a565950dfc46c42845",
@@ -149,7 +149,7 @@
   "tests/test_session.py": "df9258cac7add85b307e0c7f43a62d87373367657366f6ecb8c0d856059e9c05",
   "tests/test_seuil_publication.py": "748e44d237688cd79f0c50ecae1cf535eb08d5e5ed0d0cb1069e392d10bdf378",
   "tests/test_stats.py": "f74f48d6713a8de8c075929c036be7691cf9530baf26e9720a5c4e0025c0c880",
-  "tests/test_tri_cadmos.py": "2f9ed9e4bd014e582987c7c15b8eb014cbb7bf097bfaa0d8fa21f22507f2d874",
+  "tests/test_tri_cadmos.py": "4df81275f057d39f0eeccba93e55be5579372c4b8c6ca10d4bdf4850abd0641b",
   "tests/test_validateur.py": "8acb63fe72e4cc6a82aad7f16dd02955702d689748c87a7126c0aae6f03c71b1",
   "tests/test_votants.py": "0050cf64cbeba8dd05b54faa3e6e4133e133dcef064da1d0ddfbaedfb111fcb2"
  }

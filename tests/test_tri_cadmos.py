@@ -146,3 +146,20 @@ class TestFicheCoquille(unittest.TestCase):
         f = {"parametresEau": {"pH": "6 à 8"}}
         self.assertEqual(agents._chemin_reel(f, "parametresEau.ph"), "parametresEau.pH")
         self.assertEqual(agents._chemin_reel(f, "parametresEau.gh"), "parametresEau.gh")
+
+
+class TestEssai21(unittest.TestCase):
+    """Essai n°21 (2026-12-16) : règne « Animalia » écrit par CADMOS, appuis posés sur des sections entières."""
+    def test_regne_jamais_ecrit_par_cadmos(self):
+        s = {**SORTIE, "fiche": {**SORTIE["fiche"], "regne": "Animalia", "type": "x", "milieu": "y"}}
+        with tempfile.TemporaryDirectory() as d:
+            r = agents.rediger("Badis badis", FAITS, {"regne": "poisson"}, demander=faux(s), racine=d)
+        for c in ("regne", "type", "milieu"):
+            self.assertNotIn(c, r["sortie"]["fiche"])
+
+    def test_appui_de_section_deplie(self):
+        fiche = {"comportement": {"sociabilite": "Solitaire", "cohabitation": "Paisible", "tailleGroupe": ""}}
+        appuis = [{"champ": "comportement", "faits": ["F27"]}, {"champ": "comportement.sociabilite", "faits": ["F14"]}]
+        self.assertEqual(agents.deplier_sections(fiche, appuis), ["comportement.cohabitation"])
+        self.assertEqual({a["champ"]: a["faits"] for a in appuis},
+                         {"comportement.sociabilite": ["F14"], "comportement.cohabitation": ["F27"]})
