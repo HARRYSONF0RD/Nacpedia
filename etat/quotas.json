@@ -18,17 +18,17 @@
      "réponse vide (fin : stop, jetons de réflexion : 69, 1778 jetons en tout)"
     ]
    ],
-   "requetes": 31,
-   "jetons": 56752,
+   "requetes": 39,
+   "jetons": 72419,
    "minute": [
-    1797429554.6943245,
-    1797429614.6944602
+    1797446009.931202,
+    1797446069.9313426
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797429614.6944604,
-     1402
+     1797446069.931343,
+     1554
     ]
    ]
   },
@@ -153,33 +153,27 @@
     [
      1797428230.7737713,
      "JSON illisible : Expecting ':' delimiter: line 137 column 3 (char 2226)"
+    ],
+    [
+     1797446083.092688,
+     "HTTP 503 : [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in "
     ]
    ],
-   "requetes": 14,
-   "jetons": 50874,
+   "requetes": 26,
+   "jetons": 77139,
    "minute": [
-    1797428250.1020212,
-    1797428258.6735597,
-    1797428292.4833164,
-    1797428301.0550528
+    1797446070.8483596,
+    1797446080.155177
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797428250.1020215,
-     2303
+     1797446070.8483598,
+     23820
     ],
     [
-     1797428258.67356,
-     2520
-    ],
-    [
-     1797428292.4833167,
-     1065
-    ],
-    [
-     1797428301.0550532,
-     1400
+     1797446080.1551774,
+     23820
     ]
    ]
   },
@@ -197,23 +191,27 @@
     [
      1797428237.2922332,
      "tri incomplet : 6 fait(s) non classé(s) : F18, F11, F24, F38, F48, F55 ; classe CHAQUE fait (appuie / contredit / hors_s"
+    ],
+    [
+     1797446093.419626,
+     "tri incomplet : 5 fait(s) non classé(s) : F23, F34, F44, F52, F9 ; classe CHAQUE fait (appuie / contredit / hors_sujet) "
     ]
    ],
-   "requetes": 2,
-   "jetons": 31300,
+   "requetes": 4,
+   "jetons": 62697,
    "minute": [
-    1797428230.7779737,
-    1797428239.3495412
+    1797446083.0935311,
+    1797446093.42112
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1797428230.7779741,
-     15556
+     1797446083.0935314,
+     15440
     ],
     [
-     1797428239.3495414,
-     15744
+     1797446093.4211204,
+     15957
     ]
    ]
   },
