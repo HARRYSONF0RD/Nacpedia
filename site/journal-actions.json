@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-16",
+ "mis_a_jour": "2026-12-17",
  "agents": [
   {
    "nom": "CLIO",
@@ -18,15 +18,15 @@
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 11,
-   "reussies": 11,
+   "taches": 12,
+   "reussies": 12,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
     "cf-glm",
     "gemini-36-flash"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": [
     {
      "date": "2026-12-13",
@@ -208,23 +208,23 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 25,
-   "reussies": 25,
+   "taches": 26,
+   "reussies": 26,
    "moteurs": [
     "gemini",
     "groq",
     "gemini-31-lite",
     "gemini-36-flash"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": []
   },
   {
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 165,
-   "reussies": 163,
+   "taches": 173,
+   "reussies": 171,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -232,7 +232,7 @@
     "groq",
     "workers-ai"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": [
     {
      "date": "2026-12-12",
@@ -409,8 +409,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 33,
-   "reussies": 32,
+   "taches": 35,
+   "reussies": 34,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -418,7 +418,7 @@
     "groq",
     "cf-glm"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": []
   },
   {
@@ -437,8 +437,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 99,
-   "reussies": 97,
+   "taches": 108,
+   "reussies": 106,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -447,15 +447,15 @@
     "cf-gpt-oss",
     "gemini-31-lite"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": []
   },
   {
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 127,
-   "reussies": 118,
+   "taches": 142,
+   "reussies": 133,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -464,8 +464,13 @@
     "gemini",
     "openrouter-nemotron"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": [
+    {
+     "date": "2026-12-17",
+     "type": "refus",
+     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
+    },
     {
      "date": "2026-12-13",
      "type": "vote",
@@ -610,11 +615,6 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques détaillées sur les plantes d'aquarium avec des informations morphologiques et de maintenance précises, soutenues par une longue existence depuis 2006."
-    },
-    {
-     "date": "2026-12-13",
-     "type": "vote",
-     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica Aquarium Plants est un producteur historique reconnu qui fournit des fiches botaniques détaillées et cohérentes pour les plantes d'aquarium, avec des informations précises sur la culture."
     }
    ]
   },
@@ -622,8 +622,8 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 50,
-   "reussies": 49,
+   "taches": 57,
+   "reussies": 56,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -631,7 +631,7 @@
     "cf-glm",
     "gemini"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": [
     {
      "date": "2026-12-13",
@@ -784,20 +784,20 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 46,
-   "reussies": 45,
+   "taches": 52,
+   "reussies": 51,
    "moteurs": [
     "groq",
     "workers-ai",
     "cf-gpt-oss",
     "gemini"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": [
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "type": "refus",
-     "texte": "A refusé la fiche « Badis badis » : 6 point(s) à corriger."
+     "texte": "A refusé la fiche « Badis badis » : 1 point(s) à corriger."
     },
     {
      "date": "2026-12-13",
@@ -1078,42 +1078,42 @@
    "nom": "SÉNATEUR 1",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 11,
-   "reussies": 11,
+   "taches": 12,
+   "reussies": 12,
    "moteurs": [
     "cf-gpt-oss",
     "groq",
     "gemini"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 2",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 14,
-   "reussies": 10,
+   "taches": 15,
+   "reussies": 11,
    "moteurs": [
     "workers-ai",
     "cf-glm",
     "cf-gpt-oss"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 3",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 11,
-   "reussies": 10,
+   "taches": 12,
+   "reussies": 11,
    "moteurs": [
     "cf-glm",
     "cf-qwen",
     "cf-mistral"
    ],
-   "derniere": "2026-12-16",
+   "derniere": "2026-12-17",
    "actions": []
   },
   {
