@@ -1,32 +1,34 @@
 {
- "mis_a_jour": "2026-12-18",
+ "mis_a_jour": "2026-12-19",
  "agents": [
   {
    "nom": "CLIO",
    "role": "Analyste",
    "groupe": "Décider",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 7,
+   "reussies": 5,
    "moteurs": [
     "gemini",
-    "gemini-36-flash"
+    "gemini-36-flash",
+    "gemini-38-flash",
+    "cf-mistral"
    ],
-   "derniere": "2026-12-15",
+   "derniere": "2026-12-19",
    "actions": []
   },
   {
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 12,
-   "reussies": 12,
+   "taches": 17,
+   "reussies": 14,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
     "cf-glm",
     "gemini-36-flash"
    ],
-   "derniere": "2026-12-17",
+   "derniere": "2026-12-19",
    "actions": [
     {
      "date": "2026-12-13",
@@ -622,8 +624,8 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 57,
-   "reussies": 56,
+   "taches": 58,
+   "reussies": 57,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -631,7 +633,7 @@
     "cf-glm",
     "gemini"
    ],
-   "derniere": "2026-12-17",
+   "derniere": "2026-12-19",
    "actions": [
     {
      "date": "2026-12-13",
@@ -784,15 +786,15 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 52,
-   "reussies": 51,
+   "taches": 58,
+   "reussies": 57,
    "moteurs": [
     "groq",
     "workers-ai",
-    "cf-gpt-oss",
-    "gemini"
+    "gemini",
+    "cf-gpt-oss"
    ],
-   "derniere": "2026-12-17",
+   "derniere": "2026-12-19",
    "actions": [
     {
      "date": "2026-12-17",
@@ -981,13 +983,14 @@
    "nom": "HERMÈS",
    "role": "Chargé de communication",
    "groupe": "Communiquer",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 6,
+   "reussies": 4,
    "moteurs": [
     "gemini-31-lite",
-    "gemini-36-flash"
+    "gemini-36-flash",
+    "cf-mistral"
    ],
-   "derniere": "2026-12-15",
+   "derniere": "2026-12-19",
    "actions": []
   },
   {
@@ -1006,12 +1009,12 @@
    "nom": "CALLIOPE",
    "role": "ideateur-contenu",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-19",
    "actions": []
   },
   {
@@ -1054,12 +1057,14 @@
    "nom": "MÉTIS",
    "role": "stratege",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 5,
+   "reussies": 3,
    "moteurs": [
-    "gemini-36-flash"
+    "gemini-36-flash",
+    "cf-mistral",
+    "gemini"
    ],
-   "derniere": "2026-12-15",
+   "derniere": "2026-12-19",
    "actions": []
   },
   {
@@ -1145,36 +1150,39 @@
    "nom": "THALIE",
    "role": "ideateur-formats",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
-    "gemini"
+    "gemini",
+    "cf-gpt-oss"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-19",
    "actions": []
   },
   {
    "nom": "URANIE",
    "role": "ideateur-tendances",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 4,
+   "reussies": 3,
    "moteurs": [
-    "gemini"
+    "gemini",
+    "cf-qwen"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-19",
    "actions": []
   },
   {
    "nom": "ZEUS",
    "role": "president",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
-    "gemini-38-flash"
+    "gemini-38-flash",
+    "gemini"
    ],
-   "derniere": "2026-12-15",
+   "derniere": "2026-12-19",
    "actions": []
   }
  ]
