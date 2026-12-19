@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-19T07:54:11+00:00",
+ "constat": {
+  "constat": [
+   {
+    "indicateur": "contenu.total",
+    "valeur": 352,
+    "phrase": "Le site propose actuellement un total de 352 fiches encyclopédiques recensées."
+   },
+   {
+    "indicateur": "contenu.beta",
+    "valeur": 265,
+    "phrase": "Il y a 265 fiches qui se trouvent encore au statut bêta au sein de la base."
+   },
+   {
+    "indicateur": "contenu.plus_de_6_mois",
+    "valeur": 0,
+    "phrase": "Aucune fiche n'est signalée comme non modifiée depuis plus de six mois."
+   },
+   {
+    "indicateur": "signalements.ouvertes",
+    "valeur": 0,
+    "phrase": "Le nombre de signalements ouverts sur GitHub est actuellement de zéro."
+   }
+  ],
+  "pages_faibles": [],
+  "indisponible": [
+   "visites_du_depot",
+   "visites_du_site"
+  ],
+  "resume": "L'analyse des statistiques montre un volume stable de 352 fiches, dont une part importante reste au statut bêta. Les indicateurs d'audience et de visites du dépôt sont indisponibles dans les données fournies. Aucun signalement ouvert ni fiche ancienne n'est à déplorer pour cette semaine."
+ },
+ "actions": {
+  "actions": [
+   {
+    "titre": "Réduction du nombre de fiches au statut bêta",
+    "type": "mise-a-jour",
+    "pourquoi": "Sur un total de 352 fiches encyclopédiques, 265 se trouvent encore au statut bêta. Il convient de poursuivre l'amélioration de leur contenu pour fiabiliser l'encyclopédie.",
+    "appuis": [
+     "contenu.total",
+     "contenu.beta"
+    ],
+    "mesure": "Le nombre de fiches au statut bêta devra diminuer lors de la prochaine analyse."
+   },
+   {
+    "titre": "Vérification des signalements ouverts",
+    "type": "entretien",
+    "pourquoi": "Aucun signalement n'est actuellement ouvert sur GitHub, il faut maintenir une veille régulière pour garantir la réactivité.",
+    "appuis": [
+     "signalements.ouvertes"
+    ],
+    "mesure": "Le compteur des signalements ouverts devra rester à zéro."
+   },
+   {
+    "titre": "Maintien de la fraîcheur des fiches",
+    "type": "entretien",
+    "pourquoi": "Aucune fiche n'est signalée comme non modifiée depuis plus de six mois, ce qui témoigne d'un bon suivi de la base.",
+    "appuis": [
+     "contenu.plus_de_6_mois"
+    ],
+    "mesure": "Le nombre de fiches anciennes de plus de six mois devra demeurer égal à zéro."
+   }
+  ],
+  "resume": "Le site compte 352 fiches dont 265 en statut bêta, sans signalement ouvert ni fiche obsolète. En l'absence d'idées retenues par le conseil, les actions se concentrent sur la mise à jour des fiches bêta et la maintenance de la base."
+ },
+ "refus": []
+}
