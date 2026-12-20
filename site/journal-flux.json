@@ -1,312 +1,6 @@
 {
- "mis_a_jour": "2026-12-19",
+ "mis_a_jour": "2026-12-20",
  "seances": [
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-12T21:39:59+00:00",
-   "fin": "2026-12-12T21:40:10+00:00",
-   "jour": "2026-12-12",
-   "fiches": [
-    {
-     "espece": "Dario dario",
-     "issue": "abandon (étape : sources)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T21:40:07+00:00",
-     "fin": "2026-12-12T21:40:07+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-12T21:42:07+00:00",
-   "fin": "2026-12-12T21:44:21+00:00",
-   "jour": "2026-12-12",
-   "fiches": [
-    {
-     "espece": "Badis badis",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T21:42:15+00:00",
-     "fin": "2026-12-12T21:42:15+00:00"
-    },
-    {
-     "agent": "THÉMIS",
-     "role": "Évaluatrice des sources",
-     "groupe": "Chercher",
-     "fait": "a jugé la fiabilité des pages",
-     "transmet": "les pages retenues",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T21:42:16+00:00",
-     "fin": "2026-12-12T21:42:16+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T21:43:31+00:00",
-     "fin": "2026-12-12T21:43:31+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T21:43:39+00:00",
-     "fin": "2026-12-12T21:43:39+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T21:44:10+00:00",
-     "fin": "2026-12-12T21:44:10+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T21:44:11+00:00",
-     "fin": "2026-12-12T21:44:11+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T21:44:21+00:00",
-     "fin": "2026-12-12T21:44:21+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-12T21:55:54+00:00",
-   "fin": "2026-12-12T21:56:53+00:00",
-   "jour": "2026-12-12",
-   "fiches": [
-    {
-     "espece": "Pseudomugil gertrudae",
-     "issue": "abandon (étape : agent)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T21:56:02+00:00",
-     "fin": "2026-12-12T21:56:02+00:00"
-    },
-    {
-     "agent": "THÉMIS",
-     "role": "Évaluatrice des sources",
-     "groupe": "Chercher",
-     "fait": "a jugé la fiabilité des pages",
-     "transmet": "les pages retenues",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T21:56:05+00:00",
-     "fin": "2026-12-12T21:56:05+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 1,
-     "reussies": 0,
-     "moteurs": [],
-     "debut": "2026-12-12T21:56:53+00:00",
-     "fin": "2026-12-12T21:56:53+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-12T21:58:17+00:00",
-   "fin": "2026-12-12T22:02:19+00:00",
-   "jour": "2026-12-12",
-   "fiches": [
-    {
-     "espece": "Nannostomus eques",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T21:58:26+00:00",
-     "fin": "2026-12-12T21:58:26+00:00"
-    },
-    {
-     "agent": "THÉMIS",
-     "role": "Évaluatrice des sources",
-     "groupe": "Chercher",
-     "fait": "a jugé la fiabilité des pages",
-     "transmet": "les pages retenues",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T21:58:28+00:00",
-     "fin": "2026-12-12T21:58:28+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T22:01:23+00:00",
-     "fin": "2026-12-12T22:01:23+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-12T22:01:37+00:00",
-     "fin": "2026-12-12T22:01:37+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T22:01:41+00:00",
-     "fin": "2026-12-12T22:01:41+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T22:01:44+00:00",
-     "fin": "2026-12-12T22:01:44+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "groq"
-     ],
-     "debut": "2026-12-12T22:02:19+00:00",
-     "fin": "2026-12-12T22:02:19+00:00"
-    }
-   ]
-  },
   {
    "titre": "Session de nuit",
    "debut": "2026-12-13T09:44:20+00:00",
@@ -4194,6 +3888,29 @@
      ],
      "debut": "2026-12-19T08:03:51+00:00",
      "fin": "2026-12-19T08:04:34+00:00"
+    }
+   ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-20T08:10:04+00:00",
+   "fin": "2026-12-20T08:10:16+00:00",
+   "jour": "2026-12-20",
+   "fiches": [],
+   "etapes": [
+    {
+     "agent": "HERMÈS",
+     "role": "Chargé de communication",
+     "groupe": "Communiquer",
+     "fait": "a préparé le README et la note de version",
+     "transmet": "le texte",
+     "n": 2,
+     "reussies": 2,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-20T08:10:07+00:00",
+     "fin": "2026-12-20T08:10:16+00:00"
     }
    ]
   }

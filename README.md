@@ -54,15 +54,14 @@ Puis ouvrir http://localhost:8000.
 - **Textes des fiches** : ils résument les sources citées en bas de chaque fiche.
 
 <!-- nacpedia:debut (bloc écrit par outils/com.py) -->
+**Nacpedia compte 352 fiches** (10 amphibiens, 10 invertebres, 1 mammiferes, 20 oiseaux, 113 plantes, 187 poisson, 11 terrarium).
 
-Le site Nacpedia a bénéficié de nombreuses améliorations pour faciliter la navigation et renforcer la transparence de son fonctionnement. La page « Journal » centralise désormais toutes les mises à jour et propose une nouvelle section « Qui a fait quoi » détaillant les tâches et votes des IA. La sécurité a été renforcée pour empêcher l'injection de code dans les fiches et limiter les accès internes des agents. L'interface a été optimisée avec un sélecteur de thème, une meilleure lisibilité sur mobile et une organisation hiérarchisée de l'organigramme. Enfin, la documentation sur le fonctionnement du site et le rôle des IA a été clarifiée.
+Nacpedia poursuit l'amélioration de son site et de ses fiches. Les dernières mises à jour concernent notamment la nouvelle page de la carte du site et son ergonomie sur différents écrans, l'intégration d'une nouvelle photo pour le Gecko léopard, ainsi que l'adoption de la licence libre CC BY-SA 4.0 pour les textes des fiches.
 
 Dernières nouveautés :
-- Centralisation des mises à jour sur la page Journal. (version 1.11.2, 2026-12-13)
-- Ajout d'une section détaillée sur les tâches et votes des IA. (version 1.12.0, 2026-12-13)
-- Renforcement de la sécurité contre l'injection de code. (version 1.12.0, 2026-12-13)
-- Intégration d'un sélecteur de thème clair ou sombre. (version 1.11.1, 2026-12-12)
-- Chaque fiche dispose désormais de sa propre page dédiée. (version 1.10.0, 2026-12-12)
+- Ajout de la page « La carte du site » pour visualiser l'architecture du code et les liens entre les fichiers. (version 1.17.0, 2026-12-14)
+- Mise à jour de la photo principale de la fiche du Gecko léopard avec une licence vérifiée. (version 1.16.2, 2026-12-14)
+- Application de la licence libre CC BY-SA 4.0 aux textes des fiches de Nacpedia. (version 1.16.1, 2026-12-13)
 
 [Voir le site](https://harrysonf0rd.github.io/Nacpedia/)
 
