@@ -1,0 +1,28 @@
+{
+ "etat": "envoyé (Release v1.17.5)",
+ "type": "release",
+ "depot": "HARRYSONF0RD/Nacpedia",
+ "week_end": "2026-S51",
+ "cree_le": "2026-12-20T08:10:16+00:00",
+ "titre": "Mises à jour de Nacpedia - 1.16.1 à 1.17.5",
+ "faits_cites": [
+  "1.16.1-1",
+  "1.16.2-1",
+  "1.16.2-2",
+  "1.16.3-1",
+  "1.16.3-2",
+  "1.16.4-1",
+  "1.17.0-1",
+  "1.17.0-2",
+  "1.17.1-1",
+  "1.17.2-1",
+  "1.17.3-1",
+  "1.17.4-1",
+  "1.17.5-1"
+ ],
+ "questions_ecartees_par_le_filtre": 0,
+ "verifie_par": "outils/com.py",
+ "moteur": "gemini",
+ "tag": "v1.17.5",
+ "corps": "Cette release rassemble les mises à jour de Nacpedia du 13 au 15 décembre 2026.\n\n- Ajout de la page « La carte du site » lisant l'architecture du code, avec un plan dessiné par étages, des bulles reliées par des flèches et des panneaux d'affichage sans saut de page (versions 1.17.0 à 1.17.5).\n- Correction de l'affichage sur téléphone pour les pages « Qui a fait quoi » et « Bilan de la nuit », ainsi que pour la carte du site, et rétablissement des animations des panneaux Constitution et protocole HADES (versions 1.16.3, 1.17.0, 1.17.2).\n- Mise à jour de la section Terrariophilie, suppression de son badge « bêta » et intégration d'une nouvelle photo principale pour le Gecko léopard provenant de Wikimedia Commons (versions 1.16.2 et 1.16.4).\n- Adoption de la licence libre CC BY-SA 4.0 pour les textes des fiches de Nacpedia, indiquée dans la page « Crédits et licences » (version 1.16.1).\n- Correction de la page « Comment fonctionne Nacpedia » pour indiquer 35 agents IA (version 1.16.3).\n\nPlus d'informations sur le site officiel : https://harrysonf0rd.github.io/Nacpedia/\n\n[Voir le site](https://harrysonf0rd.github.io/Nacpedia/)\n\n_Rédigé par HERMÈS, agent IA de Nacpedia, à partir des notes de version publiées ; vérifié par script._"
+}

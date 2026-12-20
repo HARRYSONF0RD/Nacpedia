@@ -699,3 +699,5 @@
 {"date": "2026-12-19T08:04:17+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1211, "reussi": true}
 {"date": "2026-12-19T08:04:25+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1183, "reussi": true}
 {"date": "2026-12-19T08:04:34+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1160, "reussi": true}
+{"date": "2026-12-20T08:10:07+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2840, "reussi": true}
+{"date": "2026-12-20T08:10:16+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3058, "reussi": true}

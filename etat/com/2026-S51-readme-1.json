@@ -1,0 +1,17 @@
+{
+ "etat": "envoyé (README, commit du flux)",
+ "type": "readme",
+ "depot": "HARRYSONF0RD/Nacpedia",
+ "week_end": "2026-S51",
+ "cree_le": "2026-12-20T08:10:07+00:00",
+ "titre": "Mises à jour récentes de Nacpedia (carte du site, photos et licences)",
+ "faits_cites": [
+  "1.16.1-1",
+  "1.16.2-1",
+  "1.17.0-1"
+ ],
+ "questions_ecartees_par_le_filtre": 0,
+ "verifie_par": "outils/com.py",
+ "moteur": "gemini",
+ "bloc_readme": "<!-- nacpedia:debut (bloc écrit par outils/com.py) -->\n**Nacpedia compte 352 fiches** (10 amphibiens, 10 invertebres, 1 mammiferes, 20 oiseaux, 113 plantes, 187 poisson, 11 terrarium).\n\nNacpedia poursuit l'amélioration de son site et de ses fiches. Les dernières mises à jour concernent notamment la nouvelle page de la carte du site et son ergonomie sur différents écrans, l'intégration d'une nouvelle photo pour le Gecko léopard, ainsi que l'adoption de la licence libre CC BY-SA 4.0 pour les textes des fiches.\n\nDernières nouveautés :\n- Ajout de la page « La carte du site » pour visualiser l'architecture du code et les liens entre les fichiers. (version 1.17.0, 2026-12-14)\n- Mise à jour de la photo principale de la fiche du Gecko léopard avec une licence vérifiée. (version 1.16.2, 2026-12-14)\n- Application de la licence libre CC BY-SA 4.0 aux textes des fiches de Nacpedia. (version 1.16.1, 2026-12-13)\n\n[Voir le site](https://harrysonf0rd.github.io/Nacpedia/)\n\n_Rédigé par HERMÈS, agent IA de Nacpedia, à partir des notes de version publiées ; vérifié par script._\n<!-- nacpedia:fin -->"
+}

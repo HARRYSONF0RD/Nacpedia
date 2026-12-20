@@ -1,4 +1,11 @@
 {
- "pages": 363,
- "problemes": []
+ "pages": 364,
+ "problemes": [
+  {
+   "page": "architecture.html",
+   "problemes": [
+    "absente du plan du site (sitemap.xml)"
+   ]
+  }
+ ]
 }
