@@ -701,3 +701,12 @@
 {"date": "2026-12-19T08:04:34+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1160, "reussi": true}
 {"date": "2026-12-20T08:10:07+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2840, "reussi": true}
 {"date": "2026-12-20T08:10:16+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3058, "reussi": true}
+{"date": "2026-12-21T08:53:21+00:00", "agent": "CLIO", "fonction": "analyste", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1735, "reussi": true}
+{"date": "2026-12-21T08:53:29+00:00", "agent": "URANIE", "fonction": "ideateur-tendances", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1730, "reussi": true}
+{"date": "2026-12-21T08:53:38+00:00", "agent": "CHRONOS", "fonction": "planificateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1742, "reussi": true}
+{"date": "2026-12-21T08:53:46+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1805, "reussi": true}
+{"date": "2026-12-21T08:53:55+00:00", "agent": "THÉMIS", "fonction": "evaluateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2167, "reussi": true}
+{"date": "2026-12-21T08:54:03+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2054, "reussi": true}
+{"date": "2026-12-21T08:54:12+00:00", "agent": "CADMOS", "fonction": "redacteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3325, "reussi": true}
+{"date": "2026-12-21T08:54:21+00:00", "agent": "HÉLIOS", "fonction": "photographe", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1825, "reussi": true}
+{"date": "2026-12-21T08:54:29+00:00", "agent": "DÉDALE", "fonction": "architecte", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3686, "reussi": true}

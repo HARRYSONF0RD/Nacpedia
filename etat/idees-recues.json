@@ -1,116 +1,40 @@
 {
- "semaine": "2026-S51",
+ "semaine": "2026-S52",
  "idees": [
   {
-   "titre": "Trouver de nouveaux sites sérieux pour compléter 2 fiche(s)",
-   "but": "Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : caracteristiques.zoneDeNage (2 fiche(s)), comportement.sociabilite (2 fiche(s)), comportement.tailleGroupe (2 fiche(s)), origine.biotope (1 fiche(s)), caracteristiques.tailleAdulte (1 fiche(s)), caracteristiques.dimorphismeSexuel (1 fiche(s)), parametresEau.temperature (1 fiche(s)), parametresEau.pH (1 fiche(s)). Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme sources, puis relancer ces fiches pour les compléter.",
-   "type": "amelioration",
-   "auteur": "Chercheur-Veilleur",
-   "origine": "agent",
-   "id": "pheme-2026-S51-1"
-  },
-  {
-   "titre": "Amendement budget_requetes -> 38",
-   "but": "Le compte rendu de la dernière nuit montre 35 requêtes utilisées pour 109317 jetons, ce qui laisse une marge confortable par rapport au budget actuel fixé à 40 requêtes. Afin de préserver les ressources d'IA et de garantir la durabilité opérationnelle du site sans compromettre la production, je propose de baisser le budget de requêtes de 40 à 38.",
+   "titre": "Amendement budget_requetes -> 75",
+   "but": "Le compte rendu de la dernière nuit montre une consommation de seulement 2 requêtes sur un budget de 80, ce qui indique une surallocation inutile des ressources d'IA. Cet amendement propose de baisser prudemment le budget_requêtes à 75 pour optimiser les coûts et l'efficacité du système sans nuire au fonctionnement général.",
    "type": "amendement",
-   "auteur": "Gardien bien-être",
+   "auteur": "Idéateur Tendances",
    "origine": "agent",
    "id": "amd-1",
    "vote": "amendements.py"
   },
   {
-   "titre": "Amendement fiches_par_semaine -> 3",
-   "but": "Le compte rendu de la dernière nuit indique l'abandon de la fiche sur Badis badis par les contrôleurs en raison d'informations manquantes, montrant une pression excessive sur la qualité des contenus. Pour garantir que chaque animal bénéficie d'une rigueur absolue et que le bien-être animal reste la priorité, il est proposé de baisser légèrement le nombre de fiches par semaine à 3 afin de dégager plus de temps de vérification par sujet.",
-   "type": "amendement",
-   "auteur": "Idéateur Formats",
-   "origine": "agent",
-   "id": "amd-2",
-   "vote": "amendements.py"
-  },
-  {
-   "titre": "Renforcement des critères de sélection des fiches aquariophiles",
-   "but": "Le compte rendu de la nuit indique l'abandon de la fiche sur Badis badis suite à des informations manquantes lors du contrôle. Pour éviter ces échecs de production et garantir la rigueur encyclopédique, cette amélioration propose d'exiger une validation préalable plus stricte des données bibliographiques avant la mise en rédaction.",
+   "titre": "Amélioration du suivi de production des fiches",
+   "but": "Le compte rendu de la dernière nuit montre qu'aucun brouillon n'était prêt à publier pour IRIS et que la production est restée à zéro minute active, ce qui indique un possible décalage dans la planification des tâches de rédaction. Cette amélioration vise à renforcer la coordination entre les étapes de planification de CHRONOS et la génération effective des fiches pour garantir un flux régulier de publications sur Nacpedia.",
    "type": "amelioration",
-   "auteur": "Évaluateur",
+   "auteur": "Planificateur",
    "origine": "agent",
-   "id": "pheme-2026-S51-4"
+   "id": "pheme-2026-S52-2"
   },
   {
-   "titre": "Renforcement de la rigueur sur l'utilisation des faits",
-   "but": "Le compte rendu de la dernière nuit indique l'abandon de la fiche Badis badis par les contrôleurs en raison d'informations manquantes. Pour éviter de nouveaux échecs de rédaction, je propose de renforcer la vérification systématique de chaque sous-champ et de son appui factuel avant validation, garantissant ainsi que chaque donnée chiffrée ou comportementale est strictement appuyée par un fait de la source principale.",
+   "titre": "Optimisation de la sélection des images pour la rentrée",
+   "but": "Le compte rendu de la dernière nuit montre une activité stable sans brouillon en attente, ce qui nous laisse l'opportunité d'améliorer la qualité de notre processus de notation photographique. Cette mesure vise à affiner la détection des filigranes et des images générées par IA pour garantir que seules les photos aux standards rigoureux de Nacpedia soient intégrées.",
    "type": "amelioration",
-   "auteur": "Rédacteur",
+   "auteur": "Photographe",
    "origine": "agent",
-   "id": "pheme-2026-S51-5"
-  },
-  {
-   "titre": "Amendement budget_requetes -> 35",
-   "but": "Le compte rendu de la dernière nuit montre une consommation de 9 requêtes d'IA sur un budget fixé à 40, témoignant d'une marge opérationnelle confortable. Pour optimiser la gestion des ressources sans compromettre la stabilité, nous proposons de baisser prudemment le budget maximal de requêtes de nuit à 35, ce qui reste bien au-dessus de la consommation constatée tout en renforçant la discipline d'utilisation.",
-   "type": "amendement",
-   "auteur": "Architecte",
-   "origine": "agent",
-   "id": "amd-1",
-   "vote": "amendements.py"
-  },
-  {
-   "titre": "Amendement minutes_max -> 85",
-   "but": "Le compte rendu de la dernière nuit montre une exécution fluide et rapide des tâches en un peu plus d'une minute, ce qui permet de resserrer légèrement les marges temporelles sans risque. Cet amendement abaisse la durée maximale d'une session de nuit (minutes_max) de 90 à 85 minutes pour gagner en efficacité tout en restant largement au-dessus de la borne prudente.",
-   "type": "amendement",
-   "auteur": "Développeur",
-   "origine": "agent",
-   "id": "amd-2",
-   "vote": "amendements.py"
-  },
-  {
-   "titre": "Renforcement de la cohérence visuelle des boutons d'icônes isolées",
-   "but": "Le compte rendu montre que nos agents fonctionnent bien et que les requêtes restent stables sous le budget fixé. Pour parfaire la conformité avec la compétence de contenu visuel sérieux (règle 2 : icône seule centrée en carré), cette amélioration formalise l'application stricte de l'alignement géométrique des icônes isolées sur l'ensemble des pages, garantissant une ergonomie irréprochable sur mobile comme sur PC, en mode clair et sombre.",
-   "type": "amelioration",
-   "auteur": "Designer",
-   "origine": "agent",
-   "id": "pheme-2026-S51-8"
-  },
-  {
-   "titre": "Amendement budget_requetes -> 50",
-   "but": "Lors de la dernière session, 48 requêtes ont été consommées pour une fiche finalement abandonnée faute d'informations, alors que le plafond actuel s'élève à 80 requêtes. Cette marge excessive expose le projet à des dépassements de quotas d'IA sans améliorer le taux de publication. Abaisser ce réglage à 50 requêtes par nuit rétablit un cadre plus sobre et protecteur pour les ressources du site, tout en laissant la marge nécessaire à une session normale.",
-   "type": "amendement",
-   "auteur": "Régulateur",
-   "origine": "agent",
-   "id": "amd-1",
-   "vote": "amendements.py"
-  },
-  {
-   "titre": "Vérification préalable des sources avant rédaction de fiche",
-   "but": "Le compte rendu signale l'abandon de la fiche Badis badis par les contrôleurs en raison d'informations manquantes, ce qui a consommé des ressources inutiles. Je propose d'instaurer une vérification automatique et stricte du dossier de sources avant d'engager la rédaction d'une fiche. Cela évitera le blocage en fin de chaîne, le gaspillage de requêtes et garantira que seules les espèces suffisamment documentées entrent en production.",
-   "type": "amelioration",
-   "auteur": "Avocat du diable",
-   "origine": "agent",
-   "id": "pheme-2026-S51-10"
-  },
-  {
-   "titre": "Journal de suivi des fiches suspendues sur GitHub Discussions",
-   "but": "Le compte rendu de la dernière nuit montre l'abandon de la fiche Badis badis par manque d'informations vérifiables. Cette idée propose de publier un récapitulatif des fiches suspendues dans les Discussions du dépôt GitHub pour informer le public et orienter les recherches documentaires. Cela permettra d'impliquer la communauté tout en garantissant l'exactitude des futures fiches.",
-   "type": "amelioration",
-   "auteur": "Chargé de com",
-   "origine": "agent",
-   "id": "pheme-2026-S51-11"
+   "id": "pheme-2026-S52-3"
   }
  ],
  "pour_humain": [],
  "refus": [
   {
    "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Idéateur Contenu",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
-   "auteur": "Idéateur Tendances",
-   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
-  },
-  {
-   "auteur": "Planificateur",
+   "auteur": "Évaluateur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
@@ -118,44 +42,12 @@
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
-   "auteur": "Photographe",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+   "auteur": "Rédacteur",
+   "raison": "amendement refusé par script : valeur entière attendue"
   },
   {
-   "auteur": "Animateur",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
-  },
-  {
-   "auteur": "Optimiseur",
+   "auteur": "Architecte",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
-  },
-  {
-   "auteur": "Vérificateur",
-   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
-  },
-  {
-   "auteur": "Détecteur",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Président",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
-  },
-  {
-   "auteur": "Analyste",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
-  },
-  {
-   "auteur": "Stratège",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20T08:10:04+00:00",
- "jour": "dimanche",
+ "date": "2026-12-21T08:53:19+00:00",
+ "jour": "lundi",
  "mode": "reel",
  "taches": [
   {
@@ -8,17 +8,17 @@
    "resultat": "aucun agent suspendu à examiner"
   },
   {
-   "tache": "Publication en bêta (IRIS)",
-   "resultat": "aucun brouillon prêt à publier"
+   "tache": "Constat de CLIO",
+   "resultat": "constat de CLIO écrit"
   },
   {
-   "tache": "Communication (brouillons)",
-   "resultat": "README préparé par HERMÈS ; note de version (Release) préparé par HERMÈS (envoi sur GitHub par outils/envoi_com.py, après revérification)"
+   "tache": "Idées des agents (dont amendements)",
+   "resultat": "Idéateur Tendances : reçue; Planificateur : reçue; Chercheur-Veilleur : refusée; Évaluateur : refusée; Extracteur : refusée; Rédacteur : refusée; Photographe : reçue; Architecte : refusée"
   }
  ],
  "etat": "terminée",
- "requetes": 2,
- "jetons": 5898,
+ "requetes": 9,
+ "jetons": 20069,
  "budget": 80,
- "minutes": 0.2
+ "minutes": 1.2
 }

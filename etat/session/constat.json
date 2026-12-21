@@ -1,26 +1,26 @@
 {
- "date": "2026-12-14T17:50:11+00:00",
+ "date": "2026-12-21T08:53:19+00:00",
  "constat": {
   "constat": [
    {
     "indicateur": "contenu.total",
     "valeur": 352,
-    "phrase": "Le total des fiches présentes dans l'encyclopédie est de 352 entrées."
+    "phrase": "Ce nombre total de 352 fiches montre l'ensemble des ressources répertoriées sur Nacpedia."
    },
    {
     "indicateur": "contenu.beta",
     "valeur": 265,
-    "phrase": "Il y a 265 fiches qui sont actuellement au format bêta sur le site."
-   },
-   {
-    "indicateur": "contenu.plus_de_6_mois",
-    "valeur": 0,
-    "phrase": "Aucune fiche n'est non modifiée depuis plus de six mois dans l'encyclopédie."
+    "phrase": "Il y a 265 fiches actuellement au statut bêpatedans la base de données."
    },
    {
     "indicateur": "signalements.ouvertes",
-    "valeur": 0,
-    "phrase": "Le nombre de signalements ouverts sur le dépôt GitHub est de zéro."
+    "valeur": 1,
+    "phrase": "Une seule et unique signalisation est ouverte pour le moment sur le dépôt GitHub."
+   },
+   {
+    "indicateur": "visites_du_depot",
+    "valeur": "indisponible",
+    "phrase": "La mesure des visites du dépôt est indisponible dans les statistiques actuelles."
    }
   ],
   "pages_faibles": [],
@@ -28,7 +28,7 @@
    "visites_du_depot",
    "visites_du_site"
   ],
-  "resume": "L'analyse des statistiques de la semaine montre un total de 352 fiches pour l'encyclopédie, avec une forte proportion de fiches au statut bêta (265). Aucune fiche n'est restée inchangée depuis plus de six mois et il n'y a aucun signalement ouvert. Les données de visites du dépôt et du site sont actuellement indisponibles."
+  "resume": "Les statistiques de la semaine indiquent un contenu riche de 352 fiches dont une large part en version bêpapermet de nourrir la base encyclopédique. Le suivi des signalements reste bas avec une seule anomalie ouverte, tandis que l'audience du site et les visites du dépôt demeurent indisponibles dans l'attente de décisions techniques."
  },
  "refus": []
 }
