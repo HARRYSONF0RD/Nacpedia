@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14T16:21:17+00:00",
- "semaine": "2026-S51",
+ "date": "2026-12-21T07:51:24+00:00",
+ "semaine": "2026-S52",
  "contenu": {
   "total": 352,
   "par_fichier": {
@@ -18,9 +18,13 @@
   "a_mettre_a_jour": []
  },
  "signalements": {
-  "ouvertes": 0,
-  "ouvertes_par_etiquette": {},
-  "recues_cette_semaine": {}
+  "ouvertes": 1,
+  "ouvertes_par_etiquette": {
+   "compte-rendu": 1
+  },
+  "recues_cette_semaine": {
+   "compte-rendu": 2
+  }
  },
  "visites_du_depot": "indisponible",
  "visites_du_site": "indisponible : aucune mesure d'audience installée (à décider par le fondateur)"
