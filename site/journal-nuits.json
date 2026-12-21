@@ -1,6 +1,20 @@
 {
- "mis_a_jour": "2026-12-20",
+ "mis_a_jour": "2026-12-21",
  "nuits": [
+  {
+   "date": "2026-12-21",
+   "jour": "lundi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 9,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Constat de CLIO : constat de CLIO écrit",
+    "Idées des agents (dont amendements) : Idéateur Tendances : reçue; Planificateur : reçue; Chercheur-Veilleur : refusée; Évaluateur : refusée; Extracteur : refusée; Rédacteur : refusée; Photographe : reçue; Architecte : refusée"
+   ]
+  },
   {
    "date": "2026-12-20",
    "jour": "dimanche",

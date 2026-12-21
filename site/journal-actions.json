@@ -1,19 +1,19 @@
 {
- "mis_a_jour": "2026-12-20",
+ "mis_a_jour": "2026-12-21",
  "agents": [
   {
    "nom": "CLIO",
    "role": "Analyste",
    "groupe": "Décider",
-   "taches": 7,
-   "reussies": 5,
+   "taches": 8,
+   "reussies": 6,
    "moteurs": [
     "gemini",
     "gemini-36-flash",
     "gemini-38-flash",
     "cf-mistral"
    ],
-   "derniere": "2026-12-19",
+   "derniere": "2026-12-21",
    "actions": []
   },
   {
@@ -210,23 +210,23 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 26,
-   "reussies": 26,
+   "taches": 27,
+   "reussies": 27,
    "moteurs": [
     "gemini",
     "groq",
     "gemini-31-lite",
     "gemini-36-flash"
    ],
-   "derniere": "2026-12-17",
+   "derniere": "2026-12-21",
    "actions": []
   },
   {
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 173,
-   "reussies": 171,
+   "taches": 174,
+   "reussies": 172,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -234,7 +234,7 @@
     "groq",
     "workers-ai"
    ],
-   "derniere": "2026-12-17",
+   "derniere": "2026-12-21",
    "actions": [
     {
      "date": "2026-12-12",
@@ -247,13 +247,13 @@
    "nom": "THÉMIS",
    "role": "Évaluatrice des sources",
    "groupe": "Chercher",
-   "taches": 4,
-   "reussies": 4,
+   "taches": 5,
+   "reussies": 5,
    "moteurs": [
     "workers-ai",
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-21",
    "actions": [
     {
      "date": "2026-12-13",
@@ -411,8 +411,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 35,
-   "reussies": 34,
+   "taches": 36,
+   "reussies": 35,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -420,19 +420,19 @@
     "groq",
     "cf-glm"
    ],
-   "derniere": "2026-12-17",
+   "derniere": "2026-12-21",
    "actions": []
   },
   {
    "nom": "HÉLIOS",
    "role": "Photographe",
    "groupe": "Écrire",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-21",
    "actions": []
   },
   {
@@ -1022,24 +1022,24 @@
    "nom": "CHRONOS",
    "role": "planificateur",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-21",
    "actions": []
   },
   {
    "nom": "DÉDALE",
    "role": "architecte",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-21",
    "actions": []
   },
   {
@@ -1164,13 +1164,13 @@
    "nom": "URANIE",
    "role": "ideateur-tendances",
    "groupe": "Autres",
-   "taches": 4,
-   "reussies": 3,
+   "taches": 5,
+   "reussies": 4,
    "moteurs": [
     "gemini",
     "cf-qwen"
    ],
-   "derniere": "2026-12-19",
+   "derniere": "2026-12-21",
    "actions": []
   },
   {

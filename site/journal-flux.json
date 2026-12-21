@@ -1,1130 +1,6 @@
 {
- "mis_a_jour": "2026-12-20",
+ "mis_a_jour": "2026-12-21",
  "seances": [
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T09:44:20+00:00",
-   "fin": "2026-12-13T09:44:32+00:00",
-   "jour": "2026-12-13",
-   "fiches": [],
-   "etapes": [
-    {
-     "agent": "HERMÈS",
-     "role": "Chargé de communication",
-     "groupe": "Communiquer",
-     "fait": "a préparé le README et la note de version",
-     "transmet": "le texte",
-     "n": 2,
-     "reussies": 2,
-     "moteurs": [
-      "gemini-31-lite"
-     ],
-     "debut": "2026-12-13T09:44:24+00:00",
-     "fin": "2026-12-13T09:44:32+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T10:36:37+00:00",
-   "fin": "2026-12-13T10:38:38+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Hemigrammus bleheri",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T10:36:44+00:00",
-     "fin": "2026-12-13T10:36:44+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 6,
-     "reussies": 6,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T10:36:59+00:00",
-     "fin": "2026-12-13T10:37:49+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T10:38:05+00:00",
-     "fin": "2026-12-13T10:38:05+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T10:38:13+00:00",
-     "fin": "2026-12-13T10:38:13+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T10:38:33+00:00",
-     "fin": "2026-12-13T10:38:33+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T10:38:34+00:00",
-     "fin": "2026-12-13T10:38:34+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T10:38:38+00:00",
-     "fin": "2026-12-13T10:38:38+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T11:54:42+00:00",
-   "fin": "2026-12-13T11:56:41+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Microdevario kubotai",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T11:54:48+00:00",
-     "fin": "2026-12-13T11:54:48+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 6,
-     "reussies": 6,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T11:55:16+00:00",
-     "fin": "2026-12-13T11:55:57+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T11:56:16+00:00",
-     "fin": "2026-12-13T11:56:16+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T11:56:19+00:00",
-     "fin": "2026-12-13T11:56:19+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 2,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T11:56:30+00:00",
-     "fin": "2026-12-13T11:56:33+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T11:56:40+00:00",
-     "fin": "2026-12-13T11:56:40+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T11:56:41+00:00",
-     "fin": "2026-12-13T11:56:41+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Vote des sources",
-   "debut": "2026-12-13T12:00:00",
-   "fin": "2026-12-13",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "en.wikipedia.org",
-     "issue": "admise"
-    },
-    {
-     "espece": "de.wikipedia.org",
-     "issue": "admise"
-    },
-    {
-     "espece": "fishipedia.fr",
-     "issue": "admise"
-    },
-    {
-     "espece": "aquariumglaser.de",
-     "issue": "admise"
-    },
-    {
-     "espece": "tfhmagazine.com",
-     "issue": "admise"
-    },
-    {
-     "espece": "practicalfishkeeping.co.uk",
-     "issue": "admise"
-    },
-    {
-     "espece": "nas.er.usgs.gov",
-     "issue": "admise"
-    },
-    {
-     "espece": "flowgrow.de",
-     "issue": "admise"
-    },
-    {
-     "espece": "tropica.com",
-     "issue": "admise"
-    },
-    {
-     "espece": "nparks.gov.sg",
-     "issue": "admise"
-    },
-    {
-     "espece": "plant-directory.ifas.ufl.edu",
-     "issue": "admise"
-    },
-    {
-     "espece": "aquaplant.tamu.edu",
-     "issue": "admise"
-    },
-    {
-     "espece": "reptilesmagazine.com",
-     "issue": "admise"
-    },
-    {
-     "espece": "australian.museum",
-     "issue": "admise"
-    },
-    {
-     "espece": "caudata.org",
-     "issue": "admise"
-    },
-    {
-     "espece": "keepinginsects.com",
-     "issue": "admise"
-    },
-    {
-     "espece": "uky.edu",
-     "issue": "admise"
-    },
-    {
-     "espece": "carnivorousplants.org",
-     "issue": "admise"
-    },
-    {
-     "espece": "plants.ces.ncsu.edu",
-     "issue": "admise"
-    },
-    {
-     "espece": "gardeningsolutions.ifas.ufl.edu",
-     "issue": "admise"
-    },
-    {
-     "espece": "orchidspecies.com",
-     "issue": "admise"
-    },
-    {
-     "espece": "en.wikipedia.org",
-     "issue": "notée"
-    },
-    {
-     "espece": "de.wikipedia.org",
-     "issue": "notée"
-    },
-    {
-     "espece": "fishipedia.fr",
-     "issue": "notée"
-    },
-    {
-     "espece": "aquariumglaser.de",
-     "issue": "notée"
-    },
-    {
-     "espece": "tfhmagazine.com",
-     "issue": "notée"
-    },
-    {
-     "espece": "practicalfishkeeping.co.uk",
-     "issue": "notée"
-    },
-    {
-     "espece": "nas.er.usgs.gov",
-     "issue": "notée"
-    },
-    {
-     "espece": "flowgrow.de",
-     "issue": "notée"
-    },
-    {
-     "espece": "tropica.com",
-     "issue": "notée"
-    },
-    {
-     "espece": "nparks.gov.sg",
-     "issue": "notée"
-    },
-    {
-     "espece": "plant-directory.ifas.ufl.edu",
-     "issue": "notée"
-    },
-    {
-     "espece": "aquaplant.tamu.edu",
-     "issue": "notée"
-    },
-    {
-     "espece": "reptilesmagazine.com",
-     "issue": "notée"
-    },
-    {
-     "espece": "australian.museum",
-     "issue": "notée"
-    },
-    {
-     "espece": "caudata.org",
-     "issue": "notée"
-    },
-    {
-     "espece": "keepinginsects.com",
-     "issue": "notée"
-    },
-    {
-     "espece": "uky.edu",
-     "issue": "notée"
-    },
-    {
-     "espece": "carnivorousplants.org",
-     "issue": "notée"
-    },
-    {
-     "espece": "plants.ces.ncsu.edu",
-     "issue": "notée"
-    },
-    {
-     "espece": "gardeningsolutions.ifas.ufl.edu",
-     "issue": "notée"
-    },
-    {
-     "espece": "orchidspecies.com",
-     "issue": "notée"
-    },
-    {
-     "espece": "guidarium.com",
-     "issue": "admise"
-    },
-    {
-     "espece": "fishkeeper.co.uk",
-     "issue": "rejetée"
-    },
-    {
-     "espece": "aqua-fish.net",
-     "issue": "rejetée"
-    },
-    {
-     "espece": "aquaristatlas.com",
-     "issue": "refusée au contrôle"
-    },
-    {
-     "espece": "aquaristatlas.com",
-     "issue": "admise"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "HADES",
-     "role": "Gardien de ce qui est mort",
-     "groupe": "Conseil GAIA",
-     "fait": "a voté sur 46 source(s) : 44 oui, 0 non, 2 veto",
-     "transmet": "son vote",
-     "n": 46,
-     "reussies": 46,
-     "moteurs": [],
-     "debut": "2026-12-13",
-     "fin": "2026-12-13"
-    },
-    {
-     "agent": "THÉMIS",
-     "role": "Évaluatrice des sources",
-     "groupe": "Chercher",
-     "fait": "a voté sur 44 source(s) : 44 oui, 0 non, 0 veto",
-     "transmet": "son vote",
-     "n": 44,
-     "reussies": 44,
-     "moteurs": [],
-     "debut": "2026-12-13",
-     "fin": "2026-12-13"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a voté sur 44 source(s) : 43 oui, 1 non, 0 veto",
-     "transmet": "son vote",
-     "n": 44,
-     "reussies": 44,
-     "moteurs": [],
-     "debut": "2026-12-13",
-     "fin": "2026-12-13"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a voté sur 28 source(s) : 28 oui, 0 non, 0 veto",
-     "transmet": "son vote",
-     "n": 28,
-     "reussies": 28,
-     "moteurs": [],
-     "debut": "2026-12-13",
-     "fin": "2026-12-13"
-    },
-    {
-     "agent": "MOMOS",
-     "role": "Avocat du diable",
-     "groupe": "Décider",
-     "fait": "a voté sur 42 source(s) : 38 oui, 4 non, 0 veto",
-     "transmet": "son vote",
-     "n": 42,
-     "reussies": 42,
-     "moteurs": [],
-     "debut": "2026-12-13",
-     "fin": "2026-12-13"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T15:50:26+00:00",
-   "fin": "2026-12-13T15:53:06+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Badis badis",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T15:50:33+00:00",
-     "fin": "2026-12-13T15:50:33+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 8,
-     "reussies": 8,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T15:50:47+00:00",
-     "fin": "2026-12-13T15:52:04+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T15:52:21+00:00",
-     "fin": "2026-12-13T15:52:21+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T15:52:24+00:00",
-     "fin": "2026-12-13T15:52:24+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 2,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T15:52:48+00:00",
-     "fin": "2026-12-13T15:52:48+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T15:52:54+00:00",
-     "fin": "2026-12-13T15:52:54+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T15:53:06+00:00",
-     "fin": "2026-12-13T15:53:06+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T17:00:11+00:00",
-   "fin": "2026-12-13T17:03:41+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Badis badis",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini-31-lite"
-     ],
-     "debut": "2026-12-13T17:00:21+00:00",
-     "fin": "2026-12-13T17:00:21+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 8,
-     "reussies": 7,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T17:00:39+00:00",
-     "fin": "2026-12-13T17:01:47+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T17:02:09+00:00",
-     "fin": "2026-12-13T17:02:09+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T17:02:20+00:00",
-     "fin": "2026-12-13T17:02:20+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 5,
-     "reussies": 4,
-     "moteurs": [
-      "workers-ai",
-      "groq"
-     ],
-     "debut": "2026-12-13T17:02:35+00:00",
-     "fin": "2026-12-13T17:03:39+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T17:03:40+00:00",
-     "fin": "2026-12-13T17:03:40+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T17:03:41+00:00",
-     "fin": "2026-12-13T17:03:41+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T17:39:43+00:00",
-   "fin": "2026-12-13T17:47:11+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Badis badis",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T17:39:51+00:00",
-     "fin": "2026-12-13T17:39:51+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 7,
-     "reussies": 7,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T17:40:06+00:00",
-     "fin": "2026-12-13T17:40:56+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T17:41:10+00:00",
-     "fin": "2026-12-13T17:41:10+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T17:41:21+00:00",
-     "fin": "2026-12-13T17:41:21+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 7,
-     "reussies": 7,
-     "moteurs": [
-      "workers-ai",
-      "groq"
-     ],
-     "debut": "2026-12-13T17:41:58+00:00",
-     "fin": "2026-12-13T17:47:00+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T17:47:05+00:00",
-     "fin": "2026-12-13T17:47:05+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T17:47:11+00:00",
-     "fin": "2026-12-13T17:47:11+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T19:15:23+00:00",
-   "fin": "2026-12-13T19:18:01+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Badis badis",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T19:15:30+00:00",
-     "fin": "2026-12-13T19:15:30+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 8,
-     "reussies": 8,
-     "moteurs": [
-      "gemini",
-      "gemini-31-lite"
-     ],
-     "debut": "2026-12-13T19:15:45+00:00",
-     "fin": "2026-12-13T19:16:54+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T19:17:22+00:00",
-     "fin": "2026-12-13T19:17:22+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini-31-lite"
-     ],
-     "debut": "2026-12-13T19:17:37+00:00",
-     "fin": "2026-12-13T19:17:37+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 2,
-     "reussies": 2,
-     "moteurs": [
-      "workers-ai",
-      "groq"
-     ],
-     "debut": "2026-12-13T19:17:48+00:00",
-     "fin": "2026-12-13T19:17:50+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T19:17:54+00:00",
-     "fin": "2026-12-13T19:17:54+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T19:18:01+00:00",
-     "fin": "2026-12-13T19:18:01+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T19:44:39+00:00",
-   "fin": "2026-12-13T19:50:45+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Badis badis",
-     "issue": "abandon (étape : controleurs)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T19:44:50+00:00",
-     "fin": "2026-12-13T19:44:50+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 8,
-     "reussies": 8,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T19:45:03+00:00",
-     "fin": "2026-12-13T19:46:24+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T19:46:52+00:00",
-     "fin": "2026-12-13T19:46:52+00:00"
-    },
-    {
-     "agent": "CADMOS",
-     "role": "Rédacteur",
-     "groupe": "Écrire",
-     "fait": "a rédigé le brouillon de la fiche",
-     "transmet": "le brouillon",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T19:47:14+00:00",
-     "fin": "2026-12-13T19:47:14+00:00"
-    },
-    {
-     "agent": "ALÉTHEIA",
-     "role": "Vérificatrice",
-     "groupe": "Contrôler",
-     "fait": "a vérifié chaque champ contre ses sources",
-     "transmet": "son avis",
-     "n": 7,
-     "reussies": 6,
-     "moteurs": [
-      "workers-ai",
-      "groq"
-     ],
-     "debut": "2026-12-13T19:47:30+00:00",
-     "fin": "2026-12-13T19:50:36+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T19:50:37+00:00",
-     "fin": "2026-12-13T19:50:37+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "workers-ai"
-     ],
-     "debut": "2026-12-13T19:50:45+00:00",
-     "fin": "2026-12-13T19:50:45+00:00"
-    }
-   ]
-  },
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-13T20:10:12+00:00",
-   "fin": "2026-12-13T20:40:41+00:00",
-   "jour": "2026-12-13",
-   "fiches": [
-    {
-     "espece": "Badis badis",
-     "issue": "abandon (étape : agent)"
-    }
-   ],
-   "etapes": [
-    {
-     "agent": "ARGOS",
-     "role": "Chercheur-Veilleur",
-     "groupe": "Chercher",
-     "fait": "a cherché des pages sur l'espèce",
-     "transmet": "les pages trouvées",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T20:10:30+00:00",
-     "fin": "2026-12-13T20:10:30+00:00"
-    },
-    {
-     "agent": "ARIANE",
-     "role": "Extractrice de faits",
-     "groupe": "Chercher",
-     "fait": "a relevé les faits dans les pages",
-     "transmet": "les faits relevés",
-     "n": 8,
-     "reussies": 8,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-13T20:10:44+00:00",
-     "fin": "2026-12-13T20:28:10+00:00"
-    },
-    {
-     "agent": "ÉCHO",
-     "role": "Traductrice-vérificatrice",
-     "groupe": "Écrire",
-     "fait": "a vérifié la traduction des faits",
-     "transmet": "les faits vérifiés",
-     "n": 1,
-     "reussies": 0,
-     "moteurs": [],
-     "debut": "2026-12-13T20:40:41+00:00",
-     "fin": "2026-12-13T20:40:41+00:00"
-    }
-   ]
-  },
   {
    "titre": "Session de nuit",
    "debut": "2026-12-14T12:14:17+00:00",
@@ -3911,6 +2787,141 @@
      ],
      "debut": "2026-12-20T08:10:07+00:00",
      "fin": "2026-12-20T08:10:16+00:00"
+    }
+   ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-21T08:53:19+00:00",
+   "fin": "2026-12-21T08:54:29+00:00",
+   "jour": "2026-12-21",
+   "fiches": [],
+   "etapes": [
+    {
+     "agent": "CLIO",
+     "role": "Analyste",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:53:21+00:00",
+     "fin": "2026-12-21T08:53:21+00:00"
+    },
+    {
+     "agent": "URANIE",
+     "role": "ideateur-tendances",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:53:29+00:00",
+     "fin": "2026-12-21T08:53:29+00:00"
+    },
+    {
+     "agent": "CHRONOS",
+     "role": "planificateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:53:38+00:00",
+     "fin": "2026-12-21T08:53:38+00:00"
+    },
+    {
+     "agent": "ARGOS",
+     "role": "Chercheur-Veilleur",
+     "groupe": "Chercher",
+     "fait": "a cherché des pages sur l'espèce",
+     "transmet": "les pages trouvées",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:53:46+00:00",
+     "fin": "2026-12-21T08:53:46+00:00"
+    },
+    {
+     "agent": "THÉMIS",
+     "role": "Évaluatrice des sources",
+     "groupe": "Chercher",
+     "fait": "a jugé la fiabilité des pages",
+     "transmet": "les pages retenues",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:53:55+00:00",
+     "fin": "2026-12-21T08:53:55+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:54:03+00:00",
+     "fin": "2026-12-21T08:54:03+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:54:12+00:00",
+     "fin": "2026-12-21T08:54:12+00:00"
+    },
+    {
+     "agent": "HÉLIOS",
+     "role": "Photographe",
+     "groupe": "Écrire",
+     "fait": "a cherché des photos sous licence libre",
+     "transmet": "les photos",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:54:21+00:00",
+     "fin": "2026-12-21T08:54:21+00:00"
+    },
+    {
+     "agent": "DÉDALE",
+     "role": "architecte",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-21T08:54:29+00:00",
+     "fin": "2026-12-21T08:54:29+00:00"
     }
    ]
   }
