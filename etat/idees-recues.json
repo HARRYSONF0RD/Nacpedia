@@ -25,6 +25,40 @@
    "auteur": "Photographe",
    "origine": "agent",
    "id": "pheme-2026-S52-3"
+  },
+  {
+   "titre": "Amendement budget_requetes -> 72",
+   "but": "Le compte rendu de la dernière nuit montre une consommation de seulement 9 requêtes d'IA, ce qui indique que le budget actuel de 80 est largement surdimensionné et peut être optimisé pour plus de prudence et de sobriété énergétique sans perturber le fonctionnement du site.",
+   "type": "amendement",
+   "auteur": "Développeur",
+   "origine": "agent",
+   "id": "amd-1",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "Transition fluide et sécurisée des panneaux et accordéons",
+   "but": "Le compte rendu montre un bon déroulement des tâches sans incident majeur. Afin d'améliorer l'expérience utilisateur et de respecter rigoureusement la règle du contenu visuel sérieux (transition localisée de 150 à 250 ms pour les panneaux, menus déroulants et accordéons), cette proposition formalise le comportement de ces éléments pour éviter toute apparition ou disparition brutale, tout en respectant strictement les préférences de réduction des animations.",
+   "type": "amelioration",
+   "auteur": "Animateur",
+   "origine": "agent",
+   "id": "pheme-2026-S52-5"
+  },
+  {
+   "titre": "Amendement minutes_max -> 80",
+   "but": "Le compte rendu montre une exécution très rapide de la nuit en 1,2 minute pour 9 requêtes, ce qui indique qu'une marge importante existe sur la durée maximale allouée. Je propose de baisser prudemment le réglage minutes_max de 90 à 80 minutes afin d'optimiser l'utilisation des ressources et de renforcer la réactivité du système face aux contraintes temporelles.",
+   "type": "amendement",
+   "auteur": "Vérificateur",
+   "origine": "agent",
+   "id": "amd-2",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "Renforcement de la robustesse des fiches NAC",
+   "but": "Le compte rendu de la dernière nuit montre de nombreux refus d'idées d'agents (Chercheur-Veilleur, Évaluateur, Extracteur, Rédacteur, Architecte), ce qui indique une friction dans le processus de validation éditoriale. Pour améliorer la qualité globale et éviter la publication de données non vérifiées, nous proposons d'intensifier la rigueur des contrôles de détection d'anomalies sur les fiches avant leur validation définitive.",
+   "type": "amelioration",
+   "auteur": "Détecteur",
+   "origine": "agent",
+   "id": "pheme-2026-S52-7"
   }
  ],
  "pour_humain": [],
@@ -47,6 +81,22 @@
   },
   {
    "auteur": "Architecte",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Designer",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+  },
+  {
+   "auteur": "Optimiseur",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Régulateur",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Président",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   }
  ]

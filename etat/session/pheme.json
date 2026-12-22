@@ -1,105 +1,91 @@
 {
- "date": "2026-12-15T21:41:14+00:00",
+ "date": "2026-12-22T08:53:27+00:00",
  "idees": [
   {
    "id": "pheme-1",
-   "titre": "Renforcement de la vérification préalable des sources avant rédaction",
+   "titre": "Amélioration du suivi de production des fiches",
    "type": "amelioration",
-   "but": "Ces idées proposent d'instaurer une validation plus stricte des données bibliographiques et factuelles avant de lancer la rédaction d'une fiche, afin d'éviter les abandons en fin de chaîne (comme pour Badis badis) et de garantir que chaque information est appuyée par une source fiable.",
+   "but": "Cette proposition vise à renforcer la coordination entre la planification et la génération effective des fiches pour assurer un flux régulier de publications sur Nacpedia, suite à un constat d'inactivité de production.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Avocat du diable",
-    "Rédacteur",
-    "Évaluateur"
+    "Planificateur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-4",
-     "auteur": "Évaluateur",
-     "titre": "Renforcement des critères de sélection des fiches aquariophiles",
-     "texte": "Le compte rendu de la nuit indique l'abandon de la fiche sur Badis badis suite à des informations manquantes lors du contrôle. Pour éviter ces échecs de production et garantir la rigueur encyclopédique, cette amélioration propose d'exiger une validation préalable plus stricte des données bibliographiques avant la mise en rédaction."
-    },
-    {
-     "id": "pheme-2026-S51-5",
-     "auteur": "Rédacteur",
-     "titre": "Renforcement de la rigueur sur l'utilisation des faits",
-     "texte": "Le compte rendu de la dernière nuit indique l'abandon de la fiche Badis badis par les contrôleurs en raison d'informations manquantes. Pour éviter de nouveaux échecs de rédaction, je propose de renforcer la vérification systématique de chaque sous-champ et de son appui factuel avant validation, garantissant ainsi que chaque donnée chiffrée ou comportementale est strictement appuyée par un fait de la source principale."
-    },
-    {
-     "id": "pheme-2026-S51-10",
-     "auteur": "Avocat du diable",
-     "titre": "Vérification préalable des sources avant rédaction de fiche",
-     "texte": "Le compte rendu signale l'abandon de la fiche Badis badis par les contrôleurs en raison d'informations manquantes, ce qui a consommé des ressources inutiles. Je propose d'instaurer une vérification automatique et stricte du dossier de sources avant d'engager la rédaction d'une fiche. Cela évitera le blocage en fin de chaîne, le gaspillage de requêtes et garantira que seules les espèces suffisamment documentées entrent en production."
+     "id": "pheme-2026-S52-2",
+     "auteur": "Planificateur",
+     "titre": "Amélioration du suivi de production des fiches",
+     "texte": "Le compte rendu de la dernière nuit montre qu'aucun brouillon n'était prêt à publier pour IRIS et que la production est restée à zéro minute active, ce qui indique un possible décalage dans la planification des tâches de rédaction. Cette amélioration vise à renforcer la coordination entre les étapes de planification de CHRONOS et la génération effective des fiches pour garantir un flux régulier de publications sur Nacpedia."
     }
    ]
   },
   {
    "id": "pheme-2",
-   "titre": "Recherche de nouvelles sources pour compléter les fiches incomplètes",
+   "titre": "Optimisation de la sélection des images pour la rentrée",
    "type": "amelioration",
-   "but": "L'idée suggère de trouver des sites sérieux, lisibles par les robots, pour combler les champs « Non précisé » sur plusieurs fiches (zone de nage, sociabilité, taille de groupe, biotope, taille adulte, dimorphisme sexuel, température, pH), puis de les faire admettre comme sources officielles avant de relancer la complétion.",
+   "but": "Cette mesure cherche à affiner la détection des filigranes et des images générées par IA afin de garantir que seules les photos conformes aux standards de Nacpedia soient intégrées.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Chercheur-Veilleur"
+    "Photographe"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-1",
-     "auteur": "Chercheur-Veilleur",
-     "titre": "Trouver de nouveaux sites sérieux pour compléter 2 fiche(s)",
-     "texte": "Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : caracteristiques.zoneDeNage (2 fiche(s)), comportement.sociabilite (2 fiche(s)), comportement.tailleGroupe (2 fiche(s)), origine.biotope (1 fiche(s)), caracteristiques.tailleAdulte (1 fiche(s)), caracteristiques.dimorphismeSexuel (1 fiche(s)), parametresEau.temperature (1 fiche(s)), parametresEau.pH (1 fiche(s)). Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme sources, puis relancer ces fiches pour les compléter."
+     "id": "pheme-2026-S52-3",
+     "auteur": "Photographe",
+     "titre": "Optimisation de la sélection des images pour la rentrée",
+     "texte": "Le compte rendu de la dernière nuit montre une activité stable sans brouillon en attente, ce qui nous laisse l'opportunité d'améliorer la qualité de notre processus de notation photographique. Cette mesure vise à affiner la détection des filigranes et des images générées par IA pour garantir que seules les photos aux standards rigoureux de Nacpedia soient intégrées."
     }
    ]
   },
   {
    "id": "pheme-3",
-   "titre": "Alignement géométrique des icônes isolées pour cohérence visuelle",
+   "titre": "Transition fluide et sécurisée des panneaux et accordéons",
    "type": "amelioration",
-   "but": "Cette amélioration vise à formaliser l'alignement strict des icônes seules (centrées en carré) sur l'ensemble des pages, pour assurer une ergonomie irréprochable sur mobile et PC, en modes clair et sombre.",
+   "but": "Cette idée formalise le comportement des panneaux, menus déroulants et accordéons avec des transitions localisées pour améliorer l'expérience utilisateur tout en respectant les préférences de réduction des animations.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Designer"
+    "Animateur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-8",
-     "auteur": "Designer",
-     "titre": "Renforcement de la cohérence visuelle des boutons d'icônes isolées",
-     "texte": "Le compte rendu montre que nos agents fonctionnent bien et que les requêtes restent stables sous le budget fixé. Pour parfaire la conformité avec la compétence de contenu visuel sérieux (règle 2 : icône seule centrée en carré), cette amélioration formalise l'application stricte de l'alignement géométrique des icônes isolées sur l'ensemble des pages, garantissant une ergonomie irréprochable sur mobile comme sur PC, en mode clair et sombre."
+     "id": "pheme-2026-S52-5",
+     "auteur": "Animateur",
+     "titre": "Transition fluide et sécurisée des panneaux et accordéons",
+     "texte": "Le compte rendu montre un bon déroulement des tâches sans incident majeur. Afin d'améliorer l'expérience utilisateur et de respecter rigoureusement la règle du contenu visuel sérieux (transition localisée de 150 à 250 ms pour les panneaux, menus déroulants et accordéons), cette proposition formalise le comportement de ces éléments pour éviter toute apparition ou disparition brutale, tout en respectant strictement les préférences de réduction des animations."
     }
    ]
   },
   {
    "id": "pheme-4",
-   "titre": "Journal de suivi des fiches suspendues sur GitHub Discussions",
+   "titre": "Renforcement de la robustesse des fiches NAC",
    "type": "amelioration",
-   "but": "L'idée propose de publier un récapitulatif des fiches abandonnées (ex. Badis badis) dans les Discussions GitHub pour informer le public et orienter les recherches documentaires, tout en garantissant l'exactitude des futures fiches.",
+   "but": "Cette proposition suggère d'intensifier les contrôles de détection d'anomalies sur les fiches avant leur validation définitive afin de réduire les frictions éditoriales et d'éviter la publication de données non vérifiées.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Chargé de com"
+    "Détecteur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-11",
-     "auteur": "Chargé de com",
-     "titre": "Journal de suivi des fiches suspendues sur GitHub Discussions",
-     "texte": "Le compte rendu de la dernière nuit montre l'abandon de la fiche Badis badis par manque d'informations vérifiables. Cette idée propose de publier un récapitulatif des fiches suspendues dans les Discussions du dépôt GitHub pour informer le public et orienter les recherches documentaires. Cela permettra d'impliquer la communauté tout en garantissant l'exactitude des futures fiches."
+     "id": "pheme-2026-S52-7",
+     "auteur": "Détecteur",
+     "titre": "Renforcement de la robustesse des fiches NAC",
+     "texte": "Le compte rendu de la dernière nuit montre de nombreux refus d'idées d'agents (Chercheur-Veilleur, Évaluateur, Extracteur, Rédacteur, Architecte), ce qui indique une friction dans le processus de validation éditoriale. Pour améliorer la qualité globale et éviter la publication de données non vérifiées, nous proposons d'intensifier la rigueur des contrôles de détection d'anomalies sur les fiches avant leur validation définitive."
     }
    ]
   }
@@ -108,18 +94,10 @@
  "refus": [
   {
    "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Idéateur Contenu",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
-   "auteur": "Idéateur Tendances",
-   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
-  },
-  {
-   "auteur": "Planificateur",
+   "auteur": "Évaluateur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
@@ -127,11 +105,15 @@
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
-   "auteur": "Photographe",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+   "auteur": "Rédacteur",
+   "raison": "amendement refusé par script : valeur entière attendue"
   },
   {
-   "auteur": "Animateur",
+   "auteur": "Architecte",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Designer",
    "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
   },
   {
@@ -139,32 +121,12 @@
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
-   "auteur": "Vérificateur",
+   "auteur": "Régulateur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
-   "auteur": "Détecteur",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
-   "auteur": "Chercheur-Veilleur",
-   "raison": "déjà 1 idée cette semaine"
-  },
-  {
    "auteur": "Président",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
-  },
-  {
-   "auteur": "Analyste",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
-  },
-  {
-   "auteur": "Stratège",
-   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   }
  ],
  "regroupement": "PHÉMÉ"
