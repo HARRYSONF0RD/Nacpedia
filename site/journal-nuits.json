@@ -1,6 +1,20 @@
 {
- "mis_a_jour": "2026-12-21",
+ "mis_a_jour": "2026-12-22",
  "nuits": [
+  {
+   "date": "2026-12-22",
+   "jour": "mardi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 9,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Idées des agents (dont amendements) : Développeur : reçue; Designer : refusée; Animateur : reçue; Optimiseur : refusée; Vérificateur : reçue; Détecteur : reçue; Régulateur : refusée; Président : refusée",
+    "Boîte à idées de PHÉMÉ : PHÉMÉ : 4 idée(s) pour le conseil, 9 refusée(s)"
+   ]
+  },
   {
    "date": "2026-12-21",
    "jour": "lundi",

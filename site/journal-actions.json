@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-21",
+ "mis_a_jour": "2026-12-22",
  "agents": [
   {
    "nom": "CLIO",
@@ -186,24 +186,26 @@
    "nom": "NÉMÉSIS",
    "role": "Régulateur",
    "groupe": "Décider",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
-    "gemini-38-flash"
+    "gemini-38-flash",
+    "gemini"
    ],
-   "derniere": "2026-12-15",
+   "derniere": "2026-12-22",
    "actions": []
   },
   {
    "nom": "PHÉMÉ",
    "role": "Boîte à idées",
    "groupe": "Décider",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
-    "openrouter-nemotron"
+    "openrouter-nemotron",
+    "gemini"
    ],
-   "derniere": "2026-12-15",
+   "derniere": "2026-12-22",
    "actions": []
   },
   {
@@ -456,17 +458,17 @@
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 142,
-   "reussies": 133,
+   "taches": 143,
+   "reussies": 134,
    "moteurs": [
     "groq",
     "workers-ai",
     "cf-glm",
-    "cf-gpt-oss",
     "gemini",
+    "cf-gpt-oss",
     "openrouter-nemotron"
    ],
-   "derniere": "2026-12-17",
+   "derniere": "2026-12-22",
    "actions": [
     {
      "date": "2026-12-17",
@@ -786,15 +788,15 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 58,
-   "reussies": 57,
+   "taches": 59,
+   "reussies": 58,
    "moteurs": [
     "groq",
     "workers-ai",
     "gemini",
     "cf-gpt-oss"
    ],
-   "derniere": "2026-12-19",
+   "derniere": "2026-12-22",
    "actions": [
     {
      "date": "2026-12-17",
@@ -998,12 +1000,12 @@
    "nom": "APHRODITE",
    "role": "designer",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-22",
    "actions": []
   },
   {
@@ -1046,12 +1048,12 @@
    "nom": "HÉRACLÈS",
    "role": "optimiseur",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-22",
    "actions": []
   },
   {
@@ -1072,12 +1074,12 @@
    "nom": "PROMÉTHÉE",
    "role": "developpeur",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-22",
    "actions": []
   },
   {
@@ -1139,12 +1141,12 @@
    "nom": "TERPSICHORE",
    "role": "animateur",
    "groupe": "Autres",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "gemini"
    ],
-   "derniere": "2026-12-14",
+   "derniere": "2026-12-22",
    "actions": []
   },
   {
@@ -1177,13 +1179,13 @@
    "nom": "ZEUS",
    "role": "president",
    "groupe": "Autres",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
-    "gemini-38-flash",
-    "gemini"
+    "gemini",
+    "gemini-38-flash"
    ],
-   "derniere": "2026-12-19",
+   "derniere": "2026-12-22",
    "actions": []
   }
  ]
