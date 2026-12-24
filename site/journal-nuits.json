@@ -1,6 +1,20 @@
 {
- "mis_a_jour": "2026-12-23",
+ "mis_a_jour": "2026-12-24",
  "nuits": [
+  {
+   "date": "2026-12-24",
+   "jour": "jeudi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 0,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : rien à faire : aucune espèce en attente (config/session.json, « fiches_a_ecrire »)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
   {
    "date": "2026-12-23",
    "jour": "mercredi",
