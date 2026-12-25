@@ -1,6 +1,19 @@
 {
- "mis_a_jour": "2026-12-24",
+ "mis_a_jour": "2026-12-25",
  "nuits": [
+  {
+   "date": "2026-12-25",
+   "jour": "vendredi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 0,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne du code : outils/chaine_code.py ne propose pas encore de tâche de nuit"
+   ]
+  },
   {
    "date": "2026-12-24",
    "jour": "jeudi",
