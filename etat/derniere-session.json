@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24T08:51:17+00:00",
- "jour": "jeudi",
+ "date": "2026-12-25T09:00:04+00:00",
+ "jour": "vendredi",
  "mode": "reel",
  "taches": [
   {
@@ -8,12 +8,8 @@
    "resultat": "aucun agent suspendu à examiner"
   },
   {
-   "tache": "Chaîne d'une fiche",
-   "resultat": "rien à faire : aucune espèce en attente (config/session.json, « fiches_a_ecrire »)"
-  },
-  {
-   "tache": "Publication en bêta (IRIS)",
-   "resultat": "aucun brouillon prêt à publier"
+   "tache": "Chaîne du code",
+   "resultat": "outils/chaine_code.py ne propose pas encore de tâche de nuit"
   }
  ],
  "etat": "terminée",
