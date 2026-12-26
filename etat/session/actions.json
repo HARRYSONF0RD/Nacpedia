@@ -1,26 +1,21 @@
 {
- "date": "2026-12-19T07:54:11+00:00",
+ "date": "2026-12-26T08:39:05+00:00",
  "constat": {
   "constat": [
    {
     "indicateur": "contenu.total",
     "valeur": 352,
-    "phrase": "Le site propose actuellement un total de 352 fiches encyclopédiques recensées."
+    "phrase": "Ce nombre total de fiches représente l'ensemble des contenus actuellement répertoriés sur Nacpedia."
    },
    {
     "indicateur": "contenu.beta",
     "valeur": 265,
-    "phrase": "Il y a 265 fiches qui se trouvent encore au statut bêta au sein de la base."
-   },
-   {
-    "indicateur": "contenu.plus_de_6_mois",
-    "valeur": 0,
-    "phrase": "Aucune fiche n'est signalée comme non modifiée depuis plus de six mois."
+    "phrase": "Ce nombre indique les fiches actuellement au statut bêta, nécessitant probablement des relectures ou des compléments."
    },
    {
     "indicateur": "signalements.ouvertes",
-    "valeur": 0,
-    "phrase": "Le nombre de signalements ouverts sur GitHub est actuellement de zéro."
+    "valeur": 1,
+    "phrase": "Il y a actuellement un signalement ouvert sur GitHub qui demande l'attention des contributeurs."
    }
   ],
   "pages_faibles": [],
@@ -28,40 +23,39 @@
    "visites_du_depot",
    "visites_du_site"
   ],
-  "resume": "L'analyse des statistiques montre un volume stable de 352 fiches, dont une part importante reste au statut bêta. Les indicateurs d'audience et de visites du dépôt sont indisponibles dans les données fournies. Aucun signalement ouvert ni fiche ancienne n'est à déplorer pour cette semaine."
+  "resume": "Les statistiques de la semaine montrent un volume stable de fiches avec une majorité de contenus au statut bêta et un unique signalement ouvert. Les mesures d'audience restent indisponibles, ce qui ne permet pas d'analyser le trafic du site pour l'instant."
  },
  "actions": {
   "actions": [
    {
-    "titre": "Réduction du nombre de fiches au statut bêta",
-    "type": "mise-a-jour",
-    "pourquoi": "Sur un total de 352 fiches encyclopédiques, 265 se trouvent encore au statut bêta. Il convient de poursuivre l'amélioration de leur contenu pour fiabiliser l'encyclopédie.",
-    "appuis": [
-     "contenu.total",
-     "contenu.beta"
-    ],
-    "mesure": "Le nombre de fiches au statut bêta devra diminuer lors de la prochaine analyse."
-   },
-   {
-    "titre": "Vérification des signalements ouverts",
-    "type": "entretien",
-    "pourquoi": "Aucun signalement n'est actuellement ouvert sur GitHub, il faut maintenir une veille régulière pour garantir la réactivité.",
+    "titre": "Traitement du signalement ouvert sur le dépôt",
+    "type": "correction",
+    "pourquoi": "Il y a actuellement un signalement ouvert sur GitHub qui demande l'attention des contributeurs afin d'assurer la maintenance technique et la fiabilité du site.",
     "appuis": [
      "signalements.ouvertes"
     ],
-    "mesure": "Le compteur des signalements ouverts devra rester à zéro."
+    "mesure": "Le nombre de signalements ouverts sur GitHub devra passer de un à zéro la semaine prochaine."
    },
    {
-    "titre": "Maintien de la fraîcheur des fiches",
-    "type": "entretien",
-    "pourquoi": "Aucune fiche n'est signalée comme non modifiée depuis plus de six mois, ce qui témoigne d'un bon suivi de la base.",
+    "titre": "Relecture et enrichissement des fiches au statut bêta",
+    "type": "mise-a-jour",
+    "pourquoi": "Le site compte un nombre important de fiches au statut bêta, nécessitant des relectures ou des compléments pour garantir la qualité de l'encyclopédie.",
     "appuis": [
-     "contenu.plus_de_6_mois"
+     "contenu.beta"
     ],
-    "mesure": "Le nombre de fiches anciennes de plus de six mois devra demeurer égal à zéro."
+    "mesure": "La proportion de fiches au statut bêta devra diminuer par rapport au total de trois cent cinquante-deux fiches."
+   },
+   {
+    "titre": "Vérification de la cohérence globale du contenu existant",
+    "type": "fiches",
+    "pourquoi": "Face à un volume total de trois cent cinquante-deux fiches, il est nécessaire de maintenir l'exactitude des informations et le bien-être animal.",
+    "appuis": [
+     "contenu.total"
+    ],
+    "mesure": "Un rapport interne listera les fiches vérifiées sans incohérence constatée."
    }
   ],
-  "resume": "Le site compte 352 fiches dont 265 en statut bêta, sans signalement ouvert ni fiche obsolète. En l'absence d'idées retenues par le conseil, les actions se concentrent sur la mise à jour des fiches bêta et la maintenance de la base."
+  "resume": "En l'absence d'idées retenues par le conseil et sans données d'audience disponibles, la stratégie de la semaine se concentre sur l'essentiel : traiter l'unique signalement ouvert, réduire le nombre de fiches au statut bêta et fiabiliser le catalogue existant de trois cent cinquante-deux fiches dans le respect des exigences de qualité de Nacpedia."
  },
  "refus": []
 }

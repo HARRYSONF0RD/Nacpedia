@@ -1,290 +1,259 @@
 {
- "date": "2026-12-19T07:54:11+00:00",
+ "date": "2026-12-26T08:39:05+00:00",
  "idees": [
   {
-   "titre": "Guide pratique des premiers secours et quarantaine pour NAC",
+   "titre": "Guide d'acclimatation des poissons d'eau douce en aquarium planté",
    "type": "section",
-   "but": "Fournir une section dédiée aux protocoles d'urgence vétérinaire de première intention et à la mise en place d'un bac ou terrarium de quarantaine rigoureux.",
-   "public": "propriétaires débutants et confirmés de NAC et d'aquarium",
+   "but": "Fournir un protocole pas à pas pour intégrer de nouveaux pensionnaires en minimisant le stress et les risques sanitaires.",
+   "public": "aquariophiles débutants et intermédiaires",
    "effort": "moyen",
-   "risque": "mauvaise interprétation des symptômes pouvant retarder la consultation d'un professionnel de santé animale",
+   "risque": "Mauvaise interprétation du protocole menant à des pertes de poissons, nécessitant un rappel clair sur le bien-être animal et l'avis d'un vétérinaire NAC en cas de maladie.",
    "inedite": false,
    "id": "ideateur-contenu-1",
    "auteur": "Idéateur Contenu"
   },
   {
-   "titre": "Module interactif d'évaluation de la compatibilité des espèces en aquarium communautaire",
+   "titre": "Indicateur d'empreinte thermique saisonnière pour terrariums",
    "type": "fonction",
-   "but": "Permettre aux aquariophiles de simuler la cohabitation de différentes espèces de poissons et invertébrés en fonction de leurs paramètres d'eau et de leur tempérament.",
-   "public": "aquariophiles cherchant à optimiser le peuplement de leur bac",
+   "but": "Aider les gardiens de reptiles et amphibiens à anticiper et ajuster les gradients thermiques selon les variations climatiques.",
+   "public": "propriétaires de NAC terrariophiles",
    "effort": "gros",
-   "risque": "complexité algorithmique pour intégrer toutes les subtilités comportementales et variations de paramètres",
+   "risque": "Complexité technique dans l'estimation des besoins et risque de mauvaise régulation thermique si l'outil est mal utilisé.",
    "inedite": false,
    "id": "ideateur-contenu-2",
    "auteur": "Idéateur Contenu"
   },
   {
-   "titre": "Fiches thématiques sur la gestion des périodes de fortes chaleurs en terrariophilie et aquariophilie",
-   "type": "format",
-   "but": "Offrir des guides concis pour anticiper et contrer les canicules estivales (refroidissement d'eau, ventilation de terrarium, hydratation critique).",
-   "public": "tous les gardiens d'animaux à sang froid ou sensibles aux températures élevées",
-   "effort": "petit",
-   "risque": "conseils de refroidissement inefficaces en cas de canicule extrême si le matériel de climatisation adéquat fait défaut",
+   "titre": "Cartographie interactive des espèces végétales hélophytes et oxygénantes",
+   "type": "section",
+   "but": "Répertorier et classer les plantes aquatiques et palustres selon leur rôle biologique dans l'équilibre des bassins et aquariums.",
+   "public": "passionnés d'aquascaping et d'aquariophilie naturelle",
+   "effort": "moyen",
+   "risque": "Incohérence potentielle dans la nomenclature botanique si les sources scientifiques ne sont pas rigoureusement croisées.",
    "inedite": false,
    "id": "ideateur-contenu-3",
    "auteur": "Idéateur Contenu"
   },
   {
-   "titre": "Inventaire ethologique des comportements de bien-être et de stress chez les petits rongeurs",
-   "type": "fiches",
-   "but": "Établir une base de référence illustrant les signaux corporels subtils de bien-être, d'ennui ou de détresse chez les mammifères NAC solitaires ou grégaires.",
-   "public": "propriétaires de rongeurs et passionnés de comportement animal",
-   "effort": "moyen",
-   "risque": "anthropomorphisation excessive des comportements par les lecteurs",
-   "inedite": true,
-   "sites_visites": [
-    "https://www.lamap.fr",
-    "https://www.VetAgro-Sup.fr",
-    "https://www.inrae.fr"
-   ],
-   "inspiration": "Observation des besoins croissants d'évaluation du bien-être psychologique en captivité pour les petits mammifères.",
-   "id": "ideateur-contenu-4",
-   "auteur": "Idéateur Contenu"
-  },
-  {
-   "titre": "Calculateur de volume et de population pour aquariums communautaires",
+   "titre": "Module d'évaluation de la compatibilité comportementale inter-espèces en aquarium communautaire",
    "type": "fonction",
-   "but": "Permettre aux aquariophiles de calculer le volume réel d'un bac en fonction de ses dimensions et d'estimer la charge de population compatible selon les espèces sélectionnées, afin de garantir le bien-être animal et d'éviter la surpopulation.",
-   "public": "débutants et aquariophiles confirmés préparant un nouveau bac",
-   "effort": "moyen",
-   "risque": "Sous-estimation potentielle du comportement territorial de certaines espèces si l'utilisateur ne prend pas en compte les paramètres de cohabitation détaillés dans les fiches.",
+   "but": "Permettre aux aquariophiles de vérifier la cohabitation potentielle entre différentes espèces de poissons, invertébrés et amphibiens.",
+   "public": "visiteurs de Nacpedia préparant un nouvel aquarium",
+   "effort": "gros",
+   "risque": "Génération de conflits ou stress animal en cas de recommandations incomplètes sur le tempérament des espèces.",
    "inedite": true,
    "sites_visites": [
     "https://www.fishipedia.fr",
     "https://www.aquabase.org",
     "https://www.forumaqua.com"
    ],
-   "inspiration": "Outils de calcul de volume et de population rencontrés sur divers portails aquariophiles spécialisés.",
+   "inspiration": "Inspiré des outils de calcul de population et de compatibilité observés sur divers portails d'aquariophilie générale.",
+   "id": "ideateur-contenu-4",
+   "auteur": "Idéateur Contenu"
+  },
+  {
+   "titre": "Calculateur interactif de volume et de compatibilité pour aquariums communautaires",
+   "type": "fonction",
+   "but": "Permettre aux aquariophiles de simuler le volume d'eau réel selon les dimensions de la cuve et de vérifier la compatibilité des espèces de poissons et plantes listées sur Nacpedia pour éviter la surpopulation.",
+   "public": "aquariophiles débutants et confirmés visitant Nacpedia",
+   "effort": "gros",
+   "risque": "Risque d'erreurs de calcul si les critères biologiques complexes sont simplifiés à l'excès ; nécessite une validation vétérinaire rigoureuse.",
+   "inedite": true,
+   "sites_visites": [
+    "https://www.fishipedia.fr",
+    "https://www.aquabase.org",
+    "https://www.seriouslyfish.com"
+   ],
+   "inspiration": "Inspiré des outils de simulation de population trouvés sur divers portails aquariophiles spécialisés, adaptés aux fiches techniques de Nacpedia.",
    "id": "ideateur-formats-1",
    "auteur": "Idéateur Formats"
   },
   {
-   "titre": "Parcours débutant interactif pour les nouveaux adoptants de NAC",
-   "type": "format",
-   "but": "Guider pas à pas les personnes souhaitant acquérir un animal de compagnie (NAC) ou monter leur premier aquarium, en structurant les apprentissages essentiels du choix de l'espèce jusqu'à la mise en place du habitat.",
-   "public": "futurs propriétaires et débutants complets",
-   "effort": "gros",
-   "risque": "Risque de sur-simplification de certains besoins physiologiques complexes si le parcours ne renvoie pas systématiquement vers les fiches encyclopédiques détaillées.",
+   "titre": "L'espèce du mois : focus approfondi sur un NAC méconnu",
+   "type": "section",
+   "but": "Mettre en avant chaque mois un animal de compagnie peu courant ou un invertébré aquatique avec des recommandations strictes sur son bien-être afin de sensibiliser le public.",
+   "public": "visiteurs curieux et propriétaires de NAC de Nacpedia",
+   "effort": "petit",
+   "risque": "Risque d'achats impulsifs de NAC si les contraintes ne sont pas assez explicites.",
    "inedite": false,
-   "inspiration": "Guides d'achat et tutoriels d'initiation pédagogiques.",
    "id": "ideateur-formats-2",
    "auteur": "Idéateur Formats"
   },
   {
-   "titre": "Générateur de fiches de maintenance imprimables pour terrariums et aquariums",
-   "type": "fiches",
-   "but": "Offrir la possibilité de télécharger et d'imprimer une synthèse claire des paramètres vitaux, des besoins alimentaires et des consignes d'entretien d'une espèce pour l'afficher à proximité immédiate de l'installation.",
-   "public": "éleveurs, passionnés et soigneurs en cas d'absence",
-   "effort": "petit",
-   "risque": "Désynchronisation entre la fiche imprimée et les mises à jour en ligne si l'utilisateur ne vérifie pas régulièrement les évolutions de l'encyclopédie.",
+   "titre": "Parcours débutant pas à pas pour l'installation d'un terrarium",
+   "type": "format",
+   "but": "Guider les néophytes à travers une suite d'étapes validées pour réussir la mise en place d'un habitat sécurisé pour amphibiens ou reptiles.",
+   "public": "futurs propriétaires de reptiles et amphibiens sur Nacpedia",
+   "effort": "moyen",
+   "risque": "Risque de mauvaise interprétation des consignes de température et d'hygrométrie pouvant nuire à la santé animale.",
    "inedite": false,
-   "inspiration": "Fiches mémo synthétiques couramment utilisées en élevage spécialisé.",
    "id": "ideateur-formats-3",
    "auteur": "Idéateur Formats"
   },
   {
-   "titre": "Guide saisonnier de l'hivernage des bassins de jardin et des poissons rouges",
-   "type": "format",
-   "but": "Aider les aquariophiles et possesseurs de bassins à adapter la maintenance de leurs poissons face aux grands froid de l'hiver, en protégeant leur santé sans intervention excessive.",
-   "public": "propriétaires de bassins extérieurs et passionnés de poissons d'eau froide",
+   "titre": "Guide saisonnier d'hivernage sécurisé pour les bassins de jardin et poissons d'eau froide",
+   "type": "section",
+   "but": "Fournir des recommandations pratiques et validées par des vétérinaires pour protéger les poissons de bassin et la faune associée contre les fortes gelées hivernales.",
+   "public": "propriétaires de bassins de jardin et aquariophiles d'eau froide",
    "effort": "moyen",
-   "risque": "Des conseils inadaptés en cas de gel sévère pourraient nuire aux poissons, d'où la nécessité de rester très prudent sur la gestion de la surface gelée.",
-   "inedite": true,
-   "sites_visites": [
-    "https://www.fhl.fr",
-    "https://www.aquabase.org",
-    "https://www.fishipedia.fr"
-   ],
-   "inspiration": "La saison hivernale actuelle et la nécessité d'informer sur la gestion des températures basses pour les animaux en bassin.",
+   "risque": "Un mauvais conseil sur l'utilisation des cloches anti-gel ou le nourrissage hivernal pourrait nuire au métabolisme des poissons.",
+   "inedite": false,
+   "inspiration": "Consultation des tendances saisonnières en aquariophilie extérieure pour la période de décembre.",
    "id": "ideateur-tendances-1",
    "auteur": "Idéateur Tendances"
   },
   {
-   "titre": "Fiches pratiques sur l'enrichissement du milieu pour les nouveaux animaux de compagnie",
-   "type": "fiches",
-   "but": "Proposer des fiches dédiées aux accessoires d'enrichissement comportemental pour lutter contre l'ennui des mammifères et oiseaux maintenus en captivité.",
-   "public": "propriétaires de NAC soucieux du bien-être psychologique de leurs animaux",
+   "titre": "Module interactif d'évaluation de la compatibilité des espèces en aquarium communautaire",
+   "type": "fonction",
+   "but": "Aider les aquariophiles à vérifier instantanément la cohabitation entre différents poissons, invertébrés et plantes selon les paramètres de l'eau.",
+   "public": "débutants et passionnés d'aquariophilie",
    "effort": "gros",
-   "risque": "Risque de recommander des jouets non sécurisés si la sélection des matériaux n'est pas rigoureusement validée.",
+   "risque": "Une base de données incomplète pourrait induire en erreur sur la prédation ou les exigences de maintenance des espèces.",
    "inedite": false,
+   "inspiration": "Outils de simulation de biotope fréquemment demandés sur les forums spécialisés.",
    "id": "ideateur-tendances-2",
    "auteur": "Idéateur Tendances"
   },
   {
-   "titre": "Section dédiée à la prévention des intoxications par les plantes d'intérieur",
-   "type": "section",
-   "but": "Informer clairement les adoptants de NAC sur les risques toxiques de certaines plantes domestiques courantes vis-à-vis des animaux en liberté dans l'habitat.",
-   "public": "propriétaires d'animaux en liberté dans la maison (rongeurs, oiseaux)",
+   "titre": "Fiches pratiques sur l'enrichissement environnemental des petits mammifères nocturnes en captivité",
+   "type": "fiches",
+   "but": "Proposer des solutions concrètes pour stimuler l'activité cognitive et physique des NAC nocturnes (comme certains rongeurs) en respectant leur rythme biologique.",
+   "public": "propriétaires de nouveaux animaux de compagnie et soigneurs",
    "effort": "moyen",
-   "risque": "Une omission dans la liste des plantes dangereuses pourrait induire un faux sentiment de sécurité.",
-   "inedite": false,
+   "risque": "Proposer des accessoires inadaptés qui risqueraient de blesser l'animal ou de perturber son sommeil diurne.",
+   "inedite": true,
+   "sites_visites": [
+    "https://www.lamap.fr",
+    "https://vetofish.com",
+    "https://www.animaux-exotiques.fr"
+   ],
+   "inspiration": "Observation des besoins croissants en bien-être comportemental spécifique aux espèces nocturnes.",
    "id": "ideateur-tendances-3",
    "auteur": "Idéateur Tendances"
   },
   {
-   "id": "pheme-1-11",
-   "titre": "Renforcement de la vérification préalable des sources avant rédaction",
+   "titre": "Refonte ergonomique de l'index des plantes d'aquarium et paludarium selon l'éclairage requis",
    "type": "amelioration",
-   "but": "Ces idées proposent d'instaurer une validation plus stricte des données bibliographiques et factuelles avant de lancer la rédaction d'une fiche, afin d'éviter les abandons en fin de chaîne (comme pour Badis badis) et de garantir que chaque information est appuyée par une source fiable.",
+   "but": "Classer clairement le catalogue végétal de Nacpedia par intensité lumineuse et besoins en CO2 pour guider les choix des aquariophiles.",
+   "public": "visiteurs et aquariophiles de Nacpedia",
+   "effort": "petit",
+   "risque": "Erreur de classification des espèces végétales entraînant des échecs de maintenance en bac.",
+   "inedite": false,
+   "inspiration": "Analyse de la répartition des fiches plantes existantes dans l'encyclopédie.",
+   "id": "ideateur-tendances-4",
+   "auteur": "Idéateur Tendances"
+  },
+  {
+   "id": "pheme-1-12",
+   "titre": "Amélioration du suivi de production des fiches",
+   "type": "amelioration",
+   "but": "Cette proposition vise à renforcer la coordination entre la planification et la génération effective des fiches pour assurer un flux régulier de publications sur Nacpedia, suite à un constat d'inactivité de production.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Avocat du diable",
-    "Rédacteur",
-    "Évaluateur"
+    "Planificateur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-4",
-     "auteur": "Évaluateur",
-     "titre": "Renforcement des critères de sélection des fiches aquariophiles",
-     "texte": "Le compte rendu de la nuit indique l'abandon de la fiche sur Badis badis suite à des informations manquantes lors du contrôle. Pour éviter ces échecs de production et garantir la rigueur encyclopédique, cette amélioration propose d'exiger une validation préalable plus stricte des données bibliographiques avant la mise en rédaction."
-    },
-    {
-     "id": "pheme-2026-S51-5",
-     "auteur": "Rédacteur",
-     "titre": "Renforcement de la rigueur sur l'utilisation des faits",
-     "texte": "Le compte rendu de la dernière nuit indique l'abandon de la fiche Badis badis par les contrôleurs en raison d'informations manquantes. Pour éviter de nouveaux échecs de rédaction, je propose de renforcer la vérification systématique de chaque sous-champ et de son appui factuel avant validation, garantissant ainsi que chaque donnée chiffrée ou comportementale est strictement appuyée par un fait de la source principale."
-    },
-    {
-     "id": "pheme-2026-S51-10",
-     "auteur": "Avocat du diable",
-     "titre": "Vérification préalable des sources avant rédaction de fiche",
-     "texte": "Le compte rendu signale l'abandon de la fiche Badis badis par les contrôleurs en raison d'informations manquantes, ce qui a consommé des ressources inutiles. Je propose d'instaurer une vérification automatique et stricte du dossier de sources avant d'engager la rédaction d'une fiche. Cela évitera le blocage en fin de chaîne, le gaspillage de requêtes et garantira que seules les espèces suffisamment documentées entrent en production."
+     "id": "pheme-2026-S52-2",
+     "auteur": "Planificateur",
+     "titre": "Amélioration du suivi de production des fiches",
+     "texte": "Le compte rendu de la dernière nuit montre qu'aucun brouillon n'était prêt à publier pour IRIS et que la production est restée à zéro minute active, ce qui indique un possible décalage dans la planification des tâches de rédaction. Cette amélioration vise à renforcer la coordination entre les étapes de planification de CHRONOS et la génération effective des fiches pour garantir un flux régulier de publications sur Nacpedia."
     }
    ]
   },
   {
-   "id": "pheme-2-12",
-   "titre": "Recherche de nouvelles sources pour compléter les fiches incomplètes",
+   "id": "pheme-2-13",
+   "titre": "Optimisation de la sélection des images pour la rentrée",
    "type": "amelioration",
-   "but": "L'idée suggère de trouver des sites sérieux, lisibles par les robots, pour combler les champs « Non précisé » sur plusieurs fiches (zone de nage, sociabilité, taille de groupe, biotope, taille adulte, dimorphisme sexuel, température, pH), puis de les faire admettre comme sources officielles avant de relancer la complétion.",
+   "but": "Cette mesure cherche à affiner la détection des filigranes et des images générées par IA afin de garantir que seules les photos conformes aux standards de Nacpedia soient intégrées.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Chercheur-Veilleur"
+    "Photographe"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-1",
-     "auteur": "Chercheur-Veilleur",
-     "titre": "Trouver de nouveaux sites sérieux pour compléter 2 fiche(s)",
-     "texte": "Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : caracteristiques.zoneDeNage (2 fiche(s)), comportement.sociabilite (2 fiche(s)), comportement.tailleGroupe (2 fiche(s)), origine.biotope (1 fiche(s)), caracteristiques.tailleAdulte (1 fiche(s)), caracteristiques.dimorphismeSexuel (1 fiche(s)), parametresEau.temperature (1 fiche(s)), parametresEau.pH (1 fiche(s)). Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme sources, puis relancer ces fiches pour les compléter."
+     "id": "pheme-2026-S52-3",
+     "auteur": "Photographe",
+     "titre": "Optimisation de la sélection des images pour la rentrée",
+     "texte": "Le compte rendu de la dernière nuit montre une activité stable sans brouillon en attente, ce qui nous laisse l'opportunité d'améliorer la qualité de notre processus de notation photographique. Cette mesure vise à affiner la détection des filigranes et des images générées par IA pour garantir que seules les photos aux standards rigoureux de Nacpedia soient intégrées."
     }
    ]
   },
   {
-   "id": "pheme-3-13",
-   "titre": "Alignement géométrique des icônes isolées pour cohérence visuelle",
+   "id": "pheme-3-14",
+   "titre": "Transition fluide et sécurisée des panneaux et accordéons",
    "type": "amelioration",
-   "but": "Cette amélioration vise à formaliser l'alignement strict des icônes seules (centrées en carré) sur l'ensemble des pages, pour assurer une ergonomie irréprochable sur mobile et PC, en modes clair et sombre.",
+   "but": "Cette idée formalise le comportement des panneaux, menus déroulants et accordéons avec des transitions localisées pour améliorer l'expérience utilisateur tout en respectant les préférences de réduction des animations.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Designer"
+    "Animateur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-8",
-     "auteur": "Designer",
-     "titre": "Renforcement de la cohérence visuelle des boutons d'icônes isolées",
-     "texte": "Le compte rendu montre que nos agents fonctionnent bien et que les requêtes restent stables sous le budget fixé. Pour parfaire la conformité avec la compétence de contenu visuel sérieux (règle 2 : icône seule centrée en carré), cette amélioration formalise l'application stricte de l'alignement géométrique des icônes isolées sur l'ensemble des pages, garantissant une ergonomie irréprochable sur mobile comme sur PC, en mode clair et sombre."
+     "id": "pheme-2026-S52-5",
+     "auteur": "Animateur",
+     "titre": "Transition fluide et sécurisée des panneaux et accordéons",
+     "texte": "Le compte rendu montre un bon déroulement des tâches sans incident majeur. Afin d'améliorer l'expérience utilisateur et de respecter rigoureusement la règle du contenu visuel sérieux (transition localisée de 150 à 250 ms pour les panneaux, menus déroulants et accordéons), cette proposition formalise le comportement de ces éléments pour éviter toute apparition ou disparition brutale, tout en respectant strictement les préférences de réduction des animations."
     }
    ]
   },
   {
-   "id": "pheme-4-14",
-   "titre": "Journal de suivi des fiches suspendues sur GitHub Discussions",
+   "id": "pheme-4-15",
+   "titre": "Renforcement de la robustesse des fiches NAC",
    "type": "amelioration",
-   "but": "L'idée propose de publier un récapitulatif des fiches abandonnées (ex. Badis badis) dans les Discussions GitHub pour informer le public et orienter les recherches documentaires, tout en garantissant l'exactitude des futures fiches.",
+   "but": "Cette proposition suggère d'intensifier les contrôles de détection d'anomalies sur les fiches avant leur validation définitive afin de réduire les frictions éditoriales et d'éviter la publication de données non vérifiées.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Chargé de com"
+    "Détecteur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S51-11",
-     "auteur": "Chargé de com",
-     "titre": "Journal de suivi des fiches suspendues sur GitHub Discussions",
-     "texte": "Le compte rendu de la dernière nuit montre l'abandon de la fiche Badis badis par manque d'informations vérifiables. Cette idée propose de publier un récapitulatif des fiches suspendues dans les Discussions du dépôt GitHub pour informer le public et orienter les recherches documentaires. Cela permettra d'impliquer la communauté tout en garantissant l'exactitude des futures fiches."
+     "id": "pheme-2026-S52-7",
+     "auteur": "Détecteur",
+     "titre": "Renforcement de la robustesse des fiches NAC",
+     "texte": "Le compte rendu de la dernière nuit montre de nombreux refus d'idées d'agents (Chercheur-Veilleur, Évaluateur, Extracteur, Rédacteur, Architecte), ce qui indique une friction dans le processus de validation éditoriale. Pour améliorer la qualité globale et éviter la publication de données non vérifiées, nous proposons d'intensifier la rigueur des contrôles de détection d'anomalies sur les fiches avant leur validation définitive."
     }
    ]
   }
  ],
  "objections": {
-  "Calculateur de volume et de population pour aquariums communautaires": "Un outil de calcul automatisé de population sans validation vétérinaire stricte des coefficients de cohabitation risque d'induire en erreur les débutants et de provoquer des surpopulations délétères pour le bien-être animal.",
-  "Parcours débutant interactif pour les nouveaux adoptants de NAC": "Un parcours d'initiation généraliste sur les NAC présente un coût de maintenance élevé pour s'aligner en continu sur les évolutions réglementaires et sanitaires de chaque espèce.",
-  "Générateur de fiches de maintenance imprimables pour terrariums et aquariums": "La distribution de fiches imprimables crée un risque critique de persistance d'informations obsolètes ou erronées hors de l'encyclopédie en ligne.",
-  "Guide saisonnier de l'hivernage des bassins de jardin et des poissons rouges": "Des recommandations sur la gestion thermique des bassins en cas de gel sévère engagent la responsabilité du site sur la survie des animaux en l'absence de sources académiques unanimes.",
-  "Fiches pratiques sur l'enrichissement du milieu pour les nouveaux animaux de compagnie": "L'absence de validation rigoureuse des matériaux recommandés pour les jouets et accessoires expose les animaux à des risques d'ingestion ou de blessure.",
-  "Section dédiée à la prévention des intoxications par les plantes d'intérieur": "Une liste incomplète de plantes toxiques pour les NAC crée un faux sentiment de sécurité chez les propriétaires et met directement en danger la santé des animaux en liberté.",
-  "Renforcement de la vérification préalable des sources avant rédaction": "Exiger une validation bibliographique exhaustive en amont sans clarifier les critères stricts de recevabilité des sources risque de bloquer définitivement la production de nouvelles fiches.",
-  "Recherche de nouvelles sources pour compléter les fiches incomplètes": "L'admission de nouveaux sites de sources externes sans vérification formelle de leur conformité aux exigences de fiabilité de rang A compromet l'intégrité scientifique de l'encyclopédie.",
-  "Alignement géométrique des icônes isolées pour cohérence visuelle": "Cette optimisation esthétique mineure représente un coût de maintenance technique disproportionné au regard des objectifs fondamentaux de fiabilité et de bien-être animal du site.",
-  "Journal de suivi des fiches suspendues sur GitHub Discussions": "Publier le suivi des fiches abandonnées sur une plateforme externe disperse l'audience et complexifie le suivi de la transparence éditoriale pour les visiteurs de Nacpedia."
+  "Calculateur interactif de volume et de compatibilité pour aquariums communautaires": "Ce module représente un coût de maintenance et de calcul important pour s'assurer que les interactions complexes entre espèces ne génèrent pas de conseils erronés préjudiciables aux poissons.",
+  "L'espèce du mois : focus approfondi sur un NAC méconnu": "Cette section risque d'encourager des achats impulsifs de NAC si les contraintes de maintenance ne sont pas exposées de manière parfaitement rigoureuse.",
+  "Parcours débutant pas à pas pour l'installation d'un terrarium": "Une mauvaise interprétation des consignes de température par un débutant mettrait immédiatement en péril la santé des reptiles et amphibiens.",
+  "Guide saisonnier d'hivernage sécurisé pour les bassins de jardin et poissons d'eau froide": "Un conseil imprécis sur l'utilisation des cloches anti-gel en hiver pourrait entraîner des concentrations fatales de gaz toxiques pour les poissons de bassin.",
+  "Module interactif d'évaluation de la compatibilité des espèces en aquarium communautaire": "Il s'agit d'un doublon presque parfait avec la première proposition de calculateur, ce qui engendre un double travail de maintenance pour une fonctionnalité similaire.",
+  "Fiches pratiques sur l'enrichissement environnemental des petits mammifères nocturnes en captivité": "Proposer des accessoires inadaptés à ces espèces nocturnes risquerait de perturber gravement leur rythme biologique et de causer des blessures.",
+  "Refonte ergonomique de l'index des plantes d'aquarium et paludarium selon l'éclairage requis": "Une erreur de classification des besoins en lumière ou en CO2 dans l'index conduira directement à la dépérissement des plantes en aquarium.",
+  "Amélioration du suivi de production des fiches": "Cette idée ne concerne pas directement le bien-être animal ou la fiabilité des données encyclopédiques, s'écartant ainsi des objectifs constitutionnels du site.",
+  "Optimisation de la sélection des images pour la rentrée": "L'objectif d'optimisation des images ne présente pas de lien direct mesurable avec l'amélioration de la fiabilité scientifique ou du bien-être des NAC.",
+  "Renforcement de la robustesse des fiches NAC": "Intensifier les contrôles sans préciser de critères objectivables risque de bloquer la production sans garantir une meilleure source scientifique de rang A."
  },
  "resultats": [
   {
    "id": "ideateur-formats-1",
-   "titre": "Calculateur de volume et de population pour aquariums communautaires",
+   "titre": "Calculateur interactif de volume et de compatibilité pour aquariums communautaires",
    "retenue": false,
-   "score": 32.0,
+   "score": 0,
    "elimine_par": [],
    "manquants": [
     "Analyste",
-    "Avocat du diable",
-    "Gardien bien-être",
-    "Chargé de com"
-   ],
-   "exclus": [],
-   "reportee": true
-  },
-  {
-   "id": "ideateur-tendances-1",
-   "titre": "Guide saisonnier de l'hivernage des bassins de jardin et des poissons rouges",
-   "retenue": false,
-   "score": 32.0,
-   "elimine_par": [],
-   "manquants": [
-    "Analyste",
-    "Avocat du diable",
-    "Gardien bien-être",
-    "Chargé de com"
-   ],
-   "exclus": [],
-   "reportee": true
-  },
-  {
-   "id": "ideateur-tendances-3",
-   "titre": "Section dédiée à la prévention des intoxications par les plantes d'intérieur",
-   "retenue": false,
-   "score": 30.0,
-   "elimine_par": [],
-   "manquants": [
-    "Analyste",
+    "Stratège",
     "Avocat du diable",
     "Gardien bien-être",
     "Chargé de com"
@@ -294,74 +263,29 @@
   },
   {
    "id": "ideateur-formats-2",
-   "titre": "Parcours débutant interactif pour les nouveaux adoptants de NAC",
+   "titre": "L'espèce du mois : focus approfondi sur un NAC méconnu",
    "retenue": false,
-   "score": 27.0,
+   "score": 0,
    "elimine_par": [],
    "manquants": [
     "Analyste",
+    "Stratège",
     "Avocat du diable",
     "Gardien bien-être",
     "Chargé de com"
    ],
    "exclus": [],
-   "reportee": true
-  },
-  {
-   "id": "pheme-1-11",
-   "titre": "Renforcement de la vérification préalable des sources avant rédaction",
-   "retenue": false,
-   "score": 27.0,
-   "elimine_par": [],
-   "manquants": [
-    "Analyste",
-    "Gardien bien-être",
-    "Chargé de com"
-   ],
-   "exclus": [
-    "Avocat du diable"
-   ],
-   "reportee": true
-  },
-  {
-   "id": "pheme-2-12",
-   "titre": "Recherche de nouvelles sources pour compléter les fiches incomplètes",
-   "retenue": false,
-   "score": 27.0,
-   "elimine_par": [],
-   "manquants": [
-    "Analyste",
-    "Avocat du diable",
-    "Gardien bien-être",
-    "Chargé de com"
-   ],
-   "exclus": [],
-   "reportee": true
-  },
-  {
-   "id": "pheme-4-14",
-   "titre": "Journal de suivi des fiches suspendues sur GitHub Discussions",
-   "retenue": false,
-   "score": 27.0,
-   "elimine_par": [],
-   "manquants": [
-    "Analyste",
-    "Avocat du diable",
-    "Gardien bien-être"
-   ],
-   "exclus": [
-    "Chargé de com"
-   ],
    "reportee": true
   },
   {
    "id": "ideateur-formats-3",
-   "titre": "Générateur de fiches de maintenance imprimables pour terrariums et aquariums",
+   "titre": "Parcours débutant pas à pas pour l'installation d'un terrarium",
    "retenue": false,
-   "score": 26.0,
+   "score": 0,
    "elimine_par": [],
    "manquants": [
     "Analyste",
+    "Stratège",
     "Avocat du diable",
     "Gardien bien-être",
     "Chargé de com"
@@ -370,13 +294,14 @@
    "reportee": true
   },
   {
-   "id": "pheme-3-13",
-   "titre": "Alignement géométrique des icônes isolées pour cohérence visuelle",
+   "id": "ideateur-tendances-1",
+   "titre": "Guide saisonnier d'hivernage sécurisé pour les bassins de jardin et poissons d'eau froide",
    "retenue": false,
-   "score": 23.0,
+   "score": 0,
    "elimine_par": [],
    "manquants": [
     "Analyste",
+    "Stratège",
     "Avocat du diable",
     "Gardien bien-être",
     "Chargé de com"
@@ -386,12 +311,93 @@
   },
   {
    "id": "ideateur-tendances-2",
-   "titre": "Fiches pratiques sur l'enrichissement du milieu pour les nouveaux animaux de compagnie",
+   "titre": "Module interactif d'évaluation de la compatibilité des espèces en aquarium communautaire",
    "retenue": false,
-   "score": 19.0,
+   "score": 0,
    "elimine_par": [],
    "manquants": [
     "Analyste",
+    "Stratège",
+    "Avocat du diable",
+    "Gardien bien-être",
+    "Chargé de com"
+   ],
+   "exclus": [],
+   "reportee": true
+  },
+  {
+   "id": "ideateur-tendances-3",
+   "titre": "Fiches pratiques sur l'enrichissement environnemental des petits mammifères nocturnes en captivité",
+   "retenue": false,
+   "score": 0,
+   "elimine_par": [],
+   "manquants": [
+    "Analyste",
+    "Stratège",
+    "Avocat du diable",
+    "Gardien bien-être",
+    "Chargé de com"
+   ],
+   "exclus": [],
+   "reportee": true
+  },
+  {
+   "id": "ideateur-tendances-4",
+   "titre": "Refonte ergonomique de l'index des plantes d'aquarium et paludarium selon l'éclairage requis",
+   "retenue": false,
+   "score": 0,
+   "elimine_par": [],
+   "manquants": [
+    "Analyste",
+    "Stratège",
+    "Avocat du diable",
+    "Gardien bien-être",
+    "Chargé de com"
+   ],
+   "exclus": [],
+   "reportee": true
+  },
+  {
+   "id": "pheme-1-12",
+   "titre": "Amélioration du suivi de production des fiches",
+   "retenue": false,
+   "score": 0,
+   "elimine_par": [],
+   "manquants": [
+    "Analyste",
+    "Stratège",
+    "Avocat du diable",
+    "Gardien bien-être",
+    "Chargé de com"
+   ],
+   "exclus": [],
+   "reportee": true
+  },
+  {
+   "id": "pheme-2-13",
+   "titre": "Optimisation de la sélection des images pour la rentrée",
+   "retenue": false,
+   "score": 0,
+   "elimine_par": [],
+   "manquants": [
+    "Analyste",
+    "Stratège",
+    "Avocat du diable",
+    "Gardien bien-être",
+    "Chargé de com"
+   ],
+   "exclus": [],
+   "reportee": true
+  },
+  {
+   "id": "pheme-4-15",
+   "titre": "Renforcement de la robustesse des fiches NAC",
+   "retenue": false,
+   "score": 0,
+   "elimine_par": [],
+   "manquants": [
+    "Analyste",
+    "Stratège",
     "Avocat du diable",
     "Gardien bien-être",
     "Chargé de com"
@@ -400,6 +406,21 @@
    "reportee": true
   }
  ],
- "compte_rendu": "Le conseil de Nacpedia s'est réuni pour examiner les propositions de projets, d'outils et d'améliorations éditoriales. Aucune proposition n'a été retenue lors de cette session, les scores étant jugés insuffisants ou nécessitant des reports pour approfondissement. Les projets d'outils interactifs comme le calculateur de volume pour aquariums et le guide d'hivernage des bassins ont obtenu les scores les plus élevés avec 32 points, suivis de près par la prévention des intoxications par les plantes à 30 points. Cependant, l'Avocat du diable a soulevé des objections majeures concernant le bien-être animal et la responsabilité du site, notamment sur les risques de surpopulation aquatique non validée, la gestion thermique incertaine des bassins, ou encore les dangers des listes incomplètes de plantes toxiques pour les animaux en liberté. Les autres propositions, qu'il s'agisse de parcours débutants, de fiches imprimables ou d'ajustements esthétiques et de suivi, ont également été reportées en raison des risques d'obsolescence de l'information, de coûts de maintenance disproportionnés ou d'exigences bibliographiques trop bloquantes. Aucun membre du conseil n'a été signalé absent lors de ces délibérations. Les propositions reportées seront réanalysées lors de prochaines sessions dès que les garanties de fiabilité et de sécurité pour les animaux seront réunies.",
+ "votes_refuses": [
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté",
+  "Stratège : un « non » aux règles d'or doit être argumenté"
+ ],
+ "absents": [
+  "MOMOS (vote) : MOMOS : réponse non conforme après 3 essais : JSON illisible : Expecting ',' delimiter: line 1 column 261 (char 260)"
+ ],
+ "compte_rendu": "Le conseil de Nacpedia s'est réuni pour examiner diverses propositions de contenus, de calculateurs et d'améliorations internes. En raison de l'absence de plusieurs membres clés (Analyste, Stratège, Avocat du diable, Gardien bien-être, Chargé de com) et d'un dysfonctionnement technique lors du vote de MOMOS, l'ensemble des dix propositions présentées a obtenu un score de zéro et a été reporté à une session ultérieure. Aucune idée n'a donc été retenue ni éliminée définitivement pour le moment. L'Avocat du diable a toutefois soulevé des points de vigilance importants pour l'avenir : les calculateurs d'aquariophilie et les guides de terrariophilie devront faire l'objet d'un contrôle rigoureux pour éviter tout conseil erroné qui pourrait mettre en péril la santé des animaux. De même, les fiches sur les NAC méconnus ou les petits mammifères nocturnes devront impérativement encadrer les conditions de maintenance pour prévenir les achats impulsifs ou les risques de blessures. Le bien-être animal demeurant notre priorité absolue, ces aspects seront réévalués dès que le quorum sera atteint et que tous les conseillers pourront participer pleinement aux délibérations.",
  "etat": "tenue"
 }
