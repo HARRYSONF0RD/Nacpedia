@@ -56,12 +56,13 @@ Puis ouvrir http://localhost:8000.
 <!-- nacpedia:debut (bloc écrit par outils/com.py) -->
 **Nacpedia compte 352 fiches** (10 amphibiens, 10 invertebres, 1 mammiferes, 20 oiseaux, 113 plantes, 187 poisson, 11 terrarium).
 
-Nacpedia poursuit l'amélioration de son site et de ses fiches. Les dernières mises à jour concernent notamment la nouvelle page de la carte du site et son ergonomie sur différents écrans, l'intégration d'une nouvelle photo pour le Gecko léopard, ainsi que l'adoption de la licence libre CC BY-SA 4.0 pour les textes des fiches.
+Cette mise à jour du README intègre les nouveautés concernant la carte du site, l'affichage sur téléphone, ainsi que les informations sur les licences et fiches de Nacpedia.
 
 Dernières nouveautés :
-- Ajout de la page « La carte du site » pour visualiser l'architecture du code et les liens entre les fichiers. (version 1.17.0, 2026-12-14)
-- Mise à jour de la photo principale de la fiche du Gecko léopard avec une licence vérifiée. (version 1.16.2, 2026-12-14)
-- Application de la licence libre CC BY-SA 4.0 aux textes des fiches de Nacpedia. (version 1.16.1, 2026-12-13)
+- Carte du site : la liste « Tous les liens entre les blocs » s'ouvre et se ferme en douceur, et sa petite flèche pivote. (version 1.17.5, 2026-12-15)
+- La carte du site se lit maintenant par étages, avec des tuiles aux couleurs du site et un panneau d'accueil à côté de la carte. (version 1.17.2, 2026-12-15)
+- Page « Comment fonctionne Nacpedia » corrigée pour dire exactement ce qui existe : 35 agents IA (et non 26). (version 1.16.3, 2026-12-14)
+- Les textes des fiches de Nacpedia sont désormais sous licence libre CC BY-SA 4.0. (version 1.16.1, 2026-12-13)
 
 [Voir le site](https://harrysonf0rd.github.io/Nacpedia/)
 

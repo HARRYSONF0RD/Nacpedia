@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26",
+ "mis_a_jour": "2026-12-27",
  "agents": [
   {
    "nom": "CLIO",
@@ -985,15 +985,15 @@
    "nom": "HERMÈS",
    "role": "Chargé de communication",
    "groupe": "Communiquer",
-   "taches": 11,
-   "reussies": 7,
+   "taches": 13,
+   "reussies": 9,
    "moteurs": [
+    "gemini",
     "gemini-31-lite",
     "cf-mistral",
-    "gemini",
     "gemini-36-flash"
    ],
-   "derniere": "2026-12-26",
+   "derniere": "2026-12-27",
    "actions": []
   },
   {
