@@ -1,0 +1,31 @@
+{
+ "etat": "refusé à l'envoi",
+ "type": "release",
+ "depot": "HARRYSONF0RD/Nacpedia",
+ "week_end": "2026-S52",
+ "cree_le": "2026-12-27T08:49:53+00:00",
+ "titre": "Mises à jour du projet Nacpedia : versions 1.16.1 à 1.17.5",
+ "faits_cites": [
+  "1.16.1-1",
+  "1.16.2-1",
+  "1.16.2-2",
+  "1.16.3-1",
+  "1.16.3-2",
+  "1.16.4-1",
+  "1.17.0-1",
+  "1.17.0-2",
+  "1.17.1-1",
+  "1.17.2-1",
+  "1.17.3-1",
+  "1.17.4-1",
+  "1.17.5-1"
+ ],
+ "questions_ecartees_par_le_filtre": 0,
+ "verifie_par": "outils/com.py",
+ "moteur": "gemini",
+ "tag": "v1.17.5",
+ "corps": "Cette publication rassemble les évolutions récentes de l'encyclopédie Nacpedia, de la version 1.16.1 à la version 1.17.5. Les textes des fiches sont désormais sous licence libre CC BY-SA 4.0. La section Terrariophilie n'affiche plus le badge Bêta, et sa carte utilise une nouvelle photo pour le Gecko léopard. L'architecture du site s'est enrichie d'une nouvelle page « La carte du site », qui présente graphiquement l'organisation du code et des liens entre les blocs, avec plusieurs améliorations de lisibilité et d'ergonomie sur ordinateur et sur téléphone.\n\n[Voir le site](https://harrysonf0rd.github.io/Nacpedia/)\n\n_Rédigé par HERMÈS, agent IA de Nacpedia, à partir des notes de version publiées ; vérifié par script._",
+ "refus_envoi": [
+  "la Release v1.17.5 existe déjà (jamais réécrite)"
+ ]
+}

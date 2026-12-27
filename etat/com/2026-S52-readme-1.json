@@ -1,0 +1,27 @@
+{
+ "etat": "envoyé (README, commit du flux)",
+ "type": "readme",
+ "depot": "HARRYSONF0RD/Nacpedia",
+ "week_end": "2026-S52",
+ "cree_le": "2026-12-27T08:49:43+00:00",
+ "titre": "Mises à jour de la documentation et du README",
+ "faits_cites": [
+  "1.16.1-1",
+  "1.16.2-1",
+  "1.16.2-2",
+  "1.16.3-1",
+  "1.16.3-2",
+  "1.16.4-1",
+  "1.17.0-1",
+  "1.17.0-2",
+  "1.17.1-1",
+  "1.17.2-1",
+  "1.17.3-1",
+  "1.17.4-1",
+  "1.17.5-1"
+ ],
+ "questions_ecartees_par_le_filtre": 0,
+ "verifie_par": "outils/com.py",
+ "moteur": "gemini",
+ "bloc_readme": "<!-- nacpedia:debut (bloc écrit par outils/com.py) -->\n**Nacpedia compte 352 fiches** (10 amphibiens, 10 invertebres, 1 mammiferes, 20 oiseaux, 113 plantes, 187 poisson, 11 terrarium).\n\nCette mise à jour du README intègre les nouveautés concernant la carte du site, l'affichage sur téléphone, ainsi que les informations sur les licences et fiches de Nacpedia.\n\nDernières nouveautés :\n- Carte du site : la liste « Tous les liens entre les blocs » s'ouvre et se ferme en douceur, et sa petite flèche pivote. (version 1.17.5, 2026-12-15)\n- La carte du site se lit maintenant par étages, avec des tuiles aux couleurs du site et un panneau d'accueil à côté de la carte. (version 1.17.2, 2026-12-15)\n- Page « Comment fonctionne Nacpedia » corrigée pour dire exactement ce qui existe : 35 agents IA (et non 26). (version 1.16.3, 2026-12-14)\n- Les textes des fiches de Nacpedia sont désormais sous licence libre CC BY-SA 4.0. (version 1.16.1, 2026-12-13)\n\n[Voir le site](https://harrysonf0rd.github.io/Nacpedia/)\n\n_Rédigé par HERMÈS, agent IA de Nacpedia, à partir des notes de version publiées ; vérifié par script._\n<!-- nacpedia:fin -->"
+}
