@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21T07:51:24+00:00",
- "semaine": "2026-S52",
+ "date": "2026-12-28T08:50:13+00:00",
+ "semaine": "2026-S53",
  "contenu": {
   "total": 352,
   "par_fichier": {
@@ -22,9 +22,7 @@
   "ouvertes_par_etiquette": {
    "compte-rendu": 1
   },
-  "recues_cette_semaine": {
-   "compte-rendu": 2
-  }
+  "recues_cette_semaine": {}
  },
  "visites_du_depot": "indisponible",
  "visites_du_site": "indisponible : aucune mesure d'audience installée (à décider par le fondateur)"
