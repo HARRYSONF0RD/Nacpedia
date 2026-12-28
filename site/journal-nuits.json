@@ -4,6 +4,20 @@
   {
    "date": "2026-12-28",
    "jour": "lundi",
+   "programme": "jeudi",
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 64,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Chaîne d'une fiche : Badis badis : attente (photos)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "jour": "lundi",
    "programme": null,
    "essai": false,
    "etat": "terminée",
