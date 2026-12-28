@@ -1,0 +1,292 @@
+{
+ "nom": "Badis",
+ "nomScientifique": "Badis badis",
+ "niveauDifficulte": "Expert",
+ "filtres": [
+  "Solitaire",
+  "Fond",
+  "Carnivore"
+ ],
+ "origine": {
+  "region": "Bassin du fleuve Gange en Inde, Bangladesh et Népal, depuis l'Himachal Pradesh jusqu'à l'estuaire, bassin du Mahanadi et basses plaines d'Assam près du Brahmapoutre",
+  "biotope": "Rivières, étangs, fossés et marécages."
+ },
+ "caracteristiques": {
+  "tailleAdulte": "Jusqu'à 7,1 cm (longueur totale)",
+  "esperanceDeVie": "Non précisé par les sources consultées.",
+  "zoneDeNage": "Mi-profondeur et à proximité du fond",
+  "dimorphismeSexuel": "Les mâles sont plus grands et plus colorés, affichant des nageoires bleues et des bandes verticales sombres lorsqu'ils affichent leur parade, avec un abdomen concave. Les femelles sont plus petites, moins colorées, sans pigmentation bleue dans les nageoires et possèdent un corps nettement plus court, plus rond et un abdomen convexe."
+ },
+ "parametresEau": {
+  "volumeMinimum": "50 litres pour un petit groupe",
+  "dimensionsBacMin": "Non précisé par les sources consultées.",
+  "temperature": "23 - 29 °C (dans la nature : 14 - 30 °C)",
+  "pH": "6,0 - 8,0",
+  "gh": "5 - 19",
+  "kh": "Non précisé par les sources consultées."
+ },
+ "comportement": {
+  "sociabilite": "Poisson lent, réservé et calme au tempérament territorial ; les mâles rivaux peuvent être assez agressifs les uns envers les autres dans des espaces confinés.",
+  "tailleGroupe": "Se rencontre solitairement ou en petits groupes.",
+  "cohabitation": "Non précisé par les sources consultées."
+ },
+ "amenagement": "Non précisé par les sources consultées.",
+ "alimentation": "Carnivore micropredateur se nourrissant de petits crustacés aquatiques, de vers, de larves d'insectes et d'autres zooplanctons. En aquarium, il accepte les aliments vivants ou congelés (artémias, daphnies, vers de sang, larves de moustique, ver de verre) et refuse souvent les aliments secs.",
+ "reproduction": "Espèce ovipare et pondeuse en grotte formant des liens de couple temporaires. Le couple s'accouple avec une étreinte et une danse spectaculaire pour pondre de 30 à 100 œufs. Le mâle garde les œufs et les jeunes nouvellement éclos dans la grotte.",
+ "sources": {
+  "informations": [
+   {
+    "id": "src-1",
+    "nomSite": "www.aquaristatlas.com",
+    "lien": "https://www.aquaristatlas.com/oddballs/badis-badis/",
+    "rang": "B",
+    "senat": [
+     {
+      "champ": "origine.biotope",
+      "issue": "fiable",
+      "votes": "2/3",
+      "date": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "src-2",
+    "nomSite": "www.seriouslyfish.com",
+    "lien": "https://www.seriouslyfish.com/species/badis-badis/",
+    "rang": "B",
+    "senat": [
+     {
+      "champ": "comportement.sociabilite",
+      "issue": "fiable",
+      "votes": "2/3",
+      "date": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "src-3",
+    "nomSite": "www.fishipedia.fr",
+    "lien": "https://www.fishipedia.fr/fr/poissons/badis-badis",
+    "rang": "B",
+    "senat": [
+     {
+      "champ": "caracteristiques.zoneDeNage",
+      "issue": "fiable",
+      "votes": "2/3",
+      "date": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "src-4",
+    "nomSite": "fr.wikipedia.org",
+    "lien": "https://fr.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "src-5",
+    "nomSite": "en.wikipedia.org",
+    "lien": "https://en.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "src-6",
+    "nomSite": "de.wikipedia.org",
+    "lien": "https://de.wikipedia.org/wiki/Badis_badis",
+    "rang": "B"
+   },
+   {
+    "id": "src-7",
+    "nomSite": "www.fishbase.se",
+    "lien": "https://www.fishbase.se/summary/Badis-badis.html",
+    "rang": "A"
+   },
+   {
+    "id": "src-8",
+    "nomSite": "speciesplus.net",
+    "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis",
+    "rang": "A"
+   },
+   {
+    "id": "src-9",
+    "nomSite": "legifrance.gouv.fr",
+    "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137",
+    "rang": "A"
+   },
+   {
+    "id": "src-10",
+    "nomSite": "eur-lex.europa.eu",
+    "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338",
+    "rang": "A"
+   },
+   {
+    "id": "src-11",
+    "nomSite": "eur-lex.europa.eu",
+    "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02016R1141-20250807",
+    "rang": "A"
+   },
+   {
+    "id": "src-12",
+    "nomSite": "api.gbif.org",
+    "lien": "https://api.gbif.org/v1/species/2389470",
+    "rang": "A"
+   }
+  ],
+  "photo": {
+   "auteur": "Kennyannydenny",
+   "licence": "CC BY-SA 3.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Blauwe_badis_(man).jpg",
+   "alt": "Badis badis mâle"
+  }
+ },
+ "preuves": {
+  "nom": [
+   "src-1",
+   "src-2",
+   "src-3",
+   "src-4",
+   "src-5",
+   "src-6"
+  ],
+  "niveauDifficulte": [
+   "src-2",
+   "src-3"
+  ],
+  "origine.region": [
+   "src-1",
+   "src-2",
+   "src-3",
+   "src-4",
+   "src-5",
+   "src-6",
+   "src-7"
+  ],
+  "origine.biotope": [
+   "src-1"
+  ],
+  "caracteristiques.tailleAdulte": [
+   "src-3",
+   "src-4",
+   "src-5",
+   "src-6",
+   "src-7"
+  ],
+  "caracteristiques.zoneDeNage": [
+   "src-3"
+  ],
+  "caracteristiques.dimorphismeSexuel": [
+   "src-1",
+   "src-2",
+   "src-4",
+   "src-5"
+  ],
+  "parametresEau.volumeMinimum": [
+   "src-1",
+   "src-3"
+  ],
+  "parametresEau.temperature": [
+   "src-1",
+   "src-3",
+   "src-4",
+   "src-7"
+  ],
+  "parametresEau.pH": [
+   "src-1",
+   "src-3",
+   "src-7"
+  ],
+  "parametresEau.gh": [
+   "src-1",
+   "src-3",
+   "src-7"
+  ],
+  "comportement.sociabilite": [
+   "src-2"
+  ],
+  "comportement.tailleGroupe": [
+   "src-1",
+   "src-3",
+   "src-6",
+   "src-7"
+  ],
+  "alimentation": [
+   "src-1",
+   "src-2",
+   "src-3",
+   "src-4",
+   "src-5",
+   "src-6",
+   "src-7"
+  ],
+  "reproduction": [
+   "src-1",
+   "src-2",
+   "src-3",
+   "src-6",
+   "src-7"
+  ],
+  "legalite": [
+   "src-8",
+   "src-9",
+   "src-10",
+   "src-11"
+  ],
+  "nomScientifique": [
+   "src-12"
+  ],
+  "accroche": [
+   "src-1",
+   "src-2",
+   "src-3"
+  ]
+ },
+ "redigePar": "conseil-ia",
+ "miseAJour": "2026-12-28",
+ "regne": "Animaux",
+ "type": "Poisson",
+ "milieu": "Eau douce",
+ "famille": "Badidae",
+ "genre": "Badis",
+ "legalite": {
+  "restrictions": [],
+  "france": {
+   "statut": "Libre",
+   "source": {
+    "nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
+    "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"
+   }
+  },
+  "cites": {
+   "annexe": "Non listée",
+   "annexeUE": "—",
+   "source": {
+    "nom": "Species+ (PNUE-WCMC et CITES) : espèce absente, donc non inscrite",
+    "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Badis%20badis"
+   }
+  },
+  "ailleurs": "Légale à notre connaissance dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes interdites (règlement (UE) n° 1143/2014, texte au 07/08/2025), non inscrite à la CITES ni aux annexes du règlement (CE) 338/97.",
+  "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
+  "avertissement": "Vérifié automatiquement : liste européenne des espèces exotiques envahissantes (texte au 07/08/2025), CITES et annexes du règlement (CE) 338/97 (Species+), arrêté français du 8 octobre 2018. Les interdictions propres à un autre pays, à une région ou à une commune ne sont pas recensées ici : se renseigner auprès des autorités avant d'acheter ou de transporter."
+ },
+ "accroche": "Le Badis badis est parfois vendu sous le nom de poisson caméléon pour sa capacité à changer rapidement de couleur. Cette espèce a tendance à facilement se stresser, un mal-être qui se caractérise par l'apparition de barres noires marquées sur l'ensemble de son corps.",
+ "image": "images/badis-badis.jpg",
+ "photosSecondaires": {
+  "gauche": {
+   "image": "images/badis-badis-2.jpg",
+   "legende": "Badis badis",
+   "auteur": "Sandipan Das",
+   "licence": "CC BY 4.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Badis_badis_151525080.jpg",
+   "alt": "Badis badis"
+  },
+  "droite": {
+   "image": "images/badis-badis-3.jpg",
+   "legende": "Badis badis femelle",
+   "auteur": "Kennyannydenny",
+   "licence": "CC BY-SA 3.0",
+   "lien": "https://commons.wikimedia.org/wiki/File:Blauwe_badis_(vrouw).jpg",
+   "alt": "Badis badis femelle"
+  }
+ },
+ "acces": "beta"
+}

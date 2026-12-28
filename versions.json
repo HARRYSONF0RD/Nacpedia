@@ -1,4 +1,11 @@
 [
+  {
+    "version": "1.19.0",
+    "date": "2026-12-28",
+    "items": [
+      { "pour": "public", "texte": "Nouvelle fiche en bêta, écrite et vérifiée par le gouvernement d'IA : Badis (Badis badis)." }
+    ]
+  },
   {"version": "1.18.0", "date": "2026-12-28", "items": [
     {"pour": "public", "texte": "« Comment ça marche », « Le travail des IA », « Nouveautés » et « La carte du site » ont maintenant les mêmes onglets, dans le même ordre : on passe de l'une à l'autre en un clic, et l'accueil n'a plus qu'une seule entrée."},
     {"pour": "public", "texte": "Chaque information n'est plus qu'à un seul endroit : le travail des nuits et de chaque IA est dans « Le travail des IA », les versions et les changements de règles dans « Nouveautés »."},
