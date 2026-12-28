@@ -61,6 +61,9 @@ def champs_refuses(raisons, fiche=None):
              or re.search(r"champ sans fait à l'appui : (\S+)", r)
              or re.search(r"\bI03 preuves\.([\w.]+)", r)
              or re.search(r"\bI04 preuves : aucune entrée pour « (alimentation) »", r))
+        a = re.match(r"(?:LYNCÉE|ASCLÉPIOS) : (\S+) \(", r) or re.match(r"ASCLÉPIOS \(script\) : (\S+) : ", r)
+        if not m and a and controleurs.localiser(fiche or {}, a.group(1)):
+            m = a  # alerte prouvée sur un champ de la fiche : réparable depuis le 2026-12-28
         if not m:
             return None, r
         refus.append(m.group(1))

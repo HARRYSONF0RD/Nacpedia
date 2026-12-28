@@ -23,6 +23,11 @@ class TestAnticipation(unittest.TestCase):
         b = {"fiche": FICHE, "fichier": "poisson", "raisons": ["LYNCÉE : filtres (ton) trop vendeur"]}
         self.assertTrue(a.simuler(b)[0].startswith("NON RÉPARABLE"))
 
+    def test_alerte_sur_un_champ_reparable(self):
+        fiche = {**FICHE, "amenagement": "10 gallons ou 50 litres"}
+        self.assertEqual(a.champs_refuses(["LYNCÉE : amenagement (contradiction) deux volumes"], fiche), (["amenagement"], None))
+        self.assertIsNone(a.champs_refuses(["ASCLÉPIOS : legalite (danger) x"], fiche)[0])
+
     def test_alimentation_reparee_par_fishbase(self):
         fait = {"id": "FB1", "champ": "alimentation", "rang": "A", "par_script": True, "valeur": "",
                 "extrait": "Feeds on worms, crustaceans and insects", "url": "https://www.fishbase.se/summary/Badis-badis.html"}

@@ -61,6 +61,30 @@ class TestSeance(unittest.TestCase):
             self.assertEqual(len(donnees["idees"]), len(pv["resultats"]))
             self.assertEqual(igph.verifier_journal(d), [])
 
+    def test_vote_par_titre(self):
+        """2026-12-28 : un votant qui cite le titre au lieu de l'identifiant vote quand même ; un nom inconnu est noté."""
+        idees_ = [{"id": "a-1", "titre": "Comparateur d'espèces"}, {"id": "a-2", "titre": "Doublon"}, {"id": "a-3", "titre": "doublon"}]
+        self.assertEqual(seance.reconnaitre("A-1", idees_), "a-1")
+        self.assertEqual(seance.reconnaitre("« comparateur  d'espèces »", idees_), "a-1")
+        self.assertIsNone(seance.reconnaitre("Doublon", idees_))
+        self.assertIsNone(seance.reconnaitre("autre", idees_))
+        base = faux_demander([])
+
+        def par_titre(messages, **k):
+            r = base(messages, **k)
+            sortie = json.loads(r["texte"])
+            if "votes" in sortie:
+                donnees = json.loads(messages[1]["content"].split("\n", 1)[1].rsplit("\n", 1)[0])
+                titres = {i["id"]: i["titre"] for i in donnees["idees"]}
+                for v in sortie["votes"]:
+                    v["idee"] = titres[v["idee"]]
+                sortie["votes"].append({**sortie["votes"][0], "idee": "idée jamais proposée"})
+            return {**r, "texte": json.dumps(sortie)}
+        with tempfile.TemporaryDirectory() as d:
+            pv = seance.seance({"stats": {}, "pages": []}, k={"demander": par_titre}, racine=d)
+        self.assertTrue([r for r in pv["resultats"] if r["retenue"]])
+        self.assertTrue(any("idée inconnue" in x for x in pv["votes_refuses"]))
+
     def test_stop(self):
         with tempfile.TemporaryDirectory() as d:
             igph.creer_stop("essai", "script de sécurité", d)

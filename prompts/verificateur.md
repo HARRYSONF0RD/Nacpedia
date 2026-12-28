@@ -11,6 +11,8 @@ Pour chaque champ, donne un `verdict` :
 
 **Faits contraires** : un champ peut porter `faits_contraires`, des faits que le rédacteur a lui-même classés comme contredisant la valeur. Applique la même règle : si l'un vient d'une source de meilleur rang que tous les faits d'appui et contredit vraiment la valeur, le champ est `démentie` ; sinon (rang égal ou inférieur, ou simple nuance), juge sur les faits d'appui.
 
+**Conversions et langues** : une valeur de fait qui porte « conversion par script » a été convertie par un script (gallons américains en litres) : le nombre de litres est alors prouvé, même si l'extrait ne donne que des gallons. Une valeur peut être en français et son extrait dans une autre langue : compare le sens.
+
 **Vocabulaire imposé** : `niveauDifficulte` et `filtres` utilisent une liste fermée de valeurs. Un mot de même sens dans l'extrait suffit (ex. « facile », « débutant » → « Débutant » ; « modéré », « moderate », « moyen » → « Intermédiaire » ; « difficile », « difficult », « exigeant », « expert » → « Expert » ; « milieu de l'eau », « midwater » → « Pleine eau ») : ne démens pas pour un simple changement de mot.
 
 Compare à l'extrait original, jamais à ce que tu crois savoir. La `raison` cite le morceau d'extrait ou le nombre en cause.

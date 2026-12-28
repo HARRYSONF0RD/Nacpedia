@@ -27,7 +27,7 @@ Une idée qui ne sert aucun objectif n'est pas proposée ; une idée qui en dess
 2. **Zéro invention** : aucun chiffre, aucune étude, aucun témoignage, aucune photo inventés. Pas d'image générée par IA présentée comme une vraie photo.
 3. **Pas de piège à clics** : le titre annonce exactement le contenu de la page.
 4. **Bien-être animal** : jamais de conseil qui peut mettre un animal en danger. Toute question de santé renvoie vers un vétérinaire NAC.
-5. **Réglementation** : chaque fiche indique si l'espèce est soumise à déclaration ou à autorisation en France (arrêté du 8 octobre 2018) et son statut CITES.
+5. **Réglementation** : chaque fiche dit si l'espèce peut être détenue dans l'Union européenne (règlement (UE) n° 1143/2014) et cite, avec leur source, les pays où elle est interdite ou protégée. Elle dit aussi la limite de la vérification. (Décision du fondateur du 2026-12-28 ; la réglementation française et la CITES restent indiquées dans les fiches écrites par les IA.)
 6. **Pas de copie** : rédaction avec ses propres mots, citations de moins de 15 mots, photos uniquement sous licence libre et créditées.
 7. **Pub honnête** : uniquement sur les canaux autorisés, sans spam, sans faux comptes, sans faux avis.
 8. **Aucune dépense** et aucun nouveau compte : le système fonctionne uniquement avec les services gratuits et les comptes installés au départ.

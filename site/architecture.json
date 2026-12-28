@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T21:23:53+00:00",
+ "genere_le": "2026-12-28T18:41:10+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -7,6 +7,7 @@
    "outils/votants.py"
   ],
   "Autres outils": [
+   "outils/liste_ue.py",
    "outils/reverification.py"
   ],
   "Chaîne des fiches": [
@@ -179,7 +180,7 @@
     "scripts/construire.py",
     "scripts/images_avif.py"
    ],
-   "empreinte": "b2b239386dde",
+   "empreinte": "86aff482cea4",
    "utilise_par": []
   },
   ".github/workflows/rapport.yml": {
@@ -269,7 +270,7 @@
    "type": "flux",
    "bloc": "Flux automatiques (GitHub)",
    "role": "Vote des sources (programmé : 37 3 * * 1)",
-   "lignes": 76,
+   "lignes": 83,
    "depend_de": [
     "outils/amendements.py",
     "outils/etat_travail.sh",
@@ -277,7 +278,7 @@
     "outils/journal_nuits.py",
     "outils/sources.py"
    ],
-   "empreinte": "09547df62332",
+   "empreinte": "cbe3c9103872",
    "utilise_par": []
   },
   "outils/agent.py": {
@@ -285,19 +286,20 @@
    "type": "module",
    "bloc": "Aiguilleur (moteurs d'IA)",
    "role": "Moteur d'agents (PLAN.md section 5, étape 5) : la classe commune de tous les agents IA du conseil.",
-   "lignes": 450,
+   "lignes": 458,
    "depend_de": [
     "outils/gaia.py",
     "outils/moteur.py"
    ],
    "agents": [],
-   "empreinte": "9e701f15a72d",
+   "empreinte": "3ec7cac866d3",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
     "tests/test_competences.py",
     "tests/test_decideurs.py",
     "tests/test_photos.py",
+    "tests/test_reecriture_vitaux.py",
     "tests/test_resilience.py"
    ],
    "utilise_par": [
@@ -325,7 +327,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Les quatre premiers agents (étape 5) : chercher → évaluer → extraire → rédiger.",
-   "lignes": 237,
+   "lignes": 461,
    "depend_de": [
     "outils/agent.py",
     "outils/web.py"
@@ -337,10 +339,12 @@
     "THÉMIS",
     "ÉCHO"
    ],
-   "empreinte": "decdce599f68",
+   "empreinte": "c8b7b3d7b518",
    "tests": [
     "tests/test_agents.py",
-    "tests/test_aiguilleur.py"
+    "tests/test_aiguilleur.py",
+    "tests/test_remise_quotas.py",
+    "tests/test_tri_cadmos.py"
    ],
    "utilise_par": [
     "outils/chaine_fiche.py"
@@ -374,7 +378,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Anticiper les erreurs de la chaîne d'une fiche à partir des erreurs passées (fondateur, 2026-12-13).",
-   "lignes": 190,
+   "lignes": 194,
    "depend_de": [
     "outils/chaine_fiche.py",
     "outils/controleurs.py",
@@ -382,7 +386,7 @@
     "outils/validateur.py"
    ],
    "agents": [],
-   "empreinte": "a5653ae60301",
+   "empreinte": "9a13295aaf09",
    "tests": [
     "tests/test_anticipation.py"
    ],
@@ -404,6 +408,7 @@
    ],
    "utilise_par": [
     "outils/chaine_fiche.py",
+    "outils/liste_ue.py",
     "outils/photos.py",
     ".github/workflows/test-outils-web.yml"
    ]
@@ -458,13 +463,14 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
-   "lignes": 990,
+   "lignes": 1256,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
     "outils/apis.py",
     "outils/controleurs.py",
     "outils/igph.py",
+    "outils/liste_ue.py",
     "outils/photographe.py",
     "outils/photos.py",
     "outils/senat.py",
@@ -472,11 +478,13 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "635c01e9a9ca",
+   "empreinte": "f59e984b6421",
    "tests": [
     "tests/test_anticipation.py",
     "tests/test_chaine_fiche.py",
-    "tests/test_seuil_publication.py"
+    "tests/test_reecriture_vitaux.py",
+    "tests/test_seuil_publication.py",
+    "tests/test_tri_cadmos.py"
    ],
    "utilise_par": [
     "outils/anticipation.py",
@@ -565,7 +573,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Étape 6 : les trois contrôleurs d'une fiche écrite par CADMOS.",
-   "lignes": 291,
+   "lignes": 355,
    "depend_de": [
     "outils/agent.py",
     "outils/validateur.py",
@@ -576,9 +584,10 @@
     "ASCLÉPIOS",
     "LYNCÉE"
    ],
-   "empreinte": "c89ce70dd6a0",
+   "empreinte": "570277e3f01f",
    "tests": [
-    "tests/test_controleurs.py"
+    "tests/test_controleurs.py",
+    "tests/test_reecriture_vitaux.py"
    ],
    "utilise_par": [
     "outils/anticipation.py",
@@ -705,7 +714,7 @@
     "outils/amendements.py"
    ],
    "agents": [],
-   "empreinte": "259d268cf025",
+   "empreinte": "c6a44dffd3c6",
    "tests": [
     "tests/test_chaine_fiche.py",
     "tests/test_com.py",
@@ -810,19 +819,39 @@
    ],
    "utilise_par": []
   },
+  "outils/liste_ue.py": {
+   "id": "outils/liste_ue.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Liste européenne des espèces exotiques envahissantes préoccupantes pour l'Union (règlement (UE) n° 1143/2014, article 7 : ni détention, ni vente, ni élevage, ni échange, ni libération), vérifiée par script, sans IA (2026",
+   "lignes": 171,
+   "depend_de": [
+    "outils/apis.py",
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "6924a5364419",
+   "tests": [
+    "tests/test_liste_ue.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_fiche.py"
+   ]
+  },
   "outils/moteur.py": {
    "id": "outils/moteur.py",
    "type": "module",
    "bloc": "Aiguilleur (moteurs d'IA)",
    "role": "Aiguilleur des moteurs d'IA de Nacpedia (script sans IA, PLAN.md section 2).",
-   "lignes": 458,
+   "lignes": 502,
    "depend_de": [],
    "agents": [],
-   "empreinte": "cca6d72cbe6f",
+   "empreinte": "1bab8a4ba8fc",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
     "tests/test_photos.py",
+    "tests/test_remise_quotas.py",
     "tests/test_resilience.py",
     "tests/test_senat.py"
    ],
@@ -863,7 +892,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "HÉLIOS, le Photographe (étape 7) : choisit 3 photos parmi les candidates filtrées par outils/photos.py.",
-   "lignes": 97,
+   "lignes": 99,
    "depend_de": [
     "outils/agent.py",
     "outils/photos.py",
@@ -872,7 +901,7 @@
    "agents": [
     "HÉLIOS"
    ],
-   "empreinte": "1abb666aa9e8",
+   "empreinte": "2e303331b044",
    "tests": [
     "tests/test_photos.py"
    ],
@@ -977,10 +1006,10 @@
    "type": "module",
    "bloc": "Publication et suivi",
    "role": "Résumé compact pour la reprise d'une séance de travail avec Claude (0 token : script seul).",
-   "lignes": 241,
+   "lignes": 253,
    "depend_de": [],
    "agents": [],
-   "empreinte": "4f90b1866bbf",
+   "empreinte": "c41ca98dcc4c",
    "tests": [
     "tests/test_reprise.py"
    ],
@@ -1054,10 +1083,10 @@
    "type": "module",
    "bloc": "Sécurité et garde-fous",
    "role": "Sauvegarde automatique sans IA (0 token) : lancée par Claude Code avant chaque /compact et en fin de session.",
-   "lignes": 19,
+   "lignes": 30,
    "depend_de": [],
    "agents": [],
-   "empreinte": "10ace26af014",
+   "empreinte": "a45777d55b2e",
    "utilise_par": []
   },
   "outils/seance.py": {
@@ -1065,7 +1094,7 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Étape 8 : une séance du conseil (le samedi), avec les agents IA et le calcul des votes par script (outils/conseil.py).",
-   "lignes": 175,
+   "lignes": 196,
    "depend_de": [
     "outils/agent.py",
     "outils/conseil.py",
@@ -1073,7 +1102,7 @@
     "outils/votants.py"
    ],
    "agents": [],
-   "empreinte": "4c3cfd2e8350",
+   "empreinte": "6e90590f6199",
    "tests": [
     "tests/test_pheme.py",
     "tests/test_seance.py"
@@ -1112,7 +1141,7 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Le chef d'orchestre des sessions de nuit (étape 10, PLAN.md section 1 bis « Répartition du travail sur la semaine »).",
-   "lignes": 349,
+   "lignes": 354,
    "depend_de": [
     "outils/chaine_code.py",
     "outils/chaine_fiche.py",
@@ -1129,7 +1158,7 @@
     "outils/validateur.py"
    ],
    "agents": [],
-   "empreinte": "3c5a6b0dd789",
+   "empreinte": "fb7ee1b8f695",
    "tests": [
     "tests/test_aiguilleur.py",
     "tests/test_chaine_fiche.py",
@@ -1240,6 +1269,7 @@
     "outils/controleurs.py",
     "outils/filtre_signalements.py",
     "outils/langue.py",
+    "outils/liste_ue.py",
     "outils/photographe.py",
     "outils/photos.py",
     "outils/reverification.py",
@@ -1275,7 +1305,7 @@
    "type": "page",
    "bloc": "Site public",
    "role": "Architecture du site — Nacpedia : La carte de l'architecture de Nacpedia, lue directement dans le code à chaque publication : pages, scripts, agents IA, contrôles et flux automatiques, et qui dépend de quoi.",
-   "lignes": 91,
+   "lignes": 156,
    "depend_de": [
     "site/architecture.js",
     "site/fonctionnement.html",
@@ -1283,7 +1313,7 @@
     "site/transition.js"
    ],
    "lit": [],
-   "empreinte": "67e8d15af868",
+   "empreinte": "a1150ee7cbb1",
    "utilise_par": [
     "site/fonctionnement.html",
     "site/sw.js"
@@ -1293,13 +1323,13 @@
    "id": "site/architecture.js",
    "type": "script",
    "bloc": "Site public",
-   "role": "Page « La carte du site » (2026-12-14) : affiche site/architecture.json, écrit par outils/carte.py (sans IA) à chaque publication.",
-   "lignes": 101,
+   "role": "Page « La carte du site » (2026-12-14 ; en étages le 2026-12-15) : affiche site/architecture.json, écrit par outils/carte.py (sans IA) à chaque publication.",
+   "lignes": 287,
    "depend_de": [],
    "lit": [
     "architecture.json"
    ],
-   "empreinte": "5b28ea792173",
+   "empreinte": "5dd9a58f17f6",
    "utilise_par": [
     "site/architecture.html",
     "site/sw.js"
@@ -1441,7 +1471,7 @@
     "site/transition.js"
    ],
    "lit": [],
-   "empreinte": "169a395f43d6",
+   "empreinte": "5a86efae442e",
    "utilise_par": [
     "site/architecture.html",
     "site/bilan-nuit.html",
@@ -1899,6 +1929,7 @@
   "outils/iris.py",
   "outils/journal_nuits.py",
   "outils/langue.py",
+  "outils/liste_ue.py",
   "outils/moteur.py",
   "outils/pheme.py",
   "outils/photographe.py",

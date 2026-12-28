@@ -43,7 +43,7 @@ REPONSES = {
     # ÉCHO, plume de l'accroche (2026-12-14) : pas d'anecdote ici, donc les champs vérifiés (C1 = température, C2 = taille)
     "accroche": {"accroche": "Le néon est un petit poisson de banc qui ne dépasse pas 4 cm.", "faits": ["C2"]},
 }
-FAMILLES = {"chercheur": "openai", "redacteur": "openai", "traducteur": "meta"}
+FAMILLES = {"chercheur": "openai", "redacteur": "openai", "traducteur": "meta", "reecriture": "openai"}
 
 
 def faux_demander(appels):
@@ -140,6 +140,94 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class TestReparationComplete(unittest.TestCase):
+    """2026-12-28 (essai n°22) : une alerte prouvée de LYNCÉE sur un champ se répare, puis la fiche réparée est relue ;
+    des photos manquantes mettent la fiche en attente au lieu de la perdre."""
+    BAC = "Bac planté de 10 litres ou 50 litres."
+
+    def lancer(self, d, detecteur, photos_ok=True, reecriture=None, gardien=None):
+        appels, outils_photo = [], []
+        rep = json.loads(json.dumps(REPONSES))
+        rep["redacteur"]["fiche"]["amenagement"] = self.BAC
+        rep["redacteur"]["appuis"].append({"champ": "amenagement", "faits": ["F1", "F2", "F3"]})
+        rep["verificateur"]["verdicts"].append({"champ": "amenagement", "verdict": "confirmée", "raison": "trois extraits"})
+        rep["reecriture"] = reecriture or {"valeur": "Eau de 20 à 26 °C.", "faits": ["F1", "F2", "F3"]}
+        suites = {"detecteur": list(detecteur), "gardien": list(gardien or [{"alertes": []}])}
+        cands = [{"banque": "Commons", "url": f"https://img.test/{i}.jpg", "lien": "l", "auteur": "A", "licence": "CC BY 4.0"} for i in range(3)]
+        imgs = {c["url"]: image(i) for i, c in enumerate(cands)}
+        base = faux_demander(appels)
+
+        def demander(messages, **k):
+            role = next(r for r in rep if f"({r})" in messages[0]["content"])
+            x = suites[role].pop(0) if len(suites.get(role, [])) > 1 else suites.get(role, [None])[0]
+            with mock.patch.dict(REPONSES, {**rep, **({role: x} if x else {})}):
+                return base(messages, **k)
+
+        def photos(nom):
+            outils_photo.append(nom)
+            if not photos_ok:
+                raise OSError("banque muette")
+            return cands, []
+        outils = {"api": lambda n: {"gbif": {"nom": n}}, "lire": lambda u: PAGES[u], "photos": photos,
+                  "lecteur_images": lambda u: (imgs[u], "image/jpeg"), "demander": demander}
+        with mock.patch.object(ch.controleurs.validateur, "valider", return_value=[]), mock.patch.object(ch, "verifier_seuil", return_value=[]), \
+                mock.patch.object(ch, "verifier_nombres", return_value=[]):
+            r = ch.lancer("Paracheirodon innesi", "poisson", {"parametresEau": {"temperature": "x"}, "taille": "x"}, outils=outils, racine=d)
+        return r, appels, outils_photo
+
+    def alerte(self, citation=None):
+        return {"anomalies": [{"champ": "amenagement", "type": "contradiction", "gravite": "bloquante", "detail": "deux volumes",
+                               "citation": citation or self.BAC}]}
+
+    def setUp(self):
+        try:
+            import PIL  # noqa: F401
+        except ImportError:
+            self.skipTest("Pillow absent")
+
+    def test_alerte_reparee_et_relue(self):
+        with tempfile.TemporaryDirectory() as d:
+            r, appels, _ = self.lancer(d, [self.alerte(), {"anomalies": []}])
+        self.assertEqual(r["etat"], "brouillon", r["raisons"])
+        self.assertNotIn("50 litres", r["fiche"]["amenagement"])
+        self.assertGreaterEqual(appels.count("detecteur"), 2)  # la fiche réparée est relue
+        self.assertGreaterEqual(appels.count("gardien"), 2)
+
+    def test_relecture_retire_le_champ_reecrit(self):
+        """Une seconde alerte prouvée retire le champ ; il n'est ni publié ni réécrit une seconde fois."""
+        with tempfile.TemporaryDirectory() as d:
+            r, appels, _ = self.lancer(d, [self.alerte(), self.alerte("Eau de 20 à 26 °C.")])
+        self.assertEqual((r["etat"], r["fiche"]["amenagement"]), ("brouillon", ch.controleurs.NON_PRECISE), r["raisons"])
+        self.assertEqual(appels.count("reecriture"), 1)
+
+    def test_accroche_dangereuse_a_la_relecture(self):
+        with tempfile.TemporaryDirectory() as d:
+            r, appels, _ = self.lancer(d, [self.alerte(), {"anomalies": []}], gardien=[{"alertes": []}, {"alertes": [
+                {"champ": "accroche", "type": "danger", "gravite": "bloquante", "detail": "trompeur", "citation": "petit poisson de banc"}]}])
+        self.assertEqual((r["etat"], r["etape"]), ("abandon", "controleurs"))
+        self.assertTrue(any("à la relecture" in x for x in r["raisons"]))
+
+    def test_photos_en_attente_puis_reprise(self):
+        with tempfile.TemporaryDirectory() as d:
+            sain = [{"anomalies": []}]
+            r, _, _ = self.lancer(d, sain, photos_ok=False)
+            self.assertEqual((r["etat"], r["etape"], r["attentes"]), ("attente", "photos", 1))
+            r, appels, demandes = self.lancer(d, sain)
+            self.assertEqual((r["etat"], appels, len(demandes)), ("brouillon", ["photographe"], 1))  # seules les photos sont refaites
+            self.assertEqual(r["fiche"]["nomScientifique"], "Paracheirodon innesi")
+
+    def test_reports_limites(self):
+        with tempfile.TemporaryDirectory() as d:
+            etats = [self.lancer(d, [{"anomalies": []}], photos_ok=False)[0]["etat"] for _ in range(3)]
+        self.assertEqual(etats, ["attente", "attente", "abandon"])
+
+    def test_espece_interdite_sans_aucune_requete(self):
+        appels = []
+        with tempfile.TemporaryDirectory() as d:
+            r = ch.lancer("Gambusia affinis", "poisson", {}, outils={"demander": faux_demander(appels)}, racine=d)
+        self.assertEqual((r["etat"], r["etape"], appels), ("abandon", "legalite", []))
+
+
 class TestLegaliteParScript(unittest.TestCase):
     """Légalité remplie sans IA (2026-12-13) : CITES/UE par Species+, France seulement dans le cas simple."""
     SRC = {"nom": "Species+", "lien": "https://speciesplus.net/species#/taxon_concepts/1/legal"}
@@ -149,6 +237,15 @@ class TestLegaliteParScript(unittest.TestCase):
                                                      lambda n: {"annexe_cites": "Non listée", "annexe_ue": "—", "source": self.SRC})
         self.assertEqual((leg["france"]["statut"], leg["cites"]["annexe"], leg["cites"]["annexeUE"]), ("Libre", "Non listée", "—"))
         self.assertEqual(len({s["nomSite"] for s in srcs}), 3)
+        self.assertEqual(leg["restrictions"], [])
+        self.assertIn("1143/2014", leg["ailleurs"])
+
+    def test_espece_interdite_ue(self):
+        leg, _ = ch.legalite_par_script("Gambusia holbrooki", "poisson",
+                                        lambda n: {"annexe_cites": "Non listée", "annexe_ue": "—", "source": self.SRC})
+        self.assertIsNone(leg["france"]["statut"])
+        self.assertEqual(leg["restrictions"][0]["pays"], "Union européenne (27 États membres)")
+        self.assertNotIn("Légale", leg["ailleurs"])
 
     def test_espece_cites_laissee_a_un_humain(self):
         leg, _ = ch.legalite_par_script("X y", "terrarium",
@@ -308,7 +405,9 @@ class TestReparation(unittest.TestCase):
         self.assertNotIn("caracteristiques", fiche["preuves"])
         # Une raison autre qu'un refus d'ALÉTHEIA (LYNCÉE, Validateur…) : pas de réparation
         self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a", "LYNCÉE"], "refus": ["reproduction"]}, [], []))
-        self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a"], "refus": ["niveauDifficulte"]}, [], []))
+        self.assertIsNone(ch.reparer(self._fiche(), "poisson", {"raisons": ["a"], "refus": ["famille"]}, [], []))
+        # Difficulté refusée : la chaîne la fait réécrire dans le vocabulaire (2026-12-28)
+        self.assertTrue(ch.reparer(self._fiche(), "poisson", {"raisons": ["a"], "refus": ["niveauDifficulte"]}, [], []))
 
 
 class TestDifficulteScript(unittest.TestCase):

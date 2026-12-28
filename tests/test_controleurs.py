@@ -122,6 +122,26 @@ class TestControleurs(unittest.TestCase):
         self.assertEqual(c.tags_contestes(["Fond", "Pleine eau"], "« pleine eau » non justifié"), ["Pleine eau"])
         self.assertEqual(c.tags_contestes(["Fond"], "Le fondateur"), [])  # mot entier seulement
 
+    def test_alerte_prouvee_localisee(self):
+        """Essai n°22 : l'alerte de LYNCÉE désigne un champ réparable ; sans champ trouvé, la fiche reste bloquée."""
+        fiche = {"nomScientifique": "X y", "accroche": "a", "parametresEau": {"temperature": "20-26 °C"}}
+        rep = dict(TOUT_VA_BIEN)
+        alerte = {"champ": "parametresEau", "type": "contradiction", "gravite": "bloquante", "detail": "incohérent", "citation": "20-26 °C"}
+        rep["detecteur"] = {"anomalies": [alerte]}
+        r, _ = self.lancer(fiche, rep)
+        self.assertEqual((r["refus"], len(r["raisons"])), (["parametresEau.temperature"], 1))
+        rep["detecteur"] = {"anomalies": [{**alerte, "champ": "nomScientifique", "citation": "X y\""}, {**alerte, "champ": "famille", "citation": "nomScientifique"}]}
+        r, _ = self.lancer(fiche, rep)
+        self.assertTrue(r["bloque"])
+        self.assertEqual(r["refus"], [])
+
+    def test_localiser(self):
+        f = {"nom": "N", "legalite": {"capture": "texte légal"}, "amenagement": "sable fin", "comportement": {"sociabilite": "sable fin et calme"}}
+        self.assertEqual(c.localiser(f, "Amenagement"), "amenagement")
+        self.assertIsNone(c.localiser(f, "fiche", "sable fin"))        # deux champs possibles : ambigu
+        self.assertEqual(c.localiser(f, "comportement", "sable fin"), "comportement.sociabilite")
+        self.assertIsNone(c.localiser(f, "legalite.capture", "texte légal"))  # posé par script : jamais retiré
+
     def test_verifier_champ_seul(self):
         """Accroche réécrite par ÉCHO après réparation : revérifiée seule par ALÉTHEIA (2026-12-14)."""
         fiche = {"accroche": "Un poisson qui aime une eau de 20 à 26 °C."}

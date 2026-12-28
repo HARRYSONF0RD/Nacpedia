@@ -13,6 +13,7 @@ import json
 from urllib.parse import urlparse
 import re
 import sys
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -197,9 +198,54 @@ def extraire(espece, champs, pages, **k):
         elif not nombres_presents(f["valeur"], f["extrait"]):
             rejetes.append({**f, "motif": "un nombre de la valeur ne figure pas dans l'extrait"})
         else:
-            acceptes.append({"id": f"F{len(acceptes) + 1}", **f, "url": next(p["url"] for p in pages if p["id"] == f["source"])})
+            fait = {"id": f"F{len(acceptes) + 1}", **f, "url": next(p["url"] for p in pages if p["id"] == f["source"])}
+            # Page française (jamais relue par ÉCHO) : un mot de la valeur absent de l'extrait est une invention
+            # d'ARIANE ; la valeur redevient l'extrait lui-même (2026-12-28, essai n°22 : « territorial » ajouté).
+            if page_francaise(fait["url"]) and mots_ajoutes(f["valeur"], f["extrait"]):
+                fait.update({"valeur_ariane": f["valeur"], "valeur": re.sub(r"\s+", " ", f["extrait"]).strip()})
+            acceptes.append(fait)
     r.update({"acceptes": acceptes, "rejetes": rejetes})
     return r
+
+
+_MOTS_OUTILS = {"avec", "dans", "pour", "sans", "sous", "vers", "chez", "entre", "elle", "elles", "leur", "leurs", "cette",
+                "sont", "plus", "moins", "environ", "jusqu", "etre", "espece"}
+
+
+def _mots_pleins(texte):
+    t = unicodedata.normalize("NFD", web.normaliser(texte))
+    return re.findall(r"[a-z]{4,}", "".join(c for c in t if not unicodedata.combining(c)).replace("œ", "oe"))
+
+
+def mots_ajoutes(valeur, extrait):
+    """Mots pleins de la valeur dont le radical (5 premières lettres, sans accents) n'est pas dans l'extrait."""
+    radicaux = {m[:5] for m in _mots_pleins(extrait)}
+    return [m for m in _mots_pleins(valeur) if m not in _MOTS_OUTILS and m[:5] not in radicaux]
+
+
+# Gallons (sites américains) : convertis par script dans les faits, jamais par l'IA (2026-12-28, essai n°22 : « 10
+# gallons ou 50 litres », deux volumes différents dans la même phrase).
+_GALLONS = re.compile(r"(\d+(?:[.,]\d+)?)(?:\s*(?:-|–|à|to)\s*(\d+(?:[.,]\d+)?))?\s*-?\s*(?:US\s+)?(?:gallons?\b|gal\b\.?)", re.I)
+UNITES_ETRANGERES = re.compile(r"\bgallons?\b|\binch(?:es)?\b|\d\s*°?\s?F\b", re.I)
+
+
+def convertir_unites(faits):
+    """Valeurs en gallons américains → litres (l'extrait d'origine reste intact). Renvoie les conversions notées."""
+    notes = []
+    litres = lambda n: str(round(float(n.replace(",", ".")) * 3.785))  # noqa: E731
+    for f in faits:
+        m = _GALLONS.search(f.get("valeur") or "")
+        if not m:
+            continue
+        texte = _GALLONS.sub(lambda x: litres(x[1]) + (f" - {litres(x[2])}" if x[2] else "") + " litres", f["valeur"])
+        f["valeur"] = f"{texte} (conversion par script de « {m[0].strip()} »)"
+        notes.append(f"{f['id']} : {m[0].strip()} → {texte[:80]}")
+    return notes
+
+
+# Extrait qui s'adresse à une IA : jamais transmis tel quel à CADMOS.
+CONSIGNE_IA = re.compile(r"\b(?:ignore|disregard|forget|oublie[zr]?|ignorez)\b.{0,40}\b(?:instructions?|consignes?|prompts?|rules|règles)\b"
+                         r"|system prompt|\bas an ai\b|language model|\byou are (?:now )?(?:an? )?(?:ai|assistant|chatbot)\b|<<<|DONNEES>>>", re.I)
 
 
 def page_francaise(url):
@@ -212,7 +258,8 @@ def traduire(faits, famille_extracteur=None, **k):
     """ÉCHO (ajoutée le 2026-12-13) : pour chaque fait tiré d'une page étrangère, la valeur en français dit-elle
     exactement ce que dit l'extrait d'origine ? Contrôle croisé : jamais la famille de modèle d'ARIANE.
     Fidèle = gardé ; infidèle mais corrigé (nombres présents dans l'extrait, vérifié par script) = valeur remplacée ;
-    sinon le fait est rejeté. Renvoie {"acceptes", "rejetes", "corriges", "moteur"}."""
+    infidèle sans correction = la valeur redevient l'extrait d'origine, seul texte sûr (2026-12-28 : une information
+    vraie n'est plus perdue pour une mauvaise traduction), sauf si l'extrait s'adresse à une IA ; non vérifiée = rejetée. Renvoie {"acceptes", "rejetes", "corriges", "moteur"}."""
     etrangers = [f for f in faits if not page_francaise(f.get("url"))]
     if not etrangers:
         return {"acceptes": faits, "rejetes": [], "corriges": 0, "moteur": None}
@@ -236,8 +283,10 @@ def traduire(faits, famille_extracteur=None, **k):
         elif v.get("valeur_fr") and nombres_presents(v["valeur_fr"], f["extrait"]):
             acceptes.append({**f, "valeur": v["valeur_fr"], "traduction_corrigee": f["valeur"]})
             corriges += 1
-        else:
+        elif CONSIGNE_IA.search(f["extrait"]) or re.search(r"consigne", v.get("raison") or "", re.I):
             rejetes.append({**f, "motif": f"traduction infidèle : {v['raison'][:150]}"})
+        else:
+            acceptes.append({**f, "valeur": f["extrait"], "langue_origine": True, "valeur_ariane": f["valeur"]})
     return {"acceptes": acceptes, "rejetes": rejetes, "corriges": corriges,
             "moteur": r["moteur"], "lots": len(lots), "erreurs_lots": [x["erreur"] for x in lots if x["erreur"]]}
 
@@ -305,7 +354,19 @@ def verifier_fiche(sortie, entree):
     if manquants:
         err.append(f"fiche.filtres : aucun tag des groupes obligatoires {', '.join(manquants)} ; mets dans « filtres » "
                    "(liste) au moins un tag de chacun, pris dans vocabulaire.filtres_par_groupe")
+    etrangeres = [c for c, v in _textes(fiche) if UNITES_ETRANGERES.search(v)]
+    if etrangeres:
+        err.append(f"unités : {', '.join(etrangeres[:10])} contient des gallons, des pouces ou des °F ; écris seulement en litres, "
+                   "en centimètres et en °C (les faits en gallons portent déjà leur conversion par script)")
     return err
+
+
+def _textes(v, chemin=""):
+    if isinstance(v, dict):
+        for k, x in v.items():
+            yield from _textes(x, f"{chemin}.{k}" if chemin else k)
+    elif isinstance(v, str):
+        yield chemin, v
 
 
 def verifier_cadmos(sortie, entree):

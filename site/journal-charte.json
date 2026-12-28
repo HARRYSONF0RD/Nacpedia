@@ -1,1 +1,11 @@
-[]
+[
+ {
+  "version": "1.17.6",
+  "date": "2026-12-28",
+  "regle": "Règle d'or 5 : réglementation",
+  "avant": "Chaque fiche indique si l'espèce est soumise à déclaration ou à autorisation en France (arrêté du 8 octobre 2018) et son statut CITES.",
+  "apres": "Chaque fiche dit si l'espèce peut être détenue dans l'Union européenne (règlement (UE) n° 1143/2014) et cite, avec leur source, les pays où elle est interdite ou protégée.",
+  "vote": "aucun, décision du fondateur",
+  "raison": "Les visiteurs vivent dans toute l'Europe : la règle suit désormais la loi européenne, que toutes les fiches indiquent déjà."
+ }
+]

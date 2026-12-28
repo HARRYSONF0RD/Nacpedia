@@ -30,7 +30,9 @@ PHOTOGRAPHE = Agent("photographe", "HÉLIOS", {
                                  "espece_douteuse": {"type": "boolean"}}}},
         "choix": {"type": "object", "required": ["principale", "gauche", "droite"],
                   "properties": {"principale": ID, "gauche": ID, "droite": ID}},
-        "legendes": {"type": "object"}}}, max_jetons=3000)
+        "legendes": {"type": "object"}}}, max_jetons=3000,
+    # Choix refusé par script = réponse renvoyée à HÉLIOS avec les refus, au lieu de perdre la fiche (2026-12-28)
+    valider=lambda s, e: verifier_choix(s, {c["id"] for c in e["candidates"]}))
 
 
 def telecharger(url):

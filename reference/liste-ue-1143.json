@@ -1,0 +1,1566 @@
+{
+ "_lisez_moi": "Espèces exotiques envahissantes préoccupantes pour l'Union, lues par outils/liste_ue.py dans le texte consolidé d'EUR-Lex. « autres » = noms donnés par le règlement ; « synonymes » = GBIF.",
+ "texte_consolide": "2025-08-07",
+ "lu_le": "2026-12-28",
+ "source": {
+  "nom": "EUR-Lex — liste de l'Union, règlement d'exécution (UE) 2016/1141, texte consolidé du 2025-08-07",
+  "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02016R1141-20250807"
+ },
+ "especes": [
+  {
+   "nom": "Acacia saligna",
+   "autres": [
+    "Acacia cyanophylla"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Acacia bracteata",
+    "Acacia lindleyi",
+    "Mimosa saligna",
+    "Racosperma salignum"
+   ]
+  },
+  {
+   "nom": "Acacia mearnsii",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Acacia mollissima",
+    "Racosperma mearnsii"
+   ]
+  },
+  {
+   "nom": "Acridotheres cristatellus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Gracula cristatella"
+   ]
+  },
+  {
+   "nom": "Acridotheres tristis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Acridotheres tristas",
+    "Paradisaea tristis",
+    "Paradisea tristis"
+   ]
+  },
+  {
+   "nom": "Ailanthus altissima",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Ailanthus cacodendron",
+    "Ailanthus erythrocarpa",
+    "Ailanthus esquirolii",
+    "Ailanthus giraldii",
+    "Ailanthus glandulosa",
+    "Ailanthus japonica",
+    "Ailanthus peregrina",
+    "Ailanthus pongelion",
+    "Ailanthus procera",
+    "Ailanthus rhodoptera",
+    "Ailanthus rubra",
+    "Ailanthus sinensis",
+    "Ailanthus vilmoriniana",
+    "Ailantus rhodoptera",
+    "Albonia peregrina",
+    "Choerospondias auriculata",
+    "Pongelion cacodendron",
+    "Pongelion glandulosum",
+    "Pongelion vilmorinianum",
+    "Rhus cacodendron",
+    "Rhus peregrina",
+    "Toxicodendron altissimum"
+   ]
+  },
+  {
+   "nom": "Alopochen aegyptiacus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Alopochen aegyptiaca",
+    "Anas aegyptiaca",
+    "Anser egyptiacus"
+   ]
+  },
+  {
+   "nom": "Alternanthera philoxeroides",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Achyranthes aphylla",
+    "Achyranthes paludosa",
+    "Achyranthes philoxeroides",
+    "Alternanthera aphylla",
+    "Alternanthera philoxerina",
+    "Brandesia martiana",
+    "Bucholzia philoxeroides",
+    "Celosia amphibia",
+    "Mogiphanes philorexoides",
+    "Mogiphanes philoxeroides",
+    "Telanthera philoxeroides"
+   ]
+  },
+  {
+   "nom": "Ameiurus melas",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Ameirus melas",
+    "Amiurus brachyacanthus",
+    "Amiurus cragini",
+    "Amiurus obesus",
+    "Ictalurus melas",
+    "Pimelodus catulus",
+    "Pimelodus confinis",
+    "Pimelodus cupreoides",
+    "Silurus melas"
+   ]
+  },
+  {
+   "nom": "Andropogon virginicus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Anatherum virginicum",
+    "Andropogon curtisianus",
+    "Andropogon decipiens",
+    "Andropogon dissitiflorus",
+    "Andropogon eriophorus",
+    "Andropogon glaucescens",
+    "Andropogon louisianae",
+    "Andropogon pauciflorus",
+    "Andropogon tetrastachyus",
+    "Andropogon vaginatus",
+    "Cinna lateralis",
+    "Cymbopogon glaucus",
+    "Dimeiostemon tetrastachys",
+    "Dimeiostemon vaginatus",
+    "Holcus virginicus",
+    "Sorghum virginicum"
+   ]
+  },
+  {
+   "nom": "Arthurdendyus triangulatus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Artioposthia triangulata",
+    "Artiposthia triangulata",
+    "Geoplana triangulata"
+   ]
+  },
+  {
+   "nom": "Asclepias syriaca",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Asclepias apocinum",
+    "Asclepias capitellata",
+    "Asclepias consanguinea",
+    "Asclepias cornuti",
+    "Asclepias fragrans",
+    "Asclepias globosa",
+    "Asclepias grandifolia",
+    "Asclepias illinoensis",
+    "Asclepias intermedia",
+    "Asclepias obtusifolia",
+    "Asclepias pubescens",
+    "Asclepias pubigera",
+    "Asclepias ramosa",
+    "Asclepias serica"
+   ]
+  },
+  {
+   "nom": "Asterias amurensis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Allasterias migrata",
+    "Asterias acervispinis",
+    "Asterias flabellifera",
+    "Asterias gracilispinis",
+    "Asterias latissima",
+    "Asterias pectinata",
+    "Parasterias albertensis"
+   ]
+  },
+  {
+   "nom": "Axis axis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cervus axis"
+   ]
+  },
+  {
+   "nom": "Baccharis halimifolia",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Baccharis cuneifolia",
+    "Conyza halimifolia"
+   ]
+  },
+  {
+   "nom": "Bipalium kewense",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Kontikia kewense",
+    "Placocephalus kewensis",
+    "Sphyrocephalus kewense"
+   ]
+  },
+  {
+   "nom": "Brachyponera chinensis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Pachycondyla chinensis"
+   ]
+  },
+  {
+   "nom": "Broussonetia papyrifera",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Broussonetia billardii",
+    "Broussonetia cordata",
+    "Broussonetia cucullata",
+    "Broussonetia dissecta",
+    "Broussonetia elegans",
+    "Broussonetia kasii",
+    "Broussonetia kazi",
+    "Broussonetia maculata",
+    "Broussonetia nana",
+    "Broussonetia navicularis",
+    "Broussonetia navifolia",
+    "Broussonetia spathulata",
+    "Broussonetia tricolor",
+    "Morus australis",
+    "Morus papyrifera",
+    "Papyrius japonica",
+    "Papyrius papyrifera",
+    "Papyrius polymorphus",
+    "Smithiodendron artocarpoideum",
+    "Stenochasma ancolanum",
+    "Streblus cordatus",
+    "Trophis cordata"
+   ]
+  },
+  {
+   "nom": "Cabomba caroliniana",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cabomba aquatica",
+    "Cabomba australis",
+    "Nectris caroliniana"
+   ]
+  },
+  {
+   "nom": "Callosciurus erythraeus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Sciurus erythraeus"
+   ]
+  },
+  {
+   "nom": "Callosciurus finlaysonii",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Sciurus finlaysonii"
+   ]
+  },
+  {
+   "nom": "Cardiospermum grandiflorum",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cardiospermum barbicaule",
+    "Cardiospermum barbicule",
+    "Cardiospermum caillei",
+    "Cardiospermum coluteoides",
+    "Cardiospermum duarteanum",
+    "Cardiospermum elegans",
+    "Cardiospermum hirsutum",
+    "Cardiospermum hispidum",
+    "Cardiospermum inflatum",
+    "Cardiospermum macrophyllum",
+    "Cardiospermum pilosum",
+    "Cardiospermum velutinum",
+    "Cardiospermum vesicarium",
+    "Cardiospermum vesicarum"
+   ]
+  },
+  {
+   "nom": "Cervus nippon",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Sika nippon"
+   ]
+  },
+  {
+   "nom": "Channa argus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Ophicephalus argus",
+    "Ophicephalus pekinensis",
+    "Ophiocephalus argus",
+    "Ophiocephalus pekinensis",
+    "Ophiocephalus warpachowskii"
+   ]
+  },
+  {
+   "nom": "Cherax destructor",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cherax davisi",
+    "Cherax esculus"
+   ]
+  },
+  {
+   "nom": "Cipangopaludina chinensis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Bellamya chinensis",
+    "Paludina chinensis",
+    "Paludina diminuta",
+    "Paludina laeta",
+    "Paludina leucostoma",
+    "Viviparus chinensis"
+   ]
+  },
+  {
+   "nom": "Cortaderia jubata",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Gynerium jubatum",
+    "Gynerium neesii",
+    "Gynerium pygmaeum"
+   ]
+  },
+  {
+   "nom": "Corvus splendens",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Crassula helmsii",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Bulliarda recurva",
+    "Crassula recurva",
+    "Tillaea helmsii",
+    "Tillaea recurva",
+    "Tillaea verticillaris"
+   ]
+  },
+  {
+   "nom": "Delairea odorata",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Delairea scandens",
+    "Senecio mikanioides"
+   ]
+  },
+  {
+   "nom": "Ehrharta calycina",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Aira capensis",
+    "Ehrharta adscendens",
+    "Ehrharta auriculata",
+    "Ehrharta geniculata",
+    "Ehrharta laxiflora",
+    "Ehrharta laxifolia",
+    "Ehrharta melicoides",
+    "Ehrharta nutans",
+    "Ehrharta ovata",
+    "Ehrharta paniculata",
+    "Ehrharta pilosa",
+    "Ehrharta ramosa",
+    "Ehrharta stricta",
+    "Ehrharta undulata",
+    "Ehrharta versicolor",
+    "Melica geniculata",
+    "Trochera auriculata",
+    "Trochera calycina",
+    "Trochera geniculata",
+    "Trochera laxiflora",
+    "Trochera melicodes",
+    "Trochera ovata",
+    "Trochera stricta",
+    "Trochera versicolor"
+   ]
+  },
+  {
+   "nom": "Pontederia crassipes",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Eichhornia cordifolia",
+    "Eichhornia crassicaulis",
+    "Eichhornia crassipes",
+    "Eichhornia speciosa",
+    "Heteranthera formosa",
+    "Piaropus crassipes",
+    "Piaropus mesomelas",
+    "Pontederia crassicaulis",
+    "Pontederia elongata"
+   ]
+  },
+  {
+   "nom": "Elodea nuttallii",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Anacharis nuttallii",
+    "Elodea columbiana",
+    "Elodea minor",
+    "Philotria minor",
+    "Philotria nuttallii"
+   ]
+  },
+  {
+   "nom": "Eriocheir sinensis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Eriochirus sinensis",
+    "Grapsus nankin"
+   ]
+  },
+  {
+   "nom": "Faxonius immunis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cambarus immunis",
+    "Cambarus signifer",
+    "Orconectes immunis"
+   ]
+  },
+  {
+   "nom": "Faxonius rusticus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cambarus rusticus",
+    "Orconectes rusticus"
+   ]
+  },
+  {
+   "nom": "Fundulus heteroclitus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cobitis heteroclita",
+    "Cobitis macrolepidota",
+    "Esox pisciculus",
+    "Esox pisculentis",
+    "Esox pisculentus",
+    "Fundulus antillarum",
+    "Fundulus badius",
+    "Fundulus coenicolus",
+    "Fundulus fasciatus",
+    "Fundulus fonticola",
+    "Fundulus lozanoi",
+    "Fundulus macrolepidota",
+    "Fundulus nigrofaciatus",
+    "Fundulus nisorius",
+    "Fundulus ornatus",
+    "Fundulus pisciculus",
+    "Fundulus pisculentis",
+    "Fundulus swampinus",
+    "Fundulus vinctus",
+    "Fundulus viridescens",
+    "Hydargira nigrofaciata",
+    "Hydrargira ornata",
+    "Hydrargira swampina",
+    "Poecilia coenicola",
+    "Poecilia fasciata",
+    "Valencia lozanoi"
+   ]
+  },
+  {
+   "nom": "Gambusia affinis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Fundulus inurus",
+    "Gambusia gracilis",
+    "Gambusia humilis",
+    "Gambusia patruelis",
+    "Haplochilus melanops",
+    "Heterandria affinis",
+    "Heterandria patruelis",
+    "Zygonectes brachypterus",
+    "Zygonectes gracilis",
+    "Zygonectes inurus",
+    "Zygonectes patruelis"
+   ]
+  },
+  {
+   "nom": "Gambusia holbrooki",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Gambusia holbrocki",
+    "Heterandria holbrooki",
+    "Schizophallus holbrooki",
+    "Zygonectes atrilatus"
+   ]
+  },
+  {
+   "nom": "Gunnera tinctoria",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Gunnera chilensis",
+    "Gunnera commutata",
+    "Gunnera rheifolia",
+    "Gunnera scabra",
+    "Gunnera thyrsiflora",
+    "Panke acaulis",
+    "Panke apodophyllofolium",
+    "Panke caulescens",
+    "Panke chilense",
+    "Panke tinctoria",
+    "Pankea chilensis"
+   ]
+  },
+  {
+   "nom": "Gymnocoronis spilanthoides",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Adenostemma gymnocoronis",
+    "Alomia spilanthoides",
+    "Gymnocoronis attenuata",
+    "Piqueria attenuata",
+    "Piqueria longipetiolata"
+   ]
+  },
+  {
+   "nom": "Hakea sericea",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Banksia acicularis",
+    "Banksia tenuifolia",
+    "Conchium aciculare",
+    "Conchium acicularis",
+    "Conchium compressum",
+    "Hakea acicularis",
+    "Hakea brachyrhyncha",
+    "Hakea obliqua",
+    "Hakea tenuiflora",
+    "Hakea tenuifolia"
+   ]
+  },
+  {
+   "nom": "Heracleum mantegazzianum",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Heracleum circassicum",
+    "Heracleum grossheimii",
+    "Heracleum montegazzianum",
+    "Heracleum speciosum",
+    "Pastinaca mantegazziana"
+   ]
+  },
+  {
+   "nom": "Heracleum persicum",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Heracleum amplissimum",
+    "Heracleum carmeli",
+    "Heracleum glabrescens",
+    "Heracleum tromsoensis",
+    "Selinum persicum"
+   ]
+  },
+  {
+   "nom": "Heracleum sosnowskyi",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Herpestes javanicus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Mungos javanicus",
+    "Urva javanica"
+   ]
+  },
+  {
+   "nom": "Humulus scandens",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Antidesma scandens",
+    "Humulopsis scandens",
+    "Humulus aculeatus",
+    "Humulus japonicus",
+    "Humulus lupulus",
+    "Lupulus scandens"
+   ]
+  },
+  {
+   "nom": "Hydrocotyle ranunculoides",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Hedera natans",
+    "Hydrocotyle adoensis",
+    "Hydrocotyle americana",
+    "Hydrocotyle batrachioides",
+    "Hydrocotyle cymbalariaefolia",
+    "Hydrocotyle cymbalariifolia",
+    "Hydrocotyle natans",
+    "Hydrocotyle nutans",
+    "Hydrocotyle prolifera"
+   ]
+  },
+  {
+   "nom": "Impatiens glandulifera",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Balsamina macrochila",
+    "Balsamina roylei",
+    "Impatiens candida",
+    "Impatiens cornigera",
+    "Impatiens glanduligera",
+    "Impatiens macrochila",
+    "Impatiens moschata",
+    "Impatiens royleana",
+    "Impatiens roylei"
+   ]
+  },
+  {
+   "nom": "Koenigia polystachya",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Aconogonon polystachyum",
+    "Aconogonum polystachyum",
+    "Persicaria polystachya",
+    "Persicaria wallichii",
+    "Peutalis polystachya",
+    "Pleuropteropyrum hagei",
+    "Pleuropteropyrum polystachyum",
+    "Polygonum hagei",
+    "Polygonum molle",
+    "Polygonum polystachyum",
+    "Reynoutria polystachya",
+    "Reynoutria polystachyum",
+    "Rubrivena polystachya"
+   ]
+  },
+  {
+   "nom": "Lagarosiphon major",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Elodea crispa"
+   ]
+  },
+  {
+   "nom": "Lampropeltis getula",
+   "autres": [
+    "Lampropeltis californiae",
+    "Lampropeltis nigra",
+    "Lampropeltis splendida",
+    "Lampropeltis holbrooki",
+    "Lampropeltis floridana",
+    "Lampropeltis nigrita",
+    "Lampropeltis meansi"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Coluber getulus",
+    "Lamprpeltis getulus",
+    "Triaeniopholis arenarius"
+   ]
+  },
+  {
+   "nom": "Lepomis gibbosus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Eupomotis aureus",
+    "Eupomotis gibbosus",
+    "Labrus anutus",
+    "Lepomus gibbosus",
+    "Morone maculata",
+    "Perca gibbosa",
+    "Pomotis catesbei",
+    "Pomotis holbroockii",
+    "Pomotis ravenelii",
+    "Pomotis vulgaris",
+    "Sparus aureus",
+    "Sparus mocasinus"
+   ]
+  },
+  {
+   "nom": "Lespedeza cuneata",
+   "autres": [
+    "Lespedeza juncea"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Anila chinensis",
+    "Anthyllis cuneata",
+    "Aspalathus cuneata",
+    "Hedysarum sericeum",
+    "Lespedeza argyrea"
+   ]
+  },
+  {
+   "nom": "Limnoperna fortunei",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Limnoperna coreana",
+    "Limnoperna lacustris",
+    "Modiola cambodgensis",
+    "Modiola cambodjensis",
+    "Modiola lacustris",
+    "Mytilus martensi",
+    "Volsella fortunei"
+   ]
+  },
+  {
+   "nom": "Lithobates catesbeianus",
+   "autres": [
+    "Rana catesbeianus"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Lithobates catesbiana",
+    "Rana catesbeiana",
+    "Rana mugiens",
+    "Rana scapularis"
+   ]
+  },
+  {
+   "nom": "Ludwigia grandiflora",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Adenola grandiflora",
+    "Jussiaea grandiflora",
+    "Jussiaea michauxiana",
+    "Jussiaea uruguayensis",
+    "Ludwigia michauxiana",
+    "Ludwigia uruguayensis"
+   ]
+  },
+  {
+   "nom": "Ludwigia peploides",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Jussiaea californica"
+   ]
+  },
+  {
+   "nom": "Lygodium japonicum",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Adiantum scandens",
+    "Davallia scandens",
+    "Hydroglossum dissectum",
+    "Hydroglossum japonicum",
+    "Hydroglossum microstachyum",
+    "Lygodium chaerophylloides",
+    "Lygodium chochinchinense",
+    "Lygodium cochinchinense",
+    "Lygodium dissectum",
+    "Lygodium finlaysonianum",
+    "Lygodium hazaricum",
+    "Lygodium mearnsii",
+    "Lygodium microphyllum",
+    "Lygodium microstachyum",
+    "Lygodium pubescens",
+    "Lygodium tenue",
+    "Ophioglossum japonicum"
+   ]
+  },
+  {
+   "nom": "Lysichiton americanus",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Marisa cornuarietis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Ampullaria chiquitensis",
+    "Ampullaria cornuarietis",
+    "Ampullaria knorrii",
+    "Ampullaria rotula",
+    "Ceratodes fasciatus",
+    "Ceratodes rotula",
+    "Helix cornuarietis",
+    "Marisa rotula",
+    "Planorbis contrarius"
+   ]
+  },
+  {
+   "nom": "Microstegium vimineum",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Andropogon vimineus",
+    "Arthraxon lanceolatus",
+    "Arthraxon nodosus",
+    "Eulalia cantonensis",
+    "Eulalia cantoniensis",
+    "Eulalia vimenea",
+    "Eulalia viminea",
+    "Microstegium aristulatum",
+    "Microstegium cantonense",
+    "Microstegium debile",
+    "Microstegium dilatatum",
+    "Microstegium imberbe",
+    "Microstegium nodosum",
+    "Microstegium reticulatum",
+    "Microstegium willdenovianum",
+    "Microstegium willdenowianum",
+    "Pollinia cantonensis",
+    "Pollinia cantoniensis",
+    "Pollinia debile",
+    "Pollinia debilis",
+    "Pollinia dilatata",
+    "Pollinia imberbis",
+    "Pollinia viminea",
+    "Pollinia willdenoviana",
+    "Pollinia willdenowiana"
+   ]
+  },
+  {
+   "nom": "Misgurnus anguillicaudatus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cobitichthys dichachrous",
+    "Cobitichthys enalios",
+    "Cobitichthys polynema",
+    "Cobitis anguillicaudata",
+    "Cobitis bifurcata",
+    "Cobitis cirrhifurcata",
+    "Cobitis decemcirrosus",
+    "Cobitis haematopterus",
+    "Cobitis maculata",
+    "Cobitis micropus",
+    "Cobitis pectoralis",
+    "Cobitis psammismus",
+    "Cobitis rubripinnis",
+    "Misgurnus aguillicadatus",
+    "Misgurnus crossochilus",
+    "Misgurnus elongatus",
+    "Misgurnus lividus",
+    "Misgurnus punctatus",
+    "Nemacheilus lividus",
+    "Nemachilus lividus",
+    "Ussuria leptocephala"
+   ]
+  },
+  {
+   "nom": "Misgurnus bipartitus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Misgurnus cestoideus",
+    "Misgurnus erikssoni",
+    "Misgurnus mohoity",
+    "Nemacheilus bipartitus"
+   ]
+  },
+  {
+   "nom": "Morone americana",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Labrax nigricans",
+    "Morone pallida",
+    "Morone rufa",
+    "Perca americana",
+    "Perca immaculata",
+    "Perca mucronata",
+    "Roccus americanus"
+   ]
+  },
+  {
+   "nom": "Mulinia lateralis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Mactra lateralis",
+    "Mactra rostrata"
+   ]
+  },
+  {
+   "nom": "Muntiacus reevesi",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cervulus bridgemani",
+    "Cervulus sclateri",
+    "Cervulus sinensis",
+    "Cervus lachrymans",
+    "Cervus reevesi"
+   ]
+  },
+  {
+   "nom": "Myocastor coypus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Mastonotus popelairi",
+    "Mus coypus",
+    "Myocaster coypus",
+    "Myopotamus coypu",
+    "Myopotamus coypus"
+   ]
+  },
+  {
+   "nom": "Myriophyllum aquaticum",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Enydria aquatica",
+    "Myriophyllum brasiliense",
+    "Myriophyllum mattogrossense",
+    "Myriophyllum proserpinacoides"
+   ]
+  },
+  {
+   "nom": "Myriophyllum heterophyllum",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Myriophyllum mexicanum"
+   ]
+  },
+  {
+   "nom": "Nanozostera japonica",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Nanozostera americana",
+    "Zostera americana",
+    "Zostera japonica"
+   ]
+  },
+  {
+   "nom": "Nasua nasua",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Nasua fusca",
+    "Viverra nasua"
+   ]
+  },
+  {
+   "nom": "Nyctereutes procyonoides",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Canis procyonoides",
+    "Nyctereutes procynoides"
+   ]
+  },
+  {
+   "nom": "Obama nungara",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Ondatra zibethicus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Castor zibethicus",
+    "Fiber macrodon",
+    "Fiber nebrascensis",
+    "Fiber obscurus",
+    "Fiber occipitalis",
+    "Fiber osoyoosensis",
+    "Fiber spatulatus",
+    "Fiber zibethicus",
+    "Ondatra americana",
+    "Ondatra nebrascensis",
+    "Ondatra triradicatus"
+   ]
+  },
+  {
+   "nom": "Orconectes limosus",
+   "autres": [
+    "Faxonius limosus"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Astacus affinis",
+    "Astacus limosus",
+    "Cambarus affinis",
+    "Cambarus pealei"
+   ]
+  },
+  {
+   "nom": "Orconectes virilis",
+   "autres": [
+    "Faxonius virilis"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Cambarus couesi",
+    "Cambarus debilis",
+    "Cambarus virilis",
+    "Cambarus wisconsinensis"
+   ]
+  },
+  {
+   "nom": "Oxyura jamaicensis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Anas jamaicensis",
+    "Erismatura jamaicensis"
+   ]
+  },
+  {
+   "nom": "Pacifastacus leniusculus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Astacus klamathensis",
+    "Astacus leniusculus",
+    "Astacus oreganus",
+    "Astacus spec",
+    "Astacus trowbridgii",
+    "Pacifastacus trowbridgi"
+   ]
+  },
+  {
+   "nom": "Parthenium hysterophorus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Argyrochaeta bipinnatifida",
+    "Argyrochaeta parviflora",
+    "Echetrosis pentasperma",
+    "Parthenium lobatum",
+    "Parthenium pinnatifidum"
+   ]
+  },
+  {
+   "nom": "Cenchrus setaceus",
+   "autres": [
+    "Pennisetum setaceum"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Pennisetum atrosanguineum",
+    "Pennisetum cupreum",
+    "Pennisetum erythraeum",
+    "Pennisetum macrostachyon",
+    "Pennisetum numidicum",
+    "Pennisetum parisii",
+    "Pennisetum phalarioides",
+    "Pennisetum phalaroides",
+    "Pennisetum rueppelianum",
+    "Pennisetum ruppellii",
+    "Pennisetum scoparium",
+    "Pennisetum spectabile",
+    "Pennisetum tiberiadis",
+    "Phalaris setacea"
+   ]
+  },
+  {
+   "nom": "Perccottus glenii",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Eleotris dybowskii",
+    "Eleotris pleskei",
+    "Perccottus glehni",
+    "Percottus glehni",
+    "Percottus pleskei"
+   ]
+  },
+  {
+   "nom": "Persicaria perfoliata",
+   "autres": [
+    "Polygonum perfoliatum"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Ampelygonum perfoliatum",
+    "Chylocalyx perfoliatus",
+    "Echinocaulon perfoliatum",
+    "Fagopyrum perfoliatum",
+    "Polygonum paucifoliatum",
+    "Tracaulon perfoliatum",
+    "Truellum perfoliatum"
+   ]
+  },
+  {
+   "nom": "Pistia stratiotes",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Apiospermum obcordatum",
+    "Limnonesis commutata",
+    "Limnonesis friedrichsthaliana",
+    "Pistia aegyptiaca",
+    "Pistia aethiopica",
+    "Pistia africana",
+    "Pistia amazonica",
+    "Pistia brasiliensis",
+    "Pistia commutata",
+    "Pistia crispata",
+    "Pistia cumingii",
+    "Pistia gardneri",
+    "Pistia horkeliana",
+    "Pistia leprieuri",
+    "Pistia linguiformis",
+    "Pistia minor",
+    "Pistia natalensis",
+    "Pistia obcordata",
+    "Pistia occidentalis",
+    "Pistia schleideniana",
+    "Pistia spathulata",
+    "Pistia texensis",
+    "Pistia turpini",
+    "Pistia turpinii",
+    "Pistia weigeltiana",
+    "Zala asiatica"
+   ]
+  },
+  {
+   "nom": "Platydemus manokwari",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Plotosus lineatus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Platystacus anguillaris",
+    "Plotoseus ikapor",
+    "Plotossus anguillaris",
+    "Plotosus anguillaris",
+    "Plotosus arab",
+    "Plotosus brevibarbus",
+    "Plotosus castaneoides",
+    "Plotosus castaneus",
+    "Plotosus flavolineatus",
+    "Plotosus ikapor",
+    "Plotosus marginatus",
+    "Plotosus thunbergianus",
+    "Plotosus vittatus",
+    "Silurus arab",
+    "Silurus lineatus"
+   ]
+  },
+  {
+   "nom": "Procambarus clarkii",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Cambarus clarkii"
+   ]
+  },
+  {
+   "nom": "Procambarus fallax",
+   "autres": [
+    "Procambarus virginalis"
+   ],
+   "forme": "virginalis",
+   "synonymes": [
+    "Cambarus fallax"
+   ]
+  },
+  {
+   "nom": "Procyon lotor",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Procyon gloveralleni",
+    "Procyon maynardi",
+    "Procyon minor",
+    "Procyon nanus",
+    "Procyon priscus",
+    "Procyon simus",
+    "Ursus lotor"
+   ]
+  },
+  {
+   "nom": "Prosopis juliflora",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Acacia juliflora",
+    "Algarobia juliflora",
+    "Entada juliflora",
+    "Mimosa furcata",
+    "Mimosa juliflora",
+    "Neltuma juliflora",
+    "Neltuma occidenatlis",
+    "Prosopis vidaliana"
+   ]
+  },
+  {
+   "nom": "Pseudorasbora parva",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Fundulus virescens",
+    "Leuciscus parvus",
+    "Leuciscus pusillus",
+    "Micraspius mianowskii",
+    "Pseudorasbora altipinna",
+    "Pseudorasbora depressirostris",
+    "Pseudorasbora fowleri",
+    "Pseudorasbora monstrosa"
+   ]
+  },
+  {
+   "nom": "Pueraria montana",
+   "autres": [
+    "Pueraria lobata"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Dolichos grandiflorus",
+    "Dolichos grandifolius",
+    "Dolichos montanus",
+    "Glycine moniliforme",
+    "Pueraria omeiensis",
+    "Pueraria thumbergiana"
+   ]
+  },
+  {
+   "nom": "Pycnonotus cafer",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Turdus cafer"
+   ]
+  },
+  {
+   "nom": "Pycnonotus jocosus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Lanius jocosus"
+   ]
+  },
+  {
+   "nom": "Reynoutria japonica",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Fallopia japonica",
+    "Pleuropterus cuspidatus",
+    "Pleuropterus uzenensis",
+    "Pleuropterus zuccarinii",
+    "Polygonum cuspidatum",
+    "Polygonum hachidyoense",
+    "Polygonum hachijoense",
+    "Polygonum japonicum",
+    "Polygonum pictum",
+    "Polygonum reynoutria",
+    "Polygonum sieboldii",
+    "Polygonum zuccarinii",
+    "Reynoutria compactum",
+    "Reynoutria elata",
+    "Reynoutria hachidyoensis",
+    "Reynoutria hachijoensis",
+    "Reynoutria hastata",
+    "Reynoutria henryi",
+    "Reynoutria uzenensis",
+    "Reynoutria yabeana",
+    "Tiniaria japonica"
+   ]
+  },
+  {
+   "nom": "Reynoutria sachalinensis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Fallopia sachalinensis",
+    "Pleuropterus sachalinensis",
+    "Polygonum sachalinense",
+    "Polygonum sachalinensis",
+    "Polygonum vivax",
+    "Reynoutria brachyphylla",
+    "Tiniaria sachalinensis"
+   ]
+  },
+  {
+   "nom": "Reynoutria × bohemica",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Fallopia bohemica",
+    "Fallopia xbohemica",
+    "Polygonum bohemicum",
+    "Reynoutria bohemica",
+    "Reynoutria mizushimae",
+    "Reynoutria vivax",
+    "Reynoutria xbohemica"
+   ]
+  },
+  {
+   "nom": "Rugulopteryx okamurae",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Dictyota marginata",
+    "Dictyota okamurae",
+    "Dilophus marginatus",
+    "Dilophus okamurae"
+   ]
+  },
+  {
+   "nom": "Salvinia molesta",
+   "autres": [
+    "Salvinia adnata"
+   ],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Sciurus carolinensis",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Sciurus niger",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Solenopsis geminata",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Atta clypeata",
+    "Atta coloradensis",
+    "Atta geminata",
+    "Atta lincecumii",
+    "Atta rufa",
+    "Diplorhoptrum drewseni",
+    "Myrmica glaber",
+    "Myrmica laevissima",
+    "Myrmica mellea",
+    "Myrmica paleata",
+    "Myrmica polita",
+    "Myrmica saxicola",
+    "Solenopsis cephalotes",
+    "Solenopsis eduardi",
+    "Solenopsis mandibularis"
+   ]
+  },
+  {
+   "nom": "Solenopsis invicta",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Solenopsis wagneri"
+   ]
+  },
+  {
+   "nom": "Solenopsis richteri",
+   "autres": [],
+   "forme": null,
+   "synonymes": []
+  },
+  {
+   "nom": "Tamias sibiricus",
+   "autres": [
+    "Eutamias sibiricus"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Sciurus sibiricus"
+   ]
+  },
+  {
+   "nom": "Threskiornis aethiopicus",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Tantalus aethiopicus"
+   ]
+  },
+  {
+   "nom": "Trachemys scripta",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Chrysemys elegans",
+    "Chrysemys scripta",
+    "Emys cumberlandensis",
+    "Emys elegans",
+    "Emys holbrooki",
+    "Emys sanguinolenta",
+    "Emys troosti",
+    "Emys vittata",
+    "Pseudemys elegans",
+    "Pseudemys grayi",
+    "Pseudemys scripta",
+    "Testudo scripta",
+    "Testudo serrata",
+    "Trachemys lineata"
+   ]
+  },
+  {
+   "nom": "Triadica sebifera",
+   "autres": [
+    "Sapium sebiferum"
+   ],
+   "forme": null,
+   "synonymes": [
+    "Carumbium sebiferum",
+    "Croton macrocarpus",
+    "Croton sebifer",
+    "Croton sebiferum",
+    "Excoecaria sebifera",
+    "Sapium chihsinianum",
+    "Sapium pleiocarpum",
+    "Seborium chinense",
+    "Seborium sebiferum",
+    "Stillingfleetia sebifera",
+    "Stillingia sebifera",
+    "Stillingia sinensis",
+    "Triadica chinensis",
+    "Triadica sinensis"
+   ]
+  },
+  {
+   "nom": "Vespa mandarinia",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Vespa japonica",
+    "Vespa latilineata",
+    "Vespa sonani"
+   ]
+  },
+  {
+   "nom": "Vespa velutina",
+   "autres": [],
+   "forme": "nigrithorax",
+   "synonymes": [
+    "Vespa auraria",
+    "Vespa fruhstorferi",
+    "Vespa immaculata"
+   ]
+  },
+  {
+   "nom": "Wasmannia auropunctata",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Hercynia panamana",
+    "Ochetomyrmex auropunctatus",
+    "Tetramorium auropunctatum",
+    "Wasmannia glabra",
+    "Xiphomyrmex atomum"
+   ]
+  },
+  {
+   "nom": "Xenopus laevis",
+   "autres": [],
+   "forme": null,
+   "synonymes": [
+    "Bufo laevis",
+    "Dactylethera boiei",
+    "Dactylethera laevis",
+    "Dactylethra bufonia",
+    "Dactylethra capensis",
+    "Dactylethra delalandii",
+    "Dactylethra laevis",
+    "Dactylethra levis",
+    "Engystoma laevis",
+    "Leptopus boiei",
+    "Leptopus oxydactylus",
+    "Pipa africana",
+    "Pipa bufonia",
+    "Pipa laevis",
+    "Tremeropugus typicus",
+    "Xenopus bojei"
+   ]
+  },
+  {
+   "autres": [],
+   "forme": null,
+   "nom": "Celastrus orbiculatus",
+   "applicable_le": "2027-08-02",
+   "acte": "règlement d'exécution (UE) 2022/1203",
+   "synonymes": [
+    "Catha articulata",
+    "Celastrus articulatus",
+    "Celastrus crispulus",
+    "Celastrus insularis",
+    "Celastrus jeholensis",
+    "Celastrus tatarinowii",
+    "Ilex leucantha"
+   ]
+  },
+  {
+   "autres": [],
+   "forme": null,
+   "nom": "Castor canadensis",
+   "applicable_le": "2027-08-07",
+   "acte": "règlement d'exécution (UE) 2025/1422",
+   "synonymes": [
+    "Castor caecator"
+   ]
+  },
+  {
+   "autres": [
+    "Neovison vison",
+    "Mustela vison"
+   ],
+   "forme": null,
+   "nom": "Neogale vison",
+   "applicable_le": "2027-08-07",
+   "acte": "règlement d'exécution (UE) 2025/1422",
+   "synonymes": []
+  }
+ ]
+}

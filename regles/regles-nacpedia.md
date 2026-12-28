@@ -82,7 +82,7 @@
 | Format image | JPEG + AVIF/vignettes par `build.ps1` | WebP | **Chaîne actuelle conservée** (AVIF plus léger que WebP ; « rien ne change pour le visiteur ») |
 | Crédits | dans la fiche | `data/photos.json` | **Dans la fiche** (source de vérité) ; `photos.json` peut être *généré* par script si utile |
 | Texte alternatif | — | écrit par le Rédacteur | **Ajouté** : champ `alt` sur chaque photo |
-| Réglementation | `legalite` : UE + pays où interdit | France (arrêté du 8/10/2018) + CITES | **Les deux** : `legalite` complété par `france` et `cites` (voir PLAN.md) |
+| Réglementation | `legalite` : UE + pays où interdit | France (arrêté du 8/10/2018) + CITES | **UE + pays où interdit** (règle d'or 5, décision du fondateur du 2026-12-28), liste de l'Union contrôlée par script (`outils/liste_ue.py`) ; `france` et `cites` complétés par script pour les fiches des IA |
 | Santé | — | renvoi vétérinaire NAC | **Ajouté** |
 | Faits sourcés | sources en bas de fiche | chaque fait porte ses sources | **Ajouté sans casser le format** : champ `preuves` (champ → identifiants de sources) |
 | Date | — | date de mise à jour affichée | **Ajouté** : `miseAJour`, `redigePar` |

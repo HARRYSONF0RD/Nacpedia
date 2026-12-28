@@ -67,6 +67,16 @@ def _consigne_role(fonction, tache, racine=RACINE):
     return f"{role}\n\n--- Tâche de cette séance ---\n{tache}" if role else tache
 
 
+def reconnaitre(ref, idees):
+    """Identifiant de l'idée désignée par un agent : son identifiant, ou son titre exact (casse et espaces ignorés).
+    2026-12-28 : des votants citaient le titre ; leurs votes étaient jetés sans trace. Titre porté par deux idées = None."""
+    ref = " ".join(str(ref or "").split()).strip(" «»\"'").casefold()
+    if any(i["id"].casefold() == ref for i in idees):
+        return next(i["id"] for i in idees if i["id"].casefold() == ref)
+    ids = [i["id"] for i in idees if " ".join(i["titre"].split()).strip(" «»\"'").casefold() == ref]
+    return ids[0] if len(ids) == 1 else None
+
+
 def seance(contexte, k=None, racine=RACINE):
     """contexte = {"stats", "pages", "idees_passees"} (préparé par script). Renvoie le procès-verbal de la séance."""
     k = {"racine": racine, **(k or {})}
@@ -101,7 +111,12 @@ def seance(contexte, k=None, racine=RACINE):
         try:
             r = lancer_en_famille(_agent(fonction, nom, SCHEMA_PREVOTE, consigne=CONSIGNE_PREVOTE + IDENTITE_VOTE),
                                   {"idees": autres}, fam_pre[role], **k)
-            prevotes += [{"votant": role, "idee": n["idee"], "note": n["note"]} for n in r["sortie"]["notes"]]
+            for n in r["sortie"]["notes"]:
+                i = reconnaitre(n["idee"], pv["idees"])
+                if i:
+                    prevotes.append({"votant": role, "idee": i, "note": n["note"]})
+                else:
+                    pv.setdefault("votes_refuses", []).append(f"{nom} (pré-vote) : idée inconnue « {str(n['idee'])[:80]} »")
         except ErreurAgent as e:
             pv.setdefault("absents", []).append(f"{nom} (pré-vote) : {e}")
     retenues = set(conseil.preconseil(pv["idees"], prevotes))
@@ -109,7 +124,7 @@ def seance(contexte, k=None, racine=RACINE):
     # 3. Objections
     try:
         r = _agent("avocat", "MOMOS", SCHEMA_OBJECTIONS, consigne=_consigne_role("avocat", CONSIGNE_OBJECTIONS)).lancer({"idees": au_vote}, **k)
-        pv["objections"] = {o["idee"]: o["objection"] for o in r["sortie"]["objections"]}
+        pv["objections"] = {reconnaitre(o["idee"], au_vote) or o["idee"]: o["objection"] for o in r["sortie"]["objections"]}
     except ErreurAgent as e:
         pv.setdefault("absents", []).append(f"MOMOS (objections) : {e}")
     # 4. Votes
@@ -136,13 +151,19 @@ def seance(contexte, k=None, racine=RACINE):
             pv.setdefault("absents", []).append(f"{nom} (vote) : {e}")
             continue
         for v in r["sortie"]["votes"]:
-            if v["idee"] in votes:
-                vote = {**v, "votant": role}
-                try:
-                    conseil.controler_vote(vote)
-                    votes[v["idee"]].append(vote)
-                except conseil.VoteInvalide as e:
-                    pv.setdefault("votes_refuses", []).append(str(e))
+            i = reconnaitre(v["idee"], a_noter)
+            if i is None:
+                pv.setdefault("votes_refuses", []).append(f"{nom} : idée inconnue « {str(v['idee'])[:80]} »")
+                continue
+            if any(x["votant"] == role for x in votes[i]):  # la même idée notée deux fois (titre et identifiant)
+                pv.setdefault("votes_refuses", []).append(f"{nom} : second vote ignoré pour {i}")
+                continue
+            vote = {**v, "idee": i, "votant": role}
+            try:
+                conseil.controler_vote(vote)
+                votes[i].append(vote)
+            except conseil.VoteInvalide as e:
+                pv.setdefault("votes_refuses", []).append(str(e))
     # 5. Calcul par script, départage et compte rendu par ZEUS
     president = _agent("president", "ZEUS", SCHEMA_PRESIDENT)
     provisoire = conseil.classement(au_vote, votes)

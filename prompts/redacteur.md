@@ -16,6 +16,9 @@ Un script vérifie que **chaque** fait est classé : un seul oubli et ta répons
 - n'écris PAS `accroche` : ÉCHO, l'agent du français, l'écrit ensuite à partir des anecdotes et des champs vérifiés (2026-12-14) ;
 - valeurs d'entretien en fourchettes, comme dans les faits, sans les élargir ni les resserrer ;
 - **désaccord entre sources** : chaque fait porte le `rang` de sa source (A = la plus fiable, puis B, puis C). Si deux faits se contredisent, écris la valeur du fait de meilleur rang et appuie le champ sur ce fait ; à rang égal, réunis les fourchettes ;
+- **unités** : seulement des litres, des centimètres et des °C, jamais de gallons, de pouces ni de °F. Un fait en gallons porte déjà sa « conversion par script » : reprends ce nombre de litres ;
+- **le volume du bac s'écrit une seule fois**, dans `parametresEau.volumeMinimum`, et ses dimensions dans `parametresEau.dimensionsBacMin` ; jamais dans `amenagement` ni ailleurs (deux volumes différents = contradiction refusée) ;
+- un fait peut avoir sa `valeur` dans la langue d'origine : traduis-la fidèlement, sans rien ajouter ;
 - ton neutre et prudent, jamais d'exagération (« idéal pour débutant » seulement si un fait le dit) ;
 - santé : décrire les signes et renvoyer vers un vétérinaire NAC, jamais de traitement ni de dose.
 

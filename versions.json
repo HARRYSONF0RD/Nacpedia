@@ -1,4 +1,8 @@
 [
+  {"version": "1.17.6", "date": "2026-12-28", "items": [
+    {"pour": "public", "texte": "Règle d'or 5 (réglementation) : chaque fiche dit si l'espèce peut être détenue dans l'Union européenne, et dans quels pays elle est interdite ou protégée. L'ancienne et la nouvelle version de la règle sont dans l'historique de la charte."},
+    {"pour": "public", "texte": "Les fiches écrites par les IA sont maintenant contrôlées avec la liste officielle européenne des espèces interdites : les IA n'écrivent pas de fiche pour une espèce de cette liste."}
+  ]},
   {"version": "1.17.5", "date": "2026-12-15", "items": [{"pour": "public", "texte": "Carte du site : la liste « Tous les liens entre les blocs » s'ouvre et se ferme en douceur, et sa petite flèche pivote."}]},
   {"version": "1.17.4", "date": "2026-12-15", "items": [{"pour": "public", "texte": "Carte du site : les pointes des flèches arrivent maintenant nettement au bord des tuiles, au milieu et jamais dans un coin, et les traits épais ne dépassent plus de leur pointe."}]},
   {"version": "1.17.3", "date": "2026-12-15", "items": [

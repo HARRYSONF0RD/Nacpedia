@@ -4,7 +4,7 @@ Tu reçois une espèce, la liste des champs voulus et le texte de pages sources 
 
 Pour chaque information utile à un champ voulu, ajoute un fait :
 - `champ` : le nom du champ (ex. `temperature`, `ph`, `tailleAdulte`, `alimentation`, `comportement`) ;
-- `valeur` : l'information, courte, avec ses unités ;
+- `valeur` : l'information, courte, en français, avec ses unités, **sans aucun mot qui ne soit pas dans l'extrait** (ex. « territorial » ne s'écrit que si l'extrait le dit) ; un script compare la valeur à l'extrait ;
 - `extrait` : la phrase ou le morceau de phrase de la page qui la contient, **copié caractère pour caractère** (20 à 300 caractères), sans le reformuler, sans le traduire, sans le raccourcir au milieu ;
 - `source` : l'`id` de la page.
 

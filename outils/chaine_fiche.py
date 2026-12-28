@@ -22,6 +22,7 @@ import agents  # noqa: E402
 import apis  # noqa: E402
 import controleurs  # noqa: E402
 import igph  # noqa: E402
+import liste_ue  # noqa: E402
 import photographe  # noqa: E402
 import photos  # noqa: E402
 import validateur  # noqa: E402
@@ -29,6 +30,9 @@ import web  # noqa: E402
 from agent import ErreurAgent  # noqa: E402
 
 BROUILLONS = "etat/brouillons"
+ATTENTES_MAX = 3        # reports d'une même fiche (quota, photos) avant abandon : elle ne bloque pas la file
+ATTENTE_JOURS_MAX = 14  # au-delà, une fiche en attente de photos est refaite depuis le début
+REECRITURES_LIBRES = 3  # champs non vitaux réécrits au plus par fiche (les vitaux le sont toujours)
 FAITS_MIN = 6           # moins de faits prouvés = pas de rédaction
 SOURCES_MAX = 10
 TEXTE_PAGE_MAX = 24000  # (6000 jusqu'au 2026-12-13 : coupait les sections d'entretien) caractères par page envoyés à ARIANE (Gemini Flash Lite : 250 000 jetons/min ; un moteur trop
@@ -120,21 +124,33 @@ def legalite_par_script(nom, fichier, speciesplus=None):
     annexe = annexe if annexe in ("I", "II", "III") else ("Non listée" if annexe.lower().startswith("non") or not annexe else None)
     ue = str(sp.get("annexe_ue") or "—").split(",")[0].strip()
     ue = ue if ue in ("A", "B", "C", "D") else "—"
-    simple = annexe == "Non listée" and ue == "—" and fichier in ("poisson", "plantes")
+    # Liste de l'Union des espèces exotiques envahissantes (2026-12-28) : contrôlée par script sur le texte officiel.
+    eee = liste_ue.verifier(nom)
+    le = "/".join(reversed(eee["date"].split("-")))
+    simple = annexe == "Non listée" and ue == "—" and fichier in ("poisson", "plantes") and eee["etat"] == "absente"
     leg = {
-        "restrictions": [],
+        "restrictions": [] if eee["etat"] == "absente" else [{
+            "pays": "Union européenne (27 États membres)",
+            "interdit": ["détention", "élevage", "transport", "vente et échange", "relâcher dans la nature"],
+            "precision": f"Espèce exotique envahissante préoccupante pour l'Union ({eee['entree']})"
+                         + (f", interdiction applicable le {eee['applicable_le']}." if eee.get("applicable_le") else "."),
+            "source": eee["texte"]}],
         "france": {"statut": "Libre" if simple else None, "source": ARRETE_2018},
         "cites": {"annexe": annexe, "annexeUE": ue, "source": sp["source"]},
-        "ailleurs": ("Légale à notre connaissance : espèce non inscrite à la CITES ni aux annexes du règlement (CE) 338/97."
-                     if simple else "À vérifier : espèce inscrite à la CITES ou aux annexes UE."),
+        "ailleurs": (f"Légale à notre connaissance dans l'Union européenne : espèce absente de la liste des espèces exotiques "
+                     f"envahissantes interdites (règlement (UE) n° 1143/2014, texte au {le}), non inscrite à la CITES ni aux "
+                     "annexes du règlement (CE) 338/97."
+                     if simple else "À vérifier : espèce inscrite à la CITES, aux annexes UE ou sur la liste des espèces exotiques envahissantes."),
         "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
-        "avertissement": ("Vérification automatique limitée à la CITES, aux annexes du règlement (CE) 338/97 (Species+) et à "
-                          "l'arrêté français du 8 octobre 2018. La liste UE des espèces exotiques envahissantes (règlement "
-                          "1143/2014) et les règles locales ne sont pas vérifiées ici."),
+        "avertissement": (f"Vérifié automatiquement : liste européenne des espèces exotiques envahissantes (texte au {le}), "
+                          "CITES et annexes du règlement (CE) 338/97 (Species+), arrêté français du 8 octobre 2018. Les "
+                          "interdictions propres à un autre pays, à une région ou à une commune ne sont pas recensées ici : "
+                          "se renseigner auprès des autorités avant d'acheter ou de transporter."),
     }
     sources = [{"nomSite": "speciesplus.net", "lien": sp["source"]["lien"], "rang": "A"},
                {"nomSite": "legifrance.gouv.fr", "lien": ARRETE_2018["lien"], "rang": "A"},
-               {"nomSite": "eur-lex.europa.eu", "lien": REGLEMENT_338["lien"], "rang": "A"}]
+               {"nomSite": "eur-lex.europa.eu", "lien": REGLEMENT_338["lien"], "rang": "A"},
+               {"nomSite": "eur-lex.europa.eu", "lien": eee["texte"]["lien"], "rang": "A"}]
     return leg, sources
 
 
@@ -621,8 +637,8 @@ def reparer(fiche, fichier, ctl, appuis, faits):
     """Réparer plutôt qu'abandonner (2026-12-13) : un champ démenti par ALÉTHEIA (et sa contre-expertise) n'est pas
     publié : il devient « Non précisé » (comme affaiblir), la taille reprend le relevé FishBase (rang A), l'accroche est
     refaite par script avec les seuls champs vérifiés. Rien de nouveau n'est affirmé : la fiche ne fait que perdre de
-    l'information. Une autre raison de refus (Validateur, LYNCÉE, ASCLÉPIOS, contrôleur indisponible) n'est pas
-    réparable. Renvoie la liste des réparations, ou None si la fiche ne peut pas être réparée."""
+    l'information. De même pour une alerte prouvée de LYNCÉE ou d'ASCLÉPIOS sur un champ précis (2026-12-28). Une raison
+    sans champ (Validateur, contrôleur indisponible) n'est pas réparable. Renvoie la liste des réparations, ou None si la fiche ne peut pas être réparée."""
     if not ctl.get("refus") or len(ctl["refus"]) != len(ctl["raisons"]):
         return None
     ctl = {**ctl, "refus": list(dict.fromkeys(ctl["refus"]))}  # un champ refusé deux fois (preuve + démenti) : une réparation
@@ -641,6 +657,10 @@ def reparer(fiche, fichier, ctl, appuis, faits):
         section, _, sous = c.partition(".")
         if c == "accroche":
             a_refaire = True
+            continue
+        if c == "niveauDifficulte":  # rien à mettre à la place : la chaîne la fait réécrire dans le vocabulaire, ou abandonne
+            preuves.pop(c, None)
+            notes.append("niveauDifficulte : refusée → à réécrire")
             continue
         if c == "nom":
             # Nom commun mal appuyé (I03) ou démenti : remplacé par le nom scientifique, prouvé par GBIF (rang A) ;
@@ -670,7 +690,7 @@ def reparer(fiche, fichier, ctl, appuis, faits):
             preuves.pop(c, None)
         else:
             return None
-        notes.append(f"{c} : démenti → retiré (« Non précisé »)" + (" ; taille reprise de FishBase" if taille and section == "caracteristiques" else ""))
+        notes.append(f"{c} : refusé → retiré (« Non précisé »)" + (" ; taille reprise de FishBase" if taille and section == "caracteristiques" else ""))
     # Preuve de la taille reprise de FishBase : source rang A ajoutée si besoin
     for k, v in list(preuves.items()):
         if isinstance(v, list) and v[:1] == ["__fb__"]:
@@ -706,6 +726,7 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
     ALÉTHEIA revérifie (autre famille que CADMOS). Tout échec laisse « Non précisé » (le seuil tranche ensuite).
     forcer : champs réécrits même s'ils ne sont ni vitaux ni vides (difficulté refusée par le Sénat, essai n°17) ;
     un champ à vocabulaire fermé (niveauDifficulte) reçoit ses valeurs permises et une valeur hors liste est refusée.
+    Un champ ni vital ni à vocabulaire fermé reste « Non précisé » si un agent est indisponible (pas d'attente).
     Renvoie (notes, champs réécrits, raison d'attente ou None si un agent est sans quota)."""
     motifs = {}
     for c, r in zip(ctl.get("refus") or [], ctl.get("raisons") or []):
@@ -715,8 +736,12 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
         if c not in forcer and (c not in vitaux(fichier) or not _vide(validateur._valeur(fiche, c))):
             continue
         permises = list(validateur.SCH["niveauDifficulte"]) if c == "niveauDifficulte" else None  # pas vital, ou déjà repris par script (taille FishBase, alimentation FishBase)
+        libre = not permises and c not in vitaux(fichier)
         section = c.split(".")[0]
-        cands = [f for f in faits if f.get("champ") in (c, section)][:FAITS_REECRITURE_MAX]
+        # faits du champ ou de sa section, et ceux que CADMOS avait déjà cités pour lui (2026-12-28)
+        cites = {i for a in appuis if a["champ"] == c for i in a["faits"]}
+        cands = [f for f in faits if f["id"] in cites or f.get("champ") in (c, section)]
+        cands = sorted(cands, key=lambda f: f["id"] not in cites)[:FAITS_REECRITURE_MAX]
         if not cands:
             notes.append(f"{c} : aucun fait accepté pour le réécrire")
             continue
@@ -727,6 +752,9 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
                 "faits": [{"id": f["id"], "valeur": f.get("valeur"), "extrait": f.get("extrait"), "rang": f.get("rang")} for f in cands]},
                 **k)
         except ErreurAgent as e:
+            if libre:
+                notes.append(f"{c} : réécriture impossible ({str(e)[:100]})")
+                continue
             return notes, reecrits, f"CADMOS (réécriture de {c}) indisponible : {str(e)[:150]}"
         valeur = r["sortie"]["valeur"].strip()
         ids_ok = {f["id"] for f in cands}
@@ -760,12 +788,14 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
         ok, pourquoi = controleurs.verifier_champ(fiche, c, faits, appuis, exclure, **k)
         if ok is None:
             annuler(pourquoi)
+            if libre:
+                continue
             return notes, reecrits, pourquoi
         if not ok:
             annuler(f"ALÉTHEIA : {pourquoi}")
             continue
         reecrits.append(c)
-        notes.append(f"{c} : démenti → réécrit par CADMOS (« {valeur[:80]} », faits {', '.join(ids)}) et confirmé par ALÉTHEIA")
+        notes.append(f"{c} : refusé → réécrit par CADMOS (« {valeur[:80]} », faits {', '.join(ids)}) et confirmé par ALÉTHEIA")
     return notes, reecrits, None
 
 
@@ -836,13 +866,65 @@ def champs_voulus(modele):
     return sorted({c.split(".")[0] for c, _ in controleurs._feuilles(modele)} - controleurs.CHAMPS_SANS_PREUVE)
 
 
+_INDISPONIBLE = re.compile(r"^(?:ALÉTHEIA|LYNCÉE|ASCLÉPIOS) indisponible")
+
+
+def _separer(ctl):
+    """(raisons d'indisponibilité, vrai si tout le reste est réparable) : un contrôleur sans quota n'est pas un refus."""
+    absents = [r for r in ctl["raisons"] if _INDISPONIBLE.match(r)]
+    return absents, len(ctl["refus"]) == len(ctl["raisons"]) - len(absents)
+
+
+def _precedent(racine, nom):
+    """Brouillon « en attente » de la même espèce, ou {}."""
+    try:
+        r = json.loads((Path(racine) / BROUILLONS / f"{validateur.slug(nom)}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return r if r.get("etat") == "attente" else {}
+
+
+def reprenable_aux_photos(precedent, fichier, aujourd_hui=None):
+    """La fiche en attente avait passé tous les contrôles et n'attendait que ses photos, depuis 14 jours au plus, et les
+    scripts d'aujourd'hui l'acceptent encore : seule l'étape des photos est à refaire (2026-12-28)."""
+    if precedent.get("etape") != "photos" or not precedent.get("fiche") or precedent.get("fichier") != fichier:
+        return False
+    try:
+        age = ((aujourd_hui or date.today()) - date.fromisoformat(precedent.get("controlee_le") or "")).days
+    except ValueError:
+        return False
+    fiche = precedent["fiche"]
+    return (0 <= age <= ATTENTE_JOURS_MAX and not verifier_seuil(fiche, fichier) and not controleurs.regles_gardien(fiche, fichier)
+            and not [e for e in validateur.valider(fiche, fichier, strict=True)
+                     if e.gravite in ("critique", "erreur") and not controleurs._ecart_photo(e)])
+
+
+def _hors_liste_ue(*noms):
+    """Raison d'abandon si un des noms est sur la liste européenne des espèces interdites (outils/liste_ue.py)."""
+    for n in noms:
+        try:
+            r = liste_ue.verifier(n)
+        except (OSError, ValueError):
+            continue  # liste illisible ou nom incomplet : legalite_par_script échouera, le Validateur refusera la fiche
+        if r["etat"] != "absente":
+            return (f"{n} : interdite dans l'Union européenne (règlement 1143/2014, « {r['entree']} », {r['etat']}) ; "
+                    "le site ne promeut pas les espèces interdites")
+    return None
+
+
 def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE):
     """Renvoie le rapport {"etat": "brouillon" | "abandon", "etape", "raisons", "fiche", …} et l'écrit dans etat/brouillons/."""
     o = {"api": _api, "lire": _lire, "photos": photos.candidates, "demander": None, **(outils or {})}
     k = {"racine": racine, **({"demander": o["demander"]} if o["demander"] else {})}
     rapport = {"espece": nom, "fichier": fichier, "etapes": {}}
 
+    precedent = _precedent(racine, nom)
+
     def fin(etat, etape, raisons):
+        if etat == "attente":  # reports comptés : une fiche toujours reportée ne bloque pas la file (2026-12-28)
+            rapport["attentes"] = (precedent.get("attentes") or 0) + 1
+            if rapport["attentes"] >= ATTENTES_MAX:
+                etat, raisons = "abandon", raisons + [f"{rapport['attentes']} reports de suite : fiche abandonnée"]
         rapport.update({"etat": etat, "etape": etape, "raisons": raisons})
         igph.greffer("chaîne des fiches", f"{etat} : {nom}", {"etape": etape, "raisons": raisons[:5]}, racine=racine)
         dossier = Path(racine) / BROUILLONS
@@ -858,9 +940,30 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
     if igph.stop_actif(racine):
         return fin("abandon", "départ", ["STOP actif"])
     igph.greffer("chaîne des fiches", f"départ : {nom}", {"fichier": fichier}, racine=racine)
+
+    def etape_photos():
+        """7. HÉLIOS. Un échec met la fiche en attente : elle a passé tous les contrôles, seules les photos manquent."""
+        try:
+            gardees, _ = o["photos"](nom)
+            ph = photographe.choisir(nom, gardees, lecteur=o.get("lecteur_images") or photographe.telecharger, **k)
+        except Exception as e:  # noqa: BLE001 — banque d'images muette, moteur sans quota, choix refusé
+            return fin("attente", "photos", [f"photos : {type(e).__name__} : {str(e)[:300]}"])
+        rapport["photos"] = ph["photos"]
+        rapport["etapes"]["HÉLIOS"] = {"moteur": ph["moteur"], "ecartees": len(ph["ecartees"])}
+        return fin("brouillon", "fin", [])
+
+    interdite = _hors_liste_ue(nom)  # avant toute requête d'IA
+    if interdite:
+        return fin("abandon", "legalite", [interdite])
+    if reprenable_aux_photos(precedent, fichier):
+        rapport.update({c: precedent[c] for c in ("etapes", "fiche", "controlee_le")})
+        return etape_photos()
     try:
         # 1. ARGOS
         api = o["api"](nom)
+        interdite = _hors_liste_ue(*[n for n in [((api or {}).get("gbif") or {}).get("nom_valide")] if n])
+        if interdite:
+            return fin("abandon", "legalite", [interdite])
         r = agents.chercher({"espece": nom, "fiche": fiche_actuelle or {}, "api": api}, **k)
         rapport["etapes"]["ARGOS"] = {"moteur": r["moteur"], "changements": r["sortie"]["changements"]}
         famille_argos = r["famille"]
@@ -895,6 +998,9 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
         # Rang de la source de chaque fait : en cas de désaccord, la source du meilleur rang l'emporte (fondateur, 2026-12-13)
         ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages) + faits_fishipedia(pages) + faits_atlas(api)
+        rapport["etapes"]["ÉCHO"]["valeurs_rendues_a_l_extrait"] = [
+            {"id": f["id"], "avant": f["valeur_ariane"]} for f in ex["acceptes"] if f.get("valeur_ariane")]
+        rapport["etapes"]["conversions"] = agents.convertir_unites(ex["acceptes"])
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS
@@ -1050,16 +1156,26 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
         if ctl["bloque"]:
             # Réparer plutôt qu'abandonner : les champs démentis sont retirés, puis la fiche repasse les scripts.
+            absents, reste_reparable = _separer(ctl)
+            if absents and reste_reparable:  # un contrôleur sans quota n'a pas dit non : la fiche attend (2026-12-28)
+                return fin("attente", "controleurs", ctl["raisons"])
             anciens = {c: validateur._valeur(fiche, c) for c in ctl.get("refus") or []}
             notes = reparer(fiche, fichier, ctl, appuis, ex["acceptes"])
             if notes is None:
                 return fin("abandon", "controleurs", ctl["raisons"])
             rapport["etapes"]["reparations"] = {"refus": ctl["raisons"], "faites": notes}
             # Champ vital démenti : réécrit par CADMOS puis revérifié par ALÉTHEIA, au lieu d'être vidé (2026-12-15)
-            notes_v, reecrits, attente = reecrire_vitaux(fiche, fichier, ctl, anciens, ex["acceptes"], appuis, red["famille"], **k)
+            # ainsi que la difficulté refusée et quelques champs non vitaux vidés (2026-12-28 : la fiche garde son contenu).
+            libres = [c for c in dict.fromkeys(ctl["refus"]) if c not in vitaux(fichier) and c not in ("nom", "accroche", "niveauDifficulte")
+                      and isinstance(validateur._valeur(fiche, c), str) and _vide(validateur._valeur(fiche, c))][:REECRITURES_LIBRES]
+            forcer = tuple(libres) + (("niveauDifficulte",) if "niveauDifficulte" in ctl["refus"] else ())
+            notes_v, reecrits, attente = reecrire_vitaux(fiche, fichier, ctl, anciens, ex["acceptes"], appuis, red["famille"],
+                                                         forcer=forcer, **k)
             notes += notes_v
             if attente:
                 return fin("attente", "reecriture", [attente])
+            if "niveauDifficulte" in forcer and "niveauDifficulte" not in reecrits:
+                return fin("abandon", "controleurs", ctl["raisons"] + ["niveauDifficulte refusée et non réécrite"])
             if "accroche" in ctl["refus"]:
                 # Accroche démentie : ÉCHO la réécrit avec les champs vérifiés restants (fondateur, 2026-12-14) ; le
                 # gabarit de reparer() ne reste que pour le rejeu sans IA (anticipation.py). ÉCHO sans quota = attente.
@@ -1073,28 +1189,50 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                     return fin("attente", "accroche", [pourquoi])
                 if not ok:
                     return fin("abandon", "controleurs", ctl["raisons"] + [f"accroche réécrite par ÉCHO démentie : {pourquoi}"])
-            retires_ctl = [{"champ": c, "organismes": [], "motif": "démenti par ALÉTHEIA et la contre-expertise : à compléter "
-                            "avec une source sérieuse qui le dit"} for c in dict.fromkeys(ctl["refus"]) if c not in reecrits]
+            appuis = [a for a in appuis if a["champ"] not in ctl["refus"] or a["champ"] in reecrits
+                      or (a["champ"] == "accroche" and "accroche" in ctl["refus"])]
+
+            def restes():
+                return [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in validateur.valider(fiche, fichier, strict=True)
+                        if e.gravite in ("critique", "erreur") and not controleurs._ecart_photo(e)] \
+                    + [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in controleurs.regles_gardien(fiche, fichier)]
+            if restes():
+                return fin("abandon", "controleurs", ctl["raisons"] + ["après réparation : " + r for r in restes()])
+            # Fiche réparée relue par LYNCÉE et ASCLÉPIOS (2026-12-28). Une nouvelle alerte = le champ est retiré, sans
+            # seconde réécriture ; accroche ou difficulté encore refusée, ou alerte sans champ = abandon.
+            rel = controleurs.relire(fiche, fichier, ex["acceptes"], appuis, red["famille"], **k)
+            rapport["etapes"]["relecture"] = {c: rel[c] for c in ("raisons", "anomalies", "alertes")}
+            retires_2 = []
+            if rel["bloque"]:
+                absents, reste_reparable = _separer(rel)
+                if absents and reste_reparable:
+                    return fin("attente", "controleurs", rel["raisons"])
+                avant = {c: validateur._valeur(fiche, c) for c in rel["refus"]}
+                if {"accroche", "niveauDifficulte"} & set(rel["refus"]) or reparer(fiche, fichier, rel, appuis, ex["acceptes"]) is None:
+                    return fin("abandon", "controleurs", ctl["raisons"] + ["à la relecture : " + r for r in rel["raisons"]])
+                retires_2 = [c for c in dict.fromkeys(rel["refus"]) if not c.startswith("filtres:")]
+                for c in retires_2:  # valeur reprise d'une base par script, mais identique à celle qui est refusée
+                    if validateur._valeur(fiche, c) == avant[c]:
+                        _retirer(fiche, c)
+                notes += [f"{c} : refusé à la relecture → retiré" for c in retires_2]
+                if restes():
+                    return fin("abandon", "controleurs", ctl["raisons"] + ["après relecture : " + r for r in restes()])
+            motifs = {**dict(zip(ctl["refus"], ctl["raisons"])), **dict(zip(rel["refus"], rel["raisons"]))}
+            retires_ctl = [{"champ": c, "organismes": [], "motif": f"refusé par les contrôleurs : à compléter avec une source sérieuse ({motifs[c][:200]})"}
+                           for c in dict.fromkeys(ctl["refus"] + retires_2)
+                           if not c.startswith("filtres:") and (c not in reecrits or c in retires_2)]
             noter_manques(fiche, fichier, retires_ctl, racine)
             rapport["etapes"]["manques"] = manques + retires_ctl
-            restes = [f"LYNCÉE (Validateur) : {e.code} {e.message}" for e in validateur.valider(fiche, fichier, strict=True)
-                      if e.gravite in ("critique", "erreur") and not controleurs._ecart_photo(e)]
-            restes += [f"ASCLÉPIOS (script) : {a['champ']} : {a['detail']}" for a in controleurs.regles_gardien(fiche, fichier)]
-            if restes:
-                return fin("abandon", "controleurs", ctl["raisons"] + ["après réparation : " + r for r in restes])
         # 6 bis. Seuil minimal de publication (script) : champs vitaux du groupe présents, pas trop de « Non précisé »
         manque_seuil = verifier_seuil(fiche, fichier)
         rapport["etapes"]["seuil"] = {"raisons": manque_seuil}
         if manque_seuil:
             return fin("abandon", "seuil", manque_seuil)
-        # 7. HÉLIOS
-        gardees, _ = o["photos"](nom)
-        ph = photographe.choisir(nom, gardees, lecteur=o.get("lecteur_images") or photographe.telecharger, **k)
-        rapport["photos"] = ph["photos"]
-        rapport["etapes"]["HÉLIOS"] = {"moteur": ph["moteur"], "ecartees": len(ph["ecartees"])}
+        rapport["controlee_le"] = date.today().isoformat()
     except ErreurAgent as e:
-        return fin("abandon", "agent", [str(e)])
-    return fin("brouillon", "fin", [])
+        # Aucun moteur disponible (quotas, pannes) : la fiche attend, elle n'est pas perdue (2026-12-28).
+        return fin("attente" if re.search(r"aucun moteur|budget de la nuit", str(e), re.I) else "abandon", "agent", [str(e)])
+    return etape_photos()
 
 
 def main(argv):
