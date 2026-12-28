@@ -1184,6 +1184,34 @@
      "fin": "2026-12-28T19:42:26+00:00"
     }
    ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-28T20:14:28+00:00",
+   "fin": "2026-12-28T20:15:00+00:00",
+   "jour": "2026-12-28",
+   "fiches": [
+    {
+     "espece": "Badis badis",
+     "issue": "brouillon (étape : fin)"
+    }
+   ],
+   "etapes": [
+    {
+     "agent": "HÉLIOS",
+     "role": "Photographe",
+     "groupe": "Écrire",
+     "fait": "a cherché des photos sous licence libre",
+     "transmet": "les photos",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini-31-lite"
+     ],
+     "debut": "2026-12-28T20:14:53+00:00",
+     "fin": "2026-12-28T20:14:53+00:00"
+    }
+   ]
   }
  ]
 }
