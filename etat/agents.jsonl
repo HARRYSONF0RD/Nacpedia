@@ -747,3 +747,12 @@
 {"date": "2026-12-26T08:48:04+00:00", "agent": "LYNCÉE", "fonction": "detecteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1229, "reussi": true}
 {"date": "2026-12-27T08:49:43+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2985, "reussi": true}
 {"date": "2026-12-27T08:49:53+00:00", "agent": "HERMÈS", "fonction": "com", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2871, "reussi": true}
+{"date": "2026-12-28T09:49:03+00:00", "agent": "CLIO", "fonction": "analyste", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1646, "reussi": true}
+{"date": "2026-12-28T09:49:11+00:00", "agent": "CALLIOPE", "fonction": "ideateur-contenu", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1748, "reussi": true}
+{"date": "2026-12-28T09:49:23+00:00", "agent": "THALIE", "fonction": "ideateur-formats", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1746, "reussi": true}
+{"date": "2026-12-28T09:49:31+00:00", "agent": "URANIE", "fonction": "ideateur-tendances", "moteur": "gemini-31-lite", "famille": "google", "essais": 2, "jetons": 3530, "reussi": true, "ecartes": {"gemini": "écarté par l'agent (réponse inutilisable juste avant)"}}
+{"date": "2026-12-28T09:49:37+00:00", "agent": "CHRONOS", "fonction": "planificateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1720, "reussi": true}
+{"date": "2026-12-28T09:49:46+00:00", "agent": "ARGOS", "fonction": "chercheur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 1821, "reussi": true}
+{"date": "2026-12-28T09:49:54+00:00", "agent": "THÉMIS", "fonction": "evaluateur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2029, "reussi": true}
+{"date": "2026-12-28T09:50:03+00:00", "agent": "ARIANE", "fonction": "extracteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 2080, "reussi": true}
+{"date": "2026-12-28T09:50:12+00:00", "agent": "CADMOS", "fonction": "redacteur", "moteur": "gemini", "famille": "google", "essais": 1, "jetons": 3315, "reussi": true}

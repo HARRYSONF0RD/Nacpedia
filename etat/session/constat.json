@@ -1,26 +1,21 @@
 {
- "date": "2026-12-21T08:53:19+00:00",
+ "date": "2026-12-28T09:49:02+00:00",
  "constat": {
   "constat": [
    {
     "indicateur": "contenu.total",
     "valeur": 352,
-    "phrase": "Ce nombre total de 352 fiches montre l'ensemble des ressources répertoriées sur Nacpedia."
+    "phrase": "Le nombre total de fiches présentes sur l'encyclopédie est de trois cent cinquante-deux."
    },
    {
     "indicateur": "contenu.beta",
     "valeur": 265,
-    "phrase": "Il y a 265 fiches actuellement au statut bêpatedans la base de données."
+    "phrase": "Le volume de fiches encore au stade bêta s'élève à deux cent soixante-cinq."
    },
    {
     "indicateur": "signalements.ouvertes",
     "valeur": 1,
-    "phrase": "Une seule et unique signalisation est ouverte pour le moment sur le dépôt GitHub."
-   },
-   {
-    "indicateur": "visites_du_depot",
-    "valeur": "indisponible",
-    "phrase": "La mesure des visites du dépôt est indisponible dans les statistiques actuelles."
+    "phrase": "Il y a actuellement un signalement ouvert en attente de traitement."
    }
   ],
   "pages_faibles": [],
@@ -28,7 +23,7 @@
    "visites_du_depot",
    "visites_du_site"
   ],
-  "resume": "Les statistiques de la semaine indiquent un contenu riche de 352 fiches dont une large part en version bêpapermet de nourrir la base encyclopédique. Le suivi des signalements reste bas avec une seule anomalie ouverte, tandis que l'audience du site et les visites du dépôt demeurent indisponibles dans l'attente de décisions techniques."
+  "resume": "Les données de cette semaine montrent un catalogue de trois cent cinquante-deux fiches, dont une majorité est encore au stade bêta, ce qui indique un travail important de stabilisation à mener. Le nombre de signalements ouverts est très faible. Les statistiques de visites du dépôt et du site sont indisponibles, faute de mesure d'audience installée."
  },
  "refus": []
 }
