@@ -266,7 +266,7 @@ window.nacAvif = new Promise((res) => {
     }
   }
 
-  // --- Bouton « Journal » de la barre : une seule page pour l'historique, le journal des mises à jour (2026-12-13) ---
+  // --- Bouton « Nouveautés » de la barre : une seule page pour l'historique des versions (2026-12-13) ---
   document.addEventListener('click', (e) => {
     if (e.target.closest('#beta-histo')) {
       // Règle : tout clic a sa transition (thème « nacpedia », comme les autres pages du site).

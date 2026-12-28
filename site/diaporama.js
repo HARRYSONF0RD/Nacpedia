@@ -121,7 +121,7 @@
       textes: ['CALLIOPE, THALIE et URANIE inventent des idées nouvelles pour le site.',
         'MOMOS cherche le défaut de chaque idée : c\'est son métier !',
         'Les idées sont notées sur 40 : il faut au moins 25 pour gagner.'],
-      note: 'En cas d\'égalité, ZEUS, le président, tranche. Vous aussi pouvez proposer une idée avec le bouton « Signaler / proposer une idée ».',
+      note: 'En cas d\'égalité, ZEUS, le président, tranche. Vous aussi pouvez proposer une idée avec le bouton « Signaler ».',
       scene: () => `<div class="scene sc-vote"><div class="rang">
         ${P('calliope', 0, bulle(icone('ampoule'), .6), 'mini')}${P('thalie', 1, bulle(icone('ampoule'), .8), 'mini')}${P('uranie', 2, bulle(icone('ampoule'), 1), 'mini')}
         ${P('momos', 3, bulle('Et si… ?', 1.4), 'mini')}${P('zeus', 4, bulle('Adopté !', 3.4), 'mini')}</div>
@@ -148,15 +148,15 @@
         <div class="hades-zone">${P('hades', 3)}<div class="boite"><div class="mini-fiche"></div>Archives</div></div></div>` },
 
     { titre: 'Tout est public, et tu peux aider', c: 'var(--vert)',
-      textes: ['Chaque changement est noté dans le journal des mises à jour.',
+      textes: ['Chaque changement est noté dans l\'onglet « Nouveautés ».',
         'Chaque semaine, 10 faits sont revérifiés au hasard. Trop d\'erreurs ? Tout s\'arrête.',
         'Tu vois une erreur ? Clique sur « Signaler » : elle sera vérifiée.'],
-      note: 'Au-delà de 10 % d\'erreurs, les publications s\'arrêtent. Voir le <a href="journal.html">journal des mises à jour</a>.',
-      scene: () => `<div class="scene"><div class="journal"><b>Journal</b>
+      note: 'Au-delà de 10 % d\'erreurs, les publications s\'arrêtent. Tout est écrit dans l\'onglet « Nouveautés ».',
+      scene: () => `<div class="scene"><div class="journal"><b>Nouveautés</b>
         ${['Nouvelle fiche', 'Règle modifiée', 'Résultat d\'un vote', 'Erreur corrigée'].map((t, k) => `<span style="--i:${k}">${t}</span>`).join('')}</div>
         <div class="cote"><div class="compteur"><svg viewBox="0 0 110 64" aria-hidden="true"><path class="fond-arc" d="M10 56a45 45 0 0 1 90 0"/>
         <path class="zone-ok" d="M10 56a45 45 0 0 1 23.6-39.6"/><line class="aiguille" x1="55" y1="56" x2="55" y2="20"/></svg>Erreurs mesurées<br>chaque semaine</div>
-        <span class="faux-bouton">Signaler / proposer une idée</span></div></div>` },
+        <span class="faux-bouton">Signaler</span></div></div>` },
 
     { titre: 'Le savais-tu ?', c: 'var(--idees)', quiz: true,
       textes: ['Touche une carte pour découvrir la réponse.'],

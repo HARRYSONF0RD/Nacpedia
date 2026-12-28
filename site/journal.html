@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#3f5f4a">
 <script src="transition.js"></script>
-<title>Journal des mises à jour — Nacpedia</title>
+<title>Nouveautés — Nacpedia</title>
 <meta name="description" content="Toutes les versions de Nacpedia et l'historique de sa charte : ce qui a changé, quand et pourquoi. Rien n'est effacé.">
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -18,98 +18,39 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh}
 a{color:var(--vert)}
-.nav-haut{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:860px;margin:0 auto;padding:14px 16px 0;font-size:.9rem}
-.nav-haut a{color:var(--doux);text-decoration:none;border:1px solid var(--filet);border-radius:999px;padding:6px 14px}
-.nav-droite{display:flex;gap:8px;flex-wrap:wrap}
-.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--vert);background:var(--fond2)}
 header{text-align:center;padding:34px 18px 4px}
 .sur{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--or);margin:0 0 8px}
 h1{font:600 clamp(1.9rem,4vw,2.6rem)/1.1 Newsreader,Georgia,serif;margin:0}
 .intro{max-width:680px;margin:12px auto 0;color:var(--doux)}
 main{max-width:860px;margin:0 auto;padding:10px 16px 60px}
 h2{font:600 1.4rem Newsreader,Georgia,serif;margin:34px 0 12px;color:var(--texte);border-bottom:1px solid var(--texte);padding-bottom:6px}
-.version{background:var(--carte);box-shadow:0 2px 10px var(--ombre);border:1px solid var(--filet);border-radius:14px;padding:14px 18px;margin:0 0 12px}
-.version h3{margin:0;font-size:1.05rem;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-.version time{color:var(--doux);font-weight:400;font-size:.88rem}
-.version ul{margin:8px 0 0;padding-left:20px;color:var(--doux);font-size:.93rem}
-.version .avant{margin:8px 0 0;font-size:.9rem;color:var(--doux)}
 .vide{color:var(--doux);font-style:italic}
-/* « Qui a fait quoi » : grille symétrique de 3 colonnes, cartes de même structure et de même hauteur */
-.grille-ia{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;align-items:stretch}
-.grille-ia>.carte-ia{flex:0 0 calc((100% - 24px)/3);box-sizing:border-box}
-@media (max-width:760px){.grille-ia>.carte-ia{flex-basis:100%}}
-.carte-ia{display:flex;flex-direction:column;background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:14px;box-shadow:0 2px 10px var(--ombre);text-align:center}
-.carte-ia .groupe-ia{margin:0 0 6px;font:600 .72rem Inter,system-ui,sans-serif;color:var(--or);letter-spacing:.08em;text-transform:uppercase}
-.carte-ia h4{margin:0;font:600 1.15rem Newsreader,Georgia,serif}
-.carte-ia .role{margin:2px 0 10px;color:var(--doux);font-size:.85rem;min-height:2.4em}
-.chiffres-ia{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--filet);border-bottom:1px solid var(--filet);padding:8px 0;margin:0}
-.chiffres-ia div{display:flex;flex-direction:column;gap:2px}
-.chiffres-ia div+div{border-left:1px solid var(--filet)}
-.chiffres-ia dt{order:2;font-size:.72rem;color:var(--doux);text-transform:uppercase;letter-spacing:.05em}
-.chiffres-ia dd{order:1;margin:0;font-weight:600;font-size:.95rem;overflow-wrap:anywhere}
-.carte-ia ul{flex:1;margin:10px 0 0;padding:0;list-style:none;font-size:.85rem;color:var(--doux);text-align:left}
-.carte-ia li{padding:6px 0;border-bottom:1px dashed var(--filet)}
-.carte-ia li:last-of-type{border-bottom:0}
-.carte-ia li .txt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
-.carte-ia li.plein .txt{display:block}
-.carte-ia li time{display:block;font-size:.75rem;color:var(--doux);opacity:.8}
-.carte-ia .sans-action{flex:1;margin:10px 0 0;font-size:.85rem;color:var(--doux);font-style:italic}
-.deroule{display:block;margin:4px 0 14px;font:inherit;font-size:.88rem;color:var(--vert);background:none;border:1px solid var(--filet);border-radius:999px;padding:5px 14px;cursor:pointer}
-.deroule:hover,.deroule:focus-visible{border-color:var(--vert);background:var(--fond2)}
-.carte-ia .deroule{margin:10px auto 0;padding:4px 12px;font-size:.85rem}
-article[hidden],li[hidden]{display:none}
-.carte-ia ul[hidden]{display:none}
-.carte-ia li{margin:4px 0}
-.carte-ia .vote{font-weight:600;color:var(--texte)}
 </style>
+<link rel="stylesheet" href="coulisses.css">
 <script src="theme.js"></script>
 </head>
 <body data-page-prete>
-<nav class="nav-haut" aria-label="Navigation">
-  <a href="./">← Retour à Nacpedia</a>
-  <span class="nav-droite"><a href="bilan-nuit.html">Bilan de la nuit</a><a href="fonctionnement.html">Comment fonctionne ce site</a>
-    <a id="signaler-bug" href="https://github.com/HARRYSONF0RD/Nacpedia/issues/new" target="_blank" rel="noopener">Signaler / proposer une idée</a></span>
+<nav class="nav-haut" aria-label="Les coulisses de Nacpedia">
+  <a class="nav-retour" href="./">← Portail</a>
+  <div class="onglets"><a href="fonctionnement.html">Comment ça marche</a><a href="bilan-nuit.html">Le travail des IA</a><span aria-current="page">Nouveautés</span><a href="architecture.html">La carte du site</a></div>
+  <span class="nav-droite"><a id="signaler-bug" href="https://github.com/HARRYSONF0RD/Nacpedia/issues/new" target="_blank" rel="noopener" title="Signaler une erreur ou proposer une idée">Signaler</a></span>
 </nav>
 <header>
-  <p class="sur">Nacpedia · transparence</p>
-  <h1>Journal des mises à jour</h1>
-  <p class="intro">Ce que fait le gouvernement d'IA chaque nuit, puis chaque mise en ligne avec son numéro de version et la liste de ce qui a changé. Les changements de règles (la charte) sont publiés avec l'ancien texte, le nouveau, le vote et la raison. Rien n'est effacé : une erreur se corrige par une nouvelle entrée.</p>
+  <p class="sur">Nacpedia · les coulisses</p>
+  <h1>Nouveautés</h1>
+  <p class="intro">Ce qui a changé sur le site, version par version, la plus récente en premier. Quand une règle change, l'ancien texte, le nouveau et la raison restent affichés. Rien n'est effacé.</p>
 </header>
 <main>
-  <h2 id="t-nuits">Le travail du gouvernement, nuit par nuit</h2>
-  <p class="avant">Chaque nuit, les agents IA travaillent puis notent ce qu'ils ont fait. Ce résumé est écrit par un programme sans IA à partir de leurs comptes rendus, échecs compris. Il est mis en ligne après chaque session.</p>
-  <div id="nuits" aria-labelledby="t-nuits"><p class="vide">Chargement…</p></div>
-
-  <h2 id="t-ia">Qui a fait quoi : chaque IA</h2>
-  <p class="avant"><a href="bilan-nuit.html"><strong>Voir le Bilan de la nuit</strong></a> : qui a fait quoi, dans l'ordre, et à qui chacun a transmis son travail, la nuit dernière ou sur la semaine.</p>
-  <p class="avant">Une carte par agent, rangée comme dans l'organigramme : ses tâches, le moteur d'IA utilisé, ses votes avec leurs raisons et les fiches qu'il a refusées. Écrit par un programme sans IA à partir des journaux des agents.</p>
-  <div id="ia" aria-labelledby="t-ia"><p class="vide">Chargement…</p></div>
-
-  <h2 id="t-charte">Historique de la charte</h2>
-  <div id="charte" aria-labelledby="t-charte"><p class="vide">Chargement…</p></div>
-
   <h2 id="t-versions">Versions du site</h2>
   <div id="versions" aria-labelledby="t-versions"><p class="vide">Chargement…</p></div>
-</main>
-<script>
-const echap = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const dateFr = d => { const x = new Date(d + 'T12:00:00'); return isNaN(x) ? echap(d) : x.toLocaleDateString('fr-FR', {day:'numeric', month:'long', year:'numeric'}); };
-async function lire(url) { const r = await fetch(url, {cache:'no-cache'}); if (!r.ok) throw new Error(r.status); return r.json(); }
-// Seul le plus récent est affiché ; une flèche déroule tout l'historique (au clic, demande du fondateur du 2026-12-13).
-function replier(el, n) {
-  const elems = [...el.children].filter(x => x.tagName === 'ARTICLE' || x.tagName === 'LI');
-  if (elems.length <= n) return;
-  const caches = elems.slice(n); caches.forEach(x => { x.hidden = true; });
-  const b = document.createElement('button'); b.type = 'button'; b.className = 'deroule'; b.setAttribute('aria-expanded', 'false');
-  const texte = () => b.getAttribute('aria-expanded') === 'true' ? '▴ Réduire' : `▾ Voir tout l'historique (${caches.length} de plus)`;
-  b.textContent = texte();
-  b.addEventListener('click', () => {
-    const ouvrir = b.getAttribute('aria-expanded') !== 'true';
-    b.setAttribute('aria-expanded', String(ouvrir)); caches.forEach(x => { x.hidden = !ouvrir; }); b.textContent = texte();
-  });
-  (el.tagName === 'UL' ? el.parentNode : el).appendChild(b);
-}
 
+  <h2 id="t-charte">Changements de règles</h2>
+  <div id="charte" aria-labelledby="t-charte"><p class="vide">Chargement…</p></div>
+</main>
+<script src="coulisses.js"></script>
+<script>
+// Anciennes adresses : ces deux parties sont maintenant dans « Le travail des IA »
+if (/^#t-(nuits|ia)$/.test(location.hash)) location.replace('bilan-nuit.html' + location.hash);
 lire('donnees/versions.json').then(v => {
   const el = document.getElementById('versions');
   const rel = v.releases || [];
@@ -117,37 +58,6 @@ lire('donnees/versions.json').then(v => {
     : '<p class="vide">Aucune version publiée pour l\'instant.</p>';
   replier(el, 3);
 }).catch(() => { document.getElementById('versions').innerHTML = '<p class="vide">Le journal n\'a pas pu être chargé (connexion ?).</p>'; });
-
-// journal-nuits.json : {mis_a_jour, nuits: [{date, jour, essai, etat, requetes, budget, lignes}]} (la plus récente en premier)
-lire('journal-nuits.json').then(j => {
-  const el = document.getElementById('nuits');
-  const n = j.nuits || [];
-  el.innerHTML = n.length ? n.map(x => `<article class="version"><h3>${echap(x.jour || '')} <time datetime="${echap(x.date)}">${dateFr(x.date)}</time>${x.essai ? ' <span class="avant">· nuit d\'essai, rien n\'est publié</span>' : ''}${x.programme ? ` <span class="avant">· lancée à la main avec le programme du ${echap(x.programme)}</span>` : ''}</h3>
-    <ul>${(x.lignes || []).map(l => `<li>${echap(l)}</li>`).join('')}</ul>
-    <p class="avant">Requêtes d'IA utilisées : ${echap(x.requetes || 0)}${x.budget ? ' sur ' + echap(x.budget) + ' permises cette nuit' : ''}.</p></article>`).join('')
-    : '<p class="vide">Le gouvernement n\'a pas encore travaillé : la première nuit d\'essai arrive bientôt.</p>';
-  replier(el, 3);
-}).catch(() => { document.getElementById('nuits').innerHTML = '<p class="vide">Le journal des nuits n\'a pas pu être chargé.</p>'; });
-
-// journal-actions.json : {mis_a_jour, agents: [{nom, role, groupe, taches, reussies, moteurs, derniere, actions: [{date, type, texte}]}]}
-lire('journal-actions.json').then(j => {
-  const el = document.getElementById('ia');
-  const agents = j.agents || [];
-  if (!agents.length) { el.innerHTML = '<p class="vide">Aucune action d\'agent pour l\'instant.</p>'; return; }
-  // Rangées de 3 : les groupes de 3 agents d'abord (Chercher, Contrôler), puis les agents seuls ensemble
-  const taille = {}; agents.forEach(a => taille[a.groupe] = (taille[a.groupe] || 0) + 1);
-  const ordre = agents.map((a, i) => [a, i]).sort((x, y) => (taille[y[0].groupe] >= 3) - (taille[x[0].groupe] >= 3) || x[1] - y[1]).map(x => x[0]);
-  el.innerHTML = `<div class="grille-ia">${ordre.map(a => {
-    const chiffres = [['Tâches', a.taches || 0], ['Réussies', a.reussies || 0], ['Moteur', a.moteurs.length ? a.moteurs.map(echap).join(', ') : '—']]
-      .map(([n, v]) => `<div><dt>${n}</dt><dd>${v}</dd></div>`).join('');
-    const liste = a.actions.map(x => `<li><time datetime="${echap(x.date)}">${x.date ? dateFr(x.date) : ''}</time><span class="txt" title="Cliquer pour lire en entier">${x.type === 'vote' ? echap(x.texte).replace(/^Vote (OUI|NON|VETO)/, '<span class="vote">Vote $1</span>') : echap(x.texte)}</span></li>`).join('');
-    return `<article class="carte-ia"><p class="groupe-ia">${echap(a.groupe)}</p><h4>${echap(a.nom)}</h4><p class="role">${echap(a.role)}</p><dl class="chiffres-ia">${chiffres}</dl>`
-      + (a.actions.length ? `<ul class="actions-ia">${liste}</ul>` : '<p class="sans-action">Aucune action notée pour l\'instant.</p>')
-      + '</article>';
-  }).join('')}</div><p class="avant">Mis à jour le ${dateFr(j.mis_a_jour)}.</p>`;
-  el.querySelectorAll('.actions-ia').forEach(ul => replier(ul, 2));
-  el.addEventListener('click', e => { const s = e.target.closest('.txt'); if (s) s.parentElement.classList.toggle('plein'); });  // 2 dernières actions, le reste à la flèche
-}).catch(() => { document.getElementById('ia').innerHTML = '<p class="vide">Les actions des agents n\'ont pas pu être chargées.</p>'; });
 
 // journal-charte.json : [{version, date, regle, avant, apres, vote, raison}] (le plus récent en premier)
 lire('journal-charte.json').then(liste => {

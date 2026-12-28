@@ -1,0 +1,31 @@
+/* Les quatre pages des coulisses (2026-12-28) : même barre, mêmes onglets, même ordre partout. Une seule entrée depuis
+   l'accueil, l'onglet de la page en cours est marqué et n'est pas un lien : aucun chemin ne tourne en boucle. */
+.nav-haut{position:sticky;top:0;z-index:35;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px 14px;padding:10px 16px;font-size:.9rem;background:var(--fond);border-bottom:1px solid var(--filet)}
+.nav-haut a,.nav-haut [aria-current]{color:var(--doux);text-decoration:none;border:1px solid transparent;border-radius:999px;padding:7px 15px;text-align:center;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--vert);background:var(--fond2)}
+.nav-haut a:focus-visible{outline:2px solid var(--vert);outline-offset:2px}
+.nav-haut .nav-retour{justify-self:start;border-color:var(--filet)}
+.nav-droite{justify-self:end;display:flex;gap:8px;align-items:center}
+.nav-droite a{border-color:var(--filet)}
+.onglets{display:flex;gap:4px;border:1px solid var(--filet);border-radius:999px;padding:3px;background:var(--fond2)}
+.onglets [aria-current]{background:var(--vert);color:var(--fond2);font-weight:600}
+@media (max-width:960px){
+  .nav-haut{grid-template-columns:1fr auto}
+  .onglets{grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr)}
+  .onglets>*{padding:7px 6px}
+}
+@media (max-width:640px){
+  .nav-haut{position:static}
+  .onglets{grid-template-columns:repeat(2,1fr);border-radius:20px;font-size:.84rem}
+  .onglets>*{padding:8px 4px;white-space:nowrap}
+}
+
+/* Listes datées (versions, règles, nuits) : la plus récente visible, le reste au clic */
+.version{background:var(--carte);box-shadow:0 2px 10px var(--ombre);border:1px solid var(--filet);border-radius:14px;padding:14px 18px;margin:0 0 12px}
+.version h3{margin:0;font-size:1.05rem;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.version time{color:var(--doux);font-weight:400;font-size:.88rem}
+.version ul{margin:8px 0 0;padding-left:20px;color:var(--doux);font-size:.93rem}
+.version .avant{margin:8px 0 0;font-size:.9rem;color:var(--doux)}
+.deroule{display:block;margin:4px 0 14px;font:inherit;font-size:.88rem;color:var(--vert);background:none;border:1px solid var(--filet);border-radius:999px;padding:5px 14px;cursor:pointer}
+.deroule:hover,.deroule:focus-visible{border-color:var(--vert);background:var(--fond2)}
+article[hidden],li[hidden]{display:none}

@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#3f5f4a">
 <script src="transition.js"></script>
-<title>Bilan de la nuit — Nacpedia</title>
+<title>Le travail des IA — Nacpedia</title>
 <meta name="description" content="Ce que les agents IA de Nacpedia ont fait la nuit dernière et cette semaine : qui a travaillé, dans quel ordre, et à qui chacun a transmis son travail. Écrit par un programme sans IA.">
 <link rel="icon" type="image/png" sizes="32x32" href="pwa/favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -19,10 +19,6 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
 a{color:var(--vert)}
-.nav-haut{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:14px 16px 0;font-size:.9rem}
-.nav-haut a{color:var(--doux);text-decoration:none;border:1px solid var(--filet);border-radius:999px;padding:6px 14px}
-.nav-droite{display:flex;gap:8px;flex-wrap:wrap}
-.nav-haut a:hover,.nav-haut a:focus-visible{color:var(--texte);border-color:var(--vert);background:var(--fond2)}
 header{text-align:center;padding:34px 18px 4px}
 .sur{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:var(--or);margin:0 0 8px}
 h1{font:600 clamp(1.9rem,4vw,2.6rem)/1.1 Newsreader,Georgia,serif;margin:0}
@@ -75,19 +71,49 @@ main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
 .fiche .liens ul{margin:4px 0 0;padding-left:18px}
 .fiche .liens li{margin:3px 0}
 .fiche{max-height:min(60vh,520px);overflow:auto}
+.nuits{max-width:860px;margin:0 auto}
+.toutes-ia>summary{width:max-content;margin:0 auto 16px;padding:8px 18px;border:1px solid var(--filet);border-radius:999px;color:var(--vert);font-size:.92rem;cursor:pointer}
+.toutes-ia>summary:hover,.toutes-ia>summary:focus-visible{border-color:var(--vert);background:var(--fond2)}
+@media (min-width:1120px){.salles>:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 11px)}}
+.nuits .deroule,#ia>.deroule{margin:4px auto 14px}
+/* « Qui a fait quoi » : grille symétrique de 3 colonnes, cartes de même structure et de même hauteur */
+.grille-ia{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;align-items:stretch}
+.grille-ia>.carte-ia{flex:0 0 calc((100% - 24px)/3);box-sizing:border-box}
+@media (max-width:760px){.grille-ia>.carte-ia{flex-basis:100%}}
+.carte-ia{display:flex;flex-direction:column;background:var(--carte);border:1px solid var(--filet);border-radius:14px;padding:14px;box-shadow:0 2px 10px var(--ombre);text-align:center}
+.carte-ia .groupe-ia{margin:0 0 6px;font:600 .72rem Inter,system-ui,sans-serif;color:var(--or);letter-spacing:.08em;text-transform:uppercase}
+.carte-ia h4{margin:0;font:600 1.15rem Newsreader,Georgia,serif}
+.carte-ia .role{margin:2px 0 10px;color:var(--doux);font-size:.85rem;min-height:2.4em}
+.chiffres-ia{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--filet);border-bottom:1px solid var(--filet);padding:8px 0;margin:0}
+.chiffres-ia div{display:flex;flex-direction:column;gap:2px}
+.chiffres-ia div+div{border-left:1px solid var(--filet)}
+.chiffres-ia dt{order:2;font-size:.72rem;color:var(--doux);text-transform:uppercase;letter-spacing:.05em}
+.chiffres-ia dd{order:1;margin:0;font-weight:600;font-size:.95rem;overflow-wrap:anywhere}
+.carte-ia ul{flex:1;margin:10px 0 0;padding:0;list-style:none;font-size:.85rem;color:var(--doux);text-align:left}
+.carte-ia li{padding:6px 0;border-bottom:1px dashed var(--filet)}
+.carte-ia li:last-of-type{border-bottom:0}
+.carte-ia li .txt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.carte-ia li.plein .txt{display:block}
+.carte-ia li time{display:block;font-size:.75rem;color:var(--doux);opacity:.8}
+.carte-ia .sans-action{flex:1;margin:10px 0 0;font-size:.85rem;color:var(--doux);font-style:italic}
+.carte-ia .deroule{margin:10px auto 0;padding:4px 12px;font-size:.85rem}
+.carte-ia ul[hidden]{display:none}
+.carte-ia li{margin:4px 0}
+.carte-ia .vote{font-weight:600;color:var(--texte)}
 </style>
+<link rel="stylesheet" href="coulisses.css">
 <script src="theme.js"></script>
 </head>
 <body data-page-prete>
-<nav class="nav-haut" aria-label="Navigation">
-  <a href="./">← Retour à Nacpedia</a>
-  <span class="nav-droite"><a href="journal.html">Journal</a><a href="fonctionnement.html">Comment fonctionne ce site</a>
-    <a id="signaler-bug" href="https://github.com/HARRYSONF0RD/Nacpedia/issues/new" target="_blank" rel="noopener">Signaler / proposer une idée</a></span>
+<nav class="nav-haut" aria-label="Les coulisses de Nacpedia">
+  <a class="nav-retour" href="./">← Portail</a>
+  <div class="onglets"><a href="fonctionnement.html">Comment ça marche</a><span aria-current="page">Le travail des IA</span><a href="journal.html">Nouveautés</a><a href="architecture.html">La carte du site</a></div>
+  <span class="nav-droite"><a id="signaler-bug" href="https://github.com/HARRYSONF0RD/Nacpedia/issues/new" target="_blank" rel="noopener" title="Signaler une erreur ou proposer une idée">Signaler</a></span>
 </nav>
 <header>
-  <p class="sur">Nacpedia · transparence</p>
-  <h1>Bilan de la nuit</h1>
-  <p class="intro">Chaque nuit, les agents IA de Nacpedia travaillent les uns après les autres : l'un cherche des pages, le suivant en relève les faits, un autre rédige, d'autres contrôlent. Cette page montre qui a fait quoi, dans quel ordre, et à qui chacun a transmis son travail, échecs compris. Elle est écrite par un programme sans IA à partir des journaux des agents, et mise à jour après chaque session.</p>
+  <p class="sur">Nacpedia · les coulisses</p>
+  <h1>Le travail des IA</h1>
+  <p class="intro">Chaque nuit, les agents IA travaillent les uns après les autres : l'un cherche des pages, le suivant en relève les faits, un autre rédige, d'autres contrôlent. Voici qui a fait quoi, dans quel ordre, échecs compris. Cette page est écrite par un programme sans IA.</p>
 </header>
 <main>
   <div class="choix" role="group" aria-label="Période">
@@ -100,6 +126,17 @@ main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
   <h2 class="titre" id="t-table">La table du conseil</h2>
   <p class="sous">Cliquez sur un siège pour voir ce que cet agent a fait sur la période choisie. Une pastille verte marque ceux qui ont travaillé ; les sièges grisés n'ont rien fait sur cette période.</p>
   <div class="salles" id="salles"></div>
+
+  <h2 class="titre" id="t-nuits">Les nuits précédentes</h2>
+  <p class="sous">Le résumé de chaque séance, la plus récente en premier.</p>
+  <div class="nuits" id="nuits" aria-labelledby="t-nuits"><p class="vide">Chargement…</p></div>
+
+  <h2 class="titre" id="t-ia">Chaque IA depuis le début</h2>
+  <p class="sous">Ses tâches, son moteur, ses votes avec leurs raisons et les fiches qu'elle a refusées.</p>
+  <details class="toutes-ia" id="toutes-ia">
+    <summary>Voir toutes les IA</summary>
+    <div id="ia" aria-labelledby="t-ia"><p class="vide">Chargement…</p></div>
+  </details>
 </main>
 
 <aside class="fiche cachee" id="fiche" aria-live="polite">
@@ -113,16 +150,15 @@ main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
   </div>
 </aside>
 
+<script src="coulisses.js"></script>
 <script src="conseil.js"></script>
 <script>
-const echap = t => String(t ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const COULEUR = {'Décider':'var(--senat)', 'Chercher':'var(--gouv)', 'Écrire':'var(--gouv)', 'Contrôler':'var(--cour)',
                  'Publier':'var(--admin)', 'Conseil GAIA':'var(--gaia)', 'Communiquer':'var(--senat)'};
 const jourFr = d => { const x = new Date(String(d).slice(0, 10) + 'T12:00:00'); return isNaN(x) ? echap(d) : x.toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'}); };
 const heure = d => String(d).length > 10 ? new Date(d).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : '';
 const FLECHE = `<svg class="droite" viewBox="0 0 58 16" aria-hidden="true"><path d="M2 8h50M45 2l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`
              + `<svg class="bas" viewBox="0 0 16 30" aria-hidden="true"><path d="M8 2v24M2 20l6 7 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-async function lire(url) { const r = await fetch(url, {cache:'no-cache'}); if (!r.ok) throw new Error(r.status); return r.json(); }
 
 let FLUX = {seances: []}, ACTIONS = {agents: []}, periode = 'nuit';
 const issueClasse = t => /admise|publi/.test(t) ? 'ok' : (/abandon|refus/.test(t) ? 'ko' : '');
@@ -240,6 +276,38 @@ for (const [id, p] of [['p-nuit', 'nuit'], ['p-semaine', 'semaine']]) {
 }
 Promise.all([lire('journal-flux.json').catch(() => ({seances: []})), lire('journal-actions.json').catch(() => ({agents: []}))])
   .then(([f, a]) => { FLUX = f; ACTIONS = a; afficher(); });
+
+// journal-nuits.json : {mis_a_jour, nuits: [{date, jour, essai, etat, requetes, budget, lignes}]} (la plus récente en premier)
+lire('journal-nuits.json').then(j => {
+  const el = document.getElementById('nuits');
+  const n = j.nuits || [];
+  el.innerHTML = n.length ? n.map(x => `<article class="version"><h3>${echap(x.jour || '')} <time datetime="${echap(x.date)}">${dateFr(x.date)}</time>${x.essai ? ' <span class="avant">· nuit d\'essai, rien n\'est publié</span>' : ''}${x.programme ? ` <span class="avant">· lancée à la main avec le programme du ${echap(x.programme)}</span>` : ''}</h3>
+    <ul>${(x.lignes || []).map(l => `<li>${echap(l)}</li>`).join('')}</ul>
+    <p class="avant">Requêtes d'IA utilisées : ${echap(x.requetes || 0)}${x.budget ? ' sur ' + echap(x.budget) + ' permises cette nuit' : ''}.</p></article>`).join('')
+    : '<p class="vide">Le gouvernement n\'a pas encore travaillé : la première nuit d\'essai arrive bientôt.</p>';
+  replier(el, 3);
+}).catch(() => { document.getElementById('nuits').innerHTML = '<p class="vide">Le journal des nuits n\'a pas pu être chargé.</p>'; });
+
+if (location.hash === '#t-ia') document.getElementById('toutes-ia').open = true;
+// journal-actions.json : {mis_a_jour, agents: [{nom, role, groupe, taches, reussies, moteurs, derniere, actions: [{date, type, texte}]}]}
+lire('journal-actions.json').then(j => {
+  const el = document.getElementById('ia');
+  const agents = j.agents || [];
+  if (!agents.length) { el.innerHTML = '<p class="vide">Aucune action d\'agent pour l\'instant.</p>'; return; }
+  // Rangées de 3 : les groupes de 3 agents d'abord (Chercher, Contrôler), puis les agents seuls ensemble
+  const taille = {}; agents.forEach(a => taille[a.groupe] = (taille[a.groupe] || 0) + 1);
+  const ordre = agents.map((a, i) => [a, i]).sort((x, y) => (taille[y[0].groupe] >= 3) - (taille[x[0].groupe] >= 3) || x[1] - y[1]).map(x => x[0]);
+  el.innerHTML = `<div class="grille-ia">${ordre.map(a => {
+    const chiffres = [['Tâches', a.taches || 0], ['Réussies', a.reussies || 0], ['Moteur', a.moteurs.length ? a.moteurs.map(echap).join(', ') : '—']]
+      .map(([n, v]) => `<div><dt>${n}</dt><dd>${v}</dd></div>`).join('');
+    const liste = a.actions.map(x => `<li><time datetime="${echap(x.date)}">${x.date ? dateFr(x.date) : ''}</time><span class="txt" title="Cliquer pour lire en entier">${x.type === 'vote' ? echap(x.texte).replace(/^Vote (OUI|NON|VETO)/, '<span class="vote">Vote $1</span>') : echap(x.texte)}</span></li>`).join('');
+    return `<article class="carte-ia"><p class="groupe-ia">${echap(a.groupe)}</p><h4>${echap(a.nom)}</h4><p class="role">${echap(a.role)}</p><dl class="chiffres-ia">${chiffres}</dl>`
+      + (a.actions.length ? `<ul class="actions-ia">${liste}</ul>` : '<p class="sans-action">Aucune action notée pour l\'instant.</p>')
+      + '</article>';
+  }).join('')}</div><p class="avant">Mis à jour le ${dateFr(j.mis_a_jour)}.</p>`;
+  el.querySelectorAll('.actions-ia').forEach(ul => replier(ul, 2));
+  el.addEventListener('click', e => { const s = e.target.closest('.txt'); if (s) s.parentElement.classList.toggle('plein'); });  // 2 dernières actions, le reste à la flèche
+}).catch(() => { document.getElementById('ia').innerHTML = '<p class="vide">Les actions des agents n\'ont pas pu être chargées.</p>'; });
 </script>
 <script>
 { const a = document.getElementById('signaler-bug');

@@ -116,6 +116,18 @@ class TestJetonsParMinute(unittest.TestCase):
         msgs = [{"role": "user", "content": "a" * 3000}]
         self.assertGreater(moteur.estimer_jetons(msgs, 1024), 2000)
 
+    def test_estimation_des_images(self):
+        """Essai 23 (2026-12-28) : 12 photos encodées étaient comptées comme du texte (~340 000 jetons), HÉLIOS n'avait
+        plus aucun moteur. Le poids du fichier ne compte pas, le nombre d'images oui, et le texte reste compté."""
+        def msgs(nb, poids):
+            return [{"role": "system", "content": "a" * 3000}, {"role": "user", "content": [{"type": "text", "text": "b" * 3000}] + [
+                {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + "A" * poids}}] * nb}]
+        douze = moteur.estimer_jetons(msgs(12, 100000), 3000)
+        self.assertLess(douze, 125000)  # plafond par minute des moteurs vision après marge
+        self.assertEqual(douze, moteur.estimer_jetons(msgs(12, 10), 3000))
+        self.assertEqual(douze - moteur.estimer_jetons(msgs(11, 10), 3000), moteur.JETONS_IMAGE)
+        self.assertGreater(moteur.estimer_jetons(msgs(0, 0), 3000), 5000)
+
     def test_attente_minute_glissante(self):
         s = self.s()
         s["jetons_minute"] = [[0, 3500]]  # vieille requête : hors de la fenêtre, pas d'attente

@@ -209,9 +209,21 @@ def plafonds(moteur, marges, s):
     return pm, pj, delai
 
 
+JETONS_IMAGE = 2500  # forfait prudent par image : un modèle vision compte ses pixels, pas la longueur de son adresse
+
+
 def estimer_jetons(messages, max_jetons):
-    """Jetons d'une requête, estimés large : ~3 caractères par jeton (français, JSON) + réponse maximale."""
-    return len(json.dumps(messages, ensure_ascii=False)) // 3 + max_jetons
+    """Jetons d'une requête, estimés large : ~3 caractères par jeton (français, JSON) + forfait par image + réponse
+    maximale. Une image encodée (data:…) comptée comme du texte donnait ~340 000 jetons pour 12 photos : tous les
+    moteurs étaient écartés et aucune fiche ne passait l'étape des photos (essai 23, 2026-12-28)."""
+    images, allegees = 0, []
+    for m in messages:
+        if isinstance(m.get("content"), list):
+            textes = [p for p in m["content"] if p.get("type") != "image_url"]
+            images += len(m["content"]) - len(textes)
+            m = {**m, "content": textes}
+        allegees.append(m)
+    return len(json.dumps(allegees, ensure_ascii=False)) // 3 + images * JETONS_IMAGE + max_jetons
 
 
 def plafond_jetons(moteur, marges):

@@ -1,4 +1,9 @@
 [
+  {"version": "1.18.0", "date": "2026-12-28", "items": [
+    {"pour": "public", "texte": "« Comment ça marche », « Le travail des IA », « Nouveautés » et « La carte du site » ont maintenant les mêmes onglets, dans le même ordre : on passe de l'une à l'autre en un clic, et l'accueil n'a plus qu'une seule entrée."},
+    {"pour": "public", "texte": "Chaque information n'est plus qu'à un seul endroit : le travail des nuits et de chaque IA est dans « Le travail des IA », les versions et les changements de règles dans « Nouveautés »."},
+    {"pour": "public", "texte": "« La carte du site » a aussi le bouton clair / sombre et le bouton « Signaler »."}
+  ]},
   {"version": "1.17.6", "date": "2026-12-28", "items": [
     {"pour": "public", "texte": "Règle d'or 5 (réglementation) : chaque fiche dit si l'espèce peut être détenue dans l'Union européenne, et dans quels pays elle est interdite ou protégée. L'ancienne et la nouvelle version de la règle sont dans l'historique de la charte."},
     {"pour": "public", "texte": "Les fiches écrites par les IA sont maintenant contrôlées avec la liste officielle européenne des espèces interdites : les IA n'écrivent pas de fiche pour une espèce de cette liste."}

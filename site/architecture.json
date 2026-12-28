@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-28T18:41:10+00:00",
+ "genere_le": "2026-12-28T19:59:38+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -76,6 +76,8 @@
    "site/bilan-nuit.html",
    "site/conseil.css",
    "site/conseil.js",
+   "site/coulisses.css",
+   "site/coulisses.js",
    "site/deroulants.js",
    "site/diaporama.css",
    "site/diaporama.js",
@@ -499,7 +501,7 @@
    "lignes": 118,
    "depend_de": [],
    "agents": [],
-   "empreinte": "c1dc2237a405",
+   "empreinte": "081eab039577",
    "utilise_par": [
     ".github/workflows/affichage.yml"
    ]
@@ -843,10 +845,10 @@
    "type": "module",
    "bloc": "Aiguilleur (moteurs d'IA)",
    "role": "Aiguilleur des moteurs d'IA de Nacpedia (script sans IA, PLAN.md section 2).",
-   "lignes": 502,
+   "lignes": 514,
    "depend_de": [],
    "agents": [],
-   "empreinte": "1bab8a4ba8fc",
+   "empreinte": "47abd0bce64d",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
@@ -1304,18 +1306,23 @@
    "id": "site/architecture.html",
    "type": "page",
    "bloc": "Site public",
-   "role": "Architecture du site — Nacpedia : La carte de l'architecture de Nacpedia, lue directement dans le code à chaque publication : pages, scripts, agents IA, contrôles et flux automatiques, et qui dépend de quoi.",
-   "lignes": 156,
+   "role": "La carte du site — Nacpedia : La carte de l'architecture de Nacpedia, lue directement dans le code à chaque publication : pages, scripts, agents IA, contrôles et flux automatiques, et qui dépend de quoi.",
+   "lignes": 160,
    "depend_de": [
     "site/architecture.js",
+    "site/bilan-nuit.html",
+    "site/coulisses.css",
     "site/fonctionnement.html",
     "site/journal.html",
+    "site/theme.js",
     "site/transition.js"
    ],
    "lit": [],
-   "empreinte": "a1150ee7cbb1",
+   "empreinte": "05c9c451762b",
    "utilise_par": [
+    "site/bilan-nuit.html",
     "site/fonctionnement.html",
+    "site/journal.html",
     "site/sw.js"
    ]
   },
@@ -1339,11 +1346,11 @@
    "id": "site/beta.js",
    "type": "script",
    "bloc": "Site public",
-   "role": "Barre en haut à droite : Installer / Mettre à jour / Journal (ouvre journal.html ; logique dans pwa.js), Signaler (ouvre un ticket GitHub) et Charte.",
+   "role": "Barre en haut à droite : Installer / Mettre à jour / Nouveautés (ouvre journal.html ; logique dans pwa.js), Signaler (ouvre un ticket GitHub) et Charte.",
    "lignes": 118,
    "depend_de": [],
    "lit": [],
-   "empreinte": "64068aaf8a64",
+   "empreinte": "fc602d4259b7",
    "utilise_par": [
     "site/index.html",
     "site/sw.js",
@@ -1359,11 +1366,14 @@
    "id": "site/bilan-nuit.html",
    "type": "page",
    "bloc": "Site public",
-   "role": "Bilan de la nuit — Nacpedia : Ce que les agents IA de Nacpedia ont fait la nuit dernière et cette semaine : qui a travaillé, dans quel ordre, et à qui chacun a transmis son travail.",
-   "lignes": 251,
+   "role": "Le travail des IA — Nacpedia : Ce que les agents IA de Nacpedia ont fait la nuit dernière et cette semaine : qui a travaillé, dans quel ordre, et à qui chacun a transmis son travail.",
+   "lignes": 319,
    "depend_de": [
+    "site/architecture.html",
     "site/conseil.css",
     "site/conseil.js",
+    "site/coulisses.css",
+    "site/coulisses.js",
     "site/fonctionnement.html",
     "site/journal.html",
     "site/theme.js",
@@ -1371,11 +1381,13 @@
    ],
    "lit": [
     "journal-actions.json",
-    "journal-flux.json"
+    "journal-flux.json",
+    "journal-nuits.json"
    ],
-   "empreinte": "898b77b28c29",
+   "empreinte": "352a31844d11",
    "utilise_par": [
-    "site/index.html",
+    "site/architecture.html",
+    "site/fonctionnement.html",
     "site/journal.html",
     "site/sw.js"
    ]
@@ -1407,6 +1419,38 @@
    "utilise_par": [
     "site/bilan-nuit.html",
     "site/fonctionnement.html",
+    "site/sw.js"
+   ]
+  },
+  "site/coulisses.css": {
+   "id": "site/coulisses.css",
+   "type": "style",
+   "bloc": "Site public",
+   "role": "Les quatre pages des coulisses (2026-12-28) : même barre, mêmes onglets, même ordre partout.",
+   "lignes": 32,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "b5b967392f8e",
+   "utilise_par": [
+    "site/architecture.html",
+    "site/bilan-nuit.html",
+    "site/fonctionnement.html",
+    "site/journal.html",
+    "site/sw.js"
+   ]
+  },
+  "site/coulisses.js": {
+   "id": "site/coulisses.js",
+   "type": "script",
+   "bloc": "Site public",
+   "role": "Outils communs aux pages « Le travail des IA » (bilan-nuit.html) et « Nouveautés » (journal.html), 2026-12-28.",
+   "lignes": 19,
+   "depend_de": [],
+   "lit": [],
+   "empreinte": "418b3f8df96f",
+   "utilise_par": [
+    "site/bilan-nuit.html",
+    "site/journal.html",
     "site/sw.js"
    ]
   },
@@ -1444,11 +1488,9 @@
    "bloc": "Site public",
    "role": "Diaporama « Comment ça marche ?",
    "lignes": 300,
-   "depend_de": [
-    "site/journal.html"
-   ],
+   "depend_de": [],
    "lit": [],
-   "empreinte": "a968efbefa45",
+   "empreinte": "3193f0f323cc",
    "utilise_par": [
     "site/fonctionnement.html",
     "site/sw.js"
@@ -1458,12 +1500,14 @@
    "id": "site/fonctionnement.html",
    "type": "page",
    "bloc": "Site public",
-   "role": "Comment fonctionne Nacpedia : Nacpedia : 35 agents IA (en phase d'essai) et des scripts sans IA, encadrés par 12 règles d'or : sources citées, contrôles, signalements.",
-   "lignes": 455,
+   "role": "Comment ça marche — Nacpedia : Nacpedia : 35 agents IA (en phase d'essai) et des scripts sans IA, encadrés par 12 règles d'or : sources citées, contrôles, signalements.",
+   "lignes": 452,
    "depend_de": [
     "site/architecture.html",
+    "site/bilan-nuit.html",
     "site/conseil.css",
     "site/conseil.js",
+    "site/coulisses.css",
     "site/diaporama.css",
     "site/diaporama.js",
     "site/journal.html",
@@ -1471,7 +1515,7 @@
     "site/transition.js"
    ],
    "lit": [],
-   "empreinte": "5a86efae442e",
+   "empreinte": "0ff826ca3298",
    "utilise_par": [
     "site/architecture.html",
     "site/bilan-nuit.html",
@@ -1504,12 +1548,10 @@
    "type": "page",
    "bloc": "Site public",
    "role": "Nacpedia — encyclopédie des NAC : aquariophilie, terrariophilie, petits mammifères, oiseaux : Nacpedia, encyclopédie gratuite et sourcée des NAC : fiches de poissons, crevettes, plantes d'aquarium, reptiles, amphibiens, ",
-   "lignes": 73,
+   "lignes": 69,
    "depend_de": [
     "site/beta.js",
-    "site/bilan-nuit.html",
     "site/fonctionnement.html",
-    "site/journal.html",
     "site/portail.css",
     "site/portail.js",
     "site/pwa.js",
@@ -1518,7 +1560,7 @@
     "site/transition.js"
    ],
    "lit": [],
-   "empreinte": "b1b482d4c4e5",
+   "empreinte": "2935ea2af7ff",
    "utilise_par": [
     "site/sw.js",
     "site/wiki-amphibiens.html",
@@ -1533,27 +1575,26 @@
    "id": "site/journal.html",
    "type": "page",
    "bloc": "Site public",
-   "role": "Journal des mises à jour — Nacpedia : Toutes les versions de Nacpedia et l'historique de sa charte : ce qui a changé, quand et pourquoi.",
-   "lignes": 169,
+   "role": "Nouveautés — Nacpedia : Toutes les versions de Nacpedia et l'historique de sa charte : ce qui a changé, quand et pourquoi.",
+   "lignes": 79,
    "depend_de": [
+    "site/architecture.html",
     "site/bilan-nuit.html",
+    "site/coulisses.css",
+    "site/coulisses.js",
     "site/fonctionnement.html",
     "site/theme.js",
     "site/transition.js"
    ],
    "lit": [
     "donnees/versions.json",
-    "journal-actions.json",
-    "journal-charte.json",
-    "journal-nuits.json"
+    "journal-charte.json"
    ],
-   "empreinte": "bdaeeeef7078",
+   "empreinte": "6103edf76d8f",
    "utilise_par": [
     "site/architecture.html",
     "site/bilan-nuit.html",
-    "site/diaporama.js",
     "site/fonctionnement.html",
-    "site/index.html",
     "site/pwa.js",
     "site/sw.js"
    ]
@@ -1615,7 +1656,7 @@
    "lit": [
     "donnees/versions.json"
    ],
-   "empreinte": "7b76ccd1a5c6",
+   "empreinte": "d80933e1ba6f",
    "utilise_par": [
     "site/index.html",
     "site/sw.js",
@@ -1674,6 +1715,8 @@
     "site/bilan-nuit.html",
     "site/conseil.css",
     "site/conseil.js",
+    "site/coulisses.css",
+    "site/coulisses.js",
     "site/deroulants.js",
     "site/diaporama.css",
     "site/diaporama.js",
@@ -1699,9 +1742,10 @@
     "architecture.json",
     "journal-actions.json",
     "journal-charte.json",
-    "journal-flux.json"
+    "journal-flux.json",
+    "journal-nuits.json"
    ],
-   "empreinte": "43c268b106db",
+   "empreinte": "0e66b2c3d386",
    "utilise_par": [
     "site/pwa.js"
    ]
@@ -1718,6 +1762,7 @@
    "lit": [],
    "empreinte": "80991b80e82b",
    "utilise_par": [
+    "site/architecture.html",
     "site/bilan-nuit.html",
     "site/fonctionnement.html",
     "site/index.html",
@@ -1958,6 +2003,8 @@
   "site/bilan-nuit.html",
   "site/conseil.css",
   "site/conseil.js",
+  "site/coulisses.css",
+  "site/coulisses.js",
   "site/deroulants.js",
   "site/diaporama.css",
   "site/diaporama.js",

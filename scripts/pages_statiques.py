@@ -34,7 +34,7 @@ WIKIS = {
     "oiseaux": ("wiki-oiseaux.html", "Wiki Oiseaux", "oiseaux"),
 }
 PAGES_SITE = ["index.html", "wiki-eau-douce.html", "wiki-reptiles.html", "wiki-invertebres.html", "wiki-amphibiens.html",
-              "wiki-mammiferes.html", "wiki-oiseaux.html", "fonctionnement.html", "journal.html", "bilan-nuit.html", "fiches/index.html"]
+              "wiki-mammiferes.html", "wiki-oiseaux.html", "fonctionnement.html", "architecture.html", "journal.html", "bilan-nuit.html", "fiches/index.html"]
 
 e = lambda t: html.escape(str(t if t is not None else ""), quote=True)  # noqa: E731
 
@@ -259,7 +259,7 @@ def page_fiche(f, fichier):
       {contenu(f)}
       {sources(f)}
       {maj}
-      <p class="fiche-maj">Les informations de cette fiche viennent des sources écrites par des humains citées ci-dessus ; des agents IA les recoupent et les mettent en forme, des programmes sans IA les contrôlent (<a href="../fonctionnement.html">comment fonctionne ce site</a>). Pour la santé d’un animal, consultez un vétérinaire NAC.</p>
+      <p class="fiche-maj">Les informations de cette fiche viennent des sources écrites par des humains citées ci-dessus ; des agents IA les recoupent et les mettent en forme, des programmes sans IA les contrôlent (<a href="../fonctionnement.html">comment ça marche</a>). Pour la santé d’un animal, consultez un vétérinaire NAC.</p>
     </div>
   </article>
 </div>
@@ -373,8 +373,8 @@ def liens_texte(public, par_wiki):
     inserer("index.html", '<section class="liens-texte"><details><summary>Plan du site</summary><p>Nacpedia est une '
             'encyclopédie gratuite des nouveaux animaux de compagnie et des plantes d\'aquarium et de terrarium : chaque '
             'fiche cite ses sources et sa légalité.</p><ul>' + items + '<li><a href="fiches/index.html">Toutes les fiches</a>'
-            '</li><li><a href="fonctionnement.html">Comment fonctionne Nacpedia</a></li><li><a href="bilan-nuit.html">Bilan de la nuit des IA</a></li><li><a href="journal.html">'
-            'Journal des mises à jour</a></li></ul></details></section>')
+            '</li><li><a href="fonctionnement.html">Comment ça marche</a></li><li><a href="bilan-nuit.html">Le travail des IA</a></li><li><a href="journal.html">'
+            'Nouveautés</a></li><li><a href="architecture.html">La carte du site</a></li></ul></details></section>')
 
 
 def robots(public):
