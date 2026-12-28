@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T18:51:23+00:00",
+ "date": "2026-12-28T20:14:28+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,16 +9,16 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Badis badis : attente (photos)"
+   "resultat": "Badis badis : brouillon (fin)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
-   "resultat": "aucun brouillon prêt à publier"
+   "resultat": "Badis badis : publié"
   }
  ],
  "etat": "terminée",
- "requetes": 64,
- "jetons": 165100,
+ "requetes": 3,
+ "jetons": 21158,
  "budget": 80,
- "minutes": 51.0
+ "minutes": 0.5
 }

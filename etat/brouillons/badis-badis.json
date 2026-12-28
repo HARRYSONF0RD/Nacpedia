@@ -1358,6 +1358,10 @@
   },
   "seuil": {
    "raisons": []
+  },
+  "HÉLIOS": {
+   "moteur": "gemini-31-lite",
+   "ecartees": 0
   }
  },
  "fiche": {
@@ -1493,7 +1497,13 @@
      "lien": "https://api.gbif.org/v1/species/2389470",
      "rang": "A"
     }
-   ]
+   ],
+   "photo": {
+    "auteur": "Kennyannydenny",
+    "licence": "CC BY-SA 3.0",
+    "lien": "https://commons.wikimedia.org/wiki/File:Blauwe_badis_(man).jpg",
+    "alt": "Badis badis mâle"
+   }
   },
   "preuves": {
    "nom": [
@@ -1627,10 +1637,43 @@
   "accroche": "Le Badis badis est parfois vendu sous le nom de poisson caméléon pour sa capacité à changer rapidement de couleur. Cette espèce a tendance à facilement se stresser, un mal-être qui se caractérise par l'apparition de barres noires marquées sur l'ensemble de son corps."
  },
  "controlee_le": "2026-12-28",
- "attentes": 1,
- "etat": "attente",
- "etape": "photos",
- "raisons": [
-  "photos : ErreurAgent : HÉLIOS : aucun moteur disponible : gemini = requête trop longue pour ce moteur (~341768 jetons, 125000 par minute permis); gemini-31-lite = requête trop longue pour ce moteur (~341768 jetons, 125000 par minute permis); gemini-38-flash = requête trop longue pour ce moteur (~341768 jetons, 125000 par "
- ]
+ "photos": [
+  {
+   "role": "principale",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Blauwe_badis_%28man%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "lien": "https://commons.wikimedia.org/wiki/File:Blauwe_badis_(man).jpg",
+   "auteur": "Kennyannydenny",
+   "licence": "CC BY-SA 3.0",
+   "banque": "Commons",
+   "dhash": "2313311951839333",
+   "legende": "Badis badis mâle"
+  },
+  {
+   "role": "gauche",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Badis_badis_151525080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "lien": "https://commons.wikimedia.org/wiki/File:Badis_badis_151525080.jpg",
+   "auteur": "Sandipan Das",
+   "licence": "CC BY 4.0",
+   "banque": "Commons",
+   "dhash": "4210002212024242",
+   "legende": "Badis badis"
+  },
+  {
+   "role": "droite",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Blauwe_badis_%28vrouw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "lien": "https://commons.wikimedia.org/wiki/File:Blauwe_badis_(vrouw).jpg",
+   "auteur": "Kennyannydenny",
+   "licence": "CC BY-SA 3.0",
+   "banque": "Commons",
+   "dhash": "e3c3434323323230",
+   "legende": "Badis badis femelle"
+  }
+ ],
+ "etat": "brouillon",
+ "etape": "fin",
+ "raisons": [],
+ "publication": {
+  "etat": "publié",
+  "date": "2026-12-28"
+ }
 }

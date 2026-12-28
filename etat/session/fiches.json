@@ -232,5 +232,14 @@
   "nom": "Badis badis",
   "etat": "attente",
   "etape": "photos"
+ },
+ {
+  "semaine": [
+   2026,
+   53
+  ],
+  "nom": "Badis badis",
+  "etat": "brouillon",
+  "etape": "fin"
  }
 ]

@@ -92,30 +92,29 @@
    "facteur_jetons": 1.0,
    "echecs": [
     [
-     1798451369.429914,
-     "JSON illisible : Invalid \\uXXXX escape: line 1 column 41 (char 40)"
+     1798488875.665711,
+     "$.notes[4].vue : « planche » hors des valeurs permises ['entier', 'profil', 'detail', 'groupe', 'milieu', 'autre']"
+    ],
+    [
+     1798488883.3146174,
+     "photo p3 sans légende"
     ]
    ],
-   "requetes": 25,
-   "jetons": 78400,
+   "requetes": 27,
+   "jetons": 92645,
    "minute": [
-    1798485390.064531,
-    1798485398.6361,
-    1798485426.6981986
+    1798488872.892654,
+    1798488881.46422
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1798485390.0645318,
-     2153
+     1798488872.8926544,
+     6902
     ],
     [
-     1798485398.6361003,
-     2391
-    ],
-    [
-     1798485426.6981986,
-     1451
+     1798488881.4642208,
+     7343
     ]
    ]
   },
@@ -133,16 +132,16 @@
    },
    "facteur_jetons": 1.0,
    "echecs": [],
-   "requetes": 1,
-   "jetons": 1743,
+   "requetes": 2,
+   "jetons": 8656,
    "minute": [
-    1798451369.4330497
+    1798488883.3200312
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1798451369.43305,
-     1743
+     1798488883.3200314,
+     6913
     ]
    ]
   },
