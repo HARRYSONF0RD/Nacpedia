@@ -89,21 +89,35 @@
   },
   "Badis badis": {
    "fichier": "poisson",
-   "date": "2026-12-16",
+   "date": "2026-12-28",
    "manques": [
     {
      "champ": "caracteristiques.esperanceDeVie",
      "organismes": [
       "fishipedia.fr"
      ],
-     "motif": "appui juste sous le seuil (fishipedia.fr (B)) et jugé non fiable par le Sénat (1 oui sur 3 votes valides)"
+     "motif": "appui juste sous le seuil (fishipedia.fr (B)) et jugé non fiable par le Sénat (0 oui sur 3 votes valides)"
     },
     {
-     "champ": "niveauDifficulte",
+     "champ": "parametresEau.dimensionsBacMin",
      "organismes": [
-      "fishipedia.fr"
+      "seriouslyfish.com"
      ],
-     "motif": "appui juste sous le seuil (fishipedia.fr (B)) et jugé non fiable par le Sénat (0 oui sur 3 votes valides)"
+     "motif": "appui juste sous le seuil (seriouslyfish.com (B)) et jugé non fiable par le Sénat (0 oui sur 3 votes valides)"
+    },
+    {
+     "champ": "comportement.cohabitation",
+     "organismes": [
+      "aquaristatlas.com"
+     ],
+     "motif": "appui juste sous le seuil (aquaristatlas.com (B)) et jugé non fiable par le Sénat (1 oui sur 3 votes valides)"
+    },
+    {
+     "champ": "amenagement",
+     "organismes": [
+      "seriouslyfish.com"
+     ],
+     "motif": "appui juste sous le seuil (seriouslyfish.com (B)) et jugé non fiable par le Sénat (1 oui sur 3 votes valides)"
     }
    ]
   }

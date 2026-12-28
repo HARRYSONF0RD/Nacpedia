@@ -223,5 +223,14 @@
   "nom": "Badis badis",
   "etat": "abandon",
   "etape": "controleurs"
+ },
+ {
+  "semaine": [
+   2026,
+   53
+  ],
+  "nom": "Badis badis",
+  "etat": "attente",
+  "etape": "photos"
  }
 ]
