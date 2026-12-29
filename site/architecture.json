@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T11:22:59+00:00",
+ "genere_le": "2026-12-29T12:44:01+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -994,10 +994,10 @@
    "type": "module",
    "bloc": "Aiguilleur (moteurs d'IA)",
    "role": "Aiguilleur des moteurs d'IA de Nacpedia (script sans IA, PLAN.md section 2).",
-   "lignes": 514,
+   "lignes": 573,
    "depend_de": [],
    "agents": [],
-   "empreinte": "47abd0bce64d",
+   "empreinte": "f286cb8bb7c5",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",

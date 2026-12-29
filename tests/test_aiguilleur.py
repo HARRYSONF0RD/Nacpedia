@@ -40,6 +40,68 @@ class Base(unittest.TestCase):
         return mock.patch.object(moteur, "charger_config", return_value=cfg), mock.patch.object(moteur, "appeler", side_effect=appeler)
 
 
+def cloudflare(nom, famille):
+    return {"nom": nom, "famille": famille, "modele": "m", "cle_env": None, "taille_b": 100, "secours": True,
+            "neurones": [100000, 100000], "quota": {"par_minute": 600, "par_jour": None, "neurones_par_jour": 10000}}
+
+
+class TestEnveloppe(Base):
+    """Nuit 52510437070 (2026-12-29) : la lecture avait vidé l'enveloppe Cloudflare, plus un seul sénateur."""
+
+    def cfg(self):
+        c = config("a")
+        c["marges"] = {**MARGES, "attentes_429_s": [0, 0], "part_non_critique": 0.4}
+        c["moteurs"] += [cloudflare("cf1", "x"), cloudflare("cf2", "y")]
+        return c
+
+    def demander(self, cfg, appeler, **k):
+        a, b = self.avec(cfg, appeler)
+        with a, b:
+            return moteur.demander([{"role": "user", "content": "x"}], journal=lambda *_: None, **k)
+
+    def test_enveloppe_vide_un_seul_appel_et_pas_de_plafond(self):
+        appels = []
+
+        def appeler(m, *a, **k):
+            appels.append(m["nom"])
+            raise moteur.ErreurMoteur("HTTP 429 : you have used up your daily free allocation of 10,000 neurons", code=429)
+        with self.assertRaises(moteur.AucunMoteur):
+            self.demander(self.cfg(), appeler, critique=True, exclure_familles=("f0",))
+        self.assertEqual(appels, ["cf1"])
+        s = moteur.charger_quotas()["services"]
+        for n in ("cf1", "cf2"):
+            self.assertLessEqual(s[n]["pause_jusqu_a"], time.time() + 86700)
+            self.assertIsNone(s[n].get("plafond_appris"))
+
+    def test_nouveau_jour_leve_la_pause(self):
+        q = {"jour": "2000-01-01", "services": {n: {"pause_jusqu_a": time.time() + 9999, "plafond_appris": 3} for n in ("a", "cf1")}}
+        with mock.patch.object(moteur, "charger_config", return_value=self.cfg()):
+            moteur.sauver_quotas(q)
+            s = moteur.charger_quotas()["services"]
+        self.assertEqual((s["cf1"]["pause_jusqu_a"], s["cf1"]["plafond_appris"]), (0, None))
+        self.assertGreater(s["a"]["pause_jusqu_a"], 0)
+
+    def test_part_gardee_pour_les_controles(self):
+        def appeler(m, *a, **k):
+            return "ok", 41000, {"jetons-recus": 1000}
+        self.assertEqual(self.demander(self.cfg(), appeler, exclure_familles=("f0",))["moteur"], "cf1")  # 4 100 neurones
+        with self.assertRaises(moteur.AucunMoteur):
+            self.demander(self.cfg(), appeler, exclure_familles=("f0",))
+        self.assertEqual(self.demander(self.cfg(), appeler, critique=True, exclure_familles=("f0",))["moteur"], "cf1")
+
+    def test_fautes_de_forme_restent_devant_les_secours(self):
+        def appeler(m, *a, **k):
+            return "ok", 5, {}
+        with mock.patch.object(moteur, "charger_config", return_value=self.cfg()):
+            for _ in range(5):
+                moteur.signaler_echec("a", "extrait trop court")
+        self.assertEqual(self.demander(self.cfg(), appeler)["moteur"], "a")
+        q = moteur.charger_quotas()
+        q["services"]["a"]["echecs"] = [[time.time(), "HTTP 503"]] * 2
+        moteur.sauver_quotas(q)
+        self.assertEqual(self.demander(self.cfg(), appeler)["moteur"], "cf1")
+
+
 class TestAiguilleur(Base):
     def demander(self, cfg, appeler, **k):
         a, b = self.avec(cfg, appeler)
@@ -134,8 +196,13 @@ class TestAiguilleur(Base):
         cfg["moteurs"][1]["quota"]["jetons_par_minute"] = 8000
         with mock.patch.object(moteur, "charger_config", return_value=cfg):
             self.assertEqual(moteur.budget_jetons(), 10000 - moteur.MARGE_RENVOI)
-            moteur.signaler_echec("a", "vide")
-            moteur.signaler_echec("a", "vide")
+            moteur.signaler_echec("a", "extrait trop court")  # fautes de forme : il répond, les paquets restent grands
+            moteur.signaler_echec("a", "extrait trop court")
+            self.assertEqual(moteur.budget_jetons(), 10000 - moteur.MARGE_RENVOI)
+            q = moteur.charger_quotas()  # vraies pannes
+            for _ in range(2):
+                moteur.noter_echec(moteur.etat(q, "a"), "réponse vide")
+            moteur.sauver_quotas(q)
             self.assertEqual(moteur.budget_jetons(), 4000 - moteur.MARGE_RENVOI)
 
 

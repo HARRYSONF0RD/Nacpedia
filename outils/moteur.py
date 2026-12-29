@@ -14,6 +14,9 @@ Règles appliquées :
   que la requête est sauté (sinon 429 assuré) ;
 - erreur 429 : attentes 30 s / 2 min / 10 min, puis pause 24 h et plafond
   abaissé à 70 % de la limite constatée ;
+- enveloppe partagée (Cloudflare : 10 000 neurones par jour pour TOUS ses modèles, 2026-12-29) : vide = tous ses moteurs
+  en pause d'un coup jusqu'à la remise à zéro (0 h UTC), sans attendre moteur par moteur ; les rôles non critiques
+  (lecture, rédaction) n'en prennent que 40 %, le reste est gardé pour le contrôle et le Sénat ;
 - sujets interdits par moteur (Mistral : santé, maladies, légalité) ;
 - rôles critiques : jamais un modèle de moins de 9 milliards de paramètres ;
 - le PC (Ollama) seulement en dernier recours ;
@@ -21,7 +24,8 @@ Règles appliquées :
   pour cette question : on passe au moteur suivant (2026-12-14, essai n°11) ;
 - erreur passagère (5xx, coupure) : un seul nouvel essai après 5 s, puis moteur suivant ;
 - santé : chaque panne (vide, erreur, JSON illisible signalé par l'agent) est notée ;
-  un moteur qui a échoué 2 fois en 6 h passe APRÈS les moteurs sains (pas exclu) ;
+  un moteur qui a échoué 2 fois en 6 h passe APRÈS les moteurs sains (pas exclu) ; s'il a seulement fait des fautes
+  de forme (réponse reçue mais mal remplie), il reste devant les remplaçants de secours ;
 - chaque question rend la liste des moteurs écartés et pourquoi (« ecartes »),
   écrite au journal des agents : on sait toujours pourquoi un moteur n'a pas servi ;
 - les clés viennent des variables d'environnement (Secrets GitHub ou .env),
@@ -86,6 +90,24 @@ def jour_du_moteur(moteur, maintenant=None):
     return t.strftime("%Y-%m-%d")
 
 
+def enveloppe(moteur):
+    """Moteur qui partage une réserve par jour avec d'autres (Cloudflare Workers AI : neurones du compte). None sinon."""
+    return (moteur or {}).get("quota", {}).get("neurones_par_jour")
+
+
+def neurones(moteur, jetons, sortie):
+    """Neurones d'un appel (grille officielle, config/moteurs.json « neurones » = [par million envoyé, par million reçu])."""
+    prix = (moteur or {}).get("neurones") or [0, 0]
+    sortie = min(sortie, jetons)
+    return ((jetons - sortie) * prix[0] + sortie * prix[1]) / 1e6
+
+
+def prochaine_remise(maintenant=None):
+    """Remise à zéro de l'enveloppe partagée : 0 h UTC, plus 5 minutes de prudence."""
+    t = maintenant or datetime.now(timezone.utc)
+    return (t.replace(hour=0, minute=5, second=0, microsecond=0) + timedelta(days=1)).timestamp()
+
+
 def charger_quotas():
     try:
         q = json.loads(QUOTAS.read_text(encoding="utf-8"))
@@ -93,7 +115,13 @@ def charger_quotas():
         q = {}
     if q.get("jour") != aujourd_hui():  # nouveau jour : compteurs du jour à zéro ; pauses et semaine gardées
         services = {}
+        try:
+            partages = {m["nom"] for m in charger_config()["moteurs"] if enveloppe(m)}
+        except (OSError, ValueError, KeyError):
+            partages = set()
         for n, s in q.get("services", {}).items():
+            if n in partages:  # enveloppe du jour remise à zéro : ni pause ni plafond appris de la veille
+                s = {**s, "pause_jusqu_a": 0, "plafond_appris": None}
             semaine = dict(s.get("semaine", {}))
             garde = bool(s.get("jour_compteur")) and s.get("jour_compteur") == _jour_service(n)
             if q.get("jour") and not garde:
@@ -152,14 +180,14 @@ def echecs_recents(s, maintenant=None):
     return [e for e in s.get("echecs", []) if e[0] > limite]
 
 
-def noter_echec(s, motif):
-    s["echecs"] = (echecs_recents(s) + [[time.time(), str(motif)[:120]]])[-20:]
+def noter_echec(s, motif, forme=False):
+    s["echecs"] = (echecs_recents(s) + [[time.time(), str(motif)[:120]] + (["forme"] if forme else [])])[-20:]
 
 
 def signaler_echec(nom, motif):
     """Appelé par un agent quand la réponse d'un moteur est inutilisable (JSON illisible…) : la panne compte pour sa santé."""
     q = charger_quotas()
-    noter_echec(etat(q, nom), motif)
+    noter_echec(etat(q, nom), motif, forme=True)
     sauver_quotas(q)
 
 
@@ -168,9 +196,19 @@ def en_forme(s):
 
 
 def trier_par_sante(moteurs, q):
-    """Ordre de config/moteurs.json gardé, mais les moteurs en mauvaise santé passent après les autres."""
-    return ([m for m in moteurs if en_forme(etat(q, m["nom"]))]
-            + [m for m in moteurs if not en_forme(etat(q, m["nom"]))])
+    """Ordre de config/moteurs.json gardé dans chaque rang (voir rang_sante)."""
+    return sorted(moteurs, key=lambda m: rang_sante(m, etat(q, m["nom"])))
+
+
+def rang_sante(moteur, s):
+    """0 = moteur principal sain ; 1 = moteur principal qui répond, avec des fautes de forme ; 2 = secours sain ; 3 = en panne.
+    Avant le 2026-12-29, deux extraits trop courts faisaient passer Gemini derrière les secours Cloudflare : la lecture
+    vidait l'enveloppe du Sénat (nuit 52510437070 : plus un seul sénateur)."""
+    secours = bool(moteur.get("secours"))
+    if en_forme(s):
+        return 2 if secours else 0
+    pannes = [e for e in echecs_recents(s) if len(e) < 3]
+    return 1 if not secours and len(pannes) < SANTE_SEUIL else 3
 
 
 FACTEUR_MAX = 4.0  # correction maximale de l'estimation des jetons pour un moteur
@@ -244,9 +282,10 @@ def budget_jetons(sujet=None, critique=False, exclure_familles=(), vision=False)
     cfg = charger_config()
     marges, q = cfg["marges"], charger_quotas()
     dispo = [m for m in cfg["moteurs"] if not m.get("dernier_recours")
-             and not disponible(m, marges, etat(q, m["nom"]), sujet, critique, exclure_familles, vision, 0)]
+             and not disponible(m, marges, etat(q, m["nom"]), sujet, critique, exclure_familles, vision, 0, q)]
     # Les moteurs en mauvaise santé ne fixent pas la taille des paquets (sinon paquets trop gros pour ceux qui marchent).
-    sains = [m for m in dispo if en_forme(etat(q, m["nom"]))] or dispo
+    rangs = {m["nom"]: rang_sante(m, etat(q, m["nom"])) for m in dispo}
+    sains = [m for m in dispo if rangs[m["nom"]] < 2] or [m for m in dispo if rangs[m["nom"]] == 2] or dispo
     connus = []
     for m in sains:
         pt = plafond_jetons(m, marges)
@@ -255,7 +294,7 @@ def budget_jetons(sujet=None, critique=False, exclure_familles=(), vision=False)
     return max(connus) - MARGE_RENVOI if connus else BUDGET_DEFAUT
 
 
-def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=False, estimation=0):
+def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=False, estimation=0, q=None):
     """Renvoie None si utilisable, sinon la raison (en français)."""
     if not moteur.get("actif", True):
         return "désactivé"
@@ -274,6 +313,10 @@ def disponible(moteur, marges, s, sujet, critique, exclure_familles=(), vision=F
         return f"clé {cle} absente"
     if s["pause_jusqu_a"] > time.time():
         return "en pause après des erreurs 429"
+    if q is not None and enveloppe(moteur) and not critique:
+        part = marges.get("part_non_critique", 1)
+        if q.get("neurones", 0) >= enveloppe(moteur) * part:
+            return f"reste de l'enveloppe gardé pour les contrôles et le Sénat ({int(part * 100)} % déjà utilisés)"
     pt = plafond_jetons(moteur, marges)
     if pt and estimation > pt:
         return f"requête trop longue pour ce moteur (~{estimation} jetons, {pt} par minute permis)"
@@ -330,6 +373,7 @@ def appeler(moteur, messages, max_jetons, temperature, delai_max=120):
         with urllib.request.urlopen(req, timeout=delai_max) as r:
             rep = json.loads(r.read().decode("utf-8"))
             limites = {k: v for k, v in r.headers.items() if "ratelimit" in k.lower()}
+            limites["jetons-recus"] = (rep.get("usage") or {}).get("completion_tokens") or 0
     except urllib.error.HTTPError as e:
         limite = e.headers.get("x-ratelimit-limit-requests") if e.headers else None
         detail = e.read()[:500].decode("utf-8", "replace")  # 500 : le « Requested N » d'un 413 doit rester lisible
@@ -398,7 +442,7 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
         estimation = estimation_moteur(s, base)
         raison = "écarté par l'agent (réponse inutilisable juste avant)" if nom in exclure_moteurs else \
             "non permis pour cet agent" if seulement and nom not in seulement else \
-            disponible(moteur, marges, s, sujet, critique, exclure_familles, vision, estimation)
+            disponible(moteur, marges, s, sujet, critique, exclure_familles, vision, estimation, q)
         if raison:
             raisons[nom] = raison
             continue
@@ -410,8 +454,17 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
             s["requetes"] += 1
             sauver_quotas(q)
             try:
-                texte, jetons, _ = appeler(moteur, messages, max_jetons, temperature)
+                texte, jetons, limites = appeler(moteur, messages, max_jetons, temperature)
             except ErreurMoteur as e:
+                if e.code == 429 and enveloppe(moteur) and re.search(r"daily free allocation|\b3036\b", str(e)):
+                    # Enveloppe du jour vide : attendre ne sert à rien, et ses autres modèles sont vides aussi.
+                    for m in cfg["moteurs"]:
+                        if enveloppe(m) and m.get("cle_env") == moteur.get("cle_env"):
+                            etat(q, m["nom"])["pause_jusqu_a"] = prochaine_remise()
+                    raisons[nom] = "enveloppe gratuite du jour vide : pause jusqu'à la remise à zéro (0 h UTC)"
+                    journal(f"[aiguilleur] {nom} écarté : {raisons[nom]}")
+                    sauver_quotas(q)
+                    break
                 if e.code == 429 and attente is not None:
                     journal(f"[aiguilleur] {nom} : trop de requêtes, nouvel essai dans {attente} s")
                     time.sleep(attente)
@@ -422,10 +475,14 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                     time.sleep(ATTENTE_PASSAGERE_S)
                     continue
                 if e.code == 429:
-                    s["pause_jusqu_a"] = time.time() + marges["pause_apres_429_h"] * 3600
-                    constatee = e.limite or s["requetes"]
-                    s["plafond_appris"] = max(1, int(constatee * marges["baisse_apres_429"]))
-                    raisons[nom] = "429 répétés : pause 24 h"
+                    if enveloppe(moteur):  # modèle saturé : le nombre de requêtes n'apprend rien (limite en neurones)
+                        s["pause_jusqu_a"] = prochaine_remise()
+                        raisons[nom] = "429 répétés : pause jusqu'à la remise à zéro (0 h UTC)"
+                    else:
+                        s["pause_jusqu_a"] = time.time() + marges["pause_apres_429_h"] * 3600
+                        constatee = e.limite or s["requetes"]
+                        s["plafond_appris"] = max(1, int(constatee * marges["baisse_apres_429"]))
+                        raisons[nom] = "429 répétés : pause 24 h"
                 elif e.code == 413:  # trop long selon le moteur : on apprend son compte et on passe au moteur suivant
                     f = apprendre_413(s, base, str(e))
                     raisons[nom] = f"requête trop longue (HTTP 413, ~{estimation} jetons estimés) : estimation × {f} désormais"
@@ -437,6 +494,8 @@ def demander(messages, sujet=None, critique=False, max_jetons=1024, temperature=
                 sauver_quotas(q)
                 break
             s["jetons"] += jetons
+            if enveloppe(moteur):
+                q["neurones"] = round(q.get("neurones", 0) + neurones(moteur, jetons, (limites or {}).get("jetons-recus", 0)), 1)
             if jetons:  # jetons réels à la place de l'estimation
                 s["jetons_minute"][-1][1] = jetons
             s["echecs_429"] = 0
