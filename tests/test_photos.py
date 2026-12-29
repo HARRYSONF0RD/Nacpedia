@@ -59,7 +59,7 @@ class TestPhotographe(unittest.TestCase):
         imgs = {f"https://x.test/{i}.jpg": image(decalage=i * 61, taille=(64 + i * 9, 48)) for i in range(4)}
         cands = [{"banque": "Commons", "url": u, "lien": u, "auteur": "A", "licence": "CC BY 4.0"} for u in imgs]
         lecteur = lambda u: (imgs[u], "image/jpeg")
-        bon = {"notes": [{"id": f"p{i}", "note": 4, "vue": "entier"} for i in range(1, 5)],
+        bon = {"notes": [{"id": f"p{i}", "note": 4, "vue": "entier", "texte_incruste": False} for i in range(1, 5)],
                "choix": {"principale": "p1", "gauche": "p2", "droite": "p3"},
                "legendes": {"p1": "Mâle", "p2": "Paracheirodon innesi", "p3": "Groupe"}}
         appels = []
@@ -78,9 +78,22 @@ class TestPhotographe(unittest.TestCase):
             reponse = {**bon, "legendes": {**bon["legendes"], "p2": "Gros plan de la tête"}}
             with self.assertRaises(agent.ErreurAgent):
                 ph.choisir("Paracheirodon innesi", cands, lecteur=lecteur, demander=dem, racine=d)
+            marquee = [{**n, "texte_incruste": n["id"] == "p2"} for n in bon["notes"]]
+            self.assertEqual(ph.verifier_choix({**bon, "notes": marquee}, {"p1", "p2", "p3", "p4"}),
+                             ["photo p2 : texte ou marque incrusté dans l'image"])
             reponse = {**bon, "choix": {"principale": "p1", "gauche": "p1", "droite": "p3"}}
             with self.assertRaises(agent.ErreurAgent):
                 ph.choisir("Paracheirodon innesi", cands, lecteur=lecteur, demander=dem, racine=d)
+
+    def test_inaturalist_nom_exact(self):
+        """« Badis badis » (2026-12-29) : la recherche large ne rend que des noms voisins, l'autocomplétion a le bon."""
+        from unittest import mock
+        import apis
+        rep = lambda url, params: {"results": [{"id": 95027, "name": "Badis badis"}] if "autocomplete" in url else [{"id": 1, "name": "Badister"}]}
+        with mock.patch.object(apis, "_json", side_effect=rep):
+            self.assertEqual(apis.inaturalist("Badis badis")["id_inaturalist"], 95027)
+            with self.assertRaises(apis.Introuvable):
+                apis.inaturalist("Badis inconnu")
 
     def test_aiguilleur_vision(self):
         import moteur

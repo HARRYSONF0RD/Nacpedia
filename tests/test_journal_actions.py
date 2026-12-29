@@ -36,6 +36,32 @@ class TestActionsParAgent(unittest.TestCase):
         self.assertIn("Encyclopédie sérieuse.", a["HADES"]["actions"][0]["texte"])
 
 
+class TestEtatGouvernement(unittest.TestCase):
+    """Ligne d'état en haut de « Le travail des IA » (2026-12-29)."""
+    def nuit(self, jour, etat="terminée", **taches):
+        noms = {"chaine": "Chaîne d'une fiche", "iris": "Publication en bêta (IRIS)"}
+        return {"date": f"2026-12-{jour}T08:00:00+00:00", "etat": etat, "taches": [{"tache": noms[k], "resultat": v} for k, v in taches.items()]}
+
+    def etat(self, nuits, especes=()):
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "config").mkdir()
+            (Path(d) / "config" / "session.json").write_text(json.dumps({"fiches_a_ecrire": [{"nom": n, "fichier": "poisson"} for n in especes]}), encoding="utf-8")
+            return j.etat_gouvernement(nuits, Path(d))
+
+    def test_reussite(self):
+        e = self.etat([self.nuit(27, chaine="Badis badis : brouillon (fin)", iris="Badis badis : publié"),
+                       self.nuit(28, chaine="rien à faire : aucune espèce", iris="aucun brouillon prêt à publier")], ["Dario dario"])
+        self.assertEqual(e, {"derniere_nuit_reussie": "2026-12-28T08:00:00+00:00", "blocages": [],
+                             "derniere_fiche": {"nom": "Badis badis", "date": "2026-12-27T08:00:00+00:00"}})
+
+    def test_blocages(self):
+        e = self.etat([self.nuit(26), self.nuit(27, chaine="erreur : TypeError"), self.nuit(28, etat="annulée : STOP actif")])
+        self.assertEqual(e["derniere_nuit_reussie"], "2026-12-26T08:00:00+00:00")
+        self.assertIsNone(e["derniere_fiche"])
+        self.assertEqual(len(e["blocages"]), 3)
+        self.assertIn("STOP actif", e["blocages"][0])
+
+
 class TestFlux(unittest.TestCase):
     """Bilan de la nuit : séances dans l'ordre, tâches successives d'un agent réunies, issue finale de la fiche, votes."""
     def test_seances(self):

@@ -87,8 +87,45 @@ def construire(racine=RACINE):
                 nuits.append(json.loads(ligne))
             except ValueError:
                 continue
+    etat = etat_gouvernement(nuits, racine)
     nuits = [nuit_publique(n) for n in nuits[-NUITS_MAX:]][::-1]
-    return {"mis_a_jour": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "nuits": nuits}
+    return {"mis_a_jour": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "gouvernement": etat, "nuits": nuits}
+
+
+def nuit_reussie(n):
+    """Séance menée au bout, sans aucune tâche en erreur (« rien à faire » n'est pas une erreur)."""
+    return n.get("etat") == "terminée" and not any(str(t.get("resultat", "")).startswith("erreur") for t in n.get("taches", []))
+
+
+def file_vide(racine):
+    """Vrai si toutes les espèces de config/session.json ont déjà été tentées (même règle que la session de nuit)."""
+    import session
+    return session._fiche_suivante({"racine": racine, "config": session.config(racine)}) is None
+
+
+def etat_gouvernement(nuits, racine=RACINE):
+    """Ligne d'état en haut de « Le travail des IA » (accord du fondateur du 2026-12-28) : dernière nuit réussie, dernière
+    fiche publiée, ce qui bloque. Le « rouge après 36 h » est calculé dans le navigateur : une panne se voit sans mise à jour."""
+    e = {"derniere_nuit_reussie": None, "derniere_fiche": None, "blocages": []}
+    chaine = None
+    for n in nuits:
+        if nuit_reussie(n):
+            e["derniere_nuit_reussie"] = n.get("date")
+        for t in n.get("taches", []):
+            resultat = str(t.get("resultat", ""))
+            if t.get("tache") == "Chaîne d'une fiche" and not resultat.startswith("rien à faire"):
+                chaine = resultat
+            if t.get("tache") == "Publication en bêta (IRIS)":
+                for m in re.finditer(r"([^:;,]+?) : publié\b", resultat):
+                    e["derniere_fiche"] = {"nom": propre(m.group(1).strip()), "date": n.get("date")}
+    if nuits and not nuit_reussie(nuits[-1]):
+        ratees = [t.get("tache") for t in nuits[-1].get("taches", []) if str(t.get("resultat", "")).startswith("erreur")]
+        e["blocages"].append("Dernière séance incomplète : " + propre(", ".join(ratees) or nuits[-1].get("etat", "état inconnu")))
+    if chaine and " : brouillon" not in chaine:
+        e["blocages"].append("Dernière fiche tentée, pas encore publiable : " + propre(chaine))
+    if file_vide(racine):
+        e["blocages"].append("Plus aucune espèce en attente d'écriture : la liste est épuisée.")
+    return e
 
 
 def _jsonl(f):

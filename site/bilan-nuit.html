@@ -66,6 +66,17 @@ main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
   .flux>li{animation:apparait .45s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 70ms)}
   @keyframes apparait{from{opacity:0;transform:translateY(10px) scale(.97)}}
 }
+/* Ligne d'état : trois cases égales ; rouge si aucune nuit réussie depuis 36 h (calculé ici, donc visible même si tout est arrêté) */
+.etat-gouv{--e:var(--vert);max-width:900px;margin:22px auto 0;border:1px solid var(--e);border-radius:18px;background:var(--fond2);padding:14px 16px;text-align:center}
+.etat-gouv.alerte{--e:#c0614a}
+.etat-gouv.attention{--e:var(--or)}
+.etat-gouv>p{margin:0 0 10px;font-weight:600;color:var(--e)}
+.etat-gouv>p::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--e);margin-right:8px}
+.etat-gouv dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0}
+.etat-gouv dl div{border-top:1px solid var(--filet);padding-top:8px;min-width:0}
+.etat-gouv dt{font-size:.74rem;color:var(--doux);text-transform:uppercase;letter-spacing:.05em}
+.etat-gouv dd{margin:3px 0 0;font-size:.92rem;overflow-wrap:anywhere}
+@media (max-width:700px){.etat-gouv dl{grid-template-columns:1fr}}
 .repos .emb{filter:grayscale(.8);opacity:.45}
 .siege.travaille .emb::before{content:"";position:absolute;right:-2px;top:-2px;width:14px;height:14px;border-radius:50%;background:var(--E);box-shadow:0 0 0 2px var(--fond)}
 .fiche .liens ul{margin:4px 0 0;padding-left:18px}
@@ -116,6 +127,7 @@ main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
   <p class="intro">Chaque nuit, les agents IA travaillent les uns après les autres : l'un cherche des pages, le suivant en relève les faits, un autre rédige, d'autres contrôlent. Voici qui a fait quoi, dans quel ordre, échecs compris. Cette page est écrite par un programme sans IA.</p>
 </header>
 <main>
+  <section class="etat-gouv" id="etat-gouv" aria-label="État du gouvernement d'IA" hidden></section>
   <div class="choix" role="group" aria-label="Période">
     <button type="button" id="p-nuit" aria-pressed="true">Dernière nuit</button>
     <button type="button" id="p-semaine" aria-pressed="false">Cette semaine</button>
@@ -277,8 +289,26 @@ for (const [id, p] of [['p-nuit', 'nuit'], ['p-semaine', 'semaine']]) {
 Promise.all([lire('journal-flux.json').catch(() => ({seances: []})), lire('journal-actions.json').catch(() => ({agents: []}))])
   .then(([f, a]) => { FLUX = f; ACTIONS = a; afficher(); });
 
-// journal-nuits.json : {mis_a_jour, nuits: [{date, jour, essai, etat, requetes, budget, lignes}]} (la plus récente en premier)
+// Ligne d'état (journal-nuits.json, « gouvernement ») : l'âge de la dernière nuit réussie est compté à l'ouverture de la page.
+function etatGouvernement(g) {
+  const el = document.getElementById('etat-gouv');
+  if (!g) return;
+  const jour = d => new Date(d).toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'});
+  const age = g.derniere_nuit_reussie ? (Date.now() - new Date(g.derniere_nuit_reussie)) / 36e5 : Infinity;
+  const blocages = g.blocages || [];
+  const arret = !(age <= 36);
+  el.className = 'etat-gouv' + (arret ? ' alerte' : blocages.length ? ' attention' : '');
+  const titre = arret ? 'À l\'arrêt : aucune nuit réussie depuis plus de 36 heures' : blocages.length ? 'Le gouvernement travaille, mais quelque chose bloque' : 'Le gouvernement travaille normalement';
+  const cases = [['Dernière nuit réussie', g.derniere_nuit_reussie ? `${jour(g.derniere_nuit_reussie)} à ${heure(g.derniere_nuit_reussie)}` : 'aucune'],
+    ['Dernière fiche publiée', g.derniere_fiche ? `${g.derniere_fiche.nom}, ${jour(g.derniere_fiche.date)}` : 'aucune'],
+    ['Ce qui bloque', blocages.length ? blocages.join(' ') : arret ? 'Les séances de nuit ne se terminent plus.' : 'rien']];
+  el.innerHTML = `<p>${titre}</p><dl>${cases.map(([n, v]) => `<div><dt>${n}</dt><dd>${echap(v)}</dd></div>`).join('')}</dl>`;
+  el.hidden = false;
+}
+
+// journal-nuits.json : {mis_a_jour, gouvernement, nuits: [{date, jour, essai, etat, requetes, budget, lignes}]} (la plus récente en premier)
 lire('journal-nuits.json').then(j => {
+  etatGouvernement(j.gouvernement);
   const el = document.getElementById('nuits');
   const n = j.nuits || [];
   el.innerHTML = n.length ? n.map(x => `<article class="version"><h3>${echap(x.jour || '')} <time datetime="${echap(x.date)}">${dateFr(x.date)}</time>${x.essai ? ' <span class="avant">· nuit d\'essai, rien n\'est publié</span>' : ''}${x.programme ? ` <span class="avant">· lancée à la main avec le programme du ${echap(x.programme)}</span>` : ''}</h3>

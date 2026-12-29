@@ -37,7 +37,7 @@ REPONSES = {
                                   {"champ": "taille", "verdict": "confirmée", "raison": "trois extraits"},
                                   {"champ": "accroche", "verdict": "confirmée", "raison": "taille de 4 cm dans les extraits"}]},
     "detecteur": {"anomalies": []}, "gardien": {"alertes": []},
-    "photographe": {"notes": [{"id": f"p{i}", "note": 4, "vue": "entier"} for i in range(1, 4)],
+    "photographe": {"notes": [{"id": f"p{i}", "note": 4, "vue": "entier", "texte_incruste": False} for i in range(1, 4)],
                     "choix": {"principale": "p1", "gauche": "p2", "droite": "p3"},
                     "legendes": {"p1": "Paracheirodon innesi", "p2": "Groupe", "p3": "Adulte"}},
     # ÉCHO, plume de l'accroche (2026-12-14) : pas d'anecdote ici, donc les champs vérifiés (C1 = température, C2 = taille)

@@ -1,5 +1,15 @@
 {
- "mis_a_jour": "2026-12-28",
+ "mis_a_jour": "2026-12-29",
+ "gouvernement": {
+  "derniere_nuit_reussie": "2026-12-28T20:14:28+00:00",
+  "derniere_fiche": {
+   "nom": "Badis badis",
+   "date": "2026-12-28T20:14:28+00:00"
+  },
+  "blocages": [
+   "Plus aucune espèce en attente d'écriture : la liste est épuisée."
+  ]
+ },
  "nuits": [
   {
    "date": "2026-12-28",

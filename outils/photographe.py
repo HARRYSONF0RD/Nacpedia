@@ -2,7 +2,7 @@
 
 Script d'abord : aperçus téléchargés (640 px), doublons écartés par dHash (entre elles et avec les photos déjà sur le
 site). Puis l'agent (modèle vision) note et choisit. Script ensuite : le choix doit désigner 3 candidates différentes,
-notées au moins 3, espèce non douteuse ; une légende ne décrit jamais le cadrage. Le Gardien relit ensuite la fiche.
+notées au moins 3, espèce non douteuse, sans texte incrusté ; une légende ne décrit jamais le cadrage. Le Gardien relit ensuite la fiche.
 """
 import base64
 import re
@@ -23,10 +23,11 @@ ID = {"type": "string", "minLength": 1}
 PHOTOGRAPHE = Agent("photographe", "HÉLIOS", {
     "type": "object", "required": ["notes", "choix", "legendes"], "additionalProperties": False,
     "properties": {
-        "notes": {"type": "array", "items": {"type": "object", "required": ["id", "note", "vue"],
+        "notes": {"type": "array", "items": {"type": "object", "required": ["id", "note", "vue", "texte_incruste"],
                   "properties": {"id": ID, "note": {"type": "integer", "minimum": 1, "maximum": 5},
                                  "vue": {"enum": ["entier", "profil", "detail", "groupe", "milieu", "autre"]},
                                  "defauts": {"type": "array", "items": {"type": "string"}},
+                                 "texte_incruste": {"type": "boolean"},
                                  "espece_douteuse": {"type": "boolean"}}}},
         "choix": {"type": "object", "required": ["principale", "gauche", "droite"],
                   "properties": {"principale": ID, "gauche": ID, "droite": ID}},
@@ -70,6 +71,8 @@ def verifier_choix(sortie, ids):
             refus.append(f"photo {c} notée moins de {NOTE_MIN}")
         elif notes[c].get("espece_douteuse"):
             refus.append(f"photo {c} : espèce douteuse")
+        elif notes[c].get("texte_incruste"):  # marque d'appareil, signature, date (Badis badis, 2026-12-29)
+            refus.append(f"photo {c} : texte ou marque incrusté dans l'image")
         leg = str((sortie.get("legendes") or {}).get(c) or "")
         if not leg.strip():
             refus.append(f"photo {c} sans légende")

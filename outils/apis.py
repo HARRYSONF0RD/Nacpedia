@@ -104,6 +104,10 @@ def inaturalist(nom):
     r = _json("https://api.inaturalist.org/v1/taxa", {"q": nom, "locale": "fr", "per_page": 10})
     taxons = [t for t in r.get("results", []) if (t.get("name") or "").lower() == nom.lower()]
     if not taxons:
+        # La recherche large classe par popularité et peut rater le nom exact (« Badis badis » → Badister, Lantana…, 2026-12-29)
+        r = _json("https://api.inaturalist.org/v1/taxa/autocomplete", {"q": nom, "locale": "fr", "per_page": 30})
+        taxons = [t for t in r.get("results", []) if (t.get("name") or "").lower() == nom.lower()]
+    if not taxons:
         raise Introuvable(f"iNaturalist ne connaît pas « {nom} »")
     t = taxons[0]
     return {
