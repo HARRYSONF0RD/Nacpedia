@@ -241,5 +241,14 @@
   "nom": "Badis badis",
   "etat": "brouillon",
   "etape": "fin"
+ },
+ {
+  "semaine": [
+   2026,
+   53
+  ],
+  "nom": "Pseudomugil gertrudae",
+  "etat": "abandon",
+  "etape": "controleurs"
  }
 ]

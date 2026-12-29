@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28T20:14:28+00:00",
+ "date": "2026-12-29T09:34:17+00:00",
  "jour": "jeudi",
  "mode": "reel",
  "taches": [
@@ -9,16 +9,16 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Badis badis : brouillon (fin)"
+   "resultat": "Pseudomugil gertrudae : abandon (controleurs) ; informations manquantes → idée pour le conseil : reçue"
   },
   {
    "tache": "Publication en bêta (IRIS)",
-   "resultat": "Badis badis : publié"
+   "resultat": "aucun brouillon prêt à publier"
   }
  ],
  "etat": "terminée",
- "requetes": 3,
- "jetons": 21158,
+ "requetes": 80,
+ "jetons": 250351,
  "budget": 80,
- "minutes": 0.5
+ "minutes": 49.3
 }
