@@ -62,8 +62,8 @@ TRADUCTEUR = Agent("traducteur", "ÉCHO", {
     critique=True, max_jetons=4096, decoupe={"entree": "faits", "sortie": "verifs"})
 
 # Identifiants des faits (2026-12-14, essai n°12) : F = ARIANE, FB = FishBase, FP = FishiPedia, AA = Aquarist Atlas,
-# G = GBIF (faits ajoutés par script). Le schéma n'acceptait que F : CADMOS était refusé dès qu'il citait FishBase.
-ID_FAIT = r"^(F|FB|FP|AA|G)\d+$"
+# G = GBIF, R = recettes de outils/briques.py (faits ajoutés par script). Le schéma n'acceptait que F : CADMOS était refusé dès qu'il citait FishBase.
+ID_FAIT = r"^(F|FB|FP|AA|G|R)\d+$"
 
 AVIS_TRI = ("appuie", "contredit", "hors_sujet")
 # Moteurs permis pour RÉDIGER (2026-12-15, essai n°18 : Gemini épuisé, CADMOS parti sur workers-ai = fiche inutilisable).
@@ -127,7 +127,10 @@ REECRITURE = Agent("reecriture", "CADMOS", {
 
 
 def _nombres(texte):
-    return {n.replace(",", ".").rstrip("0").rstrip(".") or "0" for n in re.findall(r"\d+(?:[.,]\d+)?", texte or "")}
+    """Nombres comparables : « 7.50 » = « 7,5 ». Seuls les zéros des décimales sautent (avant le 2026-12-29, « 20 » valait « 2 »
+    et « 10 » valait « 100 »), et « 1,000 » reste tel quel (mille en anglais)."""
+    return {f"{float(n):g}" if re.fullmatch(r"\d+\.\d{1,2}", n) else n
+            for n in (x.replace(",", ".") for x in re.findall(r"\d+(?:[.,]\d+)?", str(texte or "")))}
 
 
 def nombres_presents(valeur, extrait):

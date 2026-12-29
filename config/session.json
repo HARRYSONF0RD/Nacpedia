@@ -40,10 +40,16 @@
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir) : « ça ne sert à rien d'avoir une limite autant en phase de débogage » : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   },
   "2026-W53": {
-   "en_plus": 1,
+   "en_plus": 8,
    "raison": "Décision du fondateur du 2026-12-28 : « fait en sorte que sa marche » (étape 1 du nouveau gouvernement : débloquer la chaîne des fiches).",
    "decisions_supplementaires": [
-    "Phase de débogage (fondateur, 2026-12-28 : « change la règle […] fait en sorte que sa marche ») : 23e essai de Badis badis après la réparation des alertes prouvées de LYNCÉE et d'ASCLÉPIOS (champ réécrit ou retiré, puis fiche relue), les valeurs d'ARIANE ramenées à l'extrait, les gallons convertis par script, la liste européenne contrôlée par script et les photos mises en attente au lieu de perdre la fiche."
+    "Phase de débogage (fondateur, 2026-12-28 : « change la règle […] fait en sorte que sa marche ») : 23e essai de Badis badis après la réparation des alertes prouvées de LYNCÉE et d'ASCLÉPIOS (champ réécrit ou retiré, puis fiche relue), les valeurs d'ARIANE ramenées à l'extrait, les gallons convertis par script, la liste européenne contrôlée par script et les photos mises en attente au lieu de perdre la fiche.",
+    "Accord du fondateur du 2026-12-29 (« ok top », étape 3 : essais sur les 6 espèces, publication en bêta de celles qui passent tous les contrôles) : essai de Pseudomugil gertrudae après le tri avant écriture, la lecture par recettes, l'écriture par modèles et la reprise des champs refusés.",
+    "Accord du fondateur du 2026-12-29 (« ok top », étape 3 : essais sur les 6 espèces, publication en bêta de celles qui passent tous les contrôles) : essai de Elassoma evergladei après le tri avant écriture, la lecture par recettes, l'écriture par modèles et la reprise des champs refusés.",
+    "Accord du fondateur du 2026-12-29 (« ok top », étape 3 : essais sur les 6 espèces, publication en bêta de celles qui passent tous les contrôles) : essai de Nannostomus eques après le tri avant écriture, la lecture par recettes, l'écriture par modèles et la reprise des champs refusés.",
+    "Accord du fondateur du 2026-12-29 (« ok top », étape 3 : essais sur les 6 espèces, publication en bêta de celles qui passent tous les contrôles) : essai de Channa gachua après le tri avant écriture, la lecture par recettes, l'écriture par modèles et la reprise des champs refusés.",
+    "Accord du fondateur du 2026-12-29 (« ok top », étape 3 : essais sur les 6 espèces, publication en bêta de celles qui passent tous les contrôles) : essai de Brachygobius doriae après le tri avant écriture, la lecture par recettes, l'écriture par modèles et la reprise des champs refusés.",
+    "Accord du fondateur du 2026-12-29 (« ok top », étape 3 : essais sur les 6 espèces, publication en bêta de celles qui passent tous les contrôles) : essai de Stiphodon percnopterygionus après le tri avant écriture, la lecture par recettes, l'écriture par modèles et la reprise des champs refusés."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir), toujours en vigueur : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
   }
@@ -52,15 +58,11 @@
  "chaine_code": true,
  "fiches_a_ecrire": [
   {
-   "nom": "Dario dario",
-   "fichier": "poisson"
-  },
-  {
-   "nom": "Badis badis",
-   "fichier": "poisson"
-  },
-  {
    "nom": "Pseudomugil gertrudae",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Elassoma evergladei",
    "fichier": "poisson"
   },
   {
@@ -68,11 +70,15 @@
    "fichier": "poisson"
   },
   {
-   "nom": "Hemigrammus bleheri",
+   "nom": "Channa gachua",
    "fichier": "poisson"
   },
   {
-   "nom": "Microdevario kubotai",
+   "nom": "Brachygobius doriae",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Stiphodon percnopterygionus",
    "fichier": "poisson"
   }
  ]

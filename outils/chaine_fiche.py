@@ -20,6 +20,7 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
 import agents  # noqa: E402
 import apis  # noqa: E402
+import briques  # noqa: E402
 import controleurs  # noqa: E402
 import igph  # noqa: E402
 import liste_ue  # noqa: E402
@@ -32,6 +33,7 @@ from agent import ErreurAgent  # noqa: E402
 BROUILLONS = "etat/brouillons"
 ATTENTES_MAX = 3        # reports d'une même fiche (quota, photos) avant abandon : elle ne bloque pas la file
 ATTENTE_JOURS_MAX = 14  # au-delà, une fiche en attente de photos est refaite depuis le début
+ESSAIS_MAX = 3          # essais d'une même espèce après un refus : le 2e garde les faits et les champs confirmés, le 3e relit tout
 REECRITURES_LIBRES = 3  # champs non vitaux réécrits au plus par fiche (les vitaux le sont toujours)
 FAITS_MIN = 6           # moins de faits prouvés = pas de rédaction
 SOURCES_MAX = 10
@@ -527,6 +529,8 @@ def faits_atlas(api):
 # Champ exact que prouve chaque fait lu par script (2026-12-13) : CADMOS oubliait de citer FishBase (rang A) pour
 # l'alimentation ou l'origine, qui étaient alors retirées faute de rang A.
 def cible_fait(f):
+    if f.get("cible"):  # fait lu par une recette (outils/briques.py)
+        return f["cible"]
     v = (f.get("valeur") or "").lower()
     if f["champ"] == "parametresEau":
         return ("parametresEau.pH" if " ph " in f" {v} " or "ph " in v else "parametresEau.gh" if "dureté" in v
@@ -536,6 +540,52 @@ def cible_fait(f):
     if f["champ"] == "origine":
         return "origine.region"
     return f["champ"] if f["champ"] in ("alimentation", "reproduction", "niveauDifficulte") else None
+
+
+def faits_recettes(pages, deja):
+    """Faits des recettes, sauf ceux que les lectures par script plus anciennes donnent déjà pour la même page."""
+    connus = {(f["url"], cible_fait(f)) for f in deja}
+    return [f for f in briques.faits(pages) if (f["url"], f["cible"]) not in connus]
+
+
+# Écriture par modèles (principe du fondateur, 2026-12-29 : « l'algorithme écrit, l'IA lit et vérifie »).
+_NATURE = {"parametresEau.temperature": (re.compile(r"relevé FishBase\) : température ([\d.]+) - ([\d.]+) °C"), " °C"),
+           "parametresEau.pH": (re.compile(r"relevé FishBase\) : pH ([\d.]+) - ([\d.]+)"), ""),
+           "parametresEau.gh": (re.compile(r"relevé FishBase\) : dureté \(dH\) ([\d.]+) - ([\d.]+)"), " °dGH")}
+
+
+def ecrire_par_script(fiche, appuis, faits):
+    """Température, pH, dureté et taille écrits par modèle quand les bases donnent leurs chiffres : la valeur d'aquarium
+    (recette) et le relevé naturel de FishBase (rang A), chacun nommé pour ce qu'il est. Deux intervalles qui ne se
+    croisent pas se contredisent : rien n'est écrit, CADMOS et les contrôleurs décident. Renvoie les champs écrits."""
+    notes = []
+
+    def poser(champ, valeur, ids):
+        _poser(fiche, champ, valeur)
+        appuis[:] = [a for a in appuis if a["champ"] != champ] + [{"champ": champ, "faits": ids}]
+        notes.append(f"{champ} : {valeur}")
+
+    n = briques.ecrire_nombre
+    plage = lambda a, b, u: (n(a) if a == b else f"{n(a)} - {n(b)}") + u
+    for champ, (motif, unite) in _NATURE.items():
+        nature = next(((f, motif.search(f["valeur"])) for f in faits if f["id"].startswith("FB") and motif.search(f["valeur"])), None)
+        bac = next((f for f in faits if f.get("cible") == champ and "min" in f), None)
+        if not nature:
+            continue
+        a, b = float(nature[1][1]), float(nature[1][2])
+        if a > b:
+            continue
+        if bac and bac["min"] <= b and bac["max"] >= a:
+            memes = (bac["min"], bac["max"]) == (a, b)
+            poser(champ, plage(a, b, unite) if memes else f"{plage(bac['min'], bac['max'], unite)} (dans la nature : {plage(a, b, unite)})",
+                  [bac["id"], nature[0]["id"]])
+        elif not bac and _vide(validateur._valeur(fiche, champ)):
+            poser(champ, f"Dans la nature : {plage(a, b, unite)}", [nature[0]["id"]])
+    taille = next((f for f in faits if f["id"].startswith("FB") and "taille maximale" in f["valeur"]), None)
+    if taille:
+        poser("caracteristiques.tailleAdulte", "Jusqu'à " + re.sub(r"(\d)\.0\b", r"\1", taille["valeur"].replace("taille maximale ", "")).replace(".", ","),
+              [taille["id"]])
+    return notes
 
 
 # Seulement l'alimentation (rang A exigé) et l'origine : un relevé « dans la nature » ajouté aux paramètres d'eau ferait
@@ -799,11 +849,7 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
     return notes, reecrits, None
 
 
-_NB = re.compile(r"\d+(?:[.,]\d+)?")
-
-
-def _nombres(t):
-    return {n.replace(",", ".") for n in _NB.findall(str(t or ""))}
+_nombres = agents._nombres
 
 
 def verifier_nombres(fiche, appuis, faits):
@@ -884,6 +930,56 @@ def _precedent(racine, nom):
     return r if r.get("etat") == "attente" else {}
 
 
+def essais_faits(r):
+    """Essais complets déjà faits pour ce brouillon ; les brouillons d'avant le 2026-12-29 ne comptent pas (chaîne d'alors)."""
+    return int(r.get("essais") or 0)
+
+
+def a_retenter(r):
+    """Fiche refusée qui mérite un nouvel essai : jamais pour un problème de légalité ou de sources, ni au-delà de ESSAIS_MAX."""
+    return r.get("etat") == "abandon" and r.get("etape") not in ("legalite", "sources", "départ") and essais_faits(r) < ESSAIS_MAX
+
+
+def reprise_des_champs(ancien, fichier, aujourd_hui=None):
+    """2e essai : les faits déjà prouvés et les champs confirmés par ALÉTHEIA sont gardés, le reste est réécrit. Le 3e essai
+    relit tout : poser deux fois la même question aux mêmes sources ne ferait qu'attendre un oui par hasard."""
+    if not a_retenter(ancien) or essais_faits(ancien) != 1 or ancien.get("fichier") != fichier or not ancien.get("valides"):
+        return None
+    try:
+        if ((aujourd_hui or date.today()) - date.fromisoformat(ancien["essaye_le"])).days > ATTENTE_JOURS_MAX:
+            return None
+    except (KeyError, ValueError):
+        return None
+    faits = [f for f in (ancien.get("etapes") or {}).get("faits") or [] if not f["id"].startswith("G")]
+    lues = ((ancien.get("etapes") or {}).get("pages") or {}).get("ids") or {}
+    return {"faits": faits, "pages": lues, "valides": ancien["valides"]} if len(faits) >= FAITS_MIN and lues else None
+
+
+def champs_valides(fiche, ctl, appuis):
+    """Champs confirmés par ALÉTHEIA et refusés par personne : {champ: {"valeur", "faits"}}."""
+    refus = {c.split(":")[0] for c in ctl.get("refus") or []}
+    par_champ = {a["champ"]: a["faits"] for a in appuis}
+    sortie = {}
+    for v in ctl.get("verdicts") or []:
+        c = v.get("champ")
+        if v.get("verdict") == "confirmée" and c in par_champ and c != "accroche" and not any(c == x or c.startswith(x + ".") or x.startswith(c + ".") for x in refus):
+            valeur = validateur._valeur(fiche, c)
+            if isinstance(valeur, str) and not _vide(valeur):
+                sortie[c] = {"valeur": valeur, "faits": list(par_champ[c])}
+    return sortie
+
+
+def reposer_valides(fiche, appuis, valides, faits):
+    """Remet les champs confirmés à l'essai précédent. Ils repassent ensuite TOUS les contrôles avec le reste de la fiche."""
+    ids, poses = {f["id"] for f in faits}, []
+    for c, v in valides.items():
+        if set(v["faits"]) <= ids:
+            _poser(fiche, c, v["valeur"])
+            appuis[:] = [a for a in appuis if a["champ"] != c] + [{"champ": c, "faits": list(v["faits"])}]
+            poses.append(c)
+    return poses
+
+
 def reprenable_aux_photos(precedent, fichier, aujourd_hui=None):
     """La fiche en attente avait passé tous les contrôles et n'attendait que ses photos, depuis 14 jours au plus, et les
     scripts d'aujourd'hui l'acceptent encore : seule l'étape des photos est à refaire (2026-12-28)."""
@@ -919,8 +1015,18 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
     rapport = {"espece": nom, "fichier": fichier, "etapes": {}}
 
     precedent = _precedent(racine, nom)
+    try:
+        ancien = json.loads((Path(racine) / BROUILLONS / f"{validateur.slug(nom)}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        ancien = {}
+    reprise = reprise_des_champs(ancien, fichier)
+    # Une fiche reportée (quota) garde ce qu'elle avait : le report n'est pas un essai.
+    rapport["essais"] = essais_faits(ancien)
 
     def fin(etat, etape, raisons):
+        if etat == "abandon":
+            rapport["essais"] += 1
+            rapport["essaye_le"] = date.today().isoformat()
         if etat == "attente":  # reports comptés : une fiche toujours reportée ne bloque pas la file (2026-12-28)
             rapport["attentes"] = (precedent.get("attentes") or 0) + 1
             if rapport["attentes"] >= ATTENTES_MAX:
@@ -959,48 +1065,60 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport.update({c: precedent[c] for c in ("etapes", "fiche", "controlee_le")})
         return etape_photos()
     try:
-        # 1. ARGOS
+        # 1. ARGOS (2e essai : pages et faits déjà vérifiés, seule la rédaction est refaite)
         api = o["api"](nom)
         interdite = _hors_liste_ue(*[n for n in [((api or {}).get("gbif") or {}).get("nom_valide")] if n])
         if interdite:
             return fin("abandon", "legalite", [interdite])
-        r = agents.chercher({"espece": nom, "fiche": fiche_actuelle or {}, "api": api}, **k)
-        rapport["etapes"]["ARGOS"] = {"moteur": r["moteur"], "changements": r["sortie"]["changements"]}
-        famille_argos = r["famille"]
-        urls = list(dict.fromkeys([s["url"] for s in r["sortie"]["sources_candidates"]]
-                                  + [s.get("lien") for s in ((fiche_actuelle or {}).get("sources") or {}).get("informations", [])
-                                     if s.get("lien")] + adresses_directes(nom, fichier)))
-        # 2. Sources : liste noire écartée, liste blanche classée par script, le reste par THÉMIS
-        urls = [u for u in urls if not web.en_liste_noire(u)][:SOURCES_MAX * 2]
-        inconnues = [{"id": f"s{i}", "url": u, "titre": "", "debut": ""} for i, u in enumerate(urls) if web.rang_source(u) is None]
-        retenues = [u for u in urls if web.rang_source(u) in ("A", "B", "C")]
-        if inconnues:
-            ev = agents.evaluer(inconnues, famille_argos, **k)
-            par_id = {s["id"]: s["url"] for s in inconnues}
-            gardees = [par_id[e["id"]] for e in ev["sortie"]["evaluations"] if e["rang"] in ("A", "B")]
-            retenues += gardees
-            rapport["etapes"]["THÉMIS"] = {"moteur": ev["moteur"], "evaluations": ev["sortie"]["evaluations"]}
-        # 3. Lecture des pages (script)
-        pages, illisibles = [], []
-        for i, u in enumerate(retenues[:SOURCES_MAX]):
-            try:
-                pages.append({"id": f"p{i + 1}", "url": u, "texte": o["lire"](u)[:TEXTE_PAGE_MAX]})
-            except Exception as e:  # noqa: BLE001
-                illisibles.append({"url": u, "erreur": str(e)[:120]})
-        rapport["etapes"]["pages"] = {"lues": [p["url"] for p in pages], "illisibles": illisibles}
-        if len(pages) < 3:
-            return fin("abandon", "sources", [f"{len(pages)} page(s) lisible(s), il en faut 3"])
-        # 4. ARIANE
-        ex = agents.extraire(nom, champs_voulus(modele) + ["anecdote"], pages, **k)  # anecdotes : accroche d'ÉCHO
-        rapport["etapes"]["ARIANE"] = {"moteur": ex["moteur"], "acceptes": len(ex["acceptes"]), "rejetes": ex["rejetes"]}
-        # 4 bis. ÉCHO : fidélité de la traduction des faits tirés de pages étrangères
-        tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
-        rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
-        # Rang de la source de chaque fait : en cas de désaccord, la source du meilleur rang l'emporte (fondateur, 2026-12-13)
-        ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages) + faits_fishipedia(pages) + faits_atlas(api)
-        rapport["etapes"]["ÉCHO"]["valeurs_rendues_a_l_extrait"] = [
-            {"id": f["id"], "avant": f["valeur_ariane"]} for f in ex["acceptes"] if f.get("valeur_ariane")]
-        rapport["etapes"]["conversions"] = agents.convertir_unites(ex["acceptes"])
+        if reprise:
+            pages = []
+            for pid, u in reprise["pages"].items():
+                try:
+                    pages.append({"id": pid, "url": u, "texte": o["lire"](u)[:TEXTE_PAGE_MAX]})
+                except Exception:  # noqa: BLE001 — page momentanément muette : ses faits restent, le Sénat ne la verra pas
+                    continue
+            ex = {"acceptes": reprise["faits"]}
+            rapport["etapes"]["pages"] = {"lues": [p["url"] for p in pages], "illisibles": [], "ids": reprise["pages"]}
+            rapport["etapes"]["reprise"] = {"champs_gardes": sorted(reprise["valides"])}
+        else:
+            r = agents.chercher({"espece": nom, "fiche": fiche_actuelle or {}, "api": api}, **k)
+            rapport["etapes"]["ARGOS"] = {"moteur": r["moteur"], "changements": r["sortie"]["changements"]}
+            famille_argos = r["famille"]
+            urls = list(dict.fromkeys([s["url"] for s in r["sortie"]["sources_candidates"]]
+                                      + [s.get("lien") for s in ((fiche_actuelle or {}).get("sources") or {}).get("informations", [])
+                                         if s.get("lien")] + adresses_directes(nom, fichier)))
+            # 2. Sources : liste noire écartée, liste blanche classée par script, le reste par THÉMIS
+            urls = [u for u in urls if not web.en_liste_noire(u)][:SOURCES_MAX * 2]
+            inconnues = [{"id": f"s{i}", "url": u, "titre": "", "debut": ""} for i, u in enumerate(urls) if web.rang_source(u) is None]
+            retenues = [u for u in urls if web.rang_source(u) in ("A", "B", "C")]
+            if inconnues:
+                ev = agents.evaluer(inconnues, famille_argos, **k)
+                par_id = {s["id"]: s["url"] for s in inconnues}
+                gardees = [par_id[e["id"]] for e in ev["sortie"]["evaluations"] if e["rang"] in ("A", "B")]
+                retenues += gardees
+                rapport["etapes"]["THÉMIS"] = {"moteur": ev["moteur"], "evaluations": ev["sortie"]["evaluations"]}
+            # 3. Lecture des pages (script)
+            pages, illisibles = [], []
+            for i, u in enumerate(retenues[:SOURCES_MAX]):
+                try:
+                    pages.append({"id": f"p{i + 1}", "url": u, "texte": o["lire"](u)[:TEXTE_PAGE_MAX]})
+                except Exception as e:  # noqa: BLE001
+                    illisibles.append({"url": u, "erreur": str(e)[:120]})
+            rapport["etapes"]["pages"] = {"lues": [p["url"] for p in pages], "illisibles": illisibles, "ids": {p["id"]: p["url"] for p in pages}}
+            if len(pages) < 3:
+                return fin("abandon", "sources", [f"{len(pages)} page(s) lisible(s), il en faut 3"])
+            # 4. ARIANE
+            ex = agents.extraire(nom, champs_voulus(modele) + ["anecdote"], pages, **k)  # anecdotes : accroche d'ÉCHO
+            rapport["etapes"]["ARIANE"] = {"moteur": ex["moteur"], "acceptes": len(ex["acceptes"]), "rejetes": ex["rejetes"]}
+            # 4 bis. ÉCHO : fidélité de la traduction des faits tirés de pages étrangères
+            tr = agents.traduire(ex["acceptes"], ex.get("famille"), **k)
+            rapport["etapes"]["ÉCHO"] = {"moteur": tr["moteur"], "corriges": tr["corriges"], "rejetes": tr["rejetes"]}
+            # Rang de la source de chaque fait : en cas de désaccord, la source du meilleur rang l'emporte (fondateur, 2026-12-13)
+            ex["acceptes"] = [{**f, "rang": web.rang_source(f.get("url") or "") or "C"} for f in tr["acceptes"]] + faits_fishbase(pages) + faits_fishipedia(pages) + faits_atlas(api)
+            ex["acceptes"] += faits_recettes(pages, ex["acceptes"])
+            rapport["etapes"]["ÉCHO"]["valeurs_rendues_a_l_extrait"] = [
+                {"id": f["id"], "avant": f["valeur_ariane"]} for f in ex["acceptes"] if f.get("valeur_ariane")]
+            rapport["etapes"]["conversions"] = agents.convertir_unites(ex["acceptes"])
         if len(ex["acceptes"]) < FAITS_MIN:
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS
@@ -1097,6 +1215,9 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                                        "essais": red.get("essais"), "fiche_brute": fiche_brute}
         # 5 ter. Renfort de CADMOS : les nombres écrits doivent venir des faits cités (script)
         rapport["etapes"]["CADMOS"]["difficulte"] = difficulte_par_script(fiche, red["sortie"]["appuis"], ex["acceptes"])
+        rapport["etapes"]["CADMOS"]["ecrits_par_script"] = ecrire_par_script(fiche, red["sortie"]["appuis"], ex["acceptes"])
+        if reprise:
+            rapport["etapes"]["reprise"]["champs_gardes"] = reposer_valides(fiche, red["sortie"]["appuis"], reprise["valides"], ex["acceptes"])
         rapport["etapes"]["CADMOS"]["faits_script"] = completer_appuis(red["sortie"]["appuis"], ex["acceptes"])
         rapport["etapes"]["CADMOS"]["nombres"] = verifier_nombres(fiche, red["sortie"]["appuis"], ex["acceptes"])
         retires = [a["champ"] for a in red["sortie"]["appuis"] if not a["faits"]]
@@ -1154,6 +1275,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["etapes"]["appuis"] = appuis
         ctl = controleurs.controler(fiche, fichier, ex["acceptes"], appuis, red["famille"], contraires=red.get("contraires"), **k)
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
+        rapport["valides"] = champs_valides(fiche, ctl, appuis)
         if ctl["bloque"]:
             # Réparer plutôt qu'abandonner : les champs démentis sont retirés, puis la fiche repasse les scripts.
             absents, reste_reparable = _separer(ctl)

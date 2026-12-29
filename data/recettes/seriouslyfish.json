@@ -1,0 +1,51 @@
+{
+ "_lisez_moi": "Recettes de lecture (outils/briques.py) : blocs assemblés, aucun code.",
+ "recettes": [
+  {
+   "id": "seriouslyfish-social",
+   "hote": "seriouslyfish.com",
+   "champ": "comportement",
+   "cible": "comportement.sociabilite",
+   "blocs": [
+    {
+     "bloc": "ligne_suivante",
+     "etiquette": "Social"
+    },
+    {
+     "bloc": "vocabulaire",
+     "mots": {
+      "best in a pair": "à maintenir de préférence en couple",
+      "needs to be in a group": "à maintenir en groupe"
+     }
+    },
+    {
+     "bloc": "phrase",
+     "modele": "vie sociale : {mot}"
+    }
+   ]
+  },
+  {
+   "id": "seriouslyfish-temperament",
+   "hote": "seriouslyfish.com",
+   "champ": "comportement",
+   "cible": "comportement.cohabitation",
+   "blocs": [
+    {
+     "bloc": "ligne_suivante",
+     "etiquette": "Temperament"
+    },
+    {
+     "bloc": "vocabulaire",
+     "mots": {
+      "peaceful": "paisible",
+      "territorial": "territorial"
+     }
+    },
+    {
+     "bloc": "phrase",
+     "modele": "tempérament : {mot}"
+    }
+   ]
+  }
+ ]
+}

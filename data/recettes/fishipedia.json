@@ -1,0 +1,193 @@
+{
+ "_lisez_moi": "Recettes de lecture (outils/briques.py) : blocs assemblés, aucun code.",
+ "recettes": [
+  {
+   "id": "fishipedia-temperature",
+   "hote": "fishipedia.fr",
+   "champ": "parametresEau",
+   "cible": "parametresEau.temperature",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "Température",
+     "rang": 2
+    },
+    {
+     "bloc": "exiger",
+     "texte": "°C"
+    },
+    {
+     "bloc": "intervalle"
+    },
+    {
+     "bloc": "bornes",
+     "min": 0,
+     "max": 40
+    },
+    {
+     "bloc": "phrase",
+     "modele": "température en aquarium : {min} - {max} °C"
+    }
+   ]
+  },
+  {
+   "id": "fishipedia-ph",
+   "hote": "fishipedia.fr",
+   "champ": "parametresEau",
+   "cible": "parametresEau.pH",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "pH (acidité)",
+     "rang": 2
+    },
+    {
+     "bloc": "intervalle"
+    },
+    {
+     "bloc": "bornes",
+     "min": 3,
+     "max": 10
+    },
+    {
+     "bloc": "phrase",
+     "modele": "pH en aquarium : {min} - {max}"
+    }
+   ]
+  },
+  {
+   "id": "fishipedia-gh",
+   "hote": "fishipedia.fr",
+   "champ": "parametresEau",
+   "cible": "parametresEau.gh",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "gh (dureté)"
+    },
+    {
+     "bloc": "intervalle"
+    },
+    {
+     "bloc": "bornes",
+     "min": 0,
+     "max": 40
+    },
+    {
+     "bloc": "phrase",
+     "modele": "dureté (GH) : {min} - {max}"
+    }
+   ]
+  },
+  {
+   "id": "fishipedia-volume",
+   "hote": "fishipedia.fr",
+   "champ": "parametresEau",
+   "cible": "parametresEau.volumeMinimum",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "Volume min"
+    },
+    {
+     "bloc": "exiger",
+     "texte": "litres"
+    },
+    {
+     "bloc": "nombre"
+    },
+    {
+     "bloc": "bornes",
+     "min": 5,
+     "max": 20000
+    },
+    {
+     "bloc": "phrase",
+     "modele": "volume minimum : {min} litres"
+    }
+   ]
+  },
+  {
+   "id": "fishipedia-taille",
+   "hote": "fishipedia.fr",
+   "champ": "caracteristiques",
+   "cible": "caracteristiques.tailleAdulte",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "Taille maximale"
+    },
+    {
+     "bloc": "exiger",
+     "texte": "cm"
+    },
+    {
+     "bloc": "nombre"
+    },
+    {
+     "bloc": "bornes",
+     "min": 0.5,
+     "max": 300
+    },
+    {
+     "bloc": "phrase",
+     "modele": "taille maximale : {min} cm"
+    }
+   ]
+  },
+  {
+   "id": "fishipedia-longevite",
+   "hote": "fishipedia.fr",
+   "champ": "caracteristiques",
+   "cible": "caracteristiques.esperanceDeVie",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "Longévité"
+    },
+    {
+     "bloc": "exiger",
+     "texte": "ans"
+    },
+    {
+     "bloc": "nombre"
+    },
+    {
+     "bloc": "bornes",
+     "min": 1,
+     "max": 100
+    },
+    {
+     "bloc": "phrase",
+     "modele": "espérance de vie : {min} ans"
+    }
+   ]
+  },
+  {
+   "id": "fishipedia-difficulte",
+   "hote": "fishipedia.fr",
+   "champ": "niveauDifficulte",
+   "cible": "niveauDifficulte",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "Difficulté d'élevage"
+    },
+    {
+     "bloc": "vocabulaire",
+     "mots": {
+      "facile": "Débutant",
+      "accessible": "Débutant",
+      "modéré": "Intermédiaire",
+      "difficile": "Expert",
+      "très difficile": "Expert"
+     }
+    },
+    {
+     "bloc": "phrase",
+     "modele": "difficulté d'élevage : {mot}"
+    }
+   ]
+  }
+ ]
+}

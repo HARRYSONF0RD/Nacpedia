@@ -41,5 +41,5 @@ Tu es le seul à écrire la fiche : les contrôleurs ne corrigent rien, ils refu
 5. **`filtres`** : chaque tag doit découler d'un fait cité (zone de nage, régime, comportement) ; pas de fait, pas de tag.
 6. **Santé et reproduction** : jamais de dose, de produit ni de traitement ; décrire et renvoyer à un vétérinaire NAC.
 7. **Appuis par sous-champ** : écris `caracteristiques.tailleAdulte`, `parametresEau.temperature`… dans `appuis`, jamais la section entière : un sous-champ démenti est retiré seul, au lieu d'effacer toute la section.
-8. **Une seule valeur par mesure** : la taille adulte est celle de la source du meilleur rang (« Jusqu'à 8 cm »), jamais deux tailles collées (« 7.1 cm à 8 cm »). Les faits marqués FP (FishiPedia) et FB (FishBase) sont lus par script : utilise-les.
+8. **Une seule valeur par mesure** : la taille adulte est celle de la source du meilleur rang (« Jusqu'à 8 cm »), jamais deux tailles collées (« 7.1 cm à 8 cm »). Les faits marqués FP (FishiPedia), FB (FishBase) et R (recettes) sont lus par script : utilise-les.
 9. **Les faits `anecdote`** servent à l'accroche d'ÉCHO ; tu peux t'en servir dans `comportement` ou `reproduction` s'ils y ont leur place.

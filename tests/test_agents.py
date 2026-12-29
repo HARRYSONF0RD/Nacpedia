@@ -171,6 +171,8 @@ class TestChaine(unittest.TestCase):
         self.assertTrue(agents.nombres_presents("20-26 °C", "une eau de 20 à 26 °C"))
         self.assertTrue(agents.nombres_presents("pH 7,5", "pH 7.50"))
         self.assertFalse(agents.nombres_presents("10-12 °C", "une eau de 20 à 26 °C"))
+        self.assertFalse(agents.nombres_presents("20 cm", "2 cm"))
+        self.assertFalse(agents.nombres_presents("100 L", "10 L"))
 
     def test_balise_de_donnees_neutralisee(self):
         a = agent.Agent("essai", "ESSAI", SCHEMA, consigne="x")

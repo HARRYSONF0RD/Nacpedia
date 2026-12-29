@@ -139,21 +139,33 @@ def t_gaia(ctx):
     return f"séance du Conseil GAIA {'à blanc' if a_blanc else 'réelle'} : {r.get('etat', 'tenue')}"
 
 
-def _fiche_suivante(ctx):
+def _fiches_possibles(ctx):
+    """Espèces de la liste encore à écrire : (déjà commencées ou refusées à retenter, jamais essayées)."""
     # Une fiche « en attente » (vote du Sénat sans quorum ni quota, 2026-12-14) n'est pas faite : elle est reprise.
-    faites = set()
+    # Une fiche refusée est retentée ESSAIS_MAX fois, en ne refaisant que les champs refusés (2026-12-29).
+    import chaine_fiche
+    import tri
+    faites, commencees = set(), set()
     for b in (Path(ctx["racine"]) / "etat" / "brouillons").glob("*.json"):
         try:
-            if json.loads(b.read_text(encoding="utf-8")).get("etat") == "attente":
+            r = json.loads(b.read_text(encoding="utf-8"))
+            if r.get("etat") == "attente" or chaine_fiche.a_retenter(r):
+                if r.get("etat") == "attente" or r.get("essais"):
+                    commencees.add(b.stem)
                 continue
         except (OSError, ValueError):
             pass
         faites.add(b.stem)
     import validateur
-    for f in ctx["config"].get("fiches_a_ecrire") or []:
-        if validateur.slug(f["nom"]) not in faites:
-            return f
-    return None
+    registre, jour = tri.charger(ctx["racine"]), str(ctx.get("date") or date.today().isoformat())[:10]
+    reste = [f for f in ctx["config"].get("fiches_a_ecrire") or [] if validateur.slug(f["nom"]) not in faites]
+    return ([f for f in reste if validateur.slug(f["nom"]) in commencees],
+            [f for f in reste if validateur.slug(f["nom"]) not in commencees and not tri.refusee(registre, f["nom"], jour)])
+
+
+def _fiche_suivante(ctx):
+    commencees, nouvelles = _fiches_possibles(ctx)
+    return next(iter(commencees + nouvelles), None)
 
 
 def t_fiche(ctx):
@@ -170,9 +182,14 @@ def t_fiche(ctx):
     plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), permis)
     if len(fait) >= plafond:
         return f"rien à faire : {len(fait)} fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
-    f = _fiche_suivante(ctx)
+    commencees, nouvelles = _fiches_possibles(ctx)
+    f, notes = (commencees[0], []) if commencees else (None, [])
+    if not f and nouvelles:  # tri par script avant toute requête d'IA (outils/tri.py)
+        import tri
+        f, notes = tri.choisir(nouvelles, ctx["date"][:10], ctx["racine"])
     if not f:
-        return "rien à faire : aucune espèce en attente (config/session.json, « fiches_a_ecrire »)"
+        return "rien à faire : " + ("aucune espèce ne passe le tri : " + " ; ".join(notes) if notes
+                                    else "aucune espèce en attente (config/session.json, « fiches_a_ecrire »)")
     import chaine_fiche
     modele_dir = Path(ctx["racine"]) / "data" / "especes" / f["fichier"]
     modele = json.loads(next(p for p in sorted(modele_dir.glob("*.json")) if not p.name.startswith("_")).read_text(encoding="utf-8"))
