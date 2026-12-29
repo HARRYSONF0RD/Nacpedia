@@ -22,19 +22,23 @@
     [
      1798539754.0058255,
      "réponse vide (fin : stop, jetons de réflexion : 69, 2134 jetons en tout)"
+    ],
+    [
+     1798556297.2983048,
+     "réponse vide (fin : stop, jetons de réflexion : 108, 1817 jetons en tout)"
     ]
    ],
-   "requetes": 37,
-   "jetons": 72934,
+   "requetes": 70,
+   "jetons": 140237,
    "minute": [
-    1798543946.965525,
-    1798544006.9656587
+    1798557976.8367836,
+    1798558036.8369553
    ],
    "echecs_429": 0,
    "jetons_minute": [
     [
-     1798544006.9656591,
-     2226
+     1798558036.8369555,
+     2258
     ]
    ]
   },
@@ -286,18 +290,100 @@
    "facteur_jetons": 1.0,
    "echecs": [
     [
-     1798547036.3399184,
+     1798557257.7323394,
      "injoignable : <urlopen error [Errno 111] Connection refused>"
     ],
     [
-     1798547796.2291708,
+     1798557497.349556,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798557737.5231278,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558037.7876155,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558043.7969995,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558049.7373347,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558055.7367356,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558061.7363627,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558067.7371264,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558073.8837125,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558079.7525713,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558085.7474709,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558091.9007852,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558097.7521746,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558103.7322218,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558109.7550461,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558115.7616162,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558121.7465222,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558127.7381938,
+     "injoignable : <urlopen error [Errno 111] Connection refused>"
+    ],
+    [
+     1798558133.738773,
      "injoignable : <urlopen error [Errno 111] Connection refused>"
     ]
    ],
-   "requetes": 2,
+   "requetes": 32,
    "jetons": 0,
    "minute": [
-    1798547796.228259
+    1798558073.882183,
+    1798558079.7515628,
+    1798558085.74648,
+    1798558091.8997824,
+    1798558097.751239,
+    1798558103.731241,
+    1798558109.7540352,
+    1798558115.7606397,
+    1798558121.7455118,
+    1798558127.7371852,
+    1798558133.737801
    ],
    "echecs_429": 0,
    "jetons_minute": [
@@ -308,6 +394,126 @@
     [
      1798547796.2282593,
      4927
+    ],
+    [
+     1798556237.5505748,
+     3016
+    ],
+    [
+     1798556297.3929634,
+     3016
+    ],
+    [
+     1798556303.396531,
+     2980
+    ],
+    [
+     1798556357.3168647,
+     3269
+    ],
+    [
+     1798556657.531523,
+     3155
+    ],
+    [
+     1798556720.4779825,
+     3024
+    ],
+    [
+     1798556777.3800592,
+     3194
+    ],
+    [
+     1798557077.5191727,
+     3000
+    ],
+    [
+     1798557137.3384562,
+     3384
+    ],
+    [
+     1798557197.5509827,
+     3170
+    ],
+    [
+     1798557257.7314138,
+     3157
+    ],
+    [
+     1798557497.3485663,
+     3198
+    ],
+    [
+     1798557737.522226,
+     2983
+    ],
+    [
+     1798558037.7866304,
+     3007
+    ],
+    [
+     1798558043.7959528,
+     3007
+    ],
+    [
+     1798558049.7363644,
+     3164
+    ],
+    [
+     1798558055.735776,
+     3164
+    ],
+    [
+     1798558061.7353575,
+     3009
+    ],
+    [
+     1798558067.7361412,
+     3009
+    ],
+    [
+     1798558073.882183,
+     3229
+    ],
+    [
+     1798558079.751563,
+     3007
+    ],
+    [
+     1798558085.7464802,
+     3309
+    ],
+    [
+     1798558091.8997824,
+     3155
+    ],
+    [
+     1798558097.7512395,
+     3188
+    ],
+    [
+     1798558103.7312412,
+     3120
+    ],
+    [
+     1798558109.7540355,
+     3343
+    ],
+    [
+     1798558115.76064,
+     3017
+    ],
+    [
+     1798558121.745512,
+     3310
+    ],
+    [
+     1798558127.7371852,
+     3229
+    ],
+    [
+     1798558133.7378013,
+     3007
     ]
    ]
   },
@@ -1240,19 +1446,100 @@
    "facteur_jetons": 1.0,
    "echecs": [
     [
-     1798538497.4651606,
+     1798557257.7298758,
      "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
     ],
     [
-     1798538503.2829046,
+     1798557497.3469453,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798557737.5206847,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558037.7850718,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558043.794216,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558049.7347777,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558055.7341666,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558061.733728,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558067.7345026,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558073.8805528,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558079.7499692,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558085.7448545,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558091.8980691,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558097.7497592,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558103.7295752,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558109.7523804,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558115.7590578,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558121.744021,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558127.7354643,
+     "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
+    ],
+    [
+     1798558133.736154,
      "HTTP 404 : {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not F"
     ]
    ],
-   "requetes": 2,
+   "requetes": 32,
    "jetons": 0,
    "minute": [
-    1798538497.1845562,
-    1798538503.184682
+    1798558073.642768,
+    1798558079.6429026,
+    1798558085.6430092,
+    1798558091.6431375,
+    1798558097.6433268,
+    1798558103.6434917,
+    1798558109.643682,
+    1798558115.643857,
+    1798558121.644046,
+    1798558127.6442366,
+    1798558133.6444232
    ],
    "echecs_429": 0,
    "jetons_minute": [
@@ -1263,6 +1550,126 @@
     [
      1798538503.1846838,
      6190
+    ],
+    [
+     1798556237.3840377,
+     3016
+    ],
+    [
+     1798556297.2995417,
+     3016
+    ],
+    [
+     1798556303.2997172,
+     2980
+    ],
+    [
+     1798556357.2228472,
+     3269
+    ],
+    [
+     1798556657.3578985,
+     3155
+    ],
+    [
+     1798556717.5341945,
+     3024
+    ],
+    [
+     1798556777.2788496,
+     3194
+    ],
+    [
+     1798557077.2923641,
+     3000
+    ],
+    [
+     1798557137.2177365,
+     3384
+    ],
+    [
+     1798557197.3987646,
+     3170
+    ],
+    [
+     1798557257.5628252,
+     3157
+    ],
+    [
+     1798557497.2029736,
+     3198
+    ],
+    [
+     1798557737.3677423,
+     2983
+    ],
+    [
+     1798558037.6420186,
+     3007
+    ],
+    [
+     1798558043.6421435,
+     3007
+    ],
+    [
+     1798558049.6422558,
+     3164
+    ],
+    [
+     1798558055.6423671,
+     3164
+    ],
+    [
+     1798558061.6425261,
+     3009
+    ],
+    [
+     1798558067.6426504,
+     3009
+    ],
+    [
+     1798558073.6427696,
+     3229
+    ],
+    [
+     1798558079.6429043,
+     3007
+    ],
+    [
+     1798558085.6430125,
+     3309
+    ],
+    [
+     1798558091.6431394,
+     3155
+    ],
+    [
+     1798558097.6433275,
+     3188
+    ],
+    [
+     1798558103.643493,
+     3120
+    ],
+    [
+     1798558109.643683,
+     3343
+    ],
+    [
+     1798558115.643858,
+     3017
+    ],
+    [
+     1798558121.6440473,
+     3310
+    ],
+    [
+     1798558127.6442378,
+     3229
+    ],
+    [
+     1798558133.644424,
+     3007
     ]
    ]
   }
