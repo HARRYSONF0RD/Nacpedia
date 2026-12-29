@@ -28,8 +28,8 @@
     talos:       { nom: 'TALOS',       metier: 'teste chaque page',     c: 'var(--admin)', ic: 'fiole', machine: 1 },
     iris:        { nom: 'IRIS',        metier: 'publie',                c: 'var(--admin)', ic: 'envoi', machine: 1 },
     calliope:    { nom: 'CALLIOPE',    metier: 'idées de rubriques',    c: 'var(--idees)', ic: 'ampoule' },
-    thalie:      { nom: 'THALIE',      metier: 'idées de quiz, jeux…',  c: 'var(--idees)', ic: 'formes' },
-    uranie:      { nom: 'URANIE',      metier: 'repère ce qui plaît',   c: 'var(--idees)', ic: 'tendance' },
+    poseidon:    { nom: 'POSEIDON',    metier: 'l\'expert des poissons', c: 'var(--gaia)', ic: 'trident' },
+    artemis:     { nom: 'ARTEMIS',     metier: 'l\'experte des animaux', c: 'var(--gaia)', ic: 'patte' },
     momos:       { nom: 'MOMOS',       metier: 'cherche les défauts',   c: 'var(--senat)', ic: 'cornes' },
     zeus:        { nom: 'ZEUS',        metier: 'le président',          c: 'var(--senat)', ic: 'maillet' },
     gaia:        { nom: 'GAIA',        metier: 'veille sur tout',       c: 'var(--gaia)',  ic: 'globe' },
@@ -118,12 +118,12 @@
         <div class="etapes-beta"><span class="beta" style="--i:0">Bêta</span><i style="--i:0">→</i><span style="--i:1">4 semaines sans erreur + un vote</span><i style="--i:1">→</i><span class="public" style="--i:2">Publique</span></div></div>` },
 
     { titre: 'Les idées passent au vote', c: 'var(--senat)',
-      textes: ['CALLIOPE, THALIE et URANIE inventent des idées nouvelles pour le site.',
+      textes: ['CALLIOPE invente des idées ; POSEIDON, ARTEMIS et DEMETER, les experts, les notent.',
         'MOMOS cherche le défaut de chaque idée : c\'est son métier !',
         'Les idées sont notées sur 40 : il faut au moins 25 pour gagner.'],
       note: 'En cas d\'égalité, ZEUS, le président, tranche. Vous aussi pouvez proposer une idée avec le bouton « Signaler ».',
       scene: () => `<div class="scene sc-vote"><div class="rang">
-        ${P('calliope', 0, bulle(icone('ampoule'), .6), 'mini')}${P('thalie', 1, bulle(icone('ampoule'), .8), 'mini')}${P('uranie', 2, bulle(icone('ampoule'), 1), 'mini')}
+        ${P('calliope', 0, bulle(icone('ampoule'), .6), 'mini')}${P('poseidon', 1, bulle(icone('trident'), .8), 'mini')}${P('artemis', 2, bulle(icone('patte'), 1), 'mini')}
         ${P('momos', 3, bulle('Et si… ?', 1.4), 'mini')}${P('zeus', 4, bulle('Adopté !', 3.4), 'mini')}</div>
         <div class="note" aria-hidden="true"><div class="lignes"><span>Note d'une idée (exemple)</span><span class="score">31 / 40</span></div>
         <div class="jauge"><div class="rempli"></div><div class="seuil"><span>25 = minimum</span></div></div></div></div>` },

@@ -51,7 +51,7 @@ class FausseIA:
             r = {"verdicts": [{"id": a["id"], "verdict": self.verdicts.get(a["id"], "confirmée"), "raison": "selon la mesure"}
                               for a in d["affirmations"]]}
         elif fonction.startswith("audit-"):
-            constats = [] if fonction == "audit-apollo" else [
+            constats = [] if fonction == "audit-themis" else [
                 {"sujet": "valeurs hors plages", "gravite": "mineure", "detail": "3 fiches ont un pH hors des plages valides.",
                  "cibles": FICHES[:1], "agent": "redacteur"}]
             r = {"etat": "bon" if not constats else "a_surveiller", "resume": "Bilan du mois établi à partir des mesures.",
@@ -169,9 +169,9 @@ class Seance(Base):
         self.ia.suspensions = [
             {"agent": "GAIA", "raison": raison, "duree_jours": 7, "preuves": ["bilan:POSEIDON"]},
             {"agent": "Validateur", "raison": raison, "duree_jours": 7, "preuves": ["bilan:POSEIDON"]},
-            {"agent": "extracteur", "raison": raison, "duree_jours": 7, "preuves": ["bilan:APOLLO"]},  # bilan sans constat
+            {"agent": "extracteur", "raison": raison, "duree_jours": 7, "preuves": ["bilan:THEMIS"]},  # bilan sans constat
             {"agent": "photographe", "raison": raison, "duree_jours": 7, "preuves": ["greffier:999"]},
-        ] + [{"agent": a, "raison": raison, "duree_jours": 7, "preuves": ["bilan:ARTEMIS"]} for a in ("com", "designer", "animateur", "optimiseur")]
+        ] + [{"agent": a, "raison": raison, "duree_jours": 7, "preuves": ["bilan:ARTEMIS"]} for a in ("com", "designer", "analyste", "architecte")]
         pv = self.seance()
         res = {s["agent"]: s for s in pv["suspensions"]}
         self.assertIn("elle-même", res["GAIA"]["motif"])
@@ -183,17 +183,17 @@ class Seance(Base):
 
     def test_recommandation_qui_touche_les_regles_d_or(self):
         self.ia.recommandations[0] = {"titre": "Assouplir les règles d'or", "detail": "Il faudrait modifier les règles d'or pour aller plus vite.",
-                                      "fonctions": ["ELEUTHIA"]}
+                                      "fonctions": ["CALLIOPE"]}
         pv = self.seance()
         self.assertIn("ecartee", pv["recommandations"][0])
         self.assertNotIn("ecartee", pv["recommandations"][1])
 
     def test_agent_suspendu_absent(self):
-        self.ia.suspensions = [{"agent": "detecteur", "raison": "Anomalies inventées dans plusieurs bilans du mois.",
+        self.ia.suspensions = [{"agent": "expert-aquatique", "raison": "Anomalies inventées dans plusieurs bilans du mois.",
                                 "duree_jours": 31, "preuves": ["bilan:POSEIDON"]}]
         self.seance()
         pv = self.seance(jour=date(2027, 3, 2))
-        self.assertEqual(set(pv["bilans"]), {"APOLLO", "HEPHAESTUS", "MINERVA", "ELEUTHIA"}, "LYNCÉE suspendu : ses 4 audits manquent")
+        self.assertEqual(set(pv["bilans"]), set(gaia.FONCTIONS) - {"POSEIDON"}, "POSEIDON suspendu : son audit manque")
 
     def test_stop(self):
         igph.creer_stop("essai", racine=self.r)
@@ -356,7 +356,7 @@ class Domaines(unittest.TestCase):
         self.assertEqual(gaia.fonction_du_domaine("data/especes/poisson/x.json"), "POSEIDON")
         self.assertEqual(gaia.fonction_du_domaine("data/especes/plantes/x.json"), "DEMETER")
         self.assertEqual(gaia.fonction_du_domaine("data/especes/oiseaux/x.json"), "ARTEMIS")
-        self.assertEqual(gaia.fonction_du_domaine("site/vieux.html"), "HEPHAESTUS")
+        self.assertEqual(gaia.fonction_du_domaine("site/vieux.html"), "DEDALE")
         self.assertIsNone(gaia.fonction_du_domaine("LICENSE"))
 
     def test_noms(self):
@@ -364,7 +364,7 @@ class Domaines(unittest.TestCase):
         self.assertEqual(gaia.normaliser_agent("CADMOS"), "redacteur")
         self.assertEqual(gaia.normaliser_agent("némésis"), "regulateur")
         self.assertEqual(gaia.normaliser_agent("Gaia"), "gaia")
-        self.assertEqual(len(gaia.AGENTS), 23)
+        self.assertEqual(len(gaia.AGENTS), 21)
         self.assertTrue(gaia.premier_mardi(JOUR) and not gaia.premier_mardi(JOUR + timedelta(days=7)))
 
     def test_consignes_presentes(self):

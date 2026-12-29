@@ -40,6 +40,22 @@
   "amenagement": "Perchoirs placés à différentes hauteurs et distants des mangeoires, espace dégagé pour voler d'un bout à l'autre, jouets renouvelés, bains et zones de repos à l'abri des courants d'air.",
   "alimentation": "Granivore : mélange de graines (millet, graines d'herbacées) à compléter avec des granulés, des légumes et quelques fruits frais ; une alimentation uniquement à base de graines mène à des carences et à l'obésité. Toxiques : avocat, chocolat, caféine, alcool, ail, oignon, noyaux et pépins de fruits, aliments très salés, gras ou sucrés ; persil, tomate et viande sont aussi déconseillés.",
   "reproduction": "Maturité sexuelle vers 6 mois (mieux vaut attendre 1 an avant de reproduire) ; la femelle pond 2 à 10 œufs, incubés 17 à 19 jours, et les jeunes s'envolent vers 30 jours. Plumage adulte acquis à 3-4 mois.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène en Europe : aucune capture dans la nature ; se procurer des oiseaux nés en élevage et ne jamais les relâcher.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union (texte du 07/08/2025) ; elle fait partie des rares perroquets nommément exclus des annexes du règlement (CE) n° 338/97, qui applique la CITES.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      },
+      {
+        "nom": "Règlement (CE) n° 338/97, annexes (texte consolidé du 20/05/2023)",
+        "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:01997R0338-20230520"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et annexes du règlement (CE) n° 338/97. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter ou de transporter."
+  },
   "sources": {
     "photo": {
       "auteur": "Drcbrothephotographer",

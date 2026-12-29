@@ -1,0 +1,149 @@
+{
+ "_lisez_moi": "Réserve d'espèces d'aquarium d'ornement à écrire (outils/entretien.py, file_especes). Une espèce n'entre dans la file qu'après le tri par script : pas déjà sur le site (synonymes compris), absente de la liste européenne, au moins 3 photos libres et 3 pages sérieuses. Eau douce seulement.",
+ "especes": [
+  {
+   "nom": "Danio erythromicron",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Sundadanio axelrodi",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Rasbora dorsiocellata",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Trigonostigma hengeli",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Puntius titteya",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Dawkinsia filamentosa",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Hyphessobrycon megalopterus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Hyphessobrycon rosaceus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Hyphessobrycon columbianus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Hemigrammus ocellifer",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Hemigrammus pulcher",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Carnegiella marthae",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Nannostomus beckfordi",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Nannostomus trifasciatus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Apistogramma trifasciata",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Dicrossus filamentosus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Pelvicachromis taeniatus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Neolamprologus brevis",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Sphaerichthys osphromenoides",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Betta albimarginata",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Betta macrostoma",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Badis ruber",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Pseudomugil furcatus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Pseudomugil signifer",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Iriatherina werneri",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Aplocheilichthys normani",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Corydoras pygmaeus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Corydoras habrosus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Corydoras hastatus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Corydoras sterbai",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Corydoras panda",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Panaqolus maccus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Rineloricaria parva",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Stiphodon ornatus",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Hypseleotris compressa",
+   "fichier": "poisson"
+  },
+  {
+   "nom": "Dermogenys pusilla",
+   "fichier": "poisson"
+  }
+ ]
+}

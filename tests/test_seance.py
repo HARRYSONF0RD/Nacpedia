@@ -20,6 +20,10 @@ def idees(prefixe, n=4):
                        "inedite": i == 0, "sites_visites": SITES if prefixe != "T" else []} for i in range(n)]}
 
 
+METIERS = {m: (Path(__file__).resolve().parent.parent / "prompts" / f"{m}.md").read_text(encoding="utf-8").strip()[:200]
+           for m in ("ideateur-formats", "ideateur-tendances")}
+
+
 def faux_demander(appels):
     def demander(messages, **k):
         systeme, donnees = messages[0]["content"], messages[1]["content"]
@@ -27,7 +31,8 @@ def faux_demander(appels):
         appels.append(fonction)
         ids = re.findall(r'"id": "([a-z-]+-\d+)"', donnees)
         if fonction.startswith("ideateur") and "Pré-vote" not in systeme:
-            r = idees({"ideateur-contenu": "C", "ideateur-formats": "F", "ideateur-tendances": "T"}[fonction])
+            # Une seule agente (CALLIOPE), trois passages : le métier se lit dans la consigne.
+            r = idees(next((c for c, m in (("F", "ideateur-formats"), ("T", "ideateur-tendances")) if METIERS[m] in systeme), "C"))
         elif "Pré-vote" in systeme:
             r = {"notes": [{"idee": i, "note": 8 if i.endswith("-1") else 5} for i in ids]}
         elif "Avocat du diable. Pour chaque" in systeme:

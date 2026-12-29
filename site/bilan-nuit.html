@@ -72,7 +72,7 @@ main{max-width:1180px;margin:0 auto;padding:10px 16px 160px}
 .etat-gouv.attention{--e:var(--or)}
 .etat-gouv>p{margin:0 0 10px;font-weight:600;color:var(--e)}
 .etat-gouv>p::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--e);margin-right:8px}
-.etat-gouv dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0}
+.etat-gouv dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:0}
 .etat-gouv dl div{border-top:1px solid var(--filet);padding-top:8px;min-width:0}
 .etat-gouv dt{font-size:.74rem;color:var(--doux);text-transform:uppercase;letter-spacing:.05em}
 .etat-gouv dd{margin:3px 0 0;font-size:.92rem;overflow-wrap:anywhere}
@@ -301,6 +301,7 @@ function etatGouvernement(g) {
   const titre = arret ? 'À l\'arrêt : aucune nuit réussie depuis plus de 36 heures' : blocages.length ? 'Le gouvernement travaille, mais quelque chose bloque' : 'Le gouvernement travaille normalement';
   const cases = [['Dernière nuit réussie', g.derniere_nuit_reussie ? `${jour(g.derniere_nuit_reussie)} à ${heure(g.derniere_nuit_reussie)}` : 'aucune'],
     ['Dernière fiche publiée', g.derniere_fiche ? `${g.derniere_fiche.nom}, ${jour(g.derniere_fiche.date)}` : 'aucune'],
+    ...(g.taches ? [['Tâches obligatoires', `${g.taches.a_jour} sur ${g.taches.total} à jour`]] : []),
     ['Ce qui bloque', blocages.length ? blocages.join(' ') : arret ? 'Les séances de nuit ne se terminent plus.' : 'rien']];
   el.innerHTML = `<p>${titre}</p><dl>${cases.map(([n, v]) => `<div><dt>${n}</dt><dd>${echap(v)}</dd></div>`).join('')}</dl>`;
   el.hidden = false;

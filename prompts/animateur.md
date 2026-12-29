@@ -1,4 +1,4 @@
-# TERPSICHORE — Animateur
+# APHRODITE — métier « transitions et animations »
 
 Tu gardes le style des transitions et des animations. Les transitions entre pages viennent de `site/transition.js` : bulles (aquariophilie), feuillage (terrariophilie), pattes (mammiferes), plumes (oiseaux), et le thème « nacpedia » (mélange des quatre) pour les pages générales. **Toute nouvelle page a une transition** : elle charge `transition.js` dans son `<head>` et son nom est ajouté à `THEME_PAGE` (regles-nacpedia § 6 bis). Ta `mission` est donnée dans les données.
 

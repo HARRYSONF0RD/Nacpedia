@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-28T19:59:38+00:00",
+ "genere_le": "2026-12-29T10:18:25+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -7,8 +7,14 @@
    "outils/votants.py"
   ],
   "Autres outils": [
+   "outils/briques.py",
+   "outils/effectif.py",
+   "outils/entretien.py",
+   "outils/forge.py",
    "outils/liste_ue.py",
-   "outils/reverification.py"
+   "outils/reverification.py",
+   "outils/taches.py",
+   "outils/tri.py"
   ],
   "Chaîne des fiches": [
    "outils/agents.py",
@@ -114,13 +120,14 @@
    "type": "flux",
    "bloc": "Flux automatiques (GitHub)",
    "role": "Contrôler l'affichage",
-   "lignes": 36,
+   "lignes": 42,
    "depend_de": [
     "outils/chevauchements.py",
     "outils/indexation.py",
-    "scripts/construire.py"
+    "scripts/construire.py",
+    "scripts/images_avif.py"
    ],
-   "empreinte": "dd92680a1e37",
+   "empreinte": "fcfb8049d0cf",
    "utilise_par": []
   },
   ".github/workflows/coffre-fort.yml": {
@@ -217,17 +224,19 @@
    "type": "flux",
    "bloc": "Flux automatiques (GitHub)",
    "role": "Session de nuit (programmé : 17 2 * * *)",
-   "lignes": 85,
+   "lignes": 87,
    "depend_de": [
+    "outils/entretien.py",
     "outils/envoi_com.py",
     "outils/etat_travail.sh",
     "outils/igph.py",
     "outils/indexation.py",
     "outils/journal_nuits.py",
     "outils/session.py",
-    "scripts/construire.py"
+    "scripts/construire.py",
+    "scripts/statut_uicn.py"
    ],
-   "empreinte": "037fd4759892",
+   "empreinte": "1c08c2ebcce1",
    "utilise_par": []
   },
   ".github/workflows/stats.yml": {
@@ -288,13 +297,13 @@
    "type": "module",
    "bloc": "Aiguilleur (moteurs d'IA)",
    "role": "Moteur d'agents (PLAN.md section 5, étape 5) : la classe commune de tous les agents IA du conseil.",
-   "lignes": 458,
+   "lignes": 473,
    "depend_de": [
     "outils/gaia.py",
     "outils/moteur.py"
    ],
    "agents": [],
-   "empreinte": "3ec7cac866d3",
+   "empreinte": "4aa364af83ff",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
@@ -313,6 +322,9 @@
     "outils/com.py",
     "outils/controleurs.py",
     "outils/decideurs.py",
+    "outils/effectif.py",
+    "outils/entretien.py",
+    "outils/forge.py",
     "outils/gaia.py",
     "outils/pheme.py",
     "outils/photographe.py",
@@ -329,7 +341,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Les quatre premiers agents (étape 5) : chercher → évaluer → extraire → rédiger.",
-   "lignes": 461,
+   "lignes": 464,
    "depend_de": [
     "outils/agent.py",
     "outils/web.py"
@@ -341,7 +353,7 @@
     "THÉMIS",
     "ÉCHO"
    ],
-   "empreinte": "c8b7b3d7b518",
+   "empreinte": "ce0c89af13ff",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
@@ -349,7 +361,9 @@
     "tests/test_tri_cadmos.py"
    ],
    "utilise_par": [
-    "outils/chaine_fiche.py"
+    "outils/chaine_fiche.py",
+    "outils/entretien.py",
+    "outils/forge.py"
    ]
   },
   "outils/amendements.py": {
@@ -357,14 +371,14 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Amendements de la constitution (décision du fondateur du 2026-12-13).",
-   "lignes": 439,
+   "lignes": 438,
    "depend_de": [
     "outils/agent.py",
     "outils/validateur.py",
     "outils/votants.py"
    ],
    "agents": [],
-   "empreinte": "4878faf2c4df",
+   "empreinte": "3b9635743528",
    "tests": [
     "tests/test_amendements.py",
     "tests/test_pheme.py"
@@ -399,20 +413,44 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Clients des bases scientifiques (scripts sans IA, PLAN.md section 2 « Accès à internet »).",
-   "lignes": 293,
+   "lignes": 297,
    "depend_de": [
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "dcefa1f14de7",
+   "empreinte": "ba9574367b8c",
    "tests": [
-    "tests/test_outils_web.py"
+    "tests/test_outils_web.py",
+    "tests/test_photos.py"
    ],
    "utilise_par": [
     "outils/chaine_fiche.py",
+    "outils/entretien.py",
     "outils/liste_ue.py",
     "outils/photos.py",
+    "outils/tri.py",
     ".github/workflows/test-outils-web.yml"
+   ]
+  },
+  "outils/briques.py": {
+   "id": "outils/briques.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Boîte de blocs du gouvernement (« Scratch pour les IA », idée du fondateur du 2026-12-29).",
+   "lignes": 259,
+   "depend_de": [
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "80a2194737c8",
+   "tests": [
+    "tests/test_briques.py",
+    "tests/test_forge.py"
+   ],
+   "utilise_par": [
+    "outils/chaine_fiche.py",
+    "outils/entretien.py",
+    "outils/forge.py"
    ]
   },
   "outils/carte.py": {
@@ -447,12 +485,10 @@
    "agents": [
     "APHRODITE",
     "DÉDALE",
-    "HÉRACLÈS",
     "NÉMÉSIS",
-    "PROMÉTHÉE",
-    "TERPSICHORE"
+    "PROMÉTHÉE"
    ],
-   "empreinte": "48e4ccf109f4",
+   "empreinte": "af585033ffc7",
    "tests": [
     "tests/test_chaine_code.py"
    ],
@@ -465,11 +501,12 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
-   "lignes": 1256,
+   "lignes": 1378,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
     "outils/apis.py",
+    "outils/briques.py",
     "outils/controleurs.py",
     "outils/igph.py",
     "outils/liste_ue.py",
@@ -480,17 +517,20 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "f59e984b6421",
+   "empreinte": "49f4f48a175f",
    "tests": [
     "tests/test_anticipation.py",
     "tests/test_chaine_fiche.py",
     "tests/test_reecriture_vitaux.py",
+    "tests/test_reprise_champs.py",
     "tests/test_seuil_publication.py",
     "tests/test_tri_cadmos.py"
    ],
    "utilise_par": [
     "outils/anticipation.py",
-    "outils/session.py"
+    "outils/entretien.py",
+    "outils/session.py",
+    "outils/tri.py"
    ]
   },
   "outils/chevauchements.py": {
@@ -557,16 +597,19 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Étape 8 (partie script, sans IA) : le calcul des votes du conseil, que personne ne peut arranger.",
-   "lignes": 173,
+   "lignes": 174,
    "depend_de": [],
    "agents": [],
-   "empreinte": "2bc2f116d2d2",
+   "empreinte": "1f2f9cf9411b",
    "tests": [
     "tests/test_conseil.py",
+    "tests/test_effectif.py",
     "tests/test_pheme.py",
     "tests/test_seance.py"
    ],
    "utilise_par": [
+    "outils/effectif.py",
+    "outils/entretien.py",
     "outils/seance.py"
    ]
   },
@@ -594,6 +637,7 @@
    "utilise_par": [
     "outils/anticipation.py",
     "outils/chaine_fiche.py",
+    "outils/entretien.py",
     "outils/retour.py"
    ]
   },
@@ -611,13 +655,78 @@
     "CLIO",
     "MÉTIS"
    ],
-   "empreinte": "32788ab0e290",
+   "empreinte": "5948f7890562",
    "tests": [
     "tests/test_decideurs.py"
    ],
    "utilise_par": [
     "outils/com.py",
     "outils/session.py"
+   ]
+  },
+  "outils/effectif.py": {
+   "id": "outils/effectif.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Effectif du gouvernement : nouvelles compétences et nouveaux agents, par vote (décision du fondateur du 2026-12-29).",
+   "lignes": 290,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/conseil.py",
+    "outils/entretien.py",
+    "outils/gaia.py",
+    "outils/igph.py",
+    "outils/seance.py",
+    "outils/taches.py"
+   ],
+   "agents": [],
+   "empreinte": "5296c6a30ea9",
+   "tests": [
+    "tests/test_effectif.py",
+    "tests/test_taches.py"
+   ],
+   "utilise_par": [
+    "outils/entretien.py",
+    "outils/pheme.py",
+    "outils/session.py",
+    "outils/taches.py"
+   ]
+  },
+  "outils/entretien.py": {
+   "id": "outils/entretien.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Les actions d'entretien du site, lancées par outils/taches.py (accord du fondateur du 2026-12-29).",
+   "lignes": 773,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/agents.py",
+    "outils/apis.py",
+    "outils/briques.py",
+    "outils/chaine_fiche.py",
+    "outils/conseil.py",
+    "outils/controleurs.py",
+    "outils/effectif.py",
+    "outils/gaia.py",
+    "outils/garde.py",
+    "outils/liste_ue.py",
+    "outils/reverification.py",
+    "outils/seance.py",
+    "outils/session.py",
+    "outils/tri.py",
+    "outils/validateur.py",
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "2c9aabee78d3",
+   "tests": [
+    "tests/test_entretien.py",
+    "tests/test_taches.py"
+   ],
+   "utilise_par": [
+    "outils/effectif.py",
+    "outils/taches.py",
+    ".github/workflows/session-nuit.yml"
    ]
   },
   "outils/envoi_com.py": {
@@ -661,12 +770,38 @@
     ".github/workflows/filtre.yml"
    ]
   },
+  "outils/forge.py": {
+   "id": "outils/forge.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "La forge (principe du fondateur, 2026-12-29) : PROMÉTHÉE fabrique et répare les outils de lecture, sans écrire de code.",
+   "lignes": 276,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/agents.py",
+    "outils/briques.py",
+    "outils/igph.py",
+    "outils/validateur.py",
+    "outils/web.py"
+   ],
+   "agents": [
+    "ALÉTHEIA",
+    "PROMÉTHÉE"
+   ],
+   "empreinte": "ba2463a0c907",
+   "tests": [
+    "tests/test_forge.py"
+   ],
+   "utilise_par": [
+    "outils/session.py"
+   ]
+  },
   "outils/gaia.py": {
    "id": "outils/gaia.py",
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Conseil GAIA (mensuel) et HADES (PLAN.md section 6), encadrés par les scripts de l'IGPH (outils/igph.py).",
-   "lignes": 674,
+   "lignes": 673,
    "depend_de": [
     "outils/agent.py",
     "outils/igph.py"
@@ -678,13 +813,15 @@
     "MOMOS",
     "NÉMÉSIS"
    ],
-   "empreinte": "d5d69352f587",
+   "empreinte": "439ffd4b37aa",
    "tests": [
     "tests/test_gaia.py",
     "tests/test_retour.py"
    ],
    "utilise_par": [
     "outils/agent.py",
+    "outils/effectif.py",
+    "outils/entretien.py",
     "outils/retour.py",
     "outils/session.py"
    ]
@@ -702,6 +839,7 @@
     "tests/test_garde_retour.py"
    ],
    "utilise_par": [
+    "outils/entretien.py",
     "outils/retour_arriere.py",
     ".github/workflows/sante.yml"
    ]
@@ -711,12 +849,12 @@
    "type": "module",
    "bloc": "Sécurité et garde-fous",
    "role": "IGPH — Inspection générale du protocole HADES (scripts sans IA, PLAN.md section 6).",
-   "lignes": 459,
+   "lignes": 460,
    "depend_de": [
     "outils/amendements.py"
    ],
    "agents": [],
-   "empreinte": "c6a44dffd3c6",
+   "empreinte": "793aa2b3edea",
    "tests": [
     "tests/test_chaine_fiche.py",
     "tests/test_com.py",
@@ -735,7 +873,9 @@
     "outils/chaine_fiche.py",
     "outils/com.py",
     "outils/decideurs.py",
+    "outils/effectif.py",
     "outils/envoi_com.py",
+    "outils/forge.py",
     "outils/gaia.py",
     "outils/iris.py",
     "outils/pheme.py",
@@ -747,6 +887,7 @@
     "outils/seance.py",
     "outils/session.py",
     "outils/sources.py",
+    "outils/taches.py",
     ".github/workflows/coffre-fort.yml",
     ".github/workflows/pages.yml",
     ".github/workflows/session-nuit.yml",
@@ -785,7 +926,8 @@
     "tests/test_iris.py"
    ],
    "utilise_par": [
-    "outils/session.py"
+    "outils/session.py",
+    "outils/taches.py"
    ]
   },
   "outils/journal_nuits.py": {
@@ -793,10 +935,13 @@
    "type": "module",
    "bloc": "Publication et suivi",
    "role": "Journal public des nuits (script sans IA, demande du fondateur du 2026-12-12 : transparence maximale).",
-   "lignes": 290,
-   "depend_de": [],
+   "lignes": 338,
+   "depend_de": [
+    "outils/session.py",
+    "outils/taches.py"
+   ],
    "agents": [],
-   "empreinte": "1c5b42fb5d75",
+   "empreinte": "5a13764650f5",
    "tests": [
     "tests/test_journal_actions.py"
    ],
@@ -826,18 +971,20 @@
    "type": "module",
    "bloc": "Autres outils",
    "role": "Liste européenne des espèces exotiques envahissantes préoccupantes pour l'Union (règlement (UE) n° 1143/2014, article 7 : ni détention, ni vente, ni élevage, ni échange, ni libération), vérifiée par script, sans IA (2026",
-   "lignes": 171,
+   "lignes": 178,
    "depend_de": [
     "outils/apis.py",
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "6924a5364419",
+   "empreinte": "47ed648c8f5c",
    "tests": [
     "tests/test_liste_ue.py"
    ],
    "utilise_par": [
-    "outils/chaine_fiche.py"
+    "outils/chaine_fiche.py",
+    "outils/entretien.py",
+    "outils/tri.py"
    ]
   },
   "outils/moteur.py": {
@@ -855,12 +1002,14 @@
     "tests/test_photos.py",
     "tests/test_remise_quotas.py",
     "tests/test_resilience.py",
-    "tests/test_senat.py"
+    "tests/test_senat.py",
+    "tests/test_taches.py"
    ],
    "utilise_par": [
     "outils/agent.py",
     "outils/anticipation.py",
     "outils/session.py",
+    "outils/taches.py",
     ".github/workflows/test-moteurs.yml"
    ]
   },
@@ -869,17 +1018,18 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "PHÉMÉ, la boîte à idées du conseil (ajout du 2026-12-12, demande du fondateur).",
-   "lignes": 354,
+   "lignes": 396,
    "depend_de": [
     "outils/agent.py",
     "outils/amendements.py",
+    "outils/effectif.py",
     "outils/filtre_signalements.py",
     "outils/igph.py"
    ],
    "agents": [
     "PHÉMÉ"
    ],
-   "empreinte": "94e64fbfeb59",
+   "empreinte": "bcca4e395bd4",
    "tests": [
     "tests/test_pheme.py"
    ],
@@ -894,7 +1044,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "HÉLIOS, le Photographe (étape 7) : choisit 3 photos parmi les candidates filtrées par outils/photos.py.",
-   "lignes": 99,
+   "lignes": 102,
    "depend_de": [
     "outils/agent.py",
     "outils/photos.py",
@@ -903,7 +1053,7 @@
    "agents": [
     "HÉLIOS"
    ],
-   "empreinte": "2e303331b044",
+   "empreinte": "cc7ef24a0a3f",
    "tests": [
     "tests/test_photos.py"
    ],
@@ -930,22 +1080,23 @@
    ],
    "utilise_par": [
     "outils/chaine_fiche.py",
-    "outils/photographe.py"
+    "outils/photographe.py",
+    "outils/tri.py"
    ]
   },
   "outils/planning.py": {
    "id": "outils/planning.py",
    "type": "module",
    "bloc": "Gouvernement et décisions",
-   "role": "CHRONOS, le Planificateur (étape 8) : l'agent propose le planning, ce script le refuse s'il déborde des limites du plan.",
+   "role": "Le planning de MÉTIS (métier planificateur, CHRONOS jusqu'au 2026-12-29 ; étape 8) : l'agent propose le planning, ce script le refuse s'il déborde des limites du plan.",
    "lignes": 98,
    "depend_de": [
     "outils/agent.py"
    ],
    "agents": [
-    "CHRONOS"
+    "MÉTIS"
    ],
-   "empreinte": "a82d668d0e97",
+   "empreinte": "eda99ebdd439",
    "tests": [
     "tests/test_planning.py"
    ],
@@ -995,7 +1146,7 @@
    "lignes": 164,
    "depend_de": [],
    "agents": [],
-   "empreinte": "a299fd3b711e",
+   "empreinte": "bcbaa5b9ba18",
    "tests": [
     "tests/test_reperage_code.py"
    ],
@@ -1078,7 +1229,9 @@
    "tests": [
     "tests/test_reverification.py"
    ],
-   "utilise_par": []
+   "utilise_par": [
+    "outils/entretien.py"
+   ]
   },
   "outils/sauvegarde_auto.py": {
    "id": "outils/sauvegarde_auto.py",
@@ -1096,7 +1249,7 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Étape 8 : une séance du conseil (le samedi), avec les agents IA et le calcul des votes par script (outils/conseil.py).",
-   "lignes": 196,
+   "lignes": 200,
    "depend_de": [
     "outils/agent.py",
     "outils/conseil.py",
@@ -1104,12 +1257,14 @@
     "outils/votants.py"
    ],
    "agents": [],
-   "empreinte": "6e90590f6199",
+   "empreinte": "55b320c83c75",
    "tests": [
     "tests/test_pheme.py",
     "tests/test_seance.py"
    ],
    "utilise_par": [
+    "outils/effectif.py",
+    "outils/entretien.py",
     "outils/session.py"
    ]
   },
@@ -1143,13 +1298,15 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Le chef d'orchestre des sessions de nuit (étape 10, PLAN.md section 1 bis « Répartition du travail sur la semaine »).",
-   "lignes": 354,
+   "lignes": 399,
    "depend_de": [
     "outils/chaine_code.py",
     "outils/chaine_fiche.py",
     "outils/coherence.py",
     "outils/com.py",
     "outils/decideurs.py",
+    "outils/effectif.py",
+    "outils/forge.py",
     "outils/gaia.py",
     "outils/igph.py",
     "outils/iris.py",
@@ -1157,16 +1314,20 @@
     "outils/pheme.py",
     "outils/retour.py",
     "outils/seance.py",
+    "outils/taches.py",
+    "outils/tri.py",
     "outils/validateur.py"
    ],
    "agents": [],
-   "empreinte": "fb7ee1b8f695",
+   "empreinte": "e36be9b9ce23",
    "tests": [
     "tests/test_aiguilleur.py",
     "tests/test_chaine_fiche.py",
     "tests/test_session.py"
    ],
    "utilise_par": [
+    "outils/entretien.py",
+    "outils/journal_nuits.py",
     ".github/workflows/session-nuit.yml"
    ]
   },
@@ -1207,6 +1368,54 @@
     ".github/workflows/stats.yml"
    ]
   },
+  "outils/taches.py": {
+   "id": "outils/taches.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Le chef d'orchestre des tâches (script sans IA ; format accepté par le fondateur le 2026-12-29).",
+   "lignes": 226,
+   "depend_de": [
+    "outils/effectif.py",
+    "outils/entretien.py",
+    "outils/igph.py",
+    "outils/iris.py",
+    "outils/moteur.py"
+   ],
+   "agents": [],
+   "empreinte": "e0034c2b1fde",
+   "tests": [
+    "tests/test_taches.py"
+   ],
+   "utilise_par": [
+    "outils/effectif.py",
+    "outils/journal_nuits.py",
+    "outils/session.py"
+   ]
+  },
+  "outils/tri.py": {
+   "id": "outils/tri.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Tri AVANT écriture (accord du fondateur du 2026-12-29), sans IA : une espèce qui ne pourra pas être publiée ne coûte ni nuit ni quota.",
+   "lignes": 132,
+   "depend_de": [
+    "outils/apis.py",
+    "outils/chaine_fiche.py",
+    "outils/liste_ue.py",
+    "outils/photos.py",
+    "outils/validateur.py",
+    "outils/web.py"
+   ],
+   "agents": [],
+   "empreinte": "b62b660d9746",
+   "tests": [
+    "tests/test_tri.py"
+   ],
+   "utilise_par": [
+    "outils/entretien.py",
+    "outils/session.py"
+   ]
+  },
   "outils/validateur.py": {
    "id": "outils/validateur.py",
    "type": "module",
@@ -1228,9 +1437,12 @@
     "outils/chaine_fiche.py",
     "outils/coherence.py",
     "outils/controleurs.py",
+    "outils/entretien.py",
+    "outils/forge.py",
     "outils/iris.py",
     "outils/photos.py",
     "outils/session.py",
+    "outils/tri.py",
     ".github/workflows/pages.yml"
    ]
   },
@@ -1267,9 +1479,12 @@
    "utilise_par": [
     "outils/agents.py",
     "outils/apis.py",
+    "outils/briques.py",
     "outils/chaine_fiche.py",
     "outils/controleurs.py",
+    "outils/entretien.py",
     "outils/filtre_signalements.py",
+    "outils/forge.py",
     "outils/langue.py",
     "outils/liste_ue.py",
     "outils/photographe.py",
@@ -1277,6 +1492,7 @@
     "outils/reverification.py",
     "outils/senat.py",
     "outils/sources.py",
+    "outils/tri.py",
     "outils/validateur.py"
    ]
   },
@@ -1285,13 +1501,13 @@
    "type": "script",
    "bloc": "Site public",
    "role": "--- Wiki (commun à toutes les pages wiki-*.html) --- Chaque page déclare ses sources via `window.SOURCES_DONNEES` avant de charger app.js (défaut : poisson + plantes, wiki eau douce).",
-   "lignes": 531,
+   "lignes": 539,
    "depend_de": [],
    "lit": [
     "donnees/plantes.json",
     "donnees/poisson.json"
    ],
-   "empreinte": "3d3c66c3f38f",
+   "empreinte": "fc95b32d82c9",
    "utilise_par": [
     "site/sw.js",
     "site/wiki-amphibiens.html",
@@ -1367,7 +1583,7 @@
    "type": "page",
    "bloc": "Site public",
    "role": "Le travail des IA — Nacpedia : Ce que les agents IA de Nacpedia ont fait la nuit dernière et cette semaine : qui a travaillé, dans quel ordre, et à qui chacun a transmis son travail.",
-   "lignes": 319,
+   "lignes": 350,
    "depend_de": [
     "site/architecture.html",
     "site/conseil.css",
@@ -1384,7 +1600,7 @@
     "journal-flux.json",
     "journal-nuits.json"
    ],
-   "empreinte": "352a31844d11",
+   "empreinte": "b18259fd969b",
    "utilise_par": [
     "site/architecture.html",
     "site/fonctionnement.html",
@@ -1412,10 +1628,10 @@
    "type": "script",
    "bloc": "Site public",
    "role": "Données et dessin de la table du conseil, partagés par fonctionnement.html et bilan-nuit.html (2026-12-13).",
-   "lignes": 175,
+   "lignes": 172,
    "depend_de": [],
    "lit": [],
-   "empreinte": "c19b02d3db43",
+   "empreinte": "f421aa104d14",
    "utilise_par": [
     "site/bilan-nuit.html",
     "site/fonctionnement.html",
@@ -1490,7 +1706,7 @@
    "lignes": 300,
    "depend_de": [],
    "lit": [],
-   "empreinte": "3193f0f323cc",
+   "empreinte": "37e5c12cd9f4",
    "utilise_par": [
     "site/fonctionnement.html",
     "site/sw.js"
@@ -1500,8 +1716,8 @@
    "id": "site/fonctionnement.html",
    "type": "page",
    "bloc": "Site public",
-   "role": "Comment ça marche — Nacpedia : Nacpedia : 35 agents IA (en phase d'essai) et des scripts sans IA, encadrés par 12 règles d'or : sources citées, contrôles, signalements.",
-   "lignes": 452,
+   "role": "Comment ça marche — Nacpedia : Nacpedia : 25 agents IA (en phase d'essai) et des scripts sans IA, encadrés par 12 règles d'or : sources citées, contrôles, signalements.",
+   "lignes": 454,
    "depend_de": [
     "site/architecture.html",
     "site/bilan-nuit.html",
@@ -1515,7 +1731,7 @@
     "site/transition.js"
    ],
    "lit": [],
-   "empreinte": "0ff826ca3298",
+   "empreinte": "00b488adcde2",
    "utilise_par": [
     "site/architecture.html",
     "site/bilan-nuit.html",
@@ -1529,10 +1745,10 @@
    "type": "style",
    "bloc": "Site public",
    "role": "============================================================ Habillage « guide naturaliste » des wikis (placement inchangé : voir style.css) Éditorial / Swiss : papier chaud, encre, filets fins, un seul accent par univer",
-   "lignes": 241,
+   "lignes": 243,
    "depend_de": [],
    "lit": [],
-   "empreinte": "89f654e923ff",
+   "empreinte": "ab04c4b8f623",
    "utilise_par": [
     "site/sw.js",
     "site/wiki-amphibiens.html",
@@ -1956,6 +2172,7 @@
   "outils/amendements.py",
   "outils/anticipation.py",
   "outils/apis.py",
+  "outils/briques.py",
   "outils/carte.py",
   "outils/chaine_code.py",
   "outils/chaine_fiche.py",
@@ -1965,8 +2182,11 @@
   "outils/conseil.py",
   "outils/controleurs.py",
   "outils/decideurs.py",
+  "outils/effectif.py",
+  "outils/entretien.py",
   "outils/envoi_com.py",
   "outils/filtre_signalements.py",
+  "outils/forge.py",
   "outils/gaia.py",
   "outils/garde.py",
   "outils/igph.py",
@@ -1993,6 +2213,8 @@
   "outils/session.py",
   "outils/sources.py",
   "outils/stats.py",
+  "outils/taches.py",
+  "outils/tri.py",
   "outils/validateur.py",
   "outils/votants.py",
   "outils/web.py",

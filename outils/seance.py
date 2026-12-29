@@ -1,13 +1,13 @@
 """Étape 8 : une séance du conseil (le samedi), avec les agents IA et le calcul des votes par script (outils/conseil.py).
 
-  1. CALLIOPE, THALIE, URANIE (Idéateurs) proposent chacun 3 à 4 idées, dont au moins une inédite (sites visités en preuve)
-  2. Pré-vote croisé des Idéateurs (jamais leurs propres idées) → 8 à 10 idées
+  1. CALLIOPE propose des idées en trois passages (contenu, formats, tendances), 3 à 4 par passage, dont au moins une inédite (sites visités en preuve)
+  2. Pré-vote des trois experts POSEIDON, ARTEMIS, DEMETER (jamais leurs propres idées) → 8 à 10 idées
   3. MOMOS (Avocat du diable) écrit une objection par idée
   4. CLIO, MÉTIS, MOMOS, ASCLÉPIOS, HERMÈS votent (barème du plan), objections sous les yeux
   5. Calcul par script ; ZEUS (Président) ne fait que départager les ex aequo et écrire le compte rendu
 Les idées déposées dans la boîte de PHÉMÉ (agents et visiteurs, outils/pheme.py) rejoignent celles des Idéateurs au
 pré-vote ; un auteur ne note ni ne vote jamais sa propre idée (outils/conseil.py).
-Le planning (CHRONOS) et le plan technique (DÉDALE) viennent après, sur les seules idées retenues.
+Le planning (MÉTIS) et le plan technique (DÉDALE) viennent après, sur les seules idées retenues.
 """
 import json
 import sys
@@ -25,10 +25,14 @@ NOTE = {"type": "object", "required": ["note", "raison"], "properties": {"note":
 TYPES_IDEE = ["section", "fonction", "format", "fiches", "amelioration"]
 
 IDEATEURS = {
-    "Idéateur Contenu": ("ideateur-contenu", "CALLIOPE"),
-    "Idéateur Formats": ("ideateur-formats", "THALIE"),
-    "Idéateur Tendances": ("ideateur-tendances", "URANIE"),
+    # passage : (métier = consigne prompts/<métier>.md, nom) ; un seul auteur, CALLIOPE (fusion du 2026-12-29)
+    "contenu": ("ideateur-contenu", "CALLIOPE"),
+    "formats": ("ideateur-formats", "CALLIOPE"),
+    "tendances": ("ideateur-tendances", "CALLIOPE"),
 }
+AUTEUR_IDEES = "Idéateur Contenu"
+PREVOTANTS = {"Expert aquatique": ("expert-aquatique", "POSEIDON"), "Expert terrestre": ("expert-terrestre", "ARTEMIS"),
+              "Expert plantes": ("expert-plantes", "DEMETER")}
 VOTANTS = {
     "Analyste": ("analyste", "CLIO"),
     "Stratège": ("stratege", "MÉTIS"),
@@ -85,9 +89,9 @@ def seance(contexte, k=None, racine=RACINE):
     igph.greffer("conseil", "ouverture de séance", {}, racine=racine)
     pv = {"idees": [], "objections": {}, "resultats": []}
     # 1. Idées
-    for role, (fonction, nom) in IDEATEURS.items():
+    for passage, (fonction, nom) in IDEATEURS.items():
         try:
-            r = _agent(fonction, nom, SCHEMA_IDEES, temperature=0.8).lancer(contexte, **k)
+            r = _agent("ideateur-contenu", nom, SCHEMA_IDEES, temperature=0.8, metier=fonction).lancer(contexte, **k)
         except ErreurAgent as e:
             pv.setdefault("absents", []).append(f"{nom} : {e}")
             continue
@@ -95,7 +99,7 @@ def seance(contexte, k=None, racine=RACINE):
             # Une idée « inédite » sans liste de sites visités n'est pas crue (preuve exigée par le plan).
             if idee["inedite"] and len(idee.get("sites_visites") or []) < 3:
                 idee["inedite"] = False
-            pv["idees"].append({**idee, "id": f"{fonction}-{i + 1}", "auteur": role})
+            pv["idees"].append({**idee, "id": f"{fonction}-{i + 1}", "auteur": AUTEUR_IDEES})
     # 1 bis. Boîte à idées de PHÉMÉ (dossier préparé par script : outils/pheme.dossier)
     for idee in contexte.get("idees_pheme") or []:
         pv["idees"].append({**idee, "id": f"{idee['id']}-{len(pv['idees']) + 1}"})
@@ -104,8 +108,8 @@ def seance(contexte, k=None, racine=RACINE):
     # 2. Pré-vote croisé
     prevotes = []
     from agent import familles_vote, lancer_en_famille, IDENTITE_VOTE
-    fam_pre = dict(zip(IDEATEURS, familles_vote(len(IDEATEURS), "prevote")))
-    for role, (fonction, nom) in IDEATEURS.items():
+    fam_pre = dict(zip(PREVOTANTS, familles_vote(len(PREVOTANTS), "prevote")))
+    for role, (fonction, nom) in PREVOTANTS.items():
         autres = [{"id": i["id"], "titre": i["titre"], "type": i["type"], "but": i["but"]} for i in pv["idees"]
                   if role not in conseil.auteurs_de(i)]
         try:
@@ -183,7 +187,7 @@ def seance(contexte, k=None, racine=RACINE):
 
 CONSIGNE_PREVOTE = """Pré-vote : note chaque idée de 1 à 10 (10 = à présenter absolument au conseil).
 Critères : utile aux visiteurs, originale, réalisable avec des services gratuits, conforme aux règles d'or (fiable, sourçable,
-sans piège à clics). Tu ne reçois que les idées des autres Idéateurs : note-les toutes, honnêtement."""
+sans piège à clics). Tu ne reçois jamais tes propres idées : note-les toutes, honnêtement, depuis ton métier."""
 CONSIGNE_OBJECTIONS = """Tu es l'Avocat du diable. Pour chaque idée, écris l'objection la plus forte que tu trouves : risque pour
 la fiabilité, pour les animaux, coût caché en calcul ou en quotas, faible intérêt réel, doublon avec l'existant.
 Une phrase précise et vérifiable par idée ; pas d'objection de principe."""

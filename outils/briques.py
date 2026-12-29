@@ -19,6 +19,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 RECETTES = "data/recettes"
+RECETTES_FORGE = "etat/recettes.json"  # outils fabriqués et votés par les IA (outils/forge.py)
 BLOCS_MAX = 12
 _N = r"(\d{1,5}(?:[.,]\d{1,3})?)"
 _NOMBRE = re.compile(_N)
@@ -205,7 +206,14 @@ def charger(racine=RACINE):
     recettes = []
     for p in sorted((Path(racine) / RECETTES).glob("*.json")):
         recettes += json.loads(p.read_text(encoding="utf-8"))["recettes"]
-    return recettes
+    try:
+        forge = json.loads((Path(racine) / RECETTES_FORGE).read_text(encoding="utf-8"))["recettes"]
+    except (OSError, ValueError, KeyError):
+        forge = []
+    # Un outil de la forge remplace la recette du même site et du même champ ; une recette invalide est ignorée.
+    forge = [r for r in forge if not verifier_recette(r)]
+    neuves = {(r["hote"], r["cible"]) for r in forge}
+    return [r for r in recettes if (r["hote"], r["cible"]) not in neuves] + forge
 
 
 def faits(pages, recettes=None, racine=RACINE):

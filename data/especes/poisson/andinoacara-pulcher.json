@@ -58,59 +58,73 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Andinoacara_pulcher"
+        "lien": "https://fr.wikipedia.org/wiki/Andinoacara_pulcher",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Blue_acara"
+        "lien": "https://en.wikipedia.org/wiki/Blue_acara",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Blaupunktbuntbarsch"
+        "lien": "https://de.wikipedia.org/wiki/Blaupunktbuntbarsch",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (IT)",
-        "lien": "https://it.wikipedia.org/wiki/Andinoacara_pulcher"
+        "lien": "https://it.wikipedia.org/wiki/Andinoacara_pulcher",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Andinoacara_pulcher"
+        "lien": "https://es.wikipedia.org/wiki/Andinoacara_pulcher",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Aequidens_pulcher"
+        "lien": "https://nl.wikipedia.org/wiki/Aequidens_pulcher",
+        "id": "src-6"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Andinoacara_pulcher"
+        "lien": "https://species.wikimedia.org/wiki/Andinoacara_pulcher",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/7525430"
+        "lien": "https://www.gbif.org/species/7525430",
+        "id": "src-8"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/607397"
+        "lien": "https://www.inaturalist.org/taxa/607397",
+        "id": "src-9"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169837"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169837",
+        "id": "src-10"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/DQDJ"
+        "lien": "https://www.catalogueoflife.org/data/taxon/DQDJ",
+        "id": "src-11"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/andinoacara-pulcher/"
+        "lien": "https://www.seriouslyfish.com/species/andinoacara-pulcher/",
+        "id": "src-12"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Andinoacara-pulcher.html"
+        "lien": "https://www.fishbase.se/summary/Andinoacara-pulcher.html",
+        "id": "src-13"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991177"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991177",
+        "id": "src-14"
       }
     ]
   },
@@ -129,5 +143,10 @@
       "licence": "CC BY-SA 4.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Fishes_at_Shri_Bande_Mahakali_Temple_(2024)_21.jpg"
     }
+  },
+  "preuves": {
+    "parametresEau.pH": [
+      "src-13"
+    ]
   }
 }

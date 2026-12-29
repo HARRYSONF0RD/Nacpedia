@@ -41,6 +41,22 @@
   "amenagement": "Plusieurs cachettes et tunnels pour retrouver l'impression d'un terrier, une épaisse couche de litière pour creuser, une roue de bonne taille pour dépenser son énergie nocturne et des bois à ronger pour user ses incisives, qui poussent toute sa vie.",
   "alimentation": "Omnivore : mélange de graines et de céréales adapté aux hamsters, complété de légumes frais et, en petite quantité, de protéines animales (insectes séchés, vers de farine). Il remplit ses abajoues pour stocker ses provisions dans son terrier.",
   "reproduction": "Gestation courte de 16 à 18 jours, portées de 6 à 12 petits en général (jusqu'à 16), sevrage vers 21 jours. Les femelles sont fertiles très tôt (vers 4 semaines) : ne pas lancer de reproduction sans projet sérieux, la femelle ne tolérant le mâle que le temps de l'accouplement.",
+  "legalite": {
+    "restrictions": [],
+    "capture": "Espèce non indigène dans l'Union européenne : aucune capture dans la nature ; se procurer des sujets nés en élevage et ne jamais les relâcher.",
+    "ailleurs": "Légale à détenir dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes préoccupantes pour l'Union (texte du 07/08/2025) et absente des annexes du règlement (CE) n° 338/97.",
+    "sourcesGenerales": [
+      {
+        "nom": "Règlement (UE) n° 1143/2014 relatif aux espèces exotiques envahissantes",
+        "lien": "https://eur-lex.europa.eu/eli/reg/2014/1143/oj"
+      },
+      {
+        "nom": "Règlement (CE) n° 338/97, annexes (texte consolidé du 20/05/2023)",
+        "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:01997R0338-20230520"
+      }
+    ],
+    "avertissement": "Vérifié : liste de l'Union européenne et annexes du règlement (CE) n° 338/97. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter ou de transporter."
+  },
   "sources": {
     "photo": {
       "auteur": "Lo",

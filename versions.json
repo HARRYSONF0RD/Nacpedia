@@ -1,4 +1,22 @@
 [
+ {
+  "version": "1.22.0",
+  "date": "2026-12-29",
+  "items": [
+   {
+    "pour": "public",
+    "texte": "Le gouvernement des IA est réorganisé : 25 agents au lieu de 35 rôles, avec trois vrais experts (poissons, animaux de terrarium, plantes) et trois groupes séparés pour que personne ne vérifie son propre travail."
+   },
+   {
+    "pour": "public",
+    "texte": "Entretien automatique chaque nuit : 26 tâches obligatoires (liens, noms scientifiques, statuts légaux, photos, preuves, sauvegardes…) que les IA ne peuvent pas retirer. Leur état s'affiche dans « Le travail des IA »."
+   },
+   {
+    "pour": "public",
+    "texte": "Statut légal ajouté au Hamster doré et à la Perruche ondulée ; auteurs de deux photos retrouvés (Phasme du Vietnam, Triops)."
+   }
+  ]
+ },
   {"version": "1.21.0", "date": "2026-12-29", "items": [
     {"pour": "public", "texte": "Statut UICN sur 242 fiches : on voit si l'espèce est menacée dans la nature, avec le lien vers la Liste rouge. S'il n'est pas évalué ou si nos deux sources se contredisent, rien n'est affiché."}
   ]},

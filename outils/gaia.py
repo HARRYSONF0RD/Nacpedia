@@ -7,7 +7,7 @@ jamais servir de preuve réelle).
 
 Séance mensuelle (premier mardi du mois), seance_mensuelle(contexte) :
   1. les mesures préparées par script sont inscrites au Greffier (seules preuves admises) ;
-  2. les 8 fonctions remettent un bilan JSON court (agents existants en mode audit, prompts/audit-<fonction>.md) ;
+  2. les 6 fonctions remettent un bilan JSON court (agents existants en mode audit, prompts/audit-<fonction>.md) ;
   3. GAIA (prompts/gaia.md) : synthèse, 3 recommandations NON contraignantes, suspensions éventuelles d'agents qui
      dérivent (raison, durée ≤ 31 jours, preuves) → etat/suspensions.json ; GAIA ne vote pas, ne rédige pas, ne peut
      pas se suspendre elle-même ;
@@ -52,25 +52,24 @@ SUSPENSIONS_PAR_SEANCE = 3
 DUREE_MAX_SUSPENSION = 31
 PREFIXE_BLANC = "essai à blanc : "
 
-# Les 8 fonctions du Conseil GAIA : (agent porteur, nom de ce porteur, domaine).
+# Les 6 fonctions du Conseil GAIA : (agent porteur, nom de ce porteur, domaine). 8 → 6 le 2026-12-29 (accord du fondateur) :
+# APOLLO et MINERVA réunis dans THÉMIS, AETHER dans ARTEMIS, HEPHAESTUS dans DÉDALE, ELEUTHIA dans CALLIOPE.
 FONCTIONS = {
-    "APOLLO": ("extracteur", "ARIANE", "base de faits, registre des sources, historique, sauvegardes"),
-    "ARTEMIS": ("detecteur", "LYNCÉE", "cohérence des fiches animales : noms, classification, doublons"),
-    "DEMETER": ("detecteur", "LYNCÉE", "plantes d'aquarium et de terrarium, substrats, aménagement"),
-    "POSEIDON": ("detecteur", "LYNCÉE", "espèces aquatiques, paramètres de l'eau ; eau douce et eau salée jamais mélangées"),
-    "AETHER": ("detecteur", "LYNCÉE", "climat des installations : température, hygrométrie, éclairage, brumation"),
-    "HEPHAESTUS": ("architecte", "DÉDALE", "santé du code ; supervise Architecte, Designer, Animateur, Optimiseur"),
-    "MINERVA": ("evaluateur", "THÉMIS", "sécurité : pages piégées, liens malveillants, jetons, accès"),
-    "ELEUTHIA": ("ideateur-contenu", "CALLIOPE", "nouvelles sections et grands projets"),
+    "POSEIDON": ("expert-aquatique", "POSEIDON", "espèces aquatiques, paramètres de l'eau ; eau douce et eau salée jamais mélangées"),
+    "ARTEMIS": ("expert-terrestre", "ARTEMIS", "fiches de reptiles, amphibiens, invertébrés, mammifères et oiseaux ; climat des installations"),
+    "DEMETER": ("expert-plantes", "DEMETER", "plantes d'aquarium et de terrarium, substrats, aménagement"),
+    "DEDALE": ("architecte", "DÉDALE", "santé du code et des outils ; travail de PROMÉTHÉE et d'APHRODITE"),
+    "THEMIS": ("evaluateur", "THÉMIS", "sources, base de faits, sauvegardes ; sécurité : pages piégées, liens malveillants, accès"),
+    "CALLIOPE": ("ideateur-contenu", "CALLIOPE", "nouvelles sections et grands projets"),
 }
-# Les 23 agents du conseil (nom technique → nom mythologique). GAIA et HADES à part.
+# Les 21 agents du conseil (nom technique → nom mythologique). GAIA, HADES, ÉCHO et PHÉMÉ à part : 25 en tout.
 AGENTS = {
-    "analyste": "CLIO", "ideateur-contenu": "CALLIOPE", "ideateur-formats": "THALIE", "ideateur-tendances": "URANIE",
-    "stratege": "MÉTIS", "planificateur": "CHRONOS", "architecte": "DÉDALE", "developpeur": "PROMÉTHÉE",
-    "designer": "APHRODITE", "animateur": "TERPSICHORE", "avocat": "MOMOS", "president": "ZEUS",
+    "analyste": "CLIO", "ideateur-contenu": "CALLIOPE", "stratege": "MÉTIS", "architecte": "DÉDALE",
+    "developpeur": "PROMÉTHÉE", "designer": "APHRODITE", "avocat": "MOMOS", "president": "ZEUS",
     "chercheur": "ARGOS", "evaluateur": "THÉMIS", "extracteur": "ARIANE", "redacteur": "CADMOS",
     "verificateur": "ALÉTHEIA", "detecteur": "LYNCÉE", "gardien": "ASCLÉPIOS", "photographe": "HÉLIOS",
-    "com": "HERMÈS", "optimiseur": "HÉRACLÈS", "regulateur": "NÉMÉSIS",
+    "com": "HERMÈS", "regulateur": "NÉMÉSIS",
+    "expert-aquatique": "POSEIDON", "expert-terrestre": "ARTEMIS", "expert-plantes": "DEMETER",
 }
 SUSPENDABLES = {**AGENTS, "hades": "HADES"}  # GAIA ne se suspend pas elle-même ; les scripts ne se suspendent pas
 
@@ -331,11 +330,11 @@ def fonction_du_domaine(cible):
     if m:
         return DOMAINES_FICHES.get(m.group(1))
     if c.startswith(("site/", "scripts/", "outils/")):
-        return "HEPHAESTUS"
+        return "DEDALE"
     if c.startswith(("data/idees", "data/sections", "data/planning")):
-        return "ELEUTHIA"
+        return "CALLIOPE"
     if c.startswith(("data/faits", "data/sources", "cache/")):
-        return "APOLLO"
+        return "THEMIS"
     return None
 
 
@@ -497,7 +496,7 @@ def seance_mensuelle(contexte, k=None, racine=RACINE, aujourd_hui=None, a_blanc=
     if reverif and reverif.get("source"):
         mesure_n = enregistrer_mesures([{"type": "revérification", "cible": None, "valeurs": reverif, "source": reverif["source"]}],
                                        a_blanc, racine)[0]["n"]
-    # 1. Bilans des 8 fonctions
+    # 1. Bilans des fonctions
     for fonction, (porteur, nom_porteur, domaine) in FONCTIONS.items():
         if est_suspendu(porteur, jour, racine):
             pv["absents"].append(f"{fonction} : {nom_porteur} est suspendu")

@@ -1,7 +1,8 @@
 {
- "_lisez_moi": "Réglages des sessions de nuit (outils/session.py). Fichier du Coffre-fort : modifié seulement par un humain. budget_requetes = nombre maximal de requêtes d'IA par nuit (en plus des marges de l'Aiguilleur). mode reel = publication en bêta (décision du fondateur du 2026-12-12 : pas de semaine à blanc, tout ce que le gouvernement publie porte le badge Bêta) ; a_blanc = rien n'est publié. 2026-12-14 (soir) : budget_requetes passé de 40 à 80 pendant la phase de débogage (accord du fondateur : « budget accordé ») : la découpe en petits paquets marche enfin en session réelle et multiplie les requêtes (quotas : Gemini 500/jour, Groq 1 000/jour).",
+ "_lisez_moi": "Réglages des sessions de nuit (outils/session.py). Fichier du Coffre-fort : modifié seulement par un humain. budget_requetes = nombre maximal de requêtes d'IA par nuit (en plus des marges de l'Aiguilleur). mode reel = publication en bêta (décision du fondateur du 2026-12-12 : pas de semaine à blanc, tout ce que le gouvernement publie porte le badge Bêta) ; a_blanc = rien n'est publié. 2026-12-14 (soir) : budget_requetes passé de 40 à 80 pendant la phase de débogage (accord du fondateur : « budget accordé ») : la découpe en petits paquets marche enfin en session réelle et multiplie les requêtes (quotas : Gemini 500/jour, Groq 1 000/jour). 2026-12-29 : une fiche tentée chaque nuit (demande du fondateur : « tu les programme dans la nuit comme si ils était deja operationnel et après une semaine je reviens et on regarde les résultats ») ; le budget reste à 80, une fiche commencée continue la nuit suivante.",
  "mode": "reel",
  "budget_requetes": 80,
+ "fiches_chaque_nuit": true,
  "minutes_max": 90,
  "fiches_par_semaine": 4,
  "exceptions_semaine": {
@@ -52,6 +53,13 @@
     "Accord du fondateur du 2026-12-29 (« ok top », étape 3 : essais sur les 6 espèces, publication en bêta de celles qui passent tous les contrôles) : essai de Stiphodon percnopterygionus après le tri avant écriture, la lecture par recettes, l'écriture par modèles et la reprise des champs refusés."
    ],
    "phase_deboguage": "Décision du fondateur du 2026-12-13 (soir), toujours en vigueur : pas de maximum d'essais pendant le débogage de la chaîne, chaque essai restant tracé par une décision écrite."
+  },
+  "2027-W01": {
+   "en_plus": 3,
+   "raison": "Accord du fondateur du 2026-12-29 : une fiche tentée chaque nuit pendant sa semaine d'absence (4 + 3 = 7).",
+   "decisions_supplementaires": [
+    "Accord du fondateur du 2026-12-29 (« programme-les dans la nuit comme s'ils étaient déjà opérationnels ; après une semaine je reviens et on regarde les résultats ») : essai n° 1 de la semaine, espèces de la file triée ou nouvel essai d'une fiche refusée."
+   ]
   }
  },
  "gaia": true,

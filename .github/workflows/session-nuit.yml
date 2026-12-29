@@ -19,6 +19,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: read  # signalements restés sans réponse (outils/entretien.py)
 
 concurrency:
   group: etat-travail
@@ -27,7 +28,7 @@ concurrency:
 jobs:
   nuit:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 150  # 90 min au plus pour commencer une tâche (minutes_max), une fiche dure environ 50 min
     steps:
       - uses: actions/checkout@v4
         with:

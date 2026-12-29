@@ -57,59 +57,73 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Aphyocharax_anisitsi"
+        "lien": "https://fr.wikipedia.org/wiki/Aphyocharax_anisitsi",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Bloodfin_tetra"
+        "lien": "https://en.wikipedia.org/wiki/Bloodfin_tetra",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Rotflossensalmler"
+        "lien": "https://de.wikipedia.org/wiki/Rotflossensalmler",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (IT)",
-        "lien": "https://it.wikipedia.org/wiki/Aphyocharax_anisitsi"
+        "lien": "https://it.wikipedia.org/wiki/Aphyocharax_anisitsi",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Aphyocharax_anisitsi"
+        "lien": "https://es.wikipedia.org/wiki/Aphyocharax_anisitsi",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Roodvinzalm"
+        "lien": "https://nl.wikipedia.org/wiki/Roodvinzalm",
+        "id": "src-6"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Aphyocharax_anisitsi"
+        "lien": "https://species.wikimedia.org/wiki/Aphyocharax_anisitsi",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2353650"
+        "lien": "https://www.gbif.org/species/2353650",
+        "id": "src-8"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/346466"
+        "lien": "https://www.inaturalist.org/taxa/346466",
+        "id": "src-9"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=163011"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=163011",
+        "id": "src-10"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/FKZX"
+        "lien": "https://www.catalogueoflife.org/data/taxon/FKZX",
+        "id": "src-11"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/aphyocharax-anisitsi/"
+        "lien": "https://www.seriouslyfish.com/species/aphyocharax-anisitsi/",
+        "id": "src-12"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Aphyocharax-anisitsi.html"
+        "lien": "https://www.fishbase.se/summary/Aphyocharax-anisitsi.html",
+        "id": "src-13"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016638"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1016638",
+        "id": "src-14"
       }
     ]
   },
@@ -128,5 +142,16 @@
       "licence": "CC0 (iNaturalist)",
       "lien": "https://www.inaturalist.org/photos/63954585"
     }
+  },
+  "preuves": {
+    "parametresEau.pH": [
+      "src-13"
+    ],
+    "parametresEau.temperature": [
+      "src-13"
+    ],
+    "caracteristiques.tailleAdulte": [
+      "src-13"
+    ]
   }
 }

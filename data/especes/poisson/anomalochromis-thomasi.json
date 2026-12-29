@@ -51,35 +51,43 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/anomalochromis-thomasi"
+        "lien": "https://www.fishipedia.fr/fr/poissons/anomalochromis-thomasi",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/anomalochromis-thomasi/"
+        "lien": "https://www.seriouslyfish.com/species/anomalochromis-thomasi/",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Anomalochromis_thomasi"
+        "lien": "https://fr.wikipedia.org/wiki/Anomalochromis_thomasi",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (en anglais)",
-        "lien": "https://en.wikipedia.org/wiki/Anomalochromis"
+        "lien": "https://en.wikipedia.org/wiki/Anomalochromis",
+        "id": "src-4"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Anomalochromis-thomasi.html"
+        "lien": "https://www.fishbase.se/summary/Anomalochromis-thomasi.html",
+        "id": "src-5"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1017217"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1017217",
+        "id": "src-6"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2372864"
+        "lien": "https://www.gbif.org/species/2372864",
+        "id": "src-7"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/5V74V"
+        "lien": "https://www.catalogueoflife.org/data/taxon/5V74V",
+        "id": "src-8"
       }
     ]
   },
@@ -105,5 +113,11 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.temperature": [
+      "src-5",
+      "src-1"
+    ]
   }
 }

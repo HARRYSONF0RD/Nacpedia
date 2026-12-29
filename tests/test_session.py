@@ -51,11 +51,11 @@ class TestSession(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             preparer(d)
             r = session.nuit(jour="vendredi", demander=lambda m, **k: None, racine=d, maintenant=LUNDI)
-            self.assertIn("désactivé", r["taches"][-1]["resultat"])
+            self.assertIn("désactivé", next(t["resultat"] for t in r["taches"] if t["tache"] == "Chaîne du code"))
             mardi = datetime(2026, 12, 1, 2, 17, tzinfo=timezone.utc)  # 1er mardi du mois
             r = session.nuit(demander=lambda m, **k: None, racine=d, maintenant=mardi)
-            self.assertEqual(r["taches"][1]["tache"], "Conseil GAIA")
-            self.assertIn("désactivé", r["taches"][1]["resultat"])
+            self.assertEqual(r["taches"][2]["tache"], "Conseil GAIA")
+            self.assertIn("désactivé", r["taches"][2]["resultat"])
 
     def test_budget_epuise_arrete_la_tache_sans_planter(self):
         with tempfile.TemporaryDirectory() as d:
@@ -64,7 +64,7 @@ class TestSession(unittest.TestCase):
             (Path(d) / "etat" / "stats" / "derniere.json").write_text('{"contenu": {"total": 352}}', encoding="utf-8")
             r = session.nuit(demander=lambda m, **k: self.fail("aucune requête ne doit partir"), racine=d, maintenant=LUNDI)
             self.assertEqual(r["requetes"], 0)
-            self.assertIn("budget", r["taches"][-1]["resultat"])
+            self.assertTrue(any("budget" in t["resultat"] for t in r["taches"]))
 
     def test_plafond_de_fiches_par_semaine(self):
         with tempfile.TemporaryDirectory() as d:
@@ -74,7 +74,7 @@ class TestSession(unittest.TestCase):
             (Path(d) / session.DOSSIER / "fiches.json").write_text(json.dumps([{"semaine": semaine, "nom": "x", "etat": "abandon"}]),
                                                                    encoding="utf-8")
             r = session.nuit(jour="mercredi", demander=lambda m, **k: self.fail("plafond"), racine=d, maintenant=LUNDI)
-            self.assertIn("plafond de rodage", r["taches"][1]["resultat"])
+            self.assertIn("plafond de rodage", next(t["resultat"] for t in r["taches"] if t["tache"] == "Chaîne d'une fiche"))
 
     def test_config_reelle_prudente(self):
         cfg = session.config()

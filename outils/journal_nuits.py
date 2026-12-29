@@ -37,9 +37,12 @@ FICHES_AGENTS = {
     "IRIS": ("Publieuse", "Publier"), "HADES": ("Gardien de ce qui est mort", "Conseil GAIA"),
     "GAIA": ("Superviseure", "Conseil GAIA"), "MOMOS": ("Avocat du diable", "Décider"),
     "NÉMÉSIS": ("Régulateur", "Décider"), "CLIO": ("Analyste", "Décider"), "PHÉMÉ": ("Boîte à idées", "Décider"),
-    "HERMÈS": ("Chargé de communication", "Communiquer"),
+    "HERMÈS": ("Chargé de communication", "Communiquer"), "ZEUS": ("Président", "Décider"), "MÉTIS": ("Stratège", "Décider"),
+    "CALLIOPE": ("Idées et nouveaux projets", "Décider"), "POSEIDON": ("Expert aquatique", "Conseil GAIA"),
+    "ARTEMIS": ("Experte terrestre", "Conseil GAIA"), "DEMETER": ("Experte des plantes", "Conseil GAIA"),
+    "PROMÉTHÉE": ("Forgeron des outils", "Construire"), "APHRODITE": ("Graphiste", "Construire"), "DÉDALE": ("Architecte", "Construire"),
 }
-ORDRE_GROUPES = ["Décider", "Chercher", "Écrire", "Contrôler", "Publier", "Conseil GAIA", "Communiquer", "Autres"]
+ORDRE_GROUPES = ["Décider", "Chercher", "Écrire", "Contrôler", "Publier", "Construire", "Conseil GAIA", "Communiquer", "Autres"]
 VOTANT_VERS_AGENT = {"HADES": "HADES", "Avocat du diable": "MOMOS", "Évaluateur": "THÉMIS",
                      "Vérificateur": "ALÉTHEIA", "Gardien": "ASCLÉPIOS"}
 NUITS_MAX = 90
@@ -123,6 +126,14 @@ def etat_gouvernement(nuits, racine=RACINE):
         e["blocages"].append("Dernière séance incomplète : " + propre(", ".join(ratees) or nuits[-1].get("etat", "état inconnu")))
     if chaine and " : brouillon" not in chaine:
         e["blocages"].append("Dernière fiche tentée, pas encore publiable : " + propre(chaine))
+    import taches
+    b = taches.bilan(racine)
+    if b:
+        e["taches"] = {"a_jour": b["a_jour"], "total": b["total"], "alertes": b["alertes"]}
+        if b["bloquees"]:
+            e["blocages"].append("Tâches ratées 3 fois de suite : " + propre(", ".join(b["bloquees"])) + ".")
+        if b["alertes_graves"]:
+            e["blocages"].append(f"{b['alertes_graves']} alerte(s) grave(s) trouvée(s) par l'entretien.")
     if file_vide(racine):
         e["blocages"].append("Plus aucune espèce en attente d'écriture : la liste est épuisée.")
     return e

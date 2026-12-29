@@ -158,7 +158,9 @@ def _fiches_possibles(ctx):
         faites.add(b.stem)
     import validateur
     registre, jour = tri.charger(ctx["racine"]), str(ctx.get("date") or date.today().isoformat())[:10]
-    reste = [f for f in ctx["config"].get("fiches_a_ecrire") or [] if validateur.slug(f["nom"]) not in faites]
+    voulues = {validateur.slug(f["nom"]): f for f in (_lire(ctx["racine"], "etat/file-especes.json", {}) or {}).get("especes", [])}
+    voulues = {**{validateur.slug(f["nom"]): f for f in ctx["config"].get("fiches_a_ecrire") or []}, **voulues}  # celles du fondateur d'abord
+    reste = [f for s, f in voulues.items() if s not in faites]
     return ([f for f in reste if validateur.slug(f["nom"]) in commencees],
             [f for f in reste if validateur.slug(f["nom"]) not in commencees and not tri.refusee(registre, f["nom"], jour)])
 
@@ -168,18 +170,31 @@ def _fiche_suivante(ctx):
     return next(iter(commencees + nouvelles), None)
 
 
-def t_fiche(ctx):
-    semaine = date.fromisoformat(ctx["date"][:10]).isocalendar()[:2]
-    fait = [x for x in (_lire(ctx["racine"], f"{DOSSIER}/fiches.json", []) or []) if tuple(x["semaine"]) == tuple(semaine)]
-    # Exception décidée par le fondateur pour une semaine précise (config/session.json, « exceptions_semaine ») :
-    # au plus 2 fiches de plus, écrites avec leur raison ; le plafond lui-même ne change pas.
-    exc = (ctx["config"].get("exceptions_semaine") or {}).get(f"{semaine[0]}-W{semaine[1]:02d}") or {}
-    # Au-delà de 2 essais de plus : une décision écrite du fondateur par essai (« decisions_supplementaires »), 5 au plus.
-    # Phase de débogage déclarée par écrit par le fondateur (« phase_deboguage ») : plus de maximum de 5 (2026-12-13).
+def _plafond(ctx):
+    """Fiches permises cette semaine : le réglage, plus les exceptions écrites par le fondateur (config/session.json)."""
+    a, s, _ = date.fromisoformat(ctx["date"][:10]).isocalendar()
+    # Une exception = au plus 2 de plus, puis une décision écrite par essai (5 au plus, sauf « phase_deboguage »).
+    exc = (ctx["config"].get("exceptions_semaine") or {}).get(f"{a}-W{s:02d}") or {}
     permis = 2 + len([d for d in exc.get("decisions_supplementaires") or [] if str(d).strip()])
     if not str(exc.get("phase_deboguage") or "").strip():
         permis = min(permis, 5)
-    plafond = ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), permis)
+    return ctx["config"]["fiches_par_semaine"] + min(int(exc.get("en_plus", 0)), permis)
+
+
+def t_taches(ctx):
+    import taches
+    return taches.nuit(ctx)
+
+
+def t_forge(ctx):
+    import forge
+    return forge.nuit(ctx)
+
+
+def t_fiche(ctx):
+    semaine = date.fromisoformat(ctx["date"][:10]).isocalendar()[:2]
+    fait = [x for x in (_lire(ctx["racine"], f"{DOSSIER}/fiches.json", []) or []) if tuple(x["semaine"]) == tuple(semaine)]
+    plafond = _plafond(ctx)
     if len(fait) >= plafond:
         return f"rien à faire : {len(fait)} fiche(s) déjà tentée(s) cette semaine (plafond de rodage)"
     commencees, nouvelles = _fiches_possibles(ctx)
@@ -204,7 +219,7 @@ def t_fiche(ctx):
 def deposer_manques(racine):
     """Décision du fondateur du 2026-12-13 : les informations non publiées faute de 3 sources (etat/infos-manquantes.json)
     deviennent une idée d'ARGOS (Chercheur-Veilleur) dans la boîte de PHÉMÉ ; le conseil la vote et, si elle est
-    retenue, CHRONOS la met au planning. Une idée par semaine au plus (règle de PHÉMÉ) : elle reprend tout le registre."""
+    retenue, MÉTIS la met au planning. Une idée par semaine au plus (règle de PHÉMÉ) : elle reprend tout le registre."""
     import pheme
     reg = (_lire(racine, "etat/infos-manquantes.json", {}) or {}).get("fiches", {})
     if not reg:
@@ -249,6 +264,12 @@ def t_conseil(ctx):
     return f"séance tenue : {len(retenues)} idée(s) retenue(s)"
 
 
+def t_effectif(ctx):
+    """Votes sur les compétences, les tâches et les agents ; fin des essais (les amendements ont leur flux : vote-sources.yml)."""
+    import effectif
+    return effectif.seance_effectif({"demander": ctx["demander"]}, ctx["racine"], date.fromisoformat(ctx["date"][:10]))
+
+
 def t_com(ctx):
     import com
     faits = com.faits_publies(racine=ctx["racine"], stats=_lire(ctx["racine"], "etat/stats/derniere.json"))
@@ -266,7 +287,7 @@ def t_publier(ctx):
     semaine = date.fromisoformat(ctx["date"][:10]).isocalendar()[:2]
     publiees = _lire(ctx["racine"], f"{DOSSIER}/publiees.json", []) or []
     deja = sum(1 for p in publiees if tuple(p["semaine"]) == tuple(semaine))
-    reste = ctx["config"]["fiches_par_semaine"] - deja
+    reste = _plafond(ctx) - deja
     if reste <= 0:
         return "plafond de la semaine atteint"
     r = iris.publier(racine=ctx["racine"], maximum=reste, envoyer=ctx.get("envoyer", True))
@@ -292,12 +313,19 @@ def taches_du_jour(jour, cfg, aujourd_hui):
         "mercredi": [("Chaîne d'une fiche", t_fiche), ("Publication en bêta (IRIS)", t_publier)],
         "jeudi": [("Chaîne d'une fiche", t_fiche), ("Publication en bêta (IRIS)", t_publier)],
         "vendredi": [("Chaîne du code", t_code)],
-        "samedi": [("Conseil de décision", t_conseil), ("Cohérence des propos (LYNCÉE)", t_coherence)],
+        "samedi": [("Conseil de décision", t_conseil), ("Effectif : compétences, tâches, agents", t_effectif), ("Cohérence des propos (LYNCÉE)", t_coherence)],
         "dimanche": [("Publication en bêta (IRIS)", t_publier), ("Communication (brouillons)", t_com)],
     }[jour]
-    t = [("Agents suspendus (diagnostic de HADES, examen de retour)", t_retour)] + t
+    t = [("Agents suspendus (diagnostic de HADES, examen de retour)", t_retour), ("Tâches obligatoires et réactions", t_taches)] + t
+    # Exceptionnel (2026-12-29) : la forge et une fiche chaque nuit, dans la limite du plafond de la semaine. La fiche en
+    # dernier : c'est la plus grosse consommatrice, et une fiche commencée reprend la nuit suivante.
+    fiche = [("Chaîne d'une fiche", t_fiche), ("Publication en bêta (IRIS)", t_publier)]
+    if cfg.get("fiches_chaque_nuit") or any(f is t_fiche for _, f in t):
+        t = [x for x in t if x[1] not in (t_fiche, t_publier)] + [("La forge des outils", t_forge)] + fiche
+    else:
+        t.append(("La forge des outils", t_forge))
     if jour == "mardi" and premier_du_mois(aujourd_hui, 1):
-        t = t[:1] + [("Conseil GAIA", t_gaia)] + t[1:]
+        t = t[:2] + [("Conseil GAIA", t_gaia)] + t[2:]
     return t
 
 

@@ -1,4 +1,4 @@
-"""CHRONOS, le Planificateur (étape 8) : l'agent propose le planning, ce script le refuse s'il déborde des limites du plan.
+"""Le planning de MÉTIS (métier planificateur, CHRONOS jusqu'au 2026-12-29 ; étape 8) : l'agent propose le planning, ce script le refuse s'il déborde des limites du plan.
 
 Limites (PLAN.md section 5, « Autonomie ») :
 - capacité : au plus 70 % de ce que le conseil a réellement produit en moyenne sur les 4 dernières semaines
@@ -22,7 +22,7 @@ RODAGE = {"fiches": 2, "chantiers": 0}
 SEMAINES_BLOCAGE = 3
 TEXTE = {"type": "string", "minLength": 3}
 
-PLANIFICATEUR = Agent("planificateur", "CHRONOS", {
+PLANIFICATEUR = Agent("stratege", "MÉTIS", metier="planificateur", schema={
     "type": "object", "required": ["semaines"], "properties": {"semaines": {"type": "array", "minItems": 1, "maxItems": 8, "items": {
         "type": "object", "required": ["debut", "etapes"],
         "properties": {"debut": {"type": "string", "pattern": r"^\d{4}-\d{2}-\d{2}$"}, "etapes": {"type": "array", "items": {
@@ -85,7 +85,7 @@ def bloquees(idees, aujourd_hui=None):
 
 
 def planifier(contexte, historique, rodage=False, sections_du_mois=0, **k):
-    """Demande le planning à CHRONOS (2 essais avec les refus du script). Renvoie (planning, refus)."""
+    """Demande le planning à MÉTIS (2 essais avec les refus du script). Renvoie (planning, refus)."""
     cap = capacite(historique, rodage)
     entree = {**contexte, "capacite_par_semaine": cap, "regles": __doc__}
     refus = []

@@ -141,9 +141,9 @@ class TestVoteAuteur(unittest.TestCase):
             self.assertEqual(donnees["idees"][0]["rejets"], 0)
 
     def test_preconseil_idee_a_plusieurs_auteurs(self):
-        idees = [{"id": "a", "auteurs": ["Idéateur Contenu", "Détecteur"]}, {"id": "b", "auteur": "Idéateur Formats"}]
-        prev = [{"votant": "Idéateur Contenu", "idee": "a", "note": 10}, {"votant": "Idéateur Formats", "idee": "a", "note": 2},
-                {"votant": "Idéateur Contenu", "idee": "b", "note": 5}]
+        idees = [{"id": "a", "auteurs": ["Expert aquatique", "Détecteur"]}, {"id": "b", "auteur": "Expert terrestre"}]
+        prev = [{"votant": "Expert aquatique", "idee": "a", "note": 10}, {"votant": "Expert terrestre", "idee": "a", "note": 2},
+                {"votant": "Expert aquatique", "idee": "b", "note": 5}]
         self.assertEqual(conseil.preconseil(idees, prev), ["b", "a"])  # la note 10 de l'auteur est ignorée
 
 

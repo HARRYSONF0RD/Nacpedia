@@ -1,7 +1,7 @@
 """La chaîne de mise en ligne du code (PLAN.md section 5, « Coder une nouvelle section » et « Entretien du code »).
 
-  idée retenue → DÉDALE (plan technique) → APHRODITE (apparence) + TERPSICHORE (transitions, animations)
-  → PROMÉTHÉE (code : fichiers complets ou remplacements) — ou HÉRACLÈS pour l'entretien (200 lignes au plus)
+  idée retenue → DÉDALE (plan technique) → APHRODITE (apparence, puis transitions et animations)
+  → PROMÉTHÉE (code : fichiers complets ou remplacements) — ou son métier d'entretien (200 lignes au plus)
   → appliqué PAR SCRIPT sur une branche locale chantier/<nom> (dans un dossier de travail git séparé : jamais main,
     jamais le dossier de travail principal)
   → contrôles par script, qu'aucune IA ne peut convaincre :
@@ -49,7 +49,7 @@ RENVOIS = 2                      # un refus renvoie au codeur : 2 nouveaux essai
 LIGNES_MAX = {"developpeur": 600, "optimiseur": 200}
 OCTETS_MAX_FICHIER = 200_000
 HAUSSE_POIDS_MAX = 0.10          # poids d'une page : pas plus de 10 % de plus
-GAIN_MIN_ENTRETIEN = 0.05        # HÉRACLÈS : gain ≥ 5 % sauf vrai doublon
+GAIN_MIN_ENTRETIEN = 0.05        # entretien : gain ≥ 5 % sauf vrai doublon
 THEMES = ["aquariophilie", "terrariophilie", "mammiferes", "oiseaux", "nacpedia"]
 EXT_SITE = (".html", ".css", ".js")
 TEST_NOUVEAU = re.compile(r"^tests/test_chantier_[a-z0-9_]+\.py$")
@@ -132,7 +132,7 @@ DESIGNER_CAPTURES = Agent("designer", "APHRODITE", {
                            "identique_avant": {"type": "boolean"}, "defauts": LISTE}}},
         "decision": {"enum": ["accord", "refus"]}, "raisons": {"type": "array", "items": TEXTE}}}, max_jetons=2500)
 
-ANIMATEUR = Agent("animateur", "TERPSICHORE", {
+ANIMATEUR = Agent("designer", "APHRODITE", metier="animateur", schema={
     "type": "object", "required": ["theme", "propositions"], "additionalProperties": False,
     "properties": {
         "theme": {"enum": THEMES},
@@ -152,7 +152,7 @@ CODE = {
                                "properties": {"ancien": TEXTE, "nouveau": {"type": "string"}}}}}}},
         "resume": TEXTE, "doublon": {"type": "boolean"}, "gain_attendu": {"type": "string"}}}
 DEVELOPPEUR = Agent("developpeur", "PROMÉTHÉE", CODE, max_jetons=12000)
-OPTIMISEUR = Agent("optimiseur", "HÉRACLÈS", CODE, max_jetons=6000)
+OPTIMISEUR = Agent("developpeur", "PROMÉTHÉE", CODE, max_jetons=6000, metier="optimiseur")
 
 
 # --- Chemins (script) -----------------------------------------------------------------------------
@@ -513,9 +513,9 @@ def relire(plan, proposition, diff, mesures, famille_codeur, auteur, changements
         retirees = lignes_retirees(changements)
         if any(ANIMATION.search(l) for l in retirees):
             t = _croise(ANIMATEUR.lancer({"mission": "accord_retrait", "lignes_retirees": retirees[:200], "diff": diff[:30000]},
-                                         exclure_familles=exclure, **k), famille_codeur, "TERPSICHORE")
+                                         exclure_familles=exclure, **k), famille_codeur, "APHRODITE")
             if not t["sortie"].get("accord_retrait"):
-                refus.append("TERPSICHORE : retrait d'une animation sans accord")
+                refus.append("APHRODITE (transitions) : retrait d'une animation sans accord")
         if any(re.search(r"^\s*[a-z-]+\s*:[^;]+;|\{|\}", l) for c, (av, ap) in changements.items() if c.endswith(".css")
                for l in lignes_retirees({c: (av, ap)})):
             d = _croise(DESIGNER.lancer({"mission": "accord_retrait", "lignes_retirees": retirees[:200], "diff": diff[:30000]},
@@ -565,7 +565,7 @@ def _fichiers_utiles(dossier, plan):
 
 
 def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, maintenant=None):
-    """idee = idée retenue par le conseil ({"titre", "but", …}) ; pour HÉRACLÈS : le repérage par script ({"nom", …}).
+    """idee = idée retenue par le conseil ({"titre", "but", …}) ; pour l'entretien : le repérage par script ({"nom", …}).
     Renvoie l'état du chantier (aussi écrit dans etat/chantiers/<nom>.json) :
       statut = pret_essai | retour_planning | refuse_architecte | en_attente | abandon."""
     o = {"demander": None, "tester": tester, "construire": construire, "testeur": testeur, "captures": captures,
@@ -586,7 +586,7 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
     if igph.stop_actif(racine):
         return fin("abandon", "départ", ["STOP actif"])
     try:
-        # 1. Plan technique (DÉDALE), apparence (APHRODITE), animations (TERPSICHORE)
+        # 1. Plan technique (DÉDALE), apparence (APHRODITE), animations (APHRODITE, métier animateur)
         if auteur == "developpeur":
             p = ARCHITECTE_PLAN.lancer({"mission": "plan", "idee": idee, "carte": _carte_site(racine)}, **k)
             plan = p["sortie"]
@@ -630,7 +630,7 @@ def lancer(idee, racine=RACINE, auteur="developpeur", base="main", outils=None, 
                 try:
                     import reperage_code
                     entree["reperage"] = {"chantier": idee, **reperage_code.reperer(Path(dossier) / "site")}
-                except Exception as e:  # noqa: BLE001 — sans repérage, HÉRACLÈS garde le chantier seul
+                except Exception as e:  # noqa: BLE001 — sans repérage, PROMÉTHÉE garde le chantier seul
                     entree["reperage"] = {"chantier": idee, "erreur_reperage": str(e)[:200]}
             try:
                 c = codeur.lancer(entree, **k)

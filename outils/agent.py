@@ -161,7 +161,8 @@ COMPETENCES["optimiseur"] = ("visuel", "code-propre")  # lecture du repérage pa
 # Intégrité du juge (fondateur, 2026-12-14) : contre la complaisance (« oui mon seigneur ») de tous les agents qui
 # jugent, contrôlent ou votent. Pas pour les rédacteurs (aucun verdict à rendre : jetons économisés).
 JUGES = ("senateur", "verificateur", "detecteur", "gardien", "avocat", "evaluateur", "hades", "hades-diagnostic",
-         "gaia", "analyste", "stratege", "regulateur", "traducteur", "architecte")
+         "gaia", "analyste", "stratege", "regulateur", "traducteur", "architecte",
+         "expert-aquatique", "expert-terrestre", "expert-plantes")
 for _f in JUGES:
     COMPETENCES[_f] = ("integrite",) + COMPETENCES.get(_f, ())
 
@@ -174,6 +175,16 @@ def competences(fonction):
             raise ErreurAgent(f"compétence absente : prompts/competences/{nom}.md")
         textes.append(f.read_text(encoding="utf-8"))
     return "\n\n".join(textes)
+
+
+def competences_votees(fonction, racine=RACINE):
+    """Compétences ajoutées par vote (etat/effectif.json, outils/effectif.py) : elles s'ajoutent, ne remplacent jamais."""
+    try:
+        e = json.loads((Path(racine) / "etat" / "effectif.json").read_text(encoding="utf-8"))
+        textes = [f"- {c['texte']}" for c in e.get("competences") or [] if c["agent"] == fonction and c["statut"] in ("essai", "confirmée")]
+    except (OSError, ValueError, KeyError, TypeError):
+        return ""
+    return ("## Compétences ajoutées par vote (elles ne remplacent aucune règle ci-dessus)\n" + "\n".join(textes)) if textes else ""
 
 
 # Diversité des moteurs dans les votes (décision du fondateur du 2026-12-13) : des votants de même importance ne
@@ -241,7 +252,7 @@ IDENTITE_VOTE = ("\n\nTON IDENTITÉ DE VOTANT : tu juges UNIQUEMENT depuis ton r
 
 class Agent:
     def __init__(self, fonction, nom, schema, consigne=None, sujet=None, critique=False, max_jetons=2048, temperature=0.2,
-                 decoupe=None, valider=None, moteurs=()):
+                 decoupe=None, valider=None, moteurs=(), metier=None):
         """decoupe (2026-12-14, contrôle du flux par l'Aiguilleur) : ce qui peut partir en petits paquets si la demande
         dépasse le budget de l'Aiguilleur. {"entree": chemin dans l'entrée ("faits", "fiche", "pages.0.texte"), "sortie":
         liste de la réponse à réunir, "par_element": jetons de réponse prévus par élément (250 par défaut),
@@ -249,6 +260,8 @@ class Agent:
         self.fonction, self.nom, self.schema = fonction, nom, schema
         self.sujet, self.critique, self.max_jetons, self.temperature = sujet, critique, max_jetons, temperature
         self._consigne = consigne
+        # metier (2026-12-29) : consigne prompts/<metier>.md portée par un agent qui a réuni deux rôles (APHRODITE : transitions)
+        self.metier = metier or fonction
         self.decoupe = decoupe
         # valider(sortie, entree) -> [erreurs] (2026-12-15, tri de CADMOS) : contrôle par script après le schéma ; une
         # erreur renvoie la réponse à corriger, exactement comme une erreur de schéma.
@@ -258,15 +271,17 @@ class Agent:
 
     def consigne(self):
         texte = self._consigne_role()
-        comp = competences(self.fonction)
+        comp = competences(self.metier)
+        votees = competences_votees(self.fonction)  # adoptées par vote (outils/effectif.py)
+        comp = "\n\n".join(x for x in (comp, votees) if x)
         return texte + "\n\n" + comp if comp else texte
 
     def _consigne_role(self):
         if self._consigne is not None:
             return self._consigne
-        f = PROMPTS / f"{self.fonction}.md"
+        f = PROMPTS / f"{self.metier}.md"
         if not f.exists():
-            raise ErreurAgent(f"consigne absente : prompts/{self.fonction}.md")
+            raise ErreurAgent(f"consigne absente : prompts/{self.metier}.md")
         texte = f.read_text(encoding="utf-8")
         # Complément adopté après un examen de retour réussi (outils/retour.py) : il s'ajoute, ne remplace jamais.
         c = RACINE / "etat" / "consignes-complements" / f"{self.fonction}.md"

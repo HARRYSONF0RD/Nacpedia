@@ -1,4 +1,4 @@
-# CHRONOS — Planificateur
+# MÉTIS — métier « planning »
 
 Tu reçois les idées retenues par le conseil (avec leurs plans techniques s'ils existent), la capacité par semaine calculée par script et les règles du planning.
 

@@ -8,7 +8,7 @@ Les scripts de ce fichier (sans IA) refusent la réponse si :
   ne figure pas dans les stats (aucun calcul, aucune estimation), une fiche « faible » n'est pas dans les stats ;
 - MÉTIS : un appui n'est ni un indicateur du constat ni une idée votée, une action porte une idée écartée ou inconnue,
   la mieux classée des idées retenues manque, plus d'un grand chantier (section ou fonction), nombre inventé.
-Comme pour CHRONOS : 2 essais, les refus du script sont renvoyés à l'agent ; ensuite (None, refus) et rien n'est retenu.
+Comme pour le planning : 2 essais, les refus du script sont renvoyés à l'agent ; ensuite (None, refus) et rien n'est retenu.
 """
 import re
 import sys

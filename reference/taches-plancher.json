@@ -1,0 +1,69 @@
+{
+ "_lisez_moi": "Plancher : aucune de ces tâches ne peut disparaître ni devenir moins fréquente (tests/test_taches.py, outils/taches.py). Seul le fondateur modifie ce fichier.",
+ "obligatoires": {
+  "copies": "nuit",
+  "fiches_conformes": "nuit",
+  "examen_outils": "nuit",
+  "signalements": "nuit",
+  "file_especes": "nuit",
+  "liens": "nuit",
+  "noms": "nuit",
+  "cites": "nuit",
+  "preuves_script": "nuit",
+  "preuves_ia": "nuit",
+  "reverification": "semaine",
+  "recettes_en_direct": "semaine",
+  "photos_presentes": "semaine",
+  "affichage": "semaine",
+  "liste_europeenne": "mois",
+  "licences": "mois",
+  "quotas_moteurs": "mois",
+  "cles": "mois",
+  "textes_du_site": "mois",
+  "restauration": "mois",
+  "sources_sures": "trimestre",
+  "limites_de_valeurs": "trimestre",
+  "versions_logiciels": "trimestre",
+  "poids_du_site": "trimestre",
+  "examens": "trimestre",
+  "passages_publics": "semaine"
+ },
+ "reactions": {
+  "fiche modifiée": [
+   "fiches_conformes",
+   "photos_presentes"
+  ],
+  "photo modifiée": [
+   "photos_presentes",
+   "licences"
+  ],
+  "outil ou recette modifié": [
+   "examen_outils",
+   "recettes_en_direct"
+  ],
+  "sources modifiées": [
+   "sources_sures",
+   "reverification"
+  ],
+  "loi ou plages modifiées": [
+   "liste_europeenne",
+   "fiches_conformes"
+  ],
+  "moteurs d'IA modifiés": [
+   "quotas_moteurs",
+   "cles"
+  ],
+  "apparence ou code du site modifié": [
+   "affichage",
+   "poids_du_site",
+   "textes_du_site"
+  ],
+  "rôle ou règle modifié": [
+   "textes_du_site"
+  ],
+  "automatismes modifiés": [
+   "versions_logiciels",
+   "copies"
+  ]
+ }
+}

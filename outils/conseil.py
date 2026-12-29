@@ -1,7 +1,7 @@
 """Étape 8 (partie script, sans IA) : le calcul des votes du conseil, que personne ne peut arranger.
 
 Règles (PLAN.md section 5, « Vote des idées » et « Statut bêta ») :
-- Pré-vote : chaque Idéateur note les idées des deux autres (jamais les siennes) ; 8 à 10 idées passent, dont au moins
+- Pré-vote : les trois experts (aquatique, terrestre, plantes) notent les idées (jamais les leurs) ; 8 à 10 idées passent, dont au moins
   2 nouvelles sections ou fonctions.
 - Vote : Analyste, Stratège, Avocat du diable, Gardien bien-être, Chargé de com. Critères : règles d'or (oui/non,
   un « non » argumenté écarte l'idée), audience ×3, originalité ×2, faisabilité ×2, légèreté ×1 (notes 1 à 5) ;
@@ -16,7 +16,8 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 IDEES = "data/idees.json"
 VOTANTS = ("Analyste", "Stratège", "Avocat du diable", "Gardien bien-être", "Chargé de com")
-IDEATEURS = ("Idéateur Contenu", "Idéateur Formats", "Idéateur Tendances")
+# Pré-vote par les trois experts (2026-12-29) : CALLIOPE, seule idéatrice depuis la fusion, ne note jamais ses idées.
+IDEATEURS = ("Expert aquatique", "Expert terrestre", "Expert plantes")
 POIDS = {"audience": 3, "originalite": 2, "faisabilite": 2, "legerete": 1}
 SCORE_MIN = 25
 QUORUM = 3  # votants valides minimum, auteurs exclus ; sinon l'idée est reportée (ni retenue ni rejetée)
@@ -101,7 +102,7 @@ def classement(idees, votes_par_idee, departage=None, places=None):
 
 
 def preconseil(idees, prevotes):
-    """prevotes = [{"votant": Idéateur, "idee": id, "note": 1-10}] ; un Idéateur ne note jamais ses idées.
+    """prevotes = [{"votant": expert, "idee": id, "note": 1-10}] ; un expert ne note jamais ses idées.
     Renvoie les ids qui passent au conseil (8 à 10, dont au moins 2 sections ou fonctions si elles existent)."""
     auteur = {i["id"]: auteurs_de(i) for i in idees}
     total = {i["id"]: [] for i in idees}

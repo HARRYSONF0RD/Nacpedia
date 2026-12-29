@@ -106,6 +106,13 @@ def charger(chemin=LISTE):
     d = json.loads(Path(chemin).read_text(encoding="utf-8"))
     if len(d.get("especes") or []) < ENTREES_MIN:
         raise ValueError("liste UE incomplète")
+    if chemin == LISTE:  # texte plus récent lu par l'entretien mensuel (outils/entretien.py)
+        try:
+            r = json.loads((RACINE / "etat" / "liste-ue-recente.json").read_text(encoding="utf-8"))
+            if r["texte_consolide"] > d["texte_consolide"] and len(r["especes"]) >= len(d["especes"]) * 0.95:
+                return r
+        except (OSError, ValueError, KeyError):
+            pass
     return d
 
 

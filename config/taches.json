@@ -1,0 +1,265 @@
+{
+ "_lisez_moi": "Tâches obligatoires et réactions du gouvernement (outils/taches.py). Fichier du Coffre-fort. Les agents peuvent AJOUTER une tâche ou en accélérer une par vote (outils/effectif.py) ; seul le fondateur peut en retirer ou en espacer une.",
+ "obligatoires": [
+  {
+   "id": "copies",
+   "titre": "Les copies du site sont identiques",
+   "frequence": "nuit",
+   "responsable": "CERBÈRE"
+  },
+  {
+   "id": "fiches_conformes",
+   "titre": "Toutes les fiches passent les contrôles",
+   "frequence": "nuit",
+   "responsable": "RHADAMANTHE"
+  },
+  {
+   "id": "examen_outils",
+   "titre": "Les outils repassent leur examen",
+   "frequence": "nuit",
+   "responsable": "PROMÉTHÉE"
+  },
+  {
+   "id": "signalements",
+   "titre": "Aucun signalement sans réponse",
+   "frequence": "nuit",
+   "responsable": "HERMÈS"
+  },
+  {
+   "id": "file_especes",
+   "titre": "10 espèces d'avance à écrire",
+   "frequence": "nuit",
+   "responsable": "ARGOS"
+  },
+  {
+   "id": "liens",
+   "titre": "Liens morts (tout le site en un mois)",
+   "frequence": "nuit",
+   "responsable": "THÉMIS"
+  },
+  {
+   "id": "noms",
+   "titre": "Noms scientifiques",
+   "frequence": "nuit",
+   "responsable": "ARTEMIS"
+  },
+  {
+   "id": "cites",
+   "titre": "Espèces protégées (CITES et Union européenne)",
+   "frequence": "nuit",
+   "responsable": "NÉMÉSIS"
+  },
+  {
+   "id": "preuves_script",
+   "titre": "Preuves des anciennes fiches : les chiffres",
+   "frequence": "nuit",
+   "responsable": "ARIANE"
+  },
+  {
+   "id": "preuves_ia",
+   "titre": "Preuves des anciennes fiches : les textes",
+   "frequence": "nuit",
+   "responsable": "ALÉTHEIA",
+   "ia": 8
+  },
+  {
+   "id": "reverification",
+   "titre": "10 informations au hasard revérifiées",
+   "frequence": "semaine",
+   "responsable": "ALÉTHEIA",
+   "ia": 12
+  },
+  {
+   "id": "passages_publics",
+   "titre": "Fiches bêta prêtes à passer en public",
+   "frequence": "semaine",
+   "responsable": "le Sénat",
+   "ia": 8
+  },
+  {
+   "id": "recettes_en_direct",
+   "titre": "Les outils lisent encore les sites sources",
+   "frequence": "semaine",
+   "responsable": "PROMÉTHÉE"
+  },
+  {
+   "id": "photos_presentes",
+   "titre": "Photos présentes et créditées",
+   "frequence": "semaine",
+   "responsable": "HÉLIOS"
+  },
+  {
+   "id": "affichage",
+   "titre": "Affichage sur téléphone, tablette et ordinateur",
+   "frequence": "semaine",
+   "responsable": "APHRODITE"
+  },
+  {
+   "id": "liste_europeenne",
+   "titre": "Liste européenne des espèces interdites",
+   "frequence": "mois",
+   "responsable": "NÉMÉSIS"
+  },
+  {
+   "id": "licences",
+   "titre": "Licences des photos",
+   "frequence": "mois",
+   "responsable": "HÉLIOS"
+  },
+  {
+   "id": "quotas_moteurs",
+   "titre": "Quotas et conditions des moteurs d'IA",
+   "frequence": "mois",
+   "responsable": "CHARON"
+  },
+  {
+   "id": "cles",
+   "titre": "Clés valides et dates de fin",
+   "frequence": "mois",
+   "responsable": "CHARON"
+  },
+  {
+   "id": "textes_du_site",
+   "titre": "Les pages disent la vérité sur le gouvernement",
+   "frequence": "mois",
+   "responsable": "CLIO"
+  },
+  {
+   "id": "restauration",
+   "titre": "Essai réel de la copie de secours",
+   "frequence": "mois",
+   "responsable": "MNÉMOSYNE"
+  },
+  {
+   "id": "sources_sures",
+   "titre": "Liste des sites reconnus",
+   "frequence": "trimestre",
+   "responsable": "THÉMIS"
+  },
+  {
+   "id": "limites_de_valeurs",
+   "titre": "Plages de valeurs acceptées",
+   "frequence": "trimestre",
+   "responsable": "NÉMÉSIS"
+  },
+  {
+   "id": "versions_logiciels",
+   "titre": "Versions des logiciels",
+   "frequence": "trimestre",
+   "responsable": "DÉDALE"
+  },
+  {
+   "id": "poids_du_site",
+   "titre": "Poids et accessibilité du site",
+   "frequence": "trimestre",
+   "responsable": "APHRODITE"
+  },
+  {
+   "id": "examens",
+   "titre": "Examens des outils relus par le fondateur",
+   "frequence": "trimestre",
+   "responsable": "le fondateur"
+  }
+ ],
+ "reactions": [
+  {
+   "si": "fiche modifiée",
+   "fichiers": [
+    "data/especes/*/*.json"
+   ],
+   "refaire": [
+    "fiches_conformes",
+    "photos_presentes"
+   ]
+  },
+  {
+   "si": "photo modifiée",
+   "fichiers": [
+    "site/images/*"
+   ],
+   "refaire": [
+    "photos_presentes",
+    "licences"
+   ]
+  },
+  {
+   "si": "outil ou recette modifié",
+   "fichiers": [
+    "outils/briques.py",
+    "data/recettes/*",
+    "tests/test_briques.py"
+   ],
+   "refaire": [
+    "examen_outils",
+    "recettes_en_direct"
+   ]
+  },
+  {
+   "si": "sources modifiées",
+   "fichiers": [
+    "data/liste-blanche.json",
+    "data/liste-noire.json"
+   ],
+   "refaire": [
+    "sources_sures",
+    "reverification"
+   ]
+  },
+  {
+   "si": "loi ou plages modifiées",
+   "fichiers": [
+    "reference/liste-ue-1143.json",
+    "reference/plages-valides.json"
+   ],
+   "refaire": [
+    "liste_europeenne",
+    "fiches_conformes"
+   ]
+  },
+  {
+   "si": "moteurs d'IA modifiés",
+   "fichiers": [
+    "config/moteurs.json"
+   ],
+   "refaire": [
+    "quotas_moteurs",
+    "cles"
+   ]
+  },
+  {
+   "si": "apparence ou code du site modifié",
+   "fichiers": [
+    "site/*.css",
+    "site/*.js",
+    "site/*.html",
+    "scripts/*.py"
+   ],
+   "refaire": [
+    "affichage",
+    "poids_du_site",
+    "textes_du_site"
+   ]
+  },
+  {
+   "si": "rôle ou règle modifié",
+   "fichiers": [
+    "prompts/*",
+    "regles/*",
+    "outils/gaia.py"
+   ],
+   "refaire": [
+    "textes_du_site"
+   ]
+  },
+  {
+   "si": "automatismes modifiés",
+   "fichiers": [
+    ".github/workflows/*"
+   ],
+   "refaire": [
+    "versions_logiciels",
+    "copies"
+   ]
+  }
+ ]
+}

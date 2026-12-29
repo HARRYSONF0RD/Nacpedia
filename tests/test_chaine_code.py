@@ -57,6 +57,10 @@ PLAN = {"decision": "plan", "nom": "quiz", "nature": "mineur", "but": "Un quiz p
 CAPTURES = [("index-ordi-clair", "data:image/png;base64,iVBORw0KGgo="), ("quiz-tel-sombre", "data:image/png;base64,iVBORw0KGgo=")]
 
 
+METIERS = {m: (Path(__file__).resolve().parent.parent / "prompts" / f"{m}.md").read_text(encoding="utf-8").strip()[:200]
+           for m in ("animateur", "optimiseur")}
+
+
 class FausseIA:
     """Répond selon l'agent (repéré dans le message système) et la mission ; vérifie le contrôle croisé."""
 
@@ -71,8 +75,9 @@ class FausseIA:
 
     def __call__(self, messages, **k):
         systeme = messages[0]["content"]
-        role = next(r for r in ("architecte", "developpeur", "optimiseur", "designer", "animateur", "regulateur")
-                    if f"({r}).\n" in systeme)
+        role = next(r for r in ("architecte", "developpeur", "designer", "regulateur") if f"({r}).\n" in systeme)
+        # Depuis le 2026-12-29, APHRODITE porte le métier « animateur » et PROMÉTHÉE le métier « optimiseur ».
+        role = next((m for m in ("animateur", "optimiseur") if METIERS[m] in systeme), role)
         contenu = messages[1]["content"]
         texte = contenu if isinstance(contenu, str) else contenu[0]["text"]
         mission = next((m for m in ("plan", "relecture", "apparence", "transitions", "accord_retrait", "avant_apres", "captures")

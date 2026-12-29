@@ -171,8 +171,7 @@ def valeur_actuelle(reglage, racine=RACINE, const=None):
 
 # Rôles de PHÉMÉ -> nom des sièges législatifs (pour qu'un auteur ne vote jamais sa propre proposition).
 ROLE_VERS_SIEGE = {"Président": "ZEUS", "Analyste": "CLIO", "Stratège": "MÉTIS", "Avocat du diable": "MOMOS",
-                   "Chargé de com": "HERMÈS", "Gardien bien-être": "ASCLÉPIOS", "Idéateur Contenu": "CALLIOPE",
-                   "Idéateur Formats": "THALIE", "Idéateur Tendances": "URANIE"}
+                   "Chargé de com": "HERMÈS", "Gardien bien-être": "ASCLÉPIOS", "Idéateur Contenu": "CALLIOPE"}
 
 
 def proposer(reglage, valeur, auteur, raison, racine=RACINE):

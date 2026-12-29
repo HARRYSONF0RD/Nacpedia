@@ -1,7 +1,7 @@
 """Repérage du code mort et des doublons du site (script, sans IA ; ne supprime rien).
 
   python outils/reperage_code.py           rapport lisible
-  python outils/reperage_code.py --json    rapport JSON (donné à HÉRACLÈS, l'Optimiseur, dans outils/chaine_code.py)
+  python outils/reperage_code.py --json    rapport JSON (donné à PROMÉTHÉE (métier entretien), dans outils/chaine_code.py)
 
 Ce qu'il repère dans site/ (2026-12-14, demande du fondateur) :
   - fonctions JavaScript déclarées mais jamais appelées ni citées ailleurs ;
@@ -10,7 +10,7 @@ Ce qu'il repère dans site/ (2026-12-14, demande du fondateur) :
   - images de site/images/ citées par aucune page, aucun script, aucun style ni aucune fiche ;
   - blocs de code en double (mêmes lignes significatives, au moins TAILLE_BLOC d'affilée).
 Ce ne sont que des suspects : un nom peut être utilisé d'une façon qu'un script ne voit pas. La décision reste
-à HÉRACLÈS, sous les contrôles de la chaîne du code (captures identiques, tests verts).
+à PROMÉTHÉE, sous les contrôles de la chaîne du code (captures identiques, tests verts).
 """
 import hashlib
 import json
