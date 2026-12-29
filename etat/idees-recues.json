@@ -25,6 +25,32 @@
    "auteur": "Chercheur-Veilleur",
    "origine": "agent",
    "id": "pheme-2026-S53-3"
+  },
+  {
+   "titre": "Amendement fiches_par_semaine -> 3",
+   "but": "Le compte rendu indique un abandon de fiche sur la chaîne d'une fiche (Pseudomugil gertrudae) due à des contrôles bloquants. En baissant le nombre de fiches par semaine et la durée de session, on allège la charge de travail des agents, réduit le risque de blocages et améliore la qualité des fiches produites.",
+   "type": "amendement",
+   "auteur": "Photographe",
+   "origine": "agent",
+   "id": "amd-1",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "Amélioration de la robustesse des contrôles de débogage",
+   "but": "Le compte rendu de la nuit précédente indique que la chaîne d'une fiche (Pseudomugil gertrudae) a été abandonnée par les contrôleurs pour cause d'informations manquantes. L'objectif est de renforcer le système de vérification pour éviter ces abandons et garantir que chaque fiche possède les données minimales requises avant d'être considérée comme terminée, améliorant ainsi la fiabilité des fiches publiées.",
+   "type": "amelioration",
+   "auteur": "Développeur",
+   "origine": "agent",
+   "id": "pheme-2026-S53-5"
+  },
+  {
+   "titre": "Amendement minutes_max -> 60",
+   "but": "Le compte rendu montre une consommation de jetons élevée (250k) et un budget de requêtes déjà à 80, proche de la borne prudente de 15. Baisser le budget à 60 et la durée à 60 minutes permet de sécuriser les futures sessions nocturnes contre l'épuisement des quotas tout en maintenant une activité suffisante pour les tâches critiques.",
+   "type": "amendement",
+   "auteur": "Designer",
+   "origine": "agent",
+   "id": "amd-2",
+   "vote": "amendements.py"
   }
  ],
  "pour_humain": [],
@@ -52,6 +78,10 @@
   {
    "auteur": "Rédacteur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Architecte",
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
   }
  ]
 }
