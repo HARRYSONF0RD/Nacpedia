@@ -51,6 +51,42 @@
    "origine": "agent",
    "id": "amd-2",
    "vote": "amendements.py"
+  },
+  {
+   "titre": "Amendement budget_requetes -> 15",
+   "but": "Les alertes montrent une utilisation élevée de requêtes (80) alors que le budget prudent est de 15. En baissant le budget de requêtes à 15, on limite les risques de surcharge, réduit la consommation de jetons et évite les erreurs 429, tout en restant dans les limites de prudence définies.",
+   "type": "amendement",
+   "auteur": "Président",
+   "origine": "agent",
+   "id": "amd-1",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "tache : Mise à jour régulière des actions GitHub",
+   "but": "Les alertes de la nuit indiquent de nombreuses actions GitHub obsolètes (checkout, setup‑python, cache, upload‑artifact, setup‑node, upload‑pages‑artifact, download‑artifact). Sans mise à jour, le pipeline d’intégration continue risque de rencontrer des incompatibilités ou des failles de sécurité, ce qui peut bloquer la génération de brouillons ou la publication. Ajouter une tâche récurrente chaque nuit permettra de vérifier les versions disponibles et de les mettre à jour automatiquement, assurant la stabilité du dépôt et la conformité aux bonnes pratiques.",
+   "type": "amendement",
+   "auteur": "Chargé de com",
+   "origine": "agent",
+   "id": "eff-1",
+   "vote": "effectif.py"
+  },
+  {
+   "titre": "Amendement fiches_par_semaine -> 2",
+   "but": "Les alertes indiquent que plusieurs fiches manquent le champ obligatoire « legalite » ainsi que les filtres, ce qui compromet la conformité légale et la qualité des informations. En diminuant le nombre de fiches produites chaque semaine, les agents disposeront de plus de temps pour vérifier et compléter ces champs, réduisant ainsi les erreurs et améliorant la fiabilité du site.",
+   "type": "amendement",
+   "auteur": "Expert terrestre",
+   "origine": "agent",
+   "id": "amd-2",
+   "vote": "amendements.py"
+  },
+  {
+   "titre": "Ajout à la Constitution : Tout article de la base de données Nacpedia doit comporter les champs obligatoir",
+   "but": "Les alertes montrent que plusieurs fiches manquent des champs obligatoires « legalite » et « filtres », ce qui nuit à la transparence et à la fiabilité des informations. En ajoutant une règle constitutionnelle imposant ces champs pour chaque fiche, on garantit que les sources et les filtres sont toujours clairement indiqués, améliorant ainsi la qualité des fiches et la protection du lecteur contre des informations incomplètes ou non vérifiées.",
+   "type": "amendement",
+   "auteur": "Détecteur",
+   "origine": "agent",
+   "id": "amd-3",
+   "vote": "amendements.py"
   }
  ],
  "pour_humain": [],
@@ -82,6 +118,38 @@
   {
    "auteur": "Architecte",
    "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
+  },
+  {
+   "auteur": "Régulateur",
+   "raison": "competence refusé par script : agent inconnu : IRIS"
+  },
+  {
+   "auteur": "Analyste",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Stratège",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Avocat du diable",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Gardien bien-être",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Expert aquatique",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Expert plantes",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Vérificateur",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   }
  ]
 }

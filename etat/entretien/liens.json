@@ -1,0 +1,702 @@
+{
+ "http://carolinabirds.org/)": {
+  "vu_le": "2026-12-29",
+  "etat": "mort",
+  "echecs": 1
+ },
+ "http://theworldbirds.org/)": {
+  "vu_le": "2026-12-29",
+  "etat": "mort",
+  "echecs": 1
+ },
+ "https://animaldiversity.org/accounts/Agalychnis_callidryas/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Agapornis_fischeri/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Agapornis_roseicollis/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Amandava_amandava/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Ambystoma_mexicanum/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Bombina_orientalis/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Carassius_auratus/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Chamaeleo_calyptratus/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Cyphotilapia_frontosa/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Dendrobates_tinctorius/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Dynastes_hercules/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Eublepharis_macularius/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Furcifer_pardalis/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Gasteropelecus_sternicla/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Gekko_gecko/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Gromphadorhina_portentosa/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Hyphessobrycon_erythrostigma/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Litoria_caerulea/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Neopsephotus_bourkii/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Nymphicus_hollandicus/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Pogona_vitticeps/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Poicephalus_senegalus/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Psittacula_krameri/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Psittacus_erithacus/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://animaldiversity.org/accounts/Pyrrhura_molinae/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://api.gbif.org/v1/species/2389470": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/Eleocharis-acicularis": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/Hemianthus-callitrichoides-Cuba": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/Hydrocotyle-tripartita": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/Lilaeopsis-brasiliensis": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/Marsilea-hirsuta": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/Sagittaria-subulata": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/bacopa-caroliniana": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/glossostigma-elatinoides": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/hygrophila-corymbosa": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/hygrophila-polysperma": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/limnophila-sessiliflora": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/ludwigia-repens": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/rotala-macrandra": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://aquasabi.com/rotala-rotundifolia": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://bcsa.com.au/budgerigar-cages/": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%22%2Barya%2B%22_Pistia_stratiotes_%EA%A6%B2%EA%A6%A5%EA%A6%B8%EA%A6%B2%EA%A6%A5%EA%A6%B8_apu-apu-Bulak_Lor_2019_0.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A1b_sy%C4%8Div%C3%BD_8890.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%81%D1%82%D0%B0%D1%86%D0%B5%D0%BC%D0%B1%D0%B5%D0%BB_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D1%8B%D0%B9_(Mastacembelus_erythrotaenia).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA._%D0%90%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC.3_-_panoramio.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%B8%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B8_%D0%BF%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%9E%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC%D0%B0_10_(cropped).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%B0%D1%8F_%D1%86%D0%B8%D1%85%D0%BB%D0%B0%D0%B7%D0%BE%D0%BC%D0%B0_%D0%93%D1%80%D0%BE%D0%B4%D0%BD%D0%BE.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%85(%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D1%81%D1%82%D0%B5%D0%B1%D0%BB%D1%8F).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%85.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E0%A4%9A%E0%A4%BE%E0%A4%82%E0%A4%A6%E0%A4%A8%E0%A5%80_Chandni.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%99%E3%83%8B%E3%83%BC%E3%83%91%E3%83%95%E3%82%A1%E3%83%BC.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E3%82%BB%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%AA%E3%82%A2.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%95%E3%82%A1%E3%83%B3%E3%83%88%E3%83%A0%E3%83%86%E3%83%88%E3%83%A9.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E4%B8%81%E9%A6%99%E6%B0%B4%E9%BE%8D_Ludwigia_arcuata_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_(9213290367).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E7%9F%AE%E7%8F%8D%E7%8F%A0.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E8%8F%8A%E8%8A%B1%E8%8D%89_Cabomba_piauhyensis_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_(9200928562).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%B3%A2%E7%BE%85_Heros_severus_Gold_-_panoramio_(1).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:-A.barteri_var_nana-_with_blackwood.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:-Cryptocoryne_wendtii-_from_Tropica_farm.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:.Anodonta_cygnea_._Fresh_water_'Swan'_Mussel_-_Flickr_-_gailhampshire.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:02.Thayeria_boehlkei.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:02049jfMaestrang_Kikay_Bugtong_Snails_Hall_Gulod_Talavera_Ecijafvf_01.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:03.Thayeria_boehlkei.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:04.Hyphessobrycon_herbertaxelrodi.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:04.Inpaichtys_kerri.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:046_Fischer's_lovebird_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:11.Hyphessobrycon_herbertaxelrodi.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:14.Hyphessobrycon_herbertaxelrodi.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:164_Rosy-faced_lovebird_couple_taking_off_in_Damaraland_Photo_by_Giles_Laurent.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:1_month_old_Tokay_gecko.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:2007_nymphaea_lotus.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:2011-02-03_Red-eyed_Treefrog_(Agalychnis_callidryas).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:2013._%D0%9A%D1%80%D1%8B%D0%BC_920.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:2014_08_01_Wasserschnecke2.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:2015.08.22_11.07.01_IMG_0255_-_Flickr_-_andrey_zharkikh.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20150908Sagittaria_sagittifolia2.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20150911Sagittaria_sagittifolia4.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:2015_Patyczak_rogaty,_g%C5%82owa_(samica).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20170617Nymphaea_alba1.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20170620Lysimachia_nummularia1.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20180228Lysimachia_nummularia1.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20180515Lysimachia_nummularia2.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20180525Nymphaea_alba2.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20180608Utricularia_vulgaris1.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20180917Viviparus_viviparus1.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20180917Viviparus_viviparus3.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20190801Sagittaria_sagittifolia2.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20191215_Papugi_w_Puszkarze_1430_8806.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:20251212_Pyxicephalus_adspersus_(86909).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:2026_Warszawa_CH_Arkadia,_sklep_zoologiczny,_dzia%C5%82_akwarystyczny,_molinezje,_3.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:5Beni-KabutoEbiAlbinofeeding.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:7744-Ceratopteris_cornuta-Akv%C3%A1rium-10.15.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Bolivian_Ram_-_Mikrogeophagus_altispinosus.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Female_Red_Avadavat_Strawberry_Finch_playing_games_(51587763439).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:A_Golden_Apple_Snail,_also_known_as_the_Channeled_Apple_Snail_(Pomacea_canaliculata)_collected_in_Hunan,_China.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:A_captive_finch.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:A_golden_apple_snail_(Pomacea_canaliculata)_freshly_collected_from_rice_fields_in_rural_Hunan,_China.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:A_head_of_a_water_dragon_in_Blue_Mountains_National_Park,_New_South_Wales.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:A_yellow_budgie_(Melopsittacus_undulatus)_in_Gyeongju_Bird_Park.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Acorus_gramineus_'Pusillus'_kz01.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Acorus_gramineus_'Variegatus'_kz01.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Acorus_gramineus_-_San_Francisco_Botanical_Garden_-_DSC00064.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Acute_Bladder_Snail_(Physella_acuta)_in_Japan.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Aesthetic_Alternanthera_sessilis-Ponnankanni.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:African_Bullfrogs.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:African_Collared_Dove.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:African_Grey_Parrot_-_27365716724.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:African_Grey_Parrot_-_Flickr_-_PaulBalfe.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:African_Grey_Parrot_Sylvan_Heights_Waterfowl_Park.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ag%C3%A1ma11.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Agapornis_fischeri_-World_of_Birds-8a.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_-_Rosenk%C3%B6pfchen_-_Wildfarbig_-_Deutscher_Kanarien-_und_Vogelz%C3%BCchterbund_(DKB)_-_Vogelbund_-_Johann_Alexi.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_-_Vogelburg_Weilrod_01.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Agassiz's_dwarf_cichlid_(Apistogramma_agassizii)_(15443591763).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Akvarijn%C3%AD_rybka.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Alestidae_Phenacogrammus_interruptus_4.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Alians_PL,WaterFern-CeratopterisThalictroides,IMG_0055,31-01-2020.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Alternanthera_reineckii_'Liliacina'_kz01.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Alternanthera_reineckii_'Roseifolia'_2023-07-30_01.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Alternanthera_sessilis_(46264).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Alternanthera_sessilis_(L.)_Amaranthaceae_Alligator_Weed_(18428703743).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Altum.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Always_back_for_the_rambutans_-_Flickr_-_GeorgeTan%5E5.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Amano_Shrimp.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Amazon_Frogbit.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum.005_-_Aquarium_Finisterrae.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum.101_-_Aquarium_Finisterrae.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_(6337857516).jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ameca_splendens.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ameca_splendens_Jungtier_Dez_2016.JPG": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ancistrus_sp._%22L144%22.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ancistrus_sp._in_aquarium.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Ancistrus_sp._super_red_1.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Andinoacara_pulcher_spec._neonblue.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:AndrewMercerIMG_5618_Australian_Water_Dragon.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Anentoma_Helena.jpg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Anentome_helena_(MNHN-IM-2000-27678).jpeg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ },
+ "https://commons.wikimedia.org/wiki/File:Anentome_helena_(MNHN-IM-2000-6943).jpeg": {
+  "vu_le": "2026-12-29",
+  "etat": "vivant",
+  "echecs": 0
+ }
+}

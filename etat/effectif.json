@@ -1,0 +1,24 @@
+{
+ "competences": [],
+ "agents": [],
+ "taches": [],
+ "demandes": [
+  {
+   "id": "eff-1",
+   "type": "tache",
+   "contenu": {
+    "titre": "Vérifier et mettre à jour les actions GitHub",
+    "question": "Les versions des actions GitHub sont‑elles à jour ?",
+    "frequence": "nuit",
+    "agent": "pheme",
+    "responsable": "PHÉMÉ",
+    "donnees": "alertes"
+   },
+   "auteur": "Chargé de com",
+   "raison": "Les alertes de la nuit indiquent de nombreuses actions GitHub obsolètes (checkout, setup‑python, cache, upload‑artifact, setup‑node, upload‑pages‑artifact, download‑artifact). Sans mise à jour, le pipeline d’intégration continue risque de rencontrer des incompatibilités ou des failles de sécurité, ce qui peut bloquer la génération de brouillons ou la publication. Ajouter une tâche récurrente chaqu",
+   "le": "2026-12-29",
+   "statut": "au vote",
+   "votes": {}
+  }
+ ]
+}

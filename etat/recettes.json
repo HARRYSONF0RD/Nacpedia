@@ -1,0 +1,105 @@
+{
+ "recettes": [
+  {
+   "id": "forge-6-seriouslyfish-temperature",
+   "hote": "seriouslyfish.com",
+   "champ": "parametresEau",
+   "cible": "parametresEau.temperature",
+   "blocs": [
+    {
+     "bloc": "apres",
+     "etiquette": "Temperature:",
+     "rang": 1
+    },
+    {
+     "bloc": "intervalle"
+    },
+    {
+     "bloc": "bornes",
+     "min": 0,
+     "max": 40
+    },
+    {
+     "bloc": "phrase",
+     "modele": "{min} - {max} °C"
+    }
+   ]
+  }
+ ],
+ "anciennes": [],
+ "essais": [
+  {
+   "date": "2026-12-29",
+   "hote": "www.seriouslyfish.com",
+   "cible": "parametresEau.temperature",
+   "etat": "refusé",
+   "raison": "2 page(s) parlent de ce champ",
+   "sans_ia": true
+  },
+  {
+   "date": "2026-12-29",
+   "hote": "www.seriouslyfish.com",
+   "cible": "parametresEau.pH",
+   "etat": "refusé",
+   "raison": "2 page(s) parlent de ce champ",
+   "sans_ia": true
+  },
+  {
+   "date": "2026-12-29",
+   "hote": "www.seriouslyfish.com",
+   "cible": "parametresEau.gh",
+   "etat": "refusé",
+   "raison": "0 page(s) parlent de ce champ",
+   "sans_ia": true
+  },
+  {
+   "date": "2026-12-29",
+   "hote": "www.seriouslyfish.com",
+   "cible": "caracteristiques.tailleAdulte",
+   "etat": "refusé",
+   "raison": "0 page(s) parlent de ce champ",
+   "sans_ia": true
+  },
+  {
+   "date": "2026-12-29",
+   "hote": "www.seriouslyfish.com",
+   "cible": "parametresEau.volumeMinimum",
+   "etat": "refusé",
+   "raison": "0 page(s) parlent de ce champ",
+   "sans_ia": true
+  },
+  {
+   "date": "2026-12-29",
+   "hote": "seriouslyfish.com",
+   "cible": "parametresEau.temperature",
+   "etat": "adopté",
+   "recette": {
+    "id": "forge-6-seriouslyfish-temperature",
+    "hote": "seriouslyfish.com",
+    "champ": "parametresEau",
+    "cible": "parametresEau.temperature",
+    "blocs": [
+     {
+      "bloc": "apres",
+      "etiquette": "Temperature:",
+      "rang": 1
+     },
+     {
+      "bloc": "intervalle"
+     },
+     {
+      "bloc": "bornes",
+      "min": 0,
+      "max": 40
+     },
+     {
+      "bloc": "phrase",
+      "modele": "{min} - {max} °C"
+     }
+    ]
+   },
+   "lues": 3,
+   "raison": "3 pages lues"
+  }
+ ]
+}

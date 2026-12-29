@@ -1,11 +1,11 @@
 {
- "date": "2026-12-22T08:53:27+00:00",
+ "date": "2026-12-29T10:32:50+00:00",
  "idees": [
   {
    "id": "pheme-1",
-   "titre": "Amélioration du suivi de production des fiches",
+   "titre": "Maintien du rythme de publication et consolidation des processus",
    "type": "amelioration",
-   "but": "Cette proposition vise à renforcer la coordination entre la planification et la génération effective des fiches pour assurer un flux régulier de publications sur Nacpedia, suite à un constat d'inactivité de production.",
+   "but": "Proposer de conserver le rythme actuel de création de fiches tout en consolidant les processus de rédaction et de communication afin d’assurer une dynamique stable sans surcharge ni fiches en attente.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
@@ -16,76 +16,54 @@
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S52-2",
+     "id": "pheme-2026-S53-2",
      "auteur": "Planificateur",
-     "titre": "Amélioration du suivi de production des fiches",
-     "texte": "Le compte rendu de la dernière nuit montre qu'aucun brouillon n'était prêt à publier pour IRIS et que la production est restée à zéro minute active, ce qui indique un possible décalage dans la planification des tâches de rédaction. Cette amélioration vise à renforcer la coordination entre les étapes de planification de CHRONOS et la génération effective des fiches pour garantir un flux régulier de publications sur Nacpedia."
+     "titre": "Optimisation de la production et prudence sur les requêtes",
+     "texte": "Le compte rendu de la dernière nuit montre une exécution fluide sans agent suspendu ni brouillon en attente. Pour maintenir une dynamique de publication stable sans surconsommation, nous maintenons le rythme actuel des fiches tout en consolidant les processus de rédaction et de communication."
     }
    ]
   },
   {
    "id": "pheme-2",
-   "titre": "Optimisation de la sélection des images pour la rentrée",
+   "titre": "Recherche de nouvelles sources fiables pour fiches manquantes",
    "type": "amelioration",
-   "but": "Cette mesure cherche à affiner la détection des filigranes et des images générées par IA afin de garantir que seules les photos conformes aux standards de Nacpedia soient intégrées.",
+   "but": "Demander la recherche de sites sérieux et lisibles par les robots afin d’obtenir les informations manquantes sur plusieurs fiches (origines, comportements, alimentation, caractéristiques, paramètres d’eau) et d’en faire l’admission comme sources pour compléter ces fiches.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Photographe"
+    "Chercheur-Veilleur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S52-3",
-     "auteur": "Photographe",
-     "titre": "Optimisation de la sélection des images pour la rentrée",
-     "texte": "Le compte rendu de la dernière nuit montre une activité stable sans brouillon en attente, ce qui nous laisse l'opportunité d'améliorer la qualité de notre processus de notation photographique. Cette mesure vise à affiner la détection des filigranes et des images générées par IA pour garantir que seules les photos aux standards rigoureux de Nacpedia soient intégrées."
+     "id": "pheme-2026-S53-3",
+     "auteur": "Chercheur-Veilleur",
+     "titre": "Trouver de nouveaux sites sérieux pour compléter 3 fiche(s)",
+     "texte": "Des informations ne sont pas publiées (« Non précisé ») faute de 3 organismes indépendants : origine.biotope (2 fiche(s)), comportement.cohabitation (2 fiche(s)), alimentation (2 fiche(s)), caracteristiques.tailleAdulte (1 fiche(s)), caracteristiques.zoneDeNage (1 fiche(s)), caracteristiques.dimorphismeSexuel (1 fiche(s)), parametresEau.temperature (1 fiche(s)), parametresEau.pH (1 fiche(s)). Chercher des sites sérieux, lisibles par nos robots, qui les donnent, demander leur admission comme sources, puis relancer ces fiches pour les compléter."
     }
    ]
   },
   {
    "id": "pheme-3",
-   "titre": "Transition fluide et sécurisée des panneaux et accordéons",
+   "titre": "Renforcement des contrôles de validation des fiches",
    "type": "amelioration",
-   "but": "Cette idée formalise le comportement des panneaux, menus déroulants et accordéons avec des transitions localisées pour améliorer l'expérience utilisateur tout en respectant les préférences de réduction des animations.",
+   "but": "Souhaiter renforcer le système de vérification afin d’éviter l’abandon de fiches pour cause d’informations manquantes, en garantissant que chaque fiche possède les données minimales requises avant d’être considérée comme terminée.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
    "inedite": false,
    "origine": "PHÉMÉ",
    "auteurs": [
-    "Animateur"
+    "Développeur"
    ],
    "originaux": [
     {
-     "id": "pheme-2026-S52-5",
-     "auteur": "Animateur",
-     "titre": "Transition fluide et sécurisée des panneaux et accordéons",
-     "texte": "Le compte rendu montre un bon déroulement des tâches sans incident majeur. Afin d'améliorer l'expérience utilisateur et de respecter rigoureusement la règle du contenu visuel sérieux (transition localisée de 150 à 250 ms pour les panneaux, menus déroulants et accordéons), cette proposition formalise le comportement de ces éléments pour éviter toute apparition ou disparition brutale, tout en respectant strictement les préférences de réduction des animations."
-    }
-   ]
-  },
-  {
-   "id": "pheme-4",
-   "titre": "Renforcement de la robustesse des fiches NAC",
-   "type": "amelioration",
-   "but": "Cette proposition suggère d'intensifier les contrôles de détection d'anomalies sur les fiches avant leur validation définitive afin de réduire les frictions éditoriales et d'éviter la publication de données non vérifiées.",
-   "public": "visiteurs de Nacpedia",
-   "effort": "moyen",
-   "risque": "à évaluer par le conseil",
-   "inedite": false,
-   "origine": "PHÉMÉ",
-   "auteurs": [
-    "Détecteur"
-   ],
-   "originaux": [
-    {
-     "id": "pheme-2026-S52-7",
-     "auteur": "Détecteur",
-     "titre": "Renforcement de la robustesse des fiches NAC",
-     "texte": "Le compte rendu de la dernière nuit montre de nombreux refus d'idées d'agents (Chercheur-Veilleur, Évaluateur, Extracteur, Rédacteur, Architecte), ce qui indique une friction dans le processus de validation éditoriale. Pour améliorer la qualité globale et éviter la publication de données non vérifiées, nous proposons d'intensifier la rigueur des contrôles de détection d'anomalies sur les fiches avant leur validation définitive."
+     "id": "pheme-2026-S53-5",
+     "auteur": "Développeur",
+     "titre": "Amélioration de la robustesse des contrôles de débogage",
+     "texte": "Le compte rendu de la nuit précédente indique que la chaîne d'une fiche (Pseudomugil gertrudae) a été abandonnée par les contrôleurs pour cause d'informations manquantes. L'objectif est de renforcer le système de vérification pour éviter ces abandons et garantir que chaque fiche possède les données minimales requises avant d'être considérée comme terminée, améliorant ainsi la fiabilité des fiches publiées."
     }
    ]
   }
@@ -93,12 +71,20 @@
  "pour_humain": [],
  "refus": [
   {
+   "auteur": "Idéateur Formats",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Idéateur Tendances",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
    "auteur": "Chercheur-Veilleur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
    "auteur": "Évaluateur",
-   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+   "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
   },
   {
    "auteur": "Extracteur",
@@ -106,26 +92,42 @@
   },
   {
    "auteur": "Rédacteur",
-   "raison": "amendement refusé par script : valeur entière attendue"
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
    "auteur": "Architecte",
-   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
-  },
-  {
-   "auteur": "Designer",
    "raison": "refusée d'office : une idée qui touche aux règles, aux votes ou aux contrôles n'est jamais adoptée ; seul un réglage chiffré peut changer, par un amendement (champ « amendement » : réglage et valeur, bornes calculées par script)"
   },
   {
-   "auteur": "Optimiseur",
-   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
-  },
-  {
    "auteur": "Régulateur",
+   "raison": "competence refusé par script : agent inconnu : IRIS"
+  },
+  {
+   "auteur": "Analyste",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   },
   {
-   "auteur": "Président",
+   "auteur": "Stratège",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Avocat du diable",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Gardien bien-être",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Expert aquatique",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Expert plantes",
+   "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Vérificateur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
   }
  ],

@@ -22,5 +22,21 @@
   "raisons": [
    "1 photo(s) libre(s) trouvée(s), il en faut 3"
   ]
+ },
+ "puntius-titteya": {
+  "nom": "Puntius titteya",
+  "date": "2026-12-29",
+  "etat": "refus",
+  "raisons": [
+   "Puntius titteya est déjà sur le site sous le nom Rohanella titteya"
+  ]
+ },
+ "hyphessobrycon-megalopterus": {
+  "nom": "Hyphessobrycon megalopterus",
+  "date": "2026-12-29",
+  "etat": "refus",
+  "raisons": [
+   "Hyphessobrycon megalopterus est déjà sur le site sous le nom Megalamphodus megalopterus"
+  ]
  }
 }

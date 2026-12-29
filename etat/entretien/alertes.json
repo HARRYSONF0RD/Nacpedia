@@ -1,0 +1,125 @@
+{
+ "copies": [],
+ "fiches_conformes": [
+  {
+   "sujet": "champ obligatoire absent",
+   "detail": "legalite, filtres",
+   "cible": "eublepharis-macularius",
+   "gravite": "mineure"
+  }
+ ],
+ "examen_outils": [],
+ "signalements": [],
+ "file_especes": [],
+ "liens": [],
+ "noms": [],
+ "cites": [],
+ "preuves_script": [],
+ "recettes_en_direct": [],
+ "photos_presentes": [
+  {
+   "sujet": "crédit de photo incomplet",
+   "detail": "images/Apistogramma-cacatuoides-couple.jpg",
+   "cible": "apistogramma-cacatuoides",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "crédit de photo incomplet",
+   "detail": "images/corydoras-marbré.jpg",
+   "cible": "hoplisoma-paleatum",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "crédit de photo incomplet",
+   "detail": "images/hyphessobrycon-pulchripinnis-tetra-citron.jpg",
+   "cible": "hyphessobrycon-pulchripinnis",
+   "gravite": "mineure"
+  }
+ ],
+ "affichage": [],
+ "liste_europeenne": [],
+ "licences": [
+  {
+   "sujet": "licence de photo à préciser",
+   "detail": "File:Female Cherry Barb 500.jpg : GFDL / CC BY-SA 3.0 → CC BY-SA 3.0",
+   "cible": "rohanella-titteya",
+   "gravite": "info"
+  },
+  {
+   "sujet": "licence de photo à préciser",
+   "detail": "File:Male Cherry Barb 700.jpg : GFDL / CC BY-SA 3.0 → CC BY-SA 3.0",
+   "cible": "rohanella-titteya",
+   "gravite": "info"
+  },
+  {
+   "sujet": "licence de photo à préciser",
+   "detail": "File:Otocinclus Catfish (Otocinclus sp.) on Malaysian driftwood.jpg : CC BY 4.0 / CC BY-SA 4.0 → CC BY 4.0",
+   "cible": "otocinclus-vittatus",
+   "gravite": "info"
+  },
+  {
+   "sujet": "licence de photo changée",
+   "detail": "File:Paracheirodon cardinalis.JPG : CC BY → Attribution",
+   "cible": "paracheirodon-axelrodi",
+   "gravite": "bloquante"
+  },
+  {
+   "sujet": "licence de photo à préciser",
+   "detail": "File:Procambarus clarkii-1.jpg : CC BY-SA / GFDL → CC BY-SA 4.0",
+   "cible": "procambarus-clarkii",
+   "gravite": "info"
+  }
+ ],
+ "quotas_moteurs": [],
+ "cles": [],
+ "textes_du_site": [],
+ "restauration": [],
+ "sources_sures": [],
+ "limites_de_valeurs": [],
+ "versions_logiciels": [
+  {
+   "sujet": "logiciel à mettre à jour",
+   "detail": "actions/checkout : v4 → v7",
+   "cible": "actions/checkout",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "logiciel à mettre à jour",
+   "detail": "actions/setup-python : v5 → v7",
+   "cible": "actions/setup-python",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "logiciel à mettre à jour",
+   "detail": "actions/cache : v4 → v6",
+   "cible": "actions/cache",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "logiciel à mettre à jour",
+   "detail": "actions/upload-artifact : v4 → v7",
+   "cible": "actions/upload-artifact",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "logiciel à mettre à jour",
+   "detail": "actions/setup-node : v4 → v7",
+   "cible": "actions/setup-node",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "logiciel à mettre à jour",
+   "detail": "actions/upload-pages-artifact : v3 → v5",
+   "cible": "actions/upload-pages-artifact",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "logiciel à mettre à jour",
+   "detail": "actions/download-artifact : v4 → v8",
+   "cible": "actions/download-artifact",
+   "gravite": "mineure"
+  }
+ ],
+ "poids_du_site": [],
+ "examens": []
+}

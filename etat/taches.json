@@ -1,0 +1,297 @@
+{
+ "suivi": {
+  "copies": {
+   "essaye_le": "2026-12-29",
+   "resume": "GitHub Pages 1.22.0, Cloudflare Pages 1.22.0",
+   "titre": "Les copies du site sont identiques",
+   "responsable": "CERBÈRE",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "copies": 2
+   }
+  },
+  "fiches_conformes": {
+   "essaye_le": "2026-12-29",
+   "resume": "353 fiches contrôlées, 1 à reprendre",
+   "titre": "Toutes les fiches passent les contrôles",
+   "responsable": "RHADAMANTHE",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "fiches": 353
+   }
+  },
+  "examen_outils": {
+   "essaye_le": "2026-12-29",
+   "resume": "9 recettes, examen réussi",
+   "titre": "Les outils repassent leur examen",
+   "responsable": "PROMÉTHÉE",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "recettes": 9
+   }
+  },
+  "signalements": {
+   "essaye_le": "2026-12-29",
+   "resume": "0 signalement(s) ouvert(s), 0 depuis plus de 7 jours",
+   "titre": "Aucun signalement sans réponse",
+   "responsable": "HERMÈS",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "ouverts": 0
+   }
+  },
+  "file_especes": {
+   "essaye_le": "2026-12-29",
+   "resume": "3 espèce(s) d'avance, 2 ajoutée(s)",
+   "titre": "10 espèces d'avance à écrire",
+   "responsable": "ARGOS",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "avance": 3
+   }
+  },
+  "liens": {
+   "essaye_le": "2026-12-29",
+   "resume": "140 liens vérifiés (140/3885 du tour), 0 mort(s), 0 sans réponse",
+   "titre": "Liens morts (tout le site en un mois)",
+   "responsable": "THÉMIS",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "verifies": 140
+   }
+  },
+  "noms": {
+   "essaye_le": "2026-12-29",
+   "resume": "15 noms vérifiés, 0 écart(s) avec GBIF à examiner",
+   "titre": "Noms scientifiques",
+   "responsable": "ARTEMIS",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "verifies": 15
+   }
+  },
+  "cites": {
+   "essaye_le": "2026-12-29",
+   "resume": "12 espèces vérifiées dans Species+",
+   "titre": "Espèces protégées (CITES et Union européenne)",
+   "responsable": "NÉMÉSIS",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "verifies": 12
+   }
+  },
+  "preuves_script": {
+   "essaye_le": "2026-12-29",
+   "resume": "10 fiches lues, 6 champs prouvés (10/352 fiches passées)",
+   "titre": "Preuves des anciennes fiches : les chiffres",
+   "responsable": "ARIANE",
+   "frequence": "nuit",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "lues": 10
+   }
+  },
+  "preuves_ia": {
+   "essaye_le": "2026-12-29",
+   "resume": "ErreurAgent : ALÉTHEIA : aucun des 14 paquets n'a abouti (ALÉTHEIA : plafond de requêtes de l'entretien atteint)",
+   "titre": "Preuves des anciennes fiches : les textes",
+   "responsable": "ALÉTHEIA",
+   "frequence": "nuit",
+   "echecs": 1
+  },
+  "recettes_en_direct": {
+   "essaye_le": "2026-12-29",
+   "resume": "9 recettes essayées sur de vraies pages, 0 muette(s)",
+   "titre": "Les outils lisent encore les sites sources",
+   "responsable": "PROMÉTHÉE",
+   "frequence": "semaine",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "recettes": 9
+   }
+  },
+  "photos_presentes": {
+   "essaye_le": "2026-12-29",
+   "resume": "1059 photos présentes, 3 à reprendre",
+   "titre": "Photos présentes et créditées",
+   "responsable": "HÉLIOS",
+   "frequence": "semaine",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "photos": 1059
+   }
+  },
+  "affichage": {
+   "essaye_le": "2026-12-29",
+   "resume": "relancé ; précédent : success",
+   "titre": "Affichage sur téléphone, tablette et ordinateur",
+   "responsable": "APHRODITE",
+   "frequence": "semaine",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "precedent": "2026-12-29T10:31:09Z"
+   }
+  },
+  "liste_europeenne": {
+   "essaye_le": "2026-12-29",
+   "resume": "texte en vigueur : 2025-08-07, 114 espèces",
+   "titre": "Liste européenne des espèces interdites",
+   "responsable": "NÉMÉSIS",
+   "frequence": "mois",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "texte": "20250807"
+   }
+  },
+  "licences": {
+   "essaye_le": "2026-12-29",
+   "resume": "1028 photos Commons vérifiées sur 1028",
+   "titre": "Licences des photos",
+   "responsable": "HÉLIOS",
+   "frequence": "mois",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "verifiees": 1028
+   }
+  },
+  "quotas_moteurs": {
+   "essaye_le": "2026-12-29",
+   "resume": "17 moteurs, 0 quota(s) à relire",
+   "titre": "Quotas et conditions des moteurs d'IA",
+   "responsable": "CHARON",
+   "frequence": "mois",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "moteurs": 17
+   }
+  },
+  "cles": {
+   "essaye_le": "2026-12-29",
+   "resume": "4 clé(s) essayée(s), 0 à voir",
+   "titre": "Clés valides et dates de fin",
+   "responsable": "CHARON",
+   "frequence": "mois",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "essayees": 4
+   }
+  },
+  "textes_du_site": {
+   "essaye_le": "2026-12-29",
+   "resume": "textes comparés au code",
+   "titre": "Les pages disent la vérité sur le gouvernement",
+   "responsable": "CLIO",
+   "frequence": "mois",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "annonces": [
+     25
+    ]
+   }
+  },
+  "restauration": {
+   "essaye_le": "2026-12-29",
+   "resume": "copie de secours relue : 353 fiches sur 353",
+   "titre": "Essai réel de la copie de secours",
+   "responsable": "MNÉMOSYNE",
+   "frequence": "mois",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "fiches": 353
+   }
+  },
+  "sources_sures": {
+   "essaye_le": "2026-12-29",
+   "resume": "104 sites, 0 introuvable(s), 24 sans réponse",
+   "titre": "Liste des sites reconnus",
+   "responsable": "THÉMIS",
+   "frequence": "trimestre",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "sites": 104
+   }
+  },
+  "limites_de_valeurs": {
+   "essaye_le": "2026-12-29",
+   "resume": "plages du 2026-12-12",
+   "titre": "Plages de valeurs acceptées",
+   "responsable": "NÉMÉSIS",
+   "frequence": "trimestre",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "genere": "2026-12-12"
+   }
+  },
+  "versions_logiciels": {
+   "essaye_le": "2026-12-29",
+   "resume": "8 logiciels comparés",
+   "titre": "Versions des logiciels",
+   "responsable": "DÉDALE",
+   "frequence": "trimestre",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "compares": 8
+   }
+  },
+  "poids_du_site": {
+   "essaye_le": "2026-12-29",
+   "resume": "code 589 Ko, 1063 images",
+   "titre": "Poids et accessibilité du site",
+   "responsable": "APHRODITE",
+   "frequence": "trimestre",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "code": 603297
+   }
+  },
+  "examens": {
+   "essaye_le": "2026-12-29",
+   "resume": "examens du 2026-12-29",
+   "titre": "Examens des outils relus par le fondateur",
+   "responsable": "le fondateur",
+   "frequence": "trimestre",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "date": "2026-12-29"
+   }
+  }
+ },
+ "demandees": {},
+ "reportees": [
+  "reverification",
+  "passages_publics"
+ ],
+ "le": "2026-12-29",
+ "commit": "647cf984cf68c3899734f325bdbda3246c43d036"
+}
