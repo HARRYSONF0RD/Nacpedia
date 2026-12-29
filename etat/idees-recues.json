@@ -150,6 +150,10 @@
   {
    "auteur": "Vérificateur",
    "raison": "amendement refusé par script : un amendement est déjà au vote pour ce réglage"
+  },
+  {
+   "auteur": "Chercheur-Veilleur",
+   "raison": "déjà 1 idée cette semaine"
   }
  ]
 }

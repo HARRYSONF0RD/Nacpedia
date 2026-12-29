@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T10:55:53+00:00",
+ "date": "2026-12-29T11:25:48+00:00",
  "jour": "mardi",
  "mode": "reel",
  "taches": [
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Tâches obligatoires et réactions",
-   "resultat": "3 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
+   "resultat": "0 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
   },
   {
    "tache": "Idées des agents (dont amendements)",
@@ -21,11 +21,11 @@
   },
   {
    "tache": "La forge des outils",
-   "resultat": "seriouslyfish.com / parametresEau.gh : refusé (examen : 0 page(s) lue(s) sur 5, il en faut 3)"
+   "resultat": "seriouslyfish.com / caracteristiques.tailleAdulte : refusé (examen : 1 page(s) lue(s) sur 3, il en faut 3)"
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Pseudomugil gertrudae : attente (agent)"
+   "resultat": "Pseudomugil gertrudae : attente (senat) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -33,8 +33,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 80,
- "jetons": 142147,
- "budget": 80,
- "minutes": 23.0
+ "requetes": 34,
+ "jetons": 86275,
+ "budget": 160,
+ "minutes": 70.8
 }

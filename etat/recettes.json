@@ -115,6 +115,13 @@
    "cible": "parametresEau.gh",
    "etat": "refusé",
    "raison": "examen : 0 page(s) lue(s) sur 5, il en faut 3"
+  },
+  {
+   "date": "2026-12-29",
+   "hote": "seriouslyfish.com",
+   "cible": "caracteristiques.tailleAdulte",
+   "etat": "refusé",
+   "raison": "examen : 1 page(s) lue(s) sur 3, il en faut 3"
   }
  ]
 }

@@ -126,21 +126,20 @@
    "date": "2026-12-29",
    "manques": [
     {
-     "champ": "alimentation",
-     "organismes": [
-      "Wikimedia",
-      "aquaristatlas.com",
-      "fishipedia.fr",
-      "seriouslyfish.com"
-     ],
-     "motif": "pas de source de rang A"
-    },
-    {
      "champ": "origine.biotope",
      "organismes": [
       "Wikimedia"
      ],
      "motif": "appui juste sous le seuil (Wikimedia (B)) et jugé non fiable par le Sénat (0 oui sur 3 votes valides)"
+    },
+    {
+     "champ": "alimentation",
+     "organismes": [
+      "Wikimedia",
+      "aquaristatlas.com",
+      "fishipedia.fr"
+     ],
+     "motif": "pas de source de rang A"
     }
    ]
   }

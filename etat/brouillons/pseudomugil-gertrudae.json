@@ -41,53 +41,562 @@
    }
   },
   "ARIANE": {
-   "moteur": "cf-qwen",
-   "acceptes": 153,
-   "rejetes": [
+   "moteur": "gemini",
+   "acceptes": 41,
+   "rejetes": []
+  },
+  "ÉCHO": {
+   "moteur": "groq",
+   "corriges": 13,
+   "rejetes": [],
+   "valeurs_rendues_a_l_extrait": [
     {
-     "champ": "reproduction",
-     "valeur": "baisse de fécondité après 12 à 18 mois",
-     "extrait": "fall off in fecundity after about twelve to eighteen months",
-     "source": "p3",
-     "motif": "un nombre de la valeur ne figure pas dans l'extrait"
+     "id": "F3",
+     "avant": "A small, slender, fusiform fish"
     },
     {
-     "champ": "caracteristiques",
-     "valeur": "Pseudomugil gertrudae",
-     "extrait": "| Species: | P. gertrudae |  | \n| Binomial name |  | \n| Pseudomugil gertrudae |  |",
-     "source": "p4",
-     "motif": "extrait absent de la page (règle 3.7)"
+     "id": "F28",
+     "avant": "vivant en banc, régime carnivore, territorialité Non, rythme biologique Diurne"
     },
     {
-     "champ": "nom",
-     "valeur": "Pseudomugil gertrudae",
-     "extrait": "Pseudomugil gertrudae",
-     "source": "p6",
-     "motif": "extrait absent de la page (règle 3.7)"
-    },
-    {
-     "champ": "parametresEau",
-     "valeur": "23°-30° C",
-     "extrait": "Occurs at temperatures ranging from 23°-30° C",
-     "source": "p6",
-     "motif": "extrait absent de la page (règle 3.7)"
-    },
-    {
-     "champ": "parametresEau",
-     "valeur": "5.2-6.7",
-     "extrait": "Occurs at pH ranging from 5.2-6.7",
-     "source": "p6",
-     "motif": "extrait absent de la page (règle 3.7)"
+     "id": "F30",
+     "avant": "facile"
     }
    ]
+  },
+  "conversions": [],
+  "CADMOS": {
+   "moteur": "gemini",
+   "manques": [
+    "famille",
+    "parametresEau.kh"
+   ],
+   "tri": {
+    "classes": 58,
+    "ajouts": [],
+    "contraires": {}
+   },
+   "essais": 1,
+   "fiche_brute": {
+    "nom": "Œil bleu tacheté",
+    "nomScientifique": "Pseudomugil gertrudae",
+    "famille": "Pseudomugilidae",
+    "niveauDifficulte": "Débutant",
+    "filtres": [
+     "Banc",
+     "Pleine eau",
+     "Omnivore"
+    ],
+    "origine": {
+     "region": "Northern Australia, southern New Guinea and the Aru Islands",
+     "biotope": "Inhabits small creeks, swampy marshes, heavily shaded rainforest streams, lily lagoons and backwaters adjacent to major water courses."
+    },
+    "caracteristiques": {
+     "tailleAdulte": "Jusqu'à 3,8 cm SL",
+     "esperanceDeVie": "5 ans",
+     "zoneDeNage": "Pleine eau",
+     "dimorphismeSexuel": "Males more colourful and strongly spotted with elongated dorsal, anal and caudal fins; females smaller-finned and plainer"
+    },
+    "parametresEau": {
+     "volumeMinimum": "80 litres",
+     "temperature": "23 - 30 °C (dans la nature : 25 - 30 °C)",
+     "pH": "6.0 - 6.5 (dans la nature : 6.0 - 6.0)",
+     "gh": "4 - 12 (dans la nature : 5 - 12)"
+    },
+    "comportement": {
+     "sociabilite": "Poisson paisible mais timide, vivant en banc, à garder en groupes de huit à dix ou plus",
+     "tailleGroupe": "Groupes de huit à dix ou plus",
+     "cohabitation": "Convient aux nano- ou biotopes avec des espèces aux besoins similaires ; peu adapté à un aquarium communautaire généraliste avec des poissons trop agités."
+    },
+    "amenagement": "A densely planted tank with fine-leaved plants, some surface cover and gentle filtration",
+    "alimentation": "Micropredator/omnivore; in the wild mainly diatoms, midge larvae and copepods, with zooplankton and small invertebrates generally; small live and frozen foods plus crushed dry foods in captivity",
+    "reproduction": "Plant spawner; trickle-spawns one or two adhesive eggs daily over several days among fine vegetation near the bottom; no parental care, adults will eat eggs and fry. In captivity, this species breeds readily.",
+    "redigePar": "conseil-ia",
+    "miseAJour": "2026-12-29"
+   },
+   "difficulte": null,
+   "ecrits_par_script": [
+    "parametresEau.temperature : 23 - 30 °C (dans la nature : 25 - 30 °C)",
+    "parametresEau.gh : 5 - 12 °dGH",
+    "caracteristiques.tailleAdulte : Jusqu'à 3,8 cm (longueur standard, sans la queue)"
+   ],
+   "faits_script": [],
+   "nombres": []
+  },
+  "nom_gbif": true,
+  "manques": [
+   {
+    "champ": "alimentation",
+    "organismes": [
+     "Wikimedia",
+     "aquaristatlas.com",
+     "fishipedia.fr"
+    ],
+    "motif": "pas de source de rang A"
+   }
+  ],
+  "senat": {
+   "nom": "attente",
+   "caracteristiques.esperanceDeVie": "attente",
+   "caracteristiques.zoneDeNage": "attente",
+   "caracteristiques.dimorphismeSexuel": "attente",
+   "parametresEau.volumeMinimum": "attente",
+   "comportement.tailleGroupe": "attente",
+   "amenagement": "attente"
+  },
+  "senat_detail": {
+   "nom": {
+    "issue": "attente",
+    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "votes": [
+     {
+      "famille": "openai",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "meta",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "zhipu",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = en pause après des erreurs 429; zai-glm-flash = désactivé; mistral = désactivé; gemini = même "
+     },
+     {
+      "famille": "qwen",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "mistral",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     }
+    ]
+   },
+   "caracteristiques.esperanceDeVie": {
+    "issue": "attente",
+    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "votes": [
+     {
+      "famille": "openai",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "meta",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "zhipu",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = en pause après des erreurs 429; zai-glm-flash = désactivé; mistral = désactivé; gemini = même "
+     },
+     {
+      "famille": "qwen",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "mistral",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     }
+    ]
+   },
+   "caracteristiques.zoneDeNage": {
+    "issue": "attente",
+    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "votes": [
+     {
+      "famille": "openai",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "meta",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "zhipu",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = en pause après des erreurs 429; zai-glm-flash = désactivé; mistral = désactivé; gemini = même "
+     },
+     {
+      "famille": "qwen",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "mistral",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     }
+    ]
+   },
+   "caracteristiques.dimorphismeSexuel": {
+    "issue": "attente",
+    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "votes": [
+     {
+      "famille": "openai",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "meta",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "zhipu",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = en pause après des erreurs 429; zai-glm-flash = désactivé; mistral = désactivé; gemini = même "
+     },
+     {
+      "famille": "qwen",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "mistral",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     }
+    ]
+   },
+   "parametresEau.volumeMinimum": {
+    "issue": "attente",
+    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "votes": [
+     {
+      "famille": "openai",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "meta",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "zhipu",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = en pause après des erreurs 429; zai-glm-flash = désactivé; mistral = désactivé; gemini = même "
+     },
+     {
+      "famille": "qwen",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "mistral",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     }
+    ]
+   },
+   "comportement.tailleGroupe": {
+    "issue": "attente",
+    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "votes": [
+     {
+      "famille": "openai",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "meta",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "zhipu",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = en pause après des erreurs 429; zai-glm-flash = désactivé; mistral = désactivé; gemini = même "
+     },
+     {
+      "famille": "qwen",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "mistral",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     }
+    ]
+   },
+   "amenagement": {
+    "issue": "attente",
+    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "votes": [
+     {
+      "famille": "openai",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "meta",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "zhipu",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = en pause après des erreurs 429; zai-glm-flash = désactivé; mistral = désactivé; gemini = même "
+     },
+     {
+      "famille": "qwen",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     },
+     {
+      "famille": "mistral",
+      "valide": false,
+      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : openrouter-glm = même famille de modèle (zhipu) que l'agent contrôlé (règle 3.8); zai-glm-flash = désactivé; mi"
+     }
+    ]
+   }
   }
  },
  "essais": 2,
- "coupures": 1,
- "attentes": 0,
+ "fiche": {
+  "nom": "Œil bleu tacheté",
+  "nomScientifique": "Pseudomugil gertrudae",
+  "famille": "Pseudomugilidae",
+  "niveauDifficulte": "Débutant",
+  "filtres": [
+   "Banc",
+   "Pleine eau",
+   "Omnivore"
+  ],
+  "origine": {
+   "region": "Northern Australia, southern New Guinea and the Aru Islands",
+   "biotope": "Inhabits small creeks, swampy marshes, heavily shaded rainforest streams, lily lagoons and backwaters adjacent to major water courses."
+  },
+  "caracteristiques": {
+   "tailleAdulte": "Jusqu'à 3,8 cm (longueur standard, sans la queue)",
+   "esperanceDeVie": "5 ans",
+   "zoneDeNage": "Pleine eau",
+   "dimorphismeSexuel": "Males more colourful and strongly spotted with elongated dorsal, anal and caudal fins; females smaller-finned and plainer"
+  },
+  "parametresEau": {
+   "volumeMinimum": "80 litres",
+   "temperature": "23 - 30 °C (dans la nature : 25 - 30 °C)",
+   "pH": "6.0 - 6.5 (dans la nature : 6.0 - 6.0)",
+   "gh": "5 - 12 °dGH",
+   "dimensionsBacMin": "Non précisé par les sources consultées.",
+   "kh": "Non précisé par les sources consultées."
+  },
+  "comportement": {
+   "sociabilite": "Poisson paisible mais timide, vivant en banc, à garder en groupes de huit à dix ou plus",
+   "tailleGroupe": "Groupes de huit à dix ou plus",
+   "cohabitation": "Convient aux nano- ou biotopes avec des espèces aux besoins similaires ; peu adapté à un aquarium communautaire généraliste avec des poissons trop agités."
+  },
+  "amenagement": "A densely planted tank with fine-leaved plants, some surface cover and gentle filtration",
+  "alimentation": "Non précisé par les sources consultées.",
+  "reproduction": "Plant spawner; trickle-spawns one or two adhesive eggs daily over several days among fine vegetation near the bottom; no parental care, adults will eat eggs and fry. In captivity, this species breeds readily.",
+  "sources": {
+   "informations": [
+    {
+     "id": "src-1",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+     "rang": "B"
+    },
+    {
+     "id": "src-2",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+     "rang": "B"
+    },
+    {
+     "id": "src-3",
+     "nomSite": "www.aquaristatlas.com",
+     "lien": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+     "rang": "B"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "www.fishipedia.fr",
+     "lien": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+     "rang": "B"
+    },
+    {
+     "id": "src-5",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
+     "rang": "B"
+    },
+    {
+     "id": "src-6",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-7",
+     "nomSite": "www.seriouslyfish.com",
+     "lien": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+     "rang": "B"
+    },
+    {
+     "id": "src-8",
+     "nomSite": "speciesplus.net",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Pseudomugil%20gertrudae",
+     "rang": "A"
+    },
+    {
+     "id": "src-9",
+     "nomSite": "legifrance.gouv.fr",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137",
+     "rang": "A"
+    },
+    {
+     "id": "src-10",
+     "nomSite": "eur-lex.europa.eu",
+     "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31997R0338",
+     "rang": "A"
+    },
+    {
+     "id": "src-11",
+     "nomSite": "eur-lex.europa.eu",
+     "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02016R1141-20250807",
+     "rang": "A"
+    },
+    {
+     "id": "src-12",
+     "nomSite": "api.gbif.org",
+     "lien": "https://api.gbif.org/v1/species/2411747",
+     "rang": "A"
+    }
+   ]
+  },
+  "preuves": {
+   "nom": [
+    "src-1",
+    "src-2"
+   ],
+   "niveauDifficulte": [
+    "src-3",
+    "src-4"
+   ],
+   "filtres": [
+    "src-3",
+    "src-4"
+   ],
+   "origine.region": [
+    "src-1",
+    "src-2",
+    "src-3",
+    "src-5",
+    "src-6"
+   ],
+   "origine.biotope": [
+    "src-6"
+   ],
+   "caracteristiques.tailleAdulte": [
+    "src-6"
+   ],
+   "caracteristiques.esperanceDeVie": [
+    "src-4"
+   ],
+   "caracteristiques.zoneDeNage": [
+    "src-4"
+   ],
+   "caracteristiques.dimorphismeSexuel": [
+    "src-3"
+   ],
+   "parametresEau.volumeMinimum": [
+    "src-4"
+   ],
+   "parametresEau.temperature": [
+    "src-4",
+    "src-6"
+   ],
+   "parametresEau.pH": [
+    "src-1",
+    "src-2",
+    "src-4",
+    "src-6"
+   ],
+   "parametresEau.gh": [
+    "src-4",
+    "src-6"
+   ],
+   "comportement.sociabilite": [
+    "src-3",
+    "src-4",
+    "src-7"
+   ],
+   "comportement.tailleGroupe": [
+    "src-3"
+   ],
+   "comportement.cohabitation": [
+    "src-3",
+    "src-7"
+   ],
+   "amenagement": [
+    "src-3"
+   ],
+   "reproduction": [
+    "src-1",
+    "src-2",
+    "src-3"
+   ],
+   "legalite": [
+    "src-8",
+    "src-9",
+    "src-10",
+    "src-11"
+   ],
+   "nomScientifique": [
+    "src-12"
+   ]
+  },
+  "redigePar": "conseil-ia",
+  "miseAJour": "2026-12-29",
+  "regne": "Animaux",
+  "type": "Poisson",
+  "milieu": "Eau douce",
+  "genre": "Pseudomugil",
+  "legalite": {
+   "restrictions": [],
+   "france": {
+    "statut": "Libre",
+    "source": {
+     "nom": "Légifrance — arrêté du 8 octobre 2018 (détention d'animaux d'espèces non domestiques)",
+     "lien": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137"
+    }
+   },
+   "cites": {
+    "annexe": "Non listée",
+    "annexeUE": "—",
+    "source": {
+     "nom": "Species+ (PNUE-WCMC et CITES) : espèce absente, donc non inscrite",
+     "lien": "https://speciesplus.net/species#/taxon_concepts?taxonomy=cites_eu&taxon_concept_query=Pseudomugil%20gertrudae"
+    }
+   },
+   "ailleurs": "Légale à notre connaissance dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes interdites (règlement (UE) n° 1143/2014, texte au 07/08/2025), non inscrite à la CITES ni aux annexes du règlement (CE) 338/97.",
+   "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
+   "avertissement": "Vérifié automatiquement : liste européenne des espèces exotiques envahissantes (texte au 07/08/2025), CITES et annexes du règlement (CE) 338/97 (Species+), arrêté français du 8 octobre 2018. Les interdictions propres à un autre pays, à une région ou à une commune ne sont pas recensées ici : se renseigner auprès des autorités avant d'acheter ou de transporter."
+  }
+ },
+ "attentes": 1,
  "etat": "attente",
- "etape": "agent",
+ "etape": "senat",
  "raisons": [
-  "ÉCHO : budget de la nuit atteint (80 requêtes)"
+  "Sénat : nom : quorum non atteint (0 vote(s) valide(s) sur 3)",
+  "Sénat : caracteristiques.esperanceDeVie : quorum non atteint (0 vote(s) valide(s) sur 3)",
+  "Sénat : caracteristiques.zoneDeNage : quorum non atteint (0 vote(s) valide(s) sur 3)",
+  "Sénat : caracteristiques.dimorphismeSexuel : quorum non atteint (0 vote(s) valide(s) sur 3)",
+  "Sénat : parametresEau.volumeMinimum : quorum non atteint (0 vote(s) valide(s) sur 3)",
+  "Sénat : comportement.tailleGroupe : quorum non atteint (0 vote(s) valide(s) sur 3)",
+  "Sénat : amenagement : quorum non atteint (0 vote(s) valide(s) sur 3)"
  ]
 }
