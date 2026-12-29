@@ -5,6 +5,7 @@
   ".github/workflows/banc.yml": "0f26f2f3e51853bd561812caa501aa83cc6bbf628d1c1ac932236ea6e1c660a1",
   ".github/workflows/coffre-fort.yml": "0b54a17e2e26b491485fc03e1b01ccee49d490444fb32f1c26f8a0c876f6ce46",
   ".github/workflows/compte-rendu.yml": "af510560dc0d6f24f8d626de08fe4ddbd90a50e47bcc6cf0f51b8ec7af6cfe7a",
+  ".github/workflows/essai-sans-ia.yml": "1e89924d184c425bbc87045b0675fca8f120559c6302e165e28bfb64d06eb737",
   ".github/workflows/filtre.yml": "8a337b2761e7a38d09bb846bd3432f50c0eb72b5447304f25563e2cabf26f8bc",
   ".github/workflows/miroir-gitlab.yml": "bb2464142660104b51bac13ef41b6bae748ee763a0dbeb7c1b13d5b181d8dffe",
   ".github/workflows/pages.yml": "86aff482cea4b7062a4df0fd2bf8f609cb21977b2e0d46448cc70eb2f79ddfe2",
