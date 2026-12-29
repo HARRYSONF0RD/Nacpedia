@@ -137,6 +137,14 @@ def legalite(f):
             f'<p class="legalite-avert">{e(l.get("avertissement"))}</p></div>')
 
 
+def uicn(f):
+    s = f.get("statutUICN")
+    if not s:
+        return ""
+    return (f'<p class="statut-uicn uicn-{e(s["code"].lower())}"><strong>Statut UICN dans la nature :</strong> {e(s["libelle"])} ({e(s["code"])}) '
+            f'<a href="{e(s["lien"])}" target="_blank" rel="noopener noreferrer">Liste rouge UICN</a></p>')
+
+
 def image(chemin, alt, priorite=False):
     jpg = "../" + urllib.parse.quote(chemin)
     avif = jpg[:-4] + ".avif"
@@ -245,6 +253,7 @@ def page_fiche(f, fichier):
     <div class="fiche-entete">
       {alerte}
       {legalite(f)}
+      {uicn(f)}
       {beta}<span class="badge badge-{niveau}">{niveau}</span>
       <h1>{e(f.get("nom"))}</h1>
       <p class="nom-sci-detail">{e(f.get("nomScientifique"))} — {e(f.get("famille"))}</p>

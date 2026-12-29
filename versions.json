@@ -1,4 +1,7 @@
 [
+  {"version": "1.21.0", "date": "2026-12-29", "items": [
+    {"pour": "public", "texte": "Statut UICN sur 242 fiches : on voit si l'espèce est menacée dans la nature, avec le lien vers la Liste rouge. S'il n'est pas évalué ou si nos deux sources se contredisent, rien n'est affiché."}
+  ]},
   {"version": "1.20.0", "date": "2026-12-29", "items": [
     {"pour": "public", "texte": "« Le travail des IA » commence par une ligne d'état : dernière nuit réussie, dernière fiche publiée et ce qui bloque. Elle passe au rouge si aucune nuit n'a réussi depuis 36 heures."},
     {"pour": "public", "texte": "Photos des fiches écrites par les IA : une image avec une marque d'appareil, une signature ou une date incrustée est maintenant refusée. La photo du Badis concernée a été recadrée."}

@@ -1,0 +1,2455 @@
+{
+ "_lisez_moi": "Écrit par scripts/statut_uicn.py, sans IA. gbif = jeu officiel de la Liste rouge UICN (CC BY 4.0, DOI 10.15468/0qnb58).",
+ "statuts": {
+  "acorus-gramineus": {
+   "nom": "Acorus gramineus",
+   "gbif": "NE",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Acorus%20gramineus"
+  },
+  "agalychnis-callidryas": {
+   "nom": "Agalychnis callidryas",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Agalychnis%20callidryas"
+  },
+  "agapornis-fischeri": {
+   "nom": "Agapornis fischeri",
+   "gbif": "NT",
+   "wikidata": "NT",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Agapornis%20fischeri"
+  },
+  "agapornis-roseicollis": {
+   "nom": "Agapornis roseicollis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Agapornis%20roseicollis"
+  },
+  "alternanthera-reineckii": {
+   "nom": "Alternanthera reineckii",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Alternanthera%20reineckii"
+  },
+  "alternanthera-sessilis": {
+   "nom": "Alternanthera sessilis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Alternanthera%20sessilis"
+  },
+  "amandava-amandava": {
+   "nom": "Amandava amandava",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Amandava%20amandava"
+  },
+  "amatitlania-nigrofasciata": {
+   "nom": "Amatitlania nigrofasciata",
+   "gbif": "DD",
+   "wikidata": "DD",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Amatitlania%20nigrofasciata"
+  },
+  "ambystoma-mexicanum": {
+   "nom": "Ambystoma mexicanum",
+   "gbif": "CR",
+   "wikidata": "CR",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ambystoma%20mexicanum"
+  },
+  "ameca-splendens": {
+   "nom": "Ameca splendens",
+   "gbif": "NE",
+   "wikidata": "CR",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ameca%20splendens"
+  },
+  "ancistrus-sp": {
+   "nom": "Ancistrus sp.",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ancistrus%20sp."
+  },
+  "andinoacara-pulcher": {
+   "nom": "Andinoacara pulcher (anciennement Aequidens pulcher)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "anentome-helena": {
+   "nom": "Anentome helena",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Anentome%20helena"
+  },
+  "anodonta-cygnea": {
+   "nom": "Anodonta cygnea",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Anodonta%20cygnea"
+  },
+  "anolis-carolinensis": {
+   "nom": "Anolis carolinensis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Anolis%20carolinensis"
+  },
+  "anomalochromis-thomasi": {
+   "nom": "Anomalochromis thomasi",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Anomalochromis%20thomasi"
+  },
+  "anubias-barteri": {
+   "nom": "Anubias barteri",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Anubias%20barteri"
+  },
+  "aphyocharax-anisitsi": {
+   "nom": "Aphyocharax anisitsi",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Aphyocharax%20anisitsi"
+  },
+  "aphyosemion-australe": {
+   "nom": "Aphyosemion australe",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Aphyosemion%20australe"
+  },
+  "apistogramma-agassizii": {
+   "nom": "Apistogramma agassizii",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Apistogramma%20agassizii"
+  },
+  "apistogramma-borellii": {
+   "nom": "Apistogramma borellii",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Apistogramma%20borellii"
+  },
+  "apistogramma-cacatuoides": {
+   "nom": "Apistogramma cacatuoides",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Apistogramma%20cacatuoides"
+  },
+  "aplocheilus-lineatus": {
+   "nom": "Aplocheilus lineatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Aplocheilus%20lineatus"
+  },
+  "aponogeton-distachyos": {
+   "nom": "Aponogeton distachyos",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Aponogeton%20distachyos"
+  },
+  "aponogeton-madagascariensis": {
+   "nom": "Aponogeton madagascariensis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Aponogeton%20madagascariensis"
+  },
+  "aquarius-cordifolius": {
+   "nom": "Aquarius cordifolius (anciennement Echinodorus cordifolius)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "aquarius-grisebachii": {
+   "nom": "Aquarius grisebachii (anciennement Echinodorus grisebachii)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "aquarius-uruguayensis": {
+   "nom": "Aquarius uruguayensis (anciennement Echinodorus uruguayensis)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "artemia-salina": {
+   "nom": "Artemia salina",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Artemia%20salina"
+  },
+  "astronotus-ocellatus": {
+   "nom": "Astronotus ocellatus",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Astronotus%20ocellatus"
+  },
+  "atya-gabonensis": {
+   "nom": "Atya gabonensis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Atya%20gabonensis"
+  },
+  "atyaephyra-desmarestii": {
+   "nom": "Atyaephyra desmarestii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Atyaephyra%20desmarestii"
+  },
+  "atyopsis-moluccensis": {
+   "nom": "Atyopsis moluccensis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Atyopsis%20moluccensis"
+  },
+  "austropotamobius-pallipes": {
+   "nom": "Austropotamobius pallipes",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Austropotamobius%20pallipes"
+  },
+  "azolla-filiculoides": {
+   "nom": "Azolla filiculoides",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Azolla%20filiculoides"
+  },
+  "bacopa-caroliniana": {
+   "nom": "Bacopa caroliniana",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Bacopa%20caroliniana"
+  },
+  "bacopa-monnieri": {
+   "nom": "Bacopa monnieri",
+   "gbif": "NE",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Bacopa%20monnieri"
+  },
+  "badis-badis": {
+   "nom": "Badis badis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Badis%20badis"
+  },
+  "barbonymus-schwanenfeldii": {
+   "nom": "Barbonymus schwanenfeldii",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Barbonymus%20schwanenfeldii"
+  },
+  "barclaya-longifolia": {
+   "nom": "Barclaya longifolia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Barclaya%20longifolia"
+  },
+  "bario-sanctaefilomenae": {
+   "nom": "Bario sanctaefilomenae (anciennement Moenkhausia sanctaefilomenae)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "betta-imbellis": {
+   "nom": "Betta imbellis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Betta%20imbellis"
+  },
+  "betta-splendens": {
+   "nom": "Betta splendens",
+   "gbif": "VU",
+   "wikidata": "VU",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Betta%20splendens"
+  },
+  "bombina-orientalis": {
+   "nom": "Bombina orientalis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Bombina%20orientalis"
+  },
+  "boraras-brigittae": {
+   "nom": "Boraras brigittae",
+   "gbif": "DD",
+   "wikidata": "DD",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Boraras%20brigittae"
+  },
+  "boraras-maculatus": {
+   "nom": "Boraras maculatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Boraras%20maculatus"
+  },
+  "botia-almorhae": {
+   "nom": "Botia almorhae",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Botia%20almorhae"
+  },
+  "botia-striata": {
+   "nom": "Botia striata",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Botia%20striata"
+  },
+  "cabomba-caroliniana": {
+   "nom": "Cabomba caroliniana",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cabomba%20caroliniana"
+  },
+  "cabomba-furcata": {
+   "nom": "Cabomba furcata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cabomba%20furcata"
+  },
+  "callitriche-stagnalis": {
+   "nom": "Callitriche stagnalis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Callitriche%20stagnalis"
+  },
+  "cambarellus-patzcuarensis": {
+   "nom": "Cambarellus patzcuarensis",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cambarellus%20patzcuarensis"
+  },
+  "cambarellus-shufeldtii": {
+   "nom": "Cambarellus shufeldtii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cambarellus%20shufeldtii"
+  },
+  "carassius-auratus": {
+   "nom": "Carassius auratus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Carassius%20auratus"
+  },
+  "cardisoma-armatum": {
+   "nom": "Cardisoma armatum",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cardisoma%20armatum"
+  },
+  "caridina-cantonensis": {
+   "nom": "Caridina cantonensis",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Caridina%20cantonensis"
+  },
+  "caridina-multidentata": {
+   "nom": "Caridina multidentata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Caridina%20multidentata"
+  },
+  "carinotetraodon-travancoricus": {
+   "nom": "Carinotetraodon travancoricus",
+   "gbif": "VU",
+   "wikidata": "VU",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Carinotetraodon%20travancoricus"
+  },
+  "carnegiella-strigata": {
+   "nom": "Carnegiella strigata",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Carnegiella%20strigata"
+  },
+  "ceratophrys-cranwelli": {
+   "nom": "Ceratophrys cranwelli",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ceratophrys%20cranwelli"
+  },
+  "ceratophyllum-demersum": {
+   "nom": "Ceratophyllum demersum",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ceratophyllum%20demersum"
+  },
+  "ceratophyllum-submersum": {
+   "nom": "Ceratophyllum submersum",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ceratophyllum%20submersum"
+  },
+  "ceratopteris-cornuta": {
+   "nom": "Ceratopteris cornuta",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ceratopteris%20cornuta"
+  },
+  "ceratopteris-thalictroides": {
+   "nom": "Ceratopteris thalictroides",
+   "gbif": "NE",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ceratopteris%20thalictroides"
+  },
+  "chamaeleo-calyptratus": {
+   "nom": "Chamaeleo calyptratus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Chamaeleo%20calyptratus"
+  },
+  "cherax-destructor": {
+   "nom": "Cherax destructor",
+   "gbif": "VU",
+   "wikidata": "VU",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cherax%20destructor"
+  },
+  "cherax-pulcher": {
+   "nom": "Cherax pulcher",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cherax%20pulcher"
+  },
+  "cherax-quadricarinatus": {
+   "nom": "Cherax quadricarinatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cherax%20quadricarinatus"
+  },
+  "chloebia-gouldiae": {
+   "nom": "Chloebia gouldiae (anciennement Erythrura gouldiae)",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Chloebia%20gouldiae%20%28anciennement%20Erythrura%20gouldiae%29"
+  },
+  "chromobotia-macracanthus": {
+   "nom": "Chromobotia macracanthus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Chromobotia%20macracanthus"
+  },
+  "cipangopaludina-chinensis": {
+   "nom": "Cipangopaludina chinensis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cipangopaludina%20chinensis"
+  },
+  "clithon-corona": {
+   "nom": "Clithon corona",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Clithon%20corona"
+  },
+  "clithon-diadema": {
+   "nom": "Clithon diadema",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Clithon%20diadema"
+  },
+  "correlophus-ciliatus": {
+   "nom": "Correlophus ciliatus",
+   "gbif": "VU",
+   "wikidata": "VU",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Correlophus%20ciliatus"
+  },
+  "crinum-calamistratum": {
+   "nom": "Crinum calamistratum",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Crinum%20calamistratum"
+  },
+  "crossocheilus-oblongus": {
+   "nom": "Crossocheilus oblongus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Crossocheilus%20oblongus"
+  },
+  "cryptocoryne-pontederiifolia": {
+   "nom": "Cryptocoryne pontederiifolia",
+   "gbif": "VU",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cryptocoryne%20pontederiifolia"
+  },
+  "cryptocoryne-spiralis": {
+   "nom": "Cryptocoryne spiralis",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cryptocoryne%20spiralis"
+  },
+  "cryptocoryne-wendtii": {
+   "nom": "Cryptocoryne wendtii",
+   "gbif": "NT",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cryptocoryne%20wendtii"
+  },
+  "ctenopoma-acutirostre": {
+   "nom": "Ctenopoma acutirostre",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ctenopoma%20acutirostre"
+  },
+  "cynops-pyrrhogaster": {
+   "nom": "Cynops pyrrhogaster",
+   "gbif": "NT",
+   "wikidata": "NT",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cynops%20pyrrhogaster"
+  },
+  "cyphotilapia-frontosa": {
+   "nom": "Cyphotilapia frontosa",
+   "gbif": "NT",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Cyphotilapia%20frontosa"
+  },
+  "danio-albolineatus": {
+   "nom": "Danio albolineatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Danio%20albolineatus"
+  },
+  "danio-choprae": {
+   "nom": "Danio choprae",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Danio%20choprae"
+  },
+  "danio-margaritatus": {
+   "nom": "Danio margaritatus",
+   "gbif": "DD",
+   "wikidata": "DD",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Danio%20margaritatus"
+  },
+  "danio-rerio": {
+   "nom": "Danio rerio",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Danio%20rerio"
+  },
+  "dendrobates-tinctorius": {
+   "nom": "Dendrobates tinctorius",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Dendrobates%20tinctorius"
+  },
+  "deroplatys-desiccata": {
+   "nom": "Deroplatys desiccata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Deroplatys%20desiccata"
+  },
+  "devario-aequipinnatus": {
+   "nom": "Devario aequipinnatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Devario%20aequipinnatus"
+  },
+  "dryophytes-cinereus": {
+   "nom": "Dryophytes cinereus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Dryophytes%20cinereus"
+  },
+  "dynastes-hercules": {
+   "nom": "Dynastes hercules",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Dynastes%20hercules"
+  },
+  "eleocharis-acicularis": {
+   "nom": "Eleocharis acicularis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Eleocharis%20acicularis"
+  },
+  "eleocharis-parvula": {
+   "nom": "Eleocharis parvula",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Eleocharis%20parvula"
+  },
+  "elodea-canadensis": {
+   "nom": "Elodea canadensis",
+   "gbif": "NE",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Elodea%20canadensis"
+  },
+  "elodea-densa": {
+   "nom": "Elodea densa (anciennement Egeria densa)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "epalzeorhynchos-bicolor": {
+   "nom": "Epalzeorhynchos bicolor",
+   "gbif": "CR",
+   "wikidata": "CR",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Epalzeorhynchos%20bicolor"
+  },
+  "epalzeorhynchos-frenatum": {
+   "nom": "Epalzeorhynchos frenatum",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Epalzeorhynchos%20frenatum"
+  },
+  "epiplatys-annulatus": {
+   "nom": "Epiplatys annulatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Epiplatys%20annulatus"
+  },
+  "erpetoichthys-calabaricus": {
+   "nom": "Erpetoichthys calabaricus",
+   "gbif": "NT",
+   "wikidata": "NT",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Erpetoichthys%20calabaricus"
+  },
+  "eublepharis-macularius": {
+   "nom": "Eublepharis macularius",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Eublepharis%20macularius"
+  },
+  "exodon-paradoxus": {
+   "nom": "Exodon paradoxus",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Exodon%20paradoxus"
+  },
+  "extatosoma-tiaratum": {
+   "nom": "Extatosoma tiaratum",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Extatosoma%20tiaratum"
+  },
+  "faunus-ater": {
+   "nom": "Faunus ater",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Faunus%20ater"
+  },
+  "faxonius-limosus": {
+   "nom": "Faxonius limosus",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Faxonius%20limosus"
+  },
+  "fissidens-fontanus": {
+   "nom": "Fissidens fontanus",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Fissidens%20fontanus"
+  },
+  "fontinalis-antipyretica": {
+   "nom": "Fontinalis antipyretica",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Fontinalis%20antipyretica"
+  },
+  "fundulopanchax-gardneri": {
+   "nom": "Fundulopanchax gardneri",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Fundulopanchax%20gardneri"
+  },
+  "furcifer-pardalis": {
+   "nom": "Furcifer pardalis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Furcifer%20pardalis"
+  },
+  "garra-rufa": {
+   "nom": "Garra rufa",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Garra%20rufa"
+  },
+  "gasteropelecus-sternicla": {
+   "nom": "Gasteropelecus sternicla",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Gasteropelecus%20sternicla"
+  },
+  "gastrodermus-pygmaeus": {
+   "nom": "Gastrodermus pygmaeus (anciennement Corydoras pygmaeus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "gekko-gecko": {
+   "nom": "Gekko gecko",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Gekko%20gecko"
+  },
+  "geopelia-cuneata": {
+   "nom": "Geopelia cuneata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Geopelia%20cuneata"
+  },
+  "geosesarma-dennerle": {
+   "nom": "Geosesarma dennerle",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Geosesarma%20dennerle"
+  },
+  "geosesarma-hagen": {
+   "nom": "Geosesarma hagen",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Geosesarma%20hagen"
+  },
+  "glossolepis-incisus": {
+   "nom": "Glossolepis incisus",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Glossolepis%20incisus"
+  },
+  "glossostigma-elatinoides": {
+   "nom": "Glossostigma elatinoides",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Glossostigma%20elatinoides"
+  },
+  "gnathonemus-petersii": {
+   "nom": "Gnathonemus petersii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Gnathonemus%20petersii"
+  },
+  "gromphadorhina-portentosa": {
+   "nom": "Gromphadorhina portentosa",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Gromphadorhina%20portentosa"
+  },
+  "gymnocorymbus-ternetzi": {
+   "nom": "Gymnocorymbus ternetzi",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Gymnocorymbus%20ternetzi"
+  },
+  "gyrinocheilus-aymonieri": {
+   "nom": "Gyrinocheilus aymonieri",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Gyrinocheilus%20aymonieri"
+  },
+  "halocaridina-rubra": {
+   "nom": "Halocaridina rubra",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Halocaridina%20rubra"
+  },
+  "helanthium-tenellum": {
+   "nom": "Helanthium tenellum",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Helanthium%20tenellum"
+  },
+  "helostoma-temminckii": {
+   "nom": "Helostoma temminckii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Helostoma%20temminckii"
+  },
+  "hemigrammus-erythrozonus": {
+   "nom": "Hemigrammus erythrozonus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hemigrammus%20erythrozonus"
+  },
+  "heros-severus": {
+   "nom": "Heros severus",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Heros%20severus"
+  },
+  "heterandria-formosa": {
+   "nom": "Heterandria formosa",
+   "gbif": "NE",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Heterandria%20formosa"
+  },
+  "heteranthera-reniformis": {
+   "nom": "Heteranthera reniformis",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Heteranthera%20reniformis"
+  },
+  "heteranthera-zosterifolia": {
+   "nom": "Heteranthera zosterifolia",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Heteranthera%20zosterifolia"
+  },
+  "heteropteryx-dilatata": {
+   "nom": "Heteropteryx dilatata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Heteropteryx%20dilatata"
+  },
+  "hoplisoma-habrosum": {
+   "nom": "Hoplisoma habrosum (anciennement Corydoras habrosus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "hoplisoma-julii": {
+   "nom": "Hoplisoma julii (anciennement Corydoras julii)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "hoplisoma-paleatum": {
+   "nom": "Hoplisoma paleatum (anciennement Corydoras paleatus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "hoplisoma-panda": {
+   "nom": "Hoplisoma panda (anciennement Corydoras panda)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "hoplisoma-sterbai": {
+   "nom": "Hoplisoma sterbai (anciennement Corydoras sterbai)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "hydrilla-verticillata": {
+   "nom": "Hydrilla verticillata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hydrilla%20verticillata"
+  },
+  "hydrocharis-laevigata": {
+   "nom": "Hydrocharis laevigata (anciennement Limnobium laevigatum)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "hydrocharis-morsus-ranae": {
+   "nom": "Hydrocharis morsus-ranae",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hydrocharis%20morsus-ranae"
+  },
+  "hydrocotyle-leucocephala": {
+   "nom": "Hydrocotyle leucocephala",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hydrocotyle%20leucocephala"
+  },
+  "hydrocotyle-sibthorpioides": {
+   "nom": "Hydrocotyle sibthorpioides",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hydrocotyle%20sibthorpioides"
+  },
+  "hydrocotyle-tripartita": {
+   "nom": "Hydrocotyle tripartita",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hydrocotyle%20tripartita"
+  },
+  "hydrocotyle-verticillata": {
+   "nom": "Hydrocotyle verticillata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hydrocotyle%20verticillata"
+  },
+  "hygrophila-angustifolia": {
+   "nom": "Hygrophila angustifolia",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hygrophila%20angustifolia"
+  },
+  "hygrophila-corymbosa": {
+   "nom": "Hygrophila corymbosa",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hygrophila%20corymbosa"
+  },
+  "hygrophila-costata": {
+   "nom": "Hygrophila costata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hygrophila%20costata"
+  },
+  "hygrophila-difformis": {
+   "nom": "Hygrophila difformis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hygrophila%20difformis"
+  },
+  "hygrophila-pinnatifida": {
+   "nom": "Hygrophila pinnatifida",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hygrophila%20pinnatifida"
+  },
+  "hygrophila-polysperma": {
+   "nom": "Hygrophila polysperma",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hygrophila%20polysperma"
+  },
+  "hymenopus-coronatus": {
+   "nom": "Hymenopus coronatus",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hymenopus%20coronatus"
+  },
+  "hyphessobrycon-amandae": {
+   "nom": "Hyphessobrycon amandae",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hyphessobrycon%20amandae"
+  },
+  "hyphessobrycon-flammeus": {
+   "nom": "Hyphessobrycon flammeus",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hyphessobrycon%20flammeus"
+  },
+  "hyphessobrycon-herbertaxelrodi": {
+   "nom": "Hyphessobrycon herbertaxelrodi",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hyphessobrycon%20herbertaxelrodi"
+  },
+  "hyphessobrycon-pulchripinnis": {
+   "nom": "Hyphessobrycon pulchripinnis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Hyphessobrycon%20pulchripinnis"
+  },
+  "inpaichthys-kerri": {
+   "nom": "Inpaichthys kerri",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Inpaichthys%20kerri"
+  },
+  "intellagama-lesueurii": {
+   "nom": "Intellagama lesueurii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Intellagama%20lesueurii"
+  },
+  "julidochromis-ornatus": {
+   "nom": "Julidochromis ornatus",
+   "gbif": "NT",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Julidochromis%20ornatus"
+  },
+  "kryptopterus-vitreolus": {
+   "nom": "Kryptopterus vitreolus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Kryptopterus%20vitreolus"
+  },
+  "labeotropheus-trewavasae": {
+   "nom": "Labeotropheus trewavasae",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Labeotropheus%20trewavasae"
+  },
+  "labidochromis-caeruleus": {
+   "nom": "Labidochromis caeruleus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Labidochromis%20caeruleus"
+  },
+  "lagarosiphon-major": {
+   "nom": "Lagarosiphon major",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lagarosiphon%20major"
+  },
+  "lagenandra-meeboldii": {
+   "nom": "Lagenandra meeboldii",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lagenandra%20meeboldii"
+  },
+  "lemna-minor": {
+   "nom": "Lemna minor",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lemna%20minor"
+  },
+  "lemna-trisulca": {
+   "nom": "Lemna trisulca",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lemna%20trisulca"
+  },
+  "leptochilus-pteropus": {
+   "nom": "Leptochilus pteropus (anciennement Microsorum pteropus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "leptodictyum-riparium": {
+   "nom": "Leptodictyum riparium",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Leptodictyum%20riparium"
+  },
+  "lilaeopsis-brasiliensis": {
+   "nom": "Lilaeopsis brasiliensis",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lilaeopsis%20brasiliensis"
+  },
+  "limia-nigrofasciata": {
+   "nom": "Limia nigrofasciata",
+   "gbif": "CR",
+   "wikidata": "CR",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Limia%20nigrofasciata"
+  },
+  "limnophila-aromatica": {
+   "nom": "Limnophila aromatica",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Limnophila%20aromatica"
+  },
+  "limnophila-sessiliflora": {
+   "nom": "Limnophila sessiliflora",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Limnophila%20sessiliflora"
+  },
+  "limnopilos-naiyanetri": {
+   "nom": "Limnopilos naiyanetri",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Limnopilos%20naiyanetri"
+  },
+  "lindernia-rotundifolia": {
+   "nom": "Lindernia rotundifolia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lindernia%20rotundifolia"
+  },
+  "litoria-caerulea": {
+   "nom": "Litoria caerulea",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Litoria%20caerulea"
+  },
+  "lobelia-cardinalis": {
+   "nom": "Lobelia cardinalis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lobelia%20cardinalis"
+  },
+  "lonchura-striata-domestica": {
+   "nom": "Lonchura striata domestica",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "ludwigia-arcuata": {
+   "nom": "Ludwigia arcuata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ludwigia%20arcuata"
+  },
+  "ludwigia-ovalis": {
+   "nom": "Ludwigia ovalis",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ludwigia%20ovalis"
+  },
+  "ludwigia-palustris": {
+   "nom": "Ludwigia palustris",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ludwigia%20palustris"
+  },
+  "ludwigia-repens": {
+   "nom": "Ludwigia repens",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ludwigia%20repens"
+  },
+  "lymnaea-stagnalis": {
+   "nom": "Lymnaea stagnalis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lymnaea%20stagnalis"
+  },
+  "lysimachia-nummularia": {
+   "nom": "Lysimachia nummularia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Lysimachia%20nummularia"
+  },
+  "macrobrachium-carcinus": {
+   "nom": "Macrobrachium carcinus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Macrobrachium%20carcinus"
+  },
+  "macrobrachium-rosenbergii": {
+   "nom": "Macrobrachium rosenbergii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Macrobrachium%20rosenbergii"
+  },
+  "macropodus-opercularis": {
+   "nom": "Macropodus opercularis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Macropodus%20opercularis"
+  },
+  "makunaima-pittieri": {
+   "nom": "Makunaima pittieri (anciennement Moenkhausia pittieri)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "marisa-cornuarietis": {
+   "nom": "Marisa cornuarietis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Marisa%20cornuarietis"
+  },
+  "marsilea-crenata": {
+   "nom": "Marsilea crenata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Marsilea%20crenata"
+  },
+  "marsilea-hirsuta": {
+   "nom": "Marsilea hirsuta",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Marsilea%20hirsuta"
+  },
+  "marsilea-quadrifolia": {
+   "nom": "Marsilea quadrifolia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Marsilea%20quadrifolia"
+  },
+  "mastacembelus-erythrotaenia": {
+   "nom": "Mastacembelus erythrotaenia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Mastacembelus%20erythrotaenia"
+  },
+  "mayaca-fluviatilis": {
+   "nom": "Mayaca fluviatilis",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Mayaca%20fluviatilis"
+  },
+  "mayaca-sellowiana": {
+   "nom": "Mayaca sellowiana",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Mayaca%20sellowiana"
+  },
+  "maylandia-zebra": {
+   "nom": "Maylandia zebra",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Maylandia%20zebra"
+  },
+  "medauroidea-extradentata": {
+   "nom": "Medauroidea extradentata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Medauroidea%20extradentata"
+  },
+  "megalamphodus-bentosi": {
+   "nom": "Megalamphodus bentosi (anciennement Hyphessobrycon bentosi)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "megalamphodus-eques": {
+   "nom": "Megalamphodus eques (anciennement Hyphessobrycon eques)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "megalamphodus-erythrostigma": {
+   "nom": "Megalamphodus erythrostigma (anciennement Hyphessobrycon erythrostigma)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "megalamphodus-megalopterus": {
+   "nom": "Megalamphodus megalopterus (anciennement Hyphessobrycon megalopterus)",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Megalamphodus%20megalopterus%20%28anciennement%20Hyphessobrycon%20megalopterus%29"
+  },
+  "melanoides-tuberculata": {
+   "nom": "Melanoides tuberculata",
+   "gbif": "NE",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Melanoides%20tuberculata"
+  },
+  "melanotaenia-boesemani": {
+   "nom": "Melanotaenia boesemani",
+   "gbif": "EN",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Melanotaenia%20boesemani"
+  },
+  "melanotaenia-praecox": {
+   "nom": "Melanotaenia praecox",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Melanotaenia%20praecox"
+  },
+  "melanotaenia-splendida": {
+   "nom": "Melanotaenia splendida",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Melanotaenia%20splendida"
+  },
+  "melopsittacus-undulatus": {
+   "nom": "Melopsittacus undulatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Melopsittacus%20undulatus"
+  },
+  "mesocricetus-auratus": {
+   "nom": "Mesocricetus auratus",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Mesocricetus%20auratus"
+  },
+  "messor-barbarus": {
+   "nom": "Messor barbarus",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Messor%20barbarus"
+  },
+  "micranthemum-callitrichoides": {
+   "nom": "Micranthemum callitrichoides",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Micranthemum%20callitrichoides"
+  },
+  "mikrogeophagus-altispinosus": {
+   "nom": "Mikrogeophagus altispinosus",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Mikrogeophagus%20altispinosus"
+  },
+  "mikrogeophagus-ramirezi": {
+   "nom": "Mikrogeophagus ramirezi",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Mikrogeophagus%20ramirezi"
+  },
+  "monochoria-vaginalis": {
+   "nom": "Monochoria vaginalis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Monochoria%20vaginalis"
+  },
+  "myriophyllum-aquaticum": {
+   "nom": "Myriophyllum aquaticum",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Myriophyllum%20aquaticum"
+  },
+  "najas-guadalupensis": {
+   "nom": "Najas guadalupensis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Najas%20guadalupensis"
+  },
+  "nannacara-anomala": {
+   "nom": "Nannacara anomala",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nannacara%20anomala"
+  },
+  "nannostomus-marginatus": {
+   "nom": "Nannostomus marginatus",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nannostomus%20marginatus"
+  },
+  "nematobrycon-palmeri": {
+   "nom": "Nematobrycon palmeri",
+   "gbif": "DD",
+   "wikidata": "DD",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nematobrycon%20palmeri"
+  },
+  "neocaridina-davidi": {
+   "nom": "Neocaridina davidi",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neocaridina%20davidi"
+  },
+  "neocaridina-denticulata": {
+   "nom": "Neocaridina denticulata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neocaridina%20denticulata"
+  },
+  "neocaridina-palmata": {
+   "nom": "Neocaridina palmata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neocaridina%20palmata"
+  },
+  "neolamprologus-brichardi": {
+   "nom": "Neolamprologus brichardi",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neolamprologus%20brichardi"
+  },
+  "neolamprologus-leleupi": {
+   "nom": "Neolamprologus leleupi",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neolamprologus%20leleupi"
+  },
+  "neolamprologus-multifasciatus": {
+   "nom": "Neolamprologus multifasciatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neolamprologus%20multifasciatus"
+  },
+  "neophema-pulchella": {
+   "nom": "Neophema pulchella",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neophema%20pulchella"
+  },
+  "neopsephotus-bourkii": {
+   "nom": "Neopsephotus bourkii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neopsephotus%20bourkii"
+  },
+  "neritina-pulligera": {
+   "nom": "Neritina pulligera",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Neritina%20pulligera"
+  },
+  "nuphar-lutea": {
+   "nom": "Nuphar lutea",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nuphar%20lutea"
+  },
+  "nymphaea-alba": {
+   "nom": "Nymphaea alba",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nymphaea%20alba"
+  },
+  "nymphaea-lotus": {
+   "nom": "Nymphaea lotus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nymphaea%20lotus"
+  },
+  "nymphaea-nouchali": {
+   "nom": "Nymphaea nouchali",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nymphaea%20nouchali"
+  },
+  "nymphicus-hollandicus": {
+   "nom": "Nymphicus hollandicus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nymphicus%20hollandicus"
+  },
+  "nymphoides-aquatica": {
+   "nom": "Nymphoides aquatica",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nymphoides%20aquatica"
+  },
+  "nymphoides-hydrophylla": {
+   "nom": "Nymphoides hydrophylla",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Nymphoides%20hydrophylla"
+  },
+  "osteogaster-aenea": {
+   "nom": "Osteogaster aenea (anciennement Corydoras aeneus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "otocinclus-vittatus": {
+   "nom": "Otocinclus vittatus",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Otocinclus%20vittatus"
+  },
+  "pachnoda-marginata": {
+   "nom": "Pachnoda marginata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pachnoda%20marginata"
+  },
+  "pacifastacus-leniusculus": {
+   "nom": "Pacifastacus leniusculus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pacifastacus%20leniusculus"
+  },
+  "palaemon-paludosus": {
+   "nom": "Palaemon paludosus (anciennement Palaemonetes paludosus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "pangio-kuhlii": {
+   "nom": "Pangio kuhlii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pangio%20kuhlii"
+  },
+  "pantodon-buchholzi": {
+   "nom": "Pantodon buchholzi",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pantodon%20buchholzi"
+  },
+  "paracheirodon-axelrodi": {
+   "nom": "Paracheirodon axelrodi",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Paracheirodon%20axelrodi"
+  },
+  "paracheirodon-innesi": {
+   "nom": "Paracheirodon innesi",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Paracheirodon%20innesi"
+  },
+  "paracheirodon-simulans": {
+   "nom": "Paracheirodon simulans",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Paracheirodon%20simulans"
+  },
+  "parambassis-ranga": {
+   "nom": "Parambassis ranga",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Parambassis%20ranga"
+  },
+  "pelvicachromis-pulcher": {
+   "nom": "Pelvicachromis pulcher",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pelvicachromis%20pulcher"
+  },
+  "pethia-conchonius": {
+   "nom": "Pethia conchonius",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pethia%20conchonius"
+  },
+  "pethia-padamya": {
+   "nom": "Pethia padamya",
+   "gbif": "DD",
+   "wikidata": "DD",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pethia%20padamya"
+  },
+  "petitella-bleheri": {
+   "nom": "Petitella bleheri (anciennement Hemigrammus bleheri)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "petitella-rhodostoma": {
+   "nom": "Petitella rhodostoma (anciennement Hemigrammus rhodostomus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "phelsuma-grandis": {
+   "nom": "Phelsuma grandis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Phelsuma%20grandis"
+  },
+  "phenacogrammus-interruptus": {
+   "nom": "Phenacogrammus interruptus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Phenacogrammus%20interruptus"
+  },
+  "phyllanthus-fluitans": {
+   "nom": "Phyllanthus fluitans",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Phyllanthus%20fluitans"
+  },
+  "phyllium-philippinicum": {
+   "nom": "Phyllium philippinicum",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Phyllium%20philippinicum"
+  },
+  "physella-acuta": {
+   "nom": "Physella acuta",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Physella%20acuta"
+  },
+  "pistia-stratiotes": {
+   "nom": "Pistia stratiotes",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pistia%20stratiotes"
+  },
+  "planorbarius-corneus": {
+   "nom": "Planorbarius corneus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Planorbarius%20corneus"
+  },
+  "planorbella-duryi": {
+   "nom": "Planorbella duryi",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Planorbella%20duryi"
+  },
+  "platycercus-eximius": {
+   "nom": "Platycercus eximius",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Platycercus%20eximius"
+  },
+  "platydoras-armatulus": {
+   "nom": "Platydoras armatulus",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Platydoras%20armatulus"
+  },
+  "pleurodeles-waltl": {
+   "nom": "Pleurodeles waltl",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pleurodeles%20waltl"
+  },
+  "poecilia-latipinna": {
+   "nom": "Poecilia latipinna",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Poecilia%20latipinna"
+  },
+  "poecilia-reticulata": {
+   "nom": "Poecilia reticulata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Poecilia%20reticulata"
+  },
+  "poecilia-sphenops": {
+   "nom": "Poecilia sphenops",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Poecilia%20sphenops"
+  },
+  "poecilia-wingei": {
+   "nom": "Poecilia wingei",
+   "gbif": "EN",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Poecilia%20wingei"
+  },
+  "pogona-vitticeps": {
+   "nom": "Pogona vitticeps",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pogona%20vitticeps"
+  },
+  "pogostemon-deccanensis": {
+   "nom": "Pogostemon deccanensis",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pogostemon%20deccanensis"
+  },
+  "pogostemon-helferi": {
+   "nom": "Pogostemon helferi",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pogostemon%20helferi"
+  },
+  "pogostemon-stellatus": {
+   "nom": "Pogostemon stellatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pogostemon%20stellatus"
+  },
+  "poicephalus-senegalus": {
+   "nom": "Poicephalus senegalus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Poicephalus%20senegalus"
+  },
+  "polypterus-senegalus": {
+   "nom": "Polypterus senegalus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Polypterus%20senegalus"
+  },
+  "pomacea-canaliculata": {
+   "nom": "Pomacea canaliculata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pomacea%20canaliculata"
+  },
+  "pomacea-diffusa": {
+   "nom": "Pomacea diffusa",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pomacea%20diffusa"
+  },
+  "pontastacus-leptodactylus": {
+   "nom": "Pontastacus leptodactylus (anciennement Astacus leptodactylus)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "pontederia-cordata": {
+   "nom": "Pontederia cordata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pontederia%20cordata"
+  },
+  "pontederia-crassipes": {
+   "nom": "Pontederia crassipes (anciennement Eichhornia crassipes)",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pontederia%20crassipes%20%28anciennement%20Eichhornia%20crassipes%29"
+  },
+  "potamogeton-crispus": {
+   "nom": "Potamogeton crispus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Potamogeton%20crispus"
+  },
+  "potamon-fluviatile": {
+   "nom": "Potamon fluviatile",
+   "gbif": "NT",
+   "wikidata": "NT",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Potamon%20fluviatile"
+  },
+  "pristella-maxillaris": {
+   "nom": "Pristella maxillaris",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pristella%20maxillaris"
+  },
+  "procambarus-alleni": {
+   "nom": "Procambarus alleni",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Procambarus%20alleni"
+  },
+  "procambarus-clarkii": {
+   "nom": "Procambarus clarkii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Procambarus%20clarkii"
+  },
+  "procambarus-virginalis": {
+   "nom": "Procambarus virginalis",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Procambarus%20virginalis"
+  },
+  "proserpinaca-palustris": {
+   "nom": "Proserpinaca palustris",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Proserpinaca%20palustris"
+  },
+  "psittacula-krameri": {
+   "nom": "Psittacula krameri",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Psittacula%20krameri"
+  },
+  "psittacus-erithacus": {
+   "nom": "Psittacus erithacus",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Psittacus%20erithacus"
+  },
+  "pterophyllum-altum": {
+   "nom": "Pterophyllum altum",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pterophyllum%20altum"
+  },
+  "pterophyllum-scalare": {
+   "nom": "Pterophyllum scalare",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pterophyllum%20scalare"
+  },
+  "puntigrus-tetrazona": {
+   "nom": "Puntigrus tetrazona",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Puntigrus%20tetrazona"
+  },
+  "pyrrhura-molinae": {
+   "nom": "Pyrrhura molinae",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pyrrhura%20molinae"
+  },
+  "pyxicephalus-adspersus": {
+   "nom": "Pyxicephalus adspersus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Pyxicephalus%20adspersus"
+  },
+  "radix-auricularia": {
+   "nom": "Radix auricularia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Radix%20auricularia"
+  },
+  "rhodeus-amarus": {
+   "nom": "Rhodeus amarus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Rhodeus%20amarus"
+  },
+  "riccardia-chamedryfolia": {
+   "nom": "Riccardia chamedryfolia",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Riccardia%20chamedryfolia"
+  },
+  "riccia-fluitans": {
+   "nom": "Riccia fluitans",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Riccia%20fluitans"
+  },
+  "ricciocarpos-natans": {
+   "nom": "Ricciocarpos natans",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Ricciocarpos%20natans"
+  },
+  "rocio-octofasciata": {
+   "nom": "Rocio octofasciata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Rocio%20octofasciata"
+  },
+  "rohanella-titteya": {
+   "nom": "Rohanella titteya (anciennement Puntius titteya)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "rotala-indica": {
+   "nom": "Rotala indica",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Rotala%20indica"
+  },
+  "rotala-macrandra": {
+   "nom": "Rotala macrandra",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Rotala%20macrandra"
+  },
+  "rotala-ramosior": {
+   "nom": "Rotala ramosior",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Rotala%20ramosior"
+  },
+  "rotala-rotundifolia": {
+   "nom": "Rotala rotundifolia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Rotala%20rotundifolia"
+  },
+  "sagittaria-graminea": {
+   "nom": "Sagittaria graminea",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Sagittaria%20graminea"
+  },
+  "sagittaria-latifolia": {
+   "nom": "Sagittaria latifolia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Sagittaria%20latifolia"
+  },
+  "sagittaria-platyphylla": {
+   "nom": "Sagittaria platyphylla",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Sagittaria%20platyphylla"
+  },
+  "sagittaria-sagittifolia": {
+   "nom": "Sagittaria sagittifolia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Sagittaria%20sagittifolia"
+  },
+  "sagittaria-subulata": {
+   "nom": "Sagittaria subulata",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Sagittaria%20subulata"
+  },
+  "sahyadria-denisonii": {
+   "nom": "Sahyadria denisonii (anciennement Puntius denisonii)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "salvinia-auriculata": {
+   "nom": "Salvinia auriculata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Salvinia%20auriculata"
+  },
+  "salvinia-minima": {
+   "nom": "Salvinia minima",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Salvinia%20minima"
+  },
+  "salvinia-natans": {
+   "nom": "Salvinia natans",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Salvinia%20natans"
+  },
+  "septaria-porcellana": {
+   "nom": "Septaria porcellana",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Septaria%20porcellana"
+  },
+  "sewellia-lineolata": {
+   "nom": "Sewellia lineolata",
+   "gbif": "VU",
+   "wikidata": "VU",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Sewellia%20lineolata"
+  },
+  "spirodela-polyrhiza": {
+   "nom": "Spirodela polyrhiza",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Spirodela%20polyrhiza"
+  },
+  "stratiotes-aloides": {
+   "nom": "Stratiotes aloides",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Stratiotes%20aloides"
+  },
+  "streptopelia-roseogrisea": {
+   "nom": "Streptopelia roseogrisea (forme domestique)",
+   "gbif": "LC",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Streptopelia%20roseogrisea%20%28forme%20domestique%29"
+  },
+  "symphysodon-aequifasciatus": {
+   "nom": "Symphysodon aequifasciatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Symphysodon%20aequifasciatus"
+  },
+  "synodontis-multipunctatus": {
+   "nom": "Synodontis multipunctatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Synodontis%20multipunctatus"
+  },
+  "synodontis-nigriventris": {
+   "nom": "Synodontis nigriventris",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Synodontis%20nigriventris"
+  },
+  "synoicus-chinensis": {
+   "nom": "Synoicus chinensis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Synoicus%20chinensis"
+  },
+  "taeniopygia-castanotis": {
+   "nom": "Taeniopygia castanotis (anciennement Taeniopygia guttata castanotis)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "tanichthys-albonubes": {
+   "nom": "Tanichthys albonubes",
+   "gbif": "DD",
+   "wikidata": "DD",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Tanichthys%20albonubes"
+  },
+  "tateurndina-ocellicauda": {
+   "nom": "Tateurndina ocellicauda",
+   "gbif": "VU",
+   "wikidata": "VU",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Tateurndina%20ocellicauda"
+  },
+  "thayeria-boehlkei": {
+   "nom": "Thayeria boehlkei",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Thayeria%20boehlkei"
+  },
+  "theodoxus-fluviatilis": {
+   "nom": "Theodoxus fluviatilis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Theodoxus%20fluviatilis"
+  },
+  "thorichthys-meeki": {
+   "nom": "Thorichthys meeki",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Thorichthys%20meeki"
+  },
+  "tiliqua-scincoides": {
+   "nom": "Tiliqua scincoides",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Tiliqua%20scincoides"
+  },
+  "trichogaster-chuna": {
+   "nom": "Trichogaster chuna",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trichogaster%20chuna"
+  },
+  "trichogaster-fasciata": {
+   "nom": "Trichogaster fasciata",
+   "gbif": "NE",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trichogaster%20fasciata"
+  },
+  "trichogaster-lalius": {
+   "nom": "Trichogaster lalius",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trichogaster%20lalius"
+  },
+  "trichopodus-leerii": {
+   "nom": "Trichopodus leerii",
+   "gbif": "NT",
+   "wikidata": "NT",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trichopodus%20leerii"
+  },
+  "trichopodus-trichopterus": {
+   "nom": "Trichopodus trichopterus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trichopodus%20trichopterus"
+  },
+  "trichopsis-pumila": {
+   "nom": "Trichopsis pumila",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trichopsis%20pumila"
+  },
+  "trichopsis-vittata": {
+   "nom": "Trichopsis vittata",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trichopsis%20vittata"
+  },
+  "trigonostigma-espei": {
+   "nom": "Trigonostigma espei",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trigonostigma%20espei"
+  },
+  "trigonostigma-heteromorpha": {
+   "nom": "Trigonostigma heteromorpha",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Trigonostigma%20heteromorpha"
+  },
+  "triops-cancriformis": {
+   "nom": "Triops cancriformis",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Triops%20cancriformis"
+  },
+  "triops-longicaudatus": {
+   "nom": "Triops longicaudatus",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Triops%20longicaudatus"
+  },
+  "tylomelania-towutensis": {
+   "nom": "Tylomelania towutensis",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Tylomelania%20towutensis"
+  },
+  "underwoodisaurus-milii": {
+   "nom": "Underwoodisaurus milii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Underwoodisaurus%20milii"
+  },
+  "utricularia-gibba": {
+   "nom": "Utricularia gibba",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Utricularia%20gibba"
+  },
+  "utricularia-graminifolia": {
+   "nom": "Utricularia graminifolia",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Utricularia%20graminifolia"
+  },
+  "utricularia-vulgaris": {
+   "nom": "Utricularia vulgaris",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Utricularia%20vulgaris"
+  },
+  "vallisneria-americana": {
+   "nom": "Vallisneria americana",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Vallisneria%20americana"
+  },
+  "vallisneria-nana": {
+   "nom": "Vallisneria nana",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Vallisneria%20nana"
+  },
+  "vallisneria-spiralis": {
+   "nom": "Vallisneria spiralis",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Vallisneria%20spiralis"
+  },
+  "vesicularia-dubyana": {
+   "nom": "Vesicularia dubyana",
+   "gbif": "NE",
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Vesicularia%20dubyana"
+  },
+  "vittina-natalensis": {
+   "nom": "Vittina natalensis (anciennement Neritina natalensis)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "vittina-turrita": {
+   "nom": "Vittina turrita (anciennement Neritina turrita)",
+   "gbif": null,
+   "wikidata": null,
+   "verifie_le": "2026-12-29",
+   "lien": null
+  },
+  "viviparus-contectus": {
+   "nom": "Viviparus contectus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Viviparus%20contectus"
+  },
+  "viviparus-viviparus": {
+   "nom": "Viviparus viviparus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Viviparus%20viviparus"
+  },
+  "wolffia-arrhiza": {
+   "nom": "Wolffia arrhiza",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Wolffia%20arrhiza"
+  },
+  "xenotoca-eiseni": {
+   "nom": "Xenotoca eiseni",
+   "gbif": "EN",
+   "wikidata": "EN",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Xenotoca%20eiseni"
+  },
+  "xiphophorus-hellerii": {
+   "nom": "Xiphophorus hellerii",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Xiphophorus%20hellerii"
+  },
+  "xiphophorus-maculatus": {
+   "nom": "Xiphophorus maculatus",
+   "gbif": "DD",
+   "wikidata": "DD",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Xiphophorus%20maculatus"
+  },
+  "xiphophorus-variatus": {
+   "nom": "Xiphophorus variatus",
+   "gbif": "LC",
+   "wikidata": "LC",
+   "verifie_le": "2026-12-29",
+   "lien": "https://www.iucnredlist.org/search?query=Xiphophorus%20variatus"
+  }
+ }
+}

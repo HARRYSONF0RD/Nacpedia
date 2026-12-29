@@ -73,8 +73,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          python scripts/statut_uicn.py maj 20 || true  # statuts UICN, sans IA : nouvelles fiches puis les plus anciennes
           python outils/journal_nuits.py
-          git add site/journal-nuits.json site/journal-actions.json site/journal-flux.json README.md
+          git add data/statuts-uicn.json site/journal-nuits.json site/journal-actions.json site/journal-flux.json README.md
           if git diff --cached --quiet; then echo "Journal inchangé"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Journal public des nuits ($(date -u +%Y-%m-%d))"

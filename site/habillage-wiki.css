@@ -237,4 +237,6 @@ h1 { color: var(--color-text); font-weight: 600; letter-spacing: -.025em; justif
 .legalite ul { margin: 0; padding-left: 18px; }
 .legalite li { margin: 4px 0; }
 .legalite .legal-interdit { color: var(--color-danger-text); }
+.statut-uicn { margin: 0 0 18px; padding: 10px 16px; background: var(--color-surface-alt); border-left: 4px solid var(--color-primary); text-align: left; }
+.statut-uicn.uicn-vu, .statut-uicn.uicn-en, .statut-uicn.uicn-cr, .statut-uicn.uicn-ew, .statut-uicn.uicn-ex { border-left-color: var(--color-danger-text); }
 .legalite-avert { margin: 8px 0 0; font-size: .85rem; opacity: .8; }

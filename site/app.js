@@ -73,6 +73,13 @@ function rendreLegalite(fiche) {
   return `<div class="legalite" role="note"><h2 class="legalite-titre">⚖️ Statut légal en Europe</h2><ul>${restr}<li class="legal-ok"><strong>Légal :</strong> ${l.ailleurs}</li><li class="legal-capture"><strong>Capture :</strong> ${l.capture}</li></ul><p class="legalite-avert">${l.avertissement}</p></div>`;
 }
 
+// Statut de conservation dans la nature (Liste rouge UICN), ajouté à la construction par scripts/statut_uicn.py.
+function rendreUICN(fiche) {
+  const s = fiche.statutUICN;
+  if (!s) return '';
+  return `<p class="statut-uicn uicn-${s.code.toLowerCase()}"><strong>Statut UICN dans la nature :</strong> ${s.libelle} (${s.code}) <a href="${s.lien}" target="_blank" rel="noopener noreferrer">Liste rouge UICN</a></p>`;
+}
+
 // Bas de fiche : crédits des 3 photos (principale, gauche, droite) puis les sources d'informations.
 function rendreSources(fiche) {
   const { photo, informations = [] } = fiche.sources || {};
@@ -452,6 +459,7 @@ Promise.all([...(window.SOURCES_DONNEES || ['donnees/poisson.json', 'donnees/pla
         <div class="fiche-entete">
           ${fiche.alerteUE ? `<p class="alerte-ue" role="alert">${ICONES['⚠️']}<span><strong>Statut légal — Union européenne :</strong> ${fiche.alerteUE}</span></p>` : ''}
           ${rendreLegalite(fiche)}
+          ${rendreUICN(fiche)}
           ${fiche.acces === 'beta' ? '<span class="badge-beta badge-beta-fiche" title="Fiche en version bêta">Bêta</span> ' : ''}<span class="badge badge-${fiche.niveauDifficulte}">${fiche.niveauDifficulte}</span>
           <h1>${fiche.nom}</h1>
           <p class="nom-sci-detail">${fiche.nomScientifique} — ${fiche.famille}</p>

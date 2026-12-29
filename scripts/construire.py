@@ -20,6 +20,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import images_avif  # noqa: E402
+import statut_uicn  # noqa: E402
 import pages_statiques  # noqa: E402
 
 SITE = RACINE / "site"
@@ -79,10 +80,12 @@ def main():
                     raise SystemExit(f"Photo introuvable : site/images/{nom}")
                 versions[nom] = hashlib.md5(src.read_bytes() + SEL).hexdigest()[:8]
     fiches = {}
+    statuts = statut_uicn.charger()
     principales = set()
     for n, texte in brut.items():
         texte = motif.sub(lambda m: f'"photos/{m.group(1)}.v{versions[m.group(1) + ".jpg"]}.jpg"', texte)
         fiches[n] = json.loads(texte)
+        statut_uicn.completer(fiches[n], statuts)
         ecrire_json(PUBLIC / "donnees" / f"{n}.json", fiches[n])
         for f in fiches[n]:
             if f.get("image"):
