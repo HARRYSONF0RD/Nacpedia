@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T14:11:40+00:00",
+ "genere_le": "2026-12-29T14:45:13+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -8,10 +8,12 @@
   ],
   "Autres outils": [
    "outils/atelier.py",
+   "outils/banc.py",
    "outils/briques.py",
    "outils/effectif.py",
    "outils/entretien.py",
    "outils/forge.py",
+   "outils/journal_refus.py",
    "outils/liste_ue.py",
    "outils/repetition.py",
    "outils/reverification.py",
@@ -40,6 +42,7 @@
   ],
   "Flux automatiques (GitHub)": [
    ".github/workflows/affichage.yml",
+   ".github/workflows/banc.yml",
    ".github/workflows/coffre-fort.yml",
    ".github/workflows/compte-rendu.yml",
    ".github/workflows/filtre.yml",
@@ -130,6 +133,20 @@
     "scripts/images_avif.py"
    ],
    "empreinte": "fcfb8049d0cf",
+   "utilise_par": []
+  },
+  ".github/workflows/banc.yml": {
+   "id": ".github/workflows/banc.yml",
+   "type": "flux",
+   "bloc": "Flux automatiques (GitHub)",
+   "role": "Banc de la vérificatrice",
+   "lignes": 45,
+   "depend_de": [
+    "outils/banc.py",
+    "outils/etat_travail.sh",
+    "outils/igph.py"
+   ],
+   "empreinte": "0f26f2f3e518",
    "utilise_par": []
   },
   ".github/workflows/coffre-fort.yml": {
@@ -309,6 +326,7 @@
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
+    "tests/test_banc.py",
     "tests/test_competences.py",
     "tests/test_decideurs.py",
     "tests/test_photos.py",
@@ -319,6 +337,7 @@
    "utilise_par": [
     "outils/agents.py",
     "outils/amendements.py",
+    "outils/banc.py",
     "outils/chaine_code.py",
     "outils/chaine_fiche.py",
     "outils/coherence.py",
@@ -463,6 +482,27 @@
    ],
    "utilise_par": []
   },
+  "outils/banc.py": {
+   "id": "outils/banc.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Banc d'essai d'ALÉTHEIA, la vérificatrice (2026-12-29, discussion des trois Claude).",
+   "lignes": 145,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/controleurs.py",
+    "outils/journal_refus.py",
+    "outils/moteur.py"
+   ],
+   "agents": [],
+   "empreinte": "aa31bdf57239",
+   "tests": [
+    "tests/test_banc.py"
+   ],
+   "utilise_par": [
+    ".github/workflows/banc.yml"
+   ]
+  },
   "outils/briques.py": {
    "id": "outils/briques.py",
    "type": "module",
@@ -533,7 +573,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
-   "lignes": 1462,
+   "lignes": 1484,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -541,6 +581,7 @@
     "outils/briques.py",
     "outils/controleurs.py",
     "outils/igph.py",
+    "outils/journal_refus.py",
     "outils/liste_ue.py",
     "outils/photographe.py",
     "outils/photos.py",
@@ -549,7 +590,7 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "70e61db581f6",
+   "empreinte": "c9d0a9040409",
    "tests": [
     "tests/test_anticipation.py",
     "tests/test_chaine_fiche.py",
@@ -670,6 +711,7 @@
    ],
    "utilise_par": [
     "outils/anticipation.py",
+    "outils/banc.py",
     "outils/chaine_fiche.py",
     "outils/entretien.py",
     "outils/repetition.py",
@@ -890,7 +932,7 @@
     "outils/amendements.py"
    ],
    "agents": [],
-   "empreinte": "ae64971dba68",
+   "empreinte": "e1fe72b5c874",
    "tests": [
     "tests/test_chaine_fiche.py",
     "tests/test_com.py",
@@ -924,6 +966,7 @@
     "outils/session.py",
     "outils/sources.py",
     "outils/taches.py",
+    ".github/workflows/banc.yml",
     ".github/workflows/coffre-fort.yml",
     ".github/workflows/pages.yml",
     ".github/workflows/session-nuit.yml",
@@ -985,6 +1028,20 @@
    "utilise_par": [
     ".github/workflows/session-nuit.yml",
     ".github/workflows/vote-sources.yml"
+   ]
+  },
+  "outils/journal_refus.py": {
+   "id": "outils/journal_refus.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Journal complet des refus (2026-12-29, discussion des trois Claude) : il OBSERVE la chaîne et ne change aucun résultat.",
+   "lignes": 116,
+   "depend_de": [],
+   "agents": [],
+   "empreinte": "a7a125396b51",
+   "utilise_par": [
+    "outils/banc.py",
+    "outils/chaine_fiche.py"
    ]
   },
   "outils/langue.py": {
@@ -1050,6 +1107,7 @@
    "utilise_par": [
     "outils/agent.py",
     "outils/anticipation.py",
+    "outils/banc.py",
     "outils/repetition.py",
     "outils/session.py",
     "outils/taches.py",
@@ -2249,6 +2307,7 @@
   "outils/anticipation.py",
   "outils/apis.py",
   "outils/atelier.py",
+  "outils/banc.py",
   "outils/briques.py",
   "outils/carte.py",
   "outils/chaine_code.py",
@@ -2270,6 +2329,7 @@
   "outils/indexation.py",
   "outils/iris.py",
   "outils/journal_nuits.py",
+  "outils/journal_refus.py",
   "outils/langue.py",
   "outils/liste_ue.py",
   "outils/moteur.py",

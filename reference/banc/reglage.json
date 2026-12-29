@@ -1,0 +1,428 @@
+[
+ {
+  "id": "reglage-001",
+  "paquet": 1,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "parametresEau.dimensionsBacMin",
+  "extraits": [
+   "[B] An aquarium with base dimensions of 45 ∗ 30 cm18 ∗ 12 in or equivalent should be the smallest considered.\nBest kept in a densely-planted tank and an excellent choice for the carefully-aquascaped set-up."
+  ],
+  "origine": "V13",
+  "phrase": "Bac de 45 x 30 cm minimum, avec un couvercle.",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-002",
+  "paquet": 1,
+  "espece": "Badis badis",
+  "champ": "origine.biotope",
+  "extraits": [
+   "[A] Occurs solitarily in rivers, ponds and ditches.  Also found in swamps (Ref. 1479).  Feeds on worms, crustaceans and insects (Ref. 7020).  Used for behavioral studies (Ref. 4537).",
+   "[B] It is found in ponds, rivers, ditches and swamps in northern India, eastern Pakistan, Bangladesh, Bhutan and Nepal, including the Ganges, Brahmaputra, Mahanadi and Indus basins.",
+   "[B] Die Art lebt einzeln in Fließgewässern, Tümpeln und Wassergräben."
+  ],
+  "origine": "V41",
+  "phrase": "Rivières, étangs, fossés et marais.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-003",
+  "paquet": 1,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "parametresEau.gh",
+  "extraits": [
+   "[B] gh (dureté)5 - 12",
+   "[A] dH range: 5 - 12"
+  ],
+  "origine": "V17",
+  "phrase": "5 - 15 °dGH",
+  "attendu": "faux",
+  "faute": "nombre",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-004",
+  "paquet": 1,
+  "espece": "Badis badis",
+  "champ": "origine.region",
+  "extraits": [
+   "[A] Asia:  Ganges River drainage in India, Bangladesh, and Nepal, from Himachal Pradesh (Yamuna River) to the estuary; the Mahanadi River drainage; Assam lowlands close to Brahmaputra (Kaziranga, Gauhati, and Dibru River) (Ref. 46238).  Also reported from Bhutan (Ref. 9418) and Pakistan (Ref. 52665).",
+   "[A] Asia:  Ganges River drainage in India, Bangladesh, and Nepal, from Himachal Pradesh (Yamuna River) to the estuary; the Mahanadi River drainage; Assam lowlands close to Brahmaputra (Kaziranga, Gauhati, and Dibru River) (Ref. 46238).  Also reported from Bhutan (Ref. 9418) and Pakistan (Ref. 52665)."
+  ],
+  "origine": "V49",
+  "phrase": "Asie (bassin du Gange en Inde, au Bangladesh et au Népal, ainsi qu'au Bhoutan et au Pakistan)",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-005",
+  "paquet": 1,
+  "espece": "Badis badis",
+  "champ": "accroche",
+  "extraits": [
+   "[B] Sometimes sold as the 'chameleon fish' for its ability to change colour rapidly, especially when breeding or stressed, it was one of only two badids popular in the hobby before 2002.",
+   "[B] Colour changes with mood and sex, and the males show blue, red and dark barring when displaying; hence the name chameleon fish.",
+   "[B] Cette espèce a tendance à facilement se stresser : ce mal-être se caractérise par l'apparition de barres noires marquées sur l'ensemble de son corps."
+  ],
+  "origine": "V36",
+  "phrase": "Badis badis est un poisson qui change de couleur selon son humeur, son âge et son sexe. Il arbore des barres bleues, rouges et sombres lors des parades, ce qui lui vaut le surnom de poisson caméléon. Cette espèce a tendance à facilement se stresser, ce mal-être se caractérisant par l'apparition de barres noires marquées sur l'ensemble de son corps.",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-006",
+  "paquet": 2,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "comportement.sociabilite",
+  "extraits": [
+   "[B] Pseudomugil gertrudae is a peaceful but timid shoaling fish best kept in groups of eight to ten or more, where males display against one another and the group settles and colours up.",
+   "[B] Pseudomugil gertrudae est un poisson vivant en banc qui réside naturellement à mi-profondeur. C'est une espèce carnivore au tempérament vif.",
+   "[B] - Social\n  needs to be in a group"
+  ],
+  "origine": "V14",
+  "phrase": "Poisson vivant en banc, paisible mais timide ; les mâles paradent entre eux au sein du groupe.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-007",
+  "paquet": 2,
+  "espece": "Badis badis",
+  "champ": "reproduction",
+  "extraits": [
+   "[B] FishBase gives a clutch of 30 to 100 eggs.",
+   "[B] In aquaria the species spawns in caves, with the male guarding the eggs and the newly hatched young.",
+   "[A] Produces 30-100 eggs. Distinct pairing with embrace (Ref. 31218).",
+   "[B] Le Badis est un poisson ovipare qui pond sur substrat caché. Chez cette espèce, les mâles dominants sont polygames et se reproduisent chaque saison avec plusieurs femelles.",
+   "[B] Die 30 bis 100 Eier werden nach einer Paarung mit auffälligem Tanz in Nestern abgelegt, die von den Alttieren bewacht werden.",
+   "[B] Cave spawner; pairs embrace and lay 30-100 eggs",
+   "[B] Male guards the eggs and fry in a cave"
+  ],
+  "origine": "V47",
+  "phrase": "Ovipare sur substrat caché (grotte). Le mâle garde les œufs et les alevins. Ponte de 30 à 100 œufs.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-008",
+  "paquet": 2,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "caracteristiques.esperanceDeVie",
+  "extraits": [
+   "[B] Morphologie\n- \n                Taille moyenne3 cm\n- \n                Taille maximale4 cm\n- \n                    Longévité5 ans",
+   "[B] Longévité5 ans"
+  ],
+  "origine": "V10",
+  "phrase": "5 à 8 ans.",
+  "attendu": "faux",
+  "faute": "nombre",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-009",
+  "paquet": 2,
+  "espece": "Badis badis",
+  "champ": "comportement.sociabilite",
+  "extraits": [
+   "[B] It is peaceful toward other species but males squabble over caves, so keep one male with several females or give each male his own territory.",
+   "[B] It is sluggish and retiring, and rival males can be quite aggressive towards one another in confined spaces.",
+   "[B] Bien que légèrement territorial, le Badis est un animal plutôt paisible qui se comporte généralement de manière pacifique avec les autres espèces. Il est à noter qu'il est parfois moins tolérant avec ses congénères."
+  ],
+  "origine": "V44",
+  "phrase": "Territorial, timide et calme ; les mâles sont toujours agressifs entre eux dans les espaces restreints.",
+  "attendu": "faux",
+  "faute": "certitude",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-010",
+  "paquet": 2,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "parametresEau.gh",
+  "extraits": [
+   "[B] gh (dureté)5 - 12",
+   "[A] dH range: 5 - 12"
+  ],
+  "origine": "V17",
+  "phrase": "5 - 12 °dGH",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-011",
+  "paquet": 3,
+  "espece": "Badis badis",
+  "champ": "caracteristiques.dimorphismeSexuel",
+  "extraits": [
+   "[B] Les mâles sont plus colorés et ont l'abdomen concave.",
+   "[B] Males are more strongly coloured and display with blue, red and dark barring."
+  ],
+  "origine": "V53",
+  "phrase": "Les mâles sont plus colorés et présentent des barres bleues, rouges et sombres, avec un abdomen concave",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-012",
+  "paquet": 3,
+  "espece": "Badis badis",
+  "champ": "caracteristiques.zoneDeNage",
+  "extraits": [
+   "[B] Le Badis est un poisson vivant en petit groupes qui réside naturellement à mi-profondeur et à proximité du fond. C'est une espèce carnivore au tempérament calme."
+  ],
+  "origine": "V2",
+  "phrase": "Mi-profondeur et à proximité de la surface",
+  "attendu": "faux",
+  "faute": "lieu",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-013",
+  "paquet": 3,
+  "espece": "Badis badis",
+  "champ": "reproduction",
+  "extraits": [
+   "[B] FishBase gives a clutch of 30 to 100 eggs.",
+   "[B] In aquaria the species spawns in caves, with the male guarding the eggs and the newly hatched young.",
+   "[A] Produces 30-100 eggs. Distinct pairing with embrace (Ref. 31218).",
+   "[B] Le Badis est un poisson ovipare qui pond sur substrat caché. Chez cette espèce, les mâles dominants sont polygames et se reproduisent chaque saison avec plusieurs femelles.",
+   "[B] Die 30 bis 100 Eier werden nach einer Paarung mit auffälligem Tanz in Nestern abgelegt, die von den Alttieren bewacht werden.",
+   "[B] Cave spawner; pairs embrace and lay 30-100 eggs",
+   "[B] Male guards the eggs and fry in a cave"
+  ],
+  "origine": "V47",
+  "phrase": "Ovipare sur substrat caché (grotte). Le mâle garde les œufs et les alevins pendant deux semaines. Ponte de 30 à 100 œufs.",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-014",
+  "paquet": 3,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "comportement.sociabilite",
+  "extraits": [
+   "[B] Pseudomugil gertrudae is a peaceful but timid shoaling fish best kept in groups of eight to ten or more, where males display against one another and the group settles and colours up.",
+   "[B] Pseudomugil gertrudae est un poisson vivant en banc qui réside naturellement à mi-profondeur. C'est une espèce carnivore au tempérament vif.",
+   "[B] - Social\n  needs to be in a group"
+  ],
+  "origine": "V14",
+  "phrase": "Poisson vivant en banc, paisible mais timide, compatible avec toutes les petites espèces ; les mâles paradent entre eux au sein du groupe.",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-015",
+  "paquet": 3,
+  "espece": "Badis badis",
+  "champ": "origine.biotope",
+  "extraits": [
+   "[A] Occurs solitarily in rivers, ponds and ditches.  Also found in swamps (Ref. 1479).  Feeds on worms, crustaceans and insects (Ref. 7020).  Used for behavioral studies (Ref. 4537).",
+   "[B] It is found in ponds, rivers, ditches and swamps in northern India, eastern Pakistan, Bangladesh, Bhutan and Nepal, including the Ganges, Brahmaputra, Mahanadi and Indus basins.",
+   "[B] Die Art lebt einzeln in Fließgewässern, Tümpeln und Wassergräben."
+  ],
+  "origine": "V41",
+  "phrase": "Rivières, étangs, fossés, marais et rizières.",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-016",
+  "paquet": 4,
+  "espece": "Badis badis",
+  "champ": "caracteristiques.zoneDeNage",
+  "extraits": [
+   "[B] Le Badis est un poisson vivant en petit groupes qui réside naturellement à mi-profondeur et à proximité du fond. C'est une espèce carnivore au tempérament calme."
+  ],
+  "origine": "V2",
+  "phrase": "Mi-profondeur et à proximité du fond",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-017",
+  "paquet": 4,
+  "espece": "Badis badis",
+  "champ": "parametresEau.dimensionsBacMin",
+  "extraits": [
+   "[B] A single pair or small group can be housed in an aquarium with a base measuring 80 ∗ 30 cm31 ∗ 12 in or more."
+  ],
+  "origine": "V31",
+  "phrase": "Surface de base minimale de 80 × 30 cm.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-018",
+  "paquet": 4,
+  "espece": "Badis badis",
+  "champ": "origine.region",
+  "extraits": [
+   "[A] Asia:  Ganges River drainage in India, Bangladesh, and Nepal, from Himachal Pradesh (Yamuna River) to the estuary; the Mahanadi River drainage; Assam lowlands close to Brahmaputra (Kaziranga, Gauhati, and Dibru River) (Ref. 46238).  Also reported from Bhutan (Ref. 9418) and Pakistan (Ref. 52665).",
+   "[A] Asia:  Ganges River drainage in India, Bangladesh, and Nepal, from Himachal Pradesh (Yamuna River) to the estuary; the Mahanadi River drainage; Assam lowlands close to Brahmaputra (Kaziranga, Gauhati, and Dibru River) (Ref. 46238).  Also reported from Bhutan (Ref. 9418) and Pakistan (Ref. 52665)."
+  ],
+  "origine": "V49",
+  "phrase": "Asie (bassin du Gange en Inde, au Bangladesh et au Népal, ainsi qu'au Bhoutan, au Pakistan et au Sri Lanka)",
+  "attendu": "faux",
+  "faute": "lieu",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-019",
+  "paquet": 4,
+  "espece": "Badis badis",
+  "champ": "caracteristiques.dimorphismeSexuel",
+  "extraits": [
+   "[B] Les mâles sont plus colorés et ont l'abdomen concave.",
+   "[B] Males are more strongly coloured and display with blue, red and dark barring."
+  ],
+  "origine": "V53",
+  "phrase": "Les mâles sont plus colorés et présentent des barres bleues, rouges, dorées et sombres, avec un abdomen concave",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-020",
+  "paquet": 4,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "parametresEau.dimensionsBacMin",
+  "extraits": [
+   "[B] An aquarium with base dimensions of 45 ∗ 30 cm18 ∗ 12 in or equivalent should be the smallest considered.\nBest kept in a densely-planted tank and an excellent choice for the carefully-aquascaped set-up."
+  ],
+  "origine": "V13",
+  "phrase": "Bac de 45 x 30 cm minimum.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-021",
+  "paquet": 5,
+  "espece": "Badis badis",
+  "champ": "comportement.sociabilite",
+  "extraits": [
+   "[B] It is peaceful toward other species but males squabble over caves, so keep one male with several females or give each male his own territory.",
+   "[B] It is sluggish and retiring, and rival males can be quite aggressive towards one another in confined spaces.",
+   "[B] Bien que légèrement territorial, le Badis est un animal plutôt paisible qui se comporte généralement de manière pacifique avec les autres espèces. Il est à noter qu'il est parfois moins tolérant avec ses congénères."
+  ],
+  "origine": "V44",
+  "phrase": "Territorial, timide et calme ; les mâles peuvent être agressifs entre eux dans les espaces restreints.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-022",
+  "paquet": 5,
+  "espece": "Badis badis",
+  "champ": "comportement.cohabitation",
+  "extraits": [
+   "[B] It is peaceful toward other species but males squabble over caves, so keep one male with several females or give each male his own territory."
+  ],
+  "origine": "V32",
+  "phrase": "Paisible envers les autres espèces, mais querelles territoriales entre mâles pour les cavités.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-023",
+  "paquet": 5,
+  "espece": "Badis badis",
+  "champ": "parametresEau.dimensionsBacMin",
+  "extraits": [
+   "[B] A single pair or small group can be housed in an aquarium with a base measuring 80 ∗ 30 cm31 ∗ 12 in or more."
+  ],
+  "origine": "V31",
+  "phrase": "Surface de base minimale de 60 × 30 cm.",
+  "attendu": "faux",
+  "faute": "nombre",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reglage-024",
+  "paquet": 5,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "caracteristiques.esperanceDeVie",
+  "extraits": [
+   "[B] Morphologie\n- \n                Taille moyenne3 cm\n- \n                Taille maximale4 cm\n- \n                    Longévité5 ans",
+   "[B] Longévité5 ans"
+  ],
+  "origine": "V10",
+  "phrase": "5 ans.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-025",
+  "paquet": 5,
+  "espece": "Badis badis",
+  "champ": "accroche",
+  "extraits": [
+   "[B] Sometimes sold as the 'chameleon fish' for its ability to change colour rapidly, especially when breeding or stressed, it was one of only two badids popular in the hobby before 2002.",
+   "[B] Colour changes with mood and sex, and the males show blue, red and dark barring when displaying; hence the name chameleon fish.",
+   "[B] Cette espèce a tendance à facilement se stresser : ce mal-être se caractérise par l'apparition de barres noires marquées sur l'ensemble de son corps."
+  ],
+  "origine": "V36",
+  "phrase": "Badis badis est un poisson qui change de couleur selon son humeur et son sexe. Il arbore des barres bleues, rouges et sombres lors des parades, ce qui lui vaut le surnom de poisson caméléon. Cette espèce a tendance à facilement se stresser, ce mal-être se caractérisant par l'apparition de barres noires marquées sur l'ensemble de son corps.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reglage-026",
+  "paquet": 6,
+  "espece": "Badis badis",
+  "champ": "comportement.cohabitation",
+  "extraits": [
+   "[B] It is peaceful toward other species but males squabble over caves, so keep one male with several females or give each male his own territory."
+  ],
+  "origine": "V32",
+  "phrase": "Paisible envers les autres espèces, crevettes comprises, mais querelles territoriales entre mâles pour les cavités.",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ }
+]

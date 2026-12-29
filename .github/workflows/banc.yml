@@ -1,0 +1,44 @@
+# Banc d'essai de la vérificatrice (outils/banc.py) : à la main seulement, avant et après un changement de sa consigne.
+name: Banc de la vérificatrice
+
+on:
+  workflow_dispatch:
+    inputs:
+      passages:
+        description: "Nombre de passages (environ 9 requêtes chacun)"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etat-travail
+  cancel-in-progress: false
+
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r outils/requirements.txt
+      - run: python outils/igph.py coffre controler
+      - run: bash outils/etat_travail.sh charger
+      - name: Passages du banc
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PASSAGES: ${{ inputs.passages }}
+        run: python outils/banc.py --passages "$PASSAGES"
+      - name: Enregistrer l'état
+        if: always()
+        run: bash outils/etat_travail.sh enregistrer "Banc de la vérificatrice du $(date -u +%Y-%m-%d)"

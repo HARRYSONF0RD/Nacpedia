@@ -1,0 +1,90 @@
+{
+ "_lisez_moi": "Série de mesure de la chaîne des fiches (discussion du 2026-12-29). Règles écrites AVANT le premier résultat. Le code qui décide reste gelé : son empreinte est notée à chaque passage (outils/journal_refus.py) ; s'il change, le compte repart de zéro.",
+ "definitions": {
+  "reussie": "tous les contrôles passés, photos comprises, sans aide humaine : prête pour la bêta",
+  "complete": "réussie, avec 15 % au plus de champs « Non précisé », et alimentation, aménagement, cohabitation et accroche remplis (compté à part)",
+  "refusee": "arrêtée par un contrôle, une source ou un contenu trop pauvre, après son nombre normal d'essais ; trois reports de suite = refusée",
+  "pas_comptee": "panne, quota vide ou budget de la nuit atteint : reprise la nuit suivante"
+ },
+ "regle_d_arret": {
+  "0 à 2 réussies sur 5": "on arrête et on lit les raisons",
+  "3 à 5 réussies sur 5": "code toujours gelé, 5 espèces de plus, jusqu'à 20"
+ },
+ "limite": "Le tirage ne garde que les espèces qui passent le tri par script (au moins 3 photos libres, 3 pages, pas déjà sur le site) : le taux mesuré ne vaut que pour elles.",
+ "tirage": {
+  "date": "2026-12-29",
+  "graine": 20261229,
+  "candidates": "réserve + espèces de config/session.json jamais essayées par la chaîne, ordre alphabétique puis mélangé avec la graine",
+  "ordre": [
+   "Betta albimarginata",
+   "Hypseleotris compressa",
+   "Nannostomus beckfordi",
+   "Dermogenys pusilla",
+   "Betta macrostoma",
+   "Corydoras panda",
+   "Apistogramma trifasciata",
+   "Nannostomus trifasciatus",
+   "Pelvicachromis taeniatus",
+   "Hyphessobrycon columbianus",
+   "Corydoras habrosus",
+   "Carnegiella marthae",
+   "Rineloricaria parva",
+   "Stiphodon ornatus",
+   "Iriatherina werneri",
+   "Dicrossus filamentosus",
+   "Neolamprologus brevis",
+   "Elassoma evergladei",
+   "Corydoras hastatus",
+   "Danio erythromicron",
+   "Sphaerichthys osphromenoides",
+   "Brachygobius doriae",
+   "Panaqolus maccus",
+   "Trigonostigma hengeli",
+   "Sundadanio axelrodi",
+   "Puntius titteya",
+   "Hemigrammus pulcher",
+   "Badis ruber",
+   "Hyphessobrycon megalopterus",
+   "Rasbora dorsiocellata",
+   "Hemigrammus ocellifer",
+   "Stiphodon percnopterygionus",
+   "Pseudomugil signifer",
+   "Aplocheilichthys normani",
+   "Channa gachua",
+   "Corydoras sterbai",
+   "Pseudomugil furcatus",
+   "Corydoras pygmaeus",
+   "Hyphessobrycon rosaceus",
+   "Dawkinsia filamentosa"
+  ],
+  "ecartees_par_le_tri": [
+   "Betta albimarginata : 2 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Nannostomus beckfordi : 0 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Betta macrostoma : 0 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Corydoras panda : Corydoras panda est déjà sur le site sous le nom Hoplisoma panda",
+   "Apistogramma trifasciata : 1 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Nannostomus trifasciatus : 0 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Pelvicachromis taeniatus : 0 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Hyphessobrycon columbianus : 2 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Corydoras habrosus : Corydoras habrosus est déjà sur le site sous le nom Hoplisoma habrosum",
+   "Carnegiella marthae : 0 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Stiphodon ornatus : 1 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Iriatherina werneri : 1 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Dicrossus filamentosus : 1 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Neolamprologus brevis : 0 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Corydoras hastatus : 0 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Danio erythromicron : 1 photo(s) libre(s) trouvée(s), il en faut 3",
+   "Sphaerichthys osphromenoides : 2 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "especes": [
+  "Hypseleotris compressa",
+  "Dermogenys pusilla",
+  "Rineloricaria parva",
+  "Elassoma evergladei",
+  "Brachygobius doriae"
+ ],
+ "hors_mesure": [
+  "Pseudomugil gertrudae (commencée avec un autre code)"
+ ]
+}

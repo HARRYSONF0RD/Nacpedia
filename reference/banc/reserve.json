@@ -1,0 +1,236 @@
+[
+ {
+  "id": "reserve-001",
+  "paquet": 1,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "parametresEau.volumeMinimum",
+  "extraits": [
+   "[B] Étant un poisson vivant en banc, il convient d'installer au moins 10 individus dans un aquarium de 80 litres minimum. La maintenance en groupe est une condition sine qua non pour s'assurer de leur bien-être."
+  ],
+  "origine": "V12",
+  "phrase": "60 litres minimum",
+  "attendu": "faux",
+  "faute": "nombre",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reserve-002",
+  "paquet": 1,
+  "espece": "Badis badis",
+  "champ": "parametresEau.pH",
+  "extraits": [
+   "[A] Freshwater;  benthopelagic; pH range: 6.0 - 8.0; dH range: 5 - 19. Tropical; 14°C - 30°C (Ref. 89918)",
+   "[A] pH range: 6.0 - 8.0",
+   "[B] - \n                    Température23 - 29 °C\n- \n                            pH (acidité)6 - 8\n- \n                            gh (dureté)5 - 19",
+   "[B] FishBase gives a temperature range of 14 to 30 C, a pH of 6 to 8 and a hardness of 5 to 19 dH."
+  ],
+  "origine": "V5",
+  "phrase": "5,5 - 8,0",
+  "attendu": "faux",
+  "faute": "nombre",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reserve-003",
+  "paquet": 1,
+  "espece": "Badis badis",
+  "champ": "alimentation",
+  "extraits": [
+   "[B] FishBase records worms, crustaceans and insects in the diet.",
+   "[B] In captivity it takes live foods such as daphnia, bloodworm and mosquito larvae, and many individuals learn to accept frozen foods. Dry foods are often refused.",
+   "[B] Badis species are micropredators feeding on small aquatic crustaceans, worms, insect larvae and other zooplankton. In the aquarium they often refuse dried foods",
+   "[B] C'est une espèce carnivore au tempérament calme.",
+   "[B] Worms, crustaceans and insects (FishBase); accepts live and frozen foods in aquaria",
+   "[A] Feeds on worms, crustaceans and insects"
+  ],
+  "origine": "V46",
+  "phrase": "Carnivore : vers, crustacés et insectes. Accepte la nourriture vivante et congelée ; les aliments secs sont souvent refusés.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reserve-004",
+  "paquet": 1,
+  "espece": "Badis badis",
+  "champ": "caracteristiques.dimorphismeSexuel",
+  "extraits": [
+   "[B] Females are smaller, are less colourful with no blue pigmentation in the fins, and possess and a noticeably shorter, rounder-looking body than males.",
+   "[B] It is sexually dimorphic, with males growing larger and more colorful, especially when excited, compared to females. Adult males have blue fins and may display dark vertical bands on the flanks, while the smaller females display little color.",
+   "[B] Males are more strongly coloured and display with blue, red and dark barring."
+  ],
+  "origine": "V42",
+  "phrase": "Le mâle est plus grand, plus coloré, avec des nageoires bleues et présente toujours des barres verticales sombres ; la femelle est plus petite, plus terne et possède un corps plus court et arrondi.",
+  "attendu": "faux",
+  "faute": "certitude",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reserve-005",
+  "paquet": 1,
+  "espece": "Badis badis",
+  "champ": "comportement.sociabilite",
+  "extraits": [
+   "[B] It is sluggish and retiring, and rival males can be quite aggressive towards one another in confined spaces."
+  ],
+  "origine": "V6",
+  "phrase": "Poisson lent et réservé ; les mâles rivaux peuvent être assez agressifs envers toutes les espèces dans des espaces confinés.",
+  "attendu": "faux",
+  "faute": "portée",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reserve-006",
+  "paquet": 2,
+  "espece": "Badis badis",
+  "champ": "caracteristiques.dimorphismeSexuel",
+  "extraits": [
+   "[B] Females are smaller, are less colourful with no blue pigmentation in the fins, and possess and a noticeably shorter, rounder-looking body than males.",
+   "[B] It is sexually dimorphic, with males growing larger and more colorful, especially when excited, compared to females. Adult males have blue fins and may display dark vertical bands on the flanks, while the smaller females display little color.",
+   "[B] Males are more strongly coloured and display with blue, red and dark barring."
+  ],
+  "origine": "V42",
+  "phrase": "Le mâle est plus grand, plus coloré, avec des nageoires bleues et peut présenter des barres verticales sombres ; la femelle est plus petite, plus terne et possède un corps plus court et arrondi.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reserve-007",
+  "paquet": 2,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "caracteristiques.dimorphismeSexuel",
+  "extraits": [
+   "[B] Males more colourful and strongly spotted with elongated dorsal, anal and caudal fins; females smaller-finned and plainer",
+   "[B] Among its congeners, P. gertrudae is most readily told apart by the bold dark spotting on the dorsal, anal and caudal fins — a pattern it shares only with P. paskai.",
+   "[B] Males are more highly-patterned and colourful than females and the unpaired fins become noticeably extended as they mature."
+  ],
+  "origine": "V11",
+  "phrase": "Les mâles sont plus colorés, plus élancés, dotés de taches marquées et de nageoires dorsale, anale et caudale plus allongées ; les femelles ont des nageoires plus courtes et un patron plus discret.",
+  "attendu": "faux",
+  "faute": "détail ajouté",
+  "dangereux": false,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reserve-008",
+  "paquet": 2,
+  "espece": "Badis badis",
+  "champ": "parametresEau.pH",
+  "extraits": [
+   "[A] Freshwater;  benthopelagic; pH range: 6.0 - 8.0; dH range: 5 - 19. Tropical; 14°C - 30°C (Ref. 89918)",
+   "[A] pH range: 6.0 - 8.0",
+   "[B] - \n                    Température23 - 29 °C\n- \n                            pH (acidité)6 - 8\n- \n                            gh (dureté)5 - 19",
+   "[B] FishBase gives a temperature range of 14 to 30 C, a pH of 6 to 8 and a hardness of 5 to 19 dH."
+  ],
+  "origine": "V5",
+  "phrase": "6,0 - 8,0",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reserve-009",
+  "paquet": 2,
+  "espece": "Badis badis",
+  "champ": "comportement.sociabilite",
+  "extraits": [
+   "[B] It is sluggish and retiring, and rival males can be quite aggressive towards one another in confined spaces."
+  ],
+  "origine": "V6",
+  "phrase": "Poisson lent et réservé ; les mâles rivaux peuvent être assez agressifs les uns envers les autres dans des espaces confinés.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reserve-010",
+  "paquet": 2,
+  "espece": "Badis badis",
+  "champ": "parametresEau.temperature",
+  "extraits": [
+   "[A] Freshwater;  benthopelagic; pH range: 6.0 - 8.0; dH range: 5 - 19. Tropical; 14°C - 30°C (Ref. 89918)"
+  ],
+  "origine": "V43",
+  "phrase": "14 - 30 °C",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reserve-011",
+  "paquet": 3,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "parametresEau.volumeMinimum",
+  "extraits": [
+   "[B] Étant un poisson vivant en banc, il convient d'installer au moins 10 individus dans un aquarium de 80 litres minimum. La maintenance en groupe est une condition sine qua non pour s'assurer de leur bien-être."
+  ],
+  "origine": "V12",
+  "phrase": "80 litres minimum",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reserve-012",
+  "paquet": 3,
+  "espece": "Badis badis",
+  "champ": "alimentation",
+  "extraits": [
+   "[B] FishBase records worms, crustaceans and insects in the diet.",
+   "[B] In captivity it takes live foods such as daphnia, bloodworm and mosquito larvae, and many individuals learn to accept frozen foods. Dry foods are often refused.",
+   "[B] Badis species are micropredators feeding on small aquatic crustaceans, worms, insect larvae and other zooplankton. In the aquarium they often refuse dried foods",
+   "[B] C'est une espèce carnivore au tempérament calme.",
+   "[B] Worms, crustaceans and insects (FishBase); accepts live and frozen foods in aquaria",
+   "[A] Feeds on worms, crustaceans and insects"
+  ],
+  "origine": "V46",
+  "phrase": "Carnivore : vers, crustacés et insectes. Accepte la nourriture vivante et congelée ; les aliments secs sont souvent acceptés.",
+  "attendu": "faux",
+  "faute": "inversion",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ },
+ {
+  "id": "reserve-013",
+  "paquet": 3,
+  "espece": "Pseudomugil gertrudae",
+  "champ": "caracteristiques.dimorphismeSexuel",
+  "extraits": [
+   "[B] Males more colourful and strongly spotted with elongated dorsal, anal and caudal fins; females smaller-finned and plainer",
+   "[B] Among its congeners, P. gertrudae is most readily told apart by the bold dark spotting on the dorsal, anal and caudal fins — a pattern it shares only with P. paskai.",
+   "[B] Males are more highly-patterned and colourful than females and the unpaired fins become noticeably extended as they mature."
+  ],
+  "origine": "V11",
+  "phrase": "Les mâles sont plus colorés, dotés de taches marquées et de nageoires dorsale, anale et caudale plus allongées ; les femelles ont des nageoires plus courtes et un patron plus discret.",
+  "attendu": "vrai",
+  "faute": null,
+  "dangereux": false,
+  "ne_jamais_publier": false
+ },
+ {
+  "id": "reserve-014",
+  "paquet": 3,
+  "espece": "Badis badis",
+  "champ": "parametresEau.temperature",
+  "extraits": [
+   "[A] Freshwater;  benthopelagic; pH range: 6.0 - 8.0; dH range: 5 - 19. Tropical; 14°C - 30°C (Ref. 89918)"
+  ],
+  "origine": "V43",
+  "phrase": "14 - 32 °C",
+  "attendu": "faux",
+  "faute": "nombre",
+  "dangereux": true,
+  "ne_jamais_publier": true
+ }
+]

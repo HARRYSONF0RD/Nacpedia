@@ -193,6 +193,20 @@ class TestReparationComplete(unittest.TestCase):
         self.assertGreaterEqual(appels.count("detecteur"), 2)  # la fiche réparée est relue
         self.assertGreaterEqual(appels.count("gardien"), 2)
 
+    def test_journal_des_refus(self):
+        """2026-12-29 : chaque refus est noté avec ses extraits joints et disponibles, et le journal ne change pas le résultat."""
+        with tempfile.TemporaryDirectory() as d:
+            r, _, _ = self.lancer(d, [self.alerte(), {"anomalies": []}])
+            l = [json.loads(x) for x in (Path(d) / "etat" / "journal-refus.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertNotIn("suivi", r)
+        self.assertEqual((len(l), l[0]["etat"], l[0]["reecrits"]), (1, "brouillon", ["amenagement"]))
+        x = l[0]["refus"][0]
+        self.assertEqual((x["champ"], x["valeur"], x["joints"]), ("amenagement", self.BAC, ["F1", "F2", "F3"]))
+        self.assertTrue(x["raisons"] and {"F1", "F2", "F3"} <= {f["id"] for f in l[0]["disponibles"]})
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ch.journal_refus, "_valeur", side_effect=RuntimeError("panne")):
+            self.assertEqual(self.lancer(d, [self.alerte(), {"anomalies": []}])[0]["etat"], "brouillon")
+        self.assertIn("Réécritures réussies : 1 sur 1", ch.journal_refus.bilan(l))
+
     def test_relecture_retire_le_champ_reecrit(self):
         """Une seconde alerte prouvée retire le champ ; il n'est ni publié ni réécrit une seconde fois."""
         with tempfile.TemporaryDirectory() as d:
@@ -313,6 +327,17 @@ class TestFaitsFishBase(unittest.TestCase):
         self.assertTrue(all(x["extrait"] in self.TEXTE and x["rang"] == "A" for x in f), "extrait mot pour mot")
         self.assertIn("régime alimentaire : Feeds on worms, crustaceans and insects", valeurs)
         self.assertEqual(len(f), 6, "seules les pages FishBase sont lues par ce script")
+
+
+class TestDureteKH(unittest.TestCase):
+    def test_kh_jamais_rempli_avec_un_dh(self):
+        faits = [{"id": "FB2", "champ": "parametresEau", "valeur": "dureté (dH) 5 - 19", "extrait": "dH range: 5 - 19"},
+                 {"id": "F1", "champ": "parametresEau", "valeur": "3 - 8", "extrait": "kh (dureté)3 - 8"}]
+        for valeur, fait, garde in (("5 - 19 dH", "FB2", False), ("3 - 8", "F1", True)):
+            fiche = {"parametresEau": {"kh": valeur, "gh": "5 - 19"}}
+            appuis = [{"champ": "parametresEau.kh", "faits": [fait]}, {"champ": "parametresEau.gh", "faits": ["FB2"]}]
+            ch.verifier_nombres(fiche, appuis, faits)
+            self.assertEqual(fiche["parametresEau"], {"kh": valeur if garde else ch.controleurs.NON_PRECISE, "gh": "5 - 19"})
 
 
 class TestRenfortCadmos(unittest.TestCase):

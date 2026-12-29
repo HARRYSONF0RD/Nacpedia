@@ -24,6 +24,7 @@ import apis  # noqa: E402
 import briques  # noqa: E402
 import controleurs  # noqa: E402
 import igph  # noqa: E402
+import journal_refus  # noqa: E402
 import liste_ue  # noqa: E402
 import photographe  # noqa: E402
 import photos  # noqa: E402
@@ -823,6 +824,9 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
         if not ids or len(ids) != len(r["sortie"]["faits"]) or (not permises and not agents.nombres_presents(valeur, source)):
             notes.append(f"{c} : réécriture refusée par script (fait cité inconnu ou nombre absent des extraits)")
             continue
+        if c.endswith(".kh") and not kh_prouve([f for f in cands if f["id"] in ids]):
+            notes.append(f"{c} : réécriture refusée par script (aucun extrait ne parle de KH)")
+            continue
         if valeur == anciens.get(c) and set(ids) == set(next((a["faits"] for a in appuis if a["champ"] == c), [])):
             notes.append(f"{c} : réécriture identique à la valeur démentie")
             continue
@@ -857,6 +861,13 @@ def reecrire_vitaux(fiche, fichier, ctl, anciens, faits, appuis, famille_redacte
 
 
 _nombres = agents._nombres
+_KH = re.compile(r"(?<![a-z])d?kh(?![a-z])|carbonat|karbonat|alcalinit|alkalinit", re.I)
+
+
+def kh_prouve(faits_cites):
+    """« dH » est la dureté totale (gh), jamais la dureté carbonatée (kh) : il faut un extrait qui parle de KH (2026-12-29,
+    Badis badis : le « dH range: 5 - 19 » de FishBase était recopié dans kh). L'extrait seul compte, pas la valeur d'ARIANE."""
+    return any(_KH.search(str(f.get("extrait"))) for f in faits_cites)
 
 
 def verifier_nombres(fiche, appuis, faits):
@@ -873,6 +884,11 @@ def verifier_nombres(fiche, appuis, faits):
         if not isinstance(valeur, str) or valeur == controleurs.NON_PRECISE:
             continue
         cites = lambda: " ".join(f"{par_id[i].get('valeur')} {par_id[i].get('extrait')}" for i in a["faits"] if i in par_id)
+        if chemin.endswith(".kh") and not kh_prouve([par_id[i] for i in a["faits"] if i in par_id]):
+            _poser(fiche, chemin, controleurs.NON_PRECISE)
+            a["faits"] = []
+            notes.append(f"{chemin} : aucun extrait ne parle de KH (dH = dureté totale) → « Non précisé »")
+            continue
         manquants = _nombres(valeur) - _nombres(cites())
         for n in sorted(manquants):
             autre = next((f for f in faits if f["champ"] == chemin.split(".")[0] and f["id"] not in a["faits"]
@@ -1107,6 +1123,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             if rapport["attentes"] >= ATTENTES_MAX:
                 etat, raisons = "abandon", raisons + [f"{rapport['attentes']} reports de suite : fiche abandonnée"]
         rapport.update({"etat": etat, "etape": etape, "raisons": raisons})
+        journal_refus.fermer(rapport, racine)
         igph.greffer("chaîne des fiches", f"{etat} : {nom}", {"etape": etape, "raisons": raisons[:5]}, racine=racine)
         dossier = Path(racine) / BROUILLONS
         dossier.mkdir(parents=True, exist_ok=True)
@@ -1358,6 +1375,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         ctl = controleurs.controler(fiche, fichier, ex["acceptes"], appuis, red["famille"], contraires=red.get("contraires"), **k)
         rapport["etapes"]["controleurs"] = {k2: ctl[k2] for k2 in ("raisons", "verdicts", "anomalies", "alertes", "orphelins")}
         rapport["valides"] = champs_valides(fiche, ctl, appuis)
+        journal_refus.debut(rapport, fiche, ex["acceptes"], appuis, ctl)  # observe seulement
         if ctl["bloque"]:
             # Réparer plutôt qu'abandonner : les champs démentis sont retirés, puis la fiche repasse les scripts.
             absents, reste_reparable = _separer(ctl)
@@ -1376,6 +1394,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             notes_v, reecrits, attente = reecrire_vitaux(fiche, fichier, ctl, anciens, ex["acceptes"], appuis, red["famille"],
                                                          forcer=forcer, **k)
             notes += notes_v
+            journal_refus.suite(rapport, reecrits, notes)
             if attente:
                 return fin("attente", "reecriture", [attente])
             if "niveauDifficulte" in forcer and "niveauDifficulte" not in reecrits:
@@ -1392,7 +1411,9 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                 if ok is None:
                     return fin("attente", "accroche", [pourquoi])
                 if not ok:
+                    journal_refus.suite(rapport, notes=[f"accroche : réécriture refusée ({pourquoi[:200]})"])
                     return fin("abandon", "controleurs", ctl["raisons"] + [f"accroche réécrite par ÉCHO démentie : {pourquoi}"])
+                journal_refus.suite(rapport, ["accroche"])
             appuis = [a for a in appuis if a["champ"] not in ctl["refus"] or a["champ"] in reecrits
                       or (a["champ"] == "accroche" and "accroche" in ctl["refus"])]
 
@@ -1419,6 +1440,7 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
                     if validateur._valeur(fiche, c) == avant[c]:
                         _retirer(fiche, c)
                 notes += [f"{c} : refusé à la relecture → retiré" for c in retires_2]
+                journal_refus.suite(rapport, notes=notes)
                 if restes():
                     return fin("abandon", "controleurs", ctl["raisons"] + ["après relecture : " + r for r in restes()])
             motifs = {**dict(zip(ctl["refus"], ctl["raisons"])), **dict(zip(rel["refus"], rel["raisons"]))}
