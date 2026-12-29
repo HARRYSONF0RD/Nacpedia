@@ -119,6 +119,35 @@ class TestSenat(unittest.TestCase):
         self.assertFalse(validateur.senat_fiable("n'importe quoi", "accroche"))
 
 
+class TestSenatRenforce(unittest.TestCase):
+    """Alimentation sans source de rang A (validé par le fondateur le 2026-12-14) : 5 familles, 2 experts, unanimité."""
+    CIT = "often refuses dried foods"
+
+    def voter(self, votes):
+        self.dem = faux(votes)
+        with tempfile.TemporaryDirectory() as d:
+            return senat.voter_lot([{"champ": "accroche", "valeur": ACCROCHE, "faits": FAITS, "renforce": True}], PAGES, "google",
+                                   demander=self.dem, racine=d)["accroche"]
+
+    def test_unanimite(self):
+        r = self.voter([("oui", self.CIT)] * 5)
+        self.assertEqual((r["issue"], r["oui"], r["valides"], r["renforce"]), ("oui", 5, 5, True))
+        self.assertEqual(self.dem.appels.count("senateur"), 5)
+
+    def test_un_seul_non_suffit(self):
+        self.assertEqual(self.voter([("oui", self.CIT)] * 4 + [("non", self.CIT)])["issue"], "non")
+
+    def test_vote_invalide_attente(self):
+        self.assertEqual(self.voter([("oui", self.CIT)] * 4 + [("oui", "phrase inventée de toutes pièces")] * 4)["issue"], "attente")
+
+    def test_validateur_exige_cinq_sur_cinq_et_jamais_la_legalite(self):
+        d = {"champ": "alimentation", "issue": "fiable", "votes": "5/5", "date": "2026-12-29", "renforce": True}
+        self.assertTrue(validateur.senat_renforce([d], "alimentation"))
+        for faux_ in ({**d, "votes": "4/5"}, {**d, "votes": "3/3"}, {k: v for k, v in d.items() if k != "renforce"}):
+            self.assertFalse(validateur.senat_renforce([faux_], "alimentation"))
+        self.assertFalse(validateur.senat_renforce([{**d, "champ": "legalite"}], "legalite"))
+
+
 class TestCitations(unittest.TestCase):
     def test_coupure_et_espaces(self):
         page = "Males are territorial. It often refuses dried foods and needs live food."

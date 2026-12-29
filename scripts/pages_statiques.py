@@ -68,8 +68,17 @@ def grille(paires):
     return f'<div class="info-grid">{items}</div>'
 
 
-def texte_libre(titre, valeur):
-    return f"<h3>{titre}</h3><p>{e(valeur)}</p>" if valeur else ""
+MENTION_RENFORCE = "<p><em>Appui partiel, validé par vote renforcé.</em></p>"
+
+
+def vote_renforce(f, champ):
+    """Champ sans source de rang A, validé par le Sénat renforcé (règle d'or 1) : la mention est publique."""
+    infos = (f.get("sources") or {}).get("informations") or []
+    return any(d.get("champ") == champ and d.get("renforce") for s in infos for d in s.get("senat") or [])
+
+
+def texte_libre(titre, valeur, renforce=False):
+    return f"<h3>{titre}</h3><p>{e(valeur)}</p>" + (MENTION_RENFORCE if renforce else "") if valeur else ""
 
 
 def origine(f):
@@ -109,20 +118,20 @@ def contenu(f):
             eau = f.get("parametresEau") or {}
             h += f"<h3>🚰 Paramètres de l'eau</h3>{grille([('Part aquatique', eau.get('partAquatique')), ('Température de l’eau', eau.get('temperature')), ('pH', eau.get('pH')), ('Qualité de l’eau', eau.get('qualite'))])}"
         return (h + comportement(f.get("comportement"), "Taille du groupe")
-                + texte_libre("🌿 Aménagement du terrarium", f.get("amenagement")) + texte_libre("🦗 Alimentation", f.get("alimentation")) + texte_libre("🥚 Reproduction", f.get("reproduction")))
+                + texte_libre("🌿 Aménagement du terrarium", f.get("amenagement")) + texte_libre("🦗 Alimentation", f.get("alimentation"), vote_renforce(f, "alimentation")) + texte_libre("🥚 Reproduction", f.get("reproduction")))
     if r in ("Mammifères", "Oiseaux"):
         hab = f.get("parametresHabitat") or {}
         return (origine(f)
                 + f"<h3>📏 Caractéristiques</h3>{grille([('Taille adulte', c.get('tailleAdulte')), ('Poids', c.get('poids')), ('Espérance de vie', c.get('esperanceDeVie')), ('Activité', c.get('activite'))])}{ligne('Dimorphisme sexuel', c.get('dimorphismeSexuel'))}"
                 + f"<h3>🏠 Logement &amp; environnement</h3>{grille([('Logement minimum', hab.get('logement')), ('Température', hab.get('temperature')), ('Éclairage', hab.get('eclairage'))])}{ligne('Litière / fond', hab.get('substrat'))}{ligne('Équipement', hab.get('equipement'))}"
                 + comportement(f.get("comportement"), "Effectif conseillé")
-                + texte_libre("🧩 Aménagement &amp; enrichissement", f.get("amenagement")) + texte_libre("🍽️ Alimentation", f.get("alimentation")) + texte_libre("🥚 Reproduction", f.get("reproduction")))
+                + texte_libre("🧩 Aménagement &amp; enrichissement", f.get("amenagement")) + texte_libre("🍽️ Alimentation", f.get("alimentation"), vote_renforce(f, "alimentation")) + texte_libre("🥚 Reproduction", f.get("reproduction")))
     eau = f.get("parametresEau") or {}
     return (origine(f)
             + f"<h3>📏 Caractéristiques</h3>{grille([('Taille adulte', c.get('tailleAdulte')), ('Espérance de vie', c.get('esperanceDeVie')), ('Zone de nage', c.get('zoneDeNage'))])}{ligne('Dimorphisme sexuel', c.get('dimorphismeSexuel'))}"
             + f"<h3>🚰 Paramètres d'eau</h3>{grille([('Volume minimum', eau.get('volumeMinimum')), ('Dimensions du bac', eau.get('dimensionsBacMin')), ('Température', eau.get('temperature')), ('pH', eau.get('pH')), ('Dureté (GH)', eau.get('gh')), ('Dureté carbonatée (KH)', eau.get('kh'))])}"
             + comportement(f.get("comportement"), "Taille du groupe")
-            + texte_libre("🌿 Aménagement du bac", f.get("amenagement")) + texte_libre("🍃 Alimentation", f.get("alimentation")) + texte_libre("🐣 Reproduction", f.get("reproduction")))
+            + texte_libre("🌿 Aménagement du bac", f.get("amenagement")) + texte_libre("🍃 Alimentation", f.get("alimentation"), vote_renforce(f, "alimentation")) + texte_libre("🐣 Reproduction", f.get("reproduction")))
 
 
 def legalite(f):

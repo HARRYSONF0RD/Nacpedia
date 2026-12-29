@@ -7,6 +7,7 @@ rien. Les corrections seront proposées par ÉCHO, sans jamais changer un fait n
   python outils/langue.py texte "Les poisson est paisibles."          → fautes d'un texte
 """
 import json
+import re
 import sys
 import time
 import urllib.parse
@@ -42,6 +43,18 @@ def verifier(texte, envoyer=None):
         fautes.append({"message": m.get("message", ""), "extrait": texte[max(0, debut - 20):debut + long_ + 20],
                        "propositions": [r["value"] for r in (m.get("replacements") or [])[:3]], "regle": regle})
     return fautes
+
+
+_EN = set("the and of with for from to is are its at by or in this that which it be can has have their they not but as while when during no will these one two between near over among several days usually more most only also up".split())
+_FR = set("le la les de des du et un une dans pour avec en à au aux est sont par sur ou qui que ne pas se son sa ses ce cette plus".split())
+
+
+def en_anglais(texte):
+    """Vrai si un texte destiné à la fiche est resté en anglais (script, 2026-12-29 : 5 champs de Pseudomugil gertrudae
+    recopiés tels quels des pages anglaises, qu'aucun contrôle ne voyait). Une citation entre « » n'est pas comptée."""
+    mots = re.findall(r"[a-zà-ÿœ]+", re.sub(r"«[^»]*»", " ", texte or "").lower())
+    en, fr = sum(m in _EN for m in mots), sum(m in _FR for m in mots)
+    return en >= 2 and en > fr
 
 
 def textes_fiche(fiche, chemin=""):

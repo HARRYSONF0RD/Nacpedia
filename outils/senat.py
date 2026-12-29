@@ -3,7 +3,10 @@ seuil de sources (1 A, ou 2 B, ou 3 C : poids A = 1, B = 1/2, C = 1/3, total ≥
 
   Doute (web.doute) = poids total d'au moins 1/2 et sous 1 : une seule source B, deux C, une B et une C.
   Sous 1/2 (une seule C, aucune source) : refus dans tous les cas, sans vote.
-  Santé, alimentation, réglementation sans source de rang A : jamais de vote (rang A exigé, règle d'or).
+  Réglementation sans source de rang A : jamais de vote (rang A exigé, règle d'or 1).
+  Santé et alimentation, seuil atteint (2 B ou 3 C) mais sans source de rang A : SÉNAT RENFORCÉ (validé par le fondateur
+  le 2026-12-14, codé le 2026-12-29) : 5 votants de 5 familles différentes, dont 2 experts du domaine, UNANIMITÉ des
+  5 votes valides, mention publique « appui partiel, validé par vote renforcé ». Un seul « non » = non.
 
 Usages : l'accroche écrite par ÉCHO, et tout champ d'entretien en doute (chaine_fiche.affaiblir).
 
@@ -35,6 +38,7 @@ SENATEURS = 3
 QUORUM = 3          # votes valides nécessaires par champ (tous les sénateurs)
 MAJORITE = 2        # « oui » nécessaires
 FENETRE = 600       # caractères de page gardés de part et d'autre de chaque extrait
+SENATEURS_RENFORCE = 5  # santé et alimentation sans rang A : 5 votes valides, 5 « oui »
 LOT_MAX = 4         # champs votés dans une même séance du Sénat
 FAMILLES_SENAT = FAMILLES_VOTE + ("zhipu",)
 
@@ -78,6 +82,13 @@ CONSIGNE_SENATEUR = (
     "vote. citation : le passage exact de la page de ce champ qui a le plus pesé. Un vote par champ. " + COMMUN)
 
 
+ROLES_EXPERTS = (
+    "\n\nTu sièges comme EXPERT DU BIEN-ÊTRE ANIMAL (ASCLÉPIOS) : vote « non » si ce qui est écrit peut nuire à l'animal "
+    "(aliment inadapté, dangereux ou en contradiction avec le régime dit par les passages).",
+    "\n\nTu sièges comme EXPERT DU GROUPE D'ANIMAUX de cette fiche : vote « non » si un éleveur sérieux de cette espèce "
+    "trouverait l'information fausse, trop générale ou trompeuse d'après les passages.")
+
+
 def passages(faits, pages):
     """Pour chaque fait cité : le passage de sa page autour de l'extrait (le sénateur VÉRIFIE la page, pas un résumé)."""
     par_url = {p["url"]: p["texte"] for p in pages or []}
@@ -109,8 +120,12 @@ def cite(citation, textes):
     return any(all(present(m, t) for m in morceaux) for t in textes)
 
 
-def _seance(items, pages, famille_redacteur, k):
+def _seance(items, pages, famille_redacteur, k, renforce=False):
     """Une séance du Sénat sur au plus LOT_MAX champs. Renvoie {champ: résultat}."""
+    sieges = quorum = SENATEURS_RENFORCE if renforce else SENATEURS
+    if not renforce:
+        quorum = QUORUM
+    majorite = SENATEURS_RENFORCE if renforce else MAJORITE
     champs = [{"champ": it["champ"], "texte_a_publier": it["valeur"], "passages_de_la_page": passages(it["faits"], pages)}
               for it in items]
     textes = {c["champ"]: [p["passage"] for p in c["passages_de_la_page"]] + [str(c["texte_a_publier"] or "")] for c in champs}
@@ -137,7 +152,8 @@ def _seance(items, pages, famille_redacteur, k):
         sous = {"champs": [c for c in champs if c["champ"] in champs_a_voter]}
         if rappel:
             sous["rappel"] = rappel
-        agent = Agent("senateur", f"SÉNATEUR {i + 1}", SENATEUR, consigne=CONSIGNE_SENATEUR, critique=True,
+        agent = Agent("senateur", f"SÉNATEUR {i + 1}", SENATEUR, critique=True,
+                      consigne=CONSIGNE_SENATEUR + (ROLES_EXPERTS[i] if renforce and i < len(ROLES_EXPERTS) else ""),
                       max_jetons=300 + 350 * len(sous["champs"]))
         try:
             r = lancer_strict(agent, {**sous, "plaidoirie_pour": [a for a in plaidoiries["pour"] if a["champ"] in champs_a_voter],
@@ -178,13 +194,13 @@ def _seance(items, pages, famille_redacteur, k):
         return True
 
     restantes = list(candidates)
-    while restantes and i < SENATEURS:
+    while restantes and i < sieges:
         sieger(restantes.pop(0), list(textes))
     # Vote manquant ou non valable sur un champ (citation introuvable, champ oublié) : redemandé, pour ce champ
     # seulement, à un sénateur d'une AUTRE famille (2026-12-14, essai n°13 : une fiche entière en attente pour un
     # seul vote invalide). Jamais deux votes de la même famille sur un champ ; plus de famille = attente, comme avant.
     def manquants():
-        return [c for c, vs in votes.items() if sum(1 for v in vs if v["valide"]) < QUORUM]
+        return [c for c, vs in votes.items() if sum(1 for v in vs if v["valide"]) < quorum]
     while restantes and manquants():
         fam = restantes.pop(0)
         a_voter = [c for c in manquants() if not any(v["valide"] and v.get("famille") == fam for v in votes[c])]
@@ -197,10 +213,10 @@ def _seance(items, pages, famille_redacteur, k):
         base = {"votes": vs, "oui": oui, "valides": len(valides),
                 "pour": [a for a in plaidoiries["pour"] if a["champ"] == c],
                 "contre": [a for a in plaidoiries["contre"] if a["champ"] == c]}
-        if len(valides) < QUORUM:
-            sortie[c] = {**base, "issue": "attente", "raison": f"quorum non atteint ({len(valides)} vote(s) valide(s) sur {QUORUM})"}
+        if len(valides) < quorum:
+            sortie[c] = {**base, "issue": "attente", "raison": f"quorum non atteint ({len(valides)} vote(s) valide(s) sur {quorum})"}
         else:
-            sortie[c] = {**base, "issue": "oui" if oui >= MAJORITE else "non", "raison": f"{oui} oui sur {len(valides)} votes valides"}
+            sortie[c] = {**base, "renforce": renforce, "issue": "oui" if oui >= majorite else "non", "raison": f"{oui} oui sur {len(valides)} votes valides"}
     return sortie
 
 
@@ -208,8 +224,10 @@ def voter_lot(items, pages, famille_redacteur=None, **k):
     """items = [{"champ", "valeur", "faits"}] : tous les champs en doute d'une fiche, votés par lots de LOT_MAX.
     Renvoie {champ: {"issue": "oui" | "non" | "attente", "raison", "votes", "oui", "valides", "pour", "contre"}}."""
     sortie = {}
-    for i in range(0, len(items), LOT_MAX):
-        sortie.update(_seance(items[i:i + LOT_MAX], pages, famille_redacteur, k))
+    for renforce in (False, True):  # champs « renforce » (santé, alimentation sans rang A) : séance à part
+        groupe = [it for it in items if bool(it.get("renforce")) == renforce]
+        for i in range(0, len(groupe), LOT_MAX):
+            sortie.update(_seance(groupe[i:i + LOT_MAX], pages, famille_redacteur, k, renforce))
     return sortie
 
 
@@ -225,4 +243,5 @@ def marquer_sources(fiche, champ, ids, resultat, jour=None):
         if s.get("id") in ids:
             s["senat"] = [x for x in s.get("senat") or [] if x.get("champ") != champ] + [{
                 "champ": champ, "issue": "fiable", "votes": f"{resultat['oui']}/{resultat['valides']}",
+                **({"renforce": True} if resultat.get("renforce") else {}),
                 "date": jour or date.today().isoformat()}]

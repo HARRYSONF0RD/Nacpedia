@@ -129,6 +129,8 @@
   "redigePar": ["conseil-ia", "humain"],
   "sujetsRangA": {
     "_lisez_moi": "Entrées de preuves (préfixe du chemin) qui exigent au moins une source de rang A (règle d'or 1) : santé, alimentation, réglementation.",
-    "prefixes": ["alimentation", "legalite", "sante", "statutLegal", "alerteUE"]
+    "prefixes": ["alimentation", "legalite", "sante", "statutLegal", "alerteUE"],
+    "_voteRenforce": "Sans rang A mais avec l'appui normal (2 B ou 3 C) : 5 oui sur 5 au Sénat renforcé (fondateur, 2026-12-14). Jamais la réglementation.",
+    "voteRenforce": ["alimentation", "sante"]
   }
 }

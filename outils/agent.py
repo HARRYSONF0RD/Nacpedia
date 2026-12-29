@@ -252,7 +252,7 @@ IDENTITE_VOTE = ("\n\nTON IDENTITÉ DE VOTANT : tu juges UNIQUEMENT depuis ton r
 
 class Agent:
     def __init__(self, fonction, nom, schema, consigne=None, sujet=None, critique=False, max_jetons=2048, temperature=0.2,
-                 decoupe=None, valider=None, moteurs=(), metier=None):
+                 decoupe=None, valider=None, moteurs=(), metier=None, nettoyer=None):
         """decoupe (2026-12-14, contrôle du flux par l'Aiguilleur) : ce qui peut partir en petits paquets si la demande
         dépasse le budget de l'Aiguilleur. {"entree": chemin dans l'entrée ("faits", "fiche", "pages.0.texte"), "sortie":
         liste de la réponse à réunir, "par_element": jetons de réponse prévus par élément (250 par défaut),
@@ -266,6 +266,7 @@ class Agent:
         # valider(sortie, entree) -> [erreurs] (2026-12-15, tri de CADMOS) : contrôle par script après le schéma ; une
         # erreur renvoie la réponse à corriger, exactement comme une erreur de schéma.
         self.valider = valider
+        self.nettoyer = nettoyer  # nettoyer(sortie) -> sortie, avant le schéma : ne fait que RETIRER des éléments inutilisables
         # moteurs : seuls moteurs permis à cet agent (2026-12-15, CADMOS : jamais un moteur de secours pour rédiger)
         self.moteurs = tuple(moteurs)
 
@@ -431,6 +432,8 @@ class Agent:
             impose, jetons = r["moteur"], jetons + (r.get("jetons") or 0)
             try:
                 sortie = extraire_json(r["texte"])
+                if self.nettoyer:
+                    sortie = self.nettoyer(sortie)
                 erreurs = verifier_schema(sortie, self.schema)
                 if not erreurs and self.valider:
                     erreurs = list(self.valider(sortie, entree) or [])

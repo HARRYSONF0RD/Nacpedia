@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T12:44:01+00:00",
+ "genere_le": "2026-12-29T13:07:29+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -297,13 +297,13 @@
    "type": "module",
    "bloc": "Aiguilleur (moteurs d'IA)",
    "role": "Moteur d'agents (PLAN.md section 5, étape 5) : la classe commune de tous les agents IA du conseil.",
-   "lignes": 473,
+   "lignes": 476,
    "depend_de": [
     "outils/gaia.py",
     "outils/moteur.py"
    ],
    "agents": [],
-   "empreinte": "4aa364af83ff",
+   "empreinte": "f8963cc351d0",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
@@ -342,9 +342,10 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Les quatre premiers agents (étape 5) : chercher → évaluer → extraire → rédiger.",
-   "lignes": 484,
+   "lignes": 498,
    "depend_de": [
     "outils/agent.py",
+    "outils/langue.py",
     "outils/web.py"
    ],
    "agents": [
@@ -354,10 +355,11 @@
     "THÉMIS",
     "ÉCHO"
    ],
-   "empreinte": "2825130993b4",
+   "empreinte": "0ffcd2658741",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
+    "tests/test_langue_reprise.py",
     "tests/test_remise_quotas.py",
     "tests/test_tri_cadmos.py",
     "tests/test_tri_oublis.py"
@@ -503,7 +505,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
-   "lignes": 1438,
+   "lignes": 1462,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -519,10 +521,11 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "53481100d60b",
+   "empreinte": "70e61db581f6",
    "tests": [
     "tests/test_anticipation.py",
     "tests/test_chaine_fiche.py",
+    "tests/test_langue_reprise.py",
     "tests/test_reecriture_vitaux.py",
     "tests/test_reprise_champs.py",
     "tests/test_seuil_publication.py",
@@ -957,16 +960,20 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Correcteur de français par script, sans IA (2026-12-13) : première brique de l'agent du français (ÉCHO).",
-   "lignes": 86,
+   "lignes": 99,
    "depend_de": [
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "6f0432d6356f",
+   "empreinte": "d5bdc08663e0",
    "tests": [
-    "tests/test_langue.py"
+    "tests/test_langue.py",
+    "tests/test_langue_reprise.py"
    ],
-   "utilise_par": []
+   "utilise_par": [
+    "outils/agents.py",
+    "outils/validateur.py"
+   ]
   },
   "outils/liste_ue.py": {
    "id": "outils/liste_ue.py",
@@ -1276,7 +1283,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Le Sénat (décision du fondateur, 2026-12-14) : un vote impartial tranche quand une information est JUSTE SOUS le seuil de sources (1 A, ou 2 B, ou 3 C : poids A = 1, B = 1/2, C = 1/3, total ≥ 1).",
-   "lignes": 229,
+   "lignes": 248,
    "depend_de": [
     "outils/agent.py",
     "outils/web.py"
@@ -1286,7 +1293,7 @@
     "MOMOS",
     "SÉNATEUR {i + 1}"
    ],
-   "empreinte": "d0533699cf42",
+   "empreinte": "1364c508c9ec",
    "tests": [
     "tests/test_chaine_fiche.py",
     "tests/test_resilience.py",
@@ -1426,12 +1433,13 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Validateur des fiches (script sans IA, PLAN.md section 5) : il peut interrompre toute publication.",
-   "lignes": 623,
+   "lignes": 637,
    "depend_de": [
+    "outils/langue.py",
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "7bdb818a0b40",
+   "empreinte": "0b038540acfc",
    "tests": [
     "tests/test_senat.py",
     "tests/test_validateur.py"
@@ -1506,13 +1514,13 @@
    "type": "script",
    "bloc": "Site public",
    "role": "--- Wiki (commun à toutes les pages wiki-*.html) --- Chaque page déclare ses sources via `window.SOURCES_DONNEES` avant de charger app.js (défaut : poisson + plantes, wiki eau douce).",
-   "lignes": 539,
+   "lignes": 541,
    "depend_de": [],
    "lit": [
     "donnees/plantes.json",
     "donnees/poisson.json"
    ],
-   "empreinte": "fc95b32d82c9",
+   "empreinte": "ba0798dd09cc",
    "utilise_par": [
     "site/sw.js",
     "site/wiki-amphibiens.html",

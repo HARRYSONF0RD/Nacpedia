@@ -241,7 +241,11 @@ def affaiblir(fiche, fichier, appuis, racine=RACINE, doutes=None):
         if ok and not manque_a:
             continue
         # Juste sous le seuil (une B, deux C, une B et une C) : le Sénat tranchera (fondateur, 2026-12-14) ; le champ
-        # reste en place en attendant. Jamais pour un champ qui exige le rang A (santé, alimentation, réglementation).
+        # reste en place en attendant. Jamais pour un champ qui exige le rang A (santé, alimentation, réglementation), sauf
+        # le Sénat RENFORCÉ pour santé et alimentation déjà bien appuyées (5 votes sur 5, fondateur, 2026-12-14).
+        if doutes is not None and ok and manque_a and chemin.split(".")[0] in validateur.SCH["sujetsRangA"]["voteRenforce"]:
+            doutes.append({"champ": chemin, "organismes": orgs, "appui": web.decrire_appui(meilleur) + ", sans rang A", "renforce": True})
+            continue
         if doutes is not None and not manque_a and web.doute(total):
             doutes.append({"champ": chemin, "organismes": orgs, "appui": web.decrire_appui(meilleur)})
             continue
@@ -290,7 +294,8 @@ def voter_doutes(fiche, fichier, appuis, faits, pages, doutes, famille_redacteur
     import senat
     par_id = {f["id"]: f for f in faits}
     items = [{"champ": d["champ"], "valeur": validateur._valeur(fiche, d["champ"]),
-              "faits": [par_id[i] for a in appuis if a["champ"] == d["champ"] for i in a["faits"] if i in par_id]}
+              "faits": [par_id[i] for a in appuis if a["champ"] == d["champ"] for i in a["faits"] if i in par_id],
+              **({"renforce": True} if d.get("renforce") else {})}
              for d in doutes]
     res = senat.voter_lot(items, pages, famille_redacteur, racine=racine, **k)
     issues, attente, manques = {}, [], []
@@ -1005,24 +1010,29 @@ class Memoire:
 
     def __init__(self, demander, racine, nom):
         self._d, self.vrai_moteur = demander, getattr(demander, "vrai_moteur", False)
+        self._signes = {}
         self.fichier = Path(racine) / "etat" / "reprises" / f"{validateur.slug(nom)}.json"
-        self.nouvelles, self.coupee, self._vus = 0, False, {}
+        self.nouvelles, self.coupee, self._vus, self.pannes, self.point = 0, False, {}, 0, None
         try:
             d = json.loads(self.fichier.read_text(encoding="utf-8"))
             vieux = (date.today() - date.fromisoformat(d["le"])).days > ATTENTE_JOURS_MAX
             self.reponses = {} if vieux else d["reponses"]
+            self.point = None if vieux else d.get("point")  # rédaction acceptée la nuit précédente
         except (OSError, ValueError, KeyError):
             self.reponses = {}
 
     def __call__(self, messages, **k):
         cle = hashlib.sha256(json.dumps([messages, k], sort_keys=True, ensure_ascii=False, default=str).encode("utf-8")).hexdigest()[:24]
         rang = self._vus[cle] = self._vus.get(cle, 0) + 1
+        if "(senateur)" in str(messages[0].get("content", ""))[:20000]:
+            self._signes.setdefault("senateur", set()).add(cle)
         deja = self.reponses.get(cle, [])
         if len(deja) >= rang:
             return dict(deja[rang - 1])
         try:
             r = self._d(messages, **k)
         except Exception as e:
+            self.pannes += 1
             self.coupee = self.coupee or "budget de la nuit" in str(e) or "plafond de requêtes" in str(e)
             raise
         self.reponses.setdefault(cle, []).append({c: r.get(c) for c in ("texte", "moteur", "modele", "famille", "jetons")})
@@ -1030,7 +1040,12 @@ class Memoire:
         return r
 
     def garder(self):
-        self._ecrire({"le": date.today().isoformat(), "reponses": self.reponses})
+        self._ecrire({"le": date.today().isoformat(), "reponses": self.reponses, **({"point": self.point} if self.point else {})})
+
+    def oublier(self, signature):
+        """Réponses d'un agent à redemander vraiment (2026-12-29 : un sénateur à la citation introuvable rendait la même
+        réponse chaque nuit, jusqu'à l'abandon)."""
+        self.reponses = {c: r for c, r in self.reponses.items() if c not in self._signes.get(signature, ())}
 
     def vider(self):
         if self.fichier.exists():  # vidée, pas effacée : la branche « travail » ne retire jamais un fichier
@@ -1079,6 +1094,8 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             rapport["coupures"] = (precedent.get("coupures") or 0) + 1
         if etat == "attente" and reprise:
             rapport["reprise_de"] = ancien
+        if memoire and etat == "attente" and not memoire.pannes and any("quorum non atteint" in r for r in raisons):
+            memoire.oublier("senateur")  # tous ont répondu mais un vote ne compte pas : la question est vraiment reposée
         if memoire:  # réponse inutilisable d'une IA : la question sera vraiment reposée
             memoire.garder() if etat == "attente" and etape != "réponse" else memoire.vider()
         if etat == "abandon":
@@ -1128,16 +1145,18 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         interdite = _hors_liste_ue(*[n for n in [((api or {}).get("gbif") or {}).get("nom_valide")] if n])
         if interdite:
             return fin("abandon", "legalite", [interdite])
-        if reprise:
+        point = memoire.point if memoire else None
+        if reprise or point:
             pages = []
-            for pid, u in reprise["pages"].items():
+            for pid, u in (point or reprise)["pages"].items():
                 try:
                     pages.append({"id": pid, "url": u, "texte": o["lire"](u)[:TEXTE_PAGE_MAX]})
                 except Exception:  # noqa: BLE001 — page momentanément muette : ses faits restent, le Sénat ne la verra pas
                     continue
-            ex = {"acceptes": reprise["faits"]}
-            rapport["etapes"]["pages"] = {"lues": [p["url"] for p in pages], "illisibles": [], "ids": reprise["pages"]}
-            rapport["etapes"]["reprise"] = {"champs_gardes": sorted(reprise["valides"])}
+            ex = {"acceptes": json.loads(json.dumps(point["faits"])) if point else reprise["faits"]}
+            rapport["etapes"]["pages"] = {"lues": [p["url"] for p in pages], "illisibles": []}
+            rapport["etapes"]["pages"]["ids"] = dict((point or reprise)["pages"])
+            rapport["etapes"]["reprise"] = {"champs_gardes": sorted(reprise["valides"]) if reprise else [], "redaction_gardee": bool(point)}
         else:
             r = agents.chercher({"espece": nom, "fiche": fiche_actuelle or {}, "api": api}, **k)
             rapport["etapes"]["ARGOS"] = {"moteur": r["moteur"], "changements": r["sortie"]["changements"]}
@@ -1181,7 +1200,12 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             return fin("abandon", "faits", [f"{len(ex['acceptes'])} fait(s) prouvé(s), il en faut {FAITS_MIN}"])
         # 5. CADMOS
         try:
-            red = agents.rediger(nom, ex["acceptes"], modele, **k)
+            # Rédaction déjà acceptée la nuit précédente (2026-12-29) : une page web qui change d'un mot faisait tout relire
+            # et tout réécrire. Sources, votes, contrôleurs et scripts repassent tous sur la fiche, comme la première fois.
+            red = json.loads(json.dumps(point["red"])) if point else agents.rediger(nom, ex["acceptes"], modele, **k)
+            if memoire and not point:
+                memoire.point = json.loads(json.dumps({"pages": rapport["etapes"]["pages"]["ids"], "faits": ex["acceptes"], "red": red},
+                                                      ensure_ascii=False, default=str))
         except ErreurAgent as e:
             # Aucun moteur de rédaction (Gemini, GLM) disponible : la fiche attend le retour du quota (2026-12-15),
             # au lieu d'être rédigée par un moteur de secours (essai n°18).

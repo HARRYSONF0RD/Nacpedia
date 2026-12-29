@@ -1,4 +1,8 @@
 [
+  {"version": "1.22.1", "date": "2026-12-29", "items": [
+    {"pour": "public", "texte": "Fiches écrites par les IA : si l'alimentation n'a aucune source scientifique, elle est publiée seulement quand 5 IA différentes sont toutes d'accord, et la fiche le dit (« appui partiel, validé par vote renforcé »)."},
+    {"pour": "public", "texte": "Une fiche écrite par les IA dont un texte est resté en anglais est maintenant refusée."}
+  ]},
  {
   "version": "1.22.0",
   "date": "2026-12-29",

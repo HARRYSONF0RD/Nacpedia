@@ -46,7 +46,9 @@ const habiller = (html) => html.replace(/<h3>(🌍|🤝|📏|🚰|🪴|🌡️|�
 
 const origine = (f) => `<h3>🌍 Origine &amp; biotope</h3>${ligne('Région d\'origine', f.origine.region)}${ligne('Biotope naturel', f.origine.biotope)}`;
 const comportement = (c, libelleGroupe) => `<h3>🤝 Comportement &amp; cohabitation</h3>${ligne('Sociabilité', c.sociabilite)}${ligne(libelleGroupe, c.tailleGroupe)}${ligne('Cohabitation', c.cohabitation)}`;
-const texteLibre = (titre, valeur) => `<h3>${titre}</h3><p>${valeur}</p>`;
+const texteLibre = (titre, valeur, renforce) => `<h3>${titre}</h3><p>${valeur}</p>` + (renforce ? '<p><em>Appui partiel, validé par vote renforcé.</em></p>' : '');
+// Champ sans source de rang A, validé par le Sénat renforcé (règle d'or 1) : la mention est publique.
+const voteRenforce = (f, champ) => ((f.sources || {}).informations || []).some(s => (s.senat || []).some(d => d.champ === champ && d.renforce));
 // Photos : adresses relatives du JSON (photos/x.v<hash>.jpg). AVIF (≈ 33 % plus léger) si le navigateur le décode (détection dans pwa.js), JPEG sinon.
 let avifOk = false;
 const photo = (u) => (avifOk ? u.replace(/\.jpg$/, '.avif') : u);
@@ -129,7 +131,7 @@ function rendreContenuAnimal(f) {
     + `<h3>📏 Caractéristiques</h3>${grille([['Taille adulte', c.tailleAdulte], ['Espérance de vie', c.esperanceDeVie], ['Zone de nage', c.zoneDeNage]])}${ligne('Dimorphisme sexuel', c.dimorphismeSexuel)}`
     + `<h3>🚰 Paramètres d'eau</h3>${grille([['Volume minimum', e.volumeMinimum], ['Dimensions du bac', e.dimensionsBacMin], ['Température', e.temperature], ['pH', e.pH], ['Dureté (GH)', e.gh], ['Dureté carbonatée (KH)', e.kh]])}`
     + comportement(f.comportement, 'Taille du groupe')
-    + texteLibre('🌿 Aménagement du bac', f.amenagement) + texteLibre('🍃 Alimentation', f.alimentation) + texteLibre('🐣 Reproduction', f.reproduction);
+    + texteLibre('🌿 Aménagement du bac', f.amenagement) + texteLibre('🍃 Alimentation', f.alimentation, voteRenforce(f, 'alimentation')) + texteLibre('🐣 Reproduction', f.reproduction);
 }
 
 function rendreContenuPlante(f) {
@@ -147,7 +149,7 @@ function rendreContenuReptile(f) {
     + `<h3>📏 Caractéristiques</h3>${grille([['Taille adulte', c.tailleAdulte], ['Espérance de vie', c.esperanceDeVie], ['Activité', c.activite]])}${ligne('Dimorphisme sexuel', c.dimorphismeSexuel)}`
     + `<h3>🌡️ Paramètres du terrarium</h3>${grille([['Dimensions minimum', t.dimensionsTerrariumMin], ['Température (zone chaude)', t.temperatureJourChaud], ['Température (zone froide)', t.temperatureJourFroid], ['Température (nuit)', t.temperatureNuit], ['Hygrométrie', t.hygrometrie], ['Besoin en UVB', t.uvb]])}${ligne('Substrat', t.substrat)}`
     + comportement(f.comportement, 'Taille du groupe')
-    + texteLibre('🌿 Aménagement du terrarium', f.amenagement) + texteLibre('🦗 Alimentation', f.alimentation) + texteLibre('🥚 Reproduction', f.reproduction);
+    + texteLibre('🌿 Aménagement du terrarium', f.amenagement) + texteLibre('🦗 Alimentation', f.alimentation, voteRenforce(f, 'alimentation')) + texteLibre('🥚 Reproduction', f.reproduction);
 }
 
 // Invertébrés de terrarium (insectes ; arachnides exclus) : mêmes sections que les reptiles, avec des paramètres adaptés (température et hygrométrie générales).
@@ -158,7 +160,7 @@ function rendreContenuInvertebre(f) {
     + `<h3>📏 Caractéristiques</h3>${grille(ok([['Taille adulte', c.tailleAdulte], ['Espérance de vie', c.esperanceDeVie], ['Activité', c.activite]]))}${ligne('Dimorphisme sexuel', c.dimorphismeSexuel)}`
     + `<h3>🌡️ Paramètres du terrarium</h3>${grille(ok([['Dimensions minimum', t.dimensionsTerrariumMin], ['Température', t.temperature], ['Hygrométrie', t.hygrometrie], ['Lumière', t.lumiere]]))}${ligne('Substrat', t.substrat)}`
     + comportement(f.comportement, 'Taille du groupe')
-    + texteLibre('🌿 Aménagement du terrarium', f.amenagement) + texteLibre('🦗 Alimentation', f.alimentation) + texteLibre('🥚 Reproduction', f.reproduction);
+    + texteLibre('🌿 Aménagement du terrarium', f.amenagement) + texteLibre('🦗 Alimentation', f.alimentation, voteRenforce(f, 'alimentation')) + texteLibre('🥚 Reproduction', f.reproduction);
 }
 
 // Amphibiens : paramètres du terrarium + paramètres de l'eau (page wiki-amphibiens.html).
@@ -170,7 +172,7 @@ function rendreContenuAmphibien(f) {
     + `<h3>🌡️ Paramètres du terrarium</h3>${grille(ok([['Dimensions minimum', t.dimensionsTerrariumMin], ['Température', t.temperature], ['Hygrométrie', t.hygrometrie], ['Besoin en UVB', t.uvb]]))}${ligne('Substrat', t.substrat)}`
     + `<h3>🚰 Paramètres de l'eau</h3>${grille(ok([['Part aquatique', e.partAquatique], ["Température de l'eau", e.temperature], ['pH', e.pH], ["Qualité de l'eau", e.qualite]]))}`
     + comportement(f.comportement, 'Taille du groupe')
-    + texteLibre('🌿 Aménagement du terrarium', f.amenagement) + texteLibre('🦗 Alimentation', f.alimentation) + texteLibre('🥚 Reproduction', f.reproduction);
+    + texteLibre('🌿 Aménagement du terrarium', f.amenagement) + texteLibre('🦗 Alimentation', f.alimentation, voteRenforce(f, 'alimentation')) + texteLibre('🥚 Reproduction', f.reproduction);
 }
 
 function rendreContenuCompagnon(f) {
@@ -179,7 +181,7 @@ function rendreContenuCompagnon(f) {
     + `<h3>📏 Caractéristiques</h3>${grille([['Taille adulte', c.tailleAdulte], ['Poids', c.poids], ['Espérance de vie', c.esperanceDeVie], ['Activité', c.activite]])}${ligne('Dimorphisme sexuel', c.dimorphismeSexuel)}`
     + `<h3>🏠 Logement &amp; environnement</h3>${grille([['Logement minimum', h.logement], ['Température', h.temperature], ['Éclairage', h.eclairage]])}${ligne('Litière / fond', h.substrat)}${ligne('Équipement', h.equipement)}`
     + comportement(f.comportement, 'Effectif conseillé')
-    + texteLibre('🧩 Aménagement &amp; enrichissement', f.amenagement) + texteLibre('🍽️ Alimentation', f.alimentation) + texteLibre('🥚 Reproduction', f.reproduction);
+    + texteLibre('🧩 Aménagement &amp; enrichissement', f.amenagement) + texteLibre('🍽️ Alimentation', f.alimentation, voteRenforce(f, 'alimentation')) + texteLibre('🥚 Reproduction', f.reproduction);
 }
 
 const RENDUS = { Plantes: rendreContenuPlante, Reptiles: rendreContenuReptile, Invertébrés: rendreContenuInvertebre, Amphibiens: rendreContenuAmphibien, Mammifères: rendreContenuCompagnon, Oiseaux: rendreContenuCompagnon };

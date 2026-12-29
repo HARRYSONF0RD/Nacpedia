@@ -19,6 +19,7 @@ Un script vérifie que **chaque** fait est classé : un seul oubli et ta répons
 - **unités** : seulement des litres, des centimètres et des °C, jamais de gallons, de pouces ni de °F. Un fait en gallons porte déjà sa « conversion par script » : reprends ce nombre de litres ;
 - **le volume du bac s'écrit une seule fois**, dans `parametresEau.volumeMinimum`, et ses dimensions dans `parametresEau.dimensionsBacMin` ; jamais dans `amenagement` ni ailleurs (deux volumes différents = contradiction refusée) ;
 - un fait peut avoir sa `valeur` dans la langue d'origine : traduis-la fidèlement, sans rien ajouter ;
+- **toute la fiche est en français**, sans exception : aucune phrase ni morceau de phrase en anglais. Un script refuse la fiche si un seul champ est resté en anglais ;
 - ton neutre et prudent, jamais d'exagération (« idéal pour débutant » seulement si un fait le dit) ;
 - santé : décrire les signes et renvoyer vers un vétérinaire NAC, jamais de traitement ni de dose.
 

@@ -20,6 +20,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
 from agent import Agent, ErreurAgent  # noqa: E402,F401
+import langue  # noqa: E402
 import web  # noqa: E402
 
 TEXTE = {"type": "string", "minLength": 1}
@@ -51,6 +52,7 @@ EXTRACTEUR = Agent("extracteur", "ARIANE", {
         "properties": {"champ": TEXTE, "valeur": TEXTE, "extrait": {"type": "string", "minLength": 20, "maxLength": 300},
                        "source": TEXTE}}},
         "pieges": {"type": "array", "items": {"type": "string"}}}}, max_jetons=8192,
+    nettoyer=lambda s: ecarter_extraits(s),
     decoupe={"entree": "pages.0.texte", "sortie": "faits", "par_element": 1500})  # une page longue = plusieurs morceaux
 
 TRADUCTEUR = Agent("traducteur", "ÉCHO", {
@@ -178,6 +180,15 @@ def evaluer(sources, famille_chercheur=None, **k):
     ids = {s["id"] for s in sources}
     r["sortie"]["evaluations"] = [e for e in r["sortie"]["evaluations"] if e["id"] in ids]  # rien d'inventé
     return r
+
+
+def ecarter_extraits(sortie):
+    """Un fait à l'extrait trop court ou trop long est écarté seul (2026-12-29) : il faisait refuser toute la page, et la
+    page était perdue après 3 essais. Il n'est jamais publié, dans un cas comme dans l'autre."""
+    if isinstance(sortie, dict) and isinstance(sortie.get("faits"), list):
+        sortie["faits"] = [f for f in sortie["faits"] if not (isinstance(f, dict) and isinstance(f.get("extrait"), str)
+                                                              and not 20 <= len(f["extrait"]) <= 300)]
+    return sortie
 
 
 def extraire(espece, champs, pages, **k):
@@ -373,6 +384,9 @@ def verifier_fiche(sortie, entree):
     if etrangeres:
         err.append(f"unités : {', '.join(etrangeres[:10])} contient des gallons, des pouces ou des °F ; écris seulement en litres, "
                    "en centimètres et en °C (les faits en gallons portent déjà leur conversion par script)")
+    anglais = [c for c, v in _textes(fiche) if c.split(".")[0] not in ("sources", "preuves", "legalite", "nomScientifique") and langue.en_anglais(v)]
+    if anglais:
+        err.append(f"langue : {', '.join(anglais[:12])} écrit(s) en anglais ; traduis fidèlement en français, sans rien ajouter ni retirer")
     return err
 
 

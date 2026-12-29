@@ -25,6 +25,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
+import langue  # noqa: E402
 import web  # noqa: E402
 
 ESPECES = RACINE / "data" / "especes"
@@ -281,6 +282,13 @@ def senat_fiable(decisions, champ):
     return False
 
 
+def senat_renforce(decisions, champ):
+    """Vote RENFORCÉ (santé, alimentation sans rang A ; fondateur, 2026-12-14) : 5 oui sur 5, rien de moins. Jamais la légalité."""
+    return champ.split(".")[0] in SCH["sujetsRangA"]["voteRenforce"] and any(
+        isinstance(d, dict) and d.get("champ") == champ and d.get("issue") == "fiable" and d.get("date")
+        and d.get("renforce") is True and d.get("votes") == "5/5" for d in (decisions if isinstance(decisions, list) else []))
+
+
 def regles_ia(fiche, fichier, liens=False):
     e = []
     infos = _sources(fiche)
@@ -335,11 +343,17 @@ def regles_ia(fiche, fichier, liens=False):
             ok = True
         if not ok:
             e.append(Ecart("I03", "erreur", "ia", f"preuves.{chemin} : appui insuffisant ({web.decrire_appui(meilleur)}) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)"))
-        if any(chemin == p or chemin.startswith(p + ".") for p in prefixes) and not any(r == "A" for _, r, _ in connus):
+        if any(chemin == p or chemin.startswith(p + ".") for p in prefixes) and not any(r == "A" for _, r, _ in connus) \
+                and not any(senat_renforce(par_senat.get(i), chemin) for i in ids if i in par_id):
             e.append(Ecart("I04", "erreur", "ia", f"preuves.{chemin} : aucune source de rang A (santé, alimentation, réglementation)"))
     for oblig in ("alimentation", "legalite"):
         if not any(c == oblig or c.startswith(oblig + ".") for c in preuves):
             e.append(Ecart("I04", "erreur", "ia", f"preuves : aucune entrée pour « {oblig} »"))
+
+    # Langue : une fiche écrite par les IA est en français (2026-12-29)
+    for chemin, texte in langue.textes_fiche(fiche):
+        if langue.en_anglais(texte):
+            e.append(Ecart("I10", "erreur", "ia", f"{chemin} : écrit en anglais"))
 
     # Réglementation : France + CITES
     leg = fiche.get("legalite") or {}
