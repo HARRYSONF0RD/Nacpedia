@@ -1,1 +1,26 @@
-{}
+{
+ "danio-erythromicron": {
+  "nom": "Danio erythromicron",
+  "date": "2026-12-29",
+  "etat": "refus",
+  "raisons": [
+   "1 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "sundadanio-axelrodi": {
+  "nom": "Sundadanio axelrodi",
+  "date": "2026-12-29",
+  "etat": "refus",
+  "raisons": [
+   "0 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "rasbora-dorsiocellata": {
+  "nom": "Rasbora dorsiocellata",
+  "date": "2026-12-29",
+  "etat": "refus",
+  "raisons": [
+   "1 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ }
+}
