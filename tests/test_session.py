@@ -79,8 +79,9 @@ class TestSession(unittest.TestCase):
     def test_config_reelle_prudente(self):
         cfg = session.config()
         self.assertIn(cfg["mode"], ("a_blanc", "reel"))
-        # 80 au plus : accord du fondateur du 2026-12-14 (phase de débogage, découpe en paquets) ; avant : 60.
-        self.assertLessEqual(cfg["budget_requetes"], 80)
+        # 160 au plus : le fondateur, 2026-12-29 (« tant que sa réussi pas tu fixe le quota qui t'arrange ») ; à revoir quand la chaîne réussit.
+        # Avant, 80 au plus : accord du fondateur du 2026-12-14 (phase de débogage, découpe en paquets) ; avant : 60.
+        self.assertLessEqual(cfg["budget_requetes"], 160)
         self.assertLessEqual(cfg["fiches_par_semaine"], 4)
         for semaine, exc in (cfg.get("exceptions_semaine") or {}).items():  # exception du fondateur : 2 de plus au maximum, avec raison
             # au-delà de 2 : une décision écrite du fondateur par essai supplémentaire, 5 au plus (2026-12-13)
