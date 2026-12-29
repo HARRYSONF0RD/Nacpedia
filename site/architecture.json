@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T13:07:29+00:00",
+ "genere_le": "2026-12-29T14:11:40+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -7,11 +7,13 @@
    "outils/votants.py"
   ],
   "Autres outils": [
+   "outils/atelier.py",
    "outils/briques.py",
    "outils/effectif.py",
    "outils/entretien.py",
    "outils/forge.py",
    "outils/liste_ue.py",
+   "outils/repetition.py",
    "outils/reverification.py",
    "outils/taches.py",
    "outils/tri.py"
@@ -330,6 +332,7 @@
     "outils/pheme.py",
     "outils/photographe.py",
     "outils/planning.py",
+    "outils/repetition.py",
     "outils/retour.py",
     "outils/reverification.py",
     "outils/seance.py",
@@ -367,7 +370,8 @@
    "utilise_par": [
     "outils/chaine_fiche.py",
     "outils/entretien.py",
-    "outils/forge.py"
+    "outils/forge.py",
+    "outils/repetition.py"
    ]
   },
   "outils/amendements.py": {
@@ -410,7 +414,9 @@
    "tests": [
     "tests/test_anticipation.py"
    ],
-   "utilise_par": []
+   "utilise_par": [
+    "outils/atelier.py"
+   ]
   },
   "outils/apis.py": {
    "id": "outils/apis.py",
@@ -436,6 +442,27 @@
     ".github/workflows/test-outils-web.yml"
    ]
   },
+  "outils/atelier.py": {
+   "id": "outils/atelier.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "L'atelier : les gestes d'entretien et de développement en une commande (2026-12-29, demande du fondateur).",
+   "lignes": 226,
+   "depend_de": [
+    "outils/anticipation.py",
+    "outils/entretien.py",
+    "outils/iris.py",
+    "outils/photographe.py",
+    "outils/photos.py",
+    "outils/validateur.py"
+   ],
+   "agents": [],
+   "empreinte": "01568ea12847",
+   "tests": [
+    "tests/test_atelier.py"
+   ],
+   "utilise_par": []
+  },
   "outils/briques.py": {
    "id": "outils/briques.py",
    "type": "module",
@@ -454,7 +481,8 @@
    "utilise_par": [
     "outils/chaine_fiche.py",
     "outils/entretien.py",
-    "outils/forge.py"
+    "outils/forge.py",
+    "outils/repetition.py"
    ]
   },
   "outils/carte.py": {
@@ -534,6 +562,7 @@
    "utilise_par": [
     "outils/anticipation.py",
     "outils/entretien.py",
+    "outils/repetition.py",
     "outils/session.py",
     "outils/tri.py"
    ]
@@ -643,6 +672,7 @@
     "outils/anticipation.py",
     "outils/chaine_fiche.py",
     "outils/entretien.py",
+    "outils/repetition.py",
     "outils/retour.py"
    ]
   },
@@ -729,6 +759,7 @@
     "tests/test_taches.py"
    ],
    "utilise_par": [
+    "outils/atelier.py",
     "outils/effectif.py",
     "outils/taches.py",
     ".github/workflows/session-nuit.yml"
@@ -859,7 +890,7 @@
     "outils/amendements.py"
    ],
    "agents": [],
-   "empreinte": "793aa2b3edea",
+   "empreinte": "ae64971dba68",
    "tests": [
     "tests/test_chaine_fiche.py",
     "tests/test_com.py",
@@ -931,6 +962,7 @@
     "tests/test_iris.py"
    ],
    "utilise_par": [
+    "outils/atelier.py",
     "outils/session.py",
     "outils/taches.py"
    ]
@@ -972,6 +1004,7 @@
    ],
    "utilise_par": [
     "outils/agents.py",
+    "outils/repetition.py",
     "outils/validateur.py"
    ]
   },
@@ -1017,6 +1050,7 @@
    "utilise_par": [
     "outils/agent.py",
     "outils/anticipation.py",
+    "outils/repetition.py",
     "outils/session.py",
     "outils/taches.py",
     ".github/workflows/test-moteurs.yml"
@@ -1067,6 +1101,7 @@
     "tests/test_photos.py"
    ],
    "utilise_par": [
+    "outils/atelier.py",
     "outils/chaine_fiche.py",
     "outils/iris.py"
    ]
@@ -1088,6 +1123,7 @@
     "tests/test_photos.py"
    ],
    "utilise_par": [
+    "outils/atelier.py",
     "outils/chaine_fiche.py",
     "outils/photographe.py",
     "outils/tri.py"
@@ -1162,6 +1198,30 @@
    "utilise_par": [
     "outils/chaine_code.py"
    ]
+  },
+  "outils/repetition.py": {
+   "id": "outils/repetition.py",
+   "type": "module",
+   "bloc": "Autres outils",
+   "role": "Répétition générale d'une fiche, sans dépenser une requête d'IA (2026-12-29, demande du fondateur : préparer le terrain).",
+   "lignes": 171,
+   "depend_de": [
+    "outils/agent.py",
+    "outils/agents.py",
+    "outils/briques.py",
+    "outils/chaine_fiche.py",
+    "outils/controleurs.py",
+    "outils/langue.py",
+    "outils/moteur.py",
+    "outils/senat.py",
+    "outils/validateur.py"
+   ],
+   "agents": [],
+   "empreinte": "ade37f862488",
+   "tests": [
+    "tests/test_atelier.py"
+   ],
+   "utilise_par": []
   },
   "outils/reprise.py": {
    "id": "outils/reprise.py",
@@ -1300,7 +1360,8 @@
     "tests/test_senat.py"
    ],
    "utilise_par": [
-    "outils/chaine_fiche.py"
+    "outils/chaine_fiche.py",
+    "outils/repetition.py"
    ]
   },
   "outils/session.py": {
@@ -1447,6 +1508,7 @@
    "utilise_par": [
     "outils/amendements.py",
     "outils/anticipation.py",
+    "outils/atelier.py",
     "outils/chaine_fiche.py",
     "outils/coherence.py",
     "outils/controleurs.py",
@@ -1454,6 +1516,7 @@
     "outils/forge.py",
     "outils/iris.py",
     "outils/photos.py",
+    "outils/repetition.py",
     "outils/session.py",
     "outils/tri.py",
     ".github/workflows/pages.yml"
@@ -2185,6 +2248,7 @@
   "outils/amendements.py",
   "outils/anticipation.py",
   "outils/apis.py",
+  "outils/atelier.py",
   "outils/briques.py",
   "outils/carte.py",
   "outils/chaine_code.py",
@@ -2216,6 +2280,7 @@
   "outils/publieur.py",
   "outils/rapport.py",
   "outils/reperage_code.py",
+  "outils/repetition.py",
   "outils/reprise.py",
   "outils/retour.py",
   "outils/retour_arriere.py",
