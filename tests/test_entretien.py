@@ -56,6 +56,21 @@ class Entretien(unittest.TestCase):
         lot, reg, _ = en._a_prouver(self.ctx, "x", 5)
         self.assertEqual(([s for s, _, _ in lot], list(reg)), (["aaa"], [ANCIENNE.stem]))
 
+    def test_preuves_ia_coupee_puis_reprise(self):
+        import taches
+        texte = "Temperature: 20 to 24 °C in the aquarium, a peaceful fish living in groups."
+        n = []
+
+        def ia(messages, **k):
+            n.append(1)
+            return {"texte": "illisible", "moteur": "m", "modele": "x", "famille": "f", "jetons": 1}
+        c = {**self.ctx, "lire_page": lambda u: {"texte": texte}, "demander": taches.SousBudget(ia, 2)}
+        r = en.preuves_ia(c)
+        self.assertTrue(r["ok"] and "suite la nuit suivante" in r["resume"], r)
+        self.assertEqual(self.f.read_bytes(), ANCIENNE.read_bytes(), "rien n'est écrit sur une lecture incomplète")
+        en.preuves_ia({**c, "demander": taches.SousBudget(ia, 1)})
+        self.assertEqual(len(n), 3, "les 2 réponses déjà reçues ne sont pas redemandées")
+
     def test_preuves_refusees_si_le_texte_change(self):
         p, f = next(iter(en.fiches(self.r)))
         f["accroche"] = "Texte réécrit en douce."

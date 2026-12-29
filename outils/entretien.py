@@ -360,15 +360,33 @@ def preuves_script(ctx, cibles=None):
 
 def preuves_ia(ctx, cibles=None):
     """Une ancienne fiche par nuit : ARIANE relève les faits de ses sources, ALÉTHEIA confirme ou dément chaque champ."""
-    import agents
-    import controleurs
+    import chaine_fiche
+    from agent import ErreurAgent
     lot, reg, par = _a_prouver(ctx, "preuves-ia", 1)
+    # Plafond atteint au milieu d'une fiche : la suite la nuit suivante, sans reposer les mêmes questions.
+    memoire = chaine_fiche.Memoire(ctx["demander"], ctx["racine"], "preuves-ia " + lot[0][0]) if lot else None
     if not lot:
         return _fait("toutes les anciennes fiches sont passées", {"vues": len(reg)})
-    s, p, f = lot[0]
+    try:
+        r = _preuves_ia(ctx, memoire, lot[0], reg, par)
+    except ErreurAgent:
+        if not memoire.coupee:
+            memoire.vider()
+            raise
+        memoire.garder()
+        n = sum(map(len, memoire.reponses.values()))
+        return _fait(f"{lot[0][0]} : commencée, {n} réponses gardées, suite la nuit suivante", {"nouvelles": memoire.nouvelles}, ok=memoire.nouvelles > 0)
+    memoire.vider()
+    return r
+
+
+def _preuves_ia(ctx, memoire, fiche, reg, par):
+    import agents
+    import controleurs
+    s, p, f = fiche
     pages = _pages_de(f, ctx.get("lire_page") or web.lire_page, 4)
     ids = _identifiants(f)
-    k = {"demander": ctx["demander"], "racine": ctx["racine"]}
+    k = {"demander": memoire, "racine": ctx["racine"]}
     if not pages:
         reg[s] = {"vu_le": _jour(ctx), "pages": 0}
         _ecrire(ctx, "etat/entretien/preuves-ia.json", reg)
@@ -376,6 +394,8 @@ def preuves_ia(ctx, cibles=None):
     sections = [c for c in ("origine", "caracteristiques", "parametresEau", "comportement", "alimentation", "reproduction", "niveauDifficulte",
                             "climat", "groupe", "entretienEtPlantation", "multiplication", "fertilisation") if f.get(c)]
     ex = agents.extraire(nom_binominal(f) or f["nom"], sections, pages, **k)
+    if memoire.coupee:
+        raise controleurs.ErreurAgent("coupée par le plafond")
     champs = []
     for c, valeur in controleurs._feuilles({x: f[x] for x in sections}):
         faits = [x for x in ex["acceptes"] if x["champ"].split(".")[0] == c.split(".")[0]]
@@ -396,6 +416,8 @@ def preuves_ia(ctx, cibles=None):
                 preuves[v["champ"]] = list(dict.fromkeys(sources))
         elif x and v["verdict"] == "démentie":
             dementis.append({"champ": v["champ"], "raison": v["raison"][:250]})
+    if memoire.coupee:  # des paquets manquent : rien n'est écrit avant d'avoir tout lu
+        raise controleurs.ErreurAgent("coupée par le plafond")
     posees = bool(preuves) and _poser_preuves(ctx, p, f, preuves)
     reg[s] = {"vu_le": _jour(ctx), "champs": len(preuves) if posees else 0, "pages": len(pages), "dementis": dementis}
     _ecrire(ctx, "etat/entretien/preuves-ia.json", reg)

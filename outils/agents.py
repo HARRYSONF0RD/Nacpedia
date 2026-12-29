@@ -71,6 +71,18 @@ AVIS_TRI = ("appuie", "contredit", "hors_sujet")
 MOTEURS_REDACTION = ("gemini", "gemini-38-flash", "gemini-36-flash", "gemini-31-lite", "openrouter-glm", "openrouter-nemotron")  # nemotron : remplaçant de GLM saturé (2026-12-15)
 
 
+# Quelques faits oubliés sur des dizaines (essai du 2026-12-29 : 7, trois fois de suite) : seuls ceux-là sont redemandés.
+OUBLIS_MAX = 12
+TRIEUR = Agent("redacteur", "CADMOS", {
+    "type": "object", "required": ["tri"], "additionalProperties": False, "properties": {"tri": {"type": "array", "minItems": 1, "items": {
+        "type": "object", "required": ["fait", "champ", "avis"],
+        "properties": {"fait": {"type": "string", "pattern": ID_FAIT}, "champ": TEXTE, "avis": {"enum": list(AVIS_TRI)}}}}}},
+    consigne="TRI DE FAITS OUBLIÉS. Pour CHAQUE fait de `faits`, dis pour quel champ de `fiche` (chemin pointé) il compte et s'il l'`appuie`, le "
+             "`contredit` ou est `hors_sujet`. N'écris rien d'autre.", max_jetons=1500,
+    valider=lambda s, e: [f"faits non classés : {', '.join(sorted({f['id'] for f in e['faits']} ^ {t.get('fait') for t in s['tri']}))}"]
+    if {f["id"] for f in e["faits"]} != {t.get("fait") for t in s["tri"]} else [])
+
+
 def ids_des_dossiers(entree):
     return [f["id"] for d in (entree.get("dossiers") or {}).values() for f in d]
 
@@ -85,7 +97,7 @@ def verifier_tri(sortie, entree):
     oublies = [i for i in attendus if i not in classes]
     inconnus = sorted(classes - set(attendus))
     err = []
-    if oublies:
+    if len(oublies) > OUBLIS_MAX or len(oublies) * 4 > len(attendus):  # quelques oublis : redemandés à part par rediger()
         err.append(f"tri incomplet : {len(oublies)} fait(s) non classé(s) : {', '.join(oublies[:40])} ; classe CHAQUE fait "
                    "(appuie / contredit / hors_sujet) pour le champ qu'il concerne")
     if inconnus:
@@ -424,6 +436,14 @@ def rediger(espece, faits, modele_fiche, aujourd_hui=None, **k):
     Les appuis qui citent un fait inexistant font échouer la rédaction (ErreurAgent)."""
     voc = vocabulaire(modele_fiche.get("regne"))
     r = REDACTEUR.lancer({"espece": espece, "dossiers": dossiers(faits), "format_a_suivre": modele_fiche, "vocabulaire": voc}, **k)
+    vus = {t.get("fait") for t in r["sortie"].get("tri") or []}
+    prevus = set(ids_des_dossiers({"dossiers": dossiers(faits)}))
+    oublies = [f for f in faits if f["id"] in prevus - vus]
+    if oublies:  # tous les faits restent classés avant usage : sinon ErreurAgent, comme avant
+        suite = TRIEUR.lancer({"espece": espece, "fiche": {c: v for c, v in r["sortie"]["fiche"].items() if c not in INTERDITS_AU_REDACTEUR},
+                               "faits": [{c: f.get(c) for c in ("id", "champ", "valeur", "extrait")} for f in oublies]}, **k)
+        r["sortie"]["tri"] = (r["sortie"].get("tri") or []) + suite["sortie"]["tri"]
+        r["tri_complete"] = len(oublies)
     # Chemins des appuis et du tri remis à la casse des clés de la fiche (essai n°19 : « ph » pour « pH »)
     for a in list(r["sortie"]["appuis"]) + list(r["sortie"].get("tri") or []):
         a["champ"] = _chemin_reel(r["sortie"]["fiche"], a["champ"])

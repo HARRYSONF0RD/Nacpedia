@@ -60,7 +60,8 @@
    "titre": "Preuves des anciennes fiches : les textes",
    "frequence": "nuit",
    "responsable": "ALÉTHEIA",
-   "ia": 8
+   "ia": 1,
+   "fond": true
   },
   {
    "id": "reverification",

@@ -97,14 +97,15 @@ def reactions(racine, changes):
 
 
 def a_faire(taches, suivi, jour, demandees):
-    """Tâches dues, dans l'ordre : ratées, puis demandées par une réaction, puis les plus en retard."""
+    """Tâches dues, dans l'ordre : ratées, puis demandées par une réaction, puis les plus en retard. Un travail de fond (des mois,
+    coupé et repris chaque nuit) passe en dernier : il prend les requêtes qui restent."""
     dues = []
     for n, t in enumerate(taches):
         s = suivi.get(t["id"], {})
         retard = (date.fromisoformat(jour) - date.fromisoformat(s["fait_le"])).days / FREQUENCES[t["frequence"]] if s.get("fait_le") else 99
         if s.get("echecs") or t["id"] in demandees or retard >= 1:
             # Les plus fréquentes d'abord à retard égal : le premier soir, le quotidien passe avant le trimestriel.
-            dues.append(((0 if s.get("echecs") else 1 if t["id"] in demandees else 2), -retard, FREQUENCES[t["frequence"]], n, t))
+            dues.append(((3 if t.get("fond") else 0 if s.get("echecs") else 1 if t["id"] in demandees else 2), -retard, FREQUENCES[t["frequence"]], n, t))
     return [x[-1] for x in sorted(dues, key=lambda x: x[:4])]
 
 
@@ -187,6 +188,8 @@ def publier_fichiers(ctx, fichiers):
     base = iris._git(["rev-parse", "HEAD"], racine, robot=False).strip()
     try:
         iris._git(["add", "--", *noms], racine)
+        if not iris._git(["diff", "--cached", "--name-only"], racine).strip():
+            return None  # déjà en ligne
         iris._git(["commit", "-q", "-m", f"Entretien : {len(noms)} fiche(s) mise(s) à jour (preuves, passages en public)"], racine)
         if igph.verifier_commits(base, "HEAD", racine):
             raise RuntimeError("Coffre-fort")

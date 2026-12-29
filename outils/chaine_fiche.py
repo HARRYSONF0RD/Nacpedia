@@ -1023,7 +1023,7 @@ class Memoire:
         try:
             r = self._d(messages, **k)
         except Exception as e:
-            self.coupee = self.coupee or "budget de la nuit" in str(e)
+            self.coupee = self.coupee or "budget de la nuit" in str(e) or "plafond de requêtes" in str(e)
             raise
         self.reponses.setdefault(cle, []).append({c: r.get(c) for c in ("texte", "moteur", "modele", "famille", "jetons")})
         self.nouvelles += 1
@@ -1077,10 +1077,10 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
             etat, raisons = "attente", ["budget de la nuit atteint : suite la nuit suivante"] + raisons  # pas un refus : l'essai n'est pas fini
         if etat == "attente" and coupee:
             rapport["coupures"] = (precedent.get("coupures") or 0) + 1
-            if reprise:
-                rapport["reprise_de"] = ancien
-        if memoire:
-            memoire.garder() if etat == "attente" else memoire.vider()
+        if etat == "attente" and reprise:
+            rapport["reprise_de"] = ancien
+        if memoire:  # réponse inutilisable d'une IA : la question sera vraiment reposée
+            memoire.garder() if etat == "attente" and etape != "réponse" else memoire.vider()
         if etat == "abandon":
             rapport["essais"] += 1
             rapport["essaye_le"] = date.today().isoformat()
@@ -1411,6 +1411,8 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         rapport["controlee_le"] = date.today().isoformat()
     except ErreurAgent as e:
         # Aucun moteur disponible (quotas, pannes) : la fiche attend, elle n'est pas perdue (2026-12-28).
+        if "réponse non conforme" in str(e):  # panne d'un modèle, pas un refus de la fiche : retentée (ATTENTES_MAX fois)
+            return fin("attente", "réponse", [str(e)])
         return fin("attente" if re.search(r"aucun moteur|budget de la nuit", str(e), re.I) else "abandon", "agent", [str(e)])
     return etape_photos()
 

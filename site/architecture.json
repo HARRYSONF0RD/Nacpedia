@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T10:28:02+00:00",
+ "genere_le": "2026-12-29T10:55:22+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -311,7 +311,8 @@
     "tests/test_decideurs.py",
     "tests/test_photos.py",
     "tests/test_reecriture_vitaux.py",
-    "tests/test_resilience.py"
+    "tests/test_resilience.py",
+    "tests/test_tri_oublis.py"
    ],
    "utilise_par": [
     "outils/agents.py",
@@ -341,7 +342,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "Les quatre premiers agents (étape 5) : chercher → évaluer → extraire → rédiger.",
-   "lignes": 464,
+   "lignes": 484,
    "depend_de": [
     "outils/agent.py",
     "outils/web.py"
@@ -353,12 +354,13 @@
     "THÉMIS",
     "ÉCHO"
    ],
-   "empreinte": "ce0c89af13ff",
+   "empreinte": "2825130993b4",
    "tests": [
     "tests/test_agents.py",
     "tests/test_aiguilleur.py",
     "tests/test_remise_quotas.py",
-    "tests/test_tri_cadmos.py"
+    "tests/test_tri_cadmos.py",
+    "tests/test_tri_oublis.py"
    ],
    "utilise_par": [
     "outils/chaine_fiche.py",
@@ -501,7 +503,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
-   "lignes": 1436,
+   "lignes": 1438,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -517,7 +519,7 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "f1e163e1c3f7",
+   "empreinte": "53481100d60b",
    "tests": [
     "tests/test_anticipation.py",
     "tests/test_chaine_fiche.py",
@@ -697,7 +699,7 @@
    "type": "module",
    "bloc": "Autres outils",
    "role": "Les actions d'entretien du site, lancées par outils/taches.py (accord du fondateur du 2026-12-29).",
-   "lignes": 780,
+   "lignes": 802,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -718,7 +720,7 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "457b64b55809",
+   "empreinte": "682f82fd6dcc",
    "tests": [
     "tests/test_entretien.py",
     "tests/test_taches.py"
@@ -1373,7 +1375,7 @@
    "type": "module",
    "bloc": "Autres outils",
    "role": "Le chef d'orchestre des tâches (script sans IA ; format accepté par le fondateur le 2026-12-29).",
-   "lignes": 226,
+   "lignes": 229,
    "depend_de": [
     "outils/effectif.py",
     "outils/entretien.py",
@@ -1382,8 +1384,9 @@
     "outils/moteur.py"
    ],
    "agents": [],
-   "empreinte": "e0034c2b1fde",
+   "empreinte": "48886737da73",
    "tests": [
+    "tests/test_entretien.py",
     "tests/test_taches.py"
    ],
    "utilise_par": [

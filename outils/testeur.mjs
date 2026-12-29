@@ -191,10 +191,13 @@ for (const [k, page] of pagesFiches.entries()) {
   try {
   await cdp('Page.navigate', { url: BASE + 'fiches/' + page });
   for (let i = 0; i < 50; i++) { await pause(60); if (await evaluer('document.readyState') === 'complete') break; }
-  const r = await evaluer(`({ titre: document.title, desc: (document.querySelector('meta[name=description]') || {}).content || '',
+  const lire = () => evaluer(`({ titre: document.title, desc: (document.querySelector('meta[name=description]') || {}).content || '',
     h1: (document.querySelector('h1') || {}).textContent || '', transition: !!window.NacTransition,
     imgs: [...document.querySelectorAll('img')].map(i => i.complete && i.naturalWidth > 0 ? '' : i.getAttribute('src')).filter(Boolean),
     texte: document.body.innerText.length })`);
+  let r = await lire();
+  // Script ou photo encore en route (2026-12-29 : une page sur 354, au hasard) : relu pendant 3 s, puis c'est un vrai défaut.
+  for (let i = 0; i < 6 && (!r.transition || r.imgs.length); i++) { await pause(500); r = await lire(); }
   if (!/Nacpedia/.test(r.titre)) defaut(ici, `titre sans « Nacpedia » : ${r.titre}`);
   if (r.desc.length < 50) defaut(ici, 'description absente ou trop courte');
   if (!r.h1.trim()) defaut(ici, 'pas de titre h1');
