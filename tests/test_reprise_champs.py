@@ -40,6 +40,36 @@ class TestEcritureParModeles(unittest.TestCase):
         self.assertEqual(fiche["parametresEau"]["pH"], "valeur de CADMOS")
 
 
+class TestMemoire(unittest.TestCase):
+    """Une fiche coupée par le budget continue la nuit suivante sans reposer les mêmes questions."""
+
+    def test_rejoue_puis_continue(self):
+        import tempfile
+        appels = []
+
+        def moteur_(limite):
+            def demander(messages, **k):
+                if len(appels) >= limite:
+                    raise RuntimeError("budget de la nuit atteint (2 requêtes)")
+                appels.append(messages[0]["content"])
+                return {"texte": f"r{len(appels)}", "moteur": "m", "modele": "x", "famille": "f", "jetons": 1}
+            return demander
+        q = lambda t: [{"role": "user", "content": t}]
+        with tempfile.TemporaryDirectory() as d:
+            m = ch.Memoire(moteur_(2), d, "Dario dario")
+            self.assertEqual([m(q("a"))["texte"], m(q("a"))["texte"]], ["r1", "r2"])  # même question posée deux fois : deux réponses
+            with self.assertRaises(RuntimeError):
+                m(q("b"))
+            self.assertTrue(m.coupee)
+            m.garder()
+            m = ch.Memoire(moteur_(9), d, "Dario dario")
+            self.assertEqual([m(q("a"))["texte"], m(q("a"))["texte"], m(q("b"))["texte"]], ["r1", "r2", "r3"])
+            self.assertEqual((appels, m.nouvelles, m.coupee), (["a", "a", "b"], 1, False))
+            self.assertEqual(m(q("a"), exclure_familles=("f",))["texte"], "r4", "autre exclusion de famille : vraie question")
+            m.vider()
+            self.assertEqual(ch.Memoire(moteur_(9), d, "Dario dario").reponses, {}, "un nouvel essai repart de vraies questions")
+
+
 class TestReprise(unittest.TestCase):
     def ancien(self, **k):
         return {"etat": "abandon", "etape": "controleurs", "fichier": "poisson", "essais": 1, "essaye_le": "2026-12-29",

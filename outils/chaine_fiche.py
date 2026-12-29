@@ -10,6 +10,7 @@ Chaque étape est notée par le Greffier. STOP actif = rien ne démarre.
 
   python outils/chaine_fiche.py "Nom scientifique" <fichier> [--modele <chemin d'une fiche existante>]
 """
+import hashlib
 import json
 import re
 from datetime import date
@@ -33,6 +34,7 @@ from agent import ErreurAgent  # noqa: E402
 BROUILLONS = "etat/brouillons"
 ATTENTES_MAX = 3        # reports d'une même fiche (quota, photos) avant abandon : elle ne bloque pas la file
 ATTENTE_JOURS_MAX = 14  # au-delà, une fiche en attente de photos est refaite depuis le début
+COUPURES_MAX = 4        # nuits de suite où une fiche coupée par le budget mais qui avance n'est pas comptée comme reportée
 ESSAIS_MAX = 3          # essais d'une même espèce après un refus : le 2e garde les faits et les champs confirmés, le 3e relit tout
 REECRITURES_LIBRES = 3  # champs non vitaux réécrits au plus par fiche (les vitaux le sont toujours)
 FAITS_MIN = 6           # moins de faits prouvés = pas de rédaction
@@ -995,6 +997,50 @@ def reprenable_aux_photos(precedent, fichier, aujourd_hui=None):
                      if e.gravite in ("critique", "erreur") and not controleurs._ecart_photo(e)])
 
 
+class Memoire:
+    """Une fiche coupée par le budget de la nuit continue la nuit suivante (2026-12-29 : une fiche demande environ 80 requêtes,
+    tout le budget d'une nuit ; coupée, elle repartait de zéro). Les réponses déjà reçues sont rejouées, dans l'ordre, pour des
+    demandes STRICTEMENT identiques (consigne, données, exclusions de familles) : aucun contrôle n'est sauté ni changé.
+    Une fiche refusée ou finie vide sa mémoire : un nouvel essai pose de nouvelles questions."""
+
+    def __init__(self, demander, racine, nom):
+        self._d, self.vrai_moteur = demander, getattr(demander, "vrai_moteur", False)
+        self.fichier = Path(racine) / "etat" / "reprises" / f"{validateur.slug(nom)}.json"
+        self.nouvelles, self.coupee, self._vus = 0, False, {}
+        try:
+            d = json.loads(self.fichier.read_text(encoding="utf-8"))
+            vieux = (date.today() - date.fromisoformat(d["le"])).days > ATTENTE_JOURS_MAX
+            self.reponses = {} if vieux else d["reponses"]
+        except (OSError, ValueError, KeyError):
+            self.reponses = {}
+
+    def __call__(self, messages, **k):
+        cle = hashlib.sha256(json.dumps([messages, k], sort_keys=True, ensure_ascii=False, default=str).encode("utf-8")).hexdigest()[:24]
+        rang = self._vus[cle] = self._vus.get(cle, 0) + 1
+        deja = self.reponses.get(cle, [])
+        if len(deja) >= rang:
+            return dict(deja[rang - 1])
+        try:
+            r = self._d(messages, **k)
+        except Exception as e:
+            self.coupee = self.coupee or "budget de la nuit" in str(e)
+            raise
+        self.reponses.setdefault(cle, []).append({c: r.get(c) for c in ("texte", "moteur", "modele", "famille", "jetons")})
+        self.nouvelles += 1
+        return r
+
+    def garder(self):
+        self._ecrire({"le": date.today().isoformat(), "reponses": self.reponses})
+
+    def vider(self):
+        if self.fichier.exists():  # vidée, pas effacée : la branche « travail » ne retire jamais un fichier
+            self._ecrire({})
+
+    def _ecrire(self, d):
+        self.fichier.parent.mkdir(parents=True, exist_ok=True)
+        self.fichier.write_text(json.dumps(d, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+
+
 def _hors_liste_ue(*noms):
     """Raison d'abandon si un des noms est sur la liste européenne des espèces interdites (outils/liste_ue.py)."""
     for n in noms:
@@ -1011,7 +1057,8 @@ def _hors_liste_ue(*noms):
 def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE):
     """Renvoie le rapport {"etat": "brouillon" | "abandon", "etape", "raisons", "fiche", …} et l'écrit dans etat/brouillons/."""
     o = {"api": _api, "lire": _lire, "photos": photos.candidates, "demander": None, **(outils or {})}
-    k = {"racine": racine, **({"demander": o["demander"]} if o["demander"] else {})}
+    memoire = o["demander"] = Memoire(o["demander"], racine, nom) if o["demander"] else None
+    k = {"racine": racine, **({"demander": memoire} if memoire else {})}
     rapport = {"espece": nom, "fichier": fichier, "etapes": {}}
 
     precedent = _precedent(racine, nom)
@@ -1019,16 +1066,27 @@ def lancer(nom, fichier, modele, fiche_actuelle=None, outils=None, racine=RACINE
         ancien = json.loads((Path(racine) / BROUILLONS / f"{validateur.slug(nom)}.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
         ancien = {}
+    ancien = ancien.get("reprise_de") or ancien  # 2e essai coupé par le budget : il reste un 2e essai
     reprise = reprise_des_champs(ancien, fichier)
     # Une fiche reportée (quota) garde ce qu'elle avait : le report n'est pas un essai.
     rapport["essais"] = essais_faits(ancien)
 
     def fin(etat, etape, raisons):
+        coupee = bool(memoire and memoire.coupee)
+        if etat == "abandon" and coupee and etape not in ("legalite", "sources"):
+            etat, raisons = "attente", ["budget de la nuit atteint : suite la nuit suivante"] + raisons  # pas un refus : l'essai n'est pas fini
+        if etat == "attente" and coupee:
+            rapport["coupures"] = (precedent.get("coupures") or 0) + 1
+            if reprise:
+                rapport["reprise_de"] = ancien
+        if memoire:
+            memoire.garder() if etat == "attente" else memoire.vider()
         if etat == "abandon":
             rapport["essais"] += 1
             rapport["essaye_le"] = date.today().isoformat()
         if etat == "attente":  # reports comptés : une fiche toujours reportée ne bloque pas la file (2026-12-28)
-            rapport["attentes"] = (precedent.get("attentes") or 0) + 1
+            avance = coupee and memoire.nouvelles >= 10 and rapport["coupures"] <= COUPURES_MAX  # elle avance : pas un report
+            rapport["attentes"] = (precedent.get("attentes") or 0) + (0 if avance else 1)
             if rapport["attentes"] >= ATTENTES_MAX:
                 etat, raisons = "abandon", raisons + [f"{rapport['attentes']} reports de suite : fiche abandonnée"]
         rapport.update({"etat": etat, "etape": etape, "raisons": raisons})

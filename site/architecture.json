@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T10:18:25+00:00",
+ "genere_le": "2026-12-29T10:28:02+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -501,7 +501,7 @@
    "type": "module",
    "bloc": "Chaîne des fiches",
    "role": "La chaîne complète d'une fiche (étapes 5 à 7 réunies), sans aucune publication.",
-   "lignes": 1378,
+   "lignes": 1436,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -517,7 +517,7 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "49f4f48a175f",
+   "empreinte": "f1e163e1c3f7",
    "tests": [
     "tests/test_anticipation.py",
     "tests/test_chaine_fiche.py",
@@ -697,7 +697,7 @@
    "type": "module",
    "bloc": "Autres outils",
    "role": "Les actions d'entretien du site, lancées par outils/taches.py (accord du fondateur du 2026-12-29).",
-   "lignes": 773,
+   "lignes": 780,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -718,7 +718,7 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "2c9aabee78d3",
+   "empreinte": "457b64b55809",
    "tests": [
     "tests/test_entretien.py",
     "tests/test_taches.py"
