@@ -1,10 +1,11 @@
-"""Essai à part (2026-12-29) : les cases chiffrées de la fiche sont remplies par outils/fiche_sans_ia.py, sans IA. Les IA ne lisent
-que les nuances (aménagement, cohabitation, reproduction…), rédigent, votent et contrôlent. Aucun contrôle n'est retiré ni baissé.
-Aucun fichier de la chaîne n'est modifié : quatre fonctions sont remplacées ici, le temps de l'essai. Rien n'est publié.
+"""Essai à part (2026-12-29) : les cases chiffrées de la fiche sont remplies par outils/fiche_sans_ia.py, sans IA, et les
+nuances par outils/expert.py. Les IA écrivent l'accroche, votent et contrôlent. Aucun contrôle n'est retiré ni baissé.
+Aucun fichier de la chaîne n'est modifié : six fonctions sont remplacées ici, le temps de l'essai. Rien n'est publié.
 
   python outils/essai_sans_ia.py "Pseudomugil gertrudae" sortie/
 """
 import collections
+import datetime
 import json
 import re
 import shutil
@@ -15,11 +16,11 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "outils"))
 import agents  # noqa: E402
 import chaine_fiche as cf  # noqa: E402
+import expert  # noqa: E402
 import fiche_sans_ia as sans  # noqa: E402
 import moteur  # noqa: E402
 import web  # noqa: E402
 
-NUANCES = ["nom", "origine", "caracteristiques", "comportement", "amenagement", "alimentation", "reproduction", "anecdote"]
 CIBLES = {"temperature": "parametresEau.temperature", "ph": "parametresEau.pH", "gh": "parametresEau.gh", "volume": "parametresEau.volumeMinimum",
           "bac": "parametresEau.dimensionsBacMin", "taille": "caracteristiques.tailleAdulte", "longevite": "caracteristiques.esperanceDeVie",
           "groupe": "comportement.tailleGroupe", "difficulte": "niveauDifficulte", "regime": "alimentation", "social": "comportement.sociabilite",
@@ -81,12 +82,8 @@ def chercher(entree, **k):
     return {"moteur": "script", "famille": "script", "sortie": {"changements": [], "sources_candidates": []}}
 
 
-_extraire = agents.extraire
-
-
 def extraire(espece, champs, pages, **k):
-    utiles = [p for p in pages if re.search(r"seriouslyfish|fishipedia|en\.wikipedia", p["url"])]
-    return _extraire(espece, NUANCES, utiles or pages[:3], **k)
+    return {"acceptes": [], "rejetes": [], "moteur": "programme expert", "famille": "script"}
 
 
 _recettes = cf.faits_recettes
@@ -95,7 +92,20 @@ _recettes = cf.faits_recettes
 def faits_recettes(pages, deja):
     """Les faits du programme remplacent les anciennes lectures par script des mêmes cases."""
     nouveaux = faits_programme(pages, ETAT.get("atlas") or {})
-    vus = {(f["url"], f["cible"]) for f in nouveaux}
+    ETAT["idees"], ETAT["pas_compris"] = expert.lire(pages)
+    textes, deja_vus = {p["url"]: p["texte"] for p in pages}, {}
+    for x in ETAT["idees"]:
+        cle = (x["case"], x["cle"], x["extrait"], x["url"])
+        extrait = elargir(x["extrait"], textes[x["url"]])
+        if not web.extrait_present(extrait, textes[x["url"]]):
+            continue
+        if cle not in deja_vus:
+            deja_vus[cle] = f"X{len(deja_vus) + 1}"
+            cond = ", ".join(v for v in (x.get("quand"), x.get("entre"), "parfois" if x.get("peut") else "") if v)
+            nouveaux.append({"id": deja_vus[cle], "champ": CASES[x["case"]], "valeur": f"{x['case']} : {x['cle']}" + (f" ({cond})" if cond else ""),
+                             "extrait": extrait[:600], "url": x["url"], "rang": web.rang_source(x["url"]) or "C", "idee": True})
+        x["id"] = deja_vus[cle]
+    vus = {(f["url"], f["cible"]) for f in nouveaux if f.get("cible")}
     deja[:] = [f for f in deja if not (f.get("par_script") and (f["url"], cf.cible_fait(f)) in vus)]
     return nouveaux + [f for f in _recettes(pages, deja) if (f["url"], f["cible"]) not in vus]
 
@@ -104,6 +114,8 @@ def soutient(c, v, w):
     """La source dit-elle bien la valeur retenue (ou une valeur qui la contient) ? Sinon elle n'est pas citée comme preuve."""
     if c in ("temperature", "ph", "gh"):
         return w[0] <= v[0] and v[1] <= w[1]
+    if c == "bac":
+        return tuple(w[:2]) == tuple(v[:2])
     if c == "taille":
         return .9 * v <= w <= v
     if c in ("groupe", "volume"):
@@ -131,9 +143,6 @@ def ecrire_par_script(fiche, appuis, faits):
 
 
 CHIFFRES = {CIBLES[c] for c in ("temperature", "ph", "gh", "volume", "bac", "taille", "longevite", "groupe", "difficulte")}
-_rediger = agents.rediger
-
-
 def choix(c):
     """(valeur écrite, identifiants des faits qui la disent) pour une case chiffrée, ou (None, [])."""
     r = (ETAT.get("R") or {}).get(c)
@@ -148,22 +157,72 @@ def choix(c):
     return (v, ids) if ids else (None, [])
 
 
+CASES = {"decor": "amenagement", "caractere": "comportement", "cohabitation": "comportement", "repas": "alimentation", "reproduction": "reproduction",
+         "sexes": "caracteristiques", "milieu": "origine", "zone": "caracteristiques"}
+
+
+def zone_connue(nom, famille):
+    """Zone de nage des poissons du même genre (2 fiches), sinon de la même famille (4 fiches), si 80 % sont d'accord."""
+    genre, fam = [], []
+    for f in (RACINE / "data/especes/poisson").glob("*.json"):
+        if f.name.startswith("_"):
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        z = [t for t in d.get("filtres") or [] if t in ("Fond", "Surface", "Pleine eau")]
+        if len(z) == 1 and d["nomScientifique"] != nom:
+            (genre if d["nomScientifique"].split()[0] == nom.split()[0] else fam if d.get("famille") == famille else []).append(z[0])
+    for l, n_min in ((genre, 2), (genre + fam, 4)):
+        haut = collections.Counter(l).most_common(1)
+        if len(l) >= n_min and haut[0][1] >= .8 * len(l):
+            return haut[0][0]
+    return None
+
+
 def rediger(espece, faits, modele, **k):
-    """La rédactrice ne reçoit que les faits à mettre en phrases. Les faits chiffrés qui contredisent la valeur retenue sont
-    transmis aux contrôleurs comme « contraires », exactement comme le fait son propre tri."""
-    textes = [f for f in faits if not (f.get("par_script") and cf.cible_fait(f) in CHIFFRES)]
-    r = _rediger(espece, textes, modele, **k)
+    """La fiche est écrite par le programme expert (outils/expert.py), à partir des faits seulement. Même forme de réponse que
+    CADMOS : la suite de la chaîne (preuves, Sénat, contrôleurs, réécriture) ne change pas."""
+    par_id, R = {f["id"]: f for f in faits}, ETAT["R"]
+    famille = (R.get("famille") or {}).get("v")
+    S = expert.raisonner(ETAT["idees"], R, zone_connue(espece, famille))
+    fiche, appuis, contraires = {"nom": "", "redigePar": "conseil-ia", "miseAJour": datetime.date.today().isoformat(), "filtres": expert.filtres(S, R)}, [], {}
+
+    def poser(champ, texte_, ids):
+        ids = [i for i in dict.fromkeys(ids) if i in par_id]
+        if texte_ and ids:
+            cf._poser(fiche, champ, texte_)
+            appuis.append({"champ": champ, "faits": ids})
+
+    du_programme = lambda *cs: [x["id"] for c in cs for x in (R.get(c) or {}).get("sources", []) if x["v"] == R[c]["v"] or (c == "regime" and "mnivore" in str(R[c]["v"]))]
+    for champ, x in S.items():
+        if champ[0] == "_":
+            continue
+        plus = {"alimentation": du_programme("regime"), "comportement.sociabilite": du_programme("social", "caractere")}.get(champ, [])
+        poser(champ, x["texte"], [y["id"] for y in x["idees"] if "id" in y] + plus)
+    region = [f for f in faits if cf.cible_fait(f) == "origine.region"]
+    for f in region:
+        lieu = sans.origine(f["extrait"])
+        if lieu:
+            poser("origine.region", lieu, [f["id"]])
+            break
+    zone = [x["id"] for x in (S.get("caracteristiques.zoneDeNage") or {}).get("idees", [])]
+    appuis.append({"champ": "filtres", "faits": [i for i in dict.fromkeys(zone + du_programme("regime", "social")) if i in par_id]})
+    appuis = [a for a in appuis if a["faits"]]
     for c in ("temperature", "ph", "gh", "volume", "bac", "taille", "longevite", "groupe", "difficulte"):
         v, ids = choix(c)
         autres = [f["id"] for f in faits if f.get("par_script") and cf.cible_fait(f) == CIBLES[c] and f["id"] not in ids]
         if v is not None and autres:
-            r["contraires"].setdefault(CIBLES[c], [])
-            r["contraires"][CIBLES[c]] = list(dict.fromkeys(list(r["contraires"][CIBLES[c]]) + autres))
-    return r
+            contraires[CIBLES[c]] = autres
+    return {"sortie": {"fiche": fiche, "appuis": appuis, "manques": ETAT["notes"], "tri": []}, "moteur": "programme expert", "famille": "script",
+            "contraires": contraires, "completes": [], "essais": 1}
+
+
+def traduire(faits, famille=None, **k):
+    """Rien à traduire : le programme reconnaît des idées et écrit directement en français."""
+    return {"acceptes": faits, "rejetes": [], "corriges": 0, "moteur": None}
 
 
 def brancher():
-    agents.chercher, agents.extraire, agents.rediger = chercher, extraire, rediger
+    agents.chercher, agents.extraire, agents.traduire, agents.rediger = chercher, extraire, traduire, rediger
     cf.faits_recettes, cf.ecrire_par_script = faits_recettes, ecrire_par_script
 
 
@@ -203,7 +262,7 @@ def main(argv):
     compteur = Compteur()
     r = cf.lancer(nom, "poisson", modele, outils={"demander": compteur}, racine=sortie)
     r["requetes_ia"] = {"total": compteur.n, "detail": dict(compteur.par)}
-    r["programme"] = {"notes": ETAT.get("notes"), "cases": {c: {"v": x["v"], "com": x["com"]} for c, x in (ETAT.get("R") or {}).items()}}
+    r["programme"] = {"notes": ETAT.get("notes"), "pas_compris": ETAT.get("pas_compris"), "cases": {c: {"v": x["v"], "com": x["com"]} for c, x in (ETAT.get("R") or {}).items()}}
     (sortie / "rapport.json").write_text(json.dumps(r, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     print(f"\n{nom} : {r['etat']} ({r['etape']}), {compteur.n} requêtes d'IA")
     print("\n".join(f"  - {x}" for x in r["raisons"]))

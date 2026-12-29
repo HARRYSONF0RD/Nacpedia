@@ -94,6 +94,8 @@ def origine(t):
     t = re.split(r"[Ii]ntroduced|[Ww]idely transported|[Dd]istributed to|[Aa]ppearance in|[Rr]eported from", t)[0]
     l = [m[0] for m in re.finditer("|".join(sorted(map(re.escape, PAYS), key=len, reverse=True)), t)]
     l = list(dict.fromkeys(PAYS[x] for x in l))
+    cont = [x for x in l if x in ("Amérique du Sud", "Amérique du Nord", "Amérique centrale", "Asie", "Afrique", "Europe", "Océanie", "Eurasie")]
+    l = [" et ".join(cont)] + [x for x in l if x not in cont] if cont and cont[0] == l[0] else l
     return f"{l[0]} : {', '.join(l[1:])}." if len(l) > 1 else l[0] + "." if l else None
 
 LARGEUR = {"temperature": 2, "ph": .4, "gh": 2}
@@ -140,6 +142,8 @@ def comparer(F):
         # contrôle de bon sens : façade d'au moins 5 fois la taille du poisson
         if T and (v < T * T * .35): notes.append(f"volume : {v} L paraît trop petit pour {g(T)} cm, case vide")
         else: garde("volume", v, src, "la plus exigeante" + (", calculé depuis les dimensions" if v not in [x["v"] for x in par("volume")] else ""))
+    if "bac" in R and "volume" in R and R["volume"]["v"] > 1.4 * R["bac"]["v"][0] * R["bac"]["v"][1] * max(30, R["bac"]["v"][1]) / 1000:
+        del R["bac"]; notes.append("dimensions du bac : trop petites pour le volume retenu, case vide")
     l = par("longevite")
     if l: garde("longevite", (min(x["v"][0] for x in l), max(x["v"][1] for x in l)), l)
     for c in ("regime", "social", "caractere", "difficulte"):
