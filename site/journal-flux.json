@@ -1,240 +1,6 @@
 {
- "mis_a_jour": "2026-12-28",
+ "mis_a_jour": "2026-12-29",
  "seances": [
-  {
-   "titre": "Session de nuit",
-   "debut": "2026-12-19T07:54:11+00:00",
-   "fin": "2026-12-19T08:04:34+00:00",
-   "jour": "2026-12-19",
-   "fiches": [],
-   "etapes": [
-    {
-     "agent": "CALLIOPE",
-     "role": "ideateur-contenu",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T07:54:13+00:00",
-     "fin": "2026-12-19T07:54:13+00:00"
-    },
-    {
-     "agent": "THALIE",
-     "role": "ideateur-formats",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T07:54:22+00:00",
-     "fin": "2026-12-19T07:54:22+00:00"
-    },
-    {
-     "agent": "URANIE",
-     "role": "ideateur-tendances",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T07:54:30+00:00",
-     "fin": "2026-12-19T07:54:30+00:00"
-    },
-    {
-     "agent": "CALLIOPE",
-     "role": "ideateur-contenu",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T07:54:37+00:00",
-     "fin": "2026-12-19T07:54:37+00:00"
-    },
-    {
-     "agent": "THALIE",
-     "role": "ideateur-formats",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "cf-gpt-oss"
-     ],
-     "debut": "2026-12-19T07:54:48+00:00",
-     "fin": "2026-12-19T07:54:48+00:00"
-    },
-    {
-     "agent": "URANIE",
-     "role": "ideateur-tendances",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 2,
-     "reussies": 1,
-     "moteurs": [
-      "cf-qwen"
-     ],
-     "debut": "2026-12-19T07:55:00+00:00",
-     "fin": "2026-12-19T07:55:09+00:00"
-    },
-    {
-     "agent": "MOMOS",
-     "role": "Avocat du diable",
-     "groupe": "Décider",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T07:55:12+00:00",
-     "fin": "2026-12-19T07:55:12+00:00"
-    },
-    {
-     "agent": "CLIO",
-     "role": "Analyste",
-     "groupe": "Décider",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 3,
-     "reussies": 1,
-     "moteurs": [
-      "gemini-38-flash",
-      "cf-mistral"
-     ],
-     "debut": "2026-12-19T07:56:11+00:00",
-     "fin": "2026-12-19T07:57:22+00:00"
-    },
-    {
-     "agent": "MÉTIS",
-     "role": "stratege",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 3,
-     "reussies": 1,
-     "moteurs": [
-      "cf-mistral"
-     ],
-     "debut": "2026-12-19T07:57:45+00:00",
-     "fin": "2026-12-19T07:59:02+00:00"
-    },
-    {
-     "agent": "MOMOS",
-     "role": "Avocat du diable",
-     "groupe": "Décider",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 4,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T07:59:34+00:00",
-     "fin": "2026-12-19T08:01:28+00:00"
-    },
-    {
-     "agent": "ASCLÉPIOS",
-     "role": "Gardien",
-     "groupe": "Contrôler",
-     "fait": "a contrôlé la sécurité des conseils de santé",
-     "transmet": "son avis",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T08:01:37+00:00",
-     "fin": "2026-12-19T08:01:37+00:00"
-    },
-    {
-     "agent": "HERMÈS",
-     "role": "Chargé de communication",
-     "groupe": "Communiquer",
-     "fait": "a préparé le README et la note de version",
-     "transmet": "le texte",
-     "n": 3,
-     "reussies": 1,
-     "moteurs": [
-      "cf-mistral"
-     ],
-     "debut": "2026-12-19T08:01:57+00:00",
-     "fin": "2026-12-19T08:03:25+00:00"
-    },
-    {
-     "agent": "ZEUS",
-     "role": "president",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T08:03:26+00:00",
-     "fin": "2026-12-19T08:03:26+00:00"
-    },
-    {
-     "agent": "CLIO",
-     "role": "Analyste",
-     "groupe": "Décider",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T08:03:35+00:00",
-     "fin": "2026-12-19T08:03:35+00:00"
-    },
-    {
-     "agent": "MÉTIS",
-     "role": "stratege",
-     "groupe": "Autres",
-     "fait": "a fait une tâche",
-     "transmet": "son travail",
-     "n": 1,
-     "reussies": 1,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T08:03:43+00:00",
-     "fin": "2026-12-19T08:03:43+00:00"
-    },
-    {
-     "agent": "LYNCÉE",
-     "role": "Détecteur",
-     "groupe": "Contrôler",
-     "fait": "a cherché les erreurs et les incohérences",
-     "transmet": "son avis",
-     "n": 6,
-     "reussies": 6,
-     "moteurs": [
-      "gemini"
-     ],
-     "debut": "2026-12-19T08:03:51+00:00",
-     "fin": "2026-12-19T08:04:34+00:00"
-    }
-   ]
-  },
   {
    "titre": "Session de nuit",
    "debut": "2026-12-20T08:10:04+00:00",
@@ -379,8 +145,8 @@
     },
     {
      "agent": "DÉDALE",
-     "role": "architecte",
-     "groupe": "Autres",
+     "role": "Architecte",
+     "groupe": "Construire",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -402,8 +168,8 @@
    "etapes": [
     {
      "agent": "PROMÉTHÉE",
-     "role": "developpeur",
-     "groupe": "Autres",
+     "role": "Forgeron des outils",
+     "groupe": "Construire",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -416,8 +182,8 @@
     },
     {
      "agent": "APHRODITE",
-     "role": "designer",
-     "groupe": "Autres",
+     "role": "Graphiste",
+     "groupe": "Construire",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -500,8 +266,8 @@
     },
     {
      "agent": "ZEUS",
-     "role": "president",
-     "groupe": "Autres",
+     "role": "Président",
+     "groupe": "Décider",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -537,8 +303,8 @@
    "etapes": [
     {
      "agent": "CALLIOPE",
-     "role": "ideateur-contenu",
-     "groupe": "Autres",
+     "role": "Idées et nouveaux projets",
+     "groupe": "Décider",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -579,8 +345,8 @@
     },
     {
      "agent": "CALLIOPE",
-     "role": "ideateur-contenu",
-     "groupe": "Autres",
+     "role": "Idées et nouveaux projets",
+     "groupe": "Décider",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -649,8 +415,8 @@
     },
     {
      "agent": "MÉTIS",
-     "role": "stratege",
-     "groupe": "Autres",
+     "role": "Stratège",
+     "groupe": "Décider",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -705,8 +471,8 @@
     },
     {
      "agent": "ZEUS",
-     "role": "president",
-     "groupe": "Autres",
+     "role": "Président",
+     "groupe": "Décider",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -733,8 +499,8 @@
     },
     {
      "agent": "MÉTIS",
-     "role": "stratege",
-     "groupe": "Autres",
+     "role": "Stratège",
+     "groupe": "Décider",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -807,8 +573,8 @@
     },
     {
      "agent": "CALLIOPE",
-     "role": "ideateur-contenu",
-     "groupe": "Autres",
+     "role": "Idées et nouveaux projets",
+     "groupe": "Décider",
      "fait": "a fait une tâche",
      "transmet": "son travail",
      "n": 1,
@@ -1210,6 +976,701 @@
      ],
      "debut": "2026-12-28T20:14:53+00:00",
      "fin": "2026-12-28T20:14:53+00:00"
+    }
+   ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-29T09:34:17+00:00",
+   "fin": "2026-12-29T10:23:37+00:00",
+   "jour": "2026-12-29",
+   "fiches": [
+    {
+     "espece": "Pseudomugil gertrudae",
+     "issue": "abandon (étape : controleurs)"
+    }
+   ],
+   "etapes": [
+    {
+     "agent": "ARGOS",
+     "role": "Chercheur-Veilleur",
+     "groupe": "Chercher",
+     "fait": "a cherché des pages sur l'espèce",
+     "transmet": "les pages trouvées",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-29T09:34:41+00:00",
+     "fin": "2026-12-29T09:34:41+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 8,
+     "reussies": 8,
+     "moteurs": [
+      "gemini",
+      "gemini-31-lite"
+     ],
+     "debut": "2026-12-29T09:34:51+00:00",
+     "fin": "2026-12-29T09:36:09+00:00"
+    },
+    {
+     "agent": "ÉCHO",
+     "role": "Traductrice-vérificatrice",
+     "groupe": "Écrire",
+     "fait": "a vérifié la traduction des faits",
+     "transmet": "les faits vérifiés",
+     "n": 9,
+     "reussies": 9,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-29T09:36:10+00:00",
+     "fin": "2026-12-29T09:44:10+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 2,
+     "reussies": 2,
+     "moteurs": [
+      "gemini-38-flash",
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T09:48:16+00:00",
+     "fin": "2026-12-29T10:01:41+00:00"
+    },
+    {
+     "agent": "MOMOS",
+     "role": "Avocat du diable",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:01:59+00:00",
+     "fin": "2026-12-29T10:01:59+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 1",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:02:09+00:00",
+     "fin": "2026-12-29T10:02:09+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 2",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-29T10:02:27+00:00",
+     "fin": "2026-12-29T10:02:27+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 3",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:02:33+00:00",
+     "fin": "2026-12-29T10:02:33+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-29T10:02:34+00:00",
+     "fin": "2026-12-29T10:02:34+00:00"
+    },
+    {
+     "agent": "MOMOS",
+     "role": "Avocat du diable",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-29T10:04:34+00:00",
+     "fin": "2026-12-29T10:04:34+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 1",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-29T10:05:33+00:00",
+     "fin": "2026-12-29T10:05:33+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 2",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-29T10:05:41+00:00",
+     "fin": "2026-12-29T10:05:41+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 3",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:05:43+00:00",
+     "fin": "2026-12-29T10:05:43+00:00"
+    },
+    {
+     "agent": "ÉCHO",
+     "role": "Traductrice-vérificatrice",
+     "groupe": "Écrire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-29T10:06:33+00:00",
+     "fin": "2026-12-29T10:06:33+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 21,
+     "reussies": 21,
+     "moteurs": [
+      "groq",
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:07:33+00:00",
+     "fin": "2026-12-29T10:22:55+00:00"
+    },
+    {
+     "agent": "LYNCÉE",
+     "role": "Détecteur",
+     "groupe": "Contrôler",
+     "fait": "a cherché les erreurs et les incohérences",
+     "transmet": "son avis",
+     "n": 6,
+     "reussies": 6,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:22:56+00:00",
+     "fin": "2026-12-29T10:23:04+00:00"
+    },
+    {
+     "agent": "ASCLÉPIOS",
+     "role": "Gardien",
+     "groupe": "Contrôler",
+     "fait": "a contrôlé la sécurité des conseils de santé",
+     "transmet": "son avis",
+     "n": 7,
+     "reussies": 7,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:23:04+00:00",
+     "fin": "2026-12-29T10:23:10+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-29T10:23:10+00:00",
+     "fin": "2026-12-29T10:23:10+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:23:12+00:00",
+     "fin": "2026-12-29T10:23:12+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 2,
+     "reussies": 2,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-29T10:23:19+00:00",
+     "fin": "2026-12-29T10:23:28+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:23:29+00:00",
+     "fin": "2026-12-29T10:23:29+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-29T10:23:36+00:00",
+     "fin": "2026-12-29T10:23:36+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:23:37+00:00",
+     "fin": "2026-12-29T10:23:37+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 0,
+     "moteurs": [],
+     "debut": "2026-12-29T10:23:37+00:00",
+     "fin": "2026-12-29T10:23:37+00:00"
+    }
+   ]
+  },
+  {
+   "titre": "Session de nuit",
+   "debut": "2026-12-29T10:26:17+00:00",
+   "fin": "",
+   "jour": "2026-12-29",
+   "fiches": [],
+   "etapes": [
+    {
+     "agent": "HÉLIOS",
+     "role": "Photographe",
+     "groupe": "Écrire",
+     "fait": "a cherché des photos sous licence libre",
+     "transmet": "les photos",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:26:26+00:00",
+     "fin": "2026-12-29T10:26:26+00:00"
+    },
+    {
+     "agent": "DÉDALE",
+     "role": "Architecte",
+     "groupe": "Construire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:26:31+00:00",
+     "fin": "2026-12-29T10:26:31+00:00"
+    },
+    {
+     "agent": "PROMÉTHÉE",
+     "role": "Forgeron des outils",
+     "groupe": "Construire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:26:33+00:00",
+     "fin": "2026-12-29T10:26:33+00:00"
+    },
+    {
+     "agent": "APHRODITE",
+     "role": "Graphiste",
+     "groupe": "Construire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-29T10:26:34+00:00",
+     "fin": "2026-12-29T10:26:34+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 22,
+     "reussies": 19,
+     "moteurs": [
+      "cf-glm",
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:36:28+00:00",
+     "fin": "2026-12-29T10:37:35+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 14,
+     "reussies": 0,
+     "moteurs": [],
+     "debut": "2026-12-29T10:37:35+00:00",
+     "fin": "2026-12-29T10:37:35+00:00"
+    },
+    {
+     "agent": "NÉMÉSIS",
+     "role": "Régulateur",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:14+00:00",
+     "fin": "2026-12-29T10:39:14+00:00"
+    },
+    {
+     "agent": "ZEUS",
+     "role": "Président",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:17+00:00",
+     "fin": "2026-12-29T10:39:17+00:00"
+    },
+    {
+     "agent": "CLIO",
+     "role": "Analyste",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:22+00:00",
+     "fin": "2026-12-29T10:39:22+00:00"
+    },
+    {
+     "agent": "MÉTIS",
+     "role": "Stratège",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:27+00:00",
+     "fin": "2026-12-29T10:39:27+00:00"
+    },
+    {
+     "agent": "MOMOS",
+     "role": "Avocat du diable",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:30+00:00",
+     "fin": "2026-12-29T10:39:30+00:00"
+    },
+    {
+     "agent": "HERMÈS",
+     "role": "Chargé de communication",
+     "groupe": "Communiquer",
+     "fait": "a préparé le README et la note de version",
+     "transmet": "le texte",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:37+00:00",
+     "fin": "2026-12-29T10:39:37+00:00"
+    },
+    {
+     "agent": "ASCLÉPIOS",
+     "role": "Gardien",
+     "groupe": "Contrôler",
+     "fait": "a contrôlé la sécurité des conseils de santé",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:41+00:00",
+     "fin": "2026-12-29T10:39:41+00:00"
+    },
+    {
+     "agent": "POSEIDON",
+     "role": "Expert aquatique",
+     "groupe": "Conseil GAIA",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:44+00:00",
+     "fin": "2026-12-29T10:39:44+00:00"
+    },
+    {
+     "agent": "ARTEMIS",
+     "role": "Experte terrestre",
+     "groupe": "Conseil GAIA",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:47+00:00",
+     "fin": "2026-12-29T10:39:47+00:00"
+    },
+    {
+     "agent": "DEMETER",
+     "role": "Experte des plantes",
+     "groupe": "Conseil GAIA",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:51+00:00",
+     "fin": "2026-12-29T10:39:51+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:39:55+00:00",
+     "fin": "2026-12-29T10:39:55+00:00"
+    },
+    {
+     "agent": "LYNCÉE",
+     "role": "Détecteur",
+     "groupe": "Contrôler",
+     "fait": "a cherché les erreurs et les incohérences",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:40:06+00:00",
+     "fin": "2026-12-29T10:40:06+00:00"
+    },
+    {
+     "agent": "PHÉMÉ",
+     "role": "Boîte à idées",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:40:10+00:00",
+     "fin": "2026-12-29T10:40:10+00:00"
+    },
+    {
+     "agent": "PROMÉTHÉE",
+     "role": "Forgeron des outils",
+     "groupe": "Construire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 2,
+     "reussies": 2,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-29T10:40:26+00:00",
+     "fin": "2026-12-29T10:40:32+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-qwen"
+     ],
+     "debut": "2026-12-29T10:40:36+00:00",
+     "fin": "2026-12-29T10:40:36+00:00"
+    },
+    {
+     "agent": "NÉMÉSIS",
+     "role": "Régulateur",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-qwen"
+     ],
+     "debut": "2026-12-29T10:40:39+00:00",
+     "fin": "2026-12-29T10:40:39+00:00"
+    },
+    {
+     "agent": "MOMOS",
+     "role": "Avocat du diable",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-qwen"
+     ],
+     "debut": "2026-12-29T10:40:41+00:00",
+     "fin": "2026-12-29T10:40:41+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 0,
+     "moteurs": [
+      "gemini-31-lite"
+     ],
+     "debut": "2026-12-29T10:41:21+00:00",
+     "fin": "2026-12-29T10:41:21+00:00"
     }
    ]
   }

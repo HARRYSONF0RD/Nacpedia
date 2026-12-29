@@ -1,34 +1,50 @@
 {
- "mis_a_jour": "2026-12-28",
+ "mis_a_jour": "2026-12-29",
  "agents": [
+  {
+   "nom": "CALLIOPE",
+   "role": "Idées et nouveaux projets",
+   "groupe": "Décider",
+   "taches": 6,
+   "reussies": 6,
+   "moteurs": [
+    "gemini"
+   ],
+   "derniere": "2026-12-28",
+   "actions": []
+  },
   {
    "nom": "CLIO",
    "role": "Analyste",
    "groupe": "Décider",
-   "taches": 11,
-   "reussies": 9,
+   "taches": 12,
+   "reussies": 10,
    "moteurs": [
     "gemini",
     "gemini-36-flash",
     "gemini-38-flash",
-    "cf-mistral"
+    "cf-mistral",
+    "cf-gpt-oss"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 24,
-   "reussies": 17,
+   "taches": 28,
+   "reussies": 21,
    "moteurs": [
     "gemini",
+    "cf-glm",
     "gemini-36-flash",
     "gemini-31-lite",
-    "cf-glm"
+    "groq",
+    "cf-gpt-oss",
+    "cf-qwen"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": [
     {
      "date": "2026-12-13",
@@ -183,67 +199,95 @@
    ]
   },
   {
+   "nom": "MÉTIS",
+   "role": "Stratège",
+   "groupe": "Décider",
+   "taches": 8,
+   "reussies": 6,
+   "moteurs": [
+    "gemini",
+    "cf-gpt-oss",
+    "gemini-36-flash",
+    "cf-mistral"
+   ],
+   "derniere": "2026-12-29",
+   "actions": []
+  },
+  {
    "nom": "NÉMÉSIS",
    "role": "Régulateur",
    "groupe": "Décider",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 4,
+   "reussies": 4,
    "moteurs": [
     "gemini-38-flash",
-    "gemini"
+    "gemini",
+    "cf-gpt-oss",
+    "cf-qwen"
    ],
-   "derniere": "2026-12-22",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "PHÉMÉ",
    "role": "Boîte à idées",
    "groupe": "Décider",
-   "taches": 2,
-   "reussies": 2,
+   "taches": 3,
+   "reussies": 3,
    "moteurs": [
     "openrouter-nemotron",
-    "gemini"
+    "gemini",
+    "cf-gpt-oss"
    ],
-   "derniere": "2026-12-22",
+   "derniere": "2026-12-29",
+   "actions": []
+  },
+  {
+   "nom": "ZEUS",
+   "role": "Président",
+   "groupe": "Décider",
+   "taches": 5,
+   "reussies": 5,
+   "moteurs": [
+    "gemini",
+    "gemini-38-flash",
+    "cf-gpt-oss"
+   ],
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 29,
-   "reussies": 29,
+   "taches": 30,
+   "reussies": 30,
    "moteurs": [
     "gemini",
     "groq",
     "gemini-31-lite",
     "gemini-36-flash"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 183,
-   "reussies": 181,
+   "taches": 213,
+   "reussies": 208,
    "moteurs": [
     "gemini",
+    "cf-gpt-oss",
     "gemini-31-lite",
     "gemini-36-flash",
     "groq",
-    "workers-ai"
+    "workers-ai",
+    "cf-glm"
    ],
-   "derniere": "2026-12-28",
-   "actions": [
-    {
-     "date": "2026-12-12",
-     "type": "refus",
-     "texte": "A refusé la fiche « Pseudomugil gertrudae » : 1 point(s) à corriger."
-    }
-   ]
+   "derniere": "2026-12-29",
+   "actions": []
   },
   {
    "nom": "THÉMIS",
@@ -413,37 +457,45 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 40,
-   "reussies": 39,
+   "taches": 49,
+   "reussies": 46,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
-    "workers-ai",
     "groq",
-    "cf-glm"
+    "workers-ai",
+    "cf-glm",
+    "gemini-38-flash"
    ],
-   "derniere": "2026-12-28",
-   "actions": []
+   "derniere": "2026-12-29",
+   "actions": [
+    {
+     "date": "2026-12-29",
+     "type": "refus",
+     "texte": "A refusé la fiche « Pseudomugil gertrudae » : 1 point(s) à corriger."
+    }
+   ]
   },
   {
    "nom": "HÉLIOS",
    "role": "Photographe",
    "groupe": "Écrire",
-   "taches": 4,
-   "reussies": 3,
+   "taches": 5,
+   "reussies": 4,
    "moteurs": [
     "gemini",
-    "gemini-31-lite"
+    "gemini-31-lite",
+    "cf-glm"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 120,
-   "reussies": 118,
+   "taches": 130,
+   "reussies": 128,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -452,24 +504,25 @@
     "cf-gpt-oss",
     "gemini-31-lite"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 160,
-   "reussies": 151,
+   "taches": 200,
+   "reussies": 177,
    "moteurs": [
     "groq",
     "workers-ai",
     "cf-glm",
-    "gemini",
     "cf-gpt-oss",
-    "openrouter-nemotron"
+    "gemini",
+    "openrouter-nemotron",
+    "cf-qwen"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": [
     {
      "date": "2026-12-13",
@@ -627,16 +680,16 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 66,
-   "reussies": 65,
+   "taches": 74,
+   "reussies": 73,
    "moteurs": [
     "groq",
     "workers-ai",
-    "cf-gpt-oss",
     "cf-glm",
+    "cf-gpt-oss",
     "gemini"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": [
     {
      "date": "2026-12-13",
@@ -789,15 +842,16 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 71,
-   "reussies": 70,
+   "taches": 78,
+   "reussies": 77,
    "moteurs": [
     "groq",
     "gemini",
     "workers-ai",
-    "cf-gpt-oss"
+    "cf-gpt-oss",
+    "cf-glm"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": [
     {
      "date": "2026-12-13",
@@ -815,6 +869,70 @@
      "texte": "A refusé la fiche « Nannostomus eques » : 23 point(s) à corriger."
     }
    ]
+  },
+  {
+   "nom": "APHRODITE",
+   "role": "Graphiste",
+   "groupe": "Construire",
+   "taches": 3,
+   "reussies": 3,
+   "moteurs": [
+    "gemini",
+    "cf-glm"
+   ],
+   "derniere": "2026-12-29",
+   "actions": []
+  },
+  {
+   "nom": "DÉDALE",
+   "role": "Architecte",
+   "groupe": "Construire",
+   "taches": 3,
+   "reussies": 3,
+   "moteurs": [
+    "gemini",
+    "cf-glm"
+   ],
+   "derniere": "2026-12-29",
+   "actions": []
+  },
+  {
+   "nom": "PROMÉTHÉE",
+   "role": "Forgeron des outils",
+   "groupe": "Construire",
+   "taches": 5,
+   "reussies": 5,
+   "moteurs": [
+    "gemini",
+    "cf-gpt-oss",
+    "cf-glm"
+   ],
+   "derniere": "2026-12-29",
+   "actions": []
+  },
+  {
+   "nom": "ARTEMIS",
+   "role": "Experte terrestre",
+   "groupe": "Conseil GAIA",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "cf-gpt-oss"
+   ],
+   "derniere": "2026-12-29",
+   "actions": []
+  },
+  {
+   "nom": "DEMETER",
+   "role": "Experte des plantes",
+   "groupe": "Conseil GAIA",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "cf-gpt-oss"
+   ],
+   "derniere": "2026-12-29",
+   "actions": []
   },
   {
    "nom": "HADES",
@@ -978,42 +1096,31 @@
    ]
   },
   {
+   "nom": "POSEIDON",
+   "role": "Expert aquatique",
+   "groupe": "Conseil GAIA",
+   "taches": 1,
+   "reussies": 1,
+   "moteurs": [
+    "cf-gpt-oss"
+   ],
+   "derniere": "2026-12-29",
+   "actions": []
+  },
+  {
    "nom": "HERMÈS",
    "role": "Chargé de communication",
    "groupe": "Communiquer",
-   "taches": 13,
-   "reussies": 9,
+   "taches": 14,
+   "reussies": 10,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
     "cf-mistral",
-    "gemini-36-flash"
+    "gemini-36-flash",
+    "cf-gpt-oss"
    ],
-   "derniere": "2026-12-27",
-   "actions": []
-  },
-  {
-   "nom": "APHRODITE",
-   "role": "designer",
-   "groupe": "Autres",
-   "taches": 2,
-   "reussies": 2,
-   "moteurs": [
-    "gemini"
-   ],
-   "derniere": "2026-12-22",
-   "actions": []
-  },
-  {
-   "nom": "CALLIOPE",
-   "role": "ideateur-contenu",
-   "groupe": "Autres",
-   "taches": 6,
-   "reussies": 6,
-   "moteurs": [
-    "gemini"
-   ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
@@ -1029,47 +1136,8 @@
    "actions": []
   },
   {
-   "nom": "DÉDALE",
-   "role": "architecte",
-   "groupe": "Autres",
-   "taches": 2,
-   "reussies": 2,
-   "moteurs": [
-    "gemini"
-   ],
-   "derniere": "2026-12-21",
-   "actions": []
-  },
-  {
    "nom": "HÉRACLÈS",
    "role": "optimiseur",
-   "groupe": "Autres",
-   "taches": 2,
-   "reussies": 2,
-   "moteurs": [
-    "gemini"
-   ],
-   "derniere": "2026-12-22",
-   "actions": []
-  },
-  {
-   "nom": "MÉTIS",
-   "role": "stratege",
-   "groupe": "Autres",
-   "taches": 7,
-   "reussies": 5,
-   "moteurs": [
-    "gemini",
-    "gemini-36-flash",
-    "cf-mistral",
-    "cf-gpt-oss"
-   ],
-   "derniere": "2026-12-26",
-   "actions": []
-  },
-  {
-   "nom": "PROMÉTHÉE",
-   "role": "developpeur",
    "groupe": "Autres",
    "taches": 2,
    "reussies": 2,
@@ -1083,42 +1151,42 @@
    "nom": "SÉNATEUR 1",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 14,
-   "reussies": 14,
+   "taches": 16,
+   "reussies": 16,
    "moteurs": [
     "cf-gpt-oss",
     "groq",
     "gemini"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 2",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 17,
-   "reussies": 13,
+   "taches": 19,
+   "reussies": 15,
    "moteurs": [
     "workers-ai",
     "cf-glm",
     "cf-gpt-oss"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 3",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 14,
-   "reussies": 13,
+   "taches": 16,
+   "reussies": 15,
    "moteurs": [
     "cf-glm",
     "cf-qwen",
     "cf-mistral"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2026-12-29",
    "actions": []
   },
   {
@@ -1172,19 +1240,6 @@
     "gemini-31-lite"
    ],
    "derniere": "2026-12-28",
-   "actions": []
-  },
-  {
-   "nom": "ZEUS",
-   "role": "president",
-   "groupe": "Autres",
-   "taches": 4,
-   "reussies": 4,
-   "moteurs": [
-    "gemini",
-    "gemini-38-flash"
-   ],
-   "derniere": "2026-12-26",
    "actions": []
   }
  ]
