@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T10:55:22+00:00",
+ "genere_le": "2026-12-29T11:22:59+00:00",
  "blocs": {
   "Aiguilleur (moteurs d'IA)": [
    "outils/agent.py",
@@ -699,7 +699,7 @@
    "type": "module",
    "bloc": "Autres outils",
    "role": "Les actions d'entretien du site, lancées par outils/taches.py (accord du fondateur du 2026-12-29).",
-   "lignes": 802,
+   "lignes": 807,
    "depend_de": [
     "outils/agent.py",
     "outils/agents.py",
@@ -720,7 +720,7 @@
     "outils/web.py"
    ],
    "agents": [],
-   "empreinte": "682f82fd6dcc",
+   "empreinte": "9739d875a238",
    "tests": [
     "tests/test_entretien.py",
     "tests/test_taches.py"
@@ -1218,7 +1218,7 @@
    "type": "module",
    "bloc": "Autres outils",
    "role": "Revérification hebdomadaire de 10 faits au hasard (promesse de site/fonctionnement.html).",
-   "lignes": 181,
+   "lignes": 221,
    "depend_de": [
     "outils/agent.py",
     "outils/igph.py",
@@ -1227,12 +1227,13 @@
    "agents": [
     "VÉRIFICATEUR"
    ],
-   "empreinte": "3d8518ff9bd5",
+   "empreinte": "9307bab2793a",
    "tests": [
     "tests/test_reverification.py"
    ],
    "utilise_par": [
-    "outils/entretien.py"
+    "outils/entretien.py",
+    "outils/session.py"
    ]
   },
   "outils/sauvegarde_auto.py": {
@@ -1300,7 +1301,7 @@
    "type": "module",
    "bloc": "Gouvernement et décisions",
    "role": "Le chef d'orchestre des sessions de nuit (étape 10, PLAN.md section 1 bis « Répartition du travail sur la semaine »).",
-   "lignes": 399,
+   "lignes": 403,
    "depend_de": [
     "outils/chaine_code.py",
     "outils/chaine_fiche.py",
@@ -1315,13 +1316,14 @@
     "outils/moteur.py",
     "outils/pheme.py",
     "outils/retour.py",
+    "outils/reverification.py",
     "outils/seance.py",
     "outils/taches.py",
     "outils/tri.py",
     "outils/validateur.py"
    ],
    "agents": [],
-   "empreinte": "e36be9b9ce23",
+   "empreinte": "64c406249eb6",
    "tests": [
     "tests/test_aiguilleur.py",
     "tests/test_chaine_fiche.py",
@@ -1384,7 +1386,7 @@
     "outils/moteur.py"
    ],
    "agents": [],
-   "empreinte": "48886737da73",
+   "empreinte": "9a4bde3d8f75",
    "tests": [
     "tests/test_entretien.py",
     "tests/test_taches.py"

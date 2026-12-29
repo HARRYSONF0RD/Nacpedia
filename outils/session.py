@@ -284,6 +284,10 @@ def t_publier(ctx):
     if ctx["config"]["mode"] == "a_blanc":
         return "mode à blanc : rien n'est publié"
     import iris
+    import reverification
+    arret = reverification.publications_arretees(ctx["racine"])
+    if arret:
+        return f"publications arrêtées : {arret}"
     semaine = date.fromisoformat(ctx["date"][:10]).isocalendar()[:2]
     publiees = _lire(ctx["racine"], f"{DOSSIER}/publiees.json", []) or []
     deja = sum(1 for p in publiees if tuple(p["semaine"]) == tuple(semaine))

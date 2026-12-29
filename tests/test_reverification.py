@@ -50,6 +50,27 @@ class Tests(unittest.TestCase):
     def test_peu_de_faits(self):
         self.assertEqual(len(rv.tirer(rv.faits_publies(self.r)[:3], "2026-S51")), 3)
 
+    def test_juge_sur_toutes_les_sources(self):
+        """Badis badis : « 23 - 29 °C (dans la nature : 14 - 30 °C) » vient de deux sources, aucune ne porte tout."""
+        def demander(verdict_ensemble):
+            def d(messages, **k):
+                v = verdict_ensemble if "TOUTES les sources" in messages[0]["content"] else "non"
+                return {"texte": json.dumps({"verdict": v, "citation": "c"}), "moteur": "m", "famille": "f", "jetons": 1}
+            return d
+        fait = {"champ": "t", "valeur": "v", "url": "https://a.org", "autres": ["https://b.org"]}
+        for v in ("oui", "non"):
+            r = rv.verificateur_par_defaut((), self.r, lire_page=lambda u: {"texte": "texte"}, demander=demander(v))(fait)
+            self.assertEqual((r["verdict"], r["source_seule"]), (v, "non"))
+        seul = rv.verificateur_par_defaut((), self.r, lire_page=lambda u: {"texte": "texte"}, demander=demander("oui"))({**fait, "autres": []})
+        self.assertEqual(seul["verdict"], "non", "une seule source : pas de second avis")
+
+    def test_publications_arretees_jusqu_a_une_bonne_mesure(self):
+        self.assertIsNone(rv.publications_arretees(self.r))
+        rv.lancer(faux(["non"] * 3 + ["oui"] * 7), "2026-S51", self.r)
+        self.assertIn("30%", rv.publications_arretees(self.r).replace(" ", ""))
+        rv.lancer(faux(["oui"] * 10), "2026-S52", self.r)
+        self.assertIsNone(rv.publications_arretees(self.r))
+
     def test_taux_sous_le_seuil(self):
         res = rv.lancer(faux(["oui"] * 10), "2026-S51", self.r)
         self.assertEqual((res["non"], res["taux_erreur"], res["arret_demande"]), (0, 0.0, False))

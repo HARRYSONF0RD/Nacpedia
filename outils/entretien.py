@@ -458,6 +458,9 @@ def passages_publics(ctx, cibles=None):
     import conseil
     import seance
     from agent import Agent, ErreurAgent, IDENTITE_VOTE, familles_vote, lancer_en_famille
+    import reverification as rv
+    if rv.publications_arretees(ctx["racine"]):
+        return _fait("passages arrêtés par la revérification", {"arret": True})
     audit = any((Path(ctx["racine"]) / "etat" / "gaia").glob("*.json"))
     pretes = candidates_public(ctx)
     if not pretes or not audit:
@@ -502,6 +505,8 @@ def reverification(ctx, cibles=None):
         return _fait(f"aucun des {r['tires']} faits tirés n'a pu être jugé", {}, ok=False)
     alertes = [_alerte("fait non confirmé par sa source", f"{d['champ']} ({d['url']})", d["fiche"], "bloquante" if r["arret_demande"] else "mineure")
                for d in r["details"] if d["verdict"] == "non"]
+    alertes += [_alerte("source citée qui ne porte pas tout le fait", f"{d['champ']} ({d['url']})", d["fiche"], "info")
+                for d in r["details"] if d["verdict"] == "oui" and d.get("source_seule") == "non"]
     return _fait(f"{r['oui']} confirmés, {r['non']} non confirmés, {r['illisibles']} illisibles, sur {r['eligibles']} faits prouvés",
                  {"juges": r["oui"] + r["non"]}, alertes)
 

@@ -33,7 +33,7 @@ ALERTES = "etat/entretien/alertes.json"
 FREQUENCES = {"nuit": 1, "semaine": 7, "mois": 28, "trimestre": 90}
 ECHECS_MAX = 3
 MINUTES_MAX = 25
-REQUETES_MAX = 20  # sur les 80 de la nuit : le reste va à la forge, aux votes et à la fiche
+REQUETES_MAX = 30  # sur les 160 de la nuit : le reste va à la forge, aux votes et à la fiche
 
 
 def _lire(racine, chemin, defaut):

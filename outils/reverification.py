@@ -9,7 +9,8 @@ Déroulé : tirage reproductible (graine = semaine ISO) -> pour chaque fait, un 
 appuie la valeur (oui / non / illisible) -> taux d'erreur = non / (oui + non) ; « illisible » (page inaccessible)
 n'est pas une erreur, mais est compté à part -> une ligne par semaine dans etat/reverification.jsonl.
 Taux > 10 % : le résultat porte arret_demande=True. STOP n'est posé (igph.creer_stop, le mécanisme existant) que si
-l'appelant le demande (arreter=True / --arreter) : ce script ne branche rien tout seul.
+l'appelant le demande (arreter=True / --arreter). Sans STOP, outils/session.py arrête les publications jusqu'à une mesure
+sous le seuil (publications_arretees) ; le reste du travail continue (2026-12-29).
 CLI : python outils/reverification.py [--sec] [--arreter] [--semaine 2026-S51] [--force]
 """
 import json
@@ -31,6 +32,11 @@ CONSIGNE = """Tu es VÉRIFICATEUR. On te donne un fait publié dans une fiche (c
 Dis si le texte de la page appuie ce fait : "oui" (le texte dit la même chose, même formulée autrement), "non" (le texte
 dit autre chose ou ne le dit pas) ou "illisible" (texte vide, tronqué ou sans rapport qui empêche de juger).
 Donne aussi une "citation" : le passage exact copié de la page qui justifie ton verdict (vide si illisible)."""
+METHODE = 2  # 1 : une source à la fois (« 23 - 29 °C, dans la nature 14 - 30 °C » : chaque source n'en porte qu'une moitié → faux « non »)
+CONSIGNE_ENSEMBLE = """Tu es VÉRIFICATEUR. On te donne un fait publié (champ + valeur) et les pages de TOUTES les sources citées pour lui.
+"oui" seulement si CHAQUE partie de la valeur est dite par au moins une page et qu'aucune partie n'est contredite par la majorité des pages ;
+"non" si une partie n'est dite nulle part ou est contredite ; "illisible" si les textes ne permettent pas de juger.
+"citation" : le passage exact copié d'une page qui justifie ton verdict."""
 SCHEMA = {"type": "object", "required": ["verdict"], "additionalProperties": False,
           "properties": {"verdict": {"enum": list(VERDICTS)}, "citation": {"type": "string", "maxLength": 400}}}
 
@@ -71,7 +77,8 @@ def faits_publies(racine=RACINE):
             for sid in preuves[champ] if isinstance(preuves[champ], list) else []:
                 if sid in liens:
                     faits.append({"fiche": f"{f.parent.name}/{f.stem}", "espece": fiche.get("nomScientifique") or f.stem,
-                                  "champ": champ, "valeur": valeur.strip(), "source": sid, "url": liens[sid]})
+                                  "champ": champ, "valeur": valeur.strip(), "source": sid, "url": liens[sid],
+                                  "autres": [liens[x] for x in preuves[champ] if x in liens and x != sid]})
     return faits
 
 
@@ -102,7 +109,31 @@ def verificateur_par_defaut(exclure_familles=(), racine=RACINE, lire_page=None, 
     import agent
     ag = agent.Agent("verificateur", "VÉRIFICATEUR", SCHEMA, consigne=CONSIGNE, sujet="sources", critique=True)
 
+    ensemble = agent.Agent("verificateur", "VÉRIFICATEUR", SCHEMA, consigne=CONSIGNE_ENSEMBLE, sujet="sources", critique=True)
+
+    def lire(url):
+        import web
+        return (lire_page or web.lire_page)(url).get("texte") or ""
+
     def verifier(fait):
+        r = une_source(fait)
+        if r["verdict"] != "non" or not fait.get("autres"):
+            return r
+        # « Non » d'une seule source : le fait est jugé sur toutes celles qu'il cite. Le doute reste noté.
+        pages = []
+        for u in [fait["url"], *fait["autres"]][:5]:
+            try:
+                pages.append({"url": u, "texte": lire(u)[:6000]})
+            except Exception:  # noqa: BLE001 — page muette : les autres suffisent peut-être
+                continue
+        try:
+            e = ensemble.lancer({"champ": fait["champ"], "valeur": fait["valeur"], "pages": pages}, exclure_familles=tuple(exclure_familles),
+                                demander=demander, racine=racine)
+        except agent.ErreurAgent:
+            return r  # pas de second avis : le « non » reste
+        return {**e["sortie"], "famille": e.get("famille"), "source_seule": "non"}
+
+    def une_source(fait):
         try:
             if lire_page is None:
                 import web
@@ -128,6 +159,7 @@ def evaluer(tires, verificateur):
         v = r.get("verdict") if r.get("verdict") in VERDICTS else "illisible"
         c[v] += 1
         details.append({**{k: fait[k] for k in ("fiche", "champ", "source", "url")}, "verdict": v,
+                        **({"source_seule": r["source_seule"]} if r.get("source_seule") else {}),
                         "citation": str(r.get("citation") or "")[:200]})
     jugés = c["oui"] + c["non"]
     return details, c, (c["non"] / jugés if jugés else None)
@@ -140,6 +172,14 @@ def _lignes(racine):
         return []
 
 
+def publications_arretees(racine=RACINE):
+    """Raison de l'arrêt des publications (dernière mesure au-dessus du seuil), ou None. Le reste du travail continue."""
+    l = (_lignes(racine) or [None])[-1]
+    if not l or not l.get("arret_demande") or l.get("methode") != METHODE:
+        return None
+    return f"revérification {l['semaine']} : {l['taux_erreur']:.0%} de faits non confirmés (seuil {SEUIL:.0%})"
+
+
 def lancer(verificateur=None, semaine=None, racine=RACINE, sec=False, arreter=False, force=False, ecrire=True):
     """Une revérification. sec=True : tirage seul (rien n'est écrit). Renvoie la ligne de résultat."""
     semaine = semaine or semaine_iso()
@@ -147,12 +187,12 @@ def lancer(verificateur=None, semaine=None, racine=RACINE, sec=False, arreter=Fa
     tires = tirer(faits, semaine)
     if sec:
         return {"semaine": semaine, "sec": True, "eligibles": len(faits), "tires": tires}
-    if not force and any(l.get("semaine") == semaine for l in _lignes(racine)):
+    if not force and any(l.get("semaine") == semaine and l.get("methode") == METHODE for l in _lignes(racine)):
         return {"semaine": semaine, "deja_fait": True}
     if verificateur is None:
         verificateur = verificateur_par_defaut([x for x in [famille_redacteur(racine)] if x], racine)
     details, c, taux = evaluer(tires, verificateur)
-    res = {"semaine": semaine, "date": datetime.now(timezone.utc).isoformat(timespec="seconds"), "eligibles": len(faits),
+    res = {"semaine": semaine, "methode": METHODE, "date": datetime.now(timezone.utc).isoformat(timespec="seconds"), "eligibles": len(faits),
            "tires": len(tires), "oui": c["oui"], "non": c["non"], "illisibles": c["illisible"],
            "taux_erreur": None if taux is None else round(taux, 4), "seuil": SEUIL,
            "arret_demande": bool(taux is not None and taux > SEUIL), "details": details}
