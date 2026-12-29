@@ -1,22 +1,58 @@
 {
  "mis_a_jour": "2026-12-29",
  "gouvernement": {
-  "derniere_nuit_reussie": "2026-12-29T10:32:50+00:00",
+  "derniere_nuit_reussie": "2026-12-29T11:25:48+00:00",
   "derniere_fiche": {
    "nom": "Badis badis",
    "date": "2026-12-28T20:14:28+00:00"
   },
   "blocages": [
-   "Dernière fiche tentée, pas encore publiable : Pseudomugil gertrudae : abandon (agent)",
-   "1 alerte(s) grave(s) trouvée(s) par l'entretien."
+   "Dernière fiche tentée, pas encore publiable : Pseudomugil gertrudae : attente (senat) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)",
+   "4 alerte(s) grave(s) trouvée(s) par l'entretien."
   ],
   "taches": {
-   "a_jour": 23,
+   "a_jour": 26,
    "total": 26,
-   "alertes": 12
+   "alertes": 15
   }
  },
  "nuits": [
+  {
+   "date": "2026-12-29",
+   "jour": "mardi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 34,
+   "budget": 160,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Tâches obligatoires et réactions : 0 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)",
+    "Idées des agents (dont amendements) : tous les agents ont déjà proposé leur idée cette semaine",
+    "Boîte à idées de PHÉMÉ : PHÉMÉ : 3 idée(s) pour le conseil, 15 refusée(s)",
+    "La forge des outils : seriouslyfish.com / caracteristiques.tailleAdulte : refusé (examen : 1 page(s) lue(s) sur 3, il en faut 3)",
+    "Chaîne d'une fiche : Pseudomugil gertrudae : attente (senat) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "jour": "mardi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 80,
+   "budget": 80,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Tâches obligatoires et réactions : 3 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)",
+    "Idées des agents (dont amendements) : tous les agents ont déjà proposé leur idée cette semaine",
+    "Boîte à idées de PHÉMÉ : PHÉMÉ : 3 idée(s) pour le conseil, 15 refusée(s)",
+    "La forge des outils : seriouslyfish.com / parametresEau.gh : refusé (examen : 0 page(s) lue(s) sur 5, il en faut 3)",
+    "Chaîne d'une fiche : Pseudomugil gertrudae : attente (agent)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
   {
    "date": "2026-12-29",
    "jour": "mardi",

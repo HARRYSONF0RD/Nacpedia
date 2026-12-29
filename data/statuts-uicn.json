@@ -18,7 +18,7 @@
   "agapornis-fischeri": {
    "nom": "Agapornis fischeri",
    "gbif": "NT",
-   "wikidata": "NT",
+   "wikidata": null,
    "verifie_le": "2026-12-29",
    "lien": "https://www.iucnredlist.org/search?query=Agapornis%20fischeri"
   },
@@ -109,7 +109,7 @@
   "anomalochromis-thomasi": {
    "nom": "Anomalochromis thomasi",
    "gbif": "LC",
-   "wikidata": "LC",
+   "wikidata": null,
    "verifie_le": "2026-12-29",
    "lien": "https://www.iucnredlist.org/search?query=Anomalochromis%20thomasi"
   },

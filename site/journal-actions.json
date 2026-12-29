@@ -33,8 +33,8 @@
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 28,
-   "reussies": 21,
+   "taches": 30,
+   "reussies": 23,
    "moteurs": [
     "gemini",
     "cf-glm",
@@ -232,12 +232,13 @@
    "nom": "PHÉMÉ",
    "role": "Boîte à idées",
    "groupe": "Décider",
-   "taches": 3,
-   "reussies": 3,
+   "taches": 5,
+   "reussies": 5,
    "moteurs": [
-    "openrouter-nemotron",
     "gemini",
-    "cf-gpt-oss"
+    "openrouter-nemotron",
+    "cf-gpt-oss",
+    "cf-qwen"
    ],
    "derniere": "2026-12-29",
    "actions": []
@@ -260,12 +261,13 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 30,
-   "reussies": 30,
+   "taches": 32,
+   "reussies": 32,
    "moteurs": [
     "gemini",
     "groq",
     "gemini-31-lite",
+    "cf-qwen",
     "gemini-36-flash"
    ],
    "derniere": "2026-12-29",
@@ -275,14 +277,16 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 213,
-   "reussies": 208,
+   "taches": 286,
+   "reussies": 272,
    "moteurs": [
     "gemini",
+    "cf-qwen",
     "cf-gpt-oss",
     "gemini-31-lite",
     "gemini-36-flash",
     "groq",
+    "cf-mistral",
     "workers-ai",
     "cf-glm"
    ],
@@ -457,8 +461,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 49,
-   "reussies": 46,
+   "taches": 52,
+   "reussies": 49,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -468,13 +472,7 @@
     "gemini-38-flash"
    ],
    "derniere": "2026-12-29",
-   "actions": [
-    {
-     "date": "2026-12-29",
-     "type": "refus",
-     "texte": "A refusé la fiche « Pseudomugil gertrudae » : 1 point(s) à corriger."
-    }
-   ]
+   "actions": []
   },
   {
    "nom": "HÉLIOS",
@@ -494,8 +492,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 130,
-   "reussies": 128,
+   "taches": 138,
+   "reussies": 135,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -900,11 +898,12 @@
    "nom": "PROMÉTHÉE",
    "role": "Forgeron des outils",
    "groupe": "Construire",
-   "taches": 5,
-   "reussies": 5,
+   "taches": 9,
+   "reussies": 9,
    "moteurs": [
     "gemini",
     "cf-gpt-oss",
+    "cf-qwen",
     "cf-glm"
    ],
    "derniere": "2026-12-29",
@@ -1151,7 +1150,7 @@
    "nom": "SÉNATEUR 1",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 16,
+   "taches": 26,
    "reussies": 16,
    "moteurs": [
     "cf-gpt-oss",
@@ -1240,6 +1239,18 @@
     "gemini-31-lite"
    ],
    "derniere": "2026-12-28",
+   "actions": []
+  },
+  {
+   "nom": "VÉRIFICATEUR",
+   "role": "verificateur",
+   "groupe": "Autres",
+   "taches": 10,
+   "reussies": 10,
+   "moteurs": [
+    "cf-gpt-oss"
+   ],
+   "derniere": "2026-12-29",
    "actions": []
   }
  ]
