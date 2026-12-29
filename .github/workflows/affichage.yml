@@ -23,6 +23,12 @@ jobs:
         with:
           python-version: "3.13"
       - run: python -m pip install "pillow>=12" "playwright==1.49.1" && python -m playwright install --with-deps chromium
+      # Même réserve d'images que « Publier le site » : sans elle, la construction dépassait les 20 minutes (2026-12-29)
+      - uses: actions/cache@v4
+        with:
+          path: .cache-images
+          key: images-${{ hashFiles('site/images/**', 'scripts/images_avif.py') }}
+          restore-keys: images-
       - run: python scripts/construire.py
       - run: python outils/indexation.py --rapport etat/indexation.json
       - run: python outils/chevauchements.py --rapport etat/chevauchements.json
