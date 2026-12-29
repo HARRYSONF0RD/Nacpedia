@@ -110,11 +110,15 @@
   },
   "preuves_ia": {
    "essaye_le": "2026-12-29",
-   "resume": "ErreurAgent : ALÉTHEIA : aucun des 14 paquets n'a abouti (ALÉTHEIA : plafond de requêtes de l'entretien atteint)",
+   "resume": "amatitlania-nigrofasciata : commencée, 10 réponses gardées, suite la nuit suivante",
    "titre": "Preuves des anciennes fiches : les textes",
    "responsable": "ALÉTHEIA",
    "frequence": "nuit",
-   "echecs": 1
+   "echecs": 0,
+   "fait_le": "2026-12-29",
+   "preuve": {
+    "nouvelles": 10
+   }
   },
   "recettes_en_direct": {
    "essaye_le": "2026-12-29",
@@ -285,13 +289,35 @@
    "preuve": {
     "date": "2026-12-29"
    }
+  },
+  "reverification": {
+   "essaye_le": "2026-12-29",
+   "resume": "7 confirmés, 3 non confirmés, 0 illisibles, sur 66 faits prouvés",
+   "titre": "10 informations au hasard revérifiées",
+   "responsable": "ALÉTHEIA",
+   "frequence": "semaine",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "juges": 10
+   }
+  },
+  "passages_publics": {
+   "essaye_le": "2026-12-29",
+   "resume": "0 fiche(s) prête(s), audit de GAIA attendu",
+   "titre": "Fiches bêta prêtes à passer en public",
+   "responsable": "le Sénat",
+   "frequence": "semaine",
+   "fait_le": "2026-12-29",
+   "echecs": 0,
+   "preuve": {
+    "pretes": 0,
+    "audit": false
+   }
   }
  },
  "demandees": {},
- "reportees": [
-  "reverification",
-  "passages_publics"
- ],
+ "reportees": [],
  "le": "2026-12-29",
- "commit": "647cf984cf68c3899734f325bdbda3246c43d036"
+ "commit": "61ad7db526ad7547d82c0b8be7d6160bf449a03f"
 }

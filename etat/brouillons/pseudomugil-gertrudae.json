@@ -2,48 +2,92 @@
  "espece": "Pseudomugil gertrudae",
  "fichier": "poisson",
  "etapes": {
+  "ARGOS": {
+   "moteur": "cf-qwen",
+   "changements": []
+  },
   "pages": {
    "lues": [
     "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "https://en.wikipedia.org/wiki/Spotted_blue-eye",
     "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
     "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
     "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
     "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
-    "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
-    "https://de.wikipedia.org/wiki/Pseudomugil_gertrudae",
-    "https://animaldiversity.org/accounts/Pseudomugil_gertrudae/"
+    "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae"
    ],
-   "illisibles": [],
+   "illisibles": [
+    {
+     "url": "https://www.gbif.org/species/2411747",
+     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2411747"
+    },
+    {
+     "url": "https://www.iucnredlist.org/species/122906064/123382261",
+     "erreur": "HTTP 403 : https://www.iucnredlist.org/species/122906064/123382261"
+    },
+    {
+     "url": "https://www.inaturalist.org/taxa/530745",
+     "erreur": "HTTP 403 : https://www.inaturalist.org/taxa/530745"
+    }
+   ],
    "ids": {
     "p3": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
-    "p4": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
-    "p5": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
-    "p6": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
-    "p7": "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
-    "p8": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
-    "p9": "https://de.wikipedia.org/wiki/Pseudomugil_gertrudae",
-    "p10": "https://animaldiversity.org/accounts/Pseudomugil_gertrudae/"
+    "p4": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "p6": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "p7": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "p8": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "p9": "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "p10": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae"
    }
   },
-  "reprise": {
-   "champs_gardes": [
-    "amenagement",
-    "caracteristiques.dimorphismeSexuel",
-    "caracteristiques.esperanceDeVie",
-    "caracteristiques.tailleAdulte",
-    "comportement.sociabilite",
-    "nom",
-    "origine.region",
-    "parametresEau.gh",
-    "parametresEau.temperature"
+  "ARIANE": {
+   "moteur": "cf-qwen",
+   "acceptes": 153,
+   "rejetes": [
+    {
+     "champ": "reproduction",
+     "valeur": "baisse de fécondité après 12 à 18 mois",
+     "extrait": "fall off in fecundity after about twelve to eighteen months",
+     "source": "p3",
+     "motif": "un nombre de la valeur ne figure pas dans l'extrait"
+    },
+    {
+     "champ": "caracteristiques",
+     "valeur": "Pseudomugil gertrudae",
+     "extrait": "| Species: | P. gertrudae |  | \n| Binomial name |  | \n| Pseudomugil gertrudae |  |",
+     "source": "p4",
+     "motif": "extrait absent de la page (règle 3.7)"
+    },
+    {
+     "champ": "nom",
+     "valeur": "Pseudomugil gertrudae",
+     "extrait": "Pseudomugil gertrudae",
+     "source": "p6",
+     "motif": "extrait absent de la page (règle 3.7)"
+    },
+    {
+     "champ": "parametresEau",
+     "valeur": "23°-30° C",
+     "extrait": "Occurs at temperatures ranging from 23°-30° C",
+     "source": "p6",
+     "motif": "extrait absent de la page (règle 3.7)"
+    },
+    {
+     "champ": "parametresEau",
+     "valeur": "5.2-6.7",
+     "extrait": "Occurs at pH ranging from 5.2-6.7",
+     "source": "p6",
+     "motif": "extrait absent de la page (règle 3.7)"
+    }
    ]
   }
  },
  "essais": 2,
- "essaye_le": "2026-12-29",
- "etat": "abandon",
+ "coupures": 1,
+ "attentes": 0,
+ "etat": "attente",
  "etape": "agent",
  "raisons": [
-  "CADMOS : réponse non conforme après 3 essais : tri incomplet : 7 fait(s) non classé(s) : F17, F13, F26, F37, F46, F47, F53 ; classe CHAQUE fait (appuie / contredit / hors_sujet) pour le champ qu'il concerne"
+  "ÉCHO : budget de la nuit atteint (80 requêtes)"
  ]
 }

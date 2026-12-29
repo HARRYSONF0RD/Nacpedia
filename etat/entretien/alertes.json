@@ -121,5 +121,27 @@
   }
  ],
  "poids_du_site": [],
- "examens": []
+ "examens": [],
+ "reverification": [
+  {
+   "sujet": "fait non confirmé par sa source",
+   "detail": "alimentation (https://fr.wikipedia.org/wiki/Badis_badis)",
+   "cible": "poisson/badis-badis",
+   "gravite": "bloquante"
+  },
+  {
+   "sujet": "fait non confirmé par sa source",
+   "detail": "parametresEau.temperature (https://www.fishipedia.fr/fr/poissons/badis-badis)",
+   "cible": "poisson/badis-badis",
+   "gravite": "bloquante"
+  },
+  {
+   "sujet": "fait non confirmé par sa source",
+   "detail": "parametresEau.temperature (https://www.fishbase.se/summary/Badis-badis.html)",
+   "cible": "poisson/badis-badis",
+   "gravite": "bloquante"
+  }
+ ],
+ "passages_publics": [],
+ "preuves_ia": []
 }

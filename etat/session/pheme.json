@@ -1,11 +1,11 @@
 {
- "date": "2026-12-29T10:32:50+00:00",
+ "date": "2026-12-29T10:55:53+00:00",
  "idees": [
   {
    "id": "pheme-1",
    "titre": "Maintien du rythme de publication et consolidation des processus",
    "type": "amelioration",
-   "but": "Proposer de conserver le rythme actuel de création de fiches tout en consolidant les processus de rédaction et de communication afin d’assurer une dynamique stable sans surcharge ni fiches en attente.",
+   "but": "L'idée propose de maintenir le rythme actuel de production des fiches pour assurer une dynamique stable. Elle suggère également de consolider les processus de rédaction et de communication afin d'éviter la surconsommation.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
@@ -25,9 +25,9 @@
   },
   {
    "id": "pheme-2",
-   "titre": "Recherche de nouvelles sources fiables pour fiches manquantes",
+   "titre": "Recherche de sources pour compléter les fiches manquantes",
    "type": "amelioration",
-   "but": "Demander la recherche de sites sérieux et lisibles par les robots afin d’obtenir les informations manquantes sur plusieurs fiches (origines, comportements, alimentation, caractéristiques, paramètres d’eau) et d’en faire l’admission comme sources pour compléter ces fiches.",
+   "but": "Cette idée vise à identifier de nouveaux sites sérieux et accessibles par les robots pour combler les lacunes d'information sur huit fiches. L'objectif est d'obtenir l'admission de ces sources et de relancer la rédaction des fiches concernées.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",
@@ -47,9 +47,9 @@
   },
   {
    "id": "pheme-3",
-   "titre": "Renforcement des contrôles de validation des fiches",
+   "titre": "Renforcement des contrôles de vérification des fiches",
    "type": "amelioration",
-   "but": "Souhaiter renforcer le système de vérification afin d’éviter l’abandon de fiches pour cause d’informations manquantes, en garantissant que chaque fiche possède les données minimales requises avant d’être considérée comme terminée.",
+   "but": "L'auteur propose de renforcer le système de vérification pour éviter l'abandon de fiches par manque d'informations. L'objectif est de garantir la présence des données minimales requises avant la clôture d'une fiche, améliorant ainsi sa fiabilité.",
    "public": "visiteurs de Nacpedia",
    "effort": "moyen",
    "risque": "à évaluer par le conseil",

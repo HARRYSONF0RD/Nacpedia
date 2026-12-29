@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29T10:32:50+00:00",
+ "date": "2026-12-29T10:55:53+00:00",
  "jour": "mardi",
  "mode": "reel",
  "taches": [
@@ -9,11 +9,11 @@
   },
   {
    "tache": "Tâches obligatoires et réactions",
-   "resultat": "23 tâche(s) faite(s), 2 ratée(s) (preuves_ia, envoi des fiches (git commit -q -m Entretien : 4 fiche(s) mise(s) à jour (preuves, passages en pub)), 2 reportée(s) ; 1 alerte(s) grave(s)"
+   "resultat": "3 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
   },
   {
    "tache": "Idées des agents (dont amendements)",
-   "resultat": "Régulateur : refusée; Président : reçue; Analyste : refusée; Stratège : refusée; Avocat du diable : refusée; Chargé de com : reçue; Gardien bien-être : refusée; Expert aquatique : refusée; Expert terrestre : reçue; Expert plantes : refusée; Vérificateur : refusée; Détecteur : reçue"
+   "resultat": "tous les agents ont déjà proposé leur idée cette semaine"
   },
   {
    "tache": "Boîte à idées de PHÉMÉ",
@@ -21,11 +21,11 @@
   },
   {
    "tache": "La forge des outils",
-   "resultat": "seriouslyfish.com / parametresEau.temperature : adopté (3 pages lues)"
+   "resultat": "seriouslyfish.com / parametresEau.gh : refusé (examen : 0 page(s) lue(s) sur 5, il en faut 3)"
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Pseudomugil gertrudae : abandon (agent)"
+   "resultat": "Pseudomugil gertrudae : attente (agent)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -33,8 +33,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 42,
- "jetons": 142087,
+ "requetes": 80,
+ "jetons": 142147,
  "budget": 80,
- "minutes": 8.5
+ "minutes": 23.0
 }
