@@ -50,35 +50,43 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/aplocheilus-lineatus"
+        "lien": "https://www.fishipedia.fr/fr/poissons/aplocheilus-lineatus",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/aplocheilus-lineatus/"
+        "lien": "https://www.seriouslyfish.com/species/aplocheilus-lineatus/",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (en anglais)",
-        "lien": "https://en.wikipedia.org/wiki/Striped_panchax"
+        "lien": "https://en.wikipedia.org/wiki/Striped_panchax",
+        "id": "src-3"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Aplocheilus-lineatus.html"
+        "lien": "https://www.fishbase.se/summary/Aplocheilus-lineatus.html",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Aplocheilus_lineatus"
+        "lien": "https://species.wikimedia.org/wiki/Aplocheilus_lineatus",
+        "id": "src-5"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279651"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279651",
+        "id": "src-6"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2347854"
+        "lien": "https://www.gbif.org/species/2347854",
+        "id": "src-7"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/FPBD"
+        "lien": "https://www.catalogueoflife.org/data/taxon/FPBD",
+        "id": "src-8"
       }
     ]
   },
@@ -104,5 +112,10 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.temperature": [
+      "src-2"
+    ]
   }
 }

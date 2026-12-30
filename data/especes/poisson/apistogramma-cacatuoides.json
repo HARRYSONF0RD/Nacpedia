@@ -49,27 +49,33 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/apistogramma-cacatuoides"
+        "lien": "https://www.fishipedia.fr/fr/poissons/apistogramma-cacatuoides",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://seriouslyfish.com/species/apistogramma-cacatuoides"
+        "lien": "https://seriouslyfish.com/species/apistogramma-cacatuoides",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Apistogramma_cacatuoides"
+        "lien": "https://fr.wikipedia.org/wiki/Apistogramma_cacatuoides",
+        "id": "src-3"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Apistogramma-cacatuoides.html"
+        "lien": "https://www.fishbase.se/summary/Apistogramma-cacatuoides.html",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Apistogramma_cacatuoides"
+        "lien": "https://en.wikipedia.org/wiki/Apistogramma_cacatuoides",
+        "id": "src-5"
       },
       {
         "nomSite": "Aquaportail",
-        "lien": "https://www.aquaportail.com/fiche-poisson-1653-apistogramma-cacatuoides.html"
+        "lien": "https://www.aquaportail.com/fiche-poisson-1653-apistogramma-cacatuoides.html",
+        "id": "src-6"
       }
     ]
   },
@@ -95,5 +101,10 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ]
   }
 }

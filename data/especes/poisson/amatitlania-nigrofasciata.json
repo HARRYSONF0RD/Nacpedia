@@ -58,59 +58,73 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Amatitlania_nigrofasciata"
+        "lien": "https://fr.wikipedia.org/wiki/Amatitlania_nigrofasciata",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Convict_cichlid"
+        "lien": "https://en.wikipedia.org/wiki/Convict_cichlid",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Zebrabuntbarsch"
+        "lien": "https://de.wikipedia.org/wiki/Zebrabuntbarsch",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (IT)",
-        "lien": "https://it.wikipedia.org/wiki/Amatitlania_nigrofasciata"
+        "lien": "https://it.wikipedia.org/wiki/Amatitlania_nigrofasciata",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Amatitlania_nigrofasciata"
+        "lien": "https://es.wikipedia.org/wiki/Amatitlania_nigrofasciata",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Zebracichlide"
+        "lien": "https://nl.wikipedia.org/wiki/Zebracichlide",
+        "id": "src-6"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Amatitlania_nigrofasciata"
+        "lien": "https://species.wikimedia.org/wiki/Amatitlania_nigrofasciata",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2370027"
+        "lien": "https://www.gbif.org/species/2370027",
+        "id": "src-8"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/132342"
+        "lien": "https://www.inaturalist.org/taxa/132342",
+        "id": "src-9"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=648207"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=648207",
+        "id": "src-10"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/CJC9"
+        "lien": "https://www.catalogueoflife.org/data/taxon/CJC9",
+        "id": "src-11"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/amatitlania-nigrofasciata/"
+        "lien": "https://www.seriouslyfish.com/species/amatitlania-nigrofasciata/",
+        "id": "src-12"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Amatitlania-nigrofasciata.html"
+        "lien": "https://www.fishbase.se/summary/Amatitlania-nigrofasciata.html",
+        "id": "src-13"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991202"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=991202",
+        "id": "src-14"
       }
     ]
   },
@@ -129,5 +143,19 @@
       "licence": "CC BY-SA 3.0",
       "lien": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D1%81%D0%B0%D1%8F_%D1%86%D0%B8%D1%85%D0%BB%D0%B0%D0%B7%D0%BE%D0%BC%D0%B0_%D0%93%D1%80%D0%BE%D0%B4%D0%BD%D0%BE.JPG"
     }
+  },
+  "preuves": {
+    "comportement.tailleGroupe": [
+      "src-1"
+    ],
+    "comportement.cohabitation": [
+      "src-1"
+    ],
+    "alimentation": [
+      "src-2"
+    ],
+    "niveauDifficulte": [
+      "src-1"
+    ]
   }
 }

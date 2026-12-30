@@ -57,59 +57,73 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Apistogramma_borellii"
+        "lien": "https://fr.wikipedia.org/wiki/Apistogramma_borellii",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Apistogramma_borellii"
+        "lien": "https://en.wikipedia.org/wiki/Apistogramma_borellii",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Borellis_Zwergbuntbarsch"
+        "lien": "https://de.wikipedia.org/wiki/Borellis_Zwergbuntbarsch",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (IT)",
-        "lien": "https://it.wikipedia.org/wiki/Apistogramma_borellii"
+        "lien": "https://it.wikipedia.org/wiki/Apistogramma_borellii",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Apistogramma_borellii"
+        "lien": "https://es.wikipedia.org/wiki/Apistogramma_borellii",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Borelli%27s_dwergcichlide"
+        "lien": "https://nl.wikipedia.org/wiki/Borelli%27s_dwergcichlide",
+        "id": "src-6"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Apistogramma_borellii"
+        "lien": "https://species.wikimedia.org/wiki/Apistogramma_borellii",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2371268"
+        "lien": "https://www.gbif.org/species/2371268",
+        "id": "src-8"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/611208"
+        "lien": "https://www.inaturalist.org/taxa/611208",
+        "id": "src-9"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169866"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169866",
+        "id": "src-10"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/5VNMP"
+        "lien": "https://www.catalogueoflife.org/data/taxon/5VNMP",
+        "id": "src-11"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/apistogramma-borellii/"
+        "lien": "https://www.seriouslyfish.com/species/apistogramma-borellii/",
+        "id": "src-12"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Apistogramma-borellii.html"
+        "lien": "https://www.fishbase.se/summary/Apistogramma-borellii.html",
+        "id": "src-13"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014998"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014998",
+        "id": "src-14"
       }
     ]
   },
@@ -128,5 +142,10 @@
       "licence": "CC BY-SA 3.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Apistogramma_borellii.jpg"
     }
+  },
+  "preuves": {
+    "parametresEau.temperature": [
+      "src-12"
+    ]
   }
 }

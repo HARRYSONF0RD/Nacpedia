@@ -57,39 +57,48 @@
     "informations": [
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Tinfoil_barb"
+        "lien": "https://en.wikipedia.org/wiki/Tinfoil_barb",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (IT)",
-        "lien": "https://it.wikipedia.org/wiki/Barbonymus_schwanefeldii"
+        "lien": "https://it.wikipedia.org/wiki/Barbonymus_schwanefeldii",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Barbonymus_schwanenfeldii"
+        "lien": "https://nl.wikipedia.org/wiki/Barbonymus_schwanenfeldii",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Barbonymus_schwanenfeldii"
+        "lien": "https://species.wikimedia.org/wiki/Barbonymus_schwanenfeldii",
+        "id": "src-4"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2366101"
+        "lien": "https://www.gbif.org/species/2366101",
+        "id": "src-5"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/187126"
+        "lien": "https://www.inaturalist.org/taxa/187126",
+        "id": "src-6"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=688445"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=688445",
+        "id": "src-7"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Barbonymus-schwanenfeldii.html"
+        "lien": "https://www.fishbase.se/summary/Barbonymus-schwanenfeldii.html",
+        "id": "src-8"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021642"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021642",
+        "id": "src-9"
       }
     ]
   },
@@ -108,5 +117,13 @@
       "licence": "CC BY-SA 4.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Micro_Zoo_de_Saint_Malo_-_Barbonymus_schwanenfeldii_02.jpg"
     }
+  },
+  "preuves": {
+    "parametresEau.pH": [
+      "src-8"
+    ],
+    "parametresEau.temperature": [
+      "src-8"
+    ]
   }
 }
