@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29",
+ "mis_a_jour": "2026-12-30",
  "agents": [
   {
    "nom": "CALLIOPE",
@@ -33,8 +33,8 @@
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 30,
-   "reussies": 23,
+   "taches": 33,
+   "reussies": 26,
    "moteurs": [
     "gemini",
     "cf-glm",
@@ -44,7 +44,7 @@
     "cf-gpt-oss",
     "cf-qwen"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": [
     {
      "date": "2026-12-13",
@@ -261,24 +261,24 @@
    "nom": "ARGOS",
    "role": "Chercheur-Veilleur",
    "groupe": "Chercher",
-   "taches": 32,
-   "reussies": 32,
+   "taches": 33,
+   "reussies": 33,
    "moteurs": [
     "gemini",
     "groq",
-    "gemini-31-lite",
     "cf-qwen",
+    "gemini-31-lite",
     "gemini-36-flash"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": []
   },
   {
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 286,
-   "reussies": 272,
+   "taches": 297,
+   "reussies": 283,
    "moteurs": [
     "gemini",
     "cf-qwen",
@@ -290,7 +290,7 @@
     "workers-ai",
     "cf-glm"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": []
   },
   {
@@ -461,8 +461,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 52,
-   "reussies": 49,
+   "taches": 56,
+   "reussies": 53,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -471,7 +471,7 @@
     "cf-glm",
     "gemini-38-flash"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": []
   },
   {
@@ -492,8 +492,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 138,
-   "reussies": 135,
+   "taches": 147,
+   "reussies": 144,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -502,15 +502,15 @@
     "cf-gpt-oss",
     "gemini-31-lite"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": []
   },
   {
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 200,
-   "reussies": 177,
+   "taches": 280,
+   "reussies": 227,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -520,7 +520,7 @@
     "openrouter-nemotron",
     "cf-qwen"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": [
     {
      "date": "2026-12-13",
@@ -1150,28 +1150,28 @@
    "nom": "SÉNATEUR 1",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 26,
-   "reussies": 16,
+   "taches": 37,
+   "reussies": 17,
    "moteurs": [
     "cf-gpt-oss",
     "groq",
     "gemini"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 2",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 19,
+   "taches": 23,
    "reussies": 15,
    "moteurs": [
     "workers-ai",
     "cf-glm",
     "cf-gpt-oss"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2026-12-30",
    "actions": []
   },
   {
