@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29T11:25:48+00:00",
- "jour": "mardi",
+ "date": "2026-12-30T09:20:11+00:00",
+ "jour": "mercredi",
  "mode": "reel",
  "taches": [
   {
@@ -9,23 +9,15 @@
   },
   {
    "tache": "Tâches obligatoires et réactions",
-   "resultat": "0 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
-  },
-  {
-   "tache": "Idées des agents (dont amendements)",
-   "resultat": "tous les agents ont déjà proposé leur idée cette semaine"
-  },
-  {
-   "tache": "Boîte à idées de PHÉMÉ",
-   "resultat": "PHÉMÉ : 3 idée(s) pour le conseil, 15 refusée(s)"
+   "resultat": "16 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
   },
   {
    "tache": "La forge des outils",
-   "resultat": "seriouslyfish.com / caracteristiques.tailleAdulte : refusé (examen : 1 page(s) lue(s) sur 3, il en faut 3)"
+   "resultat": "rien à faire : tous les sites utiles ont leurs outils"
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Pseudomugil gertrudae : attente (senat) ; informations manquantes → idée pour le conseil : refusée (déjà 1 idée cette semaine)"
+   "resultat": "Pseudomugil gertrudae : attente (senat)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -33,8 +25,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 34,
- "jetons": 86275,
+ "requetes": 50,
+ "jetons": 107628,
  "budget": 160,
- "minutes": 70.8
+ "minutes": 40.3
 }

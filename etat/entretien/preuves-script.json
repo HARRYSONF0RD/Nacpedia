@@ -48,5 +48,55 @@
   "vu_le": "2026-12-29",
   "champs": 1,
   "pages": 6
+ },
+ "apistogramma-borellii": {
+  "vu_le": "2026-12-30",
+  "champs": 1,
+  "pages": 6
+ },
+ "apistogramma-cacatuoides": {
+  "vu_le": "2026-12-30",
+  "champs": 1,
+  "pages": 5
+ },
+ "aplocheilus-lineatus": {
+  "vu_le": "2026-12-30",
+  "champs": 1,
+  "pages": 5
+ },
+ "artemia-salina": {
+  "vu_le": "2026-12-30",
+  "champs": 0,
+  "pages": 4
+ },
+ "astronotus-ocellatus": {
+  "vu_le": "2026-12-30",
+  "champs": 0,
+  "pages": 5
+ },
+ "atya-gabonensis": {
+  "vu_le": "2026-12-30",
+  "champs": 0,
+  "pages": 5
+ },
+ "atyaephyra-desmarestii": {
+  "vu_le": "2026-12-30",
+  "champs": 0,
+  "pages": 4
+ },
+ "atyopsis-moluccensis": {
+  "vu_le": "2026-12-30",
+  "champs": 3,
+  "pages": 3
+ },
+ "austropotamobius-pallipes": {
+  "vu_le": "2026-12-30",
+  "champs": 0,
+  "pages": 5
+ },
+ "barbonymus-schwanenfeldii": {
+  "vu_le": "2026-12-30",
+  "champs": 2,
+  "pages": 4
  }
 }

@@ -38,5 +38,29 @@
   "raisons": [
    "Hyphessobrycon megalopterus est déjà sur le site sous le nom Megalamphodus megalopterus"
   ]
+ },
+ "hyphessobrycon-columbianus": {
+  "nom": "Hyphessobrycon columbianus",
+  "date": "2026-12-30",
+  "etat": "refus",
+  "raisons": [
+   "2 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "hemigrammus-ocellifer": {
+  "nom": "Hemigrammus ocellifer",
+  "date": "2026-12-30",
+  "etat": "refus",
+  "raisons": [
+   "2 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "carnegiella-marthae": {
+  "nom": "Carnegiella marthae",
+  "date": "2026-12-30",
+  "etat": "refus",
+  "raisons": [
+   "0 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
  }
 }

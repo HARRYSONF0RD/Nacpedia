@@ -143,5 +143,18 @@
   }
  ],
  "passages_publics": [],
- "preuves_ia": []
+ "preuves_ia": [
+  {
+   "sujet": "information démentie par ses sources",
+   "detail": "caracteristiques.tailleAdulte : Un extrait indique que le mâle atteint au maximum 10 cm de longueur standard, contredisant l'affirmation que le mâle mesure environ 15 cm SL.",
+   "cible": "amatitlania-nigrofasciata",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "information démentie par ses sources",
+   "detail": "parametresEau.kh : Les sources indiquent une dureté carbonatée précise (63 à 77 ppm), alors que la valeur affirme qu'elle n'est pas précisée.",
+   "cible": "amatitlania-nigrofasciata",
+   "gravite": "mineure"
+  }
+ ]
 }

@@ -122,6 +122,14 @@
    "cible": "caracteristiques.tailleAdulte",
    "etat": "refusé",
    "raison": "examen : 1 page(s) lue(s) sur 3, il en faut 3"
+  },
+  {
+   "date": "2026-12-30",
+   "hote": "seriouslyfish.com",
+   "cible": "parametresEau.volumeMinimum",
+   "etat": "refusé",
+   "raison": "0 page(s) parlent de ce champ",
+   "sans_ia": true
   }
  ]
 }

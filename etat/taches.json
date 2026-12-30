@@ -1,123 +1,123 @@
 {
  "suivi": {
   "copies": {
-   "essaye_le": "2026-12-29",
-   "resume": "GitHub Pages 1.22.0, Cloudflare Pages 1.22.0",
+   "essaye_le": "2026-12-30",
+   "resume": "GitHub Pages 1.22.1, Cloudflare Pages 1.22.1",
    "titre": "Les copies du site sont identiques",
    "responsable": "CERBÈRE",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "copies": 2
    }
   },
   "fiches_conformes": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "353 fiches contrôlées, 1 à reprendre",
    "titre": "Toutes les fiches passent les contrôles",
    "responsable": "RHADAMANTHE",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "fiches": 353
    }
   },
   "examen_outils": {
-   "essaye_le": "2026-12-29",
-   "resume": "9 recettes, examen réussi",
+   "essaye_le": "2026-12-30",
+   "resume": "10 recettes, examen réussi",
    "titre": "Les outils repassent leur examen",
    "responsable": "PROMÉTHÉE",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
-    "recettes": 9
+    "recettes": 10
    }
   },
   "signalements": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "0 signalement(s) ouvert(s), 0 depuis plus de 7 jours",
    "titre": "Aucun signalement sans réponse",
    "responsable": "HERMÈS",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "ouverts": 0
    }
   },
   "file_especes": {
-   "essaye_le": "2026-12-29",
-   "resume": "3 espèce(s) d'avance, 2 ajoutée(s)",
+   "essaye_le": "2026-12-30",
+   "resume": "4 espèce(s) d'avance, 1 ajoutée(s)",
    "titre": "10 espèces d'avance à écrire",
    "responsable": "ARGOS",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
-    "avance": 3
+    "avance": 4
    }
   },
   "liens": {
-   "essaye_le": "2026-12-29",
-   "resume": "140 liens vérifiés (140/3885 du tour), 0 mort(s), 0 sans réponse",
+   "essaye_le": "2026-12-30",
+   "resume": "140 liens vérifiés (280/3885 du tour), 0 mort(s), 0 sans réponse",
    "titre": "Liens morts (tout le site en un mois)",
    "responsable": "THÉMIS",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "verifies": 140
    }
   },
   "noms": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "15 noms vérifiés, 0 écart(s) avec GBIF à examiner",
    "titre": "Noms scientifiques",
    "responsable": "ARTEMIS",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "verifies": 15
    }
   },
   "cites": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "12 espèces vérifiées dans Species+",
    "titre": "Espèces protégées (CITES et Union européenne)",
    "responsable": "NÉMÉSIS",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "verifies": 12
    }
   },
   "preuves_script": {
-   "essaye_le": "2026-12-29",
-   "resume": "10 fiches lues, 6 champs prouvés (10/352 fiches passées)",
+   "essaye_le": "2026-12-30",
+   "resume": "10 fiches lues, 8 champs prouvés (20/352 fiches passées)",
    "titre": "Preuves des anciennes fiches : les chiffres",
    "responsable": "ARIANE",
    "frequence": "nuit",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "lues": 10
    }
   },
   "preuves_ia": {
-   "essaye_le": "2026-12-29",
-   "resume": "amatitlania-nigrofasciata : commencée, 10 réponses gardées, suite la nuit suivante",
+   "essaye_le": "2026-12-30",
+   "resume": "amatitlania-nigrofasciata : 4 champs prouvés, 2 à corriger (1/352 fiches)",
    "titre": "Preuves des anciennes fiches : les textes",
    "responsable": "ALÉTHEIA",
    "frequence": "nuit",
    "echecs": 0,
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "preuve": {
-    "nouvelles": 10
+    "fiche": "amatitlania-nigrofasciata"
    }
   },
   "recettes_en_direct": {
@@ -145,15 +145,15 @@
    }
   },
   "affichage": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "relancé ; précédent : success",
    "titre": "Affichage sur téléphone, tablette et ordinateur",
    "responsable": "APHRODITE",
    "frequence": "semaine",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
-    "precedent": "2026-12-29T10:31:09Z"
+    "precedent": "2026-12-29T14:54:51Z"
    }
   },
   "liste_europeenne": {
@@ -181,36 +181,36 @@
    }
   },
   "quotas_moteurs": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "17 moteurs, 0 quota(s) à relire",
    "titre": "Quotas et conditions des moteurs d'IA",
    "responsable": "CHARON",
    "frequence": "mois",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "moteurs": 17
    }
   },
   "cles": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "4 clé(s) essayée(s), 0 à voir",
    "titre": "Clés valides et dates de fin",
    "responsable": "CHARON",
    "frequence": "mois",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "essayees": 4
    }
   },
   "textes_du_site": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "textes comparés au code",
    "titre": "Les pages disent la vérité sur le gouvernement",
    "responsable": "CLIO",
    "frequence": "mois",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "annonces": [
@@ -255,27 +255,27 @@
    }
   },
   "versions_logiciels": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-30",
    "resume": "8 logiciels comparés",
    "titre": "Versions des logiciels",
    "responsable": "DÉDALE",
    "frequence": "trimestre",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
     "compares": 8
    }
   },
   "poids_du_site": {
-   "essaye_le": "2026-12-29",
-   "resume": "code 589 Ko, 1063 images",
+   "essaye_le": "2026-12-30",
+   "resume": "code 614 Ko, 1063 images",
    "titre": "Poids et accessibilité du site",
    "responsable": "APHRODITE",
    "frequence": "trimestre",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-30",
    "echecs": 0,
    "preuve": {
-    "code": 603297
+    "code": 629355
    }
   },
   "examens": {
@@ -318,6 +318,6 @@
  },
  "demandees": {},
  "reportees": [],
- "le": "2026-12-29",
- "commit": "e51eff172ae983ef62e277f6112881f578fe0de3"
+ "le": "2026-12-30",
+ "commit": "4195303e60710340e7fb60f691ab381155745c21"
 }
