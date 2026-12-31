@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-30",
+ "mis_a_jour": "2026-12-31",
  "seances": [
   {
    "titre": "Session de nuit",
@@ -2139,6 +2139,357 @@
      "moteurs": [],
      "debut": "2026-12-30T10:00:29+00:00",
      "fin": "2026-12-30T10:00:29+00:00"
+    },
+    {
+     "agent": "ARIANE",
+     "role": "Extractrice de faits",
+     "groupe": "Chercher",
+     "fait": "a relevé les faits dans les pages",
+     "transmet": "les faits relevés",
+     "n": 4,
+     "reussies": 4,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:30:27+00:00",
+     "fin": "2026-12-31T09:30:51+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 12,
+     "reussies": 12,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-31T09:30:52+00:00",
+     "fin": "2026-12-31T09:41:52+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:42:11+00:00",
+     "fin": "2026-12-31T09:42:11+00:00"
+    },
+    {
+     "agent": "MOMOS",
+     "role": "Avocat du diable",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:42:11+00:00",
+     "fin": "2026-12-31T09:42:11+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 1",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-31T09:42:25+00:00",
+     "fin": "2026-12-31T09:42:25+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 2",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 2,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-31T09:42:35+00:00",
+     "fin": "2026-12-31T09:42:40+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 3",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-qwen"
+     ],
+     "debut": "2026-12-31T09:43:01+00:00",
+     "fin": "2026-12-31T09:43:01+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:43:01+00:00",
+     "fin": "2026-12-31T09:43:01+00:00"
+    },
+    {
+     "agent": "MOMOS",
+     "role": "Avocat du diable",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:43:01+00:00",
+     "fin": "2026-12-31T09:43:01+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 1",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-31T09:43:02+00:00",
+     "fin": "2026-12-31T09:43:02+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 2",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-31T09:43:06+00:00",
+     "fin": "2026-12-31T09:43:06+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 3",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-31T09:43:07+00:00",
+     "fin": "2026-12-31T09:43:07+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a rédigé le brouillon de la fiche",
+     "transmet": "le brouillon",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:43:07+00:00",
+     "fin": "2026-12-31T09:43:07+00:00"
+    },
+    {
+     "agent": "MOMOS",
+     "role": "Avocat du diable",
+     "groupe": "Décider",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:43:07+00:00",
+     "fin": "2026-12-31T09:43:07+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 1",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-gpt-oss"
+     ],
+     "debut": "2026-12-31T09:43:15+00:00",
+     "fin": "2026-12-31T09:43:15+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 2",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "workers-ai"
+     ],
+     "debut": "2026-12-31T09:43:22+00:00",
+     "fin": "2026-12-31T09:43:22+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 3",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-glm"
+     ],
+     "debut": "2026-12-31T09:43:24+00:00",
+     "fin": "2026-12-31T09:43:24+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 4",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-qwen"
+     ],
+     "debut": "2026-12-31T09:43:31+00:00",
+     "fin": "2026-12-31T09:43:31+00:00"
+    },
+    {
+     "agent": "SÉNATEUR 5",
+     "role": "senateur",
+     "groupe": "Autres",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "cf-mistral"
+     ],
+     "debut": "2026-12-31T09:43:35+00:00",
+     "fin": "2026-12-31T09:43:35+00:00"
+    },
+    {
+     "agent": "CADMOS",
+     "role": "Rédacteur",
+     "groupe": "Écrire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 2,
+     "reussies": 2,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:43:38+00:00",
+     "fin": "2026-12-31T09:43:44+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-31T09:44:02+00:00",
+     "fin": "2026-12-31T09:44:02+00:00"
+    },
+    {
+     "agent": "ÉCHO",
+     "role": "Traductrice-vérificatrice",
+     "groupe": "Écrire",
+     "fait": "a fait une tâche",
+     "transmet": "son travail",
+     "n": 1,
+     "reussies": 1,
+     "moteurs": [
+      "gemini"
+     ],
+     "debut": "2026-12-31T09:44:03+00:00",
+     "fin": "2026-12-31T09:44:03+00:00"
+    },
+    {
+     "agent": "ALÉTHEIA",
+     "role": "Vérificatrice",
+     "groupe": "Contrôler",
+     "fait": "a vérifié chaque champ contre ses sources",
+     "transmet": "son avis",
+     "n": 15,
+     "reussies": 15,
+     "moteurs": [
+      "groq",
+      "workers-ai"
+     ],
+     "debut": "2026-12-31T09:45:02+00:00",
+     "fin": "2026-12-31T09:58:12+00:00"
+    },
+    {
+     "agent": "LYNCÉE",
+     "role": "Détecteur",
+     "groupe": "Contrôler",
+     "fait": "a cherché les erreurs et les incohérences",
+     "transmet": "son avis",
+     "n": 6,
+     "reussies": 6,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-31T09:59:02+00:00",
+     "fin": "2026-12-31T10:03:14+00:00"
+    },
+    {
+     "agent": "ASCLÉPIOS",
+     "role": "Gardien",
+     "groupe": "Contrôler",
+     "fait": "a contrôlé la sécurité des conseils de santé",
+     "transmet": "son avis",
+     "n": 7,
+     "reussies": 7,
+     "moteurs": [
+      "groq"
+     ],
+     "debut": "2026-12-31T10:04:14+00:00",
+     "fin": "2026-12-31T10:10:14+00:00"
     }
    ]
   }

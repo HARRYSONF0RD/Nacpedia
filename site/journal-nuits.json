@@ -1,22 +1,38 @@
 {
- "mis_a_jour": "2026-12-30",
+ "mis_a_jour": "2026-12-31",
  "gouvernement": {
-  "derniere_nuit_reussie": "2026-12-30T09:20:11+00:00",
+  "derniere_nuit_reussie": "2026-12-31T09:26:07+00:00",
   "derniere_fiche": {
    "nom": "Badis badis",
    "date": "2026-12-28T20:14:28+00:00"
   },
   "blocages": [
-   "Dernière fiche tentée, pas encore publiable : Pseudomugil gertrudae : attente (senat)",
+   "Dernière fiche tentée, pas encore publiable : Pseudomugil gertrudae : abandon (controleurs)",
    "4 alerte(s) grave(s) trouvée(s) par l'entretien."
   ],
   "taches": {
    "a_jour": 26,
    "total": 26,
-   "alertes": 17
+   "alertes": 19
   }
  },
  "nuits": [
+  {
+   "date": "2026-12-31",
+   "jour": "jeudi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 62,
+   "budget": 160,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Tâches obligatoires et réactions : 11 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)",
+    "La forge des outils : rien à faire : tous les sites utiles ont leurs outils",
+    "Chaîne d'une fiche : Pseudomugil gertrudae : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
   {
    "date": "2026-12-30",
    "jour": "mercredi",
