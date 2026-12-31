@@ -1,0 +1,632 @@
+[
+ {
+  "espece": "Hemigrammus pulcher",
+  "items": [
+   {
+    "champ": "comportement.cohabitation",
+    "valeur": "Peut vivre avec de grands cichlidés et des poissons très vifs, qui le stimulent. Éviter les Corydoras et les rasboras.",
+    "faits": [
+     {
+      "id": "R2019",
+      "champ": "comportement",
+      "valeur": "cohabitation : communautaire oui",
+      "extrait": "Will do fine in most 'general' community tanks.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2021",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec tétras",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2022",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec rasboras",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2023",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec danios",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2024",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec vivipares",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2025",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec corydoras",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "niveauDifficulte",
+    "valeur": "Intermédiaire",
+    "faits": [
+     {
+      "id": "R1024",
+      "champ": "niveauDifficulte",
+      "cible": "niveauDifficulte",
+      "extrait": "Caractéristiques - Difficulté d'élevagemodéré - Robustessetolérant",
+      "url": "https://www.fishipedia.fr/fr/poissons/hemigrammus-pulcher",
+      "valeur": "difficulté : Intermédiaire",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "caracteristiques.zoneDeNage",
+    "valeur": "Fond",
+    "faits": [
+     {
+      "id": "R2001",
+      "champ": "caracteristiques",
+      "valeur": "zone : Pleine eau",
+      "extrait": "Freshwater; benthopelagic; pH range: 5.0 - 6.0; dH range: 5 - 12.",
+      "url": "https://www.fishbase.se/summary/Hemigrammus-pulcher.html",
+      "rang": "A",
+      "idee": true
+     },
+     {
+      "id": "R2045",
+      "champ": "caracteristiques",
+      "valeur": "zone : Pleine eau",
+      "extrait": "Elle nage principalement en pleine eau, dans les zones peu profondes.",
+      "url": "https://www.fishipedia.fr/fr/poissons/hemigrammus-pulcher",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "caracteristiques.esperanceDeVie",
+    "valeur": "5 ans",
+    "faits": [
+     {
+      "id": "R1020",
+      "champ": "caracteristiques",
+      "cible": "caracteristiques.esperanceDeVie",
+      "extrait": "cm - Longévité5 ans Comment reconnaître Ce poisson",
+      "url": "https://www.fishipedia.fr/fr/poissons/hemigrammus-pulcher",
+      "valeur": "espérance de vie : 5 ans",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   }
+  ]
+ },
+ {
+  "espece": "Hemigrammus pulcher",
+  "items": [
+   {
+    "champ": "comportement.cohabitation",
+    "valeur": "Convient à un aquarium communautaire paisible. Possible avec des tétras, des rasboras, des danios, des poissons vivipares et des Corydoras. Éviter les espèces très vives et les poissons beaucoup plus grands.",
+    "faits": [
+     {
+      "id": "R2019",
+      "champ": "comportement",
+      "valeur": "cohabitation : communautaire oui",
+      "extrait": "Will do fine in most 'general' community tanks.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2021",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec tétras",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2022",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec rasboras",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2023",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec danios",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2024",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec vivipares",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2025",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec corydoras",
+      "extrait": "It's a good tankmate for most livebearers, danios, rasboras, other tetras and peaceful bottom dwellers such as Corydoras or smaller Loricariids.",
+      "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "niveauDifficulte",
+    "valeur": "Débutant",
+    "faits": [
+     {
+      "id": "R1024",
+      "champ": "niveauDifficulte",
+      "cible": "niveauDifficulte",
+      "extrait": "Caractéristiques - Difficulté d'élevagemodéré - Robustessetolérant",
+      "url": "https://www.fishipedia.fr/fr/poissons/hemigrammus-pulcher",
+      "valeur": "difficulté : Intermédiaire",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "caracteristiques.zoneDeNage",
+    "valeur": "Pleine eau",
+    "faits": [
+     {
+      "id": "R2001",
+      "champ": "caracteristiques",
+      "valeur": "zone : Pleine eau",
+      "extrait": "Freshwater; benthopelagic; pH range: 5.0 - 6.0; dH range: 5 - 12.",
+      "url": "https://www.fishbase.se/summary/Hemigrammus-pulcher.html",
+      "rang": "A",
+      "idee": true
+     },
+     {
+      "id": "R2045",
+      "champ": "caracteristiques",
+      "valeur": "zone : Pleine eau",
+      "extrait": "Elle nage principalement en pleine eau, dans les zones peu profondes.",
+      "url": "https://www.fishipedia.fr/fr/poissons/hemigrammus-pulcher",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "caracteristiques.esperanceDeVie",
+    "valeur": "12 ans",
+    "faits": [
+     {
+      "id": "R1020",
+      "champ": "caracteristiques",
+      "cible": "caracteristiques.esperanceDeVie",
+      "extrait": "cm - Longévité5 ans Comment reconnaître Ce poisson",
+      "url": "https://www.fishipedia.fr/fr/poissons/hemigrammus-pulcher",
+      "valeur": "espérance de vie : 5 ans",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   }
+  ]
+ },
+ {
+  "espece": "Hyphessobrycon sweglesi",
+  "items": [
+   {
+    "champ": "parametresEau.volumeMinimum",
+    "valeur": "30 litres",
+    "faits": [
+     {
+      "id": "R1017",
+      "champ": "parametresEau",
+      "cible": "parametresEau.volumeMinimum",
+      "extrait": "Recommandations générales - Volume min80 litres - Population min10",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "valeur": "volume minimum : 80 litres",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "parametresEau.dimensionsBacMin",
+    "valeur": "80 × 30 cm",
+    "faits": [
+     {
+      "id": "R1008",
+      "champ": "parametresEau",
+      "cible": "parametresEau.dimensionsBacMin",
+      "extrait": "An aquarium with base dimensions of 80 ∗ 30 cm31 ∗ 12 in or equivalent should be the smallest considered.",
+      "url": "https://www.seriouslyfish.com/species/hyphessobrycon-sweglesi/",
+      "valeur": "base du bac : 80 × 30 cm",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "nom",
+    "valeur": "Néon rose",
+    "faits": [
+     {
+      "id": "R1025",
+      "champ": "nom",
+      "cible": "nom",
+      "extrait": "fantôme rouge - Hyphessobrycon sweglesi",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "valeur": "nom commun français : Fantôme rouge",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "caracteristiques.dimorphismeSexuel",
+    "valeur": "Le mâle est aux nageoires plus développées ; la femelle est au ventre plus rond.",
+    "faits": [
+     {
+      "id": "R2029",
+      "champ": "caracteristiques",
+      "valeur": "sexes : mâle nageoires plus longues",
+      "extrait": "Adult males develop extended dorsal and anal fins, while females are deeper-bodied.",
+      "url": "https://www.seriouslyfish.com/species/hyphessobrycon-sweglesi/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2030",
+      "champ": "caracteristiques",
+      "valeur": "sexes : femelle plus rond",
+      "extrait": "Adult males develop extended dorsal and anal fins, while females are deeper-bodied.",
+      "url": "https://www.seriouslyfish.com/species/hyphessobrycon-sweglesi/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2039",
+      "champ": "caracteristiques",
+      "valeur": "sexes : mâle nageoires plus longues",
+      "extrait": "Le mâle est plus intensément coloré que la femelle et la nageoire dorsale du mâle est plus effilée et quasiment entièrement teintée de brun-noir.",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2040",
+      "champ": "caracteristiques",
+      "valeur": "sexes : femelle plus rond",
+      "extrait": "La femelle possède un abdomen plus arrondi en période de reproduction.",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": true
+   }
+  ]
+ },
+ {
+  "espece": "Hyphessobrycon sweglesi",
+  "items": [
+   {
+    "champ": "parametresEau.volumeMinimum",
+    "valeur": "80 litres",
+    "faits": [
+     {
+      "id": "R1017",
+      "champ": "parametresEau",
+      "cible": "parametresEau.volumeMinimum",
+      "extrait": "Recommandations générales - Volume min80 litres - Population min10",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "valeur": "volume minimum : 80 litres",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "parametresEau.dimensionsBacMin",
+    "valeur": "40 × 20 cm",
+    "faits": [
+     {
+      "id": "R1008",
+      "champ": "parametresEau",
+      "cible": "parametresEau.dimensionsBacMin",
+      "extrait": "An aquarium with base dimensions of 80 ∗ 30 cm31 ∗ 12 in or equivalent should be the smallest considered.",
+      "url": "https://www.seriouslyfish.com/species/hyphessobrycon-sweglesi/",
+      "valeur": "base du bac : 80 × 30 cm",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "nom",
+    "valeur": "Fantôme rouge",
+    "faits": [
+     {
+      "id": "R1025",
+      "champ": "nom",
+      "cible": "nom",
+      "extrait": "fantôme rouge - Hyphessobrycon sweglesi",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "valeur": "nom commun français : Fantôme rouge",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "caracteristiques.dimorphismeSexuel",
+    "valeur": "La femelle a les nageoires plus développées ; le mâle a le ventre plus rond.",
+    "faits": [
+     {
+      "id": "R2029",
+      "champ": "caracteristiques",
+      "valeur": "sexes : mâle nageoires plus longues",
+      "extrait": "Adult males develop extended dorsal and anal fins, while females are deeper-bodied.",
+      "url": "https://www.seriouslyfish.com/species/hyphessobrycon-sweglesi/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2030",
+      "champ": "caracteristiques",
+      "valeur": "sexes : femelle plus rond",
+      "extrait": "Adult males develop extended dorsal and anal fins, while females are deeper-bodied.",
+      "url": "https://www.seriouslyfish.com/species/hyphessobrycon-sweglesi/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2039",
+      "champ": "caracteristiques",
+      "valeur": "sexes : mâle nageoires plus longues",
+      "extrait": "Le mâle est plus intensément coloré que la femelle et la nageoire dorsale du mâle est plus effilée et quasiment entièrement teintée de brun-noir.",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2040",
+      "champ": "caracteristiques",
+      "valeur": "sexes : femelle plus rond",
+      "extrait": "La femelle possède un abdomen plus arrondi en période de reproduction.",
+      "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-sweglesi",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": false
+   }
+  ]
+ },
+ {
+  "espece": "Pseudomugil signifer",
+  "items": [
+   {
+    "champ": "comportement.tailleGroupe",
+    "valeur": "Au moins 2 individus",
+    "faits": [
+     {
+      "id": "R1006",
+      "champ": "comportement",
+      "cible": "comportement.tailleGroupe",
+      "extrait": "signifer is a shoaling species and should be kept in a group of at least 8-10 specimens, ideally more",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "valeur": "groupe d'au moins 8 individus",
+      "rang": "B",
+      "par_script": true
+     },
+     {
+      "id": "R1016",
+      "champ": "comportement",
+      "cible": "comportement.tailleGroupe",
+      "extrait": "Volume min60 litres - Population min10 - Température23",
+      "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-signifer",
+      "valeur": "groupe d'au moins 10 individus",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "parametresEau.volumeMinimum",
+    "valeur": "60 litres",
+    "faits": [
+     {
+      "id": "R1015",
+      "champ": "parametresEau",
+      "cible": "parametresEau.volumeMinimum",
+      "extrait": "Recommandations générales - Volume min60 litres - Population min10",
+      "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-signifer",
+      "valeur": "volume minimum : 60 litres",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "parametresEau.dimensionsBacMin",
+    "valeur": "30 × 20 cm",
+    "faits": [
+     {
+      "id": "R1007",
+      "champ": "parametresEau",
+      "cible": "parametresEau.dimensionsBacMin",
+      "extrait": "An aquarium with base dimensions of 60 ∗ 30 cm24 ∗ 12 in or equivalent should be the minimum considered in most cases, though some of the more diminutive forms may be maintained in smaller surroundings, while the largest northern forms might require something ",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "valeur": "base du bac : 60 × 30 cm",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "comportement.cohabitation",
+    "valeur": "Convient à un aquarium communautaire paisible.",
+    "faits": [
+     {
+      "id": "R2017",
+      "champ": "comportement",
+      "valeur": "cohabitation : communautaire oui",
+      "extrait": "Most forms are peaceful and suitable for well-chosen community aquaria alongside fishes of comparable size, disposition, and requirements with many cyprinids, gobiids, eleotrids, and smaller melanotaeniids suitable.",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2032",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec arc-en-ciel",
+      "extrait": "Members are related to rainbowfishes of the family Melanotaeniidae but differ in lacking a mesethmoid, possessing an infraorbital series with only the anterior member present (the kachrymal), and with an articular bone as high as the dentary bone.",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": true
+   }
+  ]
+ },
+ {
+  "espece": "Pseudomugil signifer",
+  "items": [
+   {
+    "champ": "comportement.tailleGroupe",
+    "valeur": "Au moins 10 individus",
+    "faits": [
+     {
+      "id": "R1006",
+      "champ": "comportement",
+      "cible": "comportement.tailleGroupe",
+      "extrait": "signifer is a shoaling species and should be kept in a group of at least 8-10 specimens, ideally more",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "valeur": "groupe d'au moins 8 individus",
+      "rang": "B",
+      "par_script": true
+     },
+     {
+      "id": "R1016",
+      "champ": "comportement",
+      "cible": "comportement.tailleGroupe",
+      "extrait": "Volume min60 litres - Population min10 - Température23",
+      "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-signifer",
+      "valeur": "groupe d'au moins 10 individus",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "parametresEau.volumeMinimum",
+    "valeur": "20 litres",
+    "faits": [
+     {
+      "id": "R1015",
+      "champ": "parametresEau",
+      "cible": "parametresEau.volumeMinimum",
+      "extrait": "Recommandations générales - Volume min60 litres - Population min10",
+      "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-signifer",
+      "valeur": "volume minimum : 60 litres",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": false
+   },
+   {
+    "champ": "parametresEau.dimensionsBacMin",
+    "valeur": "60 × 30 cm",
+    "faits": [
+     {
+      "id": "R1007",
+      "champ": "parametresEau",
+      "cible": "parametresEau.dimensionsBacMin",
+      "extrait": "An aquarium with base dimensions of 60 ∗ 30 cm24 ∗ 12 in or equivalent should be the minimum considered in most cases, though some of the more diminutive forms may be maintained in smaller surroundings, while the largest northern forms might require something ",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "valeur": "base du bac : 60 × 30 cm",
+      "rang": "B",
+      "par_script": true
+     }
+    ],
+    "vrai": true
+   },
+   {
+    "champ": "comportement.cohabitation",
+    "valeur": "Convient à un aquarium communautaire paisible. Possible avec des poissons arc-en-ciel.",
+    "faits": [
+     {
+      "id": "R2017",
+      "champ": "comportement",
+      "valeur": "cohabitation : communautaire oui",
+      "extrait": "Most forms are peaceful and suitable for well-chosen community aquaria alongside fishes of comparable size, disposition, and requirements with many cyprinids, gobiids, eleotrids, and smaller melanotaeniids suitable.",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "rang": "B",
+      "idee": true
+     },
+     {
+      "id": "R2032",
+      "champ": "comportement",
+      "valeur": "cohabitation : avec arc-en-ciel",
+      "extrait": "Members are related to rainbowfishes of the family Melanotaeniidae but differ in lacking a mesethmoid, possessing an infraorbital series with only the anterior member present (the kachrymal), and with an articular bone as high as the dentary bone.",
+      "url": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+      "rang": "B",
+      "idee": true
+     }
+    ],
+    "vrai": false
+   }
+  ]
+ }
+]

@@ -200,7 +200,7 @@ def lire(pages):
                     else:
                         if re.search(r"similar(?:ly)?[- ]?(?:sized|size)|of (?:a )?similar|taille similaire|même taille|gabarit (?:similaire|comparable)", q, I): a("cohabitation", "même taille", s, u)
                         for c, (r, _) in AMIS.items():
-                            if r.search(q) and re.search(r"with|include|such as|like|tank ?mates|companions|choices?|avec|comme", s, I): a("cohabitation", "avec " + c, s, u)
+                            if r.search(q) and not re.search(r"\brelated\b|\bdiffer|apparenté|\bfamily [A-Z]|famille des|classified|formerly|resembl", s, I) and re.search(r"with|include|such as|like|tank ?mates|companions|choices?|avec|comme", s, I): a("cohabitation", "avec " + c, s, u)
             if soin and MANGE.search(s) and not re.search(r"\b(?:fry|eggs|œufs|alevins)\b", s, I) and not NON.search(s[:max(0, MANGE.search(s).start())][-14:]):
                 a("cohabitation", "éviter grands" if re.search(r"be (?:eaten|predated|consumed|seen as)|get eaten|species will eat them|être mangé|servir de (?:proie|repas)", s, I) else "mange petits", s, u, peut=bool(PEUT.search(s)))
             if soin and not re.search(r"chaque espèce|propre territoire|territoire dans le sable|central nervous", s, I):

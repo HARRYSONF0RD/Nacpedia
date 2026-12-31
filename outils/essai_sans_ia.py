@@ -245,10 +245,24 @@ def traduire(faits, famille=None, **k):
     return {"acceptes": faits, "rejetes": [], "corriges": 0, "moteur": None}
 
 
+# Accord de Harry du 2026-12-31 (« si ça ne nuit pas à la qualité, oui ») : essayé ici seulement ; gardé seulement si le banc
+# (outils/banc_senat.py) montre qu'il ne laisse pas passer plus de phrases fausses.
+CONSIGNE_PRECISEE = False
+PRECISION = (
+    "\n\nPRÉCISION. Tu es consulté justement parce que l'information n'a qu'un appui partiel : « une seule source », « rang B » "
+    "ou « il faudrait deux sources » ne sont PAS à eux seuls des raisons de voter « non ». Compare plutôt le texte à publier "
+    "aux passages, élément par élément : chaque nombre, chaque mot, chaque espèce citée, qui est le mâle et qui est la femelle. "
+    "Vote « non » dès qu'il y a un vrai problème : élément absent des passages, nombre différent, sens inversé, phrase qui parle "
+    "d'une autre espèce, contradiction entre passages, risque pour l'animal. Dis alors lequel. Niveaux de difficulté du site : "
+    "facile = Débutant, modéré = Intermédiaire, difficile = Expert.")
+
+
 def brancher():
     agents.chercher, agents.extraire, agents.traduire, agents.rediger = chercher, extraire, traduire, rediger
     cf.faits_recettes, cf.ecrire_par_script = faits_recettes, ecrire_par_script
     import senat
+    if CONSIGNE_PRECISEE and PRECISION not in senat.CONSIGNE_SENATEUR:
+        senat.CONSIGNE_SENATEUR += PRECISION
     vrai = senat.voter_lot
 
     def voter_lot(items, *a, **k):  # même vote ; seules les raisons écrites et les plaidoiries sont gardées en plus
@@ -289,6 +303,9 @@ def main(argv):
     if (RACINE / "etat" / "quotas.json").exists():  # les limites et pauses déjà connues sont respectées
         moteur.QUOTAS.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(RACINE / "etat" / "quotas.json", moteur.QUOTAS)
+    if nom.startswith("BANC"):
+        import banc_senat
+        return banc_senat.main(sortie, Compteur(90), PRECISION)
     brancher()
     modele = json.loads(next(p for p in sorted((RACINE / "data/especes/poisson").glob("*.json")) if not p.name.startswith("_")).read_text(encoding="utf-8"))
     rapports = []
