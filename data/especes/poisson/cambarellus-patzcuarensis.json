@@ -50,23 +50,28 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/crustacea/cambarellus-patzcuarensis"
+        "lien": "https://www.fishipedia.fr/fr/crustacea/cambarellus-patzcuarensis",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Cambarellus_patzcuarensis"
+        "lien": "https://fr.wikipedia.org/wiki/Cambarellus_patzcuarensis",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (en anglais)",
-        "lien": "https://en.wikipedia.org/wiki/Cambarellus_patzcuarensis"
+        "lien": "https://en.wikipedia.org/wiki/Cambarellus_patzcuarensis",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Cambarellus_patzcuarensis"
+        "lien": "https://de.wikipedia.org/wiki/Cambarellus_patzcuarensis",
+        "id": "src-4"
       },
       {
         "nomSite": "Aquaportail",
-        "lien": "https://www.aquaportail.com/fiche-invertebre-2209-cambarellus-patzcuarensis-var-orange.html"
+        "lien": "https://www.aquaportail.com/fiche-invertebre-2209-cambarellus-patzcuarensis-var-orange.html",
+        "id": "src-5"
       }
     ]
   },
@@ -92,5 +97,13 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ],
+    "caracteristiques.esperanceDeVie": [
+      "src-1"
+    ]
   }
 }

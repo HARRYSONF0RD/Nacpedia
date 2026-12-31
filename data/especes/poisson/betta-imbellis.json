@@ -57,55 +57,68 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Betta_imbellis"
+        "lien": "https://fr.wikipedia.org/wiki/Betta_imbellis",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Peaceful_betta"
+        "lien": "https://en.wikipedia.org/wiki/Peaceful_betta",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Friedlicher_Kampffisch"
+        "lien": "https://de.wikipedia.org/wiki/Friedlicher_Kampffisch",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Betta_imbellis"
+        "lien": "https://es.wikipedia.org/wiki/Betta_imbellis",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Betta_imbellis"
+        "lien": "https://nl.wikipedia.org/wiki/Betta_imbellis",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Betta_imbellis"
+        "lien": "https://species.wikimedia.org/wiki/Betta_imbellis",
+        "id": "src-6"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2394051"
+        "lien": "https://www.gbif.org/species/2394051",
+        "id": "src-7"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/95739"
+        "lien": "https://www.inaturalist.org/taxa/95739",
+        "id": "src-8"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=172615"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=172615",
+        "id": "src-9"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/LNZN"
+        "lien": "https://www.catalogueoflife.org/data/taxon/LNZN",
+        "id": "src-10"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/betta-imbellis/"
+        "lien": "https://www.seriouslyfish.com/species/betta-imbellis/",
+        "id": "src-11"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Betta-imbellis.html"
+        "lien": "https://www.fishbase.se/summary/Betta-imbellis.html",
+        "id": "src-12"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1012837"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1012837",
+        "id": "src-13"
       }
     ]
   },
@@ -124,5 +137,10 @@
       "licence": "CC BY-SA 4.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Betta_imbellis.jpg"
     }
+  },
+  "preuves": {
+    "caracteristiques.tailleAdulte": [
+      "src-12"
+    ]
   }
 }

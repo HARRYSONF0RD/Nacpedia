@@ -51,27 +51,33 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/betta-splendens"
+        "lien": "https://www.fishipedia.fr/fr/poissons/betta-splendens",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://seriouslyfish.com/species/betta-splendens"
+        "lien": "https://seriouslyfish.com/species/betta-splendens",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Betta_splendens"
+        "lien": "https://fr.wikipedia.org/wiki/Betta_splendens",
+        "id": "src-3"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Betta-splendens.html"
+        "lien": "https://www.fishbase.se/summary/Betta-splendens.html",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Siamese_fighting_fish"
+        "lien": "https://en.wikipedia.org/wiki/Siamese_fighting_fish",
+        "id": "src-5"
       },
       {
         "nomSite": "Aquaportail",
-        "lien": "https://www.aquaportail.com/fiche-poisson-154-betta-splendens.html"
+        "lien": "https://www.aquaportail.com/fiche-poisson-154-betta-splendens.html",
+        "id": "src-6"
       }
     ]
   },
@@ -97,5 +103,13 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.temperature": [
+      "src-1"
+    ],
+    "parametresEau.gh": [
+      "src-1"
+    ]
   }
 }

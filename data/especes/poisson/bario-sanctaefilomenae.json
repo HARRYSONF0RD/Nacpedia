@@ -50,35 +50,43 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/moenkhausia-sanctaefilomenae"
+        "lien": "https://www.fishipedia.fr/fr/poissons/moenkhausia-sanctaefilomenae",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/moenkhausia-sanctaefilomenae/"
+        "lien": "https://www.seriouslyfish.com/species/moenkhausia-sanctaefilomenae/",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Moenkhausia_sanctaefilomenae"
+        "lien": "https://fr.wikipedia.org/wiki/Moenkhausia_sanctaefilomenae",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (en anglais)",
-        "lien": "https://en.wikipedia.org/wiki/Redeye_tetra"
+        "lien": "https://en.wikipedia.org/wiki/Redeye_tetra",
+        "id": "src-4"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Moenkhausia-sanctaefilomenae.html"
+        "lien": "https://www.fishbase.se/summary/Moenkhausia-sanctaefilomenae.html",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Moenkhausia_sanctaefilomenae"
+        "lien": "https://species.wikimedia.org/wiki/Moenkhausia_sanctaefilomenae",
+        "id": "src-6"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1526113"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1526113",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2352615"
+        "lien": "https://www.gbif.org/species/2352615",
+        "id": "src-8"
       }
     ]
   },
@@ -104,5 +112,20 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.pH": [
+      "src-5"
+    ],
+    "parametresEau.temperature": [
+      "src-5",
+      "src-2"
+    ],
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ],
+    "caracteristiques.esperanceDeVie": [
+      "src-1"
+    ]
   }
 }

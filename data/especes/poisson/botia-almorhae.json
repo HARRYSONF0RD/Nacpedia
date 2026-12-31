@@ -57,51 +57,63 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Botia_almorhae"
+        "lien": "https://fr.wikipedia.org/wiki/Botia_almorhae",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Yoyo_loach"
+        "lien": "https://en.wikipedia.org/wiki/Yoyo_loach",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Netzschmerle"
+        "lien": "https://de.wikipedia.org/wiki/Netzschmerle",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Botia_almorhae"
+        "lien": "https://es.wikipedia.org/wiki/Botia_almorhae",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Botia_almorhae"
+        "lien": "https://nl.wikipedia.org/wiki/Botia_almorhae",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Botia_almorhae"
+        "lien": "https://species.wikimedia.org/wiki/Botia_almorhae",
+        "id": "src-6"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2368023"
+        "lien": "https://www.gbif.org/species/2368023",
+        "id": "src-7"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/95921"
+        "lien": "https://www.inaturalist.org/taxa/95921",
+        "id": "src-8"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640119"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640119",
+        "id": "src-9"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/botia-almorhae/"
+        "lien": "https://www.seriouslyfish.com/species/botia-almorhae/",
+        "id": "src-10"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Botia-almorhae.html"
+        "lien": "https://www.fishbase.se/summary/Botia-almorhae.html",
+        "id": "src-11"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021081"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021081",
+        "id": "src-12"
       }
     ]
   },
@@ -120,5 +132,10 @@
       "licence": "CC BY 3.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Botia_almorhae_%E9%9B%B7%E9%9C%86%E9%BC%A0_-_panoramio.jpg"
     }
+  },
+  "preuves": {
+    "parametresEau.temperature": [
+      "src-10"
+    ]
   }
 }

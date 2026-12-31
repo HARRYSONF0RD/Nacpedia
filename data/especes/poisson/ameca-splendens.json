@@ -58,59 +58,73 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Ameca_splendens"
+        "lien": "https://fr.wikipedia.org/wiki/Ameca_splendens",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Butterfly_splitfin"
+        "lien": "https://en.wikipedia.org/wiki/Butterfly_splitfin",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Ameca-K%C3%A4rpfling"
+        "lien": "https://de.wikipedia.org/wiki/Ameca-K%C3%A4rpfling",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (IT)",
-        "lien": "https://it.wikipedia.org/wiki/Ameca_splendens"
+        "lien": "https://it.wikipedia.org/wiki/Ameca_splendens",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Ameca_splendens"
+        "lien": "https://es.wikipedia.org/wiki/Ameca_splendens",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Ameca_splendens"
+        "lien": "https://nl.wikipedia.org/wiki/Ameca_splendens",
+        "id": "src-6"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Ameca_splendens"
+        "lien": "https://species.wikimedia.org/wiki/Ameca_splendens",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2347699"
+        "lien": "https://www.gbif.org/species/2347699",
+        "id": "src-8"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/93842"
+        "lien": "https://www.inaturalist.org/taxa/93842",
+        "id": "src-9"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=165863"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=165863",
+        "id": "src-10"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/CQ5T"
+        "lien": "https://www.catalogueoflife.org/data/taxon/CQ5T",
+        "id": "src-11"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/ameca-splendens/"
+        "lien": "https://www.seriouslyfish.com/species/ameca-splendens/",
+        "id": "src-12"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Ameca-splendens.html"
+        "lien": "https://www.fishbase.se/summary/Ameca-splendens.html",
+        "id": "src-13"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013148"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013148",
+        "id": "src-14"
       }
     ]
   },
@@ -129,5 +143,10 @@
       "licence": "CC BY-SA 3.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Ameca_splendens.jpg"
     }
+  },
+  "preuves": {
+    "caracteristiques.tailleAdulte": [
+      "src-1"
+    ]
   }
 }

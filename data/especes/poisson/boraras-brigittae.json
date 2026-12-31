@@ -50,35 +50,43 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/boraras-brigittae"
+        "lien": "https://www.fishipedia.fr/fr/poissons/boraras-brigittae",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/boraras-brigittae/"
+        "lien": "https://www.seriouslyfish.com/species/boraras-brigittae/",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Boraras_brigittae"
+        "lien": "https://fr.wikipedia.org/wiki/Boraras_brigittae",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (en anglais)",
-        "lien": "https://en.wikipedia.org/wiki/Boraras_brigittae"
+        "lien": "https://en.wikipedia.org/wiki/Boraras_brigittae",
+        "id": "src-4"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Boraras-brigittae.html"
+        "lien": "https://www.fishbase.se/summary/Boraras-brigittae.html",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Boraras_brigittae"
+        "lien": "https://species.wikimedia.org/wiki/Boraras_brigittae",
+        "id": "src-6"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1524293"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1524293",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2366587"
+        "lien": "https://www.gbif.org/species/2366587",
+        "id": "src-8"
       }
     ]
   },
@@ -104,5 +112,10 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ]
   }
 }

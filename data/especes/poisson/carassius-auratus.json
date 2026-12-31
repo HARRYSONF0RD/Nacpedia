@@ -50,23 +50,28 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/carassius-auratus"
+        "lien": "https://www.fishipedia.fr/fr/poissons/carassius-auratus",
+        "id": "src-1"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Carassius-auratus.html"
+        "lien": "https://www.fishbase.se/summary/Carassius-auratus.html",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Carassin_dor%C3%A9"
+        "lien": "https://fr.wikipedia.org/wiki/Carassin_dor%C3%A9",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Goldfish"
+        "lien": "https://en.wikipedia.org/wiki/Goldfish",
+        "id": "src-4"
       },
       {
         "nomSite": "Animal Diversity Web",
-        "lien": "https://animaldiversity.org/accounts/Carassius_auratus/"
+        "lien": "https://animaldiversity.org/accounts/Carassius_auratus/",
+        "id": "src-5"
       }
     ]
   },
@@ -92,5 +97,10 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ]
   }
 }
