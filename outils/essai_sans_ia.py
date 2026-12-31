@@ -69,7 +69,7 @@ def faits_programme(pages, api_atlas):
                 print("  fait écarté (extrait introuvable) :", x["champ"], x["site"], x["extrait"][:80])
             continue
         cible, nature = CIBLES[x["champ"]], x["cadre"] == "nature"
-        x["id"] = f"SP{len(faits) + 1}"
+        x["id"] = f"R{1001 + len(faits)}"  # forme acceptée par la chaîne (agents.ID_FAIT) ; 1001+ = chiffres du programme
         faits.append({"id": x["id"], "champ": cible.split(".")[0], "cible": cible, "extrait": x["extrait"], "url": x["url"],
                       "valeur": ("dans la nature : " if nature else "") + MOTS[x["champ"]].format(texte(x["v"])),
                       "rang": web.rang_source(x["url"]) or "C", "par_script": True})
@@ -93,6 +93,7 @@ def faits_recettes(pages, deja):
     """Les faits du programme remplacent les anciennes lectures par script des mêmes cases."""
     nouveaux = faits_programme(pages, ETAT.get("atlas") or {})
     ETAT["idees"], ETAT["pas_compris"] = expert.lire(pages)
+    ETAT["lieux_douteux"] = sans.lieux_douteux(pages)
     textes, deja_vus = {p["url"]: p["texte"] for p in pages}, {}
     for x in ETAT["idees"]:
         cle = (x["case"], x["cle"], x["extrait"], x["url"])
@@ -100,7 +101,7 @@ def faits_recettes(pages, deja):
         if not web.extrait_present(extrait, textes[x["url"]]):
             continue
         if cle not in deja_vus:
-            deja_vus[cle] = f"X{len(deja_vus) + 1}"
+            deja_vus[cle] = f"R{2001 + len(deja_vus)}"  # 2001+ = idées du programme expert
             cond = ", ".join(v for v in (x.get("quand"), x.get("entre"), "parfois" if x.get("peut") else "") if v)
             nouveaux.append({"id": deja_vus[cle], "champ": CASES[x["case"]], "valeur": f"{x['case']} : {x['cle']}" + (f" ({cond})" if cond else ""),
                              "extrait": extrait[:600], "url": x["url"], "rang": web.rang_source(x["url"]) or "C", "idee": True})
@@ -125,6 +126,15 @@ def soutient(c, v, w):
     return w == v
 
 
+PLUS_DE = re.compile(r"\b(?:plus de|au-delà de|over|more than|in excess of|at least|au moins)\s*\d", re.I)
+
+
+def plus_de(ids, faits):
+    """« peuvent vivre plus de 5 ans » ne veut pas dire « 5 ans » (refus justifié du Sénat, essai n° 2)."""
+    l = [f["extrait"] for f in faits if f["id"] in ids]
+    return bool(l) and all(PLUS_DE.search(x) for x in l)
+
+
 def ecrire_par_script(fiche, appuis, faits):
     """Remplace l'écriture par modèles : la valeur comparée par le programme, avec les seules sources qui la soutiennent."""
     R, notes = ETAT.get("R") or {}, []
@@ -134,7 +144,7 @@ def ecrire_par_script(fiche, appuis, faits):
             continue
         t = texte(v)
         phrase = {"temperature": f"{t} °C", "ph": t, "gh": f"{t} °dGH", "volume": f"{t} litres", "bac": f"{t} cm", "taille": f"Jusqu'à {t} cm",
-                  "longevite": f"{t.replace(' - ', ' à ')} ans", "groupe": f"Au moins {t} individus", "difficulte": t}[c]
+                  "longevite": ("Plus de " if plus_de(ids, faits) else "") + f"{t.replace(' - ', ' à ')} ans", "groupe": f"Au moins {t} individus", "difficulte": t}[c]
         cible = CIBLES[c]
         cf._poser(fiche, cible, phrase)
         appuis[:] = [a for a in appuis if a["champ"] != cible] + [{"champ": cible, "faits": ids}]
@@ -200,7 +210,7 @@ def rediger(espece, faits, modele, **k):
         poser(champ, x["texte"], [y["id"] for y in x["idees"] if "id" in y] + plus)
     region = [f for f in faits if cf.cible_fait(f) == "origine.region"]
     for f in region:
-        lieu = sans.origine(f["extrait"])
+        lieu = sans.origine(f["extrait"], ETAT.get("lieux_douteux") or ())
         if lieu:
             poser("origine.region", lieu, [f["id"]])
             break
@@ -224,6 +234,14 @@ def traduire(faits, famille=None, **k):
 def brancher():
     agents.chercher, agents.extraire, agents.traduire, agents.rediger = chercher, extraire, traduire, rediger
     cf.faits_recettes, cf.ecrire_par_script = faits_recettes, ecrire_par_script
+    import senat
+    vrai = senat.voter_lot
+
+    def voter_lot(items, *a, **k):  # même vote ; seules les raisons écrites et les plaidoiries sont gardées en plus
+        r = vrai(items, *a, **k)
+        ETAT.setdefault("votes", {}).update({i["champ"]: {"valeur": i["valeur"], **(r.get(i["champ"]) or {})} for i in items})
+        return r
+    senat.voter_lot = voter_lot
 
 
 class Compteur:
@@ -259,14 +277,19 @@ def main(argv):
         shutil.copy(RACINE / "etat" / "quotas.json", moteur.QUOTAS)
     brancher()
     modele = json.loads(next(p for p in sorted((RACINE / "data/especes/poisson").glob("*.json")) if not p.name.startswith("_")).read_text(encoding="utf-8"))
-    compteur = Compteur()
-    r = cf.lancer(nom, "poisson", modele, outils={"demander": compteur}, racine=sortie)
-    r["requetes_ia"] = {"total": compteur.n, "detail": dict(compteur.par)}
-    r["programme"] = {"notes": ETAT.get("notes"), "pas_compris": ETAT.get("pas_compris"), "cases": {c: {"v": x["v"], "com": x["com"]} for c, x in (ETAT.get("R") or {}).items()}}
-    (sortie / "rapport.json").write_text(json.dumps(r, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
-    print(f"\n{nom} : {r['etat']} ({r['etape']}), {compteur.n} requêtes d'IA")
-    print("\n".join(f"  - {x}" for x in r["raisons"]))
-    print(json.dumps(dict(compteur.par), ensure_ascii=False))
+    rapports = []
+    for espece in [x.strip() for x in nom.splitlines() if x.strip()]:  # une espèce par ligne
+        ETAT.clear()
+        compteur = Compteur()
+        r = cf.lancer(espece, "poisson", modele, outils={"demander": compteur}, racine=sortie)
+        r["requetes_ia"] = {"total": compteur.n, "detail": dict(compteur.par)}
+        r["programme"] = {"notes": ETAT.get("notes"), "pas_compris": ETAT.get("pas_compris"), "votes": ETAT.get("votes"), "lieux_douteux": sorted(ETAT.get("lieux_douteux") or []),
+                          "cases": {c: {"v": x["v"], "com": x["com"]} for c, x in (ETAT.get("R") or {}).items()}}
+        rapports.append(r)
+        (sortie / "rapport.json").write_text(json.dumps(rapports, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+        print(f"\n{espece} : {r['etat']} ({r['etape']}), {compteur.n} requêtes d'IA")
+        print("\n".join(f"  - {x}" for x in r["raisons"]))
+        print(json.dumps(dict(compteur.par), ensure_ascii=False), flush=True)
     return 0
 
 

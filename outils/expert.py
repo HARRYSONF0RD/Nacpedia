@@ -33,8 +33,8 @@ NATURE = re.compile(r"\b(?:inhabit\w*|occurs?|found in|native|rivers?|streams?|t
 # idée -> (motif, texte français)
 DECOR = {
     "sol sombre": (r"dark(?:er|-colou?red)?\s+(?:substrates?|gravel|sand|base|bottom)|(?:substrat|sol|sable|gravier)\s+(?:sombre|foncé|noir)", "un sol sombre"),
-    "sable": (r"(?:fine|soft|smooth)[\w\s,-]{0,18}\bsand|sand(?:y)? substrate|substrate of (?:fine |soft )?sand|sable\b|(?:sol|substrat) sableux", "un sol de sable"),
-    "plantes": (r"(?:heavily|densely|well|thickly)[- ]?planted|dense(?:ly)?[\w\s]{0,14}(?:plant\w*|vegetation)|plant(?:ing|s)?[\w\s]{0,30}(?:densely|thickets?)|(?:densément|richement|bien|très|abondamment)\s+planté\w*|(?:végétation|plantation)s?\s+(?:dense|abondante|touffue)s?|plantes denses", "des plantations denses"),
+    "sable": (r"(?:fine|soft|smooth)[\w\s,-]{0,18}\bsand|sand(?:y)? substrate|substrate of (?:fine |soft |smooth |river )*sand|sable\b|(?:sol|substrat) sableux", "un sol de sable"),
+    "plantes": (r"(?:heavily|densely|well|thickly)[- ]?planted|dense(?:ly)?[\w\s]{0,14}(?:plant\w*|vegetation)|plant(?:ing|s)?[\w\s]{0,30}(?:densely|thickets?)|(?:densément|richement|bien|très|abondamment)\s+planté\w*|(?:végétation|plantation)s?\s+(?:dense|abondante|touffue)s?|plantes denses", "de nombreuses plantes"),
     "plantes flottantes": (r"floating\s+(?:plants?|vegetation|cover)|surface (?:cover|vegetation)|(?:plantes|végétation)\s+flottantes?", "des plantes flottantes"),
     "racines": (r"drift ?wood|bog ?wood|\bwood(?:en)?\b|(?:tree )?roots|branches|racines?|bois flotté|\bbois\b", "des racines ou des branches"),
     "roches": (r"\brocks?\b|rock ?work|rocky|boulders|\bstones\b|roches?|rochers?|rocailles?|pierres?|empilements?", "des roches"),
@@ -49,7 +49,7 @@ DECOR = {
 CIBLES = {
     "agressifs": (r"\baggressive|agressi(?:f|ve)s?", "les espèces agressives"),
     "vifs": (r"vigorous|boisterous|hyperactive|very active|more active|fast[- ]moving|energetic|remuants?|turbulents?|trop vi(?:fs|ves)|vifs|agités", "les espèces très vives"),
-    "grands": (r"(?:much |very )?larger?\b(?:[\s,-]+\w+)?[\s,-]+(?:fish(?:es)?|species|tank ?mates|cichlids)|grand(?:e)?s (?:poissons|espèces)|plus gros|gros poissons", "les poissons beaucoup plus grands"),
+    "grands": (r"any(?:thing|one) (?:much |very |a lot |significantly )*(?:larger?|bigger|big)\b|(?:much |very )?larger?\b(?:[\s,-]+\w+)?[\s,-]+(?:fish(?:es)?|species|tank ?mates|cichlids)|grand(?:e)?s (?:poissons|espèces)|plus gros|gros poissons", "les poissons beaucoup plus grands"),
     "petits": (r"(?:much |very )?small(?:er)?\b(?:[\s,-]+\w+)?[\s,-]+(?:fish(?:es)?|species|tank ?mates)|petits poissons|petites espèces", "les très petits poissons"),
     "crevettes": (r"\bshrimps?\b(?! (?:nauplii|pellets))|invertebrates|crevettes?|invertébrés", "les crevettes"),
     "longues nageoires": (r"long[- ]finned|trailing fins|slow[- ]moving (?:fish|species|tank ?mates)|(?:longues nageoires|voiles)|poissons lents", "les poissons lents ou à longues nageoires"),
@@ -106,7 +106,7 @@ SEXE = {  # (motif, texte) après « mâle » ou « femelle »
     "plus grand": (r"(?:grow |are |is |much |slightly |a little |somewhat )?(?:larger|bigger)\b|plus (?:grand|gros)(?:e|se)?s?\b(?! nombre)", ("plus grand", "plus grande")),
     "plus petit": (r"\bsmaller\b(?! fin)|plus petite?s?\b", ("plus petit", "plus petite")),
     "plus mince": (r"\bslimmer|more slender|slender|plus (?:mince|élancé|svelte|fin)e?s?\b", ("plus élancé", "plus élancée")),
-    "plus rond": (r"rounder|round(?:ed)?[- ]?(?:bell\w+|bod\w+)|deeper[- ]bodied|deeper in the body|fuller|plumper|thicker[- ]?(?:bodied|set)|heavier|stockier|(?:ventre|abdomen|corps)[\w\s]{0,16}(?:rond|rebondi|gonflé|arrondi|large)|plus (?:ronde?s?|trapue?s?|rebondie?s?|épaisse?s?|dodue?s?)", ("au ventre plus rond", "au ventre plus rond")),
+    "plus rond": (r"rounder|round(?:ed)?[- ]?(?:bell\w+|bod\w+)|deeper[- ]bodied|deeper in the body|heavy[- ]bodied|fuller|plumper|thicker[- ]?(?:bodied|set)|heavier|stockier|(?:ventre|abdomen|corps)[\w\s]{0,16}(?:rond|rebondi|gonflé|arrondi|large)|plus (?:ronde?s?|trapue?s?|rebondie?s?|épaisse?s?|dodue?s?)", ("au ventre plus rond", "au ventre plus rond")),
     "nageoires plus longues": (r"(?:longer|extended|elongated|more pointed|larger|more developed|filamentous)[\w\s,/-]{0,24}(?:fins?|finnage|rays?|dorsal|anal)|fins?[\w\s,]{0,24}(?:longer|extended|elongated|pointed|more developed)|nageoires?[^.]{0,40}(?:plus (?:longues?|développées?|pointues?|grandes?|effilées?)|allongées?)", ("aux nageoires plus développées", "aux nageoires plus développées")),
     "gonopode": (r"gonopod\w*", ("reconnaissable à son gonopode", "")),
 }
@@ -184,6 +184,7 @@ def lire(pages):
                 for c, (r, _) in DECOR.items():
                     for q in props:
                         if (x := r.search(q)) and not (NON.search(q[max(0, x.start() - 28):x.start()]) and c not in ("lumière douce", "courant faible")):
+                            if c == "espace de nage" and re.search(r"\b(?:exceptions?|most \w+|spend|genus|some species|certaines espèces|la plupart)\b", s, I): continue
                             if c == "eau brassée" and re.search(r"slow|still|gentle|little|low|not", q[max(0, x.start() - 25):x.end()], I): continue
                             a("decor", c, s, u); break
             if soin and AVEC.search(s) and not frai:
@@ -226,6 +227,8 @@ def lire(pages):
                 for c, (r, _) in {**REPAS, **PROIES}.items():
                     x = r.search(s)
                     if x and not NON.search(s[max(0, x.start() - 25):x.start()]) and not (nature and not re.search(r"aquari|captiv|accept|offer|bac", s, I)): a("repas", c, s, u)
+                if re.search(r"(?:pellets?|tablets?|flakes?|dried|dry|wafers?)[^.]{0,40}\b(?:staple|main|basis)|\b(?:staple|basis)[^.]{0,40}(?:pellets?|tablets?|flakes?|dried|dry)|(?:base|essentiel)[^.]{0,40}(?:granulés|paillettes|pastilles|aliments? secs?)|(?:granulés|paillettes|pastilles)[^.]{0,40}\b(?:base|quotidien)", s, I) and not NON.search(s): a("repas", "base sèche", s, u)
+                if re.search(r"\bsinking\b|coulants?|pastilles de fond", s, I): a("repas", "coulants", s, u)
                 if re.search(r"(?:refuse|reluctant|difficult|unwilling|rarely accept|only accept)[^.]{0,40}(?:dried|flake|prepared|dry|live)|refuse\w*[^.]{0,30}(?:sec|paillettes|granulés)", s, I): a("repas", "secs difficiles", s, u)
             if frai and not re.search(r"\bhosts?\b|parasit", s, I):
                 for c, (r, _) in MODE.items():
@@ -238,6 +241,8 @@ def lire(pages):
                 if re.search(r"after (?:the event|spawning)|après la ponte", s, I): continue
                 for q in re.split(r"[;,]|\b(?:while|whereas|but|and the|and(?= (?:adult |mature )?(?:fe)?males)|tandis que|alors que|et la|et(?= les (?:femelles|mâles)))\b", s, flags=I):
                     m = next((m for m in re.finditer(r"\b(females?|femelles?|males?|mâles?)\b", q, I) if not re.search(r"\b(?:than|que|to|des|du|de la|from|unlike)\b[\w\s]{0,22}$|\b(?:que|than) (?:celles?|ceux|those|the)[\w\s]{0,14}$", q[:m.start()], I)), None)
+                    if not m and re.match(r"\s*(?:dont|whose|which|qui)\b", q, I) and (z := re.findall(r"\b(females?|femelles?|males?|mâles?)\b", s[:s.find(q)], I)):
+                        qui = "femelle" if z[-1].lower().startswith("fem") else "mâle"   # « …que celui des femelles, dont l'abdomen est rebondi »
                     if m: qui = "femelle" if m[1].lower().startswith("fem") else "mâle"
                     if not qui: continue
                     if not m and re.search(r"\\b(?:both|les deux|sexes)\\b", q, I): qui = None; continue
@@ -335,9 +340,13 @@ def raisonner(F, R=None, famille_zone=None):
     pose("comportement.cohabitation", " ".join(morceaux), idees)
     # Repas
     r = compter("repas"); reg = V("regime"); t, idees = [], []
-    if reg: t.append({"omnivore": "Omnivore : proies animales et végétaux.", "carnivore": "Carnivore : petites proies animales.", "herbivore": "Herbivore : surtout des algues et des végétaux."}[reg])
+    if reg: t.append({"omnivore": "Omnivore : proies animales et végétaux." if "végétaux" in r else "Omnivore.", "carnivore": "Carnivore : petites proies animales.", "herbivore": "Herbivore : surtout des algues et des végétaux."}[reg])
     formes = [k for k in REPAS if k in r]
-    if formes and "secs difficiles" not in r: t.append(f"Il accepte des aliments {liste([REPAS[k][1] for k in formes])}."); idees += [r[k][0] for k in formes]
+    if "base sèche" in r and "secs difficiles" not in r:  # « granulés coulants en base, vivant en complément »
+        t.append("Base : aliments secs" + (" qui coulent au fond" if "coulants" in r else "") + "."); idees += r["base sèche"][:1] + r.get("coulants", [])[:1]
+        autres = [k for k in formes if k != "secs"]
+        if autres: t.append(f"À compléter avec des aliments {liste([REPAS[k][1] for k in autres])}."); idees += [r[k][0] for k in autres]
+    elif formes and "secs difficiles" not in r: t.append(f"Il accepte des aliments {liste([REPAS[k][1] for k in formes])}."); idees += [r[k][0] for k in formes]
     if "secs difficiles" in r: t.append("Il refuse souvent les aliments secs : prévoir du vivant ou du surgelé."); idees += r["secs difficiles"][:1]
     pr = [k for k in PROIES if k in r and not (k == "végétaux" and reg == "carnivore")]
     if pr: t.append(f"Exemples : {liste([PROIES[k][1] for k in pr])}."); idees += [r[k][0] for k in pr]
@@ -357,7 +366,7 @@ def raisonner(F, R=None, famille_zone=None):
         pose("reproduction", t, idees)
     # Sexes : une contradiction (« mâle plus grand » et « femelle plus grande ») retire les deux
     s = compter("sexes")
-    for x, y in (("mâle plus grand", "femelle plus grand"), ("mâle plus grand", "mâle plus petit"), ("femelle plus grand", "femelle plus petit"), ("mâle plus rond", "femelle plus rond"), ("mâle plus mince", "femelle plus mince"), ("mâle plus coloré", "femelle plus coloré"), ("mâle nageoires plus longues", "femelle nageoires plus longues")):
+    for x, y in (("mâle plus grand", "femelle plus grand"), ("mâle plus grand", "mâle plus petit"), ("femelle plus grand", "femelle plus petit"), ("mâle plus rond", "femelle plus rond"), ("mâle plus mince", "femelle plus mince"), ("mâle plus mince", "mâle plus rond"), ("femelle plus mince", "femelle plus rond"), ("mâle plus coloré", "femelle plus coloré"), ("mâle nageoires plus longues", "femelle nageoires plus longues")):
         if x in s and y in s: s.pop(x); s.pop(y)
     t = [f"{'Le mâle' if q == 'mâle' else 'La femelle'} est {liste(l)}" for q in ("mâle", "femelle") if (l := [SEXE[k[len(q) + 1:]][1][q == "femelle"] for k in s if k.startswith(q + " ") and SEXE[k[len(q) + 1:]][1][q == "femelle"]][:3])]
     if t: pose("caracteristiques.dimorphismeSexuel", " ; ".join([t[0]] + [x[0].lower() + x[1:] for x in t[1:]]) + ".", [v[0] for v in s.values()])

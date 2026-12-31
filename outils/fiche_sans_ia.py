@@ -57,6 +57,9 @@ def lire(pages):
                 if re.search(r"base|tank|aquarium", m[0], re.I) and not re.search(r"spawn|breed|fry|rais", m[0], re.I): a("bac", (int(m[1]), int(m[2]), int(m[3]) if m[3] else None), m[0][max(0, m.start(1)-m.start()-90):], p, S); break
             q = t[t.find("Quick facts"):][:700]
             if m := re.search(r"Rated (easy|moderate|hard|difficult|expert)", q): a("difficulte", {"easy": "Débutant", "moderate": "Intermédiaire"}.get(m[1], "Expert"), m, p, S)
+            for s in re.split(r"(?<=[.!?])\s+|\n+", t):   # « Omnivorous and easy to feed. » : seulement une phrase qui parle de ce poisson
+                if (x := re.search(r"\b(omni|carni|herbi)vorous\b|\b(omni|carni|herbi)vore\b", s, re.I)) and len(s) < 260 and not re.search(r"\b(?:most|other|some|many|not|genus|family|tank ?mates|species that)\b", s[:x.end()], re.I):
+                    a("regime", (x[1] or x[2]).lower() + "vore", s, p, S); break
             if m := re.search(r"Social\s*\n\s*([^\n]+)", q): a("social", "banc" if "in a group" in m[1] else "couple" if "pair" in m[1] else "seul" if "alone" in m[1] else None, m, p, S)
             if m := re.search(r"Temperament\s*\n\s*(peaceful|territorial|aggressive|semi-aggressive)", q): a("caractere", {"peaceful": "paisible", "aggressive": "agressif", "semi-aggressive": "peu agressif"}.get(m[1], m[1]), m, p, S)
         elif "wikipedia" in u:
@@ -89,11 +92,21 @@ def regime(s):
 
 PAYS = dict(zip("South America|North America|Central America|Asia|Africa|Europe|Oceania|Eurasia|Brazil|Peru|Colombia|Venezuela|Ecuador|Bolivia|Paraguay|Uruguay|Argentina|Guyana|French Guiana|Suriname|Panama|Costa Rica|Nicaragua|Honduras|Guatemala|Belize|Mexico|USA|Cuba|Haiti|India|Pakistan|Nepal|Bangladesh|Sri Lanka|Bhutan|Myanmar|Thailand|Laos|Cambodia|Viet Nam|Vietnam|Malaysia|Singapore|Indonesia|Philippines|China|Japan|Taiwan|Korea|Borneo|Sumatra|Java|Australia|Papua New Guinea|New Guinea|Nigeria|Cameroon|Gabon|Democratic Republic of the Congo|Congo|Angola|Zambia|Tanzania|Malawi|Mozambique|Madagascar|Guinea|Sierra Leone|Liberia|Ghana|Togo|Benin|Senegal|Mali|Niger|Chad|Egypt|Kenya|Uganda|Burundi|Lake Tanganyika|Lake Malawi|Lake Victoria|Turkey|Syria|Iraq|Iran|Jordan|Israel|Afghanistan|Amazon|Orinoco|Negro|Paraguay River|Mekong|Chao Phraya".split("|"),
  "Amérique du Sud|Amérique du Nord|Amérique centrale|Asie|Afrique|Europe|Océanie|Eurasie|Brésil|Pérou|Colombie|Venezuela|Équateur|Bolivie|Paraguay|Uruguay|Argentine|Guyana|Guyane française|Suriname|Panama|Costa Rica|Nicaragua|Honduras|Guatemala|Belize|Mexique|États-Unis|Cuba|Haïti|Inde|Pakistan|Népal|Bangladesh|Sri Lanka|Bhoutan|Birmanie|Thaïlande|Laos|Cambodge|Vietnam|Vietnam|Malaisie|Singapour|Indonésie|Philippines|Chine|Japon|Taïwan|Corée|Bornéo|Sumatra|Java|Australie|Papouasie-Nouvelle-Guinée|Nouvelle-Guinée|Nigeria|Cameroun|Gabon|République démocratique du Congo|Congo|Angola|Zambie|Tanzanie|Malawi|Mozambique|Madagascar|Guinée|Sierra Leone|Liberia|Ghana|Togo|Bénin|Sénégal|Mali|Niger|Tchad|Égypte|Kenya|Ouganda|Burundi|lac Tanganyika|lac Malawi|lac Victoria|Turquie|Syrie|Irak|Iran|Jordanie|Israël|Afghanistan|Amazone|Orénoque|Rio Negro|fleuve Paraguay|Mékong|Chao Phraya".split("|")))
-def origine(t):
+DOUTE = re.compile(r"vraisemblablement|douteu\w+|erron\w+|par erreur|à confirmer|non confirmé\w*|doubtful|erroneous\w*|unconfirmed|questionable|dubious|in error|misidentif\w+|mentionnée? par certaines", re.I)
+def lieux_douteux(pages):
+    """Pays qu'une page dit douteux (« Sa présence au Suriname, encore mentionnée par certaines bases… ») : jamais écrits."""
+    d = set()
+    for p in pages:
+        for s in re.split(r"(?<=[.!?])\s+|\n+", p.get("texte") or ""):
+            if DOUTE.search(s) and re.search(r"présence|répartition|occurr|record|range|distribut|presence|signal", s, re.I):
+                d |= {fr for en, fr in PAYS.items() if re.search(rf"\b(?:{re.escape(en)}|{re.escape(fr)})\b", s)}
+    return d - {"Amérique du Sud", "Amérique du Nord", "Amérique centrale", "Asie", "Afrique", "Europe", "Océanie", "Eurasie"}
+
+def origine(t, douteux=()):
     """« Asia: Thailand and Laos » -> « Asie : Thaïlande, Laos ». Les lieux introduits ne comptent pas."""
     t = re.split(r"[Ii]ntroduced|[Ww]idely transported|[Dd]istributed to|[Aa]ppearance in|[Rr]eported from", t)[0]
     l = [m[0] for m in re.finditer("|".join(sorted(map(re.escape, PAYS), key=len, reverse=True)), t)]
-    l = list(dict.fromkeys(PAYS[x] for x in l))
+    l = [x for x in dict.fromkeys(PAYS[x] for x in l) if x not in douteux]
     cont = [x for x in l if x in ("Amérique du Sud", "Amérique du Nord", "Amérique centrale", "Asie", "Afrique", "Europe", "Océanie", "Eurasie")]
     l = [" et ".join(cont)] + [x for x in l if x not in cont] if cont and cont[0] == l[0] else l
     return f"{l[0]} : {', '.join(l[1:])}." if len(l) > 1 else l[0] + "." if l else None
