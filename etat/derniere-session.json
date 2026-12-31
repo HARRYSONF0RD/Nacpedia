@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30T09:20:11+00:00",
- "jour": "mercredi",
+ "date": "2026-12-31T09:26:07+00:00",
+ "jour": "jeudi",
  "mode": "reel",
  "taches": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "tache": "Tâches obligatoires et réactions",
-   "resultat": "16 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
+   "resultat": "11 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
   },
   {
    "tache": "La forge des outils",
@@ -17,7 +17,7 @@
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Pseudomugil gertrudae : attente (senat)"
+   "resultat": "Pseudomugil gertrudae : abandon (controleurs)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -25,8 +25,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 50,
- "jetons": 107628,
+ "requetes": 62,
+ "jetons": 154053,
  "budget": 160,
- "minutes": 40.3
+ "minutes": 44.1
 }

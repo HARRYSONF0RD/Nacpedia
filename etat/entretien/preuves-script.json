@@ -98,5 +98,55 @@
   "vu_le": "2026-12-30",
   "champs": 2,
   "pages": 4
+ },
+ "bario-sanctaefilomenae": {
+  "vu_le": "2026-12-31",
+  "champs": 4,
+  "pages": 6
+ },
+ "betta-imbellis": {
+  "vu_le": "2026-12-31",
+  "champs": 1,
+  "pages": 6
+ },
+ "betta-splendens": {
+  "vu_le": "2026-12-31",
+  "champs": 2,
+  "pages": 5
+ },
+ "boraras-brigittae": {
+  "vu_le": "2026-12-31",
+  "champs": 1,
+  "pages": 6
+ },
+ "boraras-maculatus": {
+  "vu_le": "2026-12-31",
+  "champs": 0,
+  "pages": 4
+ },
+ "botia-almorhae": {
+  "vu_le": "2026-12-31",
+  "champs": 1,
+  "pages": 6
+ },
+ "botia-striata": {
+  "vu_le": "2026-12-31",
+  "champs": 0,
+  "pages": 6
+ },
+ "cambarellus-patzcuarensis": {
+  "vu_le": "2026-12-31",
+  "champs": 2,
+  "pages": 4
+ },
+ "cambarellus-shufeldtii": {
+  "vu_le": "2026-12-31",
+  "champs": 0,
+  "pages": 4
+ },
+ "carassius-auratus": {
+  "vu_le": "2026-12-31",
+  "champs": 1,
+  "pages": 5
  }
 }

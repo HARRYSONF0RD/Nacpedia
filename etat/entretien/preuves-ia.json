@@ -13,5 +13,20 @@
     "raison": "Les sources indiquent une dureté carbonatée précise (63 à 77 ppm), alors que la valeur affirme qu'elle n'est pas précisée."
    }
   ]
+ },
+ "ameca-splendens": {
+  "vu_le": "2026-12-31",
+  "champs": 1,
+  "pages": 4,
+  "dementis": [
+   {
+    "champ": "comportement.sociabilite",
+    "raison": "Les extraits indiquent que l'espèce n'est pas particulièrement agressive, seulement que les mâles peuvent rivaliser et devenir territoriaux, ce qui contredit l'affirmation \"très agressif\" du rédacteur."
+   },
+   {
+    "champ": "niveauDifficulte",
+    "raison": "L'extrait indique que la reproduction en aquarium ne présente pas de difficultés particulières, ce qui correspond à un niveau « Débutant » ou « Facile », alors que la valeur indique « Intermédiaire », contradiction avec la source de rang B la plus fi"
+   }
+  ]
  }
 }

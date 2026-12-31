@@ -148,5 +148,80 @@
   "vu_le": "2026-12-30",
   "statut": "ACCEPTED",
   "accepte": "Atya gabonensis"
+ },
+ "Atyaephyra desmarestii": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Atyaephyra desmarestii"
+ },
+ "Atyopsis moluccensis": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Atyopsis moluccensis"
+ },
+ "Austropotamobius pallipes": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Austropotamobius pallipes"
+ },
+ "Azolla filiculoides": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Azolla filiculoides"
+ },
+ "Bacopa caroliniana": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Bacopa caroliniana"
+ },
+ "Bacopa monnieri": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Bacopa monnieri"
+ },
+ "Badis badis": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Badis badis"
+ },
+ "Barbonymus schwanenfeldii": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Barbonymus schwanenfeldii"
+ },
+ "Barclaya longifolia": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Barclaya longifolia"
+ },
+ "Bario sanctaefilomenae": {
+  "vu_le": "2026-12-31",
+  "statut": "INCONNU",
+  "accepte": null
+ },
+ "Betta imbellis": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Betta imbellis"
+ },
+ "Betta splendens": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Betta splendens"
+ },
+ "Bombina orientalis": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Bombina orientalis"
+ },
+ "Boraras brigittae": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Boraras brigittae"
+ },
+ "Boraras maculatus": {
+  "vu_le": "2026-12-31",
+  "statut": "ACCEPTED",
+  "accepte": "Boraras maculatus"
  }
 }

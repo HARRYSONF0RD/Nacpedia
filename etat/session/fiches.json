@@ -286,5 +286,14 @@
   "nom": "Pseudomugil gertrudae",
   "etat": "attente",
   "etape": "senat"
+ },
+ {
+  "semaine": [
+   2026,
+   53
+  ],
+  "nom": "Pseudomugil gertrudae",
+  "etat": "abandon",
+  "etape": "controleurs"
  }
 ]

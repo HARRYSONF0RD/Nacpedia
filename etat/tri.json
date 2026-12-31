@@ -62,5 +62,37 @@
   "raisons": [
    "0 photo(s) libre(s) trouvée(s), il en faut 3"
   ]
+ },
+ "nannostomus-beckfordi": {
+  "nom": "Nannostomus beckfordi",
+  "date": "2026-12-31",
+  "etat": "refus",
+  "raisons": [
+   "0 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "nannostomus-trifasciatus": {
+  "nom": "Nannostomus trifasciatus",
+  "date": "2026-12-31",
+  "etat": "refus",
+  "raisons": [
+   "0 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "apistogramma-trifasciata": {
+  "nom": "Apistogramma trifasciata",
+  "date": "2026-12-31",
+  "etat": "refus",
+  "raisons": [
+   "1 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "dicrossus-filamentosus": {
+  "nom": "Dicrossus filamentosus",
+  "date": "2026-12-31",
+  "etat": "refus",
+  "raisons": [
+   "1 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
  }
 }

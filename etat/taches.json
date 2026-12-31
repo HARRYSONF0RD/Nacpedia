@@ -1,123 +1,123 @@
 {
  "suivi": {
   "copies": {
-   "essaye_le": "2026-12-30",
+   "essaye_le": "2026-12-31",
    "resume": "GitHub Pages 1.22.1, Cloudflare Pages 1.22.1",
    "titre": "Les copies du site sont identiques",
    "responsable": "CERBÈRE",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "copies": 2
    }
   },
   "fiches_conformes": {
-   "essaye_le": "2026-12-30",
+   "essaye_le": "2026-12-31",
    "resume": "353 fiches contrôlées, 1 à reprendre",
    "titre": "Toutes les fiches passent les contrôles",
    "responsable": "RHADAMANTHE",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "fiches": 353
    }
   },
   "examen_outils": {
-   "essaye_le": "2026-12-30",
+   "essaye_le": "2026-12-31",
    "resume": "10 recettes, examen réussi",
    "titre": "Les outils repassent leur examen",
    "responsable": "PROMÉTHÉE",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "recettes": 10
    }
   },
   "signalements": {
-   "essaye_le": "2026-12-30",
+   "essaye_le": "2026-12-31",
    "resume": "0 signalement(s) ouvert(s), 0 depuis plus de 7 jours",
    "titre": "Aucun signalement sans réponse",
    "responsable": "HERMÈS",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "ouverts": 0
    }
   },
   "file_especes": {
-   "essaye_le": "2026-12-30",
-   "resume": "4 espèce(s) d'avance, 1 ajoutée(s)",
+   "essaye_le": "2026-12-31",
+   "resume": "4 espèce(s) d'avance, 0 ajoutée(s)",
    "titre": "10 espèces d'avance à écrire",
    "responsable": "ARGOS",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "avance": 4
    }
   },
   "liens": {
-   "essaye_le": "2026-12-30",
-   "resume": "140 liens vérifiés (280/3885 du tour), 0 mort(s), 0 sans réponse",
+   "essaye_le": "2026-12-31",
+   "resume": "140 liens vérifiés (420/3885 du tour), 2 mort(s), 0 sans réponse",
    "titre": "Liens morts (tout le site en un mois)",
    "responsable": "THÉMIS",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "verifies": 140
    }
   },
   "noms": {
-   "essaye_le": "2026-12-30",
+   "essaye_le": "2026-12-31",
    "resume": "15 noms vérifiés, 0 écart(s) avec GBIF à examiner",
    "titre": "Noms scientifiques",
    "responsable": "ARTEMIS",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "verifies": 15
    }
   },
   "cites": {
-   "essaye_le": "2026-12-30",
+   "essaye_le": "2026-12-31",
    "resume": "12 espèces vérifiées dans Species+",
    "titre": "Espèces protégées (CITES et Union européenne)",
    "responsable": "NÉMÉSIS",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "verifies": 12
    }
   },
   "preuves_script": {
-   "essaye_le": "2026-12-30",
-   "resume": "10 fiches lues, 8 champs prouvés (20/352 fiches passées)",
+   "essaye_le": "2026-12-31",
+   "resume": "10 fiches lues, 12 champs prouvés (30/352 fiches passées)",
    "titre": "Preuves des anciennes fiches : les chiffres",
    "responsable": "ARIANE",
    "frequence": "nuit",
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "lues": 10
    }
   },
   "preuves_ia": {
-   "essaye_le": "2026-12-30",
-   "resume": "amatitlania-nigrofasciata : 4 champs prouvés, 2 à corriger (1/352 fiches)",
+   "essaye_le": "2026-12-31",
+   "resume": "ameca-splendens : 1 champs prouvés, 2 à corriger (2/352 fiches)",
    "titre": "Preuves des anciennes fiches : les textes",
    "responsable": "ALÉTHEIA",
    "frequence": "nuit",
    "echecs": 0,
-   "fait_le": "2026-12-30",
+   "fait_le": "2026-12-31",
    "preuve": {
-    "fiche": "amatitlania-nigrofasciata"
+    "fiche": "ameca-splendens"
    }
   },
   "recettes_en_direct": {
@@ -133,12 +133,12 @@
    }
   },
   "photos_presentes": {
-   "essaye_le": "2026-12-29",
+   "essaye_le": "2026-12-31",
    "resume": "1059 photos présentes, 3 à reprendre",
    "titre": "Photos présentes et créditées",
    "responsable": "HÉLIOS",
    "frequence": "semaine",
-   "fait_le": "2026-12-29",
+   "fait_le": "2026-12-31",
    "echecs": 0,
    "preuve": {
     "photos": 1059
@@ -318,6 +318,6 @@
  },
  "demandees": {},
  "reportees": [],
- "le": "2026-12-30",
- "commit": "4195303e60710340e7fb60f691ab381155745c21"
+ "le": "2026-12-31",
+ "commit": "935347a9ec903eb940979c97b7d6532da98937d2"
 }

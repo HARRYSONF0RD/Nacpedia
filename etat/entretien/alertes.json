@@ -11,7 +11,20 @@
  "examen_outils": [],
  "signalements": [],
  "file_especes": [],
- "liens": [],
+ "liens": [
+  {
+   "sujet": "lien mort",
+   "detail": "http://carolinabirds.org/)",
+   "cible": "synoicus-chinensis",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "lien mort",
+   "detail": "http://theworldbirds.org/)",
+   "cible": "synoicus-chinensis",
+   "gravite": "mineure"
+  }
+ ],
  "noms": [],
  "cites": [],
  "preuves_script": [],
@@ -146,14 +159,14 @@
  "preuves_ia": [
   {
    "sujet": "information démentie par ses sources",
-   "detail": "caracteristiques.tailleAdulte : Un extrait indique que le mâle atteint au maximum 10 cm de longueur standard, contredisant l'affirmation que le mâle mesure environ 15 cm SL.",
-   "cible": "amatitlania-nigrofasciata",
+   "detail": "comportement.sociabilite : Les extraits indiquent que l'espèce n'est pas particulièrement agressive, seulement que les mâles peuvent rivaliser et devenir territoriaux, ce qui contredit l'affirmation \"très agressif\" du rédacteur.",
+   "cible": "ameca-splendens",
    "gravite": "mineure"
   },
   {
    "sujet": "information démentie par ses sources",
-   "detail": "parametresEau.kh : Les sources indiquent une dureté carbonatée précise (63 à 77 ppm), alors que la valeur affirme qu'elle n'est pas précisée.",
-   "cible": "amatitlania-nigrofasciata",
+   "detail": "niveauDifficulte : L'extrait indique que la reproduction en aquarium ne présente pas de difficultés particulières, ce qui correspond à un niveau « Débutant » ou « Facile », alors que la valeur indique « Intermédiaire », contradiction avec la source de rang B la plus fi",
+   "cible": "ameca-splendens",
    "gravite": "mineure"
   }
  ]

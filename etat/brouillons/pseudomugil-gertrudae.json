@@ -2,10 +2,6 @@
  "espece": "Pseudomugil gertrudae",
  "fichier": "poisson",
  "etapes": {
-  "ARGOS": {
-   "moteur": "cf-qwen",
-   "changements": []
-  },
   "pages": {
    "lues": [
     "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
@@ -16,20 +12,7 @@
     "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
     "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae"
    ],
-   "illisibles": [
-    {
-     "url": "https://www.gbif.org/species/2411747",
-     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2411747"
-    },
-    {
-     "url": "https://www.iucnredlist.org/species/122906064/123382261",
-     "erreur": "HTTP 403 : https://www.iucnredlist.org/species/122906064/123382261"
-    },
-    {
-     "url": "https://www.inaturalist.org/taxa/530745",
-     "erreur": "HTTP 403 : https://www.inaturalist.org/taxa/530745"
-    }
-   ],
+   "illisibles": [],
    "ids": {
     "p3": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
     "p4": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
@@ -40,39 +23,10 @@
     "p10": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae"
    }
   },
-  "ARIANE": {
-   "moteur": "gemini",
-   "acceptes": 54,
-   "rejetes": [
-    {
-     "champ": "parametresEau",
-     "valeur": "Hardiness:5 – 12 dGH",
-     "extrait": "Hardiness:5 – 12 dGH",
-     "source": "p7",
-     "motif": "extrait absent de la page (règle 3.7)"
-    }
-   ]
+  "reprise": {
+   "champs_gardes": [],
+   "redaction_gardee": true
   },
-  "ÉCHO": {
-   "moteur": "groq",
-   "corriges": 22,
-   "rejetes": [],
-   "valeurs_rendues_a_l_extrait": [
-    {
-     "id": "F3",
-     "avant": "A small, slender, fusiform fish"
-    },
-    {
-     "id": "F41",
-     "avant": "vivant en banc, régime carnivore, territorialité Non, rythme biologique Diurne"
-    },
-    {
-     "id": "F43",
-     "avant": "facile"
-    }
-   ]
-  },
-  "conversions": [],
   "CADMOS": {
    "moteur": "gemini",
    "manques": [],
@@ -141,141 +95,145 @@
   "nom_gbif": true,
   "manques": [],
   "senat": {
-   "caracteristiques.esperanceDeVie": "attente",
-   "caracteristiques.zoneDeNage": "attente",
-   "parametresEau.volumeMinimum": "attente",
-   "parametresEau.dimensionsBacMin": "attente",
-   "comportement.cohabitation": "attente",
-   "alimentation": "attente"
+   "caracteristiques.esperanceDeVie": "non",
+   "caracteristiques.zoneDeNage": "non",
+   "parametresEau.volumeMinimum": "non",
+   "parametresEau.dimensionsBacMin": "oui",
+   "comportement.cohabitation": "non",
+   "alimentation": "non"
   },
   "senat_detail": {
    "caracteristiques.esperanceDeVie": {
-    "issue": "attente",
-    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "issue": "non",
+    "raison": "0 oui sur 3 votes valides",
     "votes": [
      {
+      "senateur": 1,
       "famille": "openai",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "Longévité5 ans"
      },
      {
       "famille": "meta",
       "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
      },
      {
+      "senateur": 2,
       "famille": "zhipu",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "Longévité5 ans"
      },
      {
+      "senateur": 3,
       "famille": "qwen",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
-     },
-     {
-      "famille": "mistral",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "Longévité5 ans"
      }
     ]
    },
    "caracteristiques.zoneDeNage": {
-    "issue": "attente",
-    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "issue": "non",
+    "raison": "0 oui sur 3 votes valides",
     "votes": [
      {
+      "senateur": 1,
       "famille": "openai",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "A densely planted tank with fine-leaved plants, some surface cover and gentle filtration"
      },
      {
       "famille": "meta",
       "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
      },
      {
+      "senateur": 2,
       "famille": "zhipu",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "A densely planted tank with fine-leaved plants, some surface cover and gentle filtration"
      },
      {
+      "senateur": 3,
       "famille": "qwen",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
-     },
-     {
-      "famille": "mistral",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "A densely planted tank with fine-leaved plants, some surface cover and gentle filtration"
      }
     ]
    },
    "parametresEau.volumeMinimum": {
-    "issue": "attente",
-    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "issue": "non",
+    "raison": "1 oui sur 3 votes valides",
     "votes": [
      {
+      "senateur": 1,
       "famille": "openai",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "oui",
+      "valide": true,
+      "citation": "Il convient d'installer au moins 10 individus dans un aquarium de 80 litres minimum."
      },
      {
       "famille": "meta",
       "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
      },
      {
+      "senateur": 2,
       "famille": "zhipu",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "Il convient d'installer au moins 10 individus dans un aquarium de 80 litres minimum."
      },
      {
+      "senateur": 3,
       "famille": "qwen",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
-     },
-     {
-      "famille": "mistral",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "il convient d'installer au moins 10 individus dans un aquarium de 80 litres minimum."
      }
     ]
    },
    "parametresEau.dimensionsBacMin": {
-    "issue": "attente",
-    "raison": "quorum non atteint (0 vote(s) valide(s) sur 3)",
+    "issue": "oui",
+    "raison": "2 oui sur 3 votes valides",
     "votes": [
      {
+      "senateur": 1,
       "famille": "openai",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "oui",
+      "valide": true,
+      "citation": "An aquarium with base dimensions of 45 ∗ 30 cm18 ∗ 12 in or equivalent should be the smallest considered."
      },
      {
       "famille": "meta",
       "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
      },
      {
+      "senateur": 2,
       "famille": "zhipu",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "An aquarium with base dimensions of 45 ∗ 30 cm18 ∗ 12 in or equivalent should be the smallest considered."
      },
      {
+      "senateur": 3,
       "famille": "qwen",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
-     },
-     {
-      "famille": "mistral",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "oui",
+      "valide": true,
+      "citation": "An aquarium with base dimensions of 45 ∗ 30 cm18 ∗ 12 in or equivalent should be the smallest considered."
      }
     ]
    },
    "comportement.cohabitation": {
-    "issue": "attente",
-    "raison": "quorum non atteint (1 vote(s) valide(s) sur 3)",
+    "issue": "non",
+    "raison": "1 oui sur 3 votes valides",
     "votes": [
      {
       "senateur": 1,
@@ -285,61 +243,1023 @@
       "citation": "Peaceful but unsuitable for the general community aquarium since it's easily outcompeted and quite timid."
      },
      {
+      "senateur": 2,
       "famille": "meta",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "Peaceful but unsuitable for the general community aquarium since it's easily outcompeted and quite timid."
      },
      {
+      "senateur": 3,
       "famille": "zhipu",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
-     },
-     {
-      "famille": "qwen",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
-     },
-     {
-      "famille": "mistral",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 2 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "It’s best maintained alone or alongside fishes of comparable size, disposition, and requirements and freshwater shrimp"
      }
     ]
    },
    "alimentation": {
-    "issue": "attente",
-    "raison": "quorum non atteint (0 vote(s) valide(s) sur 5)",
+    "issue": "non",
+    "raison": "3 oui sur 5 votes valides",
     "votes": [
      {
+      "senateur": 1,
       "famille": "openai",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "oui",
+      "valide": true,
+      "citation": "Micropredator/omnivore; in the wild mainly diatoms, midge larvae and copepods (six-fish Cape Flattery sample), with zooplankton and small invertebrates generall"
      },
      {
+      "senateur": 2,
       "famille": "meta",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "Pseudomugil gertrudae est carnivore."
      },
      {
+      "senateur": 3,
       "famille": "zhipu",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "non",
+      "valide": true,
+      "citation": "The only wild diet figures in the 2004 field monograph come from six fish taken in a shallow dune stream at Cape Flattery"
      },
      {
+      "senateur": 4,
       "famille": "qwen",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "oui",
+      "valide": true,
+      "citation": "The spotted blue-eye is a micropredator and opportunistic omnivore. FishBase places it at a trophic level of about 3.3, with a diet of small invertebrates, zoop"
      },
      {
+      "senateur": 5,
       "famille": "mistral",
-      "valide": false,
-      "motif": "famille indisponible, remplacée : SÉNATEUR 1 : aucun moteur disponible : gemini = même famille de modèle (google) que l'agent contrôlé (règle 3.8); gemini-31-lite = même famille de mod"
+      "vote": "oui",
+      "valide": true,
+      "citation": "The spotted blue-eye is a micropredator and opportunistic omnivore. FishBase places it at a trophic level of about 3.3, with a diet of small invertebrates, zoop"
      }
     ]
    }
+  },
+  "senat_vitaux": [
+   "parametresEau.volumeMinimum : réécriture « 80 litres » refusée (LYNCÉE : preuves.parametresEau.volumeMinimum : appui insuffisant (fishipedia.fr (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants))",
+   "alimentation : refusé → réécrit par CADMOS (« Microprédateur et omnivore, il se nourrit de zooplancton, phytoplancton, algues  », faits F6, F7, F17, F31, F53, AA4) et confirmé par ALÉTHEIA"
+  ],
+  "accroche": {
+   "plume": {
+    "mode": "anecdotes",
+    "faits": [
+     "F12",
+     "F24",
+     "F37"
+    ],
+    "moteur": "gemini"
+   },
+   "decision": "gardee"
+  },
+  "faits": [
+   {
+    "id": "F1",
+    "champ": "nom",
+    "valeur": "Pseudomugil gertrudae",
+    "extrait": "Pseudomugil gertrudae was described by the Dutch zoologist Max Weber in 1911",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F2",
+    "champ": "origine",
+    "valeur": "southern New Guinea, northern Australia and nearby islands",
+    "extrait": "Pusey, Kennard and Arthington (2004) note that the species has no synonyms and that its populations are scattered and isolated across southern New Guinea, northern Australia and nearby islands.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F3",
+    "champ": "caracteristiques",
+    "valeur": "A small, slender, fusiform fish: published maximum length runs to about 1.5 in, though the 2004 field monograph gives about 1 in at most and usually under 1 in.",
+    "extrait": "A small, slender, fusiform fish: published maximum length runs to about 1.5 in, though the 2004 field monograph gives about 1 in at most and usually under 1 in.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "langue_origine": true,
+    "valeur_ariane": "A small, slender, fusiform fish",
+    "rang": "B"
+   },
+   {
+    "id": "F4",
+    "champ": "caracteristiques",
+    "valeur": "Sexual dimorphism is clear once fish mature",
+    "extrait": "Sexual dimorphism is clear once fish mature: males are more colourful and more strongly marked, with the extended unpaired fins, while females are smaller-finned and plainer.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F5",
+    "champ": "amenagement",
+    "valeur": "A densely planted tank with fine-leaved plants, some surface cover and gentle filtration",
+    "extrait": "A densely planted tank with fine-leaved plants, some surface cover and gentle filtration shows the fish at its best, and gives a timid micro-fish the spawning sites and refuge it needs.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F6",
+    "champ": "alimentation",
+    "valeur": "micropredateur et omnivore opportuniste",
+    "extrait": "The spotted blue-eye is a micropredator and opportunistic omnivore.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "traduction_corrigee": "micropredator and opportunistic omnivore",
+    "rang": "B"
+   },
+   {
+    "id": "F7",
+    "champ": "alimentation",
+    "valeur": "petits invertébrés, zooplancton et phytoplancton",
+    "extrait": "FishBase places it at a trophic level of about 3.3, with a diet of small invertebrates, zooplankton and phytoplankton.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "traduction_corrigee": "small invertebrates, zooplankton and phytoplankton",
+    "rang": "B"
+   },
+   {
+    "id": "F8",
+    "champ": "reproduction",
+    "valeur": "déposeur d'œufs sur les plantes sans soins parentaux",
+    "extrait": "Pseudomugil gertrudae is an egg-scattering plant-spawner with no parental care.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "traduction_corrigee": "egg-scattering plant-spawner with no parental care",
+    "rang": "B"
+   },
+   {
+    "id": "F9",
+    "champ": "comportement",
+    "valeur": "poisson paisible mais timide, vivant en banc, à garder en groupes de huit à dix ou plus",
+    "extrait": "Pseudomugil gertrudae is a peaceful but timid shoaling fish best kept in groups of eight to ten or more, where males display against one another and the group settles and colours up.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "traduction_corrigee": "peaceful but timid shoaling fish best kept in groups of eight to ten or more",
+    "rang": "B"
+   },
+   {
+    "id": "F10",
+    "champ": "parametresEau",
+    "valeur": "eau douce de 4 à 8 °dH convient bien",
+    "extrait": "Soft water of 4–8 °dH suits it well.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "traduction_corrigee": "Soft water of 4–8 °dH suits it well",
+    "rang": "B"
+   },
+   {
+    "id": "F11",
+    "champ": "niveauDifficulte",
+    "valeur": "Il convient davantage à l’aquariophile dédié aux nano‑ou biotopes qu’au débutant remplissant un aquarium communautaire.",
+    "extrait": "Small, short-lived and particular about company, it rewards the dedicated nano- or biotope aquarist rather than the beginner stocking a community tank.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "traduction_corrigee": "rewards the dedicated nano- or biotope aquarist rather than the beginner stocking a community tank",
+    "rang": "B"
+   },
+   {
+    "id": "F12",
+    "champ": "anecdote",
+    "valeur": "L’épithète spécifique gertrudae est un patronyme honorant Mme Gertrude Merton, épouse du naturaliste allemand Dr Hugo Merton, qui l’accompagna lors de l’expédition de 1907‑1908 aux îles d’Aru, où l’espèce fut obtenue.",
+    "extrait": "The specific epithet gertrudae is a patronym honouring Mrs Gertrude Merton, wife of the German naturalist Dr Hugo Merton, who accompanied her husband on his 1907–1908 expedition to the Aru Archipelago during which the species was obtained.",
+    "source": "p3",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "traduction_corrigee": "The specific epithet gertrudae is a patronym honouring Mrs Gertrude Merton, wife of the German naturalist Dr Hugo Merton",
+    "rang": "B"
+   },
+   {
+    "id": "F13",
+    "champ": "nom",
+    "valeur": "œil bleu tacheté",
+    "extrait": "The spotted blue-eye (Pseudomugil gertrudae), also known as the delicate blue-eye,[1] Gertrude's blue-eye, or northern blue-eye,[2] is a species of freshwater ray-finned fish in the family Pseudomugilidae.",
+    "source": "p4",
+    "url": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "traduction_corrigee": "Spotted blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F14",
+    "champ": "origine",
+    "valeur": "Indonesia, Papua New Guinea and northern Australia",
+    "extrait": "It is native to Indonesia, Papua New Guinea and northern Australia.",
+    "source": "p4",
+    "url": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F15",
+    "champ": "caracteristiques",
+    "valeur": "generally up to 2.5 cm (1.0 in) in length; rarely, it may grow to 3 cm (1.2 in)",
+    "extrait": "The spotted blue-eye has an elongated body generally up to 2.5 cm (1.0 in) in length; rarely, it may grow to 3 cm (1.2 in).",
+    "source": "p4",
+    "url": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F16",
+    "champ": "parametresEau",
+    "valeur": "pH from 3.68 to 9.4",
+    "extrait": "It has been found in water with pH from 3.68 to 9.4.",
+    "source": "p4",
+    "url": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F17",
+    "champ": "alimentation",
+    "valeur": "algae and small invertebrates are believed to make up a large part of it",
+    "extrait": "Its diet has been little-studied, but algae and small invertebrates are believed to make up a large part of it.",
+    "source": "p4",
+    "url": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F18",
+    "champ": "reproduction",
+    "valeur": "In captivity, this species breeds readily",
+    "extrait": "In captivity, this species breeds readily.",
+    "source": "p4",
+    "url": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F19",
+    "champ": "anecdote",
+    "valeur": "He named it in honor of Gertrude Merton, the wife of the German zoologist Hugo Merton",
+    "extrait": "He named it in honor of Gertrude Merton, the wife of the German zoologist Hugo Merton.",
+    "source": "p4",
+    "url": "https://en.wikipedia.org/wiki/Spotted_blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F20",
+    "champ": "origine",
+    "valeur": "Asia and Oceania: Northern Australia, southern New Guinea and the Aru Islands.",
+    "extrait": "Asia and Oceania:  Northern Australia, southern New Guinea and the Aru Islands.",
+    "source": "p6",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A"
+   },
+   {
+    "id": "F21",
+    "champ": "parametresEau",
+    "valeur": "Eau douce, saumâtre, démersale ; pH : 6,0–6,0 ; dureté dH : 5–12 °dH ; tropical ; température : 25–30 °C ; 5°S–19°S",
+    "extrait": "Freshwater; brackish;  demersal; pH range: 6.0 - 6.0; dH range: 5 - 12. Tropical; 25°C - 30°C (Ref. 2060); 5°S -   19°S",
+    "source": "p6",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "traduction_corrigee": "pH range: 6.0 - 6.0; dH range: 5 - 12. Tropical; 25°C - 30°C",
+    "rang": "A"
+   },
+   {
+    "id": "F22",
+    "champ": "caracteristiques",
+    "valeur": "Max length : 3.8 cm SL male/unsexed",
+    "extrait": "Max length : 3.8 cm SL male/unsexed; (Ref. 44894)",
+    "source": "p6",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A"
+   },
+   {
+    "id": "F23",
+    "champ": "amenagement",
+    "valeur": "Inhabits small creeks, swampy marshes, heavily shaded rainforest streams, lily lagoons and backwaters adjacent to major water courses.",
+    "extrait": "Inhabits small creeks, swampy marshes, heavily shaded rainforest streams, lily lagoons and backwaters adjacent to major water courses.",
+    "source": "p6",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A"
+   },
+   {
+    "id": "F24",
+    "champ": "anecdote",
+    "valeur": "Mrs Gertrude Merton était l'épouse du naturaliste allemand Dr Hugo Merton. Elle l'accompagna aux îles Aru (Indonésie) en 1907–1908.",
+    "extrait": "Eponymy: Mrs Gertrude Merton was the wife of the German naturalist Dr Hugo Merton. She accompanied him to the Aru Archipelago (Indonesia) (1907–1908).",
+    "source": "p6",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "traduction_corrigee": "Mrs Gertrude Merton was the wife of the German naturalist Dr Hugo Merton.",
+    "rang": "A"
+   },
+   {
+    "id": "F25",
+    "champ": "nom",
+    "valeur": "Pseudomugil gertrudae, le regard bleu tacheté, est un pseudomugilidé du nord de l'Australie, de Papouasie‑Nouvelle‑Guinée et des îles Aru, Indonésie orientale.",
+    "extrait": "The spotted blue-eye, Pseudomugil gertrudae, is a pseudomugilid from northern Australia, Papua New Guinea and the Aru Islands, eastern Indonesia.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "Pseudomugil gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F26",
+    "champ": "origine",
+    "valeur": "northern Australia, Papua New Guinea and the Aru Islands, eastern Indonesia",
+    "extrait": "The spotted blue-eye, Pseudomugil gertrudae, is a pseudomugilid from northern Australia, Papua New Guinea and the Aru Islands, eastern Indonesia.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F27",
+    "champ": "niveauDifficulte",
+    "valeur": "moderate",
+    "extrait": "Rated moderate because it needs a well-established tank and stable water.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F28",
+    "champ": "amenagement",
+    "valeur": "An aquarium with base dimensions of 45 * 30 cm or equivalent should be the smallest considered.",
+    "extrait": "An aquarium with base dimensions of 45 ∗ 30 cm18 ∗ 12 in or equivalent should be the smallest considered.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F29",
+    "champ": "amenagement",
+    "valeur": "Best kept in a densely-planted tank and an excellent choice for the carefully-aquascaped set-up.",
+    "extrait": "Best kept in a densely-planted tank and an excellent choice for the carefully-aquascaped set-up.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F30",
+    "champ": "parametresEau",
+    "valeur": "Temperature: 21 – 28 °C",
+    "extrait": "Temperature: 21 – 28 °C70 – 82 °F",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B"
+   },
+   {
+    "id": "F31",
+    "champ": "alimentation",
+    "valeur": "Se nourrit principalement de zooplancton ou phytoplancton flottants ou en suspension et d'invertébrés à l'état sauvage, et en aquarium il faut proposer des proies de taille adaptée.",
+    "extrait": "Feeds chiefly on floating or suspended zooplankton, phytoplankton, and invertebrates in nature, and in the aquarium must be offered items of a suitable size.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "Feeds chiefly on floating or suspended zooplankton, phytoplankton, and invertebrates in nature",
+    "rang": "B"
+   },
+   {
+    "id": "F32",
+    "champ": "alimentation",
+    "valeur": "Idéalement une grande partie du régime doit être composée d'aliments vivants tels que Daphnia, Moina, nauplies d'Artemia, microvers, etc., bien que de petites nourritures sèches flottantes broyées soient également acceptées.",
+    "extrait": "Ideally much of the diet should comprise live foods such as Daphnia, Moina, Artemia nauplii, micro worm, etc., although small/crushed floating dried foods are also accepted.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "Ideally much of the diet should comprise live foods such as Daphnia, Moina, Artemia nauplii, micro worm, etc., although small/crushed floating dried foods are also accepted.",
+    "rang": "B"
+   },
+   {
+    "id": "F33",
+    "champ": "comportement",
+    "valeur": "Paisible mais inadapté à un aquarium communautaire général car il est facilement dominé et assez timide.",
+    "extrait": "Peaceful but unsuitable for the general community aquarium since it's easily outcompeted and quite timid.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "Peaceful but unsuitable for the general community aquarium since it's easily outcompeted and quite timid.",
+    "rang": "B"
+   },
+   {
+    "id": "F34",
+    "champ": "caracteristiques",
+    "valeur": "P. gertrudae est une espèce grégaire et doit être maintenue en groupe d'au moins 8 à 10 spécimens, idéalement plus.",
+    "extrait": "P. gertrudae is a shoaling species and should be kept in a group of at least 8-10 specimens, ideally more.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "P. gertrudae is a shoaling species and should be kept in a group of at least 8-10 specimens, ideally more.",
+    "rang": "B"
+   },
+   {
+    "id": "F35",
+    "champ": "caracteristiques",
+    "valeur": "Les mâles sont plus fortement marqués et colorés que les femelles et les nageoires non appariées s'allongent nettement à maturité.",
+    "extrait": "Males are more highly-patterned and colourful than females and the unpaired fins become noticeably extended as they mature.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "Males are more highly-patterned and colourful than females and the unpaired fins become noticeably extended as they mature.",
+    "rang": "B"
+   },
+   {
+    "id": "F36",
+    "champ": "reproduction",
+    "valeur": "Cette espèce est une disperseuse d'œufs, n'exerce aucun soin parental et consommera ses propres œufs et alevins si l'occasion se présente.",
+    "extrait": "This species is an egg-scatterer exhibiting no parental care and will consume its own eggs and fry given the opportunity.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "This species is an egg-scatterer exhibiting no parental care and will consume its own eggs and fry given the opportunity.",
+    "rang": "B"
+   },
+   {
+    "id": "F37",
+    "champ": "anecdote",
+    "valeur": "Si les œufs contenant des embryons développés n'éclosent pas, ils peuvent apparemment être stimulés en les plaçant dans une petite fiole ou un récipient similaire avec un peu d'eau de l'aquarium et en les secouant vigoureusement, ou en les mettant dans sa poche et en marchant avec.",
+    "extrait": "Should eggs containing developed embryos fail to hatch they can apparently be stimulated to do so by putting them in a small vial or similar container with some water from the aquarium and shaking it vigorously, or placing it in your pocket and walking around with it.",
+    "source": "p7",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "traduction_corrigee": "Should eggs containing developed embryos fail to hatch they can apparently be stimulated to do so by putting them in a small vial or similar container with some water from the aquarium and shaking it vigorously, or placing it in your pocket and walking around with it.",
+    "rang": "B"
+   },
+   {
+    "id": "F38",
+    "champ": "nom",
+    "valeur": "Pseudomugil gertrudae",
+    "extrait": "Pseudomugil gertrudae est un poisson vivant en eau douce.",
+    "source": "p8",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F39",
+    "champ": "caracteristiques",
+    "valeur": "Taille moyenne 3 cm, taille maximale 4 cm, longévité 5 ans",
+    "extrait": "Taille moyenne3 cm\n- \n                Taille maximale4 cm\n- \n                    Longévité5 ans",
+    "source": "p8",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F40",
+    "champ": "caracteristiques",
+    "valeur": "poisson ovipare qui pond en eau libre",
+    "extrait": "Pseudomugil gertrudae est un poisson ovipare qui pond en eau libre.",
+    "source": "p8",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F41",
+    "champ": "comportement",
+    "valeur": "- régimecarnivore - Sociabilitévivant en banc - territorialitéNon - Rythme biologiqueDiurne",
+    "extrait": "- \n            régimecarnivore\n- \n                Sociabilitévivant en banc\n- \n            territorialitéNon\n- \n            Rythme biologiqueDiurne",
+    "source": "p8",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "valeur_ariane": "vivant en banc, régime carnivore, territorialité Non, rythme biologique Diurne",
+    "rang": "B"
+   },
+   {
+    "id": "F42",
+    "champ": "parametresEau",
+    "valeur": "Température 23 - 30 °C, pH 6 - 6.5, gh 5 - 12",
+    "extrait": "Température23 - 30 °C\n- \n                            pH (acidité)6 - 6.5\n- \n                            gh (dureté)5 - 12",
+    "source": "p8",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F43",
+    "champ": "niveauDifficulte",
+    "valeur": "Difficulté d'élevagefacile",
+    "extrait": "Difficulté d'élevagefacile",
+    "source": "p8",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "valeur_ariane": "facile",
+    "rang": "B"
+   },
+   {
+    "id": "F44",
+    "champ": "alimentation",
+    "valeur": "carnivore",
+    "extrait": "Pseudomugil gertrudae est carnivore.",
+    "source": "p8",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F45",
+    "champ": "nom",
+    "valeur": "Pseudomugil gertrudae",
+    "extrait": "Pseudomugil gertrudae",
+    "source": "p9",
+    "url": "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F46",
+    "champ": "origine",
+    "valeur": "poissons australiens",
+    "extrait": "Pseudomugil gertrudae est une espèce de poissons australiens qui vit dans les rivières ou marais, de la famille des Melanotaeniidae.",
+    "source": "p9",
+    "url": "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F47",
+    "champ": "amenagement",
+    "valeur": "rivières ou marais",
+    "extrait": "Pseudomugil gertrudae est une espèce de poissons australiens qui vit dans les rivières ou marais, de la famille des Melanotaeniidae.",
+    "source": "p9",
+    "url": "https://fr.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F48",
+    "champ": "nom",
+    "valeur": "œil bleu tacheté",
+    "extrait": "The spotted blue-eye (Pseudomugil gertrudae), also known as the delicate blue-eye,[1] Gertrude's blue-eye, or northern blue-eye,[2]",
+    "source": "p10",
+    "url": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "traduction_corrigee": "Spotted blue-eye",
+    "rang": "B"
+   },
+   {
+    "id": "F49",
+    "champ": "origine",
+    "valeur": "Indonésie, Papouasie‑Nouvelle‑Guinée et nord de l'Australie",
+    "extrait": "It is native to Indonesia, Papua New Guinea and northern Australia.",
+    "source": "p10",
+    "url": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "traduction_corrigee": "Indonesia, Papua New Guinea and northern Australia",
+    "rang": "B"
+   },
+   {
+    "id": "F50",
+    "champ": "anecdote",
+    "valeur": "Nommé en l'honneur de Gertrude Merton, l'épouse du zoologiste allemand Hugo Merton",
+    "extrait": "He named it in honor of Gertrude Merton, the wife of the German zoologist Hugo Merton.",
+    "source": "p10",
+    "url": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "traduction_corrigee": "Named in honor of Gertrude Merton, the wife of the German zoologist Hugo Merton",
+    "rang": "B"
+   },
+   {
+    "id": "F51",
+    "champ": "caracteristiques",
+    "valeur": "corps allongé généralement jusqu'à 2,5 cm (1,0 po), rarement jusqu'à 3 cm (1,2 po)",
+    "extrait": "The spotted blue-eye has an elongated body generally up to 2.5 cm (1.0 in) in length; rarely, it may grow to 3 cm (1.2 in).",
+    "source": "p10",
+    "url": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "traduction_corrigee": "elongated body generally up to 2.5 cm (1.0 in) in length",
+    "rang": "B"
+   },
+   {
+    "id": "F52",
+    "champ": "parametresEau",
+    "valeur": "pH from 3.68 to 9.4",
+    "extrait": "It has been found in water with pH from 3.68 to 9.4.",
+    "source": "p10",
+    "url": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F53",
+    "champ": "alimentation",
+    "valeur": "algae and small invertebrates are believed to make up a large part of it",
+    "extrait": "Its diet has been little-studied, but algae and small invertebrates are believed to make up a large part of it.",
+    "source": "p10",
+    "url": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "F54",
+    "champ": "reproduction",
+    "valeur": "In captivity, this species breeds readily",
+    "extrait": "In captivity, this species breeds readily.",
+    "source": "p10",
+    "url": "https://en.wikipedia.org/wiki/Pseudomugil_gertrudae",
+    "rang": "B"
+   },
+   {
+    "id": "FB1",
+    "champ": "parametresEau",
+    "valeur": "dans la nature (relevé FishBase) : pH 6.0 - 6.0",
+    "extrait": "pH range: 6.0 - 6.0",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB2",
+    "champ": "parametresEau",
+    "valeur": "dans la nature (relevé FishBase) : dureté (dH) 5 - 12",
+    "extrait": "dH range: 5 - 12",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB3",
+    "champ": "parametresEau",
+    "valeur": "dans la nature (relevé FishBase) : température 25 - 30 °C",
+    "extrait": "25°C - 30°C",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB4",
+    "champ": "caracteristiques",
+    "valeur": "taille maximale 3.8 cm (longueur standard, sans la queue)",
+    "extrait": "Max length : 3.8 cm SL",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FB5",
+    "champ": "origine",
+    "valeur": "répartition d'origine : Asia and Oceania:  Northern Australia, southern New Guinea and the Aru Islands.",
+    "extrait": "Asia and Oceania:  Northern Australia, southern New Guinea and the Aru Islands.",
+    "url": "https://www.fishbase.se/summary/Pseudomugil-gertrudae.html",
+    "rang": "A",
+    "par_script": true
+   },
+   {
+    "id": "FP1",
+    "champ": "niveauDifficulte",
+    "valeur": "difficulté d'élevage : facile (vocabulaire du site : Débutant)",
+    "extrait": "Difficulté d'élevagefacile",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "FP2",
+    "champ": "parametresEau",
+    "valeur": "volume minimum : 80 litres",
+    "extrait": "aquarium de 80 litres minimum",
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA1",
+    "champ": "caracteristiques",
+    "valeur": "dimorphisme sexuel : Males more colourful and strongly spotted with elongated dorsal, anal and caudal fins; females smaller-finned and plainer",
+    "extrait": "Males more colourful and strongly spotted with elongated dorsal, anal and caudal fins; females smaller-finned and plainer",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA2",
+    "champ": "reproduction",
+    "valeur": "reproduction : Plant spawner; trickle-spawns one or two adhesive eggs daily over several days among fine vegetation near the bottom; wild spawning season undocumented, probably continuous once mature",
+    "extrait": "Plant spawner; trickle-spawns one or two adhesive eggs daily over several days among fine vegetation near the bottom; wild spawning season undocumented, probably continuous once mature",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA3",
+    "champ": "reproduction",
+    "valeur": "reproduction : None; adults will eat eggs and fry",
+    "extrait": "None; adults will eat eggs and fry",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "AA4",
+    "champ": "alimentation",
+    "valeur": "régime alimentaire : Micropredator/omnivore; in the wild mainly diatoms, midge larvae and copepods (six-fish Cape Flattery sample), with zooplankton and small invertebrates generally; small live and frozen foods (Daphnia, Moina, Artemia nauplii, microworm) plus crushed dry foods in captivity",
+    "extrait": "Micropredator/omnivore; in the wild mainly diatoms, midge larvae and copepods (six-fish Cape Flattery sample), with zooplankton and small invertebrates generally; small live and frozen foods (Daphnia, Moina, Artemia nauplii, microworm) plus crushed dry foods in captivity",
+    "url": "https://www.aquaristatlas.com/rainbowfish/pseudomugil-gertrudae/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "R1",
+    "champ": "parametresEau",
+    "cible": "parametresEau.temperature",
+    "recette": "fishipedia-temperature",
+    "valeur": "température en aquarium : 23 - 30 °C",
+    "extrait": "Température23 - 30 °C",
+    "min": 23.0,
+    "max": 30.0,
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "R3",
+    "champ": "parametresEau",
+    "cible": "parametresEau.gh",
+    "recette": "fishipedia-gh",
+    "valeur": "dureté (GH) : 5 - 12",
+    "extrait": "gh (dureté)5 - 12",
+    "min": 5.0,
+    "max": 12.0,
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "R6",
+    "champ": "caracteristiques",
+    "cible": "caracteristiques.esperanceDeVie",
+    "recette": "fishipedia-longevite",
+    "valeur": "espérance de vie : 5 ans",
+    "extrait": "Longévité5 ans",
+    "min": 5.0,
+    "max": 5.0,
+    "url": "https://www.fishipedia.fr/fr/poissons/pseudomugil-gertrudae",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "R8",
+    "champ": "comportement",
+    "cible": "comportement.sociabilite",
+    "recette": "seriouslyfish-social",
+    "valeur": "vie sociale : à maintenir en groupe",
+    "extrait": "- Social\n  needs to be in a group",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "R9",
+    "champ": "comportement",
+    "cible": "comportement.cohabitation",
+    "recette": "seriouslyfish-temperament",
+    "valeur": "tempérament : paisible",
+    "extrait": "- Temperament\n  peaceful",
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B",
+    "par_script": true
+   },
+   {
+    "id": "R10",
+    "champ": "parametresEau",
+    "cible": "parametresEau.temperature",
+    "recette": "forge-6-seriouslyfish-temperature",
+    "valeur": "21 - 28 °C",
+    "extrait": "Temperature: 21 – 28 °C70 – 82 °F",
+    "min": 21.0,
+    "max": 28.0,
+    "url": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
+    "rang": "B",
+    "par_script": true
+   }
+  ],
+  "appuis": [
+   {
+    "champ": "niveauDifficulte",
+    "faits": [
+     "F11",
+     "F27",
+     "F43",
+     "FP1"
+    ]
+   },
+   {
+    "champ": "filtres",
+    "faits": [
+     "F9",
+     "F6"
+    ]
+   },
+   {
+    "champ": "origine.region",
+    "faits": [
+     "F20",
+     "FB5",
+     "F14",
+     "F2",
+     "F26",
+     "F46",
+     "F49"
+    ]
+   },
+   {
+    "champ": "origine.biotope",
+    "faits": [
+     "F23",
+     "F47"
+    ]
+   },
+   {
+    "champ": "caracteristiques.dimorphismeSexuel",
+    "faits": [
+     "AA1",
+     "F35",
+     "F4"
+    ]
+   },
+   {
+    "champ": "parametresEau.dimensionsBacMin",
+    "faits": [
+     "F28"
+    ]
+   },
+   {
+    "champ": "parametresEau.pH",
+    "faits": [
+     "F21",
+     "FB1",
+     "F16",
+     "F42",
+     "F52"
+    ]
+   },
+   {
+    "champ": "comportement.sociabilite",
+    "faits": [
+     "F33",
+     "F41",
+     "F9",
+     "R8"
+    ]
+   },
+   {
+    "champ": "comportement.tailleGroupe",
+    "faits": [
+     "F34",
+     "F9",
+     "R8"
+    ]
+   },
+   {
+    "champ": "amenagement",
+    "faits": [
+     "F23",
+     "F29",
+     "F47",
+     "F5"
+    ]
+   },
+   {
+    "champ": "reproduction",
+    "faits": [
+     "AA2",
+     "AA3",
+     "F18",
+     "F36",
+     "F54",
+     "F8"
+    ]
+   },
+   {
+    "champ": "parametresEau.temperature",
+    "faits": [
+     "R1",
+     "FB3"
+    ]
+   },
+   {
+    "champ": "parametresEau.gh",
+    "faits": [
+     "R3",
+     "FB2"
+    ]
+   },
+   {
+    "champ": "caracteristiques.tailleAdulte",
+    "faits": [
+     "FB4"
+    ]
+   },
+   {
+    "champ": "alimentation",
+    "faits": [
+     "F6",
+     "F7",
+     "F17",
+     "F31",
+     "F53",
+     "AA4"
+    ]
+   },
+   {
+    "champ": "accroche",
+    "faits": [
+     "F12",
+     "F24",
+     "F37"
+    ]
+   }
+  ],
+  "controleurs": {
+   "raisons": [
+    "LYNCÉE (Validateur) : I03 preuves.filtres : appui insuffisant (aquaristatlas.com (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)",
+    "LYNCÉE (Validateur) : I04 preuves.alimentation : aucune source de rang A (santé, alimentation, réglementation)",
+    "ASCLÉPIOS : accroche (danger) Manipuler les œufs en les secouant vigoureusement ou en les mettant dans la poche peut blesser ou tuer les embryons."
+   ],
+   "verdicts": [
+    {
+     "champ": "filtres",
+     "verdict": "invérifiable",
+     "raison": "Les extraits confirment les tags « Banc » et « Omnivore », mais aucun extrait ne mentionne le tag « Pleine eau », rendant cette partie non justifiée.",
+     "citation": "Absence de mention de « Pleine eau » dans les extraits fournis."
+    },
+    {
+     "champ": "origine.region",
+     "verdict": "confirmée",
+     "raison": "Les extraits de rang A indiquent exactement « Northern Australia, southern New Guinea and the Aru Islands » qui correspond à la traduction française fournie.",
+     "citation": "Asia and Oceania:  Northern Australia, southern New Guinea and the Aru Islands."
+    },
+    {
+     "champ": "origine.biotope",
+     "verdict": "confirmée",
+     "raison": "Le texte de la valeur correspond exactement à l'extrait de la source A, qui décrit les mêmes habitats (small creeks, swampy marshes, heavily shaded rainforest streams, lily lagoons and backwaters). La source B donne une description plus générale mais ne contredit pas.",
+     "citation": null
+    },
+    {
+     "champ": "caracteristiques.dimorphismeSexuel",
+     "verdict": "confirmée",
+     "raison": "La valeur décrit exactement ce que disent les extraits : les mâles sont plus colorés et marqués avec des nageoires dorsale, anale et caudale allongées, tandis que les femelles ont des nageoires plus courtes et sont plus ternes.",
+     "citation": "Males more colourful and strongly spotted with elongated dorsal, anal and caudal fins; females smaller-finned and plainer"
+    },
+    {
+     "champ": "parametresEau.dimensionsBacMin",
+     "verdict": "confirmée",
+     "raison": "L'extrait indique exactement une base de 45 × 30 cm comme dimension minimale, correspondant à la valeur.",
+     "citation": "An aquarium with base dimensions of 45 ∗ 30 cm18 ∗ 12 in or equivalent should be the smallest considered."
+    },
+    {
+     "champ": "parametresEau.pH",
+     "verdict": "confirmée",
+     "raison": "La valeur indique un intervalle 6.0‑6.5 pour l’aquarium, confirmé par Fishipedia (pH 6‑6.5, rang B), et précise que dans la nature le pH varie de 3.68 à 9.4, confirmé par Wikipedia (pH de 3.68 à 9.4, rang B). Les deux parties sont appuyées par des extraits.",
+     "citation": null
+    },
+    {
+     "champ": "comportement.sociabilite",
+     "verdict": "confirmée",
+     "raison": "Les extraits indiquent que le poisson est paisible, timide et facilement dominé, le rendant inadapté à un aquarium communautaire général, ce qui correspond exactement à la valeur fournie.",
+     "citation": "Peaceful but unsuitable for the general community aquarium since it's easily outcompeted and quite timid."
+    },
+    {
+     "champ": "comportement.tailleGroupe",
+     "verdict": "confirmée",
+     "raison": "Les extraits indiquent que P. gertrudae doit être maintenu en groupe d'au moins 8 à 10 spécimens, idéalement plus, ce qui correspond exactement à la valeur fournie.",
+     "citation": "P. gertrudae is a shoaling species and should be kept in a group of at least 8-10 specimens, ideally more."
+    },
+    {
+     "champ": "amenagement",
+     "verdict": "confirmée",
+     "raison": "Les extraits B (seriouslyfish) et B (aquaristatlas) indiquent explicitement qu'un aquarium densément planté avec des plantes à feuilles fines, une couverture de surface et une filtration douce est recommandé, correspondant exactement à la valeur fournie.",
+     "citation": "Best kept in a densely-planted tank and an excellent choice for the carefully-aquascaped set-up."
+    },
+    {
+     "champ": "reproduction",
+     "verdict": "confirmée",
+     "raison": "Les extraits B décrivent l'espèce comme un disperseur d'œufs adhésifs (un ou deux par jour) parmi la végétation, sans soins parentaux et avec consommation des œufs/alevins par les adultes, ce qui correspond exactement à la valeur fournie.",
+     "citation": "Plant spawner; trickle-spawns one or two adhesive eggs daily over several days among fine vegetation near the bottom; ... adults will eat eggs and fry."
+    },
+    {
+     "champ": "parametresEau.temperature",
+     "verdict": "confirmée",
+     "raison": "Les extraits B et A donnent respectivement 23‑30 °C en aquarium et 25‑30 °C dans la nature, correspondant exactement à la valeur indiquée.",
+     "citation": null
+    },
+    {
+     "champ": "parametresEau.gh",
+     "verdict": "confirmée",
+     "raison": "Les sources B et A indiquent toutes deux une dureté de 5‑12 °dGH, identique à la valeur fournie.",
+     "citation": null
+    },
+    {
+     "champ": "caracteristiques.tailleAdulte",
+     "verdict": "confirmée",
+     "raison": "La valeur indique \"Jusqu'à 3,8 cm (longueur standard, sans la queue)\" exactement comme l'extrait \"Max length : 3.8 cm SL\" du source A.",
+     "citation": "Max length : 3.8 cm SL"
+    },
+    {
+     "champ": "alimentation",
+     "verdict": "confirmée",
+     "raison": "Tous les extraits confirment que l'espèce est micropredatrice/omnivore et se nourrit de zooplancton, phytoplancton, algues et petits invertébrés.",
+     "citation": "The spotted blue-eye is a micropredator and opportunistic omnivore; diet of small invertebrates, zooplankton and phytoplankton; algae and small invertebrates are believed to make up a large part of it."
+    },
+    {
+     "champ": "accroche",
+     "verdict": "confirmée",
+     "raison": "La valeur reprend exactement les informations présentes dans les extraits : l’épithet gertrudae honore Mme Gertrude Merton, épouse du Dr Hugo Merton, qui l’accompagna lors de l’expédition 1907‑1908 aux îles d’Aru, et les œufs peuvent être stimulés en les plaçant dans une petite fiole avec de l’eau d’aquarium et en les secouant ou en les mettant dans la poche.",
+     "citation": null
+    }
+   ],
+   "anomalies": [
+    {
+     "champ": "filtres",
+     "type": "filtre",
+     "gravite": "mineure",
+     "detail": "Le tag \"Pleine eau\" n'est pas justifié par la description du biotope, qui indique des ruisseaux, marais et zones ombragées plutôt que des eaux ouvertes.",
+     "citation": "\"Pleine eau\""
+    }
+   ],
+   "alertes": [
+    {
+     "champ": "accroche",
+     "type": "danger",
+     "gravite": "bloquante",
+     "detail": "Manipuler les œufs en les secouant vigoureusement ou en les mettant dans la poche peut blesser ou tuer les embryons.",
+     "citation": "Si les œufs contenant des embryons développés n'éclosent pas, ils peuvent apparemment être stimulés en les plaçant dans une petite fiole avec un peu d'eau de l'aquarium pour les secouer vigoureusement ou en les mettant dans sa poche."
+    }
+   ],
+   "orphelins": []
   }
  },
- "essais": 2,
+ "essais": 3,
  "fiche": {
   "nomScientifique": "Pseudomugil gertrudae",
   "niveauDifficulte": "Intermédiaire",
@@ -354,12 +1274,12 @@
   },
   "caracteristiques": {
    "tailleAdulte": "Jusqu'à 3,8 cm (longueur standard, sans la queue)",
-   "esperanceDeVie": "5 ans en aquarium.",
-   "zoneDeNage": "Pleine eau et surface.",
+   "esperanceDeVie": "Non précisé par les sources consultées.",
+   "zoneDeNage": "Non précisé par les sources consultées.",
    "dimorphismeSexuel": "Les mâles sont plus colorés et fortement marqués de taches, avec des nageoires dorsale, anale et caudale allongées ; les femelles ont des nageoires plus courtes et sont plus ternes."
   },
   "parametresEau": {
-   "volumeMinimum": "80 litres",
+   "volumeMinimum": "Non précisé par les sources consultées.",
    "dimensionsBacMin": "Bac d'une base de 45 × 30 cm minimum.",
    "temperature": "23 - 30 °C (dans la nature : 25 - 30 °C)",
    "pH": "6.0 - 6.5 (dans la nature : pH relevé de 3.68 à 9.4 selon les biotopes)",
@@ -369,10 +1289,10 @@
   "comportement": {
    "sociabilite": "Poisson paisible mais timide, facilement dominé dans un aquarium communautaire général.",
    "tailleGroupe": "À maintenir en groupe d'au moins 8 à 10 spécimens, idéalement plus.",
-   "cohabitation": "Inadapté à un aquarium communautaire général en raison de sa timidité et de sa vulnérabilité face à des espèces plus vigoureuses."
+   "cohabitation": "Non précisé par les sources consultées."
   },
   "amenagement": "Aquarium densément planté avec des plantes à feuilles fines, quelques zones de couverture en surface et une filtration douce pour offrir des sites de ponte et des refuges.",
-  "alimentation": "Microprédateur et omnivore opportuniste. Se nourrit de zooplancton, phytoplancton et petits invertébrés. En aquarium, accepter les petites nourritures vivantes et congelées (Daphnies, Moina, nauplies d'Artemia, microvers) ainsi que des nourritures sèches de petite taille ou broyées.",
+  "alimentation": "Microprédateur et omnivore, il se nourrit de zooplancton, phytoplancton, algues et petits invertébrés.",
   "reproduction": "Espèce ovipare qui pond des œufs adhésifs un par un ou par deux au milieu de la végétation fine près du fond sur plusieurs jours. Aucun soin parental n'est exercé ; les adultes consomment leurs propres œufs et alevins.",
   "sources": {
    "informations": [
@@ -386,7 +1306,15 @@
      "id": "src-2",
      "nomSite": "www.seriouslyfish.com",
      "lien": "https://www.seriouslyfish.com/species/pseudomugil-gertrudae/",
-     "rang": "B"
+     "rang": "B",
+     "senat": [
+      {
+       "champ": "parametresEau.dimensionsBacMin",
+       "issue": "fiable",
+       "votes": "2/3",
+       "date": "2026-12-31"
+      }
+     ]
     },
     {
      "id": "src-3",
@@ -474,18 +1402,9 @@
    "caracteristiques.tailleAdulte": [
     "src-4"
    ],
-   "caracteristiques.esperanceDeVie": [
-    "src-3"
-   ],
-   "caracteristiques.zoneDeNage": [
-    "src-1"
-   ],
    "caracteristiques.dimorphismeSexuel": [
     "src-1",
     "src-2"
-   ],
-   "parametresEau.volumeMinimum": [
-    "src-3"
    ],
    "parametresEau.dimensionsBacMin": [
     "src-2"
@@ -513,21 +1432,11 @@
     "src-1",
     "src-2"
    ],
-   "comportement.cohabitation": [
-    "src-2"
-   ],
    "amenagement": [
     "src-1",
     "src-2",
     "src-4",
     "src-6"
-   ],
-   "alimentation": [
-    "src-1",
-    "src-2",
-    "src-3",
-    "src-5",
-    "src-7"
    ],
    "reproduction": [
     "src-1",
@@ -543,6 +1452,17 @@
    ],
    "nomScientifique": [
     "src-12"
+   ],
+   "alimentation": [
+    "src-1",
+    "src-2",
+    "src-5",
+    "src-7"
+   ],
+   "accroche": [
+    "src-1",
+    "src-2",
+    "src-4"
    ]
   },
   "redigePar": "conseil-ia",
@@ -573,17 +1493,128 @@
    "ailleurs": "Légale à notre connaissance dans l'Union européenne : espèce absente de la liste des espèces exotiques envahissantes interdites (règlement (UE) n° 1143/2014, texte au 07/08/2025), non inscrite à la CITES ni aux annexes du règlement (CE) 338/97.",
    "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
    "avertissement": "Vérifié automatiquement : liste européenne des espèces exotiques envahissantes (texte au 07/08/2025), CITES et annexes du règlement (CE) 338/97 (Species+), arrêté français du 8 octobre 2018. Les interdictions propres à un autre pays, à une région ou à une commune ne sont pas recensées ici : se renseigner auprès des autorités avant d'acheter ou de transporter."
+  },
+  "accroche": "Pseudomugil gertrudae tire son nom de Mme Gertrude Merton, l'épouse du naturaliste allemand Dr Hugo Merton qui l'accompagna lors de l'expédition de 1907-1908 aux îles d'Aru. Si les œufs contenant des embryons développés n'éclosent pas, ils peuvent apparemment être stimulés en les plaçant dans une petite fiole avec un peu d'eau de l'aquarium pour les secouer vigoureusement ou en les mettant dans sa poche."
+ },
+ "valides": {
+  "origine.region": {
+   "valeur": "Asie et Océanie : nord de l'Australie, sud de la Nouvelle-Guinée et îles Aru (Indonésie).",
+   "faits": [
+    "F20",
+    "FB5",
+    "F14",
+    "F2",
+    "F26",
+    "F46",
+    "F49"
+   ]
+  },
+  "origine.biotope": {
+   "valeur": "Petits ruisseaux, marais, cours d'eau de forêt tropicale fortement ombragés, lagunes de nénuphars et bras morts.",
+   "faits": [
+    "F23",
+    "F47"
+   ]
+  },
+  "caracteristiques.dimorphismeSexuel": {
+   "valeur": "Les mâles sont plus colorés et fortement marqués de taches, avec des nageoires dorsale, anale et caudale allongées ; les femelles ont des nageoires plus courtes et sont plus ternes.",
+   "faits": [
+    "AA1",
+    "F35",
+    "F4"
+   ]
+  },
+  "parametresEau.dimensionsBacMin": {
+   "valeur": "Bac d'une base de 45 × 30 cm minimum.",
+   "faits": [
+    "F28"
+   ]
+  },
+  "parametresEau.pH": {
+   "valeur": "6.0 - 6.5 (dans la nature : pH relevé de 3.68 à 9.4 selon les biotopes)",
+   "faits": [
+    "F21",
+    "FB1",
+    "F16",
+    "F42",
+    "F52"
+   ]
+  },
+  "comportement.sociabilite": {
+   "valeur": "Poisson paisible mais timide, facilement dominé dans un aquarium communautaire général.",
+   "faits": [
+    "F33",
+    "F41",
+    "F9",
+    "R8"
+   ]
+  },
+  "comportement.tailleGroupe": {
+   "valeur": "À maintenir en groupe d'au moins 8 à 10 spécimens, idéalement plus.",
+   "faits": [
+    "F34",
+    "F9",
+    "R8"
+   ]
+  },
+  "amenagement": {
+   "valeur": "Aquarium densément planté avec des plantes à feuilles fines, quelques zones de couverture en surface et une filtration douce pour offrir des sites de ponte et des refuges.",
+   "faits": [
+    "F23",
+    "F29",
+    "F47",
+    "F5"
+   ]
+  },
+  "reproduction": {
+   "valeur": "Espèce ovipare qui pond des œufs adhésifs un par un ou par deux au milieu de la végétation fine près du fond sur plusieurs jours. Aucun soin parental n'est exercé ; les adultes consomment leurs propres œufs et alevins.",
+   "faits": [
+    "AA2",
+    "AA3",
+    "F18",
+    "F36",
+    "F54",
+    "F8"
+   ]
+  },
+  "parametresEau.temperature": {
+   "valeur": "23 - 30 °C (dans la nature : 25 - 30 °C)",
+   "faits": [
+    "R1",
+    "FB3"
+   ]
+  },
+  "parametresEau.gh": {
+   "valeur": "5 - 12 °dGH",
+   "faits": [
+    "R3",
+    "FB2"
+   ]
+  },
+  "caracteristiques.tailleAdulte": {
+   "valeur": "Jusqu'à 3,8 cm (longueur standard, sans la queue)",
+   "faits": [
+    "FB4"
+   ]
+  },
+  "alimentation": {
+   "valeur": "Microprédateur et omnivore, il se nourrit de zooplancton, phytoplancton, algues et petits invertébrés.",
+   "faits": [
+    "F6",
+    "F7",
+    "F17",
+    "F31",
+    "F53",
+    "AA4"
+   ]
   }
  },
- "attentes": 2,
- "etat": "attente",
- "etape": "senat",
+ "essaye_le": "2026-12-31",
+ "etat": "abandon",
+ "etape": "controleurs",
  "raisons": [
-  "Sénat : caracteristiques.esperanceDeVie : quorum non atteint (0 vote(s) valide(s) sur 3)",
-  "Sénat : caracteristiques.zoneDeNage : quorum non atteint (0 vote(s) valide(s) sur 3)",
-  "Sénat : parametresEau.volumeMinimum : quorum non atteint (0 vote(s) valide(s) sur 3)",
-  "Sénat : parametresEau.dimensionsBacMin : quorum non atteint (0 vote(s) valide(s) sur 3)",
-  "Sénat : comportement.cohabitation : quorum non atteint (1 vote(s) valide(s) sur 3)",
-  "Sénat : alimentation : quorum non atteint (0 vote(s) valide(s) sur 5)"
+  "LYNCÉE (Validateur) : I03 preuves.filtres : appui insuffisant (aquaristatlas.com (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants)",
+  "LYNCÉE (Validateur) : I04 preuves.alimentation : aucune source de rang A (santé, alimentation, réglementation)",
+  "ASCLÉPIOS : accroche (danger) Manipuler les œufs en les secouant vigoureusement ou en les mettant dans la poche peut blesser ou tuer les embryons."
  ]
 }
