@@ -24,10 +24,10 @@ import web  # noqa: E402
 CIBLES = {"temperature": "parametresEau.temperature", "ph": "parametresEau.pH", "gh": "parametresEau.gh", "volume": "parametresEau.volumeMinimum",
           "bac": "parametresEau.dimensionsBacMin", "taille": "caracteristiques.tailleAdulte", "longevite": "caracteristiques.esperanceDeVie",
           "groupe": "comportement.tailleGroupe", "difficulte": "niveauDifficulte", "regime": "alimentation", "social": "comportement.sociabilite",
-          "caractere": "comportement.sociabilite", "region": "origine.region"}
+          "caractere": "comportement.sociabilite", "region": "origine.region", "nom": "nom"}
 MOTS = {"temperature": "température {} °C", "ph": "pH {}", "gh": "dureté totale {} °dGH", "volume": "volume minimum : {} litres",
         "bac": "base du bac : {} cm", "taille": "taille maximale {} cm", "longevite": "espérance de vie : {} ans", "groupe": "groupe d'au moins {} individus",
-        "difficulte": "difficulté : {}", "regime": "régime alimentaire : {}", "social": "vie sociale : {}", "caractere": "caractère : {}", "region": "répartition d'origine : {}"}
+        "difficulte": "difficulté : {}", "regime": "régime alimentaire : {}", "social": "vie sociale : {}", "caractere": "caractère : {}", "region": "répartition d'origine : {}", "nom": "nom commun français : {}"}
 ETAT = {}
 n = sans.g
 
@@ -145,6 +145,17 @@ def ecrire_par_script(fiche, appuis, faits):
         t = texte(v)
         phrase = {"temperature": f"{t} °C", "ph": t, "gh": f"{t} °dGH", "volume": f"{t} litres", "bac": f"{t} cm", "taille": f"Jusqu'à {t} cm",
                   "longevite": ("Plus de " if plus_de(ids, faits) else "") + f"{t.replace(' - ', ' à ')} ans", "groupe": f"Au moins {t} individus", "difficulte": t}[c]
+        if R[c].get("nature"):
+            phrase += f" (dans la nature : {texte(R[c]['nature'])}{ {'temperature': ' °C', 'gh': ' °dGH'}.get(c, '')})"
+        if c == "taille":
+            sl = any(re.search(r"\d cm SL\b", f["extrait"]) for f in faits if f["id"] in ids)
+            if R[c].get("autres"):
+                phrase += f"{' sans la queue' if sl else ''} (FishBase) ; jusqu'à {texte(R[c]['autres'])} cm selon d'autres sources"
+            elif sl:
+                phrase += " (longueur sans la queue)"
+        if c == "groupe" and R[c].get("fishbase"):
+            a, b = R[c]["fishbase"], v
+            phrase = f"Au moins {a} individus (FishBase) ; d'autres sources en conseillent au moins {b}"
         cible = CIBLES[c]
         cf._poser(fiche, cible, phrase)
         appuis[:] = [a for a in appuis if a["champ"] != cible] + [{"champ": cible, "faits": ids}]
@@ -159,7 +170,7 @@ def choix(c):
     if not r:
         return None, []
     v = r["v"]
-    ids = [x["id"] for x in r["sources"] if x["champ"] == c and soutient(c, v, x["v"])]
+    ids = [x["id"] for x in r["sources"] if x["champ"] == c and (soutient(c, v, x["v"]) or c == "groupe" and x["v"] == r.get("fishbase") or c == "taille" and x["v"] == r.get("autres") or r.get("nature") and x["v"] == r["nature"])]
     directes = [x for x in r["sources"] if x["champ"] == c]
     if c == "volume" and not ids and directes:  # volume calculé depuis les dimensions : on garde le plus grand volume ÉCRIT par un site
         v = max(x["v"] for x in directes)
@@ -214,6 +225,9 @@ def rediger(espece, faits, modele, **k):
         if lieu:
             poser("origine.region", lieu, [f["id"]])
             break
+    noms = [f for f in faits if cf.cible_fait(f) == "nom"]
+    if noms:
+        poser("nom", noms[0]["valeur"].split(" : ", 1)[1], [noms[0]["id"]])
     zone = [x["id"] for x in (S.get("caracteristiques.zoneDeNage") or {}).get("idees", [])]
     appuis.append({"champ": "filtres", "faits": [i for i in dict.fromkeys(zone + du_programme("regime", "social")) if i in par_id]})
     appuis = [a for a in appuis if a["faits"]]

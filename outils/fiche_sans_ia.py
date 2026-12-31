@@ -3,6 +3,7 @@ Chaque valeur garde la phrase exacte et l'adresse d'où elle vient. Dans le dout
 import json, re, sys
 N = r"(\d+(?:[.,]\d+)?)"
 f = lambda x: float(x.replace(",", "."))
+maj = lambda s: s[:1].upper() + s[1:]
 g = lambda x: f"{x:g}".replace(".", ",")
 
 def lire(pages):
@@ -43,6 +44,7 @@ def lire(pages):
             if m := re.search(r"Difficulté d'élevage\s*(très facile|facile|modéré|difficile|très difficile)", t): a("difficulte", {"très facile": "Débutant", "facile": "Débutant", "modéré": "Intermédiaire"}.get(m[1], "Expert"), m, p, S)
             if m := re.search(r"Mode de reproduction\s*(ovipare[^\n]*|vivipare[^\n]*|ovovivipare[^\n]*)", t): a("reproduction", m[1].strip(), m, p, S)
             if m := re.search(r"Différences entre mâles et femelles\s*\n\s*([^\n]{15,260})", t): a("dimorphisme", True, m[1], p, S)
+            if (m := re.match(r"\s*([^\n]{4,60})\n\s*-?\s*([A-Z][a-z]+ [a-z]+)\s*\n", t)) and m[1].strip()[0].islower(): a("nom", maj(m[1].strip()), m, p, S)
             if m := re.search(r"Famille \| (\w+idae)", t): a("famille", m[1], m, p, S)
         elif "seriouslyfish" in u:
             S = "SeriouslyFish"
@@ -92,6 +94,7 @@ def regime(s):
 
 PAYS = dict(zip("South America|North America|Central America|Asia|Africa|Europe|Oceania|Eurasia|Brazil|Peru|Colombia|Venezuela|Ecuador|Bolivia|Paraguay|Uruguay|Argentina|Guyana|French Guiana|Suriname|Panama|Costa Rica|Nicaragua|Honduras|Guatemala|Belize|Mexico|USA|Cuba|Haiti|India|Pakistan|Nepal|Bangladesh|Sri Lanka|Bhutan|Myanmar|Thailand|Laos|Cambodia|Viet Nam|Vietnam|Malaysia|Singapore|Indonesia|Philippines|China|Japan|Taiwan|Korea|Borneo|Sumatra|Java|Australia|Papua New Guinea|New Guinea|Nigeria|Cameroon|Gabon|Democratic Republic of the Congo|Congo|Angola|Zambia|Tanzania|Malawi|Mozambique|Madagascar|Guinea|Sierra Leone|Liberia|Ghana|Togo|Benin|Senegal|Mali|Niger|Chad|Egypt|Kenya|Uganda|Burundi|Lake Tanganyika|Lake Malawi|Lake Victoria|Turkey|Syria|Iraq|Iran|Jordan|Israel|Afghanistan|Amazon|Orinoco|Negro|Paraguay River|Mekong|Chao Phraya".split("|"),
  "Amérique du Sud|Amérique du Nord|Amérique centrale|Asie|Afrique|Europe|Océanie|Eurasie|Brésil|Pérou|Colombie|Venezuela|Équateur|Bolivie|Paraguay|Uruguay|Argentine|Guyana|Guyane française|Suriname|Panama|Costa Rica|Nicaragua|Honduras|Guatemala|Belize|Mexique|États-Unis|Cuba|Haïti|Inde|Pakistan|Népal|Bangladesh|Sri Lanka|Bhoutan|Birmanie|Thaïlande|Laos|Cambodge|Vietnam|Vietnam|Malaisie|Singapour|Indonésie|Philippines|Chine|Japon|Taïwan|Corée|Bornéo|Sumatra|Java|Australie|Papouasie-Nouvelle-Guinée|Nouvelle-Guinée|Nigeria|Cameroun|Gabon|République démocratique du Congo|Congo|Angola|Zambie|Tanzanie|Malawi|Mozambique|Madagascar|Guinée|Sierra Leone|Liberia|Ghana|Togo|Bénin|Sénégal|Mali|Niger|Tchad|Égypte|Kenya|Ouganda|Burundi|lac Tanganyika|lac Malawi|lac Victoria|Turquie|Syrie|Irak|Iran|Jordanie|Israël|Afghanistan|Amazone|Orénoque|Rio Negro|fleuve Paraguay|Mékong|Chao Phraya".split("|")))
+PAYS |= {"upper Paraguay": "haut bassin du fleuve Paraguay", "Upper Paraguay": "haut bassin du fleuve Paraguay", "Paraguay basin": "fleuve Paraguay", "upper Amazon": "haute Amazone", "Upper Amazon": "haute Amazone", "Central Amazon": "Amazone centrale", "central Amazon": "Amazone centrale"}
 DOUTE = re.compile(r"vraisemblablement|douteu\w+|erron\w+|par erreur|à confirmer|non confirmé\w*|doubtful|erroneous\w*|unconfirmed|questionable|dubious|in error|misidentif\w+|mentionnée? par certaines", re.I)
 def lieux_douteux(pages):
     """Pays qu'une page dit douteux (« Sa présence au Suriname, encore mentionnée par certaines bases… ») : jamais écrits."""
@@ -122,7 +125,15 @@ def comparer(F):
         if not l: continue
         if any(x["v"][1] > x["v"][0] for x in l): l = [x for x in l if x["v"][1] > x["v"][0]]   # « pH 6 - 6 » : un seul relevé, pas une plage
         lo, hi = max(x["v"][0] for x in l), min(x["v"][1] for x in l)
-        if hi - lo >= LARGEUR[c]: garde(c, (lo, hi), l, "plage commune" if len({x["v"] for x in l}) > 1 else ""); continue
+        if hi - lo >= LARGEUR[c]:
+            # La plage la plus serrée ÉCRITE par une source (une plage calculée n'est attestée nulle part : démentie, essai n° 3) ;
+            # si ce n'est pas celle de FishBase, la plage naturelle de FishBase est écrite à côté.
+            v = min((x["v"] for x in l), key=lambda v: (round(v[1] - v[0], 2), [x["v"] for x in l].index(v)))
+            fb = [x["v"] for x in l if x["site"] == "FishBase"]
+            if c == "temperature" and v[1] - v[0] > 12: notes.append("temperature : plage trop large pour un conseil, case vide"); continue
+            garde(c, v, l, "la plus serrée des plages écrites" if len({x["v"] for x in l}) > 1 else "")
+            if fb and fb[0] != v: R[c]["nature"] = fb[0]
+            continue
         fiable = [x for x in l if x["site"] == "FishBase"]
         if c == "temperature" and hi < lo - 2: notes.append("temperature : sources trop éloignées, case vide")
         elif len(l) > 1 and fiable and fiable[0]["v"][1] - fiable[0]["v"][0] >= LARGEUR[c] / 2: garde(c, fiable[0]["v"], fiable, "source la plus fiable (les autres diffèrent)")
@@ -136,8 +147,10 @@ def comparer(F):
         fb = [x["v"] for x in l if x["site"] == "FishBase"]
         if fb and v > 2.2 * fb[0]: v = fb[0]; notes.append("taille : une source très éloignée de FishBase est écartée")
         elif min(x["v"] for x in l) < v * .7: notes.append("taille : les sources diffèrent, la plus grande est gardée")
-        garde("taille", v, l, "maximum")
-    T = R.get("taille", {}).get("v", 0)
+        garde("taille", fb[0] if fb else v, l, "source du meilleur rang" if fb else "maximum")
+        if fb and v > 1.1 * fb[0]: R["taille"]["autres"] = v
+        T = v   # les contrôles de bon sens (volume, groupe) gardent la plus grande taille
+    else: T = 0
     # FishBase donne souvent « 5 individus, 60 cm » par défaut : jamais seul pour un poisson de plus de 8 cm
     l = [x for x in par("groupe") if x["site"] != "FishBase"] or [x for x in par("groupe") if T and T <= 8]
     soc = {x["v"] for x in par("social")}
@@ -145,7 +158,10 @@ def comparer(F):
         v = max(x["v"] for x in l)
         if v <= 2 and "banc" in soc: notes.append("groupe : chiffre trop petit pour un poisson de banc, case vide")
         elif v >= 5 and "seul" in soc: notes.append("groupe : sources en désaccord (seul / groupe), case vide")
-        else: garde("groupe", v, l, "la plus exigeante")
+        else:
+            garde("groupe", v, l, "la plus exigeante")
+            fb = [x for x in par("groupe") if x["site"] == "FishBase" and x["v"] != v]
+            if fb: R["groupe"]["fishbase"] = fb[0]["v"]; R["groupe"]["sources"] = l + fb
     v, src = 0, []
     for x in par("volume"): v = max(v, x["v"]); src.append(x)
     for x in par("bac"):

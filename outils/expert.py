@@ -180,6 +180,7 @@ def lire(pages):
             if generique(s): continue
             avant, frai, nature, bac = len(F), bool(FRAI.search(s)), bool(NATURE.search(s)), bool(BAC.search(s))
             props = [x for x in COUPE.split(s) if x and len(x) > 3]
+            if soin and re.search(r"(?:aquatic )?plants?\b[^.]{0,30}\b(?:not a feature|are absent|not (?:usually |normally )?found|not (?:necessary|needed|essential|required))|(?:no|without|few) aquatic plants|plantes?[^.]{0,30}(?:absentes?|pas nécessaires?)", s, I): a("decor", "sans plantes", s, u)
             if soin and bac and not frai:
                 for c, (r, _) in DECOR.items():
                     for q in props:
@@ -296,6 +297,7 @@ def raisonner(F, R=None, famille_zone=None):
     if famille_zone: S["_zone"] = famille_zone if "_zone" not in S else S["_zone"]
     # Décor
     d = compter("decor")
+    if d.pop("sans plantes", None): d.pop("plantes", None)   # une source dit que l'espèce vit sans plantes : on ne les conseille pas
     if "courant faible" in d and "eau brassée" in d: d.pop("courant faible" if len(d["eau brassée"]) > len(d["courant faible"]) else "eau brassée")
     if d:
         ordre = [c for c in DECOR if c in d and c not in ("couvercle",)][:6]
