@@ -159,14 +159,8 @@
  "preuves_ia": [
   {
    "sujet": "information démentie par ses sources",
-   "detail": "comportement.sociabilite : Les extraits indiquent que l'espèce n'est pas particulièrement agressive, seulement que les mâles peuvent rivaliser et devenir territoriaux, ce qui contredit l'affirmation \"très agressif\" du rédacteur.",
-   "cible": "ameca-splendens",
-   "gravite": "mineure"
-  },
-  {
-   "sujet": "information démentie par ses sources",
-   "detail": "niveauDifficulte : L'extrait indique que la reproduction en aquarium ne présente pas de difficultés particulières, ce qui correspond à un niveau « Débutant » ou « Facile », alors que la valeur indique « Intermédiaire », contradiction avec la source de rang B la plus fi",
-   "cible": "ameca-splendens",
+   "detail": "comportement.cohabitation : Les extraits indiquent que les mâles d'Ancistrus sont compétitifs et territoriaux, ce qui contredit l'affirmation d'une excellente cohabitation avec la plupart des espèces paisibles.",
+   "cible": "ancistrus-sp",
    "gravite": "mineure"
   }
  ]

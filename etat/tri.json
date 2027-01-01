@@ -94,5 +94,29 @@
   "raisons": [
    "1 photo(s) libre(s) trouvée(s), il en faut 3"
   ]
+ },
+ "pelvicachromis-taeniatus": {
+  "nom": "Pelvicachromis taeniatus",
+  "date": "2027-01-01",
+  "etat": "refus",
+  "raisons": [
+   "0 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "sphaerichthys-osphromenoides": {
+  "nom": "Sphaerichthys osphromenoides",
+  "date": "2027-01-01",
+  "etat": "refus",
+  "raisons": [
+   "2 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "betta-albimarginata": {
+  "nom": "Betta albimarginata",
+  "date": "2027-01-01",
+  "etat": "refus",
+  "raisons": [
+   "2 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
  }
 }

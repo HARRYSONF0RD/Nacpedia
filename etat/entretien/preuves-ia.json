@@ -28,5 +28,16 @@
     "raison": "L'extrait indique que la reproduction en aquarium ne présente pas de difficultés particulières, ce qui correspond à un niveau « Débutant » ou « Facile », alors que la valeur indique « Intermédiaire », contradiction avec la source de rang B la plus fi"
    }
   ]
+ },
+ "ancistrus-sp": {
+  "vu_le": "2027-01-01",
+  "champs": 4,
+  "pages": 2,
+  "dementis": [
+   {
+    "champ": "comportement.cohabitation",
+    "raison": "Les extraits indiquent que les mâles d'Ancistrus sont compétitifs et territoriaux, ce qui contredit l'affirmation d'une excellente cohabitation avec la plupart des espèces paisibles."
+   }
+  ]
  }
 }

@@ -295,5 +295,14 @@
   "nom": "Pseudomugil gertrudae",
   "etat": "abandon",
   "etape": "controleurs"
+ },
+ {
+  "semaine": [
+   2026,
+   53
+  ],
+  "nom": "Hypseleotris compressa",
+  "etat": "abandon",
+  "etape": "controleurs"
  }
 ]

@@ -223,5 +223,80 @@
   "vu_le": "2026-12-31",
   "statut": "ACCEPTED",
   "accepte": "Boraras maculatus"
+ },
+ "Botia almorhae": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Botia almorhae"
+ },
+ "Botia striata": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Botia striata"
+ },
+ "Cabomba caroliniana": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Cabomba caroliniana"
+ },
+ "Cabomba furcata": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Cabomba furcata"
+ },
+ "Callitriche stagnalis": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Callitriche stagnalis"
+ },
+ "Cambarellus patzcuarensis": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Cambarellus patzcuarensis"
+ },
+ "Cambarellus shufeldtii": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Cambarellus shufeldtii"
+ },
+ "Carassius auratus": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Carassius auratus"
+ },
+ "Cardisoma armatum": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Cardisoma armatum"
+ },
+ "Caridina cantonensis": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Caridina cantonensis"
+ },
+ "Caridina multidentata": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Caridina multidentata"
+ },
+ "Carinotetraodon travancoricus": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Carinotetraodon travancoricus"
+ },
+ "Carnegiella strigata": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Carnegiella strigata"
+ },
+ "Ceratophrys cranwelli": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Ceratophrys cranwelli"
+ },
+ "Ceratophyllum demersum": {
+  "vu_le": "2027-01-01",
+  "statut": "ACCEPTED",
+  "accepte": "Ceratophyllum demersum"
  }
 }

@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31T09:26:07+00:00",
- "jour": "jeudi",
+ "date": "2027-01-01T09:46:19+00:00",
+ "jour": "vendredi",
  "mode": "reel",
  "taches": [
   {
@@ -12,12 +12,16 @@
    "resultat": "11 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
   },
   {
+   "tache": "Chaîne du code",
+   "resultat": "outils/chaine_code.py ne propose pas encore de tâche de nuit"
+  },
+  {
    "tache": "La forge des outils",
    "resultat": "rien à faire : tous les sites utiles ont leurs outils"
   },
   {
    "tache": "Chaîne d'une fiche",
-   "resultat": "Pseudomugil gertrudae : abandon (controleurs)"
+   "resultat": "Hypseleotris compressa : abandon (controleurs)"
   },
   {
    "tache": "Publication en bêta (IRIS)",
@@ -25,8 +29,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 62,
- "jetons": 154053,
+ "requetes": 74,
+ "jetons": 221408,
  "budget": 160,
- "minutes": 44.1
+ "minutes": 50.7
 }

@@ -148,5 +148,55 @@
   "vu_le": "2026-12-31",
   "champs": 1,
   "pages": 5
+ },
+ "cardisoma-armatum": {
+  "vu_le": "2027-01-01",
+  "champs": 0,
+  "pages": 5
+ },
+ "caridina-cantonensis": {
+  "vu_le": "2027-01-01",
+  "champs": 0,
+  "pages": 3
+ },
+ "caridina-multidentata": {
+  "vu_le": "2027-01-01",
+  "champs": 3,
+  "pages": 4
+ },
+ "carinotetraodon-travancoricus": {
+  "vu_le": "2027-01-01",
+  "champs": 1,
+  "pages": 6
+ },
+ "carnegiella-strigata": {
+  "vu_le": "2027-01-01",
+  "champs": 4,
+  "pages": 5
+ },
+ "cherax-destructor": {
+  "vu_le": "2027-01-01",
+  "champs": 0,
+  "pages": 4
+ },
+ "cherax-pulcher": {
+  "vu_le": "2027-01-01",
+  "champs": 0,
+  "pages": 4
+ },
+ "cherax-quadricarinatus": {
+  "vu_le": "2027-01-01",
+  "champs": 0,
+  "pages": 3
+ },
+ "chromobotia-macracanthus": {
+  "vu_le": "2027-01-01",
+  "champs": 2,
+  "pages": 5
+ },
+ "cipangopaludina-chinensis": {
+  "vu_le": "2027-01-01",
+  "champs": 0,
+  "pages": 4
  }
 }
