@@ -1,22 +1,39 @@
 {
- "mis_a_jour": "2026-12-31",
+ "mis_a_jour": "2027-01-01",
  "gouvernement": {
-  "derniere_nuit_reussie": "2026-12-31T09:26:07+00:00",
+  "derniere_nuit_reussie": "2027-01-01T09:46:19+00:00",
   "derniere_fiche": {
    "nom": "Badis badis",
    "date": "2026-12-28T20:14:28+00:00"
   },
   "blocages": [
-   "Dernière fiche tentée, pas encore publiable : Pseudomugil gertrudae : abandon (controleurs)",
+   "Dernière fiche tentée, pas encore publiable : Hypseleotris compressa : abandon (controleurs)",
    "4 alerte(s) grave(s) trouvée(s) par l'entretien."
   ],
   "taches": {
    "a_jour": 26,
    "total": 26,
-   "alertes": 19
+   "alertes": 18
   }
  },
  "nuits": [
+  {
+   "date": "2027-01-01",
+   "jour": "vendredi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 74,
+   "budget": 160,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Tâches obligatoires et réactions : 11 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)",
+    "Chaîne du code : outils/chaine_code.py ne propose pas encore de tâche de nuit",
+    "La forge des outils : rien à faire : tous les sites utiles ont leurs outils",
+    "Chaîne d'une fiche : Hypseleotris compressa : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
   {
    "date": "2026-12-31",
    "jour": "jeudi",
