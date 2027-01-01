@@ -52,23 +52,28 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/crustacea/caridina-multidentata"
+        "lien": "https://www.fishipedia.fr/crustacea/caridina-multidentata",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Caridina_multidentata"
+        "lien": "https://fr.wikipedia.org/wiki/Caridina_multidentata",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (en anglais)",
-        "lien": "https://en.wikipedia.org/wiki/Caridina_multidentata"
+        "lien": "https://en.wikipedia.org/wiki/Caridina_multidentata",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Amanogarnele"
+        "lien": "https://de.wikipedia.org/wiki/Amanogarnele",
+        "id": "src-4"
       },
       {
         "nomSite": "Aquaportail",
-        "lien": "https://www.aquaportail.com/fiche-invertebre-255-caridina-multidentata.html"
+        "lien": "https://www.aquaportail.com/fiche-invertebre-255-caridina-multidentata.html",
+        "id": "src-5"
       }
     ]
   },
@@ -94,5 +99,16 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ],
+    "parametresEau.temperature": [
+      "src-1"
+    ],
+    "parametresEau.gh": [
+      "src-1"
+    ]
   }
 }

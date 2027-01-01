@@ -57,55 +57,68 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Carinotetraodon_travancoricus"
+        "lien": "https://fr.wikipedia.org/wiki/Carinotetraodon_travancoricus",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Dwarf_pufferfish"
+        "lien": "https://en.wikipedia.org/wiki/Dwarf_pufferfish",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Zwerg-Kugelfisch"
+        "lien": "https://de.wikipedia.org/wiki/Zwerg-Kugelfisch",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Carinotetraodon_travancoricus"
+        "lien": "https://es.wikipedia.org/wiki/Carinotetraodon_travancoricus",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Carinotetraodon_travancoricus"
+        "lien": "https://nl.wikipedia.org/wiki/Carinotetraodon_travancoricus",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Carinotetraodon_travancoricus"
+        "lien": "https://species.wikimedia.org/wiki/Carinotetraodon_travancoricus",
+        "id": "src-6"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2407801"
+        "lien": "https://www.gbif.org/species/2407801",
+        "id": "src-7"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/96797"
+        "lien": "https://www.inaturalist.org/taxa/96797",
+        "id": "src-8"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=646287"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=646287",
+        "id": "src-9"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/RDRH"
+        "lien": "https://www.catalogueoflife.org/data/taxon/RDRH",
+        "id": "src-10"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/carinotetraodon-travancoricus/"
+        "lien": "https://www.seriouslyfish.com/species/carinotetraodon-travancoricus/",
+        "id": "src-11"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Carinotetraodon-travancoricus.html"
+        "lien": "https://www.fishbase.se/summary/Carinotetraodon-travancoricus.html",
+        "id": "src-12"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014801"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1014801",
+        "id": "src-13"
       }
     ]
   },
@@ -124,5 +137,10 @@
       "licence": "CC BY-SA 3.0",
       "lien": "https://commons.wikimedia.org/wiki/File:Dwarf_Freshwater_Puffer_Fish_2.jpg"
     }
+  },
+  "preuves": {
+    "parametresEau.temperature": [
+      "src-12"
+    ]
   }
 }

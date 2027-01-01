@@ -50,15 +50,18 @@
     "informations": [
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Ancistrus"
+        "lien": "https://fr.wikipedia.org/wiki/Ancistrus",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Ancistrus"
+        "lien": "https://en.wikipedia.org/wiki/Ancistrus",
+        "id": "src-2"
       },
       {
         "nomSite": "ScotCat (Ancistrus cf. cirrhosus, l'Ancistrus commun du commerce)",
-        "lien": "https://www.scotcat.com/loricariidae/ancistrus_cf_cirrhosus.htm"
+        "lien": "https://www.scotcat.com/loricariidae/ancistrus_cf_cirrhosus.htm",
+        "id": "src-3"
       }
     ]
   },
@@ -84,5 +87,19 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "caracteristiques.tailleAdulte": [
+      "src-1"
+    ],
+    "caracteristiques.dimorphismeSexuel": [
+      "src-2"
+    ],
+    "parametresEau.temperature": [
+      "src-2"
+    ],
+    "niveauDifficulte": [
+      "src-2"
+    ]
   }
 }

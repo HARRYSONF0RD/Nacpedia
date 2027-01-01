@@ -49,27 +49,33 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/chromobotia-macracanthus"
+        "lien": "https://www.fishipedia.fr/fr/poissons/chromobotia-macracanthus",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://seriouslyfish.com/species/chromobotia-macracanthus"
+        "lien": "https://seriouslyfish.com/species/chromobotia-macracanthus",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Chromobotia_macracanthus"
+        "lien": "https://fr.wikipedia.org/wiki/Chromobotia_macracanthus",
+        "id": "src-3"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Chromobotia-macracanthus.html"
+        "lien": "https://www.fishbase.se/summary/Chromobotia-macracanthus.html",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Clown_loach"
+        "lien": "https://en.wikipedia.org/wiki/Clown_loach",
+        "id": "src-5"
       },
       {
         "nomSite": "Aquaportail",
-        "lien": "https://www.aquaportail.com/fiche-poisson-163-chromobotia-macracanthus.html"
+        "lien": "https://www.aquaportail.com/fiche-poisson-163-chromobotia-macracanthus.html",
+        "id": "src-6"
       }
     ]
   },
@@ -95,5 +101,14 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.gh": [
+      "src-4",
+      "src-1"
+    ],
+    "parametresEau.temperature": [
+      "src-4"
+    ]
   }
 }
