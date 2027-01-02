@@ -1,40 +1,43 @@
 {
- "mis_a_jour": "2027-01-01",
+ "mis_a_jour": "2027-01-02",
  "agents": [
   {
    "nom": "CALLIOPE",
    "role": "Idées et nouveaux projets",
    "groupe": "Décider",
-   "taches": 6,
-   "reussies": 6,
+   "taches": 9,
+   "reussies": 9,
    "moteurs": [
-    "gemini"
+    "gemini",
+    "gemini-31-lite"
    ],
-   "derniere": "2026-12-28",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
    "nom": "CLIO",
    "role": "Analyste",
    "groupe": "Décider",
-   "taches": 12,
-   "reussies": 10,
+   "taches": 18,
+   "reussies": 13,
    "moteurs": [
     "gemini",
-    "gemini-36-flash",
     "gemini-38-flash",
     "cf-mistral",
-    "cf-gpt-oss"
+    "gemini-36-flash",
+    "cf-gpt-oss",
+    "groq",
+    "cf-qwen"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
    "nom": "MOMOS",
    "role": "Avocat du diable",
    "groupe": "Décider",
-   "taches": 38,
-   "reussies": 31,
+   "taches": 45,
+   "reussies": 34,
    "moteurs": [
     "gemini",
     "cf-glm",
@@ -42,9 +45,10 @@
     "gemini-31-lite",
     "groq",
     "cf-gpt-oss",
-    "cf-qwen"
+    "cf-qwen",
+    "gemini-38-flash"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": [
     {
      "date": "2026-12-13",
@@ -202,15 +206,15 @@
    "nom": "MÉTIS",
    "role": "Stratège",
    "groupe": "Décider",
-   "taches": 8,
-   "reussies": 6,
+   "taches": 14,
+   "reussies": 9,
    "moteurs": [
     "gemini",
     "cf-gpt-oss",
     "gemini-36-flash",
     "cf-mistral"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
@@ -247,14 +251,14 @@
    "nom": "ZEUS",
    "role": "Président",
    "groupe": "Décider",
-   "taches": 5,
-   "reussies": 5,
+   "taches": 6,
+   "reussies": 6,
    "moteurs": [
     "gemini",
     "gemini-38-flash",
     "cf-gpt-oss"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
@@ -277,8 +281,8 @@
    "nom": "ARIANE",
    "role": "Extractrice de faits",
    "groupe": "Chercher",
-   "taches": 310,
-   "reussies": 296,
+   "taches": 314,
+   "reussies": 300,
    "moteurs": [
     "gemini",
     "cf-qwen",
@@ -290,7 +294,7 @@
     "workers-ai",
     "cf-glm"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
@@ -461,8 +465,8 @@
    "nom": "CADMOS",
    "role": "Rédacteur",
    "groupe": "Écrire",
-   "taches": 66,
-   "reussies": 63,
+   "taches": 70,
+   "reussies": 67,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
@@ -471,7 +475,7 @@
     "cf-glm",
     "gemini-38-flash"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
@@ -492,8 +496,8 @@
    "nom": "ÉCHO",
    "role": "Traductrice-vérificatrice",
    "groupe": "Écrire",
-   "taches": 159,
-   "reussies": 156,
+   "taches": 160,
+   "reussies": 157,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -502,15 +506,15 @@
     "cf-gpt-oss",
     "gemini-31-lite"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
    "nom": "ALÉTHEIA",
    "role": "Vérificatrice",
    "groupe": "Contrôler",
-   "taches": 333,
-   "reussies": 280,
+   "taches": 364,
+   "reussies": 311,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -520,8 +524,13 @@
     "openrouter-nemotron",
     "cf-qwen"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": [
+    {
+     "date": "2027-01-02",
+     "type": "refus",
+     "texte": "A refusé la fiche « Hypseleotris compressa » : 4 point(s) à corriger."
+    },
     {
      "date": "2026-12-13",
      "type": "vote",
@@ -666,11 +675,6 @@
      "date": "2026-12-13",
      "type": "vote",
      "texte": "Note la source flowgrow.de : rang B (issue : notée, rang retenu B). Raison : Flowgrow fournit des fiches botaniques détaillées sur les plantes d'aquarium avec des informations morphologiques et de maintenance précises, soutenues par une longue existence depuis 2006."
-    },
-    {
-     "date": "2026-12-13",
-     "type": "vote",
-     "texte": "Note la source tropica.com : rang B (issue : notée, rang retenu B). Raison : Tropica Aquarium Plants est un producteur historique reconnu qui fournit des fiches botaniques détaillées et cohérentes pour les plantes d'aquarium, avec des informations précises sur la culture."
     }
    ]
   },
@@ -678,8 +682,8 @@
    "nom": "ASCLÉPIOS",
    "role": "Gardien",
    "groupe": "Contrôler",
-   "taches": 88,
-   "reussies": 87,
+   "taches": 96,
+   "reussies": 95,
    "moteurs": [
     "groq",
     "workers-ai",
@@ -687,7 +691,7 @@
     "cf-gpt-oss",
     "gemini"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": [
     {
      "date": "2026-12-31",
@@ -845,8 +849,8 @@
    "nom": "LYNCÉE",
    "role": "Détecteur",
    "groupe": "Contrôler",
-   "taches": 90,
-   "reussies": 89,
+   "taches": 98,
+   "reussies": 97,
    "moteurs": [
     "groq",
     "gemini",
@@ -854,12 +858,12 @@
     "cf-gpt-oss",
     "cf-glm"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": [
     {
-     "date": "2027-01-01",
+     "date": "2027-01-02",
      "type": "refus",
-     "texte": "A refusé la fiche « Hypseleotris compressa » : 1 point(s) à corriger."
+     "texte": "A refusé la fiche « Hypseleotris compressa » : 2 point(s) à corriger."
     },
     {
      "date": "2026-12-31",
@@ -928,24 +932,25 @@
    "nom": "ARTEMIS",
    "role": "Experte terrestre",
    "groupe": "Conseil GAIA",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
     "cf-gpt-oss"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
    "nom": "DEMETER",
    "role": "Experte des plantes",
    "groupe": "Conseil GAIA",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
-    "cf-gpt-oss"
+    "cf-gpt-oss",
+    "workers-ai"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
@@ -1113,28 +1118,30 @@
    "nom": "POSEIDON",
    "role": "Expert aquatique",
    "groupe": "Conseil GAIA",
-   "taches": 1,
-   "reussies": 1,
+   "taches": 2,
+   "reussies": 2,
    "moteurs": [
-    "cf-gpt-oss"
+    "cf-gpt-oss",
+    "gemini"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
    "nom": "HERMÈS",
    "role": "Chargé de communication",
    "groupe": "Communiquer",
-   "taches": 14,
+   "taches": 18,
    "reussies": 10,
    "moteurs": [
     "gemini",
     "gemini-31-lite",
     "cf-mistral",
     "gemini-36-flash",
-    "cf-gpt-oss"
+    "cf-gpt-oss",
+    "gemini-38-flash"
    ],
-   "derniere": "2026-12-29",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
@@ -1165,42 +1172,42 @@
    "nom": "SÉNATEUR 1",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 42,
-   "reussies": 22,
+   "taches": 44,
+   "reussies": 24,
    "moteurs": [
     "cf-gpt-oss",
     "groq",
     "gemini"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 2",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 29,
-   "reussies": 20,
+   "taches": 31,
+   "reussies": 22,
    "moteurs": [
     "workers-ai",
     "cf-glm",
     "cf-gpt-oss"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {
    "nom": "SÉNATEUR 3",
    "role": "senateur",
    "groupe": "Autres",
-   "taches": 21,
-   "reussies": 20,
+   "taches": 23,
+   "reussies": 22,
    "moteurs": [
     "cf-glm",
     "cf-qwen",
     "cf-mistral"
    ],
-   "derniere": "2027-01-01",
+   "derniere": "2027-01-02",
    "actions": []
   },
   {

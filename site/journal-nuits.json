@@ -1,7 +1,7 @@
 {
- "mis_a_jour": "2027-01-01",
+ "mis_a_jour": "2027-01-02",
  "gouvernement": {
-  "derniere_nuit_reussie": "2027-01-01T09:46:19+00:00",
+  "derniere_nuit_reussie": "2027-01-02T09:08:24+00:00",
   "derniere_fiche": {
    "nom": "Badis badis",
    "date": "2026-12-28T20:14:28+00:00"
@@ -13,10 +13,29 @@
   "taches": {
    "a_jour": 26,
    "total": 26,
-   "alertes": 18
+   "alertes": 19
   }
  },
  "nuits": [
+  {
+   "date": "2027-01-02",
+   "jour": "samedi",
+   "programme": null,
+   "essai": false,
+   "etat": "terminée",
+   "requetes": 115,
+   "budget": 160,
+   "lignes": [
+    "Agents suspendus (diagnostic de HADES, examen de retour) : aucun agent suspendu à examiner",
+    "Tâches obligatoires et réactions : 11 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)",
+    "Conseil de décision : séance tenue : 4 idée(s) retenue(s)",
+    "Effectif : compétences, tâches, agents : 25 agents sur 30 ; eff-1 : rejeté",
+    "Cohérence des propos (LYNCÉE) : 15 cas repérés, 3 examinés par LYNCÉE, 0 contradiction(s) confirmée(s), 3 écartée(s)",
+    "La forge des outils : rien à faire : tous les sites utiles ont leurs outils",
+    "Chaîne d'une fiche : Hypseleotris compressa : abandon (controleurs)",
+    "Publication en bêta (IRIS) : aucun brouillon prêt à publier"
+   ]
+  },
   {
    "date": "2027-01-01",
    "jour": "vendredi",
