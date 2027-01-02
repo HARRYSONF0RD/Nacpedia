@@ -39,5 +39,20 @@
     "raison": "Les extraits indiquent que les mâles d'Ancistrus sont compétitifs et territoriaux, ce qui contredit l'affirmation d'une excellente cohabitation avec la plupart des espèces paisibles."
    }
   ]
+ },
+ "andinoacara-pulcher": {
+  "vu_le": "2027-01-02",
+  "champs": 2,
+  "pages": 4,
+  "dementis": [
+   {
+    "champ": "caracteristiques.tailleAdulte",
+    "raison": "Un extrait indique que le Blue acara atteint environ 16 cm, contredisant la valeur \"Jusqu'à 15 cm (SL)\"."
+   },
+   {
+    "champ": "parametresEau.temperature",
+    "raison": "Les extraits indiquent des températures comprises entre 18 °C et 23 °C (ou 18 °C à 26 °C), aucune source ne mentionne 28 °C, la valeur proposée dépasse les bornes documentées."
+   }
+  ]
  }
 }

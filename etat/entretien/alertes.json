@@ -25,7 +25,14 @@
    "gravite": "mineure"
   }
  ],
- "noms": [],
+ "noms": [
+  {
+   "sujet": "nom scientifique à examiner",
+   "detail": "Chloebia gouldiae : GBIF préfère Erythrura gouldiae",
+   "cible": "chloebia-gouldiae",
+   "gravite": "info"
+  }
+ ],
  "cites": [],
  "preuves_script": [],
  "recettes_en_direct": [],
@@ -159,8 +166,14 @@
  "preuves_ia": [
   {
    "sujet": "information démentie par ses sources",
-   "detail": "comportement.cohabitation : Les extraits indiquent que les mâles d'Ancistrus sont compétitifs et territoriaux, ce qui contredit l'affirmation d'une excellente cohabitation avec la plupart des espèces paisibles.",
-   "cible": "ancistrus-sp",
+   "detail": "caracteristiques.tailleAdulte : Un extrait indique que le Blue acara atteint environ 16 cm, contredisant la valeur \"Jusqu'à 15 cm (SL)\".",
+   "cible": "andinoacara-pulcher",
+   "gravite": "mineure"
+  },
+  {
+   "sujet": "information démentie par ses sources",
+   "detail": "parametresEau.temperature : Les extraits indiquent des températures comprises entre 18 °C et 23 °C (ou 18 °C à 26 °C), aucune source ne mentionne 28 °C, la valeur proposée dépasse les bornes documentées.",
+   "cible": "andinoacara-pulcher",
    "gravite": "mineure"
   }
  ]

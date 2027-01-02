@@ -2,10 +2,6 @@
  "espece": "Hypseleotris compressa",
  "fichier": "poisson",
  "etapes": {
-  "ARGOS": {
-   "moteur": "gemini",
-   "changements": []
-  },
   "pages": {
    "lues": [
     "https://www.aquaristatlas.com/gobies/hypseleotris-compressa/",
@@ -16,20 +12,7 @@
     "https://en.wikipedia.org/wiki/Hypseleotris_compressa",
     "https://animaldiversity.org/accounts/Hypseleotris_compressa/"
    ],
-   "illisibles": [
-    {
-     "url": "https://www.gbif.org/species/2386343",
-     "erreur": "robots.txt interdit la lecture : https://www.gbif.org/species/2386343"
-    },
-    {
-     "url": "https://www.iucnredlist.org/species/68001166/129047089",
-     "erreur": "HTTP 403 : https://www.iucnredlist.org/species/68001166/129047089"
-    },
-    {
-     "url": "https://de.wikipedia.org/wiki/Hypseleotris_compressa",
-     "erreur": "HTTP 404 : https://de.wikipedia.org/wiki/Hypseleotris_compressa"
-    }
-   ],
+   "illisibles": [],
    "ids": {
     "p3": "https://www.aquaristatlas.com/gobies/hypseleotris-compressa/",
     "p4": "https://www.fishbase.se/summary/Hypseleotris-compressa.html",
@@ -40,55 +23,39 @@
     "p10": "https://animaldiversity.org/accounts/Hypseleotris_compressa/"
    }
   },
-  "ARIANE": {
-   "moteur": "gemini",
-   "acceptes": 63,
-   "rejetes": []
+  "reprise": {
+   "champs_gardes": [
+    "origine.region",
+    "caracteristiques.zoneDeNage",
+    "caracteristiques.dimorphismeSexuel",
+    "parametresEau.dimensionsBacMin",
+    "parametresEau.pH",
+    "parametresEau.gh",
+    "comportement.sociabilite",
+    "comportement.tailleGroupe",
+    "amenagement",
+    "parametresEau.temperature",
+    "caracteristiques.tailleAdulte"
+   ],
+   "redaction_gardee": false
   },
-  "ÉCHO": {
-   "moteur": "groq",
-   "corriges": 30,
-   "rejetes": [],
-   "valeurs_rendues_a_l_extrait": [
-    {
-     "id": "F23",
-     "avant": "The male sets up a territory on the bottom and entices the female to deposit up to 3,000 eggs on rocks, logs or plants."
-    },
-    {
-     "id": "F39",
-     "avant": "modéré"
-    },
-    {
-     "id": "F42",
-     "avant": "ovipare qui pond sur substrat découvert"
-    },
-    {
-     "id": "F62",
-     "avant": "After spawning with the male, the female fish lays rows of about 3,000 adhesive-coated eggs, each of which are about .32 mm long."
-    }
-   ]
-  },
-  "conversions": [
-   "F10 : 20–30 gallons → 76 - 114 litres US ou plus"
-  ],
   "CADMOS": {
    "moteur": "gemini",
-   "manques": [],
+   "manques": [
+    "parametresEau.kh",
+    "comportement.cohabitation"
+   ],
    "tri": {
-    "classes": 77,
-    "ajouts": [
-     "comportement : F51",
-     "comportement : F58"
-    ],
-    "contraires": {
-     "parametresEau.volumeMinimum": [
-      "FP2"
-     ]
-    }
+    "classes": 81,
+    "ajouts": [],
+    "contraires": {}
    },
-   "essais": 2,
+   "essais": 1,
    "fiche_brute": {
+    "nom": "Goujon impérial",
     "nomScientifique": "Hypseleotris compressa",
+    "famille": "Eleotridae",
+    "genre": "Hypseleotris",
     "niveauDifficulte": "Intermédiaire",
     "filtres": [
      "Couple",
@@ -96,31 +63,33 @@
      "Omnivore"
     ],
     "origine": {
-     "region": "Australie et sud de la Nouvelle-Guinée",
-     "biotope": "Rivières et habitats côtiers d'eau douce et saumâtre"
+     "region": "Océanie : nord et est de l'Australie et sud de la Nouvelle-Guinée",
+     "biotope": "Rivières, des parties basses jusqu'en amont, dans des habitats d'eau douce et saumâtre, en eau courante ou stagnante parmi la végétation aquatique ou les branches d'arbres submergées."
     },
     "caracteristiques": {
-     "tailleAdulte": "Jusqu'à 12 cm de long (longueur standard)",
+     "tailleAdulte": "Jusqu'à 12 cm de long (taille moyenne de 7 cm)",
      "esperanceDeVie": "8 ans",
-     "zoneDeNage": "Parties basses et fond de l'aquarium",
-     "dimorphismeSexuel": "Les mâles reproducteurs présentent un corps brun doré, un ventre rouge-orange, des nageoires dorsale et anale rayées de bleu-blanc, noir et rouge, ainsi qu'une légère bosse sur la tête. Les femelles et immatures sont brunâtres ou jaune-tan avec des écailles aux bords sombres formant un motif en filet et des nageoires transparentes."
+     "zoneDeNage": "Fond",
+     "dimorphismeSexuel": "Les mâles reproducteurs présentent un corps brun doré, un ventre rouge-orange, des nageoires dorsale et anale ornées de bandes bleu-blanc, noires et rouges, une légère bosse sur la tête et une papille urogénitale à bord lisse. Les femelles et les immatures sont plus ternes, de couleur brunâtre ou jaune-tan avec des bords d'écailles sombres formant un motif en filet, des nageoires transparentes et une papille bordée de petits lobes. Le mâle est plus grand que la femelle."
     },
     "parametresEau": {
-     "volumeMinimum": "76 - 114 litres ou plus",
+     "volumeMinimum": "200 litres",
      "dimensionsBacMin": "Dimensions de base minimales de 80 × 30 cm",
      "temperature": "En aquarium : 15 - 35 °C (dans la nature : 10 - 30 °C)",
      "pH": "5.0 - 9.1",
-     "gh": "6 - 16"
+     "gh": "6 - 16",
+     "kh": "Non précisé"
     },
     "comportement": {
-     "sociabilite": "Peu agressif ; à maintenir de préférence en couple",
-     "tailleGroupe": "En couple"
+     "sociabilite": "Peu agressif ; à maintenir de préférence en couple.",
+     "tailleGroupe": "Couple",
+     "cohabitation": "Non précisé"
     },
-    "amenagement": "Aquarium planté avec un fond sablonneux, des branches submergées, des racines et des roches offrant de nombreuses cachettes et des lignes de vue interrompues. Le bac doit être couvert car le poisson est capable de sauter.",
-    "alimentation": "Omnivore de petites proies : se nourrit de microcrustacés, larves de moustiques, chironomes, algues, ainsi que d'aliments secs, frais ou congelés.",
-    "reproduction": "Espèce ovipare à stratégie amphidrome complexe. La reproduction a lieu pendant les mois chauds : le mâle établit un territoire sur le fond, défend les œufs adhésifs (jusqu'à 3 000 œufs d'une longueur maximale de 0,32 mm pondus sur des roches, du bois ou des plantes) et les ventile pendant l'incubation qui dure 10 à 14 heures.",
+    "amenagement": "Aquarium particulièrement planté avec un fond sablonneux, quelques racines immergées, des roches utilisées comme grottes, et de nombreuses cachettes offrant des lignes de vue interrompues. L'aquarium doit impérativement être couvert car l'espèce est capable de sauter.",
+    "alimentation": "Omnivore : se nourrit de microcrustacés, d'insectes, de larves d'insectes, de larves de moustiques, d'algues et de plantes aquatiques. En aquarium, accepte les petites proies vivantes ou congelées (chironomes ou vers de sang, artémias, daphnies, mysis) ainsi que les aliments secs (paillettes, granulés).",
+    "reproduction": "Reproduction ovipare en eau douce lors des mois chauds, avec une saison s'étendant du printemps à l'automne. Le mâle établit un territoire sur le fond, arbore des couleurs éclatantes et incite la dépose de jusqu'à 3 000 œufs minuscules (longueur d'environ 0,32 mm) sur une surface solide nettoyée (roches, bois, plantes ou sable). Le mâle défend le site et ventile les œufs collants jusqu'à l'éclosion, qui survient en 10 à 14 heures. Les larves mesurent environ 1 mm à l'éclosion. La stratégie de reproduction peut s'avérer complexe (amphidrome dans la nature) et la reproduction complète en aquarium est rare.",
     "redigePar": "conseil-ia",
-    "miseAJour": "2027-01-01"
+    "miseAJour": "2027-01-02"
    },
    "difficulte": null,
    "ecrits_par_script": [
@@ -135,15 +104,122 @@
   "nom_gbif": true,
   "manques": [],
   "senat": {
-   "niveauDifficulte": "non",
-   "origine.biotope": "non",
    "caracteristiques.esperanceDeVie": "non",
-   "parametresEau.volumeMinimum": "non",
+   "parametresEau.volumeMinimum": "oui",
    "parametresEau.dimensionsBacMin": "oui",
    "parametresEau.gh": "oui",
+   "niveauDifficulte": "non",
    "comportement.tailleGroupe": "oui"
   },
   "senat_detail": {
+   "caracteristiques.esperanceDeVie": {
+    "issue": "non",
+    "raison": "1 oui sur 3 votes valides",
+    "votes": [
+     {
+      "senateur": 1,
+      "famille": "openai",
+      "vote": "non",
+      "valide": true,
+      "citation": "Longévité8 ans"
+     },
+     {
+      "senateur": 2,
+      "famille": "meta",
+      "vote": "non",
+      "valide": true,
+      "citation": "Cette fiche est en cours de réalisation. Les textes proposés actuellement sont issus de notre modèle de données ou sont en cours de rédaction."
+     },
+     {
+      "senateur": 3,
+      "famille": "zhipu",
+      "vote": "oui",
+      "valide": true,
+      "citation": "Longévité8 ans"
+     }
+    ]
+   },
+   "parametresEau.volumeMinimum": {
+    "issue": "oui",
+    "raison": "2 oui sur 3 votes valides",
+    "votes": [
+     {
+      "senateur": 1,
+      "famille": "openai",
+      "vote": "non",
+      "valide": true,
+      "citation": "il convient d'installer au moins 4 individus dans un aquarium de 200 litres minimum"
+     },
+     {
+      "senateur": 2,
+      "famille": "meta",
+      "vote": "oui",
+      "valide": true,
+      "citation": "il convient d'installer au moins 4 individus dans un aquarium de 200 litres minimum."
+     },
+     {
+      "senateur": 3,
+      "famille": "zhipu",
+      "vote": "oui",
+      "valide": true,
+      "citation": "il convient d'installer au moins 4 individus dans un aquarium de 200 litres minimum."
+     }
+    ]
+   },
+   "parametresEau.dimensionsBacMin": {
+    "issue": "oui",
+    "raison": "2 oui sur 3 votes valides",
+    "votes": [
+     {
+      "senateur": 1,
+      "famille": "openai",
+      "vote": "non",
+      "valide": true,
+      "citation": "Minimum base dimensions of 80 ∗ 30 cm31 ∗ 12 in are recommended"
+     },
+     {
+      "senateur": 2,
+      "famille": "meta",
+      "vote": "oui",
+      "valide": true,
+      "citation": "Minimum base dimensions of 80 ∗ 30 cm31 ∗ 12 in are recommended."
+     },
+     {
+      "senateur": 3,
+      "famille": "zhipu",
+      "vote": "oui",
+      "valide": true,
+      "citation": "Minimum base dimensions of 80 ∗ 30 cm31 ∗ 12 in are recommended."
+     }
+    ]
+   },
+   "parametresEau.gh": {
+    "issue": "oui",
+    "raison": "2 oui sur 3 votes valides",
+    "votes": [
+     {
+      "senateur": 1,
+      "famille": "openai",
+      "vote": "non",
+      "valide": true,
+      "citation": "gh (dureté)6 - 16"
+     },
+     {
+      "senateur": 2,
+      "famille": "meta",
+      "vote": "oui",
+      "valide": true,
+      "citation": "gh (dureté)6 - 16"
+     },
+     {
+      "senateur": 3,
+      "famille": "zhipu",
+      "vote": "oui",
+      "valide": true,
+      "citation": "gh (dureté)6 - 16"
+     }
+    ]
+   },
    "niveauDifficulte": {
     "issue": "non",
     "raison": "1 oui sur 3 votes valides",
@@ -158,151 +234,16 @@
      {
       "senateur": 2,
       "famille": "meta",
-      "vote": "non",
-      "valide": true,
-      "citation": "Difficulté d'élevagemodéré"
-     },
-     {
-      "senateur": 3,
-      "famille": "zhipu",
       "vote": "oui",
       "valide": true,
       "citation": "Difficulté d'élevagemodéré"
-     }
-    ]
-   },
-   "origine.biotope": {
-    "issue": "non",
-    "raison": "1 oui sur 3 votes valides",
-    "votes": [
-     {
-      "senateur": 1,
-      "famille": "openai",
-      "vote": "non",
-      "valide": true,
-      "citation": "freshwater and brackish habitats in coastal drainages of northern and eastern Australia and southern New Guinea"
-     },
-     {
-      "senateur": 2,
-      "famille": "meta",
-      "vote": "oui",
-      "valide": true,
-      "citation": "freshwater and brackish habitats in coastal drainages of northern and eastern Australia and southern New Guinea"
      },
      {
       "senateur": 3,
       "famille": "zhipu",
       "vote": "non",
       "valide": true,
-      "citation": "freshwater and brackish habitats in coastal drainages"
-     }
-    ]
-   },
-   "caracteristiques.esperanceDeVie": {
-    "issue": "non",
-    "raison": "0 oui sur 3 votes valides",
-    "votes": [
-     {
-      "senateur": 1,
-      "famille": "openai",
-      "vote": "non",
-      "valide": true,
-      "citation": "Longévité8 ans"
-     },
-     {
-      "senateur": 2,
-      "famille": "meta",
-      "vote": "non",
-      "valide": true,
-      "citation": "Longévité8 ans"
-     },
-     {
-      "senateur": 3,
-      "famille": "zhipu",
-      "vote": "non",
-      "valide": true,
-      "citation": "Longévité8 ans"
-     }
-    ]
-   },
-   "parametresEau.volumeMinimum": {
-    "issue": "non",
-    "raison": "0 oui sur 3 votes valides",
-    "votes": [
-     {
-      "senateur": 1,
-      "famille": "openai",
-      "vote": "non",
-      "valide": true,
-      "citation": "20–30 US gal or more given the species' potential 4.5 in size"
-     },
-     {
-      "senateur": 2,
-      "famille": "meta",
-      "vote": "non",
-      "valide": true,
-      "citation": "20–30 US gal or more given the species' potential 4.5 in size"
-     },
-     {
-      "senateur": 3,
-      "famille": "zhipu",
-      "vote": "non",
-      "valide": true,
-      "citation": "20–30 US gal or more given the species' potential 4.5 in size"
-     }
-    ]
-   },
-   "parametresEau.dimensionsBacMin": {
-    "issue": "oui",
-    "raison": "2 oui sur 3 votes valides",
-    "votes": [
-     {
-      "senateur": 1,
-      "famille": "openai",
-      "vote": "oui",
-      "valide": true,
-      "citation": "Minimum base dimensions of 80 ∗ 30 cm31 ∗ 12 in are recommended."
-     },
-     {
-      "senateur": 2,
-      "famille": "meta",
-      "vote": "oui",
-      "valide": true,
-      "citation": "Minimum base dimensions of 80 ∗ 30 cm31 ∗ 12 in are recommended."
-     },
-     {
-      "senateur": 3,
-      "famille": "zhipu",
-      "vote": "non",
-      "valide": true,
-      "citation": "Minimum base dimensions of 80 ∗ 30 cm31 ∗ 12 in are recommended."
-     }
-    ]
-   },
-   "parametresEau.gh": {
-    "issue": "oui",
-    "raison": "3 oui sur 3 votes valides",
-    "votes": [
-     {
-      "senateur": 1,
-      "famille": "openai",
-      "vote": "oui",
-      "valide": true,
-      "citation": "gh (dureté)6 - 16"
-     },
-     {
-      "senateur": 2,
-      "famille": "meta",
-      "vote": "oui",
-      "valide": true,
-      "citation": "gh (dureté)6 - 16"
-     },
-     {
-      "senateur": 3,
-      "famille": "zhipu",
-      "vote": "oui",
-      "valide": true,
-      "citation": "gh (dureté)6 - 16"
+      "citation": "Difficulté d'élevagemodéré"
      }
     ]
    },
@@ -315,21 +256,21 @@
       "famille": "openai",
       "vote": "oui",
       "valide": true,
-      "citation": "Social\nbest in a pair"
+      "citation": "Social\n  best in a pair"
      },
      {
       "senateur": 2,
       "famille": "meta",
       "vote": "oui",
       "valide": true,
-      "citation": "Social\nbest in a pair"
+      "citation": "Social\n  best in a pair"
      },
      {
       "senateur": 3,
       "famille": "zhipu",
       "vote": "non",
       "valide": true,
-      "citation": "Social\nbest in a pair"
+      "citation": "Social\n  best in a pair"
      }
     ]
    }
@@ -337,19 +278,17 @@
   "senat_difficulte": [
    "niveauDifficulte : refusé → réécrit par CADMOS (« Intermédiaire », faits F39, FP1) et confirmé par ALÉTHEIA"
   ],
-  "senat_vitaux": [
-   "parametresEau.volumeMinimum : réécriture « 200 litres » refusée (LYNCÉE : preuves.parametresEau.volumeMinimum : appui insuffisant (fishipedia.fr (B)) ; il faut 1 source de rang A, ou 2 de rang B, ou 3 de rang C (organismes indépendants))"
-  ],
   "accroche": {
    "plume": {
     "mode": "anecdotes",
     "faits": [
+     "F12",
      "F21",
      "F34",
      "F43",
      "F44"
     ],
-    "moteur": "gemini"
+    "moteur": "groq"
    },
    "decision": "gardee"
   },
@@ -1100,11 +1039,36 @@
   ],
   "appuis": [
    {
-    "champ": "filtres",
+    "champ": "parametresEau.volumeMinimum",
     "faits": [
-     "R8",
-     "F16",
-     "F18"
+     "FP2"
+    ]
+   },
+   {
+    "champ": "alimentation",
+    "faits": [
+     "F18",
+     "FB3",
+     "AA4",
+     "F30",
+     "F31",
+     "F35",
+     "F47",
+     "F6",
+     "F60",
+     "F7"
+    ]
+   },
+   {
+    "champ": "origine.biotope",
+    "faits": [
+     "F13",
+     "FB4",
+     "F26",
+     "F4",
+     "F40",
+     "F45",
+     "F53"
     ]
    },
    {
@@ -1177,21 +1141,6 @@
     ]
    },
    {
-    "champ": "alimentation",
-    "faits": [
-     "F18",
-     "FB3",
-     "AA4",
-     "F30",
-     "F31",
-     "F35",
-     "F47",
-     "F6",
-     "F60",
-     "F7"
-    ]
-   },
-   {
     "champ": "parametresEau.temperature",
     "faits": [
      "R1",
@@ -1214,6 +1163,7 @@
    {
     "champ": "accroche",
     "faits": [
+     "F12",
      "F21",
      "F34",
      "F43",
@@ -1223,14 +1173,31 @@
   ],
   "controleurs": {
    "raisons": [
-    "LYNCÉE (Validateur) : I09 parametresEau.temperature = 35.0 hors de la plage valide -2.0 – 33.0"
+    "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : nom",
+    "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+    "LYNCÉE (Validateur) : I09 parametresEau.temperature = 35.0 hors de la plage valide -2.0 – 33.0",
+    "ALÉTHEIA : origine.biotope invérifiable — Les extraits mentionnent des habitats d'eau douce et saumâtre dans les bassins côtiers d'Australie du Nord‑Est et de la Nouvelle‑Guinée, mais ne précisent pas « rivières, parties basses jusqu'en amont, en eau courante ou stagnante parmi la végétation aquatique ou les branches d'arbres submergées ». (confirmé par la contre-expertise : Les extraits ne mentionnent pas explicitement les rivières, les parties basses jusqu'en amont, les habitats d'eau douce et saumâtre, l'eau courante ou)",
+    "LYNCÉE : temperature (valeur) La température maximale indiquée (35 °C) dépasse la plage naturelle maximale (30 °C) pour cette espèce, ce qui peut nuire à sa santé."
    ],
    "verdicts": [
     {
-     "champ": "filtres",
+     "champ": "parametresEau.volumeMinimum",
      "verdict": "confirmée",
-     "raison": "Chaque terme du filtre correspond exactement aux faits fournis : « Couple » est indiqué par « best in a pair », « Fond » par la description d'habitat en partie basse des rivières, et « Omnivore » par l'alimentation sur micro‑crustacés, larves de moustiques et algues.",
+     "raison": "L'extrait indique « aquarium de 200 litres minimum », correspondant exactement à la valeur « 200 litres ».",
+     "citation": "aquarium de 200 litres minimum"
+    },
+    {
+     "champ": "alimentation",
+     "verdict": "confirmée",
+     "raison": "Les extraits des sources de rang A et B confirment que le poisson est omnivore et se nourrit de microcrustacés, d'insectes, de larves d'insectes, d'algues et de plantes aquatiques. Les sources mentionnent également que le poisson accepte les petites proies vivantes ou congelées, ainsi que les aliments secs.",
      "citation": null
+    },
+    {
+     "champ": "origine.biotope",
+     "verdict": "invérifiable",
+     "raison": "Les extraits mentionnent des habitats d'eau douce et saumâtre dans les bassins côtiers d'Australie du Nord‑Est et de la Nouvelle‑Guinée, mais ne précisent pas « rivières, parties basses jusqu'en amont, en eau courante ou stagnante parmi la végétation aquatique ou les branches d'arbres submergées ».",
+     "citation": "Valeur : \"Rivières, des parties basses jusqu'en amont, dans des habitats d'eau douce et saumâtre, en eau courante ou stagnante parmi la végétation aquatique ou les branches d'arbres submergées.\""
     },
     {
      "champ": "origine.region",
@@ -1241,92 +1208,93 @@
     {
      "champ": "caracteristiques.zoneDeNage",
      "verdict": "confirmée",
-     "raison": "L'extrait indique que les adultes habitent les parties basses des rivières, ce qui correspond à \"Parties basses et fond\" indiqué dans la valeur.",
-     "citation": null
+     "raison": "L'extrait indique que les adultes habitent les parties basses des rivières, ce qui correspond à \"Parties basses et fond de l'aquarium\".",
+     "citation": "Adults inhabit lower reaches of rivers (also found further upstream) in flowing or still water (Ref. 44894) among aquatic vegetation or branches of submerged trees."
     },
     {
      "champ": "caracteristiques.dimorphismeSexuel",
      "verdict": "confirmée",
-     "raison": "Les extraits des sources B décrivent exactement le même dimorphisme sexuel que la valeur, avec les mêmes couleurs et motifs pour mâles reproducteurs et femelles/immatures.",
+     "raison": "Les extraits des sources B décrivent exactement les couleurs et motifs des mâles reproducteurs et des femelles/immatures comme indiqué dans la valeur, sans ajout ni contradiction.",
      "citation": null
     },
     {
      "champ": "parametresEau.dimensionsBacMin",
      "verdict": "confirmée",
-     "raison": "L'extrait indique exactement « Dimensions de base minimales de 80 × 30 cm », identique à la valeur fournie.",
-     "citation": "Minimum base dimensions of 80 ∗ 30 cm31 ∗ 12 in are recommended."
+     "raison": "L'extrait de la source B indique exactement \"Minimum base dimensions of 80 ∗ 30 cm\" correspondant à la valeur donnée.",
+     "citation": null
     },
     {
      "champ": "parametresEau.pH",
      "verdict": "confirmée",
-     "raison": "La source de rang A précise un intervalle pH de 5.0‑9.1, correspondant exactement à la valeur indiquée.",
-     "citation": "Tolerant of salinity levels equal to sea water, temperatures up to 35°C and pH 5.0-9.1 (Ref. 44894)."
+     "raison": "La source de rang A indique un pH de 5.0-9.1, correspondant exactement à la valeur fournie ; le rang supérieur prévaut sur la source B plus large.",
+     "citation": null
     },
     {
      "champ": "parametresEau.gh",
      "verdict": "confirmée",
-     "raison": "Les extraits indiquent clairement \"gh (dureté)6 - 16\", correspondant exactement à la valeur \"6 - 16\".",
-     "citation": "gh (dureté)6 - 16"
+     "raison": "Les deux extraits indiquent exactement une dureté GH de 6 à 16, correspondant à la valeur fournie.",
+     "citation": null
     },
     {
      "champ": "comportement.sociabilite",
      "verdict": "confirmée",
-     "raison": "Un extrait mentionne \"peu agressif\" et un autre indique \"best in a pair\" (à maintenir de préférence en couple), correspondant à la valeur fournie.",
-     "citation": "Comportementpeu agressif; - Social\n  best in a pair"
+     "raison": "Un extrait mentionne « peu agressif » et l'autre indique qu'il faut le garder de préférence en couple, ce qui correspond à la valeur proposée.",
+     "citation": null
     },
     {
      "champ": "comportement.tailleGroupe",
      "verdict": "confirmée",
-     "raison": "L'extrait indique que l'espèce est « best in a pair » et que la vie sociale doit être maintenue de préférence en couple, ce qui correspond exactement à la valeur « En couple ».",
+     "raison": "L'extrait indique que l'espèce est \"best in a pair\", correspondant exactement à la valeur \"En couple\".",
      "citation": "- Social\n  best in a pair"
     },
     {
      "champ": "amenagement",
      "verdict": "confirmée",
-     "raison": "La valeur décrit un aquarium planté avec fond sablonneux, branches, racines, roches et cachettes, ainsi que la nécessité de couvrir le bac ; tous ces éléments sont présents dans les extraits fournis.",
+     "raison": "La valeur décrit un aquarium planté avec un fond sablonneux, des branches submergées, des racines et des roches, ce qui correspond aux informations fournies par les sources. Les sources mentionnent l'importance de fournir des cachettes et des couvertures pour les poissons, ainsi que la nécessité de couvrir le bac en raison de leur capacité à sauter.",
      "citation": null
-    },
-    {
-     "champ": "alimentation",
-     "verdict": "démentie",
-     "raison": "La valeur mentionne des aliments secs, frais ou congelés, mais les extraits ne les confirment que pour l'aquarium, pas pour l'alimentation naturelle.",
-     "citation": "Feed on micro-crustaceans, mosquito larvae and algae."
     },
     {
      "champ": "parametresEau.temperature",
      "verdict": "confirmée",
-     "raison": "La valeur indique 15‑35 °C en aquarium et 10‑30 °C dans la nature, exactement comme le montrent les extraits des sources B et A.",
-     "citation": "Température15 - 35 °C; 10°C - 30°C"
+     "raison": "Les extraits de sources de rang B et A confirment la plage de température donnée dans la valeur, avec une légère nuance pour la température dans la nature qui est confirmée par la source de rang A.",
+     "citation": null
     },
     {
      "champ": "caracteristiques.tailleAdulte",
      "verdict": "confirmée",
-     "raison": "La valeur « Jusqu'à 12 cm (longueur standard, sans la queue) » correspond mot pour mot à l'extrait « Max length : 12.0 cm SL » de la source A.",
-     "citation": "Max length : 12.0 cm SL"
+     "raison": "L'extrait de la source de rang A confirme la taille maximale adulte donnée dans la valeur, avec une unité et une méthode de mesure identiques (longueur standard, sans la queue).",
+     "citation": null
     },
     {
      "champ": "accroche",
-     "verdict": "confirmée",
-     "raison": "Chaque affirmation de la valeur (œufs max 0,32 mm, reproduction rare en aquarium à cause d'une stratégie amphidrome, couleurs vives des mâles, corps tricolore rouge‑bleu‑or) se retrouve exactement dans les extraits fournis.",
-     "citation": null
+     "verdict": "démentie",
+     "raison": "La valeur indique que le corps du goujon impérial est tricolore rouge, bleu et or, mais aucun extrait ne confirme cette description exacte. Les extraits mentionnent des bandes de couleur sur les nageoires dorsale et anale, mais pas le corps entier.",
+     "citation": "The common name refers to the red, blue-black and white bands on a male's dorsal and anal fins, which recall the British imperial flag."
     }
    ],
    "anomalies": [
     {
-     "champ": "filtres",
-     "type": "filtre",
-     "gravite": "mineure",
-     "detail": "Le tag \"Couple\" est présent alors que le texte ne justifie pas que l'espèce doit être maintenue en couple.",
-     "citation": "\"Couple\""
+     "champ": "temperature",
+     "type": "valeur",
+     "gravite": "bloquante",
+     "detail": "La température maximale indiquée (35 °C) dépasse la plage naturelle maximale (30 °C) pour cette espèce, ce qui peut nuire à sa santé.",
+     "citation": "temperature\": \"15 - 35 °C (dans la nature : 10 - 30 °C)"
     }
    ],
    "alertes": [],
-   "orphelins": []
+   "orphelins": [
+    "comportement.cohabitation",
+    "nom",
+    "parametresEau.kh"
+   ]
   }
  },
- "essais": 1,
+ "essais": 2,
  "fiche": {
+  "nom": "Goujon impérial",
   "nomScientifique": "Hypseleotris compressa",
+  "famille": "Eleotridae",
+  "genre": "Hypseleotris",
   "niveauDifficulte": "Intermédiaire",
   "filtres": [
    "Couple",
@@ -1335,7 +1303,7 @@
   ],
   "origine": {
    "region": "Australie et sud de la Nouvelle-Guinée",
-   "biotope": "Non précisé par les sources consultées."
+   "biotope": "Rivières, des parties basses jusqu'en amont, dans des habitats d'eau douce et saumâtre, en eau courante ou stagnante parmi la végétation aquatique ou les branches d'arbres submergées."
   },
   "caracteristiques": {
    "tailleAdulte": "Jusqu'à 12 cm (longueur standard, sans la queue)",
@@ -1344,39 +1312,69 @@
    "dimorphismeSexuel": "Les mâles reproducteurs présentent un corps brun doré, un ventre rouge-orange, des nageoires dorsale et anale rayées de bleu-blanc, noir et rouge, ainsi qu'une légère bosse sur la tête. Les femelles et immatures sont brunâtres ou jaune-tan avec des écailles aux bords sombres formant un motif en filet et des nageoires transparentes."
   },
   "parametresEau": {
-   "volumeMinimum": "Non précisé par les sources consultées.",
+   "volumeMinimum": "200 litres",
    "dimensionsBacMin": "Dimensions de base minimales de 80 × 30 cm",
    "temperature": "15 - 35 °C (dans la nature : 10 - 30 °C)",
    "pH": "5.0 - 9.1",
    "gh": "6 - 16",
-   "kh": "Non précisé par les sources consultées."
+   "kh": "Non précisé"
   },
   "comportement": {
    "sociabilite": "Peu agressif ; à maintenir de préférence en couple",
    "tailleGroupe": "En couple",
-   "cohabitation": "Non précisé par les sources consultées."
+   "cohabitation": "Non précisé"
   },
   "amenagement": "Aquarium planté avec un fond sablonneux, des branches submergées, des racines et des roches offrant de nombreuses cachettes et des lignes de vue interrompues. Le bac doit être couvert car le poisson est capable de sauter.",
-  "alimentation": "Omnivore de petites proies : se nourrit de microcrustacés, larves de moustiques, chironomes, algues, ainsi que d'aliments secs, frais ou congelés.",
+  "alimentation": "Omnivore : se nourrit de microcrustacés, d'insectes, de larves d'insectes, de larves de moustiques, d'algues et de plantes aquatiques. En aquarium, accepte les petites proies vivantes ou congelées (chironomes ou vers de sang, artémias, daphnies, mysis) ainsi que les aliments secs (paillettes, granulés).",
   "reproduction": "Non précisé par les sources consultées.",
   "sources": {
    "informations": [
     {
      "id": "src-1",
+     "nomSite": "www.fishbase.se",
+     "lien": "https://www.fishbase.se/summary/Hypseleotris-compressa.html",
+     "rang": "A"
+    },
+    {
+     "id": "src-2",
      "nomSite": "www.fishipedia.fr",
      "lien": "https://www.fishipedia.fr/fr/poissons/hypseleotris-compressa",
      "rang": "B",
      "senat": [
       {
+       "champ": "parametresEau.volumeMinimum",
+       "issue": "fiable",
+       "votes": "2/3",
+       "date": "2027-01-02"
+      },
+      {
        "champ": "parametresEau.gh",
        "issue": "fiable",
-       "votes": "3/3",
-       "date": "2027-01-01"
+       "votes": "2/3",
+       "date": "2027-01-02"
       }
      ]
     },
     {
-     "id": "src-2",
+     "id": "src-3",
+     "nomSite": "fr.wikipedia.org",
+     "lien": "https://fr.wikipedia.org/wiki/Hypseleotris_compressa",
+     "rang": "B"
+    },
+    {
+     "id": "src-4",
+     "nomSite": "en.wikipedia.org",
+     "lien": "https://en.wikipedia.org/wiki/Hypseleotris_compressa",
+     "rang": "B"
+    },
+    {
+     "id": "src-5",
+     "nomSite": "www.aquaristatlas.com",
+     "lien": "https://www.aquaristatlas.com/gobies/hypseleotris-compressa/",
+     "rang": "B"
+    },
+    {
+     "id": "src-6",
      "nomSite": "www.seriouslyfish.com",
      "lien": "https://www.seriouslyfish.com/species/hypseleotris-compressa/",
      "rang": "B",
@@ -1385,39 +1383,15 @@
        "champ": "parametresEau.dimensionsBacMin",
        "issue": "fiable",
        "votes": "2/3",
-       "date": "2027-01-01"
+       "date": "2027-01-02"
       },
       {
        "champ": "comportement.tailleGroupe",
        "issue": "fiable",
        "votes": "2/3",
-       "date": "2027-01-01"
+       "date": "2027-01-02"
       }
      ]
-    },
-    {
-     "id": "src-3",
-     "nomSite": "www.fishbase.se",
-     "lien": "https://www.fishbase.se/summary/Hypseleotris-compressa.html",
-     "rang": "A"
-    },
-    {
-     "id": "src-4",
-     "nomSite": "fr.wikipedia.org",
-     "lien": "https://fr.wikipedia.org/wiki/Hypseleotris_compressa",
-     "rang": "B"
-    },
-    {
-     "id": "src-5",
-     "nomSite": "en.wikipedia.org",
-     "lien": "https://en.wikipedia.org/wiki/Hypseleotris_compressa",
-     "rang": "B"
-    },
-    {
-     "id": "src-6",
-     "nomSite": "www.aquaristatlas.com",
-     "lien": "https://www.aquaristatlas.com/gobies/hypseleotris-compressa/",
-     "rang": "B"
     },
     {
      "id": "src-7",
@@ -1452,46 +1426,28 @@
    ]
   },
   "preuves": {
-   "filtres": [
-    "src-2",
-    "src-3"
+   "caracteristiques.tailleAdulte": [
+    "src-1"
    ],
-   "origine.region": [
-    "src-1",
-    "src-2",
-    "src-3",
+   "caracteristiques.dimorphismeSexuel": [
     "src-4",
     "src-5"
    ],
-   "caracteristiques.tailleAdulte": [
-    "src-3"
-   ],
-   "caracteristiques.zoneDeNage": [
-    "src-3"
-   ],
-   "caracteristiques.dimorphismeSexuel": [
-    "src-5",
-    "src-6"
+   "parametresEau.volumeMinimum": [
+    "src-2"
    ],
    "parametresEau.dimensionsBacMin": [
-    "src-2"
+    "src-6"
    ],
    "parametresEau.temperature": [
     "src-1",
-    "src-3"
-   ],
-   "parametresEau.pH": [
-    "src-3",
-    "src-6"
-   ],
-   "parametresEau.gh": [
-    "src-1"
-   ],
-   "comportement.sociabilite": [
-    "src-1",
     "src-2"
    ],
-   "comportement.tailleGroupe": [
+   "parametresEau.pH": [
+    "src-1",
+    "src-5"
+   ],
+   "parametresEau.gh": [
     "src-2"
    ],
    "amenagement": [
@@ -1510,32 +1466,55 @@
     "src-5",
     "src-6"
    ],
+   "comportement.sociabilite": [
+    "src-2",
+    "src-6"
+   ],
+   "comportement.tailleGroupe": [
+    "src-6"
+   ],
+   "origine.region": [
+    "src-1",
+    "src-2",
+    "src-3",
+    "src-4",
+    "src-6"
+   ],
+   "origine.biotope": [
+    "src-1",
+    "src-2",
+    "src-3",
+    "src-4",
+    "src-5",
+    "src-6"
+   ],
    "legalite": [
     "src-7",
     "src-8",
     "src-9",
     "src-10"
    ],
+   "caracteristiques.zoneDeNage": [
+    "src-1"
+   ],
    "nomScientifique": [
     "src-11"
    ],
    "niveauDifficulte": [
-    "src-1"
+    "src-2"
    ],
    "accroche": [
     "src-1",
     "src-2",
-    "src-3"
+    "src-5",
+    "src-6"
    ]
   },
   "redigePar": "conseil-ia",
-  "miseAJour": "2027-01-01",
+  "miseAJour": "2027-01-02",
   "regne": "Animaux",
   "type": "Poisson",
   "milieu": "Eau douce",
-  "famille": "Eleotridae",
-  "genre": "Hypseleotris",
-  "nom": "Hypseleotris compressa",
   "legalite": {
    "restrictions": [],
    "france": {
@@ -1557,9 +1536,30 @@
    "capture": "Préférer des animaux ou plantes issus d'élevage ou de culture ; ne pas prélever dans la nature.",
    "avertissement": "Vérifié automatiquement : liste européenne des espèces exotiques envahissantes (texte au 07/08/2025), CITES et annexes du règlement (CE) 338/97 (Species+), arrêté français du 8 octobre 2018. Les interdictions propres à un autre pays, à une région ou à une commune ne sont pas recensées ici : se renseigner auprès des autorités avant d'acheter ou de transporter."
   },
-  "accroche": "Hypseleotris compressa, connu sous le nom de goujon impérial, arbore un corps majoritairement rouge, bleu et or avec des couleurs vives en période de reproduction. Cette espèce produit les œufs de vertébrés les plus petits, avec une longueur maximale de 0,32 mm. Sa reproduction reste toutefois rarement réalisée en aquarium en raison d'une stratégie amphidrome complexe."
+  "accroche": "Le goujon impérial (Hypseleotris compressa) est un petit poisson caractérisé par un corps tricolore rouge, bleu et or. Il est célèbre pour les couleurs vives que les mâles arborent en période de reproduction, avec des bandes rouge, bleu‑noir et blanc rappelant le drapeau impérial britannique. Ses œufs sont parmi les plus petits chez les vertébrés, atteignant seulement 0,32 mm de longueur, ce qui rend sa reproduction en aquarium particulièrement difficile."
  },
  "valides": {
+  "parametresEau.volumeMinimum": {
+   "valeur": "200 litres",
+   "faits": [
+    "FP2"
+   ]
+  },
+  "alimentation": {
+   "valeur": "Omnivore : se nourrit de microcrustacés, d'insectes, de larves d'insectes, de larves de moustiques, d'algues et de plantes aquatiques. En aquarium, accepte les petites proies vivantes ou congelées (chironomes ou vers de sang, artémias, daphnies, mysis) ainsi que les aliments secs (paillettes, granulés).",
+   "faits": [
+    "F18",
+    "FB3",
+    "AA4",
+    "F30",
+    "F31",
+    "F35",
+    "F47",
+    "F6",
+    "F60",
+    "F7"
+   ]
+  },
   "origine.region": {
    "valeur": "Australie et sud de la Nouvelle-Guinée",
    "faits": [
@@ -1643,10 +1643,15 @@
    ]
   }
  },
- "essaye_le": "2027-01-01",
+ "essaye_le": "2027-01-02",
  "etat": "abandon",
  "etape": "controleurs",
  "raisons": [
-  "LYNCÉE (Validateur) : I09 parametresEau.temperature = 35.0 hors de la plage valide -2.0 – 33.0"
+  "ALÉTHEIA (script) : champ sans fait à l'appui : comportement.cohabitation",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : nom",
+  "ALÉTHEIA (script) : champ sans fait à l'appui : parametresEau.kh",
+  "LYNCÉE (Validateur) : I09 parametresEau.temperature = 35.0 hors de la plage valide -2.0 – 33.0",
+  "ALÉTHEIA : origine.biotope invérifiable — Les extraits mentionnent des habitats d'eau douce et saumâtre dans les bassins côtiers d'Australie du Nord‑Est et de la Nouvelle‑Guinée, mais ne précisent pas « rivières, parties basses jusqu'en amont, en eau courante ou stagnante parmi la végétation aquatique ou les branches d'arbres submergées ». (confirmé par la contre-expertise : Les extraits ne mentionnent pas explicitement les rivières, les parties basses jusqu'en amont, les habitats d'eau douce et saumâtre, l'eau courante ou)",
+  "LYNCÉE : temperature (valeur) La température maximale indiquée (35 °C) dépasse la plage naturelle maximale (30 °C) pour cette espèce, ce qui peut nuire à sa santé."
  ]
 }

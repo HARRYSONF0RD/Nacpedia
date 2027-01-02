@@ -198,5 +198,55 @@
   "vu_le": "2027-01-01",
   "champs": 0,
   "pages": 4
+ },
+ "clithon-corona": {
+  "vu_le": "2027-01-02",
+  "champs": 0,
+  "pages": 1
+ },
+ "clithon-diadema": {
+  "vu_le": "2027-01-02",
+  "champs": 0,
+  "pages": 1
+ },
+ "crossocheilus-oblongus": {
+  "vu_le": "2027-01-02",
+  "champs": 0,
+  "pages": 6
+ },
+ "ctenopoma-acutirostre": {
+  "vu_le": "2027-01-02",
+  "champs": 0,
+  "pages": 6
+ },
+ "cyphotilapia-frontosa": {
+  "vu_le": "2027-01-02",
+  "champs": 0,
+  "pages": 6
+ },
+ "danio-albolineatus": {
+  "vu_le": "2027-01-02",
+  "champs": 1,
+  "pages": 6
+ },
+ "danio-choprae": {
+  "vu_le": "2027-01-02",
+  "champs": 0,
+  "pages": 6
+ },
+ "danio-margaritatus": {
+  "vu_le": "2027-01-02",
+  "champs": 2,
+  "pages": 6
+ },
+ "danio-rerio": {
+  "vu_le": "2027-01-02",
+  "champs": 2,
+  "pages": 5
+ },
+ "devario-aequipinnatus": {
+  "vu_le": "2027-01-02",
+  "champs": 3,
+  "pages": 4
  }
 }

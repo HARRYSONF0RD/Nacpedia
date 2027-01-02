@@ -298,5 +298,80 @@
   "vu_le": "2027-01-01",
   "statut": "ACCEPTED",
   "accepte": "Ceratophyllum demersum"
+ },
+ "Ceratophyllum submersum": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Ceratophyllum submersum"
+ },
+ "Ceratopteris cornuta": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Ceratopteris cornuta"
+ },
+ "Ceratopteris thalictroides": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Ceratopteris thalictroides"
+ },
+ "Chamaeleo calyptratus": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Chamaeleo calyptratus"
+ },
+ "Cherax destructor": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Cherax destructor"
+ },
+ "Cherax pulcher": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Cherax pulcher"
+ },
+ "Cherax quadricarinatus": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Cherax quadricarinatus"
+ },
+ "Chloebia gouldiae": {
+  "vu_le": "2027-01-02",
+  "statut": "SYNONYM",
+  "accepte": "Erythrura gouldiae"
+ },
+ "Chromobotia macracanthus": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Chromobotia macracanthus"
+ },
+ "Cipangopaludina chinensis": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Cipangopaludina chinensis"
+ },
+ "Clithon corona": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Clithon corona"
+ },
+ "Clithon diadema": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Clithon diadema"
+ },
+ "Correlophus ciliatus": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Correlophus ciliatus"
+ },
+ "Crinum calamistratum": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Crinum calamistratum"
+ },
+ "Crossocheilus oblongus": {
+  "vu_le": "2027-01-02",
+  "statut": "ACCEPTED",
+  "accepte": "Crossocheilus oblongus"
  }
 }

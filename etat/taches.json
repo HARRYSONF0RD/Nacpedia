@@ -1,123 +1,123 @@
 {
  "suivi": {
   "copies": {
-   "essaye_le": "2027-01-01",
+   "essaye_le": "2027-01-02",
    "resume": "GitHub Pages 1.22.1, Cloudflare Pages 1.22.1",
    "titre": "Les copies du site sont identiques",
    "responsable": "CERBÈRE",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "copies": 2
    }
   },
   "fiches_conformes": {
-   "essaye_le": "2027-01-01",
+   "essaye_le": "2027-01-02",
    "resume": "353 fiches contrôlées, 1 à reprendre",
    "titre": "Toutes les fiches passent les contrôles",
    "responsable": "RHADAMANTHE",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "fiches": 353
    }
   },
   "examen_outils": {
-   "essaye_le": "2027-01-01",
+   "essaye_le": "2027-01-02",
    "resume": "10 recettes, examen réussi",
    "titre": "Les outils repassent leur examen",
    "responsable": "PROMÉTHÉE",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "recettes": 10
    }
   },
   "signalements": {
-   "essaye_le": "2027-01-01",
+   "essaye_le": "2027-01-02",
    "resume": "0 signalement(s) ouvert(s), 0 depuis plus de 7 jours",
    "titre": "Aucun signalement sans réponse",
    "responsable": "HERMÈS",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "ouverts": 0
    }
   },
   "file_especes": {
-   "essaye_le": "2027-01-01",
-   "resume": "5 espèce(s) d'avance, 1 ajoutée(s)",
+   "essaye_le": "2027-01-02",
+   "resume": "6 espèce(s) d'avance, 1 ajoutée(s)",
    "titre": "10 espèces d'avance à écrire",
    "responsable": "ARGOS",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
-    "avance": 5
+    "avance": 6
    }
   },
   "liens": {
-   "essaye_le": "2027-01-01",
-   "resume": "140 liens vérifiés (560/3885 du tour), 2 mort(s), 0 sans réponse",
+   "essaye_le": "2027-01-02",
+   "resume": "140 liens vérifiés (700/3885 du tour), 2 mort(s), 0 sans réponse",
    "titre": "Liens morts (tout le site en un mois)",
    "responsable": "THÉMIS",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "verifies": 140
    }
   },
   "noms": {
-   "essaye_le": "2027-01-01",
-   "resume": "15 noms vérifiés, 0 écart(s) avec GBIF à examiner",
+   "essaye_le": "2027-01-02",
+   "resume": "15 noms vérifiés, 1 écart(s) avec GBIF à examiner",
    "titre": "Noms scientifiques",
    "responsable": "ARTEMIS",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "verifies": 15
    }
   },
   "cites": {
-   "essaye_le": "2027-01-01",
+   "essaye_le": "2027-01-02",
    "resume": "12 espèces vérifiées dans Species+",
    "titre": "Espèces protégées (CITES et Union européenne)",
    "responsable": "NÉMÉSIS",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "verifies": 12
    }
   },
   "preuves_script": {
-   "essaye_le": "2027-01-01",
-   "resume": "10 fiches lues, 10 champs prouvés (40/352 fiches passées)",
+   "essaye_le": "2027-01-02",
+   "resume": "10 fiches lues, 8 champs prouvés (50/352 fiches passées)",
    "titre": "Preuves des anciennes fiches : les chiffres",
    "responsable": "ARIANE",
    "frequence": "nuit",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "lues": 10
    }
   },
   "preuves_ia": {
-   "essaye_le": "2027-01-01",
-   "resume": "ancistrus-sp : 4 champs prouvés, 1 à corriger (3/352 fiches)",
+   "essaye_le": "2027-01-02",
+   "resume": "andinoacara-pulcher : 2 champs prouvés, 2 à corriger (4/352 fiches)",
    "titre": "Preuves des anciennes fiches : les textes",
    "responsable": "ALÉTHEIA",
    "frequence": "nuit",
    "echecs": 0,
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "preuve": {
-    "fiche": "ancistrus-sp"
+    "fiche": "andinoacara-pulcher"
    }
   },
   "recettes_en_direct": {
@@ -133,12 +133,12 @@
    }
   },
   "photos_presentes": {
-   "essaye_le": "2027-01-01",
+   "essaye_le": "2027-01-02",
    "resume": "1059 photos présentes, 3 à reprendre",
    "titre": "Photos présentes et créditées",
    "responsable": "HÉLIOS",
    "frequence": "semaine",
-   "fait_le": "2027-01-01",
+   "fait_le": "2027-01-02",
    "echecs": 0,
    "preuve": {
     "photos": 1059
@@ -318,6 +318,6 @@
  },
  "demandees": {},
  "reportees": [],
- "le": "2027-01-01",
- "commit": "4c827fdfc82649a3546a52ec88b9838022623423"
+ "le": "2027-01-02",
+ "commit": "8a979c8e97abb4cd47918adfd32d8677025f9840"
 }

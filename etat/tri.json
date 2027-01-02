@@ -118,5 +118,29 @@
   "raisons": [
    "2 photo(s) libre(s) trouvée(s), il en faut 3"
   ]
+ },
+ "betta-macrostoma": {
+  "nom": "Betta macrostoma",
+  "date": "2027-01-02",
+  "etat": "refus",
+  "raisons": [
+   "0 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "badis-ruber": {
+  "nom": "Badis ruber",
+  "date": "2027-01-02",
+  "etat": "refus",
+  "raisons": [
+   "0 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
+ },
+ "pseudomugil-furcatus": {
+  "nom": "Pseudomugil furcatus",
+  "date": "2027-01-02",
+  "etat": "refus",
+  "raisons": [
+   "2 photo(s) libre(s) trouvée(s), il en faut 3"
+  ]
  }
 }

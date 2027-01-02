@@ -1,61 +1,41 @@
 {
- "date": "2026-12-26T08:39:05+00:00",
+ "date": "2027-01-02T09:08:24+00:00",
  "constat": {
   "constat": [
    {
     "indicateur": "contenu.total",
     "valeur": 352,
-    "phrase": "Ce nombre total de fiches représente l'ensemble des contenus actuellement répertoriés sur Nacpedia."
+    "phrase": "Le site comporte 352 fiches, ce qui montre une base de contenu encore modeste."
    },
    {
     "indicateur": "contenu.beta",
     "valeur": 265,
-    "phrase": "Ce nombre indique les fiches actuellement au statut bêta, nécessitant probablement des relectures ou des compléments."
+    "phrase": "265 fiches sont en version bêta, indiquant que la plupart du contenu n'est pas encore finalisé."
    },
    {
     "indicateur": "signalements.ouvertes",
     "valeur": 1,
-    "phrase": "Il y a actuellement un signalement ouvert sur GitHub qui demande l'attention des contributeurs."
+    "phrase": "Un seul signalement ouvert cette semaine, il faut le traiter rapidement pour garantir la fiabilité."
+   },
+   {
+    "indicateur": "visites_du_depot",
+    "valeur": "indisponible",
+    "phrase": "Les visites du dépôt sont indisponibles, aucune donnée d'audience n'est disponible pour le moment."
+   },
+   {
+    "indicateur": "visites_du_site",
+    "valeur": "indisponible : aucune mesure d'audience installée (à décider par le fondateur)",
+    "phrase": "Aucune mesure d'audience du site n'est installée, ce qui rend difficile d'évaluer l'intérêt des visiteurs."
    }
   ],
-  "pages_faibles": [],
   "indisponible": [
    "visites_du_depot",
    "visites_du_site"
   ],
-  "resume": "Les statistiques de la semaine montrent un volume stable de fiches avec une majorité de contenus au statut bêta et un unique signalement ouvert. Les mesures d'audience restent indisponibles, ce qui ne permet pas d'analyser le trafic du site pour l'instant."
+  "resume": "Nacpedia possède un nombre limité de fiches, dont la majorité est encore en bêta, ce qui reflète son stade de développement. Le faible nombre de signalements montre peu de problèmes signalés, mais l'absence de mesures d'audience empêche d'évaluer l'engagement des visiteurs. Avant d'envisager des changements, il faut d'abord mettre en place un suivi d'audience et finaliser les fiches bêta pour améliorer la qualité et la visibilité du site."
  },
- "actions": {
-  "actions": [
-   {
-    "titre": "Traitement du signalement ouvert sur le dépôt",
-    "type": "correction",
-    "pourquoi": "Il y a actuellement un signalement ouvert sur GitHub qui demande l'attention des contributeurs afin d'assurer la maintenance technique et la fiabilité du site.",
-    "appuis": [
-     "signalements.ouvertes"
-    ],
-    "mesure": "Le nombre de signalements ouverts sur GitHub devra passer de un à zéro la semaine prochaine."
-   },
-   {
-    "titre": "Relecture et enrichissement des fiches au statut bêta",
-    "type": "mise-a-jour",
-    "pourquoi": "Le site compte un nombre important de fiches au statut bêta, nécessitant des relectures ou des compléments pour garantir la qualité de l'encyclopédie.",
-    "appuis": [
-     "contenu.beta"
-    ],
-    "mesure": "La proportion de fiches au statut bêta devra diminuer par rapport au total de trois cent cinquante-deux fiches."
-   },
-   {
-    "titre": "Vérification de la cohérence globale du contenu existant",
-    "type": "fiches",
-    "pourquoi": "Face à un volume total de trois cent cinquante-deux fiches, il est nécessaire de maintenir l'exactitude des informations et le bien-être animal.",
-    "appuis": [
-     "contenu.total"
-    ],
-    "mesure": "Un rapport interne listera les fiches vérifiées sans incohérence constatée."
-   }
-  ],
-  "resume": "En l'absence d'idées retenues par le conseil et sans données d'audience disponibles, la stratégie de la semaine se concentre sur l'essentiel : traiter l'unique signalement ouvert, réduire le nombre de fiches au statut bêta et fiabiliser le catalogue existant de trois cent cinquante-deux fiches dans le respect des exigences de qualité de Nacpedia."
- },
- "refus": []
+ "actions": null,
+ "refus": [
+  "MÉTIS : nombre(s) absent(s) du constat et des idées : 0"
+ ]
 }

@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01T09:46:19+00:00",
- "jour": "vendredi",
+ "date": "2027-01-02T09:08:24+00:00",
+ "jour": "samedi",
  "mode": "reel",
  "taches": [
   {
@@ -12,8 +12,16 @@
    "resultat": "11 tâche(s) faite(s), 0 ratée(s), 0 reportée(s) ; 4 alerte(s) grave(s)"
   },
   {
-   "tache": "Chaîne du code",
-   "resultat": "outils/chaine_code.py ne propose pas encore de tâche de nuit"
+   "tache": "Conseil de décision",
+   "resultat": "séance tenue : 4 idée(s) retenue(s)"
+  },
+  {
+   "tache": "Effectif : compétences, tâches, agents",
+   "resultat": "25 agents sur 30 ; eff-1 : rejeté"
+  },
+  {
+   "tache": "Cohérence des propos (LYNCÉE)",
+   "resultat": "15 cas repérés, 3 examinés par LYNCÉE, 0 contradiction(s) confirmée(s), 3 écartée(s)"
   },
   {
    "tache": "La forge des outils",
@@ -29,8 +37,8 @@
   }
  ],
  "etat": "terminée",
- "requetes": 74,
- "jetons": 221408,
+ "requetes": 115,
+ "jetons": 336307,
  "budget": 160,
- "minutes": 50.7
+ "minutes": 65.5
 }
