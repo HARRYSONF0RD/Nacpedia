@@ -57,59 +57,73 @@
     "informations": [
       {
         "nomSite": "Wikipédia (FR)",
-        "lien": "https://fr.wikipedia.org/wiki/Danio_perl%C3%A9"
+        "lien": "https://fr.wikipedia.org/wiki/Danio_perl%C3%A9",
+        "id": "src-1"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Pearl_danio"
+        "lien": "https://en.wikipedia.org/wiki/Pearl_danio",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (DE)",
-        "lien": "https://de.wikipedia.org/wiki/Schillerb%C3%A4rbling"
+        "lien": "https://de.wikipedia.org/wiki/Schillerb%C3%A4rbling",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (IT)",
-        "lien": "https://it.wikipedia.org/wiki/Danio_albolineatus"
+        "lien": "https://it.wikipedia.org/wiki/Danio_albolineatus",
+        "id": "src-4"
       },
       {
         "nomSite": "Wikipédia (ES)",
-        "lien": "https://es.wikipedia.org/wiki/Danio_albolineatus"
+        "lien": "https://es.wikipedia.org/wiki/Danio_albolineatus",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikipédia (NL)",
-        "lien": "https://nl.wikipedia.org/wiki/Gouddanio"
+        "lien": "https://nl.wikipedia.org/wiki/Gouddanio",
+        "id": "src-6"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Danio_albolineatus"
+        "lien": "https://species.wikimedia.org/wiki/Danio_albolineatus",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2362695"
+        "lien": "https://www.gbif.org/species/2362695",
+        "id": "src-8"
       },
       {
         "nomSite": "iNaturalist",
-        "lien": "https://www.inaturalist.org/taxa/187319"
+        "lien": "https://www.inaturalist.org/taxa/187319",
+        "id": "src-9"
       },
       {
         "nomSite": "ITIS",
-        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640161"
+        "lien": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640161",
+        "id": "src-10"
       },
       {
         "nomSite": "Catalogue of Life",
-        "lien": "https://www.catalogueoflife.org/data/taxon/343ZF"
+        "lien": "https://www.catalogueoflife.org/data/taxon/343ZF",
+        "id": "src-11"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/danio-albolineatus/"
+        "lien": "https://www.seriouslyfish.com/species/danio-albolineatus/",
+        "id": "src-12"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Danio-albolineatus.html"
+        "lien": "https://www.fishbase.se/summary/Danio-albolineatus.html",
+        "id": "src-13"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013988"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1013988",
+        "id": "src-14"
       }
     ]
   },
@@ -128,5 +142,10 @@
       "licence": "CC BY (iNaturalist)",
       "lien": "https://www.inaturalist.org/photos/140126697"
     }
+  },
+  "preuves": {
+    "parametresEau.pH": [
+      "src-13"
+    ]
   }
 }

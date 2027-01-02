@@ -51,19 +51,23 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/devario-aequipinnatus"
+        "lien": "https://www.fishipedia.fr/fr/poissons/devario-aequipinnatus",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://seriouslyfish.com/species/devario-aequipinnatus"
+        "lien": "https://seriouslyfish.com/species/devario-aequipinnatus",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Giant_danio"
+        "lien": "https://en.wikipedia.org/wiki/Giant_danio",
+        "id": "src-3"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Devario-aequipinnatus.html"
+        "lien": "https://www.fishbase.se/summary/Devario-aequipinnatus.html",
+        "id": "src-4"
       }
     ]
   },
@@ -89,5 +93,18 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.pH": [
+      "src-4",
+      "src-1"
+    ],
+    "parametresEau.gh": [
+      "src-4",
+      "src-1"
+    ],
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ]
   }
 }

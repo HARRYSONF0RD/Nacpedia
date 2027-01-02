@@ -50,35 +50,43 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/fr/poissons/danio-margaritatus"
+        "lien": "https://www.fishipedia.fr/fr/poissons/danio-margaritatus",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://www.seriouslyfish.com/species/danio-margaritatus/"
+        "lien": "https://www.seriouslyfish.com/species/danio-margaritatus/",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Danio_margaritatus"
+        "lien": "https://fr.wikipedia.org/wiki/Danio_margaritatus",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (en anglais)",
-        "lien": "https://en.wikipedia.org/wiki/Danio_margaritatus"
+        "lien": "https://en.wikipedia.org/wiki/Danio_margaritatus",
+        "id": "src-4"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Danio-margaritatus.html"
+        "lien": "https://www.fishbase.se/summary/Danio-margaritatus.html",
+        "id": "src-5"
       },
       {
         "nomSite": "Wikispecies",
-        "lien": "https://species.wikimedia.org/wiki/Danio_margaritatus"
+        "lien": "https://species.wikimedia.org/wiki/Danio_margaritatus",
+        "id": "src-6"
       },
       {
         "nomSite": "WoRMS",
-        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1008792"
+        "lien": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1008792",
+        "id": "src-7"
       },
       {
         "nomSite": "GBIF",
-        "lien": "https://www.gbif.org/species/2362708"
+        "lien": "https://www.gbif.org/species/2362708",
+        "id": "src-8"
       }
     ]
   },
@@ -104,5 +112,13 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.volumeMinimum": [
+      "src-1"
+    ],
+    "parametresEau.temperature": [
+      "src-2"
+    ]
   }
 }

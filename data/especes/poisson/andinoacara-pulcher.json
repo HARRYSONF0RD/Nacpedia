@@ -146,7 +146,11 @@
   },
   "preuves": {
     "parametresEau.pH": [
-      "src-13"
+      "src-13",
+      "src-1"
+    ],
+    "niveauDifficulte": [
+      "src-1"
     ]
   }
 }

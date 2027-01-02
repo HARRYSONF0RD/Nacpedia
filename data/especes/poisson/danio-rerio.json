@@ -51,27 +51,33 @@
     "informations": [
       {
         "nomSite": "Fishipedia",
-        "lien": "https://www.fishipedia.fr/poissons/danio-rerio"
+        "lien": "https://www.fishipedia.fr/poissons/danio-rerio",
+        "id": "src-1"
       },
       {
         "nomSite": "SeriouslyFish",
-        "lien": "https://seriouslyfish.com/species/danio-rerio"
+        "lien": "https://seriouslyfish.com/species/danio-rerio",
+        "id": "src-2"
       },
       {
         "nomSite": "Wikipédia",
-        "lien": "https://fr.wikipedia.org/wiki/Poisson-z%C3%A8bre"
+        "lien": "https://fr.wikipedia.org/wiki/Poisson-z%C3%A8bre",
+        "id": "src-3"
       },
       {
         "nomSite": "Wikipédia (EN)",
-        "lien": "https://en.wikipedia.org/wiki/Zebrafish"
+        "lien": "https://en.wikipedia.org/wiki/Zebrafish",
+        "id": "src-4"
       },
       {
         "nomSite": "FishBase",
-        "lien": "https://www.fishbase.se/summary/Danio-rerio.html"
+        "lien": "https://www.fishbase.se/summary/Danio-rerio.html",
+        "id": "src-5"
       },
       {
         "nomSite": "Aquaportail",
-        "lien": "https://www.aquaportail.com/fiche-poisson-336-danio-rerio.html"
+        "lien": "https://www.aquaportail.com/fiche-poisson-336-danio-rerio.html",
+        "id": "src-6"
       }
     ]
   },
@@ -97,5 +103,14 @@
     "ailleurs": "Légale à détenir dans tous les pays européens (aucune interdiction relevée).",
     "sourcesGenerales": [],
     "avertissement": "Vérifié : liste de l'Union européenne, directive Habitats et protections citées. D'autres règles nationales, régionales ou locales peuvent exister : vérifier auprès des autorités avant d'acheter, de capturer ou de transporter."
+  },
+  "preuves": {
+    "parametresEau.pH": [
+      "src-5"
+    ],
+    "parametresEau.temperature": [
+      "src-5",
+      "src-1"
+    ]
   }
 }
